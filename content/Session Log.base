@@ -1,0 +1,47 @@
+filters:
+  and:
+    - file.inFolder("Sessions")
+    - 'type == "session"'
+properties:
+  file.name:
+    displayName: Session
+  done:
+    displayName: Done
+views:
+  - type: table
+    name: Catch up (past, not done)
+    filters:
+      and:
+        - 'date <= today()'
+        - 'done != true'
+    order:
+      - date
+      - file.name
+      - system
+      - done
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: All sessions
+    order:
+      - date
+      - file.name
+      - system
+      - week
+      - done
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: Done
+    filters:
+      and:
+        - 'done == true'
+    order:
+      - date
+      - file.name
+      - system
+    sort:
+      - property: date
+        direction: DESC
