@@ -18,6 +18,22 @@ views:
       - date
       - file.name
       - system
+      - minutes
+      - done
+    sort:
+      - property: date
+        direction: ASC
+  - type: table
+    name: Next 10 days
+    filters:
+      and:
+        - 'date >= today()'
+        - 'date <= today() + "10d"'
+    order:
+      - date
+      - file.name
+      - system
+      - minutes
       - done
     sort:
       - property: date
@@ -25,13 +41,14 @@ views:
   - type: table
     name: All sessions
     order:
+      - n
       - date
       - file.name
       - system
-      - week
+      - minutes
       - done
     sort:
-      - property: date
+      - property: n
         direction: ASC
   - type: table
     name: Done
@@ -45,3 +62,16 @@ views:
     sort:
       - property: date
         direction: DESC
+  - type: table
+    name: By system
+    groupBy:
+      property: system
+      direction: ASC
+    order:
+      - n
+      - file.name
+      - date
+      - done
+    sort:
+      - property: n
+        direction: ASC
