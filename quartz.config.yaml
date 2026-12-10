@@ -106,7 +106,7 @@ plugins:
   - source: "@quartz-community/quartz-fonts"
     enabled: true
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false   # breaks the build on GitHub's Node 24; Quartz's built-in look is used instead
     options:
       theme: default
       mode: both
