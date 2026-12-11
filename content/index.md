@@ -5,9 +5,13 @@ updated: 2026-11-24
 tags: [radiology/curriculum]
 ---
 
+> [!tip] Radiology Textbook
+> [[Textbook/index|Read the textbook]]: 16 chapters, 174 sections, in order with Previous/Next links.
+
+
 # Core Curriculum – Home
 
-> Textbook notes for every section: [[Knowledge/Knowledge Home]] · [[00 Home|Radiology Study home]]
+> Textbook notes for every section: [[Textbook/index|Textbook]] · [[00 Home|Radiology Study home]]
 
 One 10–20 minute session every weekday, Mon Dec 7, 2026 → Fri Jul 7, 2028. **398 sessions** cover every section of Crack the Core and Core Radiology as summarized in the knowledge notes, with systems mixed so no two days in a row are usually the same. Each session: unknown case(s) first when there's a good image, the teaching, a lookalike table, Crack the Core tips, 6–9 self-check questions and a link to the full notes. About 95 hours in total.
 
