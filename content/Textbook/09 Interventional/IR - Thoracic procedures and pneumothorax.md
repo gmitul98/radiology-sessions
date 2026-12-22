@@ -68,14 +68,14 @@ Lung ablation and its follow-up are in [[IR - Oncologic interventions]].
 - **Empyema** (pus in the pleural space) → **drain it**.
 - **Lung abscess** (pus inside the lung) → **generally do not drain it percutaneously.** Most respond to antibiotics and postural drainage through the airway, and a tube through lung parenchyma can create a **bronchopleural fistula**.
 
-Some centers do drain selected abscesses that fail medical treatment. For the exam, the default is no.
+Some centers do drain selected abscesses that fail medical treatment; the default is no.
 
 ---
 
 ## 3. Pneumothorax after biopsy
 *CTC p. 432*
 
-CTC offers a simple algorithm for a pneumothorax seen during or right after a lung biopsy:
+CTC algorithm for a pneumothorax seen during or right after a lung biopsy:
 
 1. Give **oxygen by nasal cannula**. Breathing a high oxygen fraction speeds absorption of pleural air.
 2. **Aspirate manually** through the introducer needle (or place a fresh 16G needle if it is already out), using a 50 mL syringe and aspirating as you withdraw.
@@ -127,7 +127,7 @@ General thoracentesis and pleural drainage points (re-expansion edema, trapped l
 > [!pearl|margin] Pearl · Crack the Core
 > **Persistent bubbling with a well-placed tube = bronchopleural fistula** until proven otherwise.
 
-Milking or stripping the tubing, and putting tPA down it, are practices that vary between centers and are unlikely to be tested.
+Milking or stripping the tubing, and putting tPA down it, are practices that vary between centers.
 
 ---
 

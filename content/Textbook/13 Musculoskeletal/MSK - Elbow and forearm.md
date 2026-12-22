@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 17 of 20*
 
-← [[MSK - Shoulder|13.16 Shoulder]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Wrist and hand|13.18 Wrist and hand]] →
+← [[MSK - Shoulder|13.16 Shoulder]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Elbow and forearm - Questions|Practice questions]] · [[MSK - Wrist and hand|13.18 Wrist and hand]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Elbow and forearm|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Elbow and forearm|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Elbow and forearm - Questions|Question bank (12)]]
 
 > [!summary] If you remember nothing else
 > - **Radial head fracture is the most common adult elbow fracture; supracondylar is the most common in children.** A **visible posterior fat pad = effusion = presume a fracture.**
@@ -294,7 +294,7 @@ Throwing loads the elbow three ways at once: **medial tension, lateral compressi
 | Structure | **Common extensor tendon** (classically **ECRB**); radial collateral complex can tear with varus stress | **Common flexor tendon**; ulnar nerve can enlarge |
 
 ### Cubital tunnel syndrome
-The ulnar nerve runs behind the medial epicondyle under the **cubital tunnel retinaculum** (Osborne's ligament). In real life repetitive valgus stress is the usual cause; **on the exam, look for an accessory anconeus (anconeus epitrochlearis)**, an extra muscle on the medial side that compresses the nerve.
+The ulnar nerve runs behind the medial epicondyle under the **cubital tunnel retinaculum** (Osborne's ligament). Repetitive valgus stress is the usual cause; **also look for an accessory anconeus (anconeus epitrochlearis)**, an extra muscle on the medial side that compresses the nerve.
 
 > [!figure] Figure 131.16
 > ![[CTC2 p27 d2.jpg|520]]
@@ -324,7 +324,7 @@ The ulnar nerve runs behind the medial epicondyle under the **cubital tunnel ret
 > High-grade triceps tear: lateral radiograph (top image, left panel) shows subcutaneous edema behind the olecranon (arrow), with no bony avulsion. Sagittal PD-weighted MRI (top image, right panel) and axial fat-suppressed T2-weighted MRI (bottom image) show extensive edema around the distal triceps (yellow arrows) and high-grade tearing (red arrows). <span class="fig-src">Core Radiology, p. 1069</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The triceps is the least commonly ruptured tendon in the body**, so mimics are more likely on the exam. Know the **normal striated insertion** on the olecranon, and think **olecranon bursitis first** when there is fluid in the posterior elbow.
+> **The triceps is the least commonly ruptured tendon in the body**, so mimics are more likely. Know the **normal striated insertion** on the olecranon, and think **olecranon bursitis first** when there is fluid in the posterior elbow.
 
 > [!figure] Figure 131.19
 > ![[CTC2 p29 d1 crop.jpg|520]]
@@ -371,4 +371,4 @@ The long and short heads insert side by side on the **radial tuberosity**. The *
 
 ---
 
-← [[MSK - Shoulder|13.16 Shoulder]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Wrist and hand|13.18 Wrist and hand]] →
+← [[MSK - Shoulder|13.16 Shoulder]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Elbow and forearm - Questions|Practice questions]] · [[MSK - Wrist and hand|13.18 Wrist and hand]] →

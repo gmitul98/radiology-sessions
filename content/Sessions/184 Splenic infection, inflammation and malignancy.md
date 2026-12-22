@@ -7,158 +7,159 @@ id: M049
 system: GI
 topics: ["Inflammatory lesions and infection", "Malignant lesions"]
 parts: [B155, B156]
-minutes: 14
+minutes: 10
 knowledge: "[[GI - Spleen]]"
 done: false
 tags: [radiology/session, radiology/gi]
 ---
 
-# GI: Splenic infection, inflammation and malignancy
+# GI: Splenic infection, inflammation, malignancy
 
-⏱ about 14 minutes · Session 184 of 398 · Mon Aug 30, 2027 · Full notes: [[GI - Spleen#6. Inflammatory lesions and infection|Inflammation and infection]] · [[GI - Spleen#7. Malignant lesions|Malignant lesions]]
+Session 184 of 398 · Mon Aug 30, 2027 · ~10 min · Notes: [[GI - Spleen#6. Inflammatory lesions and infection|Inflammation and infection]] · [[GI - Spleen#7. Malignant lesions|Malignant lesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A diabetic patient has fever and left upper quadrant pain. Contrast-enhanced CT, axial and coronal:
+**Case 1.** Axial and coronal contrast CT.
 
 ![[CR p167 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the lesion.
-2. What is the diagnosis?
-3. Which single finding makes a bacterial cause most likely?
-4. How is it treated?
+Describe? Dx? Finding most specific for bacteria? Rx?
 
-> [!success]- Answer (tap to open)
-> **Pyogenic splenic abscess.**
-> 1. A low-density fluid collection in the medial spleen with an **irregular, thick wall**, a **gas pocket** (arrow) and stranding around the spleen.
-> 2. **Bacterial abscess.** This one grew *Staph. aureus*.
-> 3. **Gas.** It is uncommon but highly specific for a bacterial abscess. A **single** abscess also favors bacteria; many tiny ones favor fungus.
-> 4. **Percutaneous drainage plus antibiotics.**
+> [!success]- Answer
+> **Pyogenic splenic abscess** (*Staph. aureus*)
+> - Medial fluid collection, irregular thick wall, **gas**, perisplenic stranding
+> - Gas: uncommon, highly specific for bacterial
+> - Single → bacterial; many tiny → fungal
+> - Rx: **percutaneous drainage + antibiotics**
 >
-> *Image: Core Radiology 2e, p. 167*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/splenic-abscess-3)
+> *CR 2e p167* · [Radiopaedia](https://radiopaedia.org/cases/splenic-abscess-3)
 
-### Case 2
-
-A smoker with a known lung mass is being staged. Contrast-enhanced CT:
+**Case 2.** Lung cancer. Contrast CT.
 
 ![[CR p168 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the splenic lesion.
-2. What is the most likely diagnosis?
-3. How common is this, and what else do you expect elsewhere in the body?
-4. Which primaries tend to make this lesion cystic?
+Describe? Dx? Frequency, other findings? Cystic primaries?
 
-> [!success]- Answer (tap to open)
-> **Splenic metastasis from lung cancer.**
-> 1. An **irregular, low-density mass** in the front and lower spleen (arrows) with wispy, uneven enhancement.
-> 2. **Metastasis**, given the known primary.
-> 3. **Uncommon** (a few percent of cancer patients), and usually a sign of **widespread disease**; an isolated splenic metastasis is unusual. The spleen lacks afferent lymphatics, one proposed reason.
-> 4. **Ovarian cancer and melanoma.** Calcified metastases suggest a **mucinous** primary.
+> [!success]- Answer
+> **Splenic metastasis**
+> - Irregular hypoattenuating inferior anterior mass, wispy heterogeneous enhancement
+> - Rare (2–9%); usually widespread disease; isolated ~5%
+> - No afferent lymphatics (proposed reason)
+> - Cystic: **ovary, melanoma**; calcified → mucinous adenocarcinoma
 >
-> *Image: Core Radiology 2e, p. 168*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/splenic-and-adrenal-metastases)
+> *CR 2e p168* · [Radiopaedia](https://radiopaedia.org/cases/splenic-and-adrenal-metastases)
 
 ---
 
-## The one idea (about 1 min)
+## Inflammatory lesions and infection
 
-**Count and size the lesions, then check the host.**
+**Sarcoid**
+- Spleen involved 50–80%; usually **splenomegaly** (± hepatomegaly, nodes)
+- Less often many 1–3 cm hypoenhancing nodules; **dark on all MRI**, best T2 / early post-contrast
+- Can mimic lymphoma
+- GI trivia: gastric antrum most common GI site
 
-- One larger collection is **bacterial**. Many tiny (<1 cm) low-density dots in an immunocompromised patient are **fungal**. Many small nodules that enhance poorly can be **sarcoid** or **lymphoma**.
-- Old infections leave **calcium**: many small specks mean histoplasmosis, one large bull's-eye means brucellosis.
-- Only two splenic cancers really matter: **lymphoma**, the most common, and **angiosarcoma**, the most common primary non-lymphoid one. Metastases are a distant third and come with disease elsewhere.
+**Inflammatory pseudotumor**: rare; fever, malaise; circumscribed heterogeneously enhancing mass
+
+**Pyogenic abscess**
+- Uncommon; immunocompromised
+- CT: irregular enhancing wall; gas specific
+- US: wheel-within-a-wheel / bull's-eye
+- Drainage + antibiotics
+
+> [!tip] Crack the Core
+> Immunocompetent: aerobic organism; classic = Salmonella in spleen damaged by sickle cell or trauma
+
+**Fungal**: multiple tiny (<1 cm); immunocompromised; Candida = Aspergillus = Cryptococcus; bull's-eye on US
+
+**Pneumocystis**: advanced AIDS; multiple calcified lesions
+
+**Calcified granulomas**
+- **Histoplasmosis**: most common splenic infection on imaging; many small round calcs (TB same)
+- **Brucellosis**: solitary ≥2 cm calcified lesion ± bull's-eye
+
+> [!tip] Crack the Core
+> Many small calcs = histo; one big bull's-eye calcified granuloma = brucellosis; calcified lesions in AIDS = Pneumocystis
+
+**Echinococcus**: 1–3%, with disease elsewhere; true cyst; water lily membrane, daughter cysts
+
+> [!tip] Crack the Core
+> Echinococcus: liver 75%, then **lung** (not spleen)
 
 ---
 
-## Inflammatory lesions and infection (about 3 min)
+## Malignant lesions
+
+**Lymphoma** (most common splenic malignancy)
+- Primary: rare (<1%), single hypovascular mass; can cross capsule
+- Secondary patterns: miliary; multiple small–medium; single large; **splenomegaly alone**
+- Best on post-contrast T1 (hypoenhancing)
+- US: can look cystic but **internal Doppler flow**
 
 > [!tip] Crack the Core
-> In an immunocompetent patient the classic organism is **Salmonella**, seeding a spleen already damaged by **sickle cell disease or trauma**.
+> Splenomegaly = most common (may be only) finding; nodules with Hodgkin/high grade; low density, T1 dark, PET hot
 
-On ultrasound an abscess (bacterial or fungal) can show alternating bright and dark rings, the **wheel-within-a-wheel (bull's-eye)** look.
-
-### Two more to know
-
-- **Pneumocystis** in advanced AIDS can leave **multiple calcified** splenic lesions.
-- **Inflammatory pseudotumor** is a rare, well-defined, heterogeneously enhancing mass, often with fever and malaise.
+**Metastases**
+- Rare 2–9%; widespread disease
+- Breast, lung, ovary, melanoma; ovary/melanoma cystic; calcs → mucinous
 
 > [!tip] Crack the Core
-> Echinococcus goes to the **liver** most (about 75%), and its **second** favorite site is the **lung**, not the spleen.
+> Melanoma = classic splenic met primary (CR: breast, lung, ovary, melanoma)
+
+**Angiosarcoma**
+- Rare, very aggressive; ~20% survival at 6 mo
+- Large heterogeneous mass, may replace spleen
+- CR: Thorotrast/vinyl chloride/arsenic link not established; CTC: Thorotrast can cause
+
+> [!tip] Crack the Core
+> Most common primary non-lymphoid splenic malignancy; spontaneous rupture ~30% → big heterogeneous spleen + hemoperitoneum
+
+| | Lymphoma | Met | Angiosarcoma | Hemangioma |
+| --- | --- | --- | --- | --- |
+| Frequency | Most common malignancy | Rare | Rare | Most common benign |
+| Look | Splenomegaly or hypoenhancing nodules | Irregular hypodense; cystic (ovary, melanoma) | Large heterogeneous | Small, T2 bright, enhances |
+| Clue | Nodes, PET hot | Known primary | Rupture | Kasabach-Merritt, phleboliths |
 
 ---
 
-## Malignant lesions (about 3 min)
+## Lookalikes: splenic lesions
 
-The poorly enhancing nodules that sarcoid makes are also exactly what lymphoma can make, which is where malignancy comes in.
-
-> [!tip] Crack the Core
-> In lymphoma, **a big spleen is the most common finding** and may be the only one. Discrete nodules mostly appear with Hodgkin or high-grade disease; they are low density, dark on T1, and **hot on PET**.
-
-### Lymphoma's four patterns in the spleen
-
-1. Miliary tiny nodules (easy to miss).
-2. Several small to medium masses.
-3. One big mass.
-4. **Diffuse enlargement with no mass.**
-
-On ultrasound it can look cystic, but **color Doppler shows flow** inside.
-
-> [!tip] Crack the Core
-> A huge, heterogeneous spleen with **hemoperitoneum and no trauma** should make you say **angiosarcoma**.
-
----
-
-## Lookalikes, spots and masses in the spleen (about 3 min)
-
-Cover the right two columns and name each one.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Fungal microabscesses** | **Many tiny** low-density foci, nearly always immunocompromised; bull's-eye on ultrasound. Candida, Aspergillus and Cryptococcus look alike. |
-| — | **Sarcoidosis** | Usually just **splenomegaly**. Less often many **1–3 cm** poorly enhancing nodules, **dark on every MRI sequence**; can look identical to lymphoma. |
-| — | **Histoplasmosis** | **Many small round calcifications**, the most common splenic infection on imaging. TB looks the same. |
-| — | **Brucellosis** | **One larger (2 cm or more) calcified lesion**, sometimes a low-density center ringed by calcium. |
-| — | **Hydatid cyst** | A true cyst with **daughter cysts** and a floating membrane; almost always with liver disease too. |
-| — | **Lymphoma** | **Splenomegaly**, or miliary, multiple or single **hypoenhancing** nodules; best seen on post-contrast T1. Adenopathy; PET hot. A primary splenic lymphoma can **cross the capsule**. |
-| — | **Angiosarcoma** | A **large heterogeneous mass** that can replace the spleen; **ruptures on its own in about 30%**. Very poor survival. |
-| — | **Metastasis** | Irregular low-density mass (Case 2) in a patient with **known widespread cancer**. |
-| ![[CR p166 fig1.jpg\|240]] | **Hemangioma** (benign mimic) | Small, **T2 bright**, enhancing lesions in a well patient. |
+| — | **Fungal** | Many tiny foci, immunocompromised |
+| — | **Sarcoid** | Splenomegaly; 1–3 cm nodules dark on all MRI |
+| — | **Histoplasmosis** | Many small calcs |
+| — | **Brucellosis** | Single ≥2 cm calcified, bull's-eye |
+| — | **Hydatid** | Daughter cysts, membrane |
+| — | **Lymphoma** | Splenomegaly/hypoenhancing nodules, nodes, PET hot |
+| — | **Angiosarcoma** | Large heterogeneous, rupture |
+| — | **Metastasis** | Known widespread cancer |
+| ![[CR p166 fig1.jpg\|240]] | **Hemangioma** | Small, T2 bright, enhancing |
 
-*Image: Core Radiology 2e, p. 166. The bacterial abscess and metastasis are the unknown cases.*
-
----
-
-## Check yourself (about 3 min)
-
-> [!question]- A leukemia patient on chemotherapy has dozens of 5 mm low-density lesions in the spleen. Diagnosis?
-> **Fungal microabscesses** (for example Candida). Many tiny lesions in an immunocompromised host point to fungus.
-
-> [!question]- An asymptomatic patient has many tiny round splenic calcifications. Most likely cause in the US?
-> **Old histoplasmosis.** One large calcified bull's-eye would suggest brucellosis instead.
-
-> [!question]- Ultrasound of a febrile patient shows a splenic lesion with alternating bright and dark rings. What sign is this, and what does it suggest?
-> **Wheel-within-a-wheel (bull's-eye)**, typical of an abscess (bacterial or fungal).
-
-> [!question]- A patient with no trauma has a large heterogeneous splenic mass and blood in the abdomen. Diagnosis?
-> **Angiosarcoma**, which ruptures spontaneously in about a third of cases.
-
-> [!question]- What is the most common imaging finding of lymphoma in the spleen?
-> **Splenomegaly without a discrete mass.** Nodules are more typical of Hodgkin and high-grade disease.
-
-> [!question]- Which primary is the classic answer for metastasis to the spleen?
-> **Melanoma** (breast, lung and ovary are also common).
+*CR 2e p166*
 
 ---
 
-Want more? Read the full [[GI - Spleen#6. Inflammatory lesions and infection|inflammation and infection]] and [[GI - Spleen#7. Malignant lesions|malignant lesions]] sections, review [[GI - Spleen#5. Benign solid lesions|benign solid lesions]], or go on to [[GI - Spleen#8. Vascular and miscellaneous lesions|vascular and miscellaneous lesions]].
+## Check yourself
+
+> [!question]- Chemo patient, dozens of 5 mm splenic hypodensities?
+> Fungal microabscesses
+
+> [!question]- Many tiny round splenic calcs, US?
+> Old histoplasmosis (single bull's-eye → brucellosis)
+
+> [!question]- Alternating bright/dark rings in splenic lesion on US?
+> Wheel-within-a-wheel = abscess
+
+> [!question]- No trauma, large heterogeneous splenic mass, hemoperitoneum?
+> Angiosarcoma
+
+> [!question]- Most common splenic finding in lymphoma?
+> Splenomegaly without mass
+
+> [!question]- Classic splenic met primary?
+> Melanoma

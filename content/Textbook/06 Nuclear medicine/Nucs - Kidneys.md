@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-nucs]
 ---
 *Chapter 6 · Nuclear medicine — section 7 of 11*
 
-← [[Nucs - Musculoskeletal|6.6 Musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation|6.8 Whole-body imaging of neoplasm, infection, and inflammation]] →
+← [[Nucs - Musculoskeletal|6.6 Musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Kidneys - Questions|Practice questions]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation|6.8 Whole-body imaging of neoplasm, infection, and inflammation]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Nuclear Medicine]] · Index: [[Catalog/CR 06 - Nuclear and Molecular Imaging#Kidneys|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Nuclear Medicine]] · Index: [[Catalog/CR 06 - Nuclear and Molecular Imaging#Kidneys|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine|CTC]] · Questions: [[Nucs - Kidneys - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - **DTPA is filtered → measures GFR. MAG3 is secreted by the proximal tubules → estimates effective renal plasma flow (ERPF), not GFR**, and works better in poor renal function. **DMSA binds the cortex → scars and pyelonephritis (critical organ = kidney).**
@@ -41,7 +41,7 @@ cssclasses: [textbook, sys-nucs]
 ## 1. Renal radiotracers
 *Core Rad p. 477 · CTC pp. 539, 545*
 
-Normal kidney handling is roughly **80% tubular secretion and 20% glomerular filtration**, and you pick the tracer depending on which you want to measure.
+Normal kidney handling is roughly **80% tubular secretion and 20% glomerular filtration**.
 
 ### Tc-99m DTPA
 - Cleared by **glomerular filtration** only. About **20%** is extracted per pass, the **same extraction fraction as inulin**, the gold standard for GFR. So **DTPA can measure GFR** and also shows perfusion.
@@ -61,7 +61,7 @@ Normal kidney handling is roughly **80% tubular secretion and 20% glomerular fil
 - Used in **children** to look for **pyelonephritis and scarring**. It is **the only renal tracer imaged with SPECT**.
 
 ### Tc-99m glucoheptonate (GH)
-CTC mentions this less common agent: it **binds the cortex but is also filtered**, so it can show both the cortex and the collecting system and bladder.
+Less common agent: it **binds the cortex but is also filtered**, so it can show both the cortex and the collecting system and bladder.
 
 <div class="tbl-cap"><b>Table 54.1</b></div>
 
@@ -102,7 +102,7 @@ A **renogram** is a **time-activity curve** of each kidney. About **10 mCi of Tc
 ## 3. Lasix (diuretic) renogram
 *Core Rad p. 478 · CTC p. 541*
 
-When a collecting system is **dilated**, the question is whether it is **obstructed** or just **baggy** (non-obstructive dilation). The **diuretic renogram** answers it. **MAG3** is preferred (much less commonly DTPA).
+The **diuretic renogram** distinguishes an **obstructed** dilated collecting system from a **baggy** (non-obstructive) one. **MAG3** is preferred (much less commonly DTPA).
 
 - After about **20 minutes** of imaging (CTC: when tracer still sits in the collecting system), give **40 mg IV furosemide**. Patients with renal insufficiency may need a higher dose.
 - A **fixed mechanical obstruction** doesn't respond: the curve **keeps rising or stays flat**.
@@ -125,9 +125,9 @@ When a collecting system is **dilated**, the question is whether it is **obstruc
 - **Reservoir effect** from a very large, floppy pelvis
 
 > [!pearl|margin] Pearl · Crack the Core
-> **If there is a full or neurogenic bladder, put in a Foley** and repeat. The back pressure alone can make a normal kidney look obstructed.
+> **If there is a full or neurogenic bladder, put in a Foley** and repeat. Back pressure can make a normal kidney look obstructed.
 
-**Sulfa allergy:** **ethacrynic acid** is an alternative diuretic, though in practice furosemide carries negligible risk in these patients.
+**Sulfa allergy:** **ethacrynic acid** is an alternative diuretic.
 
 ---
 
@@ -197,7 +197,7 @@ Cortical imaging is mostly done in **children** to look for **acute pyelonephrit
 | Clinical setting | **Acute** illness | **Chronic** | Incidental | Variable |
 
 > [!pearl] Pearl · Crack the Core
-> **Read DMSA like a chest film: acute or chronic?** Defects with an **acute** presentation = **pyelonephritis**. Defects with a **chronic** history = **scar** (or a mass). A **column of Bertin is normal cortex and takes up DMSA**; a mass is cold.
+> **Acute or chronic?** Defects with an **acute** presentation = **pyelonephritis**. Defects with a **chronic** history = **scar** (or a mass). A **column of Bertin is normal cortex and takes up DMSA**; a mass is cold.
 
 ---
 
@@ -242,7 +242,7 @@ Ultrasound and biopsy are the main tools, but a **MAG3 (or DTPA) renogram** is a
 | **Chronic rejection** | Months to years | Progressively decreased | Progressively decreased, thin cortex |
 
 > [!nextstep] Next step · Crack the Core
-> **The most common transplant nucs question is ATN vs rejection. Flow is the answer: ATN has good flow, rejection has bad flow.** Both have delayed excretion. If the "ATN pattern" shows up long after surgery, think **cyclosporine toxicity**.
+> **ATN vs rejection: ATN has good flow, rejection has bad flow.** Both have delayed excretion. If the "ATN pattern" shows up long after surgery, think **cyclosporine toxicity**.
 
 ### Leaks and fluid collections
 - **Urine leak:** **progressive accumulation of tracer outside the urinary tract**, often between the kidney and bladder.
@@ -289,4 +289,4 @@ Ultrasound and biopsy are the main tools, but a **MAG3 (or DTPA) renogram** is a
 
 ---
 
-← [[Nucs - Musculoskeletal|6.6 Musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation|6.8 Whole-body imaging of neoplasm, infection, and inflammation]] →
+← [[Nucs - Musculoskeletal|6.6 Musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Kidneys - Questions|Practice questions]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation|6.8 Whole-body imaging of neoplasm, infection, and inflammation]] →

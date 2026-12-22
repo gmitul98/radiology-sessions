@@ -41,7 +41,7 @@ cssclasses: [textbook, sys-gu]
 - **Sexual orientation** is about whom a person is attracted to. It is a different axis from gender identity: being transgender says nothing about orientation.
 - **"Top" surgery** = chest (breast augmentation, or mastectomy with chest contouring). **"Bottom" surgery** = genital reconstruction. Together they are called **gender-affirming surgery**.
 
-Knowing the anatomy a patient has now, and what they were born with, matters for protocoling and reading: for example, a transgender woman after vaginoplasty still has a prostate, and a transgender man may or may not still have a uterus and ovaries.
+A transgender woman after vaginoplasty still has a prostate, and a transgender man may or may not still have a uterus and ovaries.
 
 ---
 

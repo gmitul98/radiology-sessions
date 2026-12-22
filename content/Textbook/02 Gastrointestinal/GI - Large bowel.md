@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 9 of 11*
 
-← [[GI - Small bowel|2.8 Small bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] →
+← [[GI - Small bowel|2.8 Small bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Large bowel - Questions|Practice questions]] · [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Large bowel|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Large bowel|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Large bowel - Questions|Question bank (39)]]
 
 > [!summary] If you remember nothing else
 > - **Watersheds:** the **splenic flexure (Griffiths point)** between SMA and IMA, and the **rectosigmoid (Sudeck point)**. **Ischemic colitis spares the rectum** (dual blood supply) and follows a vascular territory.
@@ -154,7 +154,7 @@ An idiopathic inflammatory bowel disease that **starts in the rectum and spreads
 > Chronic ulcerative colitis: coronal (top image) and axial (bottom image) contrast-enhanced CT show continuous rectal wall thickening (yellow arrows) with submucosal fat deposition (red arrows). <span class="fig-src">Core Radiology, p. 216</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **UC usually doesn't cause big lymph nodes.** So **an enlarged node in a patient with long-standing UC should make you think cancer.** UC probably carries more cancer risk than Crohn.
+> **UC usually doesn't cause big lymph nodes.** **An enlarged node in long-standing UC → think cancer.** UC probably carries more cancer risk than Crohn.
 
 ### Crohn disease vs ulcerative colitis
 
@@ -178,7 +178,7 @@ An idiopathic inflammatory bowel disease that **starts in the rectum and spreads
 | Chronic look | Strictures, pseudosacculations | **Lead pipe**, ahaustral |
 
 > [!pearl|margin] Pearl · Crack the Core
-> Both diseases peak at 15–40 years with a second peak at 60–70. **Trivia: inflammatory bowel disease is associated with a higher risk of melanoma.**
+> Both diseases peak at 15–40 years with a second peak at 60–70. **Inflammatory bowel disease is associated with a higher risk of melanoma.**
 
 ### Toxic megacolon
 A severe complication of UC (less often Crohn or C. diff) in which inflammation goes through the muscle layer. **Colon >6 cm** with an adynamic ileus. It can perforate, so **colonoscopy and barium enema are contraindicated**.
@@ -218,7 +218,7 @@ Inflammation from **pressure of impacted stool** on the colon or rectal wall. It
 - **Rectal cavernous hemangioma:** many **phleboliths** in the pelvis; associated with **Klippel-Trenaunay-Weber** and **blue rubber bleb nevus** syndromes.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Typhlitis = neutropenia + cecum.** If the stem says "chemotherapy" or "neutropenic" and the cecum is thick, that is the answer.
+> **Typhlitis = neutropenia + cecum.**
 
 ---
 
@@ -289,8 +289,6 @@ Omental infarct, the other fat-centered mimic, is in [[GI - Mesentery, peritoneu
 ## 7. Colonic volvulus and pseudo-obstruction (CTC)
 *CTC p. 298*
 
-Not covered in this Core Radiology section, but a staple of radiograph questions.
-
 **Sigmoid volvulus:** the most common adult volvulus, in **elderly, constipated, nursing home** patients. The **coffee bean (inverted U)** loop **points to the right upper quadrant**; haustra are lost, and the ascending and transverse colon may be dilated. **Frimann-Dahl sign**: three dense lines converging on the twist. About **50% recur** after decompression.
 
 > [!figure] Figure 19.15
@@ -353,7 +351,7 @@ About **98% are adenocarcinoma**. It is the **most common GI malignancy** and th
 ### Rectal cancer
 - Nearly always (98%) adenocarcinoma. **Squamous cell = anal origin, HPV.**
 - **MRI staging is done mostly with T2-weighted images**; contrast adds little.
-- **T3 = tumor through the muscularis propria into the mesorectal fat.** This is the stage that changes management: these patients get **neoadjuvant chemoradiation** before surgery.
+- **T3 = tumor through the muscularis propria into the mesorectal fat.** These patients get **neoadjuvant chemoradiation** before surgery.
 - Perirectal nodes **>5 mm** are suspicious.
 - **High (more than ~5 cm above the anorectal angle): low anterior resection**, keeping continence. **Low: abdominoperineal resection** with a permanent colostomy. Both include **total mesorectal excision**.
 - **Low rectal cancers (0–5 cm) recur most.**
@@ -447,4 +445,4 @@ The **only non-inherited** syndrome on this list. Hamartomatous polyps throughou
 
 ---
 
-← [[GI - Small bowel|2.8 Small bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] →
+← [[GI - Small bowel|2.8 Small bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Large bowel - Questions|Practice questions]] · [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] →

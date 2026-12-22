@@ -7,161 +7,170 @@ id: M194
 system: Vascular
 topics: ["Arterial anatomy of the arm", "Venous anatomy of the arm and thoracic outlet syndromes"]
 parts: [B780, B781]
-minutes: 13
+minutes: 10
 knowledge: "[[Vascular - Upper extremity vessels]]"
 done: false
 tags: [radiology/session, radiology/vascular]
 ---
 
-# Vascular: Arm arteries, arm veins and thoracic outlet syndromes
+# Vascular: Arm arteries, arm veins, thoracic outlet syndromes
 
-⏱ about 13 minutes · Session 263 of 398 · Wed Dec 22, 2027 · Full notes: [[Vascular - Upper extremity vessels#1. Arterial anatomy of the arm|Arterial anatomy]] · [[Vascular - Upper extremity vessels#2. Venous anatomy of the arm|Venous anatomy]] · [[Vascular - Upper extremity vessels#3. Thoracic outlet syndromes|Thoracic outlet syndromes]]
+Session 263 of 398 · Wed Dec 22, 2027 · ~10 min · Notes: [[Vascular - Upper extremity vessels#1. Arterial anatomy of the arm|Arterial anatomy]] · [[Vascular - Upper extremity vessels#2. Venous anatomy of the arm|Venous anatomy]] · [[Vascular - Upper extremity vessels#3. Thoracic outlet syndromes|Thoracic outlet syndromes]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A 21-year-old college pitcher has a swollen, aching right arm that gets worse when he throws. Coronal MR venogram with the arms raised:
+**Case 1.** Coronal contrast MR venogram, arms abducted.
 
 ![[CR p577 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is at the arrow?
-2. Name the syndrome.
-3. What is the treatment sequence?
-4. Why look at the left side too?
+Arrow? Syndrome? Treatment sequence? Why check the other side?
 
-> [!success]- Answer (tap to open)
-> **Paget-Schroetter syndrome (effort thrombosis, venous TOS).**
-> 1. A **filling defect (thrombus) in the right subclavian vein** where it enters the chest.
-> 2. Repeated compression in the **costoclavicular space** thickens the vein's lining until it clots; classic in muscular young men who work overhead.
-> 3. **Catheter-directed thrombolysis, then surgical decompression** (first rib resection). **No stent first**: it would be crushed.
-> 4. The opposite subclavian vein is **often compressed as well**, even if only one arm hurts.
+> [!success]- Answer
+> **Paget-Schroetter syndrome (effort thrombosis, venous TOS)**
+> - Arrow: **right subclavian vein thrombus**
+> - Chronic compression (costoclavicular space) → intimal hyperplasia → thrombosis; muscular young men (pitchers, weightlifters)
+> - **Catheter-directed lysis → surgical decompression** (first rib resection); **no stent first** (crushed)
+> - Contralateral subclavian vein often compressed too
 >
-> *Image: Core Radiology 2e, p. 577*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/35677)
+> *CR 2e p577* · [Radiopaedia](https://radiopaedia.org/cases/35677)
 
 ---
 
-## The one idea (about 1 min)
+## Arterial anatomy of the arm
 
-The arm artery is **one tube that changes its name at bony and muscle landmarks**, and the veins run alongside it. Where these vessels and the brachial plexus squeeze through the **thoracic outlet**, they can be pinched: **nerve (about 95%), then vein, then artery**. Know the landmarks and you can both label the angiogram and say which structure a tight spot will crush.
-
-> [!tip] Crack the Core
-> "When does it change names?" is the top arm anatomy question. Axillary starts at the **first rib**; brachial starts at the lower border of **teres MAJOR**, not minor.
-
----
-
-## Arterial anatomy of the arm (about 4 min)
-
-- **Subclavian** until the **lateral edge of the first rib**.
-- **Axillary** from the first rib to the **lower (lateral) edge of teres major**.
-- **Brachial** below that, splitting into **radial and ulnar near the radial head**.
+- **Subclavian** → lateral border of **1st rib** → **axillary** → lower border of **teres major** → **brachial** → radial + ulnar near **radial head**
+- Right subclavian from brachiocephalic trunk; left directly off arch
 
 ![[CTC2 p308 d2.jpg|520]]
 
-> **Crack the Core, p. 308:** the three name zones stacked along one artery, with the first rib at the top boundary and teres major at the lower one.
+- Name changes: 1st rib, teres major
 
-### Branches by segment
-
-- **Subclavian, part 1** (before the anterior scalene): **vertebral, internal thoracic, thyrocervical trunk**. **Part 2** (behind it): **costocervical trunk**. **Part 3**: **dorsal scapular**.
-- **Axillary**, split by **pectoralis minor**, has 1, 2, then 3 branches: superior thoracic; thoracoacromial and lateral thoracic; subscapular and the two circumflex humerals.
-- **Brachial:** the **deep brachial** runs with the **radial nerve**.
-- The right subclavian comes off the **brachiocephalic trunk**; the left comes **straight off the arch**.
-- A **high radial origin** (from the axillary or upper brachial instead of at the elbow) is a variant to recognize.
-
-### Radial vs ulnar on an angiogram
-
-The **ulnar** is usually the **bigger** one, gives off the **common interosseous**, and mainly feeds the **superficial arch**. The radial is smaller and mainly feeds the **deep arch**, and also gives the thumb and index branches. A **persistent median artery** can also feed the deep arch.
+*CTC2 p308*
 
 > [!tip] Crack the Core
-> **Superficial arch = ulnar, deep arch = radial, interosseous from the ulnar.** Those three facts are enough to label an arm angiogram.
+> Axillary starts at **1st rib**; brachial at lower border of **teres MAJOR** (not minor)
+
+**Subclavian (split by anterior scalene)**
+- Part 1: **vertebral, internal thoracic, thyrocervical trunk**
+- Part 2 (behind scalene): **costocervical trunk**
+- Part 3: **dorsal scapular**
+
+**Axillary (split by pectoralis minor; 1, 2, 3 branches)**
+
+| Part | Where | Branches |
+| --- | --- | --- |
+| 1 | 1st rib → pec minor | Superior thoracic |
+| 2 | Behind pec minor | Thoracoacromial, lateral thoracic |
+| 3 | Pec minor → teres major | Subscapular, anterior + posterior circumflex humeral |
+
+**Brachial**
+- **Deep brachial** with **radial nerve**; superior/inferior ulnar collateral
+
+| | Ulnar | Radial |
+| --- | --- | --- |
+| Size | Usually bigger | Smaller |
+| Branch | **Common interosseous** | None |
+| Arch | **Superficial** | **Deep**; princeps pollicis, radialis indicis |
+
+- Variants: **persistent median artery** (feeds deep arch); **high radial origin** (axillary/upper brachial)
+
+> [!tip] Crack the Core
+> Superficial arch = ulnar; deep arch = radial; interosseous from ulnar
 
 ---
 
-## Venous anatomy of the arm (about 1 min)
+## Venous anatomy of the arm
 
-The veins in four lines:
+- **Cephalic:** lateral (thumb) side → subclavian (usually axillary just below clavicle)
+- **Basilic:** medial side → brachial or axillary
+- Median antebrachial: mid forearm
+- Deep: paired radial + ulnar → **brachial** → axillary → subclavian → brachiocephalic
 
-- **Cephalic:** thumb (lateral) side, up to the shoulder, emptying near the clavicle into the axillary/subclavian vein.
-- **Basilic:** little-finger (medial) side, into the brachial or axillary vein.
-- **Deep veins:** paired radial and ulnar veins become the **brachial veins**, then axillary, subclavian, brachiocephalic.
-- These sides matter for **fistula and PICC** questions.
+> [!tip] Crack the Core
+> Cephalic = lateral, basilic = medial; matters for fistula, PICC
 
 ---
 
-## Thoracic outlet syndromes (about 3 min)
+## Thoracic outlet syndromes
 
-Now follow these vessels up to where they leave the chest. Three tight spots, three typical victims:
-
-- **Interscalene triangle** (anterior scalene, middle scalene, first rib): **brachial plexus and subclavian artery**.
-- **Costoclavicular space** (clavicle, first rib, subclavius): **subclavian vein**.
-- **Subpectoral space** (pectoralis minor, coracoid): the artery.
+| Space | Borders | Compressed |
+| --- | --- | --- |
+| **Interscalene triangle** | Anterior scalene, middle scalene, 1st rib | Brachial plexus, **subclavian artery** |
+| **Costoclavicular** | Clavicle, 1st rib, subclavius | **Subclavian vein** |
+| **Subpectoral** | Pec minor, coracoid | Artery (axillary segment) |
 
 ![[CTC2 p308 d1.jpg|520]]
 
-> **Crack the Core, p. 308:** the subclavian **vein lies in front of the anterior scalene**, while the **artery passes behind it**, inside the triangle with the brachial plexus.
+- Subclavian **vein anterior** to anterior scalene; **artery posterior** (in triangle with plexus)
 
-The vascular forms are shown with **dynamic imaging**: CTA, MRA or angiography with the **arms down and arms up**, where the vessel narrows or closes with the arms raised. At the bedside, the **Adson maneuver** (radial pulse fades when the head turns away and the patient breathes in) checks for arterial TOS.
+*CTC2 p308*
 
-- **Neurogenic TOS:** the commonest; paresthesias and weakness, **vessels normal**. Upper plexus (C5–C6) hits shoulder and biceps; lower plexus hits forearm and hand.
-- **Arterial TOS:** cold, pale, painful hand; **cervical rib in over 70%**; stenosis with arms up, **post-stenotic aneurysm**, **emboli to the fingers**. Treat by removing the rib and fixing the aneurysm.
-- **Venous TOS:** **Paget-Schroetter** (effort thrombosis, as in the unknown) or **McCleery syndrome** (compression **without** clot).
+- Dynamic CTA/MRA/angiography: **arms up vs arms down**, arterial + venous phases
+- **Neurogenic (most common):** plexus; upper (C5–C6) shoulder, biceps; lower (C7 and below) forearm, hand; vessels normal
+- **Arterial:** cold, pale, painful hand; **Adson** (radial pulse drops, head turned away + inspiration); **cervical rib over 70%**, scalenus minimus; post-stenotic **aneurysm**, mural thrombus, **distal emboli** → decompression ± aneurysm repair
+- **Venous:** compression common even in normals; swelling, pain = significant
+  - **McCleery:** compression **without** thrombus
+  - **Paget-Schroetter:** effort thrombosis
+  - Venography neutral + abducted; check both sides
 
 > [!tip] Crack the Core
-> The usual squeezer is the **anterior scalene**. Others: a cervical rib, bulky muscle, fibrous bands, or a mass. Classic proof: **arms-up vs arms-down angiography with the vessel shutting off in the raised position**.
+> Nerve (95%) ≫ vein > artery; most common cause **anterior scalene**; others: cervical rib, hypertrophy, bands, Paget, tumor; proof = vessel occludes **arms up**
+
+> [!tip] Crack the Core
+> Paget-Schroetter: lysis → **first rib resection**; stent only after surgery
+
+| | Neurogenic | Arterial | Venous |
+| --- | --- | --- | --- |
+| Frequency | ~95% | Least | Middle |
+| Site | Interscalene | Interscalene | Costoclavicular |
+| Cause | Anterior scalene, cervical rib | Cervical rib | Overhead effort |
+| Imaging | Normal vessels | Stenosis arms up, aneurysm, emboli | Thrombus/narrowing |
+| Rx | Therapy, decompression | Decompression ± repair | Lysis → decompression |
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: segment and branch
 
-### Which segment and which branch?
-
-Cover the right two columns and name each one, then check.
-
-| Image | Structure | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p574 fig1.jpg\|240]] | **Whole arm map** | Subclavian with the thyrocervical trunk and internal thoracic, axillary, brachial with its deep branch, then radial and ulnar. |
-| ![[CTC2 p308 d1.jpg\|240]] | **Interscalene triangle** | The subclavian **artery** passes **behind** the anterior scalene with the plexus; the **vein** stays **in front**. |
-| ![[CR p575 fig2.jpg\|240]] | **Palmar arches** | **Superficial arch** fed mainly by the **ulnar**; **deep arch** by the **radial**, which also gives the thumb and index branches. |
-| ![[CTC2 p309 d1.jpg\|240]] | **High radial origin** | Radial artery leaves the **axillary or upper brachial** instead of at the elbow. |
+| ![[CR p574 fig1.jpg\|240]] | **Arm arterial map** | Subclavian → axillary → brachial (+ deep) → radial/ulnar |
+| ![[CTC2 p308 d1.jpg\|240]] | **Interscalene triangle** | Artery behind scalene with plexus; vein in front |
+| ![[CR p575 fig2.jpg\|240]] | **Palmar arches** | Superficial = ulnar; deep = radial |
+| ![[CTC2 p309 d1.jpg\|240]] | **High radial origin** | Radial off upper arm |
 
-*Images: Core Radiology 2e, pp. 574–575; Crack the Core Vol 2, pp. 308–309.*
+*CR 2e pp574–575; CTC2 pp308–309*
 
-### Three kinds of TOS
+## Lookalikes: TOS types
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Neurogenic TOS** | Most common; paresthesias and weakness; **vessels look normal**. |
-| — | **Arterial TOS** | Cold, pale hand; **cervical rib**; post-stenotic aneurysm and **digital emboli**. |
-| — | **Paget-Schroetter** | **Subclavian vein clot** after effort; arm swelling. |
-| — | **McCleery syndrome** | Subclavian vein compression **without** clot. |
+| — | **Neurogenic TOS** | Normal vessels |
+| — | **Arterial TOS** | Cervical rib, aneurysm, digital emboli |
+| — | **Paget-Schroetter** | Subclavian vein thrombus, effort |
+| — | **McCleery** | Vein compression, no clot |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- At what landmark does the subclavian artery become the axillary artery?
-> **The lateral border of the first rib.**
+> [!question]- Subclavian becomes axillary where?
+> Lateral border of 1st rib
 
-> [!question]- Which artery runs with the radial nerve in the arm?
-> **The deep brachial (profunda brachii) artery.**
+> [!question]- Artery with the radial nerve in the arm?
+> Deep brachial (profunda brachii)
 
-> [!question]- On a forearm angiogram, the larger artery gives off the common interosseous. Which is it?
-> **The ulnar artery.**
+> [!question]- Larger forearm artery giving common interosseous?
+> Ulnar
 
-> [!question]- A young woman has a cold hand. Arms-up CTA shows the subclavian artery narrowed over a bony bar from C7, a small aneurysm beyond, and digital cutoffs. Diagnosis?
-> **Arterial TOS from a cervical rib**; treat by removing the rib and fixing the aneurysm.
+> [!question]- Cold hand; arms-up CTA: subclavian narrowed over cervical rib, aneurysm beyond, digital cutoffs?
+> Arterial TOS; resect rib, repair aneurysm
 
-> [!question]- What maneuver checks for arterial TOS at the bedside?
-> **Adson maneuver**: the radial pulse fades when the head turns away and the patient breathes in.
+> [!question]- Bedside test for arterial TOS?
+> Adson maneuver
 
-> [!question]- Which vein runs up the thumb side of the arm?
-> **The cephalic vein.**
-
----
-
-Want more? Read the full [[Vascular - Upper extremity vessels#1. Arterial anatomy of the arm|arterial anatomy]] and [[Vascular - Upper extremity vessels#3. Thoracic outlet syndromes|thoracic outlet]] sections, or go on to [[Vascular - Upper extremity vessels#4. Hand pathology|hand pathology]].
+> [!question]- Vein on thumb side of arm?
+> Cephalic

@@ -7,171 +7,150 @@ id: M303
 system: MSK
 topics: ["Seronegative spondyloarthropathies", "Connective tissue disorders"]
 parts: [B353, B354]
-minutes: 14
+minutes: 11
 knowledge: "[[MSK - Arthritis]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Seronegative spondyloarthropathies and connective tissue disorders
+# MSK: Seronegative spondyloarthropathies, connective tissue disorders
 
-⏱ about 14 minutes · Session 25 of 398 · Tue Jan 12, 2027 · Full notes: [[MSK - Arthritis#5. Seronegative spondyloarthropathies|Seronegative spondyloarthropathies]] · [[MSK - Arthritis#6. Connective tissue disorders|Connective tissue disorders]]
+Session 25 of 398 · Tue Jan 12, 2027 · ~11 min · Notes: [[MSK - Arthritis#5. Seronegative spondyloarthropathies|Seronegative spondyloarthropathies]] · [[MSK - Arthritis#6. Connective tissue disorders|Connective tissue disorders]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A man in his thirties has years of back stiffness. Frontal radiograph of the lumbar spine and pelvis:
+**Case 1.** Young man, back stiffness; AP lumbar spine + pelvis.
 
 ![[CR p919 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What has happened to the SI joints?
-2. Describe the outline of the lumbar spine.
-3. What's the diagnosis?
-4. He falls from standing and has back pain. Next step?
+SI joints? Spine outline? Dx? Fall from standing + back pain: next step?
 
-> [!success]- Answer (tap to open)
-> **Ankylosing spondylitis, late stage.**
-> 1. **Both SI joints are fused**, symmetrically (yellow arrows).
-> 2. Thin syndesmophytes bridge every level, giving a wavy **bamboo spine** (red arrows). The spinous processes have fused into one central stripe, the **dagger sign** (blue arrow).
-> 3. **AS.**
-> 4. **CT of the whole spine.** The fused spine is brittle and breaks with minor trauma.
+> [!success]- Answer
+> **Ankylosing spondylitis, late**
+> - Symmetric SI ankylosis (yellow)
+> - Thin syndesmophytes → **bamboo spine** (red); fused spinous processes = **dagger sign** (blue)
+> - Fused spine brittle → **CT whole spine** after minor trauma
 >
-> *Image: Core Radiology 2e, p. 919*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/bamboo-spine-of-ankylosing-spondylitis)
+> *CR 2e p919* · [Radiopaedia](https://radiopaedia.org/cases/bamboo-spine-of-ankylosing-spondylitis)
 
-### Case 2
-
-A woman with Raynaud phenomenon and tight skin on her fingers. Magnified view of the fingertips:
+**Case 2.** Raynaud; magnified fingertips.
 
 ![[CR p922 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What has happened to the tuft of the distal phalanx in the center of the image?
-2. What are the dense spots in the soft tissue?
-3. What's the diagnosis?
+Central distal tuft? Dense soft-tissue spots? Dx?
 
-> [!success]- Answer (tap to open)
-> **Scleroderma.**
-> 1. **Acro-osteolysis**: the distal tuft has been resorbed (yellow arrow).
-> 2. **Soft-tissue calcifications** in the fingertip (red arrows).
-> 3. **Scleroderma.** Tuft resorption **together with** soft-tissue calcification is the combination that points to it.
+> [!success]- Answer
+> **Scleroderma**
+> - **Acro-osteolysis** of tuft (yellow)
+> - Soft-tissue calcifications (red)
+> - Tuft resorption + soft-tissue calcium = scleroderma
 >
-> *Image: Core Radiology 2e, p. 922*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/scleroderma-hand-manifestations-4)
+> *CR 2e p922* · [Radiopaedia](https://radiopaedia.org/cases/scleroderma-hand-manifestations-4)
 
 ---
 
-## The one idea (about 1 min)
+## Seronegative spondyloarthropathies
 
-Neither group behaves like rheumatoid arthritis, and each departs from it in its own way. The **seronegative** arthritides **make bone** and hit the **SI joints**. The **connective tissue** diseases mostly **deform or calcify; they don't erode**. So when a hand or spine shows new bone, think seronegative; when it shows deformity without erosions, or calcium, think connective tissue disease.
-
----
-
-## Seronegative spondyloarthropathies (about 4 min)
-
-Four RF-negative, usually HLA-B27 arthritides (**AS, psoriatic, reactive, IBD**) share two traits that RA lacks: they **make bone** (periostitis, enthesophytes, syndesmophytes, ankylosis), and they hit the **SI joints**. The SI pattern splits them:
-
-- **Symmetric:** **A**S and **I**BD (vowels).
-- **Asymmetric:** **P**soriatic and **R**eactive (consonants).
-- **One side only:** **infection**. In an IV drug user, look for an abscess along the **anterior** SI joint.
-
-Erosions start on the **iliac side**, because its cartilage is thinner.
-
-> [!tip] Crack the Core
-> AS has to start at the **SI joints**. If they show you normal SI joints and an abnormal spine, it isn't AS. Early buzzword: **shiny corners**. Late buzzword: **bamboo spine**.
-
-AS also has company outside the skeleton: **upper-lobe lung fibrosis, aortitis, and cardiac conduction defects**. Reactive arthritis favors the **feet and calcaneus**, with the triad of urethritis, conjunctivitis and arthritis.
-
-### Symmetric vs asymmetric SI disease
+- AS, psoriatic, reactive, IBD; RF negative, usually HLA-B27
+- **Bone production**: periostitis, enthesophytes, syndesmophytes, ankylosis
+- **Sacroiliitis** = hallmark; lower (synovial) SI joint; erosions start **iliac side** (thinner cartilage)
+- Symmetric: **A**S, **I**BD; asymmetric: **P**soriatic, **R**eactive; unilateral: **infection** (IVDU → anterior SI abscess)
 
 ![[CTC2 p115 d1.jpg|520]]
 
-> **Crack the Core, p. 115, P-A-I-R:** Here one SI joint is much more involved than the other, the asymmetric pattern of psoriatic and reactive arthritis. Even disease on both sides points to AS or IBD; one side alone points to infection.
+- P-A-I-R: asymmetric = psoriatic/reactive; symmetric = AS/IBD; unilateral = infection
+
+*CTC2 p115*
+
+| | AS | Psoriatic | Reactive | IBD |
+| --- | --- | --- | --- | --- |
+| SI | Symmetric | Asymmetric | Asymmetric | Symmetric |
+| Spine | Thin syndesmophytes, bamboo | Bulky asymmetric lateral bridging | Bulky bridging | Like AS |
+| Peripheral | Hips, shoulders | Hands (DIP), feet | Feet, calcaneus | Tracks bowel activity |
 
 > [!tip] Crack the Core
-> Psoriatic vs RA: psoriatic is **asymmetric, distal** (IP joints), keeps **normal mineralization** and **makes bone**. An **ivory phalanx** in the great toe is fairly specific for psoriatic arthritis.
+> AS starts at SI joints; normal SI + abnormal spine ≠ AS; early = shiny corners, late = bamboo spine
+
+- AS sequence: Romanus → shiny corner → squaring → syndesmophytes → bamboo spine, dagger sign
+- AS extraskeletal: upper-lobe fibrosis, aortitis, conduction defects
+- AS/DISH + minor trauma → CT whole spine; Andersson lesion = pseudarthrosis
+- Reactive: feet, calcaneus; urethritis + conjunctivitis + arthritis
+
+> [!tip] Crack the Core
+> Psoriatic vs RA: asymmetric, distal (IP), normal mineralization, bone production; ivory phalanx (great toe) fairly specific
 
 ---
 
-## Connective tissue disorders (about 3 min)
+## Connective tissue disorders
 
-Turning from bone-makers to the non-erosive group:
-
-- **Lupus:** subluxations at the MCPs and PIPs that **reduce** when the hand is flattened, with no erosions. The most common deformity is **swan neck** (PIP hyperextended, DIP flexed).
-- **Scleroderma:** **acro-osteolysis** plus soft-tissue calcification.
-- **Dermatomyositis:** calcification **inside muscle**.
-- **Mixed connective tissue disease:** overlapping features of all three; the diagnosis is made by **anti-RNP serology**, not the films.
+- **Lupus**: reducible MCP/PIP subluxations, **no erosions**; commonest deformity = **swan neck**; long-standing → fixed + remodeling (≠ erosion)
+- **Jaccoud**: identical hand; recurrent rheumatic fever
+- **Scleroderma**: acro-osteolysis + soft-tissue calcification
+- **Dermatomyositis**: intramuscular calcification
+- **MCTD**: overlap; diagnosis = **anti-RNP** serology
 
 > [!tip] Crack the Core
-> A **reducible** hand deformity means lupus. The ulnar subluxation shows on the **Norgaard (ballcatcher's)** view and disappears on the PA view, where the hand is pressed flat.
-
-### PA vs Norgaard in lupus
+> Reducible hand deformity = lupus; ulnar subluxation on Norgaard (ballcatcher's), reduces on PA
 
 ![[CTC2 p120 d1.jpg|520]]
 
-> **Crack the Core, p. 120:** On the PA view the fingers line up almost normally. On the Norgaard view, with the hand free, they drift ulnarward at the MCPs. That swing between views is the lupus clue.
+- PA (hand flat): near-normal alignment; Norgaard: ulnar drift at MCPs
 
-**Acro-osteolysis** has a list beyond scleroderma: **thermal injury, hyperparathyroidism, polyvinyl chloride, psoriasis, neuropathy, Hajdu-Cheney, pyknodysostosis.**
+*CTC2 p120*
+
+**Acro-osteolysis ddx**
+
+- Scleroderma/Raynaud, thermal injury, hyperparathyroidism, polyvinyl chloride, psoriasis, neuropathy, Hajdu-Cheney, pyknodysostosis
 
 > [!tip] Crack the Core
-> **Band-like** acro-osteolysis through the middle of the tuft suggests **Hajdu-Cheney**. Tuft loss with soft-tissue calcium suggests **scleroderma**. Frostbite **spares the thumb**, which is tucked inside the fist.
+> Band-like (mid-tuft) = Hajdu-Cheney; tuft loss + soft-tissue calcium = scleroderma; frostbite spares thumb
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: seronegative
 
-Cover the right two columns and name the disease or stage.
-
-### The seronegative four
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p918 fig1.jpg\|240]] | **Symmetric sacroiliitis** (AS or IBD) | CT: sclerosis on the **iliac side of both** joints. STIR: edema across both joints. |
-| ![[CR p919 fig1.jpg\|240]] | **Early AS, Romanus and shiny corner** | Erosion at an anterior vertebral corner (yellow); the healed corner above is sclerotic (red). |
-| ![[CR p920 fig1.jpg\|240]] | **Psoriatic arthritis** (mutilans) | Swollen whole finger (yellow), **pencil-in-cup** IP erosions (red), telescoping digits; bone density kept. |
-| — | **Reactive arthritis** | **Feet and calcaneus** (erosions, fluffy periostitis); rare in the hands. Asymmetric SI joints. |
-| — | **IBD arthropathy** | Axial form looks like AS (symmetric). Peripheral form flares with the bowel. |
+| ![[CR p918 fig1.jpg\|240]] | **Symmetric sacroiliitis** (AS/IBD) | CT: bilateral iliac-side sclerosis; STIR: bilateral edema |
+| ![[CR p919 fig1.jpg\|240]] | **Early AS** | Romanus erosion (yellow); shiny corner above (red) |
+| ![[CR p920 fig1.jpg\|240]] | **Psoriatic (mutilans)** | Sausage digit (yellow), pencil-in-cup (red), telescoping; density preserved |
+| — | **Reactive** | Feet/calcaneus erosions, fluffy periostitis; rare in hands; asymmetric SI |
+| — | **IBD** | Axial = AS-like symmetric; peripheral tracks bowel |
 
-### The non-erosive hands
+## Lookalikes: non-erosive hands
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p921 fig1.jpg\|240]] | **Lupus arthropathy** | Oblique view: many subluxations, **no erosions**; swan neck of the small finger (arrow). |
-| ![[CR p921 fig3.jpg\|240]] | **Lupus, ten years on** | Subluxations now worse and the bone has **remodeled**, mainly at the 4th and 5th PIPs. Don't call that erosion. |
-| ![[CR p922 fig2.jpg\|240]] | **Scleroderma, forearm** | Lots of soft-tissue calcium along the ulnar forearm and at the thumb base (arrows). |
-| — | **Jaccoud arthropathy** | Looks just like lupus in the hand; history of **recurrent rheumatic fever**. |
-| — | **Dermatomyositis** | Sheet-like calcification **in muscle**; joints mostly normal. |
+| ![[CR p921 fig1.jpg\|240]] | **Lupus** | Oblique: multiple subluxations, no erosions; small-finger swan neck (arrow) |
+| ![[CR p921 fig3.jpg\|240]] | **Lupus, 10 y later** | Worse subluxations + remodeling (4th/5th PIP); not erosion |
+| ![[CR p922 fig2.jpg\|240]] | **Scleroderma, forearm** | Soft-tissue calcium along ulna, thumb base (arrows) |
+| — | **Jaccoud** | Lupus-like hand; recurrent rheumatic fever |
+| — | **Dermatomyositis** | Sheet-like intramuscular calcification; joints normal |
 
-*Images: Core Radiology 2e, pp. 918–922.*
+*CR 2e pp918–922*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- An IV drug user has a single abnormal SI joint. What's the concern, and where do you look for a collection?
-> **Septic sacroiliitis.** Check for an abscess along the **anterior** SI joint.
+> [!question]- IVDU, single abnormal SI joint. Concern; where to look?
+> Septic sacroiliitis; anterior SI joint abscess
 
-> [!question]- A young man has a heel with erosions and fluffy new bone, recent urethritis, and red eyes. Diagnosis?
-> **Reactive arthritis.** It favors the feet and calcaneus; the triad is urethritis, conjunctivitis, arthritis.
+> [!question]- Young man, heel erosions + fluffy new bone, urethritis, red eyes?
+> Reactive arthritis
 
-> [!question]- Name three things outside the skeleton that go with AS.
-> **Upper-lobe lung fibrosis, aortitis, and cardiac conduction defects.**
+> [!question]- Three extraskeletal AS associations?
+> Upper-lobe fibrosis, aortitis, conduction defects
 
-> [!question]- A patient's hand films show overlapping features of lupus, scleroderma and myositis. Which test makes the diagnosis?
-> **Serology for anti-RNP**, which defines mixed connective tissue disease.
+> [!question]- Overlapping lupus/scleroderma/myositis features. Diagnostic test?
+> Anti-RNP (MCTD)
 
-> [!question]- Most common hand deformity in lupus?
-> **Swan neck**, with the PIP hyperextended and the DIP flexed.
+> [!question]- Commonest lupus hand deformity?
+> Swan neck
 
-> [!question]- Name four causes of acro-osteolysis besides scleroderma.
-> Any four of: **thermal injury, hyperparathyroidism, polyvinyl chloride, psoriasis, neuropathy, Hajdu-Cheney, pyknodysostosis.**
-
-Want more? Read the full [[MSK - Arthritis#5. Seronegative spondyloarthropathies|seronegative section]] and [[MSK - Arthritis#6. Connective tissue disorders|connective tissue section]], or compare with [[MSK - Arthritis#4. Rheumatoid arthritis|rheumatoid arthritis]] and [[MSK - Arthritis#3. Degenerative change in the spine and DISH|DISH]].
+> [!question]- Four non-scleroderma causes of acro-osteolysis?
+> Any 4: thermal injury, hyperparathyroidism, PVC, psoriasis, neuropathy, Hajdu-Cheney, pyknodysostosis

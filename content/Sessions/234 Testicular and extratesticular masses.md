@@ -7,7 +7,7 @@ id: M092
 system: GU
 topics: ["Testicular masses", "Extratesticular masses"]
 parts: [B219, B220]
-minutes: 13
+minutes: 11
 knowledge: "[[GU - Scrotum and testicle]]"
 done: false
 tags: [radiology/session, radiology/gu]
@@ -15,128 +15,136 @@ tags: [radiology/session, radiology/gu]
 
 # GU: Testicular and extratesticular masses
 
-⏱ about 13 minutes · Session 234 of 398 · Tue Nov 9, 2027 · Full notes: [[GU - Scrotum and testicle#5. Testicular masses|Testicular masses]] · [[GU - Scrotum and testicle#6. Extratesticular masses|Extratesticular masses]]
+Session 234 of 398 · Tue Nov 9, 2027 · ~10 min · Notes: [[GU - Scrotum and testicle#5. Testicular masses|Testicular masses]] · [[GU - Scrotum and testicle#6. Extratesticular masses|Extratesticular masses]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 32-year-old man feels a painless lump in his left testis. AFP is normal. Grayscale ultrasound:
+**Case 1.** Grayscale US, left testis.
 
 ![[CR p289 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the mass (yellow arrows), and what is its echotexture?
-2. What are the tiny bright dots (red arrows)?
-3. What is the most likely diagnosis?
-4. What else do you image?
+Mass (yellow)? Bright dots (red)? Dx? What else to image?
 
-> [!success]- Answer (tap to open)
-> **Seminoma, with background microlithiasis.**
-> 1. **Inside** the testis, a large, fairly uniform **hypoechoic** mass (yellow arrows). It had flow on Doppler. An intratesticular solid mass is cancer until proven otherwise.
-> 2. **Microlithiasis**, scattered non-shadowing echogenic foci (red arrows).
-> 3. **Seminoma**, the commonest testicular cancer. A **normal AFP fits**; a raised AFP would mean a non-seminomatous part.
-> 4. **The retroperitoneum.** Testicular cancer drains to the para-aortic and paracaval nodes near the renal hilum.
+> [!success]- Answer
+> **Seminoma + microlithiasis**
+> - Intratesticular hypoechoic mass (yellow); vascular on Doppler
+> - Tiny non-shadowing echogenic foci = microlithiasis (red)
+> - Seminoma = most common testicular cancer; AFP should be normal
+> - Image **retroperitoneum** (para-aortic/paracaval nodes at renal hilum)
 >
-> *Image: Core Radiology 2e, p. 289*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/testicular-seminoma-21)
+> *CR 2e p289* · [Radiopaedia](https://radiopaedia.org/cases/testicular-seminoma-21)
 
 ---
 
-## The one idea (about 1 min)
+## Testicular masses
 
-**First question for any scrotal mass: is it inside the testis or outside it?**
-- **Inside:** 90–95% **malignant** until proven otherwise. Most tumors are hypoechoic and have flow, often low resistance. **No flow** pushes you toward hematoma or infarct.
-- **Outside:** **usually benign** in adults, especially if **cystic**. But up to **16%** of extratesticular masses are malignant, and ultrasound can't reliably pick which ones, so a solid one still gets attention.
+- Intratesticular: 90–95% malignant; extratesticular (adults) usually benign
+- Most hypoechoic; tumors hypervascular, low-resistance; **absent flow** → hematoma, infarct
+- Testis mass → check retroperitoneum; unexplained RP nodes in young man → scrotal US
+- Risks: cryptorchidism (both testes; persists after orchiopexy), gonadal dysgenesis, Klinefelter, prior cancer, ± microlithiasis
 
 > [!tip] Crack the Core
-> **The sneaky question:** a man aged 18–35 with unexplained retroperitoneal nodes at the renal hilum. **Next step: scrotal ultrasound.** The testis descended from there, so it drains there.
-
----
-
-## Testicular masses (about 4 min)
-
-Use **texture and calcium** to sort germ cell tumors:
-- **Seminoma:** uniform, hypoechoic, **microcalcifications**, homogeneously T2 dark. Radiosensitive, best prognosis. hCG sometimes up, **AFP never**.
-- **NSGCT:** younger men, **heterogeneous with cysts and coarse calcification**. Mixed germ cell tumor is the commonest type and the second commonest testicular cancer.
+> Man 18–35, mystery RP nodes at renal hilum → scrotal US
 
 > [!tip] Crack the Core
-> **Markers:** raised **β-hCG** means seminoma or **choriocarcinoma**; raised **AFP** means yolk sac or mixed germ cell tumor. Choriocarcinoma is the exception that **spreads through the blood** (lung, brain) and its mets bleed.
-
-### Other things worth a line each
-- **Leydig / Sertoli tumors:** about 90% benign but look malignant. Leydig can cause **gynecomastia**; Sertoli goes with **Peutz–Jeghers** (pigmented lips plus bilateral masses).
-- **Adrenal rests:** bilateral hypoechoic masses in **congenital adrenal hyperplasia**.
-- **Sarcoid:** looks like cancer, so it still needs tissue; epididymis is involved more often than testis.
-- **Microlithiasis:** 5 or more foci per image. Screening is **not** recommended; self-exam instead.
-- **Children:** yolk sac tumor is the commonest testicular tumor of infancy (raised AFP). Teratoma is usually benign in children and usually malignant in adults, the reverse of the ovary.
-
----
-
-## Extratesticular masses (about 2 min)
-
-Step outside the tunica albuginea and the odds flip. Three facts to carry:
-- **Spermatic cord lipoma** is the commonest extratesticular neoplasm overall.
-- **Adenomatoid tumor** is the commonest epididymal neoplasm, and it is benign. It classically sits in the epididymis or tunica albuginea.
-- In a **child**, a solid, vascular mass outside the testis is **embryonal rhabdomyosarcoma** of the cord or epididymis until proven otherwise. The age of the patient changes the odds.
+> Pelvic, external iliac, inguinal nodes = M1 (unless prior scrotal/inguinal surgery)
 
 > [!tip] Crack the Core
-> **Extratesticular and cystic is almost always benign.** A young child with a painless, heterogeneous, vascular extratesticular mass: think **rhabdomyosarcoma**.
+> "Non-palpable testis" = undescended; pelvic mass + one scrotal testis = cancer in undescended testis
 
-Before you call anything a mass, check the **flow**. An inflamed epididymis is big and hyperemic with a normal testis behind it, and the clinical story is pain, fever or dysuria rather than a painless lump.
-
----
-
-## Lookalikes (about 4 min)
-
-### Intratesticular masses
-
-| Image | Diagnosis | What gives it away |
+| | Seminoma | NSGCT |
 | --- | --- | --- |
-| ![[CTC1 p440 d1 crop.jpg\|240]] | **Seminoma** | Round, **homogeneous**, hypoechoic, can fill the testis. |
-| ![[CTC1 p440 d2.jpg\|240]] | **NSGCT** | **Heterogeneous**, cystic spaces, **coarse** calcifications. |
-| ![[CTC1 p440 d3 crop.jpg\|240]] | **Burnt-out germ cell tumor** | Mass regresses to a **small shadowing calcified scar**, while retroperitoneal mets keep growing. Still gets orchiectomy plus chemo. |
-| ![[CR p290 fig3.jpg\|240]] | **Epidermoid cyst** | Well-defined, **onion-skin** rings, rim calcification, **no flow**. Benign: testis-sparing excision. |
-| — | **Lymphoma** | **Older man (over 60)**, often **bilateral**, diffuse enlargement or several hypoechoic masses. |
+| Share | Most common (~50% GCT) | Mixed GCT 2nd (~1/3) |
+| Age | Older (CR middle age; CTC ~25–35) | Teens–30s |
+| US | Homogeneous, hypoechoic | Heterogeneous, cystic |
+| Ca²⁺ | Micro | Coarse |
+| MRI | Homogeneous T2 dark | Mixed, higher T2 |
+| Markers | hCG sometimes; AFP normal | AFP (yolk sac, mixed), hCG (chorio) |
+| Prognosis | Best (radiosensitive) | Aggressive |
 
-*Images: Crack the Core Vol 1, p. 440; Core Radiology 2e, p. 290.*
+- Spermatocytic seminoma: mid-50s, normal markers, orchiectomy alone
+- Yolk sac = most common infant testicular tumor (AFP)
+- Teratoma: adults malignant, children benign (opposite of ovary)
+- Choriocarcinoma: rarest, most aggressive; hematogenous (lung, brain), hemorrhagic mets; hCG always up → gynecomastia
+- **Burnt-out GCT**: shadowing calcified scar ± small mass + RP mets → orchiectomy + chemo
+- **Microlithiasis**: ≥5 foci/image (fewer = limited); starry sky; screening **not** supported; self-exam
+- **Lymphoma/leukemia**: sanctuary (blood–testis barrier); older, often bilateral, diffuse or multiple hypoechoic masses
+- **Epidermoid**: onion skin, no flow, benign → testis-sparing excision
+- **Leydig/Sertoli**: ~90% benign, look malignant → orchiectomy; Leydig → gynecomastia; Sertoli → Peutz–Jeghers, Carney
+- **Sarcoid**: painless, mimics cancer → biopsy; epididymis more than testis
+- **Adrenal rests**: CAH, bilateral hypoechoic, grow with ACTH
+- **Polyorchidism**: looks like normal testis; slight torsion/cancer risk
 
-### Lumps beside the testis
+> [!tip] Crack the Core
+> β-hCG → seminoma, choriocarcinoma; AFP → yolk sac, mixed GCT; chorio spreads hematogenously, bleeds
 
-| Image | Diagnosis | What gives it away |
+> [!tip] Crack the Core
+> Micro calcs → seminoma; macro → NSGCT
+
+> [!tip] Crack the Core
+> Lymphoma = most common over 60 and most common bilateral, yet ~60% unilateral; DLBCL; multiple hypoechoic masses
+
+> [!tip] Crack the Core
+> Perioral pigmentation + bilateral testicular masses = Sertoli (Peutz–Jeghers)
+
+> [!tip] Crack the Core
+> Bilateral testicular + epididymal masses, lung disease, uveitis = sarcoid
+
+- CR also ties Sertoli to Klinefelter; standard teaching ties Klinefelter to Leydig lesions and GCT
+
+---
+
+## Extratesticular masses
+
+- Usually benign; up to 16% malignant; US can't reliably separate
+- **Spermatic cord lipoma** = most common extratesticular neoplasm
+- **Adenomatoid tumor** = most common epididymal neoplasm (epididymis, tunica albuginea); benign
+- Child + solid vascular extratesticular mass → **embryonal rhabdomyosarcoma**
+
+> [!tip] Crack the Core
+> Extratesticular + cystic = almost always benign; young child, painless heterogeneous vascular mass → rhabdomyosarcoma
+
+---
+
+## Lookalikes: intratesticular and paratesticular
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Spermatic cord lipoma** | Fatty mass along the cord; the commonest extratesticular neoplasm. |
-| — | **Adenomatoid tumor** | Solid nodule of the **epididymis** (or tunica albuginea) in an adult; benign. |
-| — | **Rhabdomyosarcoma** | **Child**, painless, heterogeneous and **vascular**, along the cord or epididymis. |
-| ![[CR p287 fig2.jpg\|240]] | **Epididymitis (a mass mimic)** | Epididymis swollen to 1.7 cm with **much more flow** than the testis (right); a small incidental epididymal cyst (arrow). Painful, not a tumor. |
-| — | **Spermatocele / epididymal cyst** | Cyst in the **epididymal head**, sometimes with low-level echoes; no treatment needed. |
+| ![[CTC1 p440 d1 crop.jpg\|240]] | **Seminoma** | Round, homogeneous, hypoechoic |
+| ![[CTC1 p440 d2.jpg\|240]] | **NSGCT** | Heterogeneous, cysts, coarse calcs |
+| ![[CTC1 p440 d3 crop.jpg\|240]] | **Burnt-out GCT** | Mass regresses to calcified scar |
+| ![[CR p290 fig3.jpg\|240]] | **Epidermoid** | Onion skin, rim calcification, no flow |
+| — | **Lymphoma** | Over 60, bilateral, diffuse or multifocal |
+| — | **Cord lipoma** | Fat along cord |
+| — | **Adenomatoid tumor** | Epididymal/tunical solid nodule, adult |
+| — | **Rhabdomyosarcoma** | Child, vascular, cord/epididymis |
+| ![[CR p287 fig2.jpg\|240]] | **Epididymitis** | Epididymis 1.7 cm, much more flow than testis; incidental cyst (arrow) |
+| — | **Spermatocele/epididymal cyst** | Epididymal head cyst ± low-level echoes; distinction irrelevant |
 
-*Image: Core Radiology 2e, p. 287.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A young man has bulky retroperitoneal nodes at the renal hilum; scrotal ultrasound shows only a tiny shadowing calcification in one testis. Diagnosis and treatment?
-> **Burnt-out germ cell tumor.** Orchiectomy plus chemotherapy, since viable tumor may remain in the scar.
-
-> [!question]- A painless testicular mass has concentric bright and dark rings and no flow. What do you tell the urologist?
-> **Epidermoid cyst.** It is benign, so a **testis-sparing excision** can replace orchiectomy.
-
-> [!question]- A 70-year-old has bilateral, diffusely enlarged hypoechoic testes and weight loss. Diagnosis?
-> **Lymphoma**, the commonest testicular tumor over 60 and the commonest bilateral one.
-
-> [!question]- What is the most common extratesticular neoplasm?
-> **Spermatic cord lipoma.**
-
-> [!question]- A 4-year-old has a painless, heterogeneous, vascular mass beside a normal testis. Diagnosis?
-> **Embryonal rhabdomyosarcoma** of the spermatic cord or epididymis.
-
-> [!question]- An adult has a small, solid, well-defined nodule in the epididymal tail. What benign tumor is most likely?
-> **Adenomatoid tumor**, the commonest epididymal neoplasm.
+*CTC1 p440 · CR 2e pp287, 290*
 
 ---
 
-Want more? Read the full [[GU - Scrotum and testicle#5. Testicular masses|testicular masses]] section (including the [[GU - Scrotum and testicle#Benign testicular tumor mimics|benign mimics]]) and [[GU - Scrotum and testicle#6. Extratesticular masses|extratesticular masses]], then go on to [[GU - Scrotum and testicle#7. The -celes and cystic lesions|the -celes and cystic lesions]].
+## Check yourself
+
+> [!question]- Bulky RP nodes at renal hilum, only tiny shadowing testicular calcification?
+> Burnt-out GCT → orchiectomy + chemo
+
+> [!question]- Testicular mass, onion-skin rings, no flow. Advice?
+> Epidermoid → testis-sparing excision
+
+> [!question]- Older man, bilateral enlarged hypoechoic testes, weight loss?
+> Lymphoma
+
+> [!question]- Most common extratesticular neoplasm?
+> Spermatic cord lipoma
+
+> [!question]- Young child, painless heterogeneous vascular mass beside normal testis?
+> Embryonal rhabdomyosarcoma
+
+> [!question]- Adult, solid well-defined epididymal nodule?
+> Adenomatoid tumor

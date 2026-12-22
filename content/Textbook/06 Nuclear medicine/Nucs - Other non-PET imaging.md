@@ -60,7 +60,7 @@ The particles have to be small enough to travel through lymphatics. The smaller 
 | Liver-spleen (Tc-SC) | Unfiltered (all sizes) |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Any answer of 500 nm or larger for a lymph node study is wrong.** If you have to choose, pick a size **under 100 nm** (50 nm over 100 nm).
+> **500 nm or larger is too big for a lymph node study.** Prefer a size **under 100 nm** (50 nm over 100 nm).
 
 ### Lymphedema
 Lymphoscintigraphy also diagnoses **lymphedema**. Tracer is injected **between the digits (interdigital)** of the involved limb and drainage is followed. **Obstructive lymphedema** shows:
@@ -129,13 +129,13 @@ Three agents are approved for painful **bone metastases from breast and prostate
 - **Absolute contraindications (Sr and Sm):** **pregnancy, breastfeeding, renal failure (GFR <30)**. Treating a patient with a superscan is controversial.
 
 **Strontium-89 (Metastron)**
-- The **oldest and worst**: a **pure beta emitter** with the **most marrow toxicity** and the slowest recovery, so it is rarely used. Renal excretion.
+- The **oldest**: a **pure beta emitter** with the **most marrow toxicity** and the slowest recovery, so it is rarely used. Renal excretion.
 
 **Samarium-153 EDTMP (Quadramet)**
 - **Beta emitter that also gives off a 103 keV gamma (about 28%)**, so it **can be imaged**. Renal excretion. Transient marrow suppression (mainly platelets and WBCs) that recovers faster than with Sr-89.
 
 **Radium-223 dichloride (Xofigo)**
-- The newest and probably best: an **alpha emitter** (four alphas per decay chain) causing **double-strand DNA breaks**.
+- The newest: an **alpha emitter** (four alphas per decay chain) causing **double-strand DNA breaks**.
 - **Very short range → least marrow toxicity.** **Improves survival** in metastatic prostate cancer. **Half-life 11.4 days**, easy to ship. Excreted through the **GI tract**.
 - Side effects are mostly **non-hematologic**: diarrhea, fatigue, nausea, vomiting, bone pain.
 - Low gamma emission, so the public is safe. Handle soiled clothing and body fluids with gloves, launder clothes separately; CTC lists **6 months of contraception**.
@@ -153,7 +153,7 @@ Three agents are approved for painful **bone metastases from breast and prostate
 *CTC lists a larger blood-count drop for Sm-153 but calls Sr-89 the more marrow-toxic agent because its recovery is longer; both points come straight from CTC's table.*
 
 > [!pearl] Pearl · Crack the Core
-> **Which bone-pain agent can be imaged? Samarium-153** (103 keV gamma). **Which is an alpha emitter with a survival benefit and GI excretion? Radium-223.** **Which is a pure beta emitter with the worst marrow toxicity? Strontium-89.** Mnemonic: "Samarium is a good Samaritan" (second best).
+> **Imageable bone-pain agent: Samarium-153** (103 keV gamma). **Alpha emitter with a survival benefit and GI excretion: Radium-223.** **Pure beta emitter with the worst marrow toxicity: Strontium-89.** Mnemonic: "Samarium is a good Samaritan" (second best).
 
 ### Yttrium-90 radioembolization
 Used for **unresectable liver tumors** (primary or metastatic). **Y-90 is a pure beta emitter** with a maximum tissue penetration of about **10 mm**, sparing most normal liver. **Half-life 64 hours (2.67 days).**

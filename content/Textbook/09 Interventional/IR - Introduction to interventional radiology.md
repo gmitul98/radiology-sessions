@@ -38,7 +38,7 @@ cssclasses: [textbook, sys-ir]
 *Core Rad p. 589 · CTC pp. 361, 446–447*
 
 ### The consult
-Every IR procedure starts with a real clinical evaluation: a directed history and physical exam, a conversation about the procedure (including risks, benefits, and alternatives), **formal signed consent**, and a check for anything that would make the procedure unsafe. IR is a clinical service, and the exam likes to test this "doctor" side of the job.
+Every IR procedure starts with a real clinical evaluation: a directed history and physical exam, a conversation about the procedure (including risks, benefits, and alternatives), **formal signed consent**, and a check for anything that would make the procedure unsafe.
 
 ### Three levels of anesthesia
 How deep the patient needs to be depends on the patient (anxiety, airway, comorbidities), their preference, and how invasive the procedure is.
@@ -47,7 +47,7 @@ How deep the patient needs to be depends on the patient (anxiety, airway, comorb
 - **Moderate procedural sedation** ("conscious sedation"): **IV midazolam plus fentanyl**, given by the procedural team (not an anesthesiologist) with continuous monitoring. The patient still responds purposefully to voice or light touch and does not need airway support.
 - **Anesthesiology consult:** **monitored anesthesia care (MAC)** for deep sedation, or general anesthesia with intubation.
 
-Each sedative has a specific antagonist, and the timing is testable:
+Each sedative has a specific antagonist:
 
 <div class="tbl-cap"><b>Table 74.1</b></div>
 
@@ -60,14 +60,14 @@ Each sedative has a specific antagonist, and the timing is testable:
 > **Flumazenil is the antidote for Versed (midazolam); Narcan is the antidote for opioids.** "Conscious sedation" = moderate sedation: the patient responds briskly to voice or light touch and needs no airway help.
 
 ### Local anesthetic dosing (CTC)
-Crack the Core adds the lidocaine numbers that show up as dosing math questions:
+Crack the Core's lidocaine numbers:
 - **Maximum dose of plain lidocaine is about 4–5 mg/kg**; with epinephrine it rises to **7 mg/kg**.
 - **1% lidocaine = 10 mg/mL**, so the 5 mg/kg maximum works out to about **0.5 mL/kg** of 1% lidocaine.
 - **Tinnitus and dizziness are the earliest signs of toxicity.** Direct intra-arterial injection can cause immediate seizures; ~150 mg in the thecal sac can cause a total spinal block needing a ventilator.
 - True lidocaine allergy is rare. Most "allergies" are vasovagal reactions or effects of the epinephrine mixed in. If the allergy is real, diphenhydramine can act as a dermal local anesthetic.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Max lidocaine: 4–5 mg/kg plain, 7 mg/kg "with epi."** The "with epi" wording is the trick. 1% = 10 mg/mL. Earliest toxicity signs: **tinnitus and dizziness**.
+> **Max lidocaine: 4–5 mg/kg plain, 7 mg/kg "with epi."** 1% = 10 mg/mL. Earliest toxicity signs: **tinnitus and dizziness**.
 
 ### Fasting before sedation
 NPO is **not needed for local anesthesia alone**. For sedation, the American Society of Anesthesiologists guidelines aim to reduce the risk of aspiration:
@@ -84,7 +84,7 @@ NPO is **not needed for local anesthesia alone**. For sedation, the American Soc
 Most IR procedures use iodinated contrast, so screen for prior reactions and premedicate when indicated. Alternatives in a patient with a true iodinated contrast allergy include **gadolinium** (and, for some luminal studies, barium).
 
 ### Prophylactic antibiotics
-The evidence varies, but the general framework is by how "dirty" the procedure is:
+The evidence varies; the framework is by how "dirty" the procedure is:
 
 <div class="tbl-cap"><b>Table 74.3</b></div>
 
@@ -95,10 +95,10 @@ The evidence varies, but the general framework is by how "dirty" the procedure i
 | **Dirty** | Anything crossing the GI tract, biliary tree, or urinary tract; known infection (abscess drainage) | **Recommended** |
 
 > [!pearl|margin] Pearl · Crack the Core
-> Per the ACR, **diagnostic angiography, routine angioplasty, and thrombolysis are "clean" procedures → no antibiotic prophylaxis.** Expect this as a "which needs antibiotics?" question.
+> Per the ACR, **diagnostic angiography, routine angioplasty, and thrombolysis are "clean" procedures → no antibiotic prophylaxis.**
 
 ### Contraindications to angiography (CTC)
-Crack the Core's indications table points out that angiography has only **one absolute contraindication: an unstable patient with multisystem dysfunction** (unless the angiogram itself is lifesaving). Everything else is relative: inability to lie flat, an uncooperative patient, connective tissue disease, prior contrast reaction, severely compromised cardiopulmonary status.
+Per Crack the Core's indications table, angiography has only **one absolute contraindication: an unstable patient with multisystem dysfunction** (unless the angiogram itself is lifesaving). Everything else is relative: inability to lie flat, an uncooperative patient, connective tissue disease, prior contrast reaction, severely compromised cardiopulmonary status.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Angiography's only absolute contraindication is an unstable patient with multisystem dysfunction**, and even that is waived when the angiogram is lifesaving (e.g., the bleeding trauma patient).
@@ -108,7 +108,7 @@ Crack the Core's indications table points out that angiography has only **one ab
 ## 2. Procedural consent risks
 *Core Rad pp. 589–590 · CTC p. 380*
 
-The consent conversation should cover the risks of the general procedure and those specific to the organ being treated. Core Radiology's (non-comprehensive) list is a good way to learn what can go wrong with each procedure:
+The consent conversation should cover the risks of the general procedure and those specific to the organ being treated. Core Radiology's (non-comprehensive) list:
 
 <div class="tbl-cap"><b>Table 74.4</b></div>
 
@@ -154,10 +154,10 @@ The Society of Interventional Radiology (2019) sorts procedures into two groups,
 
 *Core Radiology prints these as "INR >2.0–3.0, platelets >20"; read them as the thresholds you correct to (INR at or below the number, platelets above it).*
 
-Crack the Core uses older, simpler numbers, which are the ones most often quoted on multiple choice: **INR ≤1.5 and platelets >50,000** before an arterial stick or a moderate-risk procedure.
+Crack the Core uses older, simpler numbers: **INR ≤1.5 and platelets >50,000** before an arterial stick or a moderate-risk procedure.
 
 > [!nextstep] Next step · Crack the Core
-> If forced to pick one number: **INR 1.5, platelets 50K.** For moderate-risk procedures (liver or lung biopsy, abscess drain, tunneled line), **aspirin need not be held, but clopidogrel is held 5 days.**
+> **INR 1.5, platelets 50K.** For moderate-risk procedures (liver or lung biopsy, abscess drain, tunneled line), **aspirin need not be held, but clopidogrel is held 5 days.**
 
 ### Stopping and reversing anticoagulants
 For high-bleeding-risk procedures, anticoagulants or antiplatelet drugs may need to be **held for several half-lives** or **reversed**:
@@ -179,7 +179,7 @@ Patients at high risk of clotting sometimes need **bridging** with a shorter-act
 > **Protamine can cause sudden hypotension, bradycardia, and flushing.** A patient with **heparin-induced thrombocytopenia (HIT) is at risk of clotting, not bleeding**; anticoagulate with a direct thrombin inhibitor ("-rudin," "-gatran"), never heparin.
 
 > [!pearl] Pearl · Crack the Core
-> Classic pre-arterial-stick numbers: **stop heparin 2 hours before**, stop warfarin 5–7 days before, and (per SIR, as quoted by CTC) stop aspirin and clopidogrel 5 days before. CTC's separate moderate-risk list lets aspirin continue, so read the question for which list it is testing. Cryoprecipitate replaces **fibrinogen**; platelets replace platelets.
+> Pre-arterial-stick: **stop heparin 2 hours before**, stop warfarin 5–7 days before, and (per SIR, as quoted by CTC) stop aspirin and clopidogrel 5 days before. CTC's separate moderate-risk list lets aspirin continue. Cryoprecipitate replaces **fibrinogen**; platelets replace platelets.
 
 ---
 
@@ -192,18 +192,16 @@ Patients at high risk of clotting sometimes need **bridging** with a shorter-act
 - **Release slowly** after 15 minutes so the platelet plug isn't dislodged. If there is still oozing, re-apply pressure for another full hold rather than peeking every few minutes.
 - **Venous puncture: 5–10 minutes** is usually enough, depending on the size of the venotomy and the patient's clotting status.
 
-Crack the Core's drawing shows why the skin hole and the arterial hole don't line up:
-
 > [!figure] Figure 74.1
 > ![[CTC2 p359 d2 crop.jpg|520]]
 >
 > Femoral access over the femoral head: the ideal arterial puncture (white circle, over the medial third of the femoral head) (black arrow) sits above the skin puncture (white arrow), because the needle enters at an angle. Hold pressure over the circle, not the skin nick. <span class="fig-src">Crack the Core, p. 359</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Where is the hole in the artery?** Retrograde puncture: **above** the skin entry. Antegrade puncture: **below** the skin entry (and well below it in an obese patient). Compress over the arterial hole.
+> **Arterial hole:** retrograde puncture: **above** the skin entry. Antegrade puncture: **below** the skin entry (and well below it in an obese patient). Compress over the arterial hole.
 
 > [!pearl] Pearl · Crack the Core
-> By the book: **15 minutes of compression**; a sheath can typically be pulled once the **ACT is <150–180 seconds**; heparin can be restarted about **2 hours** after the procedure if there are no complications.
+> **15 minutes of compression**; a sheath can typically be pulled once the **ACT is <150–180 seconds**; heparin can be restarted about **2 hours** after the procedure if there are no complications.
 
 ### Closure devices
 Several arterial closure devices are available (plugs, sutures, clips). They can improve comfort, allow earlier walking, and may reduce bleeding and vascular complications.

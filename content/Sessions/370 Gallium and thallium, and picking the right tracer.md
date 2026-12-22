@@ -7,147 +7,156 @@ id: M160
 system: Nucs
 topics: ["Gallium-67 and thallium-201", "Clinical applications"]
 parts: [B555, B556]
-minutes: 12
+minutes: 9
 knowledge: "[[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]]"
 done: false
 tags: [radiology/session, radiology/nucs]
 ---
 
-# Nuc Med: Gallium and thallium, and picking the right tracer
+# Nuc Med: Gallium, thallium, picking the right tracer
 
-⏱ about 12 minutes · Session 370 of 398 · Thu May 25, 2028 · Full notes: [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#3. Gallium-67 and thallium-201|Gallium and thallium]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#4. Clinical applications|Clinical applications]]
+Session 370 of 398 · Thu May 25, 2028 · ~9 min · Notes: [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#3. Gallium-67 and thallium-201|Gallium and thallium]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#4. Clinical applications|Clinical applications]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 60-year-old has flushing and diarrhea. Non-contrast CT (top) and In-111 pentetreotide SPECT/CT (below):
+**Case 1.** Non-contrast CT (top); In-111 pentetreotide SPECT/CT (below).
 
 ![[CR p484 fig1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the CT finding at the arrow?
-2. Does it take up the tracer?
-3. What is the diagnosis, and what test would you order today instead?
+CT finding (arrow)? Uptake? Dx; modern test?
 
-> [!success]- Answer (tap to open)
-> **Metastatic carcinoid (neuroendocrine tumor) in the mesentery.**
-> 1. A **mesenteric mass with coarse calcification** in the central lower abdomen, a classic carcinoid look.
-> 2. **Yes.** The crosshairs on the fused SPECT/CT land a focus of uptake on the calcified mass. The other spots were bowel. The small coronal image at right shows the normal **very hot kidneys and spleen** of this tracer.
-> 3. Carcinoid with somatostatin receptors. Today: **Ga-68 DOTATATE PET-CT**, with sharper resolution and stronger receptor binding.
+> [!success]- Answer
+> **Metastatic carcinoid (NET), mesentery**
+> - Mesenteric mass with coarse calcification
+> - Uptake localizes to the mass; other foci = bowel
+> - Small coronal: normal intense renal, splenic uptake
+> - Today: **Ga-68 DOTATATE PET-CT** (better resolution, higher affinity)
 >
-> *Image: Core Radiology 2e, p. 484*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/small-bowel-carcinoid-1)
+> *CR 2e p484* · [Radiopaedia](https://radiopaedia.org/cases/small-bowel-carcinoid-1)
 
 ---
 
-## The one idea (about 1 min)
+## Gallium-67
 
-**Match the clinical question to the tracer's strength and its blind spot.** The older tracers each **copy an ion**: gallium copies iron, thallium copies potassium. The newer receptor tracers (pentetreotide, MIBG) copy a hormone pathway. Each one has a place it shines and a place where normal uptake hides disease.
-
-> [!tip] Crack the Core
-> **Gallium beats In-WBC in the spine; In-WBC beats gallium in the abdomen and pelvis.** **Malignant otitis externa** is hot on both gallium and bone scan. Before using gallium to follow treatment, get a **baseline** scan to prove the tumor is avid.
-
----
-
-## Gallium-67 and thallium-201 (about 3 min)
-
-Two old, long-lived cyclotron tracers:
-
-- **Gallium copies iron.** It binds **transferrin** and piles up in infection, inflammation and tumor. Half-life **78 hours**; gammas at about **93, 184, 300 and 393 keV**. FDG PET has replaced most of its jobs; its remaining first-line use is **vertebral osteomyelitis and diskitis**.
-- **Thallium copies potassium.** It is pumped in by the Na/K pump into living cells. Half-life **73 hours**, imaged with **69–81 keV mercury x-rays**. The long half-life means a **high dose**, so it's rarely used now.
+- Cyclotron, electron capture, T½ **78 h**; gammas ~90, 190, 300, 390 keV
+- Iron analog → binds **transferrin** → infection, inflammation, tumor; nonspecific
+- Normal: nasopharynx, lacrimal, salivary, liver, colon, marrow (faint lungs early)
+- Bowel, liver activity limit abdomen
+- **Kidneys after 24 h = never normal** (renal disease, obstruction)
+- **Diffuse lung uptake** abnormal: PCP, IPF, sarcoid, lymphangitic, miliary TB, fungal
+- Mostly replaced by FDG; still first line: **vertebral osteomyelitis/discitis**
 
 ![[CR p482 fig1.jpg|520]]
 
-*Normal gallium: the colon and salivary glands are bright, the liver and marrow moderate, the lungs faint.*
+- Normal: colon, salivary high; liver, marrow moderate; lungs faint
 
-### Thallium normal distribution
+*CR 2e p482*
 
-**Kidneys, heart, liver, thyroid, bowel.** Historically used for the heart and, **paired with gallium**, to sort out Kaposi sarcoma, lymphoma and TB in AIDS.
-
-| | Gallium | Thallium |
-| --- | --- | --- |
-| **Kaposi** | Negative | **Positive** |
-| **TB** | **Positive** | Negative |
-| **Lymphoma** | Positive | Positive |
+- **Panda**: nasopharynx, parotids, lacrimals → sarcoid (also Sjögren, irradiated lymphoma, AIDS)
+- **Lambda**: bilateral hilar + right paratracheal
+- Panda + lambda → sarcoid
 
 > [!tip] Crack the Core
-> **Kaposi sarcoma: gallium negative, thallium positive.** Remember **KaT** (Kaposi likes Thallium) and **TuG** (TB likes Gallium). **PCP** gives diffuse bilateral gallium lung uptake.
+> Spine: gallium over In-WBC; abdomen/pelvis: In-WBC over gallium. Malignant otitis externa hot on gallium + bone scan. Baseline gallium before treatment monitoring
+
+---
+
+## Thallium-201
+
+- Cyclotron, electron capture; Hg x-rays 69–81 keV; T½ **73 h**; **K analog**
+- Normal: kidneys, heart, liver, thyroid, bowel
+- High dose → rarely used; formerly cardiac, and with gallium in AIDS
+
+| Tracer | Energy | T½ | Production | Analog |
+| --- | --- | --- | --- | --- |
+| I-123 MIBG | 159 keV | 13 h | Cyclotron | Norepinephrine |
+| I-131 MIBG | 364 keV (+β) | 8 d | Reactor | Norepinephrine |
+| In-111 | 171, 245 keV | 67 h | Cyclotron | Somatostatin (pentetreotide) |
+| Tc-99m HMPAO WBC | 140 keV | 6 h | Generator | — |
+| Ga-67 | ~90–390 keV | 78 h | Cyclotron | Iron |
+| Tl-201 | 69–81 keV | 73 h | Cyclotron | Potassium |
+
+---
+
+## Clinical applications
+
+| AIDS | Gallium | Thallium |
+| --- | --- | --- |
+| Kaposi | − | + (KaT) |
+| TB/atypical mycobacteria | + (TuG) | − |
+| Lymphoma | + | + |
+| PCP | + diffuse lungs | — |
 
 > [!tip] Crack the Core
-> **Bacterial pneumonia on gallium** is intense **lobar** uptake without parotid or nodal uptake; **PCP** is **diffuse and bilateral**.
+> Kaposi: gallium −, thallium +. PCP: diffuse bilateral lungs. Bacterial pneumonia: intense lobar, no parotid/nodal uptake
 
----
-
-## Clinical applications (about 2 min)
-
-With the tracers in hand, the clinical question picks one:
-
-- **Pentetreotide** is sensitive for carcinoid (82–95%) but only about **50% specific**, especially next to normal hot organs (pituitary, thyroid, liver, spleen, urinary tract, bowel). **Activated lymphocytes carry somatostatin receptors**, so inflammation, Graves and sarcoid can be false positives.
-- **MIBG** is first line for **adrenal pheo**; pentetreotide is second line, but its bright kidneys can hide an adrenal lesion.
-- **Gallium** helps most in the **spine**; **WBC plus sulfur colloid** solves the **prosthesis**.
+- **HCC (historical)**: gallium-cold liver lesion → HCC very unlikely
+- **Osteomyelitis**: 3-phase bone scan specific only if radiograph normal; else SPECT-CT, gallium, WBC
+- **Prosthesis**: WBC + sulfur colloid; WBC up, colloid down = osteomyelitis; normal marrow takes both
+- **Adrenal pheo**: I-123 MIBG first; pentetreotide second (renal uptake can hide adrenal)
+- **Paraganglioma**: MIBG 63–100% (lost with dedifferentiation, drugs); pentetreotide ~95%; metastatic usually FDG avid
+- **Carcinoid/NET**: pentetreotide + SPECT-CT; sens 82–95%, spec ~50% (near pituitary, thyroid, liver, spleen, urinary tract, bowel)
+- False positives: inflammation, Graves, sarcoid (activated lymphocytes have SSTR)
+- Being replaced by Ga-68 DOTATATE
 
 > [!tip] Crack the Core
-> **MIBG wins for benign adrenal pheos** (about 90% of them); **octreotide wins for the malignant, extra-adrenal** minority. MIBG also beats CT and MRI for finding extra-adrenal pheos.
+> MIBG for benign adrenal pheo (~90%); octreotide for malignant/extra-adrenal. MIBG beats CT/MRI for extra-adrenal pheo
 
-### Bone first
-
-A positive three-phase bone scan points to osteomyelitis only when the **radiograph is normal**. If the bone is already abnormal, add **SPECT-CT, gallium or a WBC scan**.
-
----
-
-## Lookalikes (about 3 min)
-
-### Normal and abnormal gallium
-
-Cover the right two columns.
-
-| Image | Finding | What gives it away |
+| | I-123 MIBG | In-111 pentetreotide |
 | --- | --- | --- |
-| ![[CR p482 fig1.jpg\|240]] | **Normal gallium** | **Colon** and **salivary glands** bright, moderate **liver and marrow**, faint lungs. |
-| — | **Kidneys still seen after 24 h** | **Never normal**: renal disease or obstruction. |
-| — | **Diffuse lung uptake** | Abnormal: **PCP, IPF, sarcoid, lymphangitic tumor, miliary TB, fungus**. |
-| — | **Panda sign** | Nasopharynx, parotids, lacrimals. Sarcoid most often; also **Sjögren, irradiated lymphoma, AIDS**. |
-| — | **Lambda sign** | **Both hila plus the right paratracheal** nodes. With a panda, strongly suggests **sarcoid**. |
+| Analog | Norepinephrine | Somatostatin |
+| Kidneys | Not seen | Very hot |
+| Spleen | Mild | Very hot |
+| Heart | Seen | No |
+| Thyroid block | Yes (Lugol/SSKI) | No |
+| Best for | Adrenal pheo, neuroblastoma | Carcinoid, gastrinoma, paraganglioma |
+| Hold | Labetalol, CCBs, reserpine, TCAs, sympathomimetics | Octreotide (~3 d) |
 
-*Image: Core Radiology 2e, p. 482.*
+---
 
-### Picking the test
+## Lookalikes: gallium
 
-| Image | Problem | Best approach |
+| Image | Finding | Discriminator |
 | --- | --- | --- |
-| — | **Adrenal pheochromocytoma** | **I-123 MIBG** first; pentetreotide second. |
-| — | **Paraganglioma (extra-adrenal pheo)** | MIBG 63–100% (lost with dedifferentiation or interfering drugs); pentetreotide about 95%; most are **FDG avid** in metastatic disease. |
-| — | **Metastatic carcinoid** | Pentetreotide with SPECT-CT, now **Ga-68 DOTATATE**. |
-| — | **Infected prosthesis** | **WBC plus sulfur colloid**: WBC up where colloid is down = **osteomyelitis**. Normal marrow takes up both. |
-| — | **Vertebral osteomyelitis** | **Gallium.** |
-| — | **AIDS mass** | Pair gallium and thallium (table above). |
+| ![[CR p482 fig1.jpg\|240]] | **Normal** | Colon, salivary bright; liver, marrow moderate |
+| — | **Kidneys after 24 h** | Abnormal |
+| — | **Diffuse lungs** | PCP, IPF, sarcoid, lymphangitic, miliary TB, fungal |
+| — | **Panda** | Sarcoid, Sjögren, irradiated lymphoma, AIDS |
+| — | **Lambda** | Bilateral hila + right paratracheal |
+
+## Lookalikes: which test
+
+| Problem | Test |
+| --- | --- |
+| Adrenal pheo | I-123 MIBG |
+| Paraganglioma | MIBG, pentetreotide; FDG if metastatic |
+| Metastatic carcinoid | Pentetreotide SPECT-CT → Ga-68 DOTATATE |
+| Infected prosthesis | WBC + sulfur colloid |
+| Vertebral osteomyelitis | Gallium |
+| AIDS mass | Gallium + thallium |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A gallium scan at 48 hours still shows both kidneys. Normal?
-> **No.** After 24 hours, visible kidneys mean renal disease or obstruction.
+> [!question]- Gallium at 48 h shows both kidneys. Normal?
+> No (renal disease/obstruction)
 
-> [!question]- Which nuclear study is still first line for vertebral osteomyelitis when MRI isn't possible?
-> **Gallium-67**, usually with a bone scan.
+> [!question]- Remaining first-line gallium use?
+> Vertebral osteomyelitis/discitis
 
-> [!question]- Which ion does thallium mimic?
-> **Potassium.**
+> [!question]- Thallium mimics?
+> Potassium
 
-> [!question]- A hip prosthesis shows a region that is hot on In-111 WBC but cold on sulfur colloid. Diagnosis?
-> **Osteomyelitis.** White cells have replaced the marrow there.
+> [!question]- Prosthesis: hot on WBC, cold on sulfur colloid?
+> Osteomyelitis
 
-> [!question]- A pentetreotide scan in a patient with sarcoidosis shows extra hot spots. Tumor?
-> **Not necessarily.** Activated lymphocytes express somatostatin receptors, a known false positive.
+> [!question]- Sarcoid patient, extra pentetreotide hot spots. Tumor?
+> Not necessarily (lymphocyte SSTR)
 
-> [!question]- Historically, a liver mass that was gallium cold made which diagnosis very unlikely?
-> **Hepatocellular carcinoma.**
-
----
-
-Want more? Read the full [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#3. Gallium-67 and thallium-201|gallium and thallium]] and [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#4. Clinical applications|clinical applications]] sections, then the [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#5. Practice cases|practice cases]].
+> [!question]- Gallium-cold liver mass made which Dx unlikely?
+> HCC

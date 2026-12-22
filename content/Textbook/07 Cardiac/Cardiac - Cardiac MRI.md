@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 3 of 9*
 
-← [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] →
+← [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Cardiac MRI - Questions|Practice questions]] · [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Cardiac MRI|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Cardiac MRI|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Cardiac MRI - Questions|Question bank (23)]]
 
 > [!summary] If you remember nothing else
 > - **SSFP = bright-blood cine** (wall motion, volumes, valves). **Double IR = dark blood** (anatomy); **triple IR** adds fat suppression.
@@ -40,8 +40,6 @@ cssclasses: [textbook, sys-cardiac]
 ## 1. Coronary artery aneurysm
 *Core Rad p. 514 · CTC p. 122*
 
-This topic closes out the coronary artery disease material that comes just before cardiac MRI in Core Radiology.
-
 A coronary artery aneurysm is a focal dilation of a coronary artery, defined by CTC as a diameter **more than 1.5 times the normal lumen**. It is rare. The **most common cause in the United States (and in adults) is atherosclerosis**; **worldwide, and in children, it is Kawasaki disease**. Other causes are other vasculitides and iatrogenic injury from catheterization. Aneurysms can be incidental or can present with angina or acute coronary syndrome, and management depends on the clinical picture.
 
 > [!figure|panels] Figure 59.1
@@ -57,7 +55,7 @@ A coronary artery aneurysm is a focal dilation of a coronary artery, defined by 
 ## 2. Pulse sequences
 *Core Rad pp. 514–515 · CTC pp. 137–138*
 
-Cardiac MRI gives high-resolution, dynamic pictures of the heart. Each pulse sequence has a job.
+Cardiac MRI gives high-resolution, dynamic pictures of the heart.
 
 ### Spin echo and gradient echo
 - **Spin echo (SE):** longer acquisition but high spatial resolution, excellent contrast, and **little metal artifact**. One slice per breath hold. **Used for anatomy.**
@@ -95,7 +93,7 @@ PSIR acquires a reference phase image in the heartbeat after the magnitude image
 > **Probable cardiac MRI contraindications:** ICDs and pacemakers, cochlear implants, intracranial shrapnel. **Coronary stents are usually safe.** Aortic valve replacements and mitral annuloplasty rings are also MRI safe.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Crack the Core's shorthand: **diastolic dysfunction → echo; systolic dysfunction → cardiac MRI.**
+> **Diastolic dysfunction → echo; systolic dysfunction → cardiac MRI.**
 
 ---
 
@@ -106,7 +104,7 @@ PSIR acquires a reference phase image in the heartbeat after the magnitude image
 First-pass contrast-enhanced perfusion images are acquired **at rest and with vasodilator stress**. Normal myocardium enhances evenly; underperfused myocardium is relatively dark. Perfusion can be quantified. For **cardiac masses**, malignant lesions generally have **more avid first-pass perfusion**, benign lesions milder perfusion.
 
 > [!pearl] Pearl · Crack the Core
-> **Why stress?** Coronary arteries autoregulate, so even an 85% stenosis can be silent at rest. Under stress a 45% stenosis can become significant. **Dobutamine (inotrope) is used for wall motion; adenosine (vasodilator) is used for perfusion.**
+> Coronary arteries autoregulate, so even an 85% stenosis can be silent at rest. Under stress a 45% stenosis can become significant. **Dobutamine (inotrope) is used for wall motion; adenosine (vasodilator) is used for perfusion.**
 
 ### Delayed contrast-enhanced MRI (DE-MR)
 DE-MR uses a **T1-weighted single inversion recovery gradient echo** (or SSFP if signal is too low, typically at 1.5 T). In first-pass perfusion, enhancement is normal; in delayed imaging **any late gadolinium enhancement (LGE) is abnormal**. LGE means gadolinium is washing out slowly from an **expanded extracellular space** (fewer myocytes relative to extracellular space). The usual cause is **fibrosis from cell death**, but many non-ischemic diseases do it too, and **the pattern tells you the cause**.
@@ -130,7 +128,7 @@ Phase contrast, or **velocity-encoded gradient echo (VENC)**, measures flow **pe
 > VENC imaging with aliasing: the velocity encoding parameter was set too low in the top image, so faster flow is misrepresented as black pixels (aliasing) within the pulmonary artery (arrow). VENC was corrected in the bottom image. <span class="fig-src">Core Radiology, p. 516</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The testable VENC fact: set it 20–25% above the expected maximum velocity.** Too low gives **aliasing**; fix it by raising the peak velocity setting. Too high makes the image so noisy that the peak can't be measured accurately.
+> **Set VENC 20–25% above the expected maximum velocity.** Too low gives **aliasing**; fix it by raising the peak velocity setting. Too high makes the image so noisy that the peak can't be measured accurately.
 
 ### Myocardial tagging
 RF pulses lay **tag lines** across the image. **Grid tags** deform as the myocardium contracts, which allows strain analysis or shows whether a segment is involved by a mass. **Line tags** placed across a myocardium–mass or pericardial interface test for **adherence or invasion**.
@@ -158,15 +156,13 @@ From the three-plane localizers, the standard cardiac planes are prescribed:
 >
 > The four common reconstruction axes: 2-chamber/vertical long axis (2CH or VLA), 3-chamber (3CH), 4-chamber/horizontal long axis (4CH or HLA), and short axis (SA) on MRI (top image), with a 3D volume-rendered heart (bottom image). The asterisk marks the LVOT. The white line on the SA view is the true axial slice; the colored dotted lines on the SA view (solid lines on the 3D rendering) show how the axes relate. <span class="fig-src">Core Radiology, p. 517</span>
 
-Knowing which coronary supplies which wall is what turns an LGE pattern into "ischemic":
-
 > [!figure] Figure 59.9
 > ![[CTC1 p121 d1.jpg|520]]
 >
 > Vascular perfusion territories on 2-chamber, 3-chamber, short-axis, and 4-chamber views: **LAD** = anterior wall, anterior septum, and apex; **LCx** = lateral wall; **RCA** = inferior wall and inferior septum. <span class="fig-src">Crack the Core, p. 121</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Vascular territories are called "a high yield topic." Be able to name the artery for any wall segment on any of the standard views.
+> Name the artery for any wall segment on any of the standard views.
 
 ---
 
@@ -181,7 +177,7 @@ After infarction, LGE **starts at the subendocardium and extends toward the epic
 > LGE pattern cartoons: subendocardial infarct and transmural infarct (both in a coronary territory, top row) vs midwall patterns (bottom row) that do not start at the endocardium. <span class="fig-src">Crack the Core, p. 141</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The classic branch point is ischemic vs non-ischemic.** Ischemic = starts subendocardial, spreads toward the epicardium, **in a coronary territory**. Non-ischemic = usually **midwall**, patchy or multifocal, **not in a coronary territory**.
+> Ischemic = starts subendocardial, spreads toward the epicardium, **in a coronary territory**. Non-ischemic = usually **midwall**, patchy or multifocal, **not in a coronary territory**.
 
 ### Circumferential subendocardial LGE (ischemic type)
 Diffuse subendocardial LGE in every LV segment is a rare finding in **chronic cocaine users**, thought to reflect **microvascular ischemia from cocaine-induced vasoconstriction**. Subepicardial and mesocardial patterns have also been described with cocaine.
@@ -204,7 +200,7 @@ Ischemic LGE may stay subendocardial or extend across the full wall. **Transmura
 ## 6. Delayed enhancement – non-ischemic patterns
 *Core Rad pp. 518–519 · CTC pp. 140–141*
 
-LGE that **does not follow a vascular territory is not ischemic**. Several patterns are recognized.
+LGE that **does not follow a vascular territory is not ischemic**.
 
 ### Mesocardial (midwall) LGE
 - **Dilated cardiomyopathy:** diffuse mesocardial LGE is the typical pattern (covered further in the non-ischemic myocardial disease note).
@@ -312,4 +308,4 @@ LGE that **does not follow a vascular territory is not ischemic**. Several patte
 
 ---
 
-← [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] →
+← [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Cardiac MRI - Questions|Practice questions]] · [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] →

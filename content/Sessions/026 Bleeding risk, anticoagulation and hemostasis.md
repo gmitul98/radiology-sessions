@@ -7,125 +7,113 @@ id: M202
 system: IR
 topics: ["Bleeding risk and anticoagulation", "Achieving hemostasis"]
 parts: [B323, B324]
-minutes: 12
+minutes: 9
 knowledge: "[[IR - Introduction to interventional radiology]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Bleeding risk, anticoagulation and hemostasis
+# IR: Bleeding risk, anticoagulation, hemostasis
 
-⏱ about 12 minutes · Session 26 of 398 · Wed Jan 13, 2027 · Full notes: [[IR - Introduction to interventional radiology#3. Bleeding risk and anticoagulation|Bleeding risk]] · [[IR - Introduction to interventional radiology#4. Achieving hemostasis|Hemostasis]]
+Session 26 of 398 · Wed Jan 13, 2027 · ~9 min · Notes: [[IR - Introduction to interventional radiology#3. Bleeding risk and anticoagulation|Bleeding risk]] · [[IR - Introduction to interventional radiology#4. Achieving hemostasis|Hemostasis]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections are taught with tables and one diagram, so there is no unknown case. Start with the core idea.
-
-## The one idea (about 1 min)
-
-Bleeding is managed at both ends of a procedure. **Before:** sort the procedure into **low** or **high bleeding risk** (SIR 2019); that group decides whether you check labs and how far you correct them. **After:** close the hole you actually made, which means pressing over the **arterial puncture**, not the skin nick, because the needle goes in at an angle.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Low or high bleeding risk (about 3 min)
+## Bleeding risk (SIR 2019)
 
 | | Low risk | High risk |
 | --- | --- | --- |
-| Labs (INR, platelets, Hb) | **Not routinely** | **Routinely** |
-| Correct INR when above | **2.0–3.0** | **1.5–1.8** |
-| Correct platelets when below | **20 × 10⁹/L** | **50 × 10⁹/L** |
+| Labs (INR, platelets, Hb) | Not routine | Routine |
+| Correct INR above | 2.0–3.0 | 1.5–1.8 |
+| Correct platelets below | 20 × 10⁹/L | 50 × 10⁹/L |
 
-The quick sorting rule: **making a new tract through a solid organ is high risk**, and so are big arterial sheaths, thrombolysis, ablation, TIPS and transjugular liver biopsy.
+- High risk: new tract through solid organ, sheath > 7 Fr, catheter-directed lysis, ablation, TIPS, transjugular liver biopsy, complex filter removal
+- Low risk: sheath < 6 Fr, dialysis access, ports, IVC filter placement/simple removal, LP, thoracentesis/paracentesis, superficial biopsy/drain
 
 > [!tip] Crack the Core
-> If a question wants a single answer, use the classic numbers: **INR 1.5, platelets 50,000.** For moderate-risk procedures (liver or lung biopsy, abscess drain, tunneled line), **aspirin can continue but clopidogrel is stopped 5 days ahead.**
+> Single answer: INR 1.5, platelets 50K; moderate-risk procedures → continue aspirin, hold clopidogrel 5 d
 
 ---
 
-## What reverses what (about 2 min)
-
-Once you know the target numbers, you need to know how to get there.
+## Reversal
 
 | Drug | Mechanism | Reversal |
 | --- | --- | --- |
-| **Heparin / enoxaparin** | Works through antithrombin III (heparin followed by PTT) | **Protamine** |
-| **Warfarin** | Blocks the vitamin K–dependent factors II, VII, IX, X | **IV vitamin K** (slow, 6–12 h) **+ FFP or PCC** |
-| **Apixaban, rivaroxaban** | Direct factor Xa block | **Andexanet alfa** |
-| **Aspirin** | Knocks out platelet thromboxane for the platelet's life | Platelet transfusion |
-| **Clopidogrel** | ADP receptor block | Hold about 5 days; platelets |
+| **Heparin / enoxaparin** | Antithrombin III; heparin monitored by PTT | Protamine |
+| **Warfarin** | Vit K–dependent factors II, VII, IX, X | IV vit K (≥ 6–12 h) + FFP or PCC |
+| **Apixaban, rivaroxaban** | Direct Xa inhibition | Andexanet alfa |
+| **Aspirin** | Irreversible platelet TXA2 block | Platelets |
+| **Clopidogrel** | ADP receptor block | Hold ~5 d; platelets |
 
-Cryoprecipitate is the product for **fibrinogen**. High clot-risk patients may need a **bridge**: **heparin** in place of an oral anticoagulant, **cangrelor** in place of an antiplatelet drug.
+- Cryoprecipitate → fibrinogen
+- Bridging: heparin (anticoagulants); cangrelor (antiplatelets)
+- Classic pre-stick holds: heparin 2 h, warfarin 5–7 d
 
 > [!tip] Crack the Core
-> **Protamine can drop the blood pressure and slow the heart suddenly.** And a patient with **HIT is in danger of clotting, not bleeding**: anticoagulate with a direct thrombin inhibitor (the "-rudin" or "-gatran" drugs), never heparin.
+> Protamine → sudden hypotension, bradycardia, flushing; HIT = clotting risk → direct thrombin inhibitor ("-rudin," "-gatran"), never heparin
 
 ---
 
-## Achieving hemostasis (about 3 min)
+## Hemostasis
 
-At the end of the case, **the hole in the artery is not under the hole in the skin**. Press where the artery was punctured, not where the skin was nicked.
+- Compress over **arteriotomy**, not skin nick (needle enters at an angle)
 
 ![[CTC2 p359 d2 crop.jpg|520]]
 
-The femoral head with the access needle's path. The skin entry (white arrow) sits lower on the thigh; the needle travels upward and enters the artery at the white circle (black arrow), over the medial third of the femoral head. That circle is where your fingers belong.
+- Skin entry (white arrow) below; arterial puncture (circle, black arrow) over medial third of femoral head
 
-*Image: Crack the Core Vol 2, p. 359*
-
-> [!tip] Crack the Core
-> **Retrograde stick: the arterial hole is above the skin hole. Antegrade stick: it is below**, and even farther below in a large patient.
-
-**Technique details.** Let go **slowly** at the end so the platelet plug stays put. If it still oozes, start a **whole new hold** instead of lifting your fingers to check every few minutes. A puncture **above the inguinal ligament** can bleed silently into the retroperitoneum.
+*CTC2 p359*
 
 > [!tip] Crack the Core
-> The textbook numbers: **15 minutes** of compression, pull the sheath when the **ACT is below 150–180 seconds**, and restart heparin about **2 hours** later if all went well.
+> Retrograde: arterial hole above skin hole; antegrade: below (farther in obese patients)
+
+- Release slowly (preserve platelet plug); persistent ooze → new full hold, no peeking
+- Puncture above inguinal ligament → retroperitoneal bleed
+
+> [!tip] Crack the Core
+> 15 min compression; pull sheath at ACT < 150–180 s; restart heparin ~2 h if uncomplicated
 
 ---
 
-## Lookalikes (about 3 min)
-
-Cover the right column and sort each one.
-
-### Low or high risk?
+## Lookalikes: risk group
 
 | Image | Procedure | Group |
 | --- | --- | --- |
-| — | Paracentesis, thoracentesis, port, dialysis access work, sheath **under 6 Fr** | **Low** |
-| — | IVC filter placement or simple removal, lumbar puncture, superficial biopsy | **Low** |
-| — | **Nephrostomy, gastrostomy, cholecystostomy**, deep biopsy or drain | **High** (new tract through an organ) |
-| — | Arterial work with a sheath **over 7 Fr**, **catheter-directed lysis** | **High** |
-| — | **TIPS**, transjugular liver biopsy, ablation, complex filter retrieval | **High** |
+| — | Paracentesis, thoracentesis, port, dialysis access, sheath < 6 Fr | Low |
+| — | IVC filter placement/simple removal, LP, superficial biopsy | Low |
+| — | Nephrostomy, gastrostomy, cholecystostomy, deep biopsy/drain | High |
+| — | Sheath > 7 Fr, catheter-directed lysis | High |
+| — | TIPS, transjugular liver biopsy, ablation, complex filter retrieval | High |
 
-### Four ways to close
+## Lookalikes: closure
 
-| Image | Site | What gives it away |
+| Image | Site | Key points |
 | --- | --- | --- |
-| — | **Femoral artery, manual pressure** | **At least 15 minutes** of firm, continuous pressure about **1 cm or more above** the skin nick. Nearly occlusive at first, then just enough to feel the pulse. |
-| — | **Vein** | **5–10 minutes**, depending on the hole size and the patient's clotting. |
-| — | **Closure device** | Plug, suture or clip. Earlier walking and more comfort. **Never with a possibly infected site.** |
-| — | **Radial artery** | **Wrist band** off after **1–2 hours**; the patient can get up right away. |
+| — | **Femoral artery, manual** | ≥ 15 min; ≥ 1 cm above skin nick (retrograde); near-occlusive, then palpable pulse |
+| — | **Vein** | 5–10 min |
+| — | **Closure device** | Plug, suture, clip; earlier ambulation; never with possible infection |
+| — | **Radial** | Wrist band off at 1–2 h; immediate ambulation |
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- A patient on warfarin with an INR of 2.6 is booked for a new nephrostomy. What's needed?
-> **Bring the INR down to about 1.5–1.8.** A nephrostomy is high risk. Hold warfarin; for speed give **IV vitamin K plus FFP or PCC**.
+> [!question]- Warfarin, INR 2.6, new nephrostomy?
+> High risk → INR to ~1.5–1.8; hold warfarin; fast: IV vit K + FFP/PCC
 
-> [!question]- A patient on apixaban is bleeding badly before an urgent procedure. Which reversal agent?
-> **Andexanet alfa**, the antidote for factor Xa inhibitors.
+> [!question]- Apixaban, major bleeding, urgent procedure. Reversal?
+> Andexanet alfa
 
-> [!question]- A patient with heparin-induced thrombocytopenia needs anticoagulation for a new DVT. What do you avoid, and what do you use?
-> **Avoid all heparin.** Use a **direct thrombin inhibitor**; HIT is a clotting problem.
+> [!question]- HIT + new DVT. Avoid; use?
+> Avoid heparin; direct thrombin inhibitor
 
-> [!question]- Ten minutes after a femoral sheath is pulled, the patient is tachycardic and hypotensive, but the groin looks fine. What's going on?
-> **Retroperitoneal hematoma** from a puncture **above the inguinal ligament**. Resuscitate and get **CT of the abdomen and pelvis** (angiography if unstable).
+> [!question]- 10 min after femoral sheath pull: tachycardic, hypotensive, normal groin?
+> RP hematoma (high stick); resuscitate, CT abdomen/pelvis (angio if unstable)
 
-> [!question]- The groin skin is red and firm, and the operator reaches for a closure device. Should they?
-> **No.** A possibly infected site rules out a closure device; hold manual pressure.
+> [!question]- Red, indurated groin; closure device?
+> No; manual compression
 
-> [!question]- After an antegrade femoral puncture in an obese patient, where do you press?
-> **Below the skin entry**, well below it given the body habitus, because that's where the arterial hole lies.
-
-Want more? Read the full [[IR - Introduction to interventional radiology#3. Bleeding risk and anticoagulation|bleeding risk]] and [[IR - Introduction to interventional radiology#4. Achieving hemostasis|hemostasis]] sections, or the [[IR - Introduction to interventional radiology#5. Practice cases|practice cases]].
+> [!question]- Antegrade femoral puncture, obese patient. Where to press?
+> Well below skin entry

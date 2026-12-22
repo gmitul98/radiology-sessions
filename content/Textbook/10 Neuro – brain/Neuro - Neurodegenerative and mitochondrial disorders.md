@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 14 of 16*
 
-← [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] →
+← [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurodegenerative and mitochondrial disorders - Questions|Practice questions]] · [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Neurodegenerative and mitochondrial disorders - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **Alzheimer:** the hippocampi shrink first and more than the rest of the brain, so the temporal horns open up. People with **Down syndrome** get it early.
@@ -38,7 +38,7 @@ cssclasses: [textbook, sys-neuro]
 ## 1. How to read a scan for dementia
 *CTC pp. 181–183*
 
-Structural imaging in a forgetful patient has two jobs. The first is to find something treatable that mimics dementia: a subdural hematoma, a tumor, normal pressure hydrocephalus, or a heavy load of infarcts. The second is to look at **where the brain has lost volume**, because each degenerative disease eats a different part of the brain. Metabolic imaging (FDG PET, or HMPAO/ECD perfusion SPECT) shows the same map earlier, before the volume is gone. The PET patterns are taught in [[Nucs - Cerebrovascular]]; this chapter adds the MRI side and the board-style pearls.
+Structural imaging in a forgetful patient has two jobs. The first is to find something treatable that mimics dementia: a subdural hematoma, a tumor, normal pressure hydrocephalus, or a heavy load of infarcts. The second is to look at **where the brain has lost volume**, because each degenerative disease affects a different part of the brain. Metabolic imaging (FDG PET, or HMPAO/ECD perfusion SPECT) shows the same map earlier, before the volume is gone. The PET patterns are taught in [[Nucs - Cerebrovascular]]; this chapter adds the MRI side and the board-style pearls.
 
 ### Reading pattern
 - **Compare the hippocampi** on coronal T1 or FLAIR. Look at hippocampal height, the width of the **choroidal fissure** and the size of the **temporal horns**. Visual scales such as the medial temporal atrophy (MTA) score grade this from 0 to 4.
@@ -73,7 +73,7 @@ Structural imaging in a forgetful patient has two jobs. The first is to find som
 | FDG | Posterior temporoparietal cortex and **posterior cingulate** low first | Scattered defects, can hit motor cortex | Like Alzheimer **plus occipital**, posterior cingulate spared (**cingulate island**) | Frontal and anterior temporal low |
 
 ### Alzheimer disease
-Alzheimer disease is the most common dementia. The pathology words you will see in question stems are **amyloid plaques, neurofibrillary tangles and tau**. On MRI the earliest and most specific change is **medial temporal (hippocampal and entorhinal) atrophy** that is worse than the global atrophy. A secondary sign is enlargement of the temporal horns; CTC quotes a temporal horn width above about 3 mm, a finding reported in most patients. FDG goes down first in the **posterior cingulate gyrus and precuneus**, then the posterior temporal and parietal cortex.
+Alzheimer disease is the most common dementia. Pathology: **amyloid plaques, neurofibrillary tangles and tau**. On MRI the earliest and most specific change is **medial temporal (hippocampal and entorhinal) atrophy** that is worse than the global atrophy. A secondary sign is enlargement of the temporal horns; CTC quotes a temporal horn width above about 3 mm, a finding reported in most patients. FDG goes down first in the **posterior cingulate gyrus and precuneus**, then the posterior temporal and parietal cortex.
 
 People with **trisomy 21** almost all develop Alzheimer pathology, decades earlier than usual, because the amyloid precursor protein gene sits on chromosome 21.
 
@@ -86,7 +86,7 @@ People with **trisomy 21** almost all develop Alzheimer pathology, decades earli
 This is the second most common dementia and the one with modifiable risks. Expect **cortical infarcts, lacunes and confluent white matter disease**, with more atrophy than the patient's age explains. Its white-matter-only cousin, subcortical arteriosclerotic encephalopathy (Binswanger), and the genetic version, CADASIL, are in [[Neuro - White matter disease]].
 
 ### Lewy body dementia
-Think of it as the alpha-synuclein dementia. The triad is **visual hallucinations, spontaneous parkinsonism and fluctuating attention**. Parkinson disease dementia looks the same on imaging; the clinical difference is order. In Lewy body dementia the cognitive decline comes first or within a year of the movement problem; in Parkinson disease dementia the movement problem has been there for years. MRI shows **mild generalized atrophy with hippocampi that are relatively preserved**, which helps separate it from Alzheimer. *Beyond CTC: a DaT scan is abnormal in Lewy body dementia and normal in Alzheimer, so it is a useful tie-breaker.*
+The alpha-synuclein dementia. The triad is **visual hallucinations, spontaneous parkinsonism and fluctuating attention**. Parkinson disease dementia looks the same on imaging; the clinical difference is order. In Lewy body dementia the cognitive decline comes first or within a year of the movement problem; in Parkinson disease dementia the movement problem has been there for years. MRI shows **mild generalized atrophy with hippocampi that are relatively preserved**, which helps separate it from Alzheimer.
 
 ### Frontotemporal dementia (Pick disease)
 Frontotemporal lobar degeneration hits younger people than Alzheimer does, usually in their 40s to 60s, and starts with behavior: impulsive, socially inappropriate, compulsive acts, or a language variant with word-finding failure. Imaging shows **severe frontal and anterior temporal atrophy**, sparing the posterior brain, often more on one side.
@@ -102,11 +102,10 @@ Frontotemporal lobar degeneration hits younger people than Alzheimer does, usual
 Parkinsonism means rest tremor, rigidity, slowness and a shuffling gait. **Idiopathic Parkinson disease** is the common cause. The **Parkinson-plus** group (multiple system atrophy, progressive supranuclear palsy, corticobasal degeneration) looks similar early but responds poorly to levodopa and has its own atrophy patterns.
 
 ### Parkinson disease
-Parkinson disease is a loss of dopaminergic neurons in the substantia nigra, which starves the striatum of dopamine. **Routine CT and MRI are essentially normal**; CTC mentions mild midbrain volume loss that is too subtle to show. The useful exam facts are elsewhere:
+Parkinson disease is a loss of dopaminergic neurons in the substantia nigra, which starves the striatum of dopamine. **Routine CT and MRI are essentially normal**; CTC mentions mild midbrain volume loss that is too subtle to show.
 - **DaT scan (I-123 ioflupane SPECT):** normal striatal uptake is a comma shape on each side. Uptake drops in Parkinson disease, MSA and PSP alike (it shrinks to a "period"), so an abnormal DaT scan says "parkinsonian syndrome" but not which one. A normal DaT scan supports **essential tremor** or drug-induced parkinsonism.
 - **Cardiac I-123 MIBG:** reduced heart-to-mediastinum ratio in **Parkinson disease** (postganglionic sympathetic loss), **normal in MSA**. This is the classic test to separate the two.
 - **What is spared:** the midbrain tegmentum and the superior cerebellar peduncles look normal, which separates Parkinson disease from PSP and MSA.
-- *Beyond CTC: high-resolution SWI normally shows a bright dot in the back of the substantia nigra (nigrosome-1), the "swallow tail." Loss of the swallow tail supports Parkinson disease.*
 
 ### Multiple system atrophy (MSA)
 MSA is an alpha-synucleinopathy with parkinsonism, autonomic failure and/or ataxia. The older names (striatonigral degeneration, olivopontocerebellar atrophy, Shy-Drager) are now grouped into two types:
@@ -126,13 +125,13 @@ Another tauopathy. The patient has a markedly **asymmetric** movement disorder, 
 | | Parkinson disease | MSA-C | PSP | CBD |
 | --- | --- | --- | --- | --- |
 | Protein | Alpha-synuclein | Alpha-synuclein | Tau | Tau |
-| Key MRI | Normal (swallow tail lost on SWI) | **Hot cross bun**, small pons and MCPs, big 4th ventricle | **Hummingbird**, Mickey Mouse midbrain, pons spared | **Asymmetric frontoparietal atrophy** |
+| Key MRI | Normal | **Hot cross bun**, small pons and MCPs, big 4th ventricle | **Hummingbird**, Mickey Mouse midbrain, pons spared | **Asymmetric frontoparietal atrophy** |
 | DaT scan | Abnormal | Abnormal | Abnormal | Abnormal |
 | Cardiac MIBG | **Low** | Normal | Normal | Normal |
 | Clinical hook | Rest tremor, good levodopa response | Autonomic failure, ataxia | Falls, vertical gaze palsy | Alien limb |
 
 > [!pitfall] Pitfall · Crack the Core
-> A DaT scan cannot tell Parkinson disease from MSA or PSP; all three are abnormal. To separate **Parkinson disease from MSA**, the answer is **cardiac MIBG** (low in Parkinson disease, normal in MSA) or the MRI signs above.
+> A DaT scan cannot tell Parkinson disease from MSA or PSP; all three are abnormal. To separate **Parkinson disease from MSA**, use **cardiac MIBG** (low in Parkinson disease, normal in MSA) or the MRI signs above.
 
 ---
 
@@ -251,4 +250,4 @@ For Parkinson disease the usual target is the **subthalamic nucleus**, just abov
 
 ---
 
-← [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] →
+← [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurodegenerative and mitochondrial disorders - Questions|Practice questions]] · [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] →

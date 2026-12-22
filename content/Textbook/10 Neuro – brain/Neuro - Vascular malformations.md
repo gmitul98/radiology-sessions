@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 5 of 16*
 
-← [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] →
+← [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Vascular malformations - Questions|Practice questions]] · [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Vascular malformations|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Vascular malformations|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Vascular malformations - Questions|Question bank (8)]]
 
 > [!summary] If you remember nothing else
 > - **Split the malformations by flow.** High flow (shunting) = **AVM** and **dural AVF**. Low flow (no shunting) = **cavernoma**, **DVA**, **capillary telangiectasia**.
@@ -39,7 +39,7 @@ cssclasses: [textbook, sys-neuro]
 ## 1. How to sort vascular malformations
 *Core Rad p. 686 · CTC p. 232*
 
-The first question for any vascular malformation is **whether it shunts arterial blood directly into veins**.
+First: **does it shunt arterial blood directly into veins?**
 
 - **High-flow lesions (with shunting):** arteriovenous malformation (AVM) and dural arteriovenous fistula (dAVF). These show up on angiography because veins fill early.
 - **Low-flow lesions (without shunting):** cavernous malformation, developmental venous anomaly (DVA), and capillary telangiectasia. Cavernomas and telangiectasias are **angiographically occult**.
@@ -72,7 +72,7 @@ An **AVM is a congenital high-flow malformation** in which arteries connect dire
 - An **AVM replaces rather than displaces brain**, so it causes **little mass effect**.
 - Uncommonly, a freshly bled AVM is **angiographically occult** because the hematoma compresses the malformed vessels. Re-image after the hematoma resolves.
 
-The case below shows all the stages of the workup: the bleed on CT, the tangle on CTA, then the nidus and early draining vein on catheter angiography.
+Workup: the bleed on CT, the tangle on CTA, then the nidus and early draining vein on catheter angiography.
 
 > [!figure|panels] Figure 88.1
 > ![[CR p686 fig1.jpg|520]] ![[CR p686 fig2.jpg|520]]
@@ -111,7 +111,7 @@ The **Spetzler-Martin scale** grades **surgical risk** using three things: **siz
 > **Pedicle (flow-related) aneurysm:** found on an **artery feeding the AVM** in about **15%**. Because it is high flow, it may be **more likely to bleed than the AVM itself**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **AVM calcification** sits in the tortuous veins or the nidus. A tangle of flow voids plus calcification plus gliotic, atrophic neighboring brain is the classic picture.
+> **AVM calcification** sits in the tortuous veins or the nidus. Classic: tangle of flow voids plus calcification plus gliotic, atrophic neighboring brain.
 
 ---
 
@@ -138,13 +138,13 @@ A complex group of high-flow lesions with **shunts between meningeal arterioles 
 > **Dural AVFs are acquired, classically after dural venous sinus thrombosis.** They can be **occult on MRI/MRA**, so if suspicion is high, go to **catheter angiography**. Classic symptom: **pulsatile tinnitus**, especially with a **sigmoid sinus** fistula.
 
 > [!nextstep] Next step · Crack the Core
-> **Bleeding risk in a dAVF = direct cortical venous drainage.** And trivia: **spinal dural AVFs are the most common AVF overall**; the history is **gradual onset of leg weakness** in an older man.
+> **Bleeding risk in a dAVF = direct cortical venous drainage.** **Spinal dural AVFs are the most common AVF overall**; the history is **gradual onset of leg weakness** in an older man.
 
 ### Carotid-cavernous fistula (CCF)
 A subtype of dAVF. It is **often traumatic**, creating a fistula between the **cavernous ICA and the cavernous sinus**. Arterialized flow backs up into the **superior ophthalmic vein**, which enlarges, and the cavernous sinus bulges. Symptoms are ocular: **proptosis** and **cranial nerve palsies**.
 
 > [!pearl] Pearl · Crack the Core
-> **CCF comes in two flavors.** **Direct:** traumatic, a hole between the cavernous ICA and the sinus. **Indirect:** spontaneous, classically in a **postmenopausal woman**, a dural shunt from ECA meningeal branches into the cavernous sinus. Buzzword: **pulsatile exophthalmos** with an **enlarged superior ophthalmic vein**.
+> **CCF has two types.** **Direct:** traumatic, a hole between the cavernous ICA and the sinus. **Indirect:** spontaneous, classically in a **postmenopausal woman**, a dural shunt from ECA meningeal branches into the cavernous sinus. Buzzword: **pulsatile exophthalmos** with an **enlarged superior ophthalmic vein**.
 
 ### Vein of Galen malformation
 A malformation made of **arteriovenous fistulas from thalamoperforator (choroidal) branches into the deep venous system**. The huge midline "vein of Galen" is actually an enlarged **median prosencephalic vein**, an embryonic precursor.
@@ -200,7 +200,7 @@ A giant cavernoma can look like a hemorrhagic tumor; the complete hemosiderin ri
 > **Cavernoma = "popcorn" with a peripheral rim of hemosiderin, best seen on gradient.** A **fluid-fluid level** inside suggests recent intralesional bleeding. They ooze rather than bleed catastrophically. Multiple lesions are more common in **Hispanic** families.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic gamesmanship: they show you a cavernoma and a DVA right next to it.** If a DVA has signs of old blood (blooming), there is probably a cavernoma beside it.
+> **Cavernoma with an adjacent DVA.** If a DVA has signs of old blood (blooming), there is probably a cavernoma beside it.
 
 > [!pearl] Pearl · Crack the Core
 > **Radiation-induced vascular malformations** are cavernomas and capillary telangiectasias. The classic history is a child who had **whole-brain radiation for ALL**, now with new **blooming foci on GRE/SWI**.
@@ -245,7 +245,7 @@ An **asymptomatic** lesion of **dilated capillaries with normal brain in between
 > Capillary telangiectasia: Axial post-contrast T1-weighted MRI (top image) shows faint focal enhancement in the dorsal pons with associated susceptibility artifact on the SWI image (bottom image) (arrows). <span class="fig-src">Core Radiology, p. 690</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Classic look: a single faint "brush-like" or stippled enhancing lesion in the pons** that darkens on gradient and disappears on T2/FLAIR. It's an incidental finding; don't call it tumor.
+> **A single faint "brush-like" or stippled enhancing lesion in the pons** that darkens on gradient and disappears on T2/FLAIR. It's an incidental finding; don't call it tumor.
 
 <div class="tbl-cap"><b>Table 88.5</b></div>
 
@@ -285,4 +285,4 @@ An **asymptomatic** lesion of **dilated capillaries with normal brain in between
 
 ---
 
-← [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] →
+← [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Vascular malformations - Questions|Practice questions]] · [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] →

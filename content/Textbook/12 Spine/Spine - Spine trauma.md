@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 7 of 8*
 
-← [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Postoperative spine imaging|12.8 Postoperative spine imaging]] →
+← [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine trauma - Questions|Practice questions]] · [[Spine - Postoperative spine imaging|12.8 Postoperative spine imaging]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Spine trauma|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#19 Spine Trauma|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Spine trauma|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#19 Spine Trauma|CTC]] · Questions: [[Spine - Spine trauma - Questions|Question bank (11)]]
 
 > [!summary] If you remember nothing else
 > - **Three columns (Denis):** one column broken = usually stable; **two or more = unstable**. The **middle column** is the posterior vertebral body wall and posterior disc, so a **burst fracture (anterior + middle) is unstable** while a simple compression fracture (anterior only) is not.
@@ -54,7 +54,7 @@ The **Denis three-column model** divides the spine into three vertical columns. 
 | **Middle** | Posterior vertebral body and disc (the posterior cortex) | Posterior longitudinal ligament (PLL) |
 | **Posterior** | Posterior elements and facets | **Posterior ligamentous complex**: ligamentum flavum, interspinous ligament, supraspinous ligament |
 
-Books disagree on whether the middle column is the back half or the back third of the body. What matters is that **the posterior vertebral cortex and posterior disc are in the middle column.** So:
+Books disagree on whether the middle column is the back half or the back third of the body; **the posterior vertebral cortex and posterior disc are in the middle column.** So:
 - **Anterior compression fracture:** anterior column only, stable.
 - **Burst fracture:** anterior and middle columns, **unstable**.
 - Worse injuries (Chance, fracture-dislocations) take out all three.
@@ -69,7 +69,7 @@ Books disagree on whether the middle column is the back half or the back third o
 >
 > The three columns drawn as vertical bars: anterior (A) and middle (M) over the vertebral bodies, posterior (P) over the posterior elements. Instability is suggested when all three, or two contiguous columns, are broken. <span class="fig-src">Crack the Core, p. 289</span>
 
-The Denis model is still a good way to think, but it has been replaced in practice by the **SLICS/TLICS scores** and the **AO Spine classification** (below).
+The Denis model has been replaced in practice by the **SLICS/TLICS scores** and the **AO Spine classification** (below).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Radiographic red flags for instability:** acute segmental kyphosis **>11°**, acute anterolisthesis **>3–4 mm**, or gross motion on flexion-extension views.
@@ -124,7 +124,7 @@ Core Rad's overview drawing groups the classic cervical fractures by level and m
 *Core Rad p. 899 · CTC p. 290*
 
 ### Who needs imaging
-Per the ACR criteria for suspected spine trauma (age 16 and older): **if the patient doesn't meet NEXUS or Canadian C-spine Rule criteria, no imaging is needed.** There is no role for "just get a film" in low-energy trauma.
+Per the ACR criteria for suspected spine trauma (age 16 and older): **if the patient doesn't meet NEXUS or Canadian C-spine Rule criteria, no imaging is needed.**
 
 - **CT is the first test** when imaging is indicated. It is more sensitive than radiographs and has largely replaced them.
 - **MRI** is for suspected **cord injury, cord compression, or ligament injury**. It is worse than CT for fractures and shouldn't be first.
@@ -143,7 +143,7 @@ Per the ACR criteria for suspected spine trauma (age 16 and older): **if the pat
 > **You can't clinically clear an intoxicated patient** under NEXUS. Diving into a shallow pool is the classic "dangerous mechanism" (axial load).
 
 ### SLICS
-The **Subaxial Injury Classification and Severity scale** scores three things: **injury morphology, the discoligamentous complex, and neurologic status.** **More than 4 points usually means surgery.** You don't need to memorize the points.
+The **Subaxial Injury Classification and Severity scale** scores three things: **injury morphology, the discoligamentous complex, and neurologic status.** **More than 4 points usually means surgery.**
 
 ---
 
@@ -167,7 +167,7 @@ An **axial blow to the top of the head** (diving into shallow water) blows out t
 > Jefferson fracture: axial CT shows a fracture of the anterior arch of C1 near the midline (yellow arrow) and bilateral posterior arch fractures (red arrows). <span class="fig-src">Core Radiology, p. 900</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Jefferson fractures rarely injure the cord**, because the ring blows outward and the canal gets bigger. **About a third also have a C2 fracture**, so keep looking.
+> **Jefferson fractures rarely injure the cord**, because the ring blows outward and the canal gets bigger. **About a third also have a C2 fracture**.
 
 ---
 
@@ -313,7 +313,7 @@ One facet joint dislocates from **hyperflexion with rotation** (rotation is towa
 **Non-traumatic rotatory subluxation of C1–C2** caused by nearby inflammation, most often after **pharyngitis or a retropharyngeal abscess.**
 
 > [!pitfall] Pitfall · Crack the Core
-> **Atlantoaxial rotatory subluxation without a fracture happens in children** (stuck in a "cock-robin" torticollis position) but essentially **never in an adult** unless they have Down syndrome or rheumatoid arthritis. Don't call it just because an adult's head is turned in the scanner. Laxity of the transverse ligament (wide ADI) is the classic Down syndrome and juvenile RA association.
+> **Atlantoaxial rotatory subluxation without a fracture happens in children** (stuck in a "cock-robin" torticollis position) but essentially **never in an adult** unless they have Down syndrome or rheumatoid arthritis. Laxity of the transverse ligament (wide ADI) is the classic Down syndrome and juvenile RA association.
 
 ---
 
@@ -337,7 +337,7 @@ The length of cord edema correlates with outcome, but **the single most importan
 | **Posterior cord** | Hyperextension (uncommon) | Proprioception and vibration lost |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Anterior cord syndrome is "the really bad one,"** and it is why flexion injuries are feared: motor and pain/temperature tracts are gone while dorsal column sensation survives.
+> **Anterior cord syndrome is "the really bad one":** motor and pain/temperature tracts are gone while dorsal column sensation survives.
 
 ---
 
@@ -398,12 +398,12 @@ The **seat belt fracture**: a **flexion-distraction** injury from sudden deceler
 ## 10. AO Spine classification
 *Core Rad pp. 904–905*
 
-Each system improved on the one before:
+Comparison:
 - **Denis:** fracture morphology only. Ignores mechanism and neurologic status.
 - **SLICS / TLICS:** add neurologic status, but not patient-specific factors.
 - **AO Spine:** combines **(1) fracture morphology, (2) neurologic status, and (3) patient-specific clinical modifiers.** Modifiers include injuries that change treatment (ligament injury, vascular injury), serious comorbidities, and underlying bone disease such as **AS or DISH making the spine rigid**.
 
-AO Spine has four separate schemes: **upper cervical, subaxial cervical, thoracolumbar, and sacral (with coccyx)**. In each, morphology is ranked by increasing severity and instability. The details are beyond what you need; the letters are worth knowing:
+AO Spine has four separate schemes: **upper cervical, subaxial cervical, thoracolumbar, and sacral (with coccyx)**. In each, morphology is ranked by increasing severity and instability.
 
 <div class="tbl-cap"><b>Table 114.8</b></div>
 
@@ -445,4 +445,4 @@ The **anterior tension band** is the anterior longitudinal ligament; the **poste
 
 ---
 
-← [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Postoperative spine imaging|12.8 Postoperative spine imaging]] →
+← [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine trauma - Questions|Practice questions]] · [[Spine - Postoperative spine imaging|12.8 Postoperative spine imaging]] →

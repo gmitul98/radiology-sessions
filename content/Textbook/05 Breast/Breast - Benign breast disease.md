@@ -18,7 +18,7 @@ cssclasses: [textbook, sys-breast]
 [[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Breast]] · Index: [[Catalog/CR 05 - Breast Imaging#Benign breast disease|Core Rad]] · [[Catalog/CTC2 - Breast|CTC]]
 
 > [!summary] If you remember nothing else
-> - **Fibrocystic change** is basically normal physiology; it is **never diagnosed by imaging alone** and matters only because it makes cysts and calcifications. **Sclerosing adenosis** can mimic **DCIS calcifications**.
+> - **Fibrocystic change** is basically normal physiology; it is **never diagnosed by imaging alone**; it produces cysts and calcifications. **Sclerosing adenosis** can mimic **DCIS calcifications**.
 > - **Mastitis** = lactating (or diabetic) woman, painful red breast, *S. aureus*. **Abscess** = subareolar complex collection with a hypervascular rim; treat with **ultrasound-guided aspiration plus antibiotics**.
 > - **A red swollen breast in a non-lactating woman is inflammatory cancer until proven otherwise.** No response to antibiotics → **skin punch biopsy**.
 > - **Granulomatous mastitis** (young, previously lactated women) and **diabetic mastopathy** (long-standing type 1 diabetes) **mimic cancer and need biopsy**.
@@ -39,10 +39,10 @@ cssclasses: [textbook, sys-breast]
 ### Fibrocystic change
 Fibrocystic change is **essentially a normal pattern of breast physiology**, almost always in **premenopausal** women. It causes **cyclical pain**, sometimes with a palpable lump.
 
-The imaging findings are nonspecific, and **the diagnosis is never made on imaging alone**. Its only importance to the radiologist is that it produces findings that trigger workup: **cysts and calcifications** (often amorphous or coarse heterogeneous).
+The imaging findings are nonspecific, and **the diagnosis is never made on imaging alone**. It produces findings that trigger workup: **cysts and calcifications** (often amorphous or coarse heterogeneous).
 
 ### Sclerosing adenosis
-A **benign proliferative lesion**: lobular hyperplasia plus fibrous tissue that distorts the glands. Its imaging importance is that it can **mimic DCIS with microcalcifications** (it can also produce distortion).
+A **benign proliferative lesion**: lobular hyperplasia plus fibrous tissue that distorts the glands. Can **mimic DCIS with microcalcifications** (it can also produce distortion).
 
 > [!pearl] Pearl · Crack the Core
 > **Cyclical breast pain is normal** (worst late in the luteal phase) and bilateral cyclical pain **needs no imaging**. **Perimenopause** (more progesterone exposure) is the peak time for **breast pain, fibrocystic change, and cyst formation.**
@@ -63,7 +63,7 @@ Infection of the breast, most often **Staphylococcus aureus**. Typically in **nu
 - **Main differential: inflammatory carcinoma.** If they can't be separated clinically or on imaging, do a **skin punch biopsy**.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Mastitis is painful; inflammatory breast cancer is often painless** despite the red, peau d'orange skin. The test writer will try to make you say mastitis in a non-lactating woman. Don't: **a breast that doesn't respond to antibiotics gets a skin biopsy.**
+> **Mastitis is painful; inflammatory breast cancer is often painless** despite the red, peau d'orange skin. **A breast that doesn't respond to antibiotics gets a skin biopsy.**
 
 <div class="tbl-cap"><b>Table 41.1</b></div>
 
@@ -92,7 +92,7 @@ A **walled-off collection of pus**, most often **subareolar**. Clinically: focal
 > **The swollen red breast has a two-item differential:** (1) mastitis/abscess, (2) inflammatory breast cancer. If ultrasound shows a **multiloculated collection**, drain it and give antibiotics; if it shows **only skin thickening**, give antibiotics and **biopsy if there's incomplete response in 1–2 weeks**.
 
 > [!pearl] Pearl · Crack the Core
-> **Bilateral, non-red breast edema and trabecular thickening is usually benign:** congestive heart failure or renal failure (worst in the dependent breast). On the exam it will be **bilateral**; a red, unilateral breast is a different story.
+> **Bilateral, non-red breast edema and trabecular thickening is usually benign:** congestive heart failure or renal failure (worst in the dependent breast). On the exam it will be **bilateral**.
 
 ### Idiopathic granulomatous mastitis
 A rare inflammatory disease of **young, reproductive-age women who have lactated before**. Hormones probably contribute; some cases are an indolent ***Corynebacterium*** infection.

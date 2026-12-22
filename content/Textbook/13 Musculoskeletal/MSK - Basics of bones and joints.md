@@ -40,7 +40,7 @@ From the end of the bone toward the middle:
 - **Metaphysis:** the flared part just on the shaft side of the physis.
 - **Diaphysis:** the shaft.
 
-Knowing these zones matters later, because bone tumors and infections each prefer a particular zone (see [[MSK - Bone tumors]]).
+Bone tumors and infections each prefer a particular zone (see [[MSK - Bone tumors]]).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **The metaphysis is the fastest-growing part of the bone and has the richest blood supply**, which is why **metastases and infection** favor it. Most cystic bone lesions arise there too.

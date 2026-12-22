@@ -11,7 +11,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 14 of 18*
 
-← [[GU - Renal transplant|3.13 Renal transplant]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] →
+← [[GU - Renal transplant|3.13 Renal transplant]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Stone composition and medullary sponge kidney - Questions|Practice questions]] · [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] →
+
+Questions: [[GU - Stone composition and medullary sponge kidney - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Calcium oxalate is the commonest stone (~75%).** Struvite = infection + women + staghorn. Cystine = inherited metabolic disease. Indinavir = invisible even on CT.
@@ -34,7 +36,7 @@ cssclasses: [textbook, sys-gu]
 ## 1. What stones are made of
 *CTC p. 372*
 
-[[GU - Kidneys]] covers which stones show on radiographs and CT. Here is the composition trivia that sits next to it.
+[[GU - Kidneys]] covers which stones show on radiographs and CT.
 
 <div class="tbl-cap"><b>Table 156.1</b> Stone types</div>
 
@@ -67,7 +69,7 @@ Size is the main predictor of whether a ureteral stone will pass on its own:
 - **1 cm or larger:** high chance it will **not** pass and will need intervention.
 - Stones in between are a gray zone; location matters too (distal stones pass more easily).
 
-So always **measure the stone** and say where it is. Stones tend to stick at the three narrow points: the UPJ, where the ureter crosses the iliac vessels at the pelvic brim, and the UVJ ([[GU - Ureter]]).
+**Measure the stone** and give its location. Stones tend to stick at the three narrow points: the UPJ, where the ureter crosses the iliac vessels at the pelvic brim, and the UVJ ([[GU - Ureter]]).
 
 ---
 
@@ -76,15 +78,15 @@ So always **measure the stone** and say where it is. Stones tend to stick at the
 
 Uric acid crystallizes when the urine is **acidic**. Obese and diabetic patients run more acidic urine, so they form more uric acid stones.
 
-This is the one stone type that can be treated without a procedure. **Alkalinizing the urine** with **potassium citrate** (or sodium bicarbonate) dissolves uric acid stones, and they rarely need lithotripsy or ureteroscopy. Changing urine pH does nothing to a calcium stone.
+**Alkalinizing the urine** with **potassium citrate** (or sodium bicarbonate) dissolves uric acid stones, and they rarely need lithotripsy or ureteroscopy. Changing urine pH does nothing to a calcium stone.
 
-That is why identifying uric acid on imaging matters, and why it is tested:
+Identifying uric acid on imaging:
 
 - **Attenuation usually below about 500 HU.**
 - **Dual-energy CT:** uric acid is made of light elements (H, C, N, O), so its HU barely changes between 80 and 140 kVp (low/high ratio about 1.1; if anything slightly higher at 140). Calcium, phosphorus, magnesium, and sulfur stones attenuate more at 80 kVp. Approximate ratios: **uric acid ~1.1, cystine ~1.25, calcium >1.25**.
 
 > [!pearl] Pearl · Crack the Core
-> **Non-uric acid stones are brighter at 80 kVp than at 140 kVp. Uric acid stones look about the same at both.** That single fact changes management from lithotripsy to a pill.
+> **Non-uric acid stones are brighter at 80 kVp than at 140 kVp. Uric acid stones look about the same at both.**
 
 ---
 
@@ -92,8 +94,6 @@ That is why identifying uric acid on imaging matters, and why it is tested:
 *CTC p. 373*
 
 Medullary sponge kidney is a **congenital, cystic dilation of the collecting ducts in the papillae**. Urine stagnates in the dilated tubules and calcium precipitates there, so it is one of the leading causes of **medullary nephrocalcinosis** (with hyperparathyroidism, distal RTA, and furosemide in infants).
-
-What to recognize:
 
 - On excretory images, contrast fills the dilated ducts as **brush-like streaks in the papillae** ("paintbrush"), and small calcifications cluster in the pyramids.
 - It is often **asymmetric, segmental, or even unilateral**, unlike the diffuse symmetric pattern of metabolic causes.
@@ -106,11 +106,11 @@ What to recognize:
 > Cartoon of a kidney on CT with clusters of small calcifications confined to the medullary pyramids, the pattern of medullary nephrocalcinosis. One-sided, patchy clusters like this suggest medullary sponge kidney. <span class="fig-src">Crack the Core, p. 373</span>
 
 ### Associations
-Because the defect is a dilated tubule, it travels with other conditions of ectatic ducts or overgrowth:
+Associations (conditions of ectatic ducts or overgrowth):
 
 - **Ehlers-Danlos syndrome** (connective tissue weakness)
 - **Caroli disease** (ectatic bile ducts; see [[GI - Biliary imaging]])
-- **Beckwith-Wiedemann syndrome** (hemihypertrophy and organomegaly) — the least intuitive, so the one most likely to be asked
+- **Beckwith-Wiedemann syndrome** (hemihypertrophy and organomegaly)
 
 > [!pitfall] Pitfall · Crack the Core
 > Unilateral, faint medullary calcification is **medullary sponge kidney** until proven otherwise. Dense, symmetric calcification of every pyramid points to a **metabolic** cause (hyperparathyroidism, distal RTA).
@@ -122,9 +122,9 @@ Because the defect is a dilated tubule, it travels with other conditions of ecta
 
 In severely immunocompromised patients (classically AIDS, and historically those on inhaled pentamidine prophylaxis, which protects only the lungs), *Pneumocystis jirovecii* can spread outside the chest. In the kidney it leaves **fine, punctate calcifications, mostly in the cortex**. The same infection calcifies the spleen, liver, and lymph nodes ([[GI - Spleen]]).
 
-It matters because it **mimics cortical nephrocalcinosis**. The usual causes of cortical calcification are acute cortical necrosis (after shock or obstetric hemorrhage), chronic glomerulonephritis, chronic transplant rejection, and Alport syndrome. If the patient has AIDS and the spleen also has tiny calcifications, think Pneumocystis.
+It **mimics cortical nephrocalcinosis**. The usual causes of cortical calcification are acute cortical necrosis (after shock or obstetric hemorrhage), chronic glomerulonephritis, chronic transplant rejection, and Alport syndrome. If the patient has AIDS and the spleen also has tiny calcifications, think Pneumocystis.
 
-Also remember that **TB** can calcify the kidney in almost any pattern, up to the fully calcified "putty kidney."
+**TB** can calcify the kidney in almost any pattern, up to the fully calcified "putty kidney."
 
 ---
 
@@ -152,4 +152,4 @@ Also remember that **TB** can calcify the kidney in almost any pattern, up to th
 
 ---
 
-← [[GU - Renal transplant|3.13 Renal transplant]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] →
+← [[GU - Renal transplant|3.13 Renal transplant]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Stone composition and medullary sponge kidney - Questions|Practice questions]] · [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] →

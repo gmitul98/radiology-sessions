@@ -7,163 +7,163 @@ id: M281
 system: Head & Neck
 topics: ["Floor of mouth infection and infectious lymphadenitis", "Deep neck abscesses"]
 parts: [B261, S43]
-minutes: 14
+minutes: 10
 knowledge: "[[Head & Neck - Neck infections and inflammation]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Floor of mouth infection, deep neck abscesses and infected nodes
+# Head & Neck: Floor of mouth infection, deep neck abscesses, infected nodes
 
-⏱ about 14 minutes · Session 365 of 398 · Thu May 18, 2028 · Full notes: [[Head & Neck - Neck infections and inflammation#1. Floor of mouth infection|Floor of mouth infection]] · [[Head & Neck - Neck infections and inflammation#2. Pharyngeal and deep space abscesses|Deep space abscesses]] · [[Head & Neck - Neck infections and inflammation#3. Lemierre syndrome|Lemierre syndrome]] · [[Head & Neck - Neck infections and inflammation#4. Infectious lymphadenitis|Infectious lymphadenitis]]
+Session 365 of 398 · Thu May 18, 2028 · ~10 min · Notes: [[Head & Neck - Neck infections and inflammation#1. Floor of mouth infection|Floor of mouth infection]] · [[Head & Neck - Neck infections and inflammation#2. Pharyngeal and deep space abscesses|Deep space abscesses]] · [[Head & Neck - Neck infections and inflammation#3. Lemierre syndrome|Lemierre syndrome]] · [[Head & Neck - Neck infections and inflammation#4. Infectious lymphadenitis|Infectious lymphadenitis]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-Days after a lower molar was pulled, a patient has a hard, swollen floor of mouth and is struggling to breathe. Contrast CT (left) and a matching drawing (right):
+**Case 1.** Axial contrast CT (left) and diagram (right).
 
 ![[CTC2 p257 d3 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the dark material at the arrow?
-2. Which spaces are involved?
-3. Name the diagnosis and the first priority.
+Dark material at arrow? Spaces? Dx and priority?
 
-> [!success]- Answer (tap to open)
-> **Ludwig angina.**
-> 1. **Gas** (arrow) tracking through swollen, stranded floor-of-mouth tissue.
-> 2. The **sublingual** space (above the mylohyoid) and the **submandibular** space (below it), as the drawing shows; the submental space can join in, often on both sides.
-> 3. The swollen floor can **shove the tongue back**, so **securing the airway comes first**. Most cases start from a **tooth**.
+> [!success]- Answer
+> **Ludwig angina**
+> - Gas (arrow) in swollen floor of mouth
+> - Sublingual (above mylohyoid) + submandibular (below) ± submental, often bilateral
+> - Tongue pushed back → **airway first**
+> - Usually odontogenic
 >
-> *Image: Crack the Core Vol 2, p. 257*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/ludwig-angina-5)
+> *CTC2 p257* · [Radiopaedia](https://radiopaedia.org/cases/ludwig-angina-5)
 
-### Case 2
-
-A 3-year-old has fever, drooling and a stiff neck after a sore throat. Lateral neck radiograph, neck extended:
+**Case 2.** Lateral neck radiograph.
 
 ![[CR p855 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is abnormal (arrows)?
-2. What thresholds do you use, at C2 and C6?
-3. What's the likely diagnosis, and how did it start?
-4. Next step, and where else must you look on it?
+Abnormality (arrows)? Thresholds? Dx, source? Next step?
 
-> [!success]- Answer (tap to open)
-> **Retropharyngeal abscess.**
-> 1. **The prevertebral soft tissue is markedly thickened** (arrows), pushing the airway forward.
-> 2. **Over 6 mm at C2 or over 22 mm at C6** is too wide. A flexed or rotated film can fake it, so repeat with the neck extended first.
-> 3. **Retropharyngeal abscess.** In children, pharyngitis drains to the retropharyngeal nodes, which suppurate and rupture into the space. In adults the usual cause is a fish bone or instrumentation.
-> 4. **Contrast CT**, to show a rim-enhancing collection. **Look down into the mediastinum**: the danger space carries pus into the chest.
+> [!success]- Answer
+> **Retropharyngeal abscess**
+> - Marked prevertebral soft-tissue thickening (arrows)
+> - Over 6 mm at C2, over 22 mm at C6; flexion fakes it → repeat extended
+> - Child: pharyngitis → retropharyngeal nodes suppurate, rupture; adult: fish bone, instrumentation
+> - Next: contrast CT (rim-enhancing collection); check mediastinum (danger space)
 >
-> *Image: Core Radiology 2e, p. 855*
->
-> [See a peritonsillar abscess case on Radiopaedia](https://radiopaedia.org/cases/peritonsillar-abscess-9)
+> *CR 2e p855* · [Radiopaedia (peritonsillar abscess)](https://radiopaedia.org/cases/peritonsillar-abscess-9)
 
 ---
 
-## The one idea (about 1 min)
+## Floor of mouth infection
 
-Name a neck infection by **its space**, because the space predicts the danger:
-
-- **Floor of the mouth:** **Ludwig angina**, from a tooth, threatens the airway.
-- **Around the tonsil:** **peritonsillar**, which can spread sideways and start Lemierre.
-- **Behind the pharynx in the midline:** **retropharyngeal**, which threatens the airway and the mediastinum.
-- **In a node:** sort by **pain, side and level**; painless, bilateral, necrotic **level V** nodes point to **TB**, not to an ordinary bacterial node.
+- **Ludwig angina**: floor-of-mouth cellulitis; submental, sublingual, submandibular, often bilateral
+- Imaging: stranding, swelling ± gas/abscess
+- **Mylohyoid line**: anterior teeth (roots above) → sublingual; 2nd/3rd molars (roots below) → submandibular
 
 > [!tip] Crack the Core
-> **Retropharyngeal infection usually spreads from the tonsils.** Always **look down into the mediastinum** through the **danger space**. **Delayed images help separate phlegmon from a drainable abscess.**
+> Ludwig: usually dental; both sublingual + submandibular; expect gas everywhere. More common after extraction than from intact tooth
 
 ---
 
-## Floor of mouth infection (about 1 min)
-
-**The mylohyoid line decides where dental pus goes.** Roots of the **front teeth** sit above the line and drain into the **sublingual** space; roots of the **2nd and 3rd molars** sit below it and drain into the **submandibular** space. Ludwig angina is the aggressive version that fills **both**.
-
-> [!tip] Crack the Core
-> Ludwig angina usually starts as a **dental infection** and spreads through **both the sublingual and submandibular spaces**. If an exam shows you one, expect **gas everywhere**. Infection is more likely **after an extraction** than from an intact tooth.
-
----
-
-## Pharyngeal and deep space abscesses (about 2 min)
-
-Moving back from the floor of the mouth to the pharynx, the key film in a child is the lateral neck.
+## Pharyngeal and deep space abscesses
 
 ![[CTC1 p178 d2 crop.jpg|520]]
 
-*The four things to weigh on a child's lateral neck film: epiglottitis (a thumb-shaped epiglottis), retropharyngeal abscess (prevertebral tissue over 6 mm at C2 or over 22 mm at C6, then CT), big adenoids, and exudative tracheitis (a linear membrane inside the trachea).*
+- Child lateral neck: epiglottitis (thumb), RPA (over 6 mm C2 / 22 mm C6 → CT), large adenoids, exudative tracheitis (linear membrane, usually staph)
 
-On CT, a true retropharyngeal abscess is a **rim-enhancing midline collection**. Smooth fluid **without an enhancing wall** is edema or effusion, and a **suppurative node** sits off to the side (node of Rouvière).
-
-## Lemierre syndrome (about 1 min)
-
-A peritonsillar infection can spread into the tonsillar veins and the internal jugular vein.
+*CTC1 p178*
 
 > [!tip] Crack the Core
-> **Lemierre = jugular thrombophlebitis + septic lung emboli after a sore throat.** After finding the jugular clot, **look at the lungs**. The bug is ***Fusobacterium necrophorum***.
+> Pseudothickening (flexed, not true lateral) → repeat extended; real → CT
 
-## Infectious lymphadenitis (about 1 min)
+> [!tip] Crack the Core
+> RP infection usually spreads from tonsils; check mediastinum via danger space; delayed images separate phlegmon from abscess
 
-Infected nodes are the last group. The note has no node images for this section, so use the node table below as a recall drill: cover the right column and name the clue.
+| | RP abscess | Suppurative RP node | RP edema/effusion |
+| --- | --- | --- | --- |
+| Position | Midline, side to side | Lateral (Rouvière) | Midline, smooth |
+| Wall | Rim-enhancing, irregular | Round rim-enhancing node | No enhancing wall |
+| Meaning | Drain; check mediastinum | Antibiotics; may rupture | Reactive (longus colli tendinitis, IJ thrombosis) |
 
-**TB vs metastatic SCC** is the pair people mix up, since both can look like necrotic nodes. **Location and symmetry** break the tie. TB favors **both sides** and the **posterior triangle**; SCC favors **one side**, in the **jugular chain (II to IV)**, matching a mucosal primary. Calcified nodes after therapy point back to TB.
+- **Peritonsillar abscess**: pus between tonsil and capsule; "hot potato" voice; → parapharyngeal, Lemierre
 
-Cat scratch disease is usually benign, but it can rarely progress to **encephalopathy or neuropathy**.
+| | Peritonsillar | Retropharyngeal | Ludwig |
+| --- | --- | --- | --- |
+| Space | Around palatine tonsil | Midline behind pharynx | Sublingual + submandibular |
+| Source | Tonsillitis | Kids: pharyngitis; adults: fish bone, instrumentation | Teeth |
+| Danger | Parapharyngeal, Lemierre | Airway, mediastinitis | Airway |
+
+> [!tip] Crack the Core
+> Grisel: torticollis from atlantoaxial subluxation after H&N surgery or RP infection
 
 ---
 
-## Lookalikes (about 3 min)
+## Lemierre syndrome
 
-### In the pharynx and neck
+- Tonsillar/peritonsillar vein thrombophlebitis → IJ
+- Healthy teens/young adults after pharyngitis, tonsillitis, PTA, ENT surgery
+- *Fusobacterium necrophorum*
+- Enlarged thrombosed veins, enhancing walls; septic emboli (peripheral, cavitating)
 
-| Image | Diagnosis | What gives it away |
+> [!tip] Crack the Core
+> Jugular clot after sore throat → look at lungs; septic emboli + pharyngitis → image neck veins
+
+---
+
+## Infectious lymphadenitis
+
+| | TB adenitis | Metastatic SCC | Cat scratch | Reactive/bacterial |
+| --- | --- | --- | --- | --- |
+| Pain | Painless | Painless | Tender | Tender |
+| Location | Bilateral, level V | Ipsilateral, II–IV | Regional (axillary, cervical) | Drains infection |
+| Look | Necrotic, multiloculated, ring-enhancing; little stranding | Necrotic, may invade | Enlarged ± suppurate | Enlarged ± suppurate, stranding |
+| Later | Calcifies after Rx; skin sinus tracts | Grows | Resolves | Resolves |
+
+- TB (scrofula): often Asian descent
+- Cat scratch: *Bartonella henselae*; rarely encephalopathy, neuropathy
+
+---
+
+## Lookalikes: pharynx and neck
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Peritonsillar abscess** | Pus **between the tonsil and its capsule** after tonsillitis; muffled **"hot potato" voice**. Can spread to the parapharyngeal space. |
-| ![[CR p855 fig2.jpg\|240]] | **Retropharyngeal abscess** | **Rim-enhancing midline collection** behind the pharynx (arrows), filling the space side to side and effacing the oropharynx. |
-| — | **Retropharyngeal edema / effusion** | Smooth midline fluid with **no enhancing wall**; reactive, e.g. calcific tendinitis of longus colli or IJ thrombosis. Not drained. |
-| — | **Suppurative retropharyngeal node** | Sits **laterally** (node of Rouvière) as a round rim-enhancing node, often treated with antibiotics. |
-| — | **Lemierre syndrome** | After a sore throat: **thrombosed, enhancing tonsillar veins and IJ**, plus **septic lung emboli** (peripheral, often cavitating nodules). |
+| — | **Peritonsillar abscess** | Tonsil–capsule pus; hot potato voice |
+| ![[CR p855 fig2.jpg\|240]] | **RP abscess** | Rim-enhancing midline collection (arrows), effaces oropharynx |
+| — | **RP edema** | Smooth, no enhancing wall |
+| — | **Suppurative RP node** | Lateral, round, rim-enhancing |
+| — | **Lemierre** | Thrombosed tonsillar veins/IJ + septic emboli |
 
-*Image: Core Radiology 2e, p. 855.*
+*CR 2e p855*
 
-### Necrotic or enlarged neck nodes
+## Lookalikes: necrotic nodes
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **TB adenitis (scrofula)** | **Painless**, **bilateral**, necrotic, often multiloculated ring-enhancing nodes in the **posterior triangle (level V)**; little stranding for their size. Later: **skin sinus tracts** and **calcification after treatment**. |
-| — | **Metastatic SCC** | Painless, on the **same side as the primary**, levels **II to IV**; necrotic and may invade; keeps growing. |
-| — | **Cat scratch disease** | **Tender** nodes draining the scratch (often axillary or cervical); *Bartonella henselae*; usually settles on its own. |
-| — | **Reactive or bacterial nodes** | **Tender**, drain a nearby infection, may suppurate with surrounding stranding; resolve. |
+| — | **TB** | Painless, bilateral, level V; calcify after Rx |
+| — | **Metastatic SCC** | Ipsilateral II–IV; grows |
+| — | **Cat scratch** | Tender, regional to scratch |
+| — | **Reactive** | Tender, drains infection, resolves |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- An infected lower incisor causes a floor-of-mouth abscess. Which space is it in, sublingual or submandibular?
-> **Sublingual**; front-tooth roots sit above the mylohyoid line.
+> [!question]- Infected lower incisor: sublingual or submandibular?
+> Sublingual (roots above mylohyoid line)
 
-> [!question]- After an extraction, CT shows gas in the sublingual and submandibular spaces and the patient is stridorous. What comes first?
-> **Airway protection**; this is Ludwig angina, and the tongue can be pushed back into the airway.
+> [!question]- Post-extraction, gas in sublingual + submandibular spaces, stridor. First?
+> Airway (Ludwig angina)
 
-> [!question]- A toddler's lateral film, taken with the neck flexed, shows 12 mm of prevertebral tissue at C2. Next step?
-> **Repeat the film with the neck extended.** Flexion causes pseudothickening; if it's still thick, get a contrast CT.
+> [!question]- Toddler, flexed film, 12 mm prevertebral at C2. Next?
+> Repeat extended; still thick → contrast CT
 
-> [!question]- Smooth midline retropharyngeal fluid with no enhancing wall in a patient with neck pain.
-> **Retropharyngeal edema or effusion**, a reactive process (look for longus colli calcific tendinitis or IJ thrombosis), not a drainable abscess.
+> [!question]- Smooth midline RP fluid, no enhancing wall?
+> RP edema/effusion (reactive); not drained
 
-> [!question]- A 19-year-old had a sore throat a week ago; now a thrombosed IJ with an enhancing wall and cavitating peripheral lung nodules.
-> **Lemierre syndrome** with septic emboli, from *Fusobacterium necrophorum*.
+> [!question]- Sore throat a week ago; thrombosed IJ, cavitating peripheral nodules?
+> Lemierre; *F. necrophorum*
 
-> [!question]- A man has painless, bilateral, necrotic multiloculated level V nodes and a draining skin tract. Diagnosis?
-> **Tuberculous adenitis (scrofula)**; the nodes may calcify after treatment.
-
----
-
-Want more? Read the full [[Head & Neck - Neck infections and inflammation#2. Pharyngeal and deep space abscesses|deep space abscess]], [[Head & Neck - Neck infections and inflammation#3. Lemierre syndrome|Lemierre]] and [[Head & Neck - Neck infections and inflammation#4. Infectious lymphadenitis|lymphadenitis]] sections, or try the [[Head & Neck - Neck infections and inflammation#5. Practice cases|practice cases]].
+> [!question]- Painless bilateral necrotic multiloculated level V nodes, skin tract?
+> TB adenitis (scrofula)

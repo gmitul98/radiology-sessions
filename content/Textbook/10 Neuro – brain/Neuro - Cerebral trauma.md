@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 8 of 16*
 
-← [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain tumors|10.9 Brain tumors]] →
+← [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral trauma - Questions|Practice questions]] · [[Neuro - Brain tumors|10.9 Brain tumors]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Cerebral trauma|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Cerebral trauma|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Cerebral trauma - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **Epidural:** **lentiform**, **doesn't cross sutures**, usually **arterial** (middle meningeal artery torn by a **temporal bone fracture**). Can expand fast and kill.
@@ -92,7 +92,7 @@ Core Radiology notes that MRI dating rules for parenchymal blood **don't apply w
 > **Classic subdural history:** an **elderly alcoholic** with an atrophic brain falls, stretching and tearing the bridging veins, and becomes **progressively more confused over the next week**. **Classic epidural history:** a **trauma patient with a skull fracture**.
 
 > [!pearl] Pearl · Crack the Core
-> **If blood age is asked on CT, it's most likely the subacute subdural that is isodense to brain**, shown by loss of sulci along its margin. The CT timeline: hyperacute (<1 hour) can be dark, acute (1 hour–3 days) bright, subacute (4 days–3 weeks) fading to isodense, chronic (>3 weeks) dark.
+> **Subacute subdural is isodense to brain**, shown by loss of sulci along its margin. The CT timeline: hyperacute (<1 hour) can be dark, acute (1 hour–3 days) bright, subacute (4 days–3 weeks) fading to isodense, chronic (>3 weeks) dark.
 
 > [!pearl] Pearl · Crack the Core
 > **Tension pneumocephalus** is the classic complication after **draining a subdural**. Air in the subdural space **compresses and separates the frontal lobes**, the **"Mount Fuji" sign**. It only matters clinically if the patient has a **reduced level of consciousness**.
@@ -126,7 +126,7 @@ Traumatic intraventricular hemorrhage comes from **tearing of subependymal veins
 > Left-sided intraparenchymal hematoma with intraventricular extension of hemorrhage filling the left lateral ventricle. <span class="fig-src">Core Radiology, p. 701</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Intraventricular hemorrhage differential:** trauma, tumor, hypertension, AVM, aneurysm, "all the usual players."
+> **Intraventricular hemorrhage differential:** trauma, tumor, hypertension, AVM, aneurysm.
 
 ---
 
@@ -189,7 +189,7 @@ The deeper the injury, the higher the grade and the **worse the prognosis**:
 > Diffuse axonal injury: Axial GRE image shows several foci of susceptibility effect along the left high convexity representing punctate hemorrhagic foci of DAI (arrows). <span class="fig-src">Core Radiology, p. 703</span>
 
 > [!pearl] Pearl · Crack the Core
-> **DAI things worth knowing:** the **initial head CT is often normal**; favorite sites are the **posterior corpus callosum (splenium)** and the **gray-white junction of the frontal and temporal lobes**; MRI shows **multiple small T2-bright foci**. Grades: **1 gray-white junction, 2 corpus callosum, 3 brainstem**.
+> **DAI:** the **initial head CT is often normal**; common sites are the **posterior corpus callosum (splenium)** and the **gray-white junction of the frontal and temporal lobes**; MRI shows **multiple small T2-bright foci**. Grades: **1 gray-white junction, 2 corpus callosum, 3 brainstem**.
 
 > [!pearl] Pearl · Crack the Core
 > **Corpus callosum lesion differential** includes **DAI** for trauma, alongside GBM, lymphoma, tumefactive MS, Marchiafava-Bignami, PML, and transient splenial lesions. **Infarct is the classic thing that does NOT happen** there, because the callosum has a rich redundant blood supply.
@@ -221,4 +221,4 @@ The deeper the injury, the higher the grade and the **worse the prognosis**:
 
 ---
 
-← [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain tumors|10.9 Brain tumors]] →
+← [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral trauma - Questions|Practice questions]] · [[Neuro - Brain tumors|10.9 Brain tumors]] →

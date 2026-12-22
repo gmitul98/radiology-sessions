@@ -35,7 +35,6 @@ cssclasses: [textbook, sys-ir]
 ## 1. Fine-needle aspiration versus core biopsy
 *CTC p. 398*
 
-There are two basic ways to get tissue out of a lesion, and they answer different questions.
 
 <div class="tbl-cap"><b>Table 181.1</b> FNA versus cutting-needle biopsy</div>
 
@@ -61,7 +60,7 @@ Technique points for core biopsy:
 
 - **Histopathology** specimens go in **formalin**.
 - **Microbiology** specimens go in **saline** (or a sterile container) for culture.
-- **The testable exception:** if **lymphoma** is suspected, send fresh tissue in **saline** (or the lab's preferred medium) for **flow cytometry**. Formalin fixation ruins flow.
+- **Exception:** if **lymphoma** is suspected, send fresh tissue in **saline** (or the lab's preferred medium) for **flow cytometry**. Formalin fixation ruins flow.
 
 **Formalin safety.** Formalin is toxic. Short-term exposure irritates the skin and airways, and formaldehyde is a recognized carcinogen (nasopharyngeal and sinonasal cancer, myeloid leukemia). Wear **gloves** and use a **splash shield or face shield** when filling containers.
 
@@ -106,7 +105,7 @@ Angiography and embolization have a role in liver and spleen trauma, but practic
 - **Rebleeding** after an embolization that worked at first.
 - **Post-traumatic pseudoaneurysms and AV fistulas**, even if they aren't bleeding now.
 
-**Who does not go to angiography?** A patient who is **unstable with a badly injured liver** needs an emergency **laparotomy**, not a trip to the angio suite.
+**Not for angiography:** a patient who is **unstable with a badly injured liver** needs an emergency **laparotomy**, not a trip to the angio suite.
 
 **Tools and strategy:**
 - Gelfoam, pledgets, particles and microcoils are all used.
@@ -138,12 +137,12 @@ Why both sides? The hepatic arteries **do** connect with each other, so a sac bl
 
 Renal bleeding is usually iatrogenic (biopsy, nephrostomy, PCNL) and can usually be embolized.
 - The renal arteries are **end arteries**. There are no collaterals to refill the bleed, but every vessel you close **infarcts** the tissue it feeds. Go **superselective** to save as much kidney as possible.
-- **Don't let that slow you down when the patient is crashing.** Most people have two kidneys, and dialysis exists. If you can't get selective quickly, embolize more proximally and save the patient.
+- **If the patient is crashing** and you can't get selective quickly, embolize more proximally.
 
 **Bleeding after a nephrostomy with a negative angiogram.** The tube itself often **tamponades** the injured artery, so the bleed hides while the tube is in place. Next step: **remove the nephrostomy over a guidewire** (so you keep access) and **repeat the angiogram**.
 
 > [!nextstep] Next step · Crack the Core
-> Read every option: "remove the PCN and repeat the run" loses the tract; "**remove the PCN over a wire** and repeat the run" is the answer.
+> "Remove the PCN and repeat the run" loses the tract; "**remove the PCN over a wire** and repeat the run" is the answer.
 
 Treatment of renal artery aneurysms by location (coils for small segmental branches, a covered stent for the main artery) is in [[IR - Procedural tools]].
 

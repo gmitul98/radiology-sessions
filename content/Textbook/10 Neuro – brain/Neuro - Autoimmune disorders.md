@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 11 of 16*
 
-← [[Neuro - White matter disease|10.10 White matter disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain infection|10.12 Brain infection]] →
+← [[Neuro - White matter disease|10.10 White matter disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Autoimmune disorders - Questions|Practice questions]] · [[Neuro - Brain infection|10.12 Brain infection]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Autoimmune disorders|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Autoimmune disorders|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Autoimmune disorders - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Autoimmune (limbic) encephalitis** is antibody-mediated inflammation that favors the **limbic system**: FLAIR-bright **medial temporal lobes**, often both sides.
@@ -57,17 +57,17 @@ Group I antibodies are **more often paraneoplastic** and carry a **worse prognos
 > Anti-GAD autoimmune encephalitis: axial FLAIR shows hyperintensity in the right temporal operculum (top image) and the mesial left temporal lobe (middle image), with gyriform restricted diffusion on DWI (bottom image, arrows). The patient had high GAD-65 antibody levels in serum and CSF. <span class="fig-src">Core Radiology, p. 744</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Limbic encephalitis isn't an infection, but it is the commonly tested mimic of herpes.** It is a **paraneoplastic syndrome, usually from small cell lung cancer**, and it looks very much like HSV encephalitis.
+> **Limbic encephalitis isn't an infection; it is a mimic of herpes.** It is a **paraneoplastic syndrome, usually from small cell lung cancer**, and it looks very much like HSV encephalitis.
 
 > [!nextstep] Next step · Crack the Core
-> **How they'll ask it:** a classic HSV-looking image, but the stem says the **HSV titer is negative**. The second-order question is the **next step: screen for lung cancer** (chest CT).
+> Classic HSV-looking image with a **negative HSV titer** → **next step: screen for lung cancer** (chest CT).
 
 ### Group II antibodies (cell-surface targets)
 Group II antibodies are **more often non-paraneoplastic** and have **better outcomes**, because the antibodies themselves cause reversible receptor dysfunction. Patients often have another **autoimmune disease**, or symptoms start **after a viral infection or vaccination**.
 
 **Anti-NMDA receptor (NMDAr) encephalitis** is the **most common** form.
-- Classically **young women and children**; usually non-paraneoplastic in Core Radiology's framing (a minority of young women have an **ovarian teratoma**, which is worth looking for).
-- **Most patients have a normal MRI at presentation.** That is the unusual part.
+- Classically **young women and children**; usually non-paraneoplastic in Core Radiology's framing (a minority of young women have an **ovarian teratoma**).
+- **Most patients have a normal MRI at presentation.**
 - When MRI is abnormal, it shows widely variable FLAIR-bright lesions with **mild cortical enhancement** and **no restricted diffusion**, involving the **inferior temporal lobe, insular cortex, and cingulate cortex**.
 
 <div class="tbl-cap"><b>Table 95.1</b></div>
@@ -92,14 +92,14 @@ Group II antibodies are **more often non-paraneoplastic** and have **better outc
 | **Anti-NMDA receptor** | Usually none; ovarian teratoma in some young women |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Pitfall: the hippocampus is normally a little brighter on FLAIR** than the rest of the cortex, because it has only 3 cell layers instead of 6. Don't overcall mild symmetric hippocampal brightness; true limbic encephalitis is brighter and swollen.
+> **The hippocampus is normally a little brighter on FLAIR** than the rest of the cortex, because it has only 3 cell layers instead of 6. Don't overcall mild symmetric hippocampal brightness; true limbic encephalitis is brighter and swollen.
 
 ---
 
 ## 2. Telling it apart from HSV (CTC)
 *CTC pp. 216, 220*
 
-Medial temporal FLAIR signal in an encephalopathic patient is **HSV encephalitis until proven otherwise**, because untreated HSV is deadly and acyclovir is safe. Start treatment, then let the CSF PCR, the time course, and the extra findings sort it out. HSV is covered fully in [[Neuro - Brain infection]].
+Medial temporal FLAIR signal in an encephalopathic patient is **HSV encephalitis until proven otherwise**. HSV is covered fully in [[Neuro - Brain infection]].
 
 <div class="tbl-cap"><b>Table 95.3</b></div>
 
@@ -120,7 +120,7 @@ Medial temporal FLAIR signal in an encephalopathic patient is **HSV encephalitis
 > **Gyriform restricted diffusion and enhancement aren't specific for stroke.** Encephalitis (infectious or autoimmune) and PRES can do it too, so read the distribution: a limbic distribution that ignores arterial territories is encephalitis.
 
 > [!pearl] Pearl · Crack the Core
-> **HSV vs MCA infarct:** HSV **spares the basal ganglia**. That same rule helps with autoimmune encephalitis: limbic and cortical signal crossing the ACA-MCA-PCA borders with the lentiform nucleus spared is not a stroke.
+> **HSV vs MCA infarct:** HSV **spares the basal ganglia**. Same for autoimmune encephalitis: limbic and cortical signal crossing the ACA-MCA-PCA borders with the lentiform nucleus spared is not a stroke.
 
 ---
 
@@ -142,4 +142,4 @@ Medial temporal FLAIR signal in an encephalopathic patient is **HSV encephalitis
 
 ---
 
-← [[Neuro - White matter disease|10.10 White matter disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain infection|10.12 Brain infection]] →
+← [[Neuro - White matter disease|10.10 White matter disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Autoimmune disorders - Questions|Practice questions]] · [[Neuro - Brain infection|10.12 Brain infection]] →

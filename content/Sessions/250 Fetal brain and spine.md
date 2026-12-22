@@ -7,7 +7,7 @@ id: M114
 system: OB
 topics: ["Fetal brain", "Fetal spine"]
 parts: [B568, B569]
-minutes: 15
+minutes: 12
 knowledge: "[[OB - Second and third trimesters]]"
 done: false
 tags: [radiology/session, radiology/ob]
@@ -15,234 +15,148 @@ tags: [radiology/session, radiology/ob]
 
 # OB: Fetal brain and spine
 
-⏱ about 15 minutes · Session 250 of 398 · Fri Dec 3, 2027 · Full notes: [[OB - Second and third trimesters#8. Fetal brain|Fetal brain]] · [[OB - Second and third trimesters#9. Fetal spine|Fetal spine]]
+Session 250 of 398 · Fri Dec 3, 2027 · ~12 min · Notes: [[OB - Second and third trimesters#8. Fetal brain|Fetal brain]] · [[OB - Second and third trimesters#9. Fetal spine|Fetal spine]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A 20-week anatomy scan. Left: axial view of the fetal head through the posterior fossa. Right: sagittal view of the lower spine in a different fetus with the same brain findings:
+**Case 1.** Axial fetal head through posterior fossa (left); sagittal lumbar spine, different fetus (right).
 
 ![[CR p349 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What has happened to the frontal bones (yellow arrows, left)?
-2. What shape is the cerebellum (red arrows, left)?
-3. Diagnosis, and what does the right image show?
-4. Which of the two head signs is more reliable, and why?
+Frontal bones (yellow)? Cerebellum (red)? Dx; right image? More reliable sign?
 
-> [!success]- Answer (tap to open)
-> **Chiari II malformation with a lumbar open neural tube defect.**
-> 1. They're **flattened**, giving the **lemon sign**.
-> 2. Squeezed tightly around the brainstem in a small posterior fossa: the **banana sign**.
-> 3. **Chiari II.** The right image shows a cystic sac on the back of the lumbar spine (arrow), a **myelomeningocele or meningocele**.
-> 4. **The banana sign.** It's very specific and lasts into the third trimester; the lemon sign is nonspecific and fades after the second trimester.
+> [!success]- Answer
+> **Chiari II with lumbar open NTD**
+> - Flattened frontal bones = lemon sign
+> - Cerebellum wrapped around brainstem = banana sign
+> - Right: lumbar meningocele/myelomeningocele (arrow)
+> - Banana more reliable: very specific, persists into 3rd trimester; lemon nonspecific, 2nd trimester only
 >
-> *Image: Core Radiology 2e, p. 349*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/lemon-and-banana-sign-1)
+> *CR 2e p349* · [Radiopaedia](https://radiopaedia.org/cases/lemon-and-banana-sign-1)
 
-### Case 2
-
-A fetal survey. Sagittal view of the fetal torso and lower spine:
+**Case 2.** Sagittal US, fetal torso and lumbosacral spine.
 
 ![[CR p353 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where does the mass (arrows) arise, and what is it made of?
-2. Does the spine taper normally, and is the skin intact?
-3. Diagnosis, and what can it do to the fetal heart?
+Origin and content (arrows)? Spine/skin? Dx; cardiac risk?
 
-> [!success]- Answer (tap to open)
-> **Sacrococcygeal teratoma.**
-> 1. From the **sacrum and coccyx**; it's a large, **mixed solid and cystic** mass.
-> 2. **Yes.** The lumbosacral spine **tapers normally** and the skin is **intact**, unlike a myelomeningocele.
-> 3. It's very vascular, so it acts as a shunt and can cause **high-output heart failure and hydrops**. It's the commonest tumor of the fetus and newborn and usually benign.
+> [!success]- Answer
+> **Sacrococcygeal teratoma**
+> - Large heterogeneous solid-cystic mass from sacrum/coccyx
+> - Normal tapering, intact skin (vs myelomeningocele)
+> - Vascular → high-output failure, hydrops; most common fetal/neonatal tumor; ~80% benign
 >
-> *Image: Core Radiology 2e, p. 353*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/sacrococcygeal-teratoma-6)
+> *CR 2e p353* · [Radiopaedia](https://radiopaedia.org/cases/sacrococcygeal-teratoma-6)
 
 ---
 
-## The one idea (about 1 min)
+## Fetal brain
 
-The brain and spine are one tube. An **open defect in the spine** lets CSF leak out, the hindbrain sags, and the head shows it (**banana and lemon**). So **if the head shows Chiari II signs, assume a myelomeningocele** and hunt for it. Elsewhere in the brain, **ventriculomegaly (atrium 10 mm or more) is a sign, not a diagnosis**: it sends you looking for the cause.
-
-> [!tip] Crack the Core
-> **The lemon sign only lasts through the second trimester** (the brain grows and rounds out the skull). **The banana sign persists into the third** and is more sensitive and specific. Hydrocephalus in Chiari II comes later and only when severe. The Step 1 link: **too little folate**.
-
----
-
-## The fetal brain (about 6 min)
-
-### Ventriculomegaly
-
-Say "ventriculomegaly", not "hydrocephalus" (which implies obstruction). Measure at the **atrium**, where body, temporal and occipital horns meet.
-
-- **Normal under 10 mm at every age.** Mild 10–12, moderate 12–15, marked over 15.
-- Normally the bright **choroid fills the atrium**; in ventriculomegaly it hangs to the dependent wall (**dangling choroid**). Even under 10 mm, **more than 3 mm of fluid between the medial wall and the choroid** suggests it.
-- Causes: **structural** (aqueductal stenosis, the commonest cause of non-communicating hydrocephalus in the newborn; Dandy-Walker; Chiari II; holoprosencephaly; callosal agenesis), **genetic** (trisomies 13 and 18), **destructive** (infection, hemorrhage, infarct), **idiopathic**.
-
-### Anencephaly
-
-The **commonest neural tube defect** (CTC), and **lethal**. **No skull vault or brain above the orbits**; amniotic fluid destroys the exposed tissue. **Maternal AFP is high.** Poor swallowing can cause **polyhydramnios**. Leftover tissue above the head (**angiomatous stroma**) can mimic an encephalocele. Main differential: **amniotic bands**, which are usually **asymmetric**.
-
-### Cephalocele
-
-Midline defect, **usually occipital**, with intracranial contents pushing through the skull. **Meningocele** = meninges only; **encephalocele** = brain too. Behind the occiput, the main alternative is a **cystic hygroma** (no skull defect).
-
-### Posterior fossa: Dandy-Walker and its mimics
-
-- **Dandy-Walker:** **small (hypoplastic) vermis**, a **cystic, enlarged fourth ventricle**, a big posterior fossa and a **high torcula**. Goes with **callosal agenesis** and hydrocephalus.
-- **Blake pouch cyst:** a fourth-ventricle outpouching that never regressed; **vermis normal**, just pushed up.
-- **Mega cisterna magna:** large CSF space behind the cerebellum; **vermis and fourth ventricle normal**.
-- The last two do **very well when isolated**.
+- **Ventriculomegaly** (not "hydrocephalus"): atrium normal under 10 mm at any GA; mild 10–12, moderate 12–15, marked over 15
+  - Dangling choroid; choroid-medial wall gap over 3 mm suggests it even under 10 mm
+  - Causes: structural (aqueductal stenosis, Dandy-Walker, Chiari II, HPE, ACC), trisomy 13/18, destructive, idiopathic
+- **Anencephaly**: most common NTD (CTC); lethal; no vault/brain above orbits; ↑ MSAFP; polyhydramnios; angiomatous stroma mimics encephalocele; DDx amniotic bands (asymmetric)
+- **Cephalocele**: usually occipital; meningocele vs encephalocele; DDx cystic hygroma
+- **Dandy-Walker**: hypoplastic vermis, cystic 4th ventricle, big posterior fossa, high torcula; ACC, hydrocephalus
+- **Blake pouch cyst**: normal vermis displaced up; **mega cisterna magna**: normal vermis + 4th; both excellent if isolated
+- **Chiari II**: small posterior fossa + open NTD (lumbar MMC); banana (specific), lemon (nonspecific); assume MMC if brain signs
+- **Holoprosencephaly**: alobar = fused thalami, monoventricle, no falx, dorsal cyst, boomerang; semilobar/lobar milder; trisomy 13; midline face anomalies; face predicts brain
+- **ACC**: complete ~20 wk; absent CSP, colpocephaly, parallel ventricles (steer horn/Viking helmet), interhemispheric cyst; trisomy 8/13/18 minority
+- **Absent CSP**: think ACC; normal CC → septo-optic dysplasia → fetal MRI
+- **Hydranencephaly**: hemispheres destroyed (bilateral ICA occlusion); prior normal survey; cerebellum, midbrain, falx (ECA) spared
+- **Choroid plexus cyst**: anechoic ≥3 mm in 2 planes; resolves; incidental if isolated; trisomy 18 hallmark; mimic spongy choroid
+- **Vein of Galen malformation**: midline pineal-region vascular structure; AVF → high-output failure, hydrops
 
 ![[CTC2 p156 d1.jpg|520]]
 
-*The posterior fossa spectrum in midline drawings, mildest to worst: a big cisterna magna with a normal vermis, a Blake pouch cyst behind a normal vermis, a small vermis, and full Dandy-Walker with a small rotated vermis, a ballooned fourth ventricle and a raised torcula.*
+- Mild → severe: mega cisterna magna, Blake pouch, vermian hypoplasia, Dandy-Walker
+
+*CTC2 p156*
 
 > [!tip] Crack the Core
-> **Don't call vermian hypoplasia or Dandy-Walker before about 18 weeks**; the vermis isn't finished. In the first trimester, the normal **cystic rhombencephalon** is the classic trap. A **cisterna magna over 10 mm** is too big (Dandy-Walker spectrum); too small suggests Chiari II.
-
-### Chiari II
-
-**Small posterior fossa + open neural tube defect**, nearly always a **lumbar myelomeningocele**. CSF leaks out, the ventricles are under-filled, and the hindbrain sags into the foramen magnum.
-
-- **Banana sign:** cerebellum wrapped around the brainstem. **Very specific.**
-- **Lemon sign:** flat or scalloped frontal bones. **Nonspecific** (Dandy-Walker, encephaloceles, even normal fetuses).
-- The spinal defect can be hard to see; **brain signs mean assume it's there**.
-
-### Holoprosencephaly
-
-The **forebrain fails to split** into two hemispheres. **Alobar** (worst): **fused thalami, one monoventricle, no falx**, often a big **dorsal cyst**; the brain curls around the ventricle like a **boomerang**. **Semilobar** and **lobar** forms fuse less, always worst at the front.
-
-- Goes with **trisomy 13** and **midline face anomalies**: median cleft, **hypotelorism or cyclopia**, absent nose, **proboscis**. **"The face predicts the brain."**
+> Ventriculomegaly: atrium over 10 mm or choroid gap over 3 mm
 
 > [!tip] Crack the Core
-> **Holoprosencephaly buzzwords:** cyclopia, median cleft lip, pyriform aperture stenosis, a **single central maxillary incisor**. In the alobar form the **falx is missing**, which separates it from hydranencephaly.
-
-### Agenesis of the corpus callosum
-
-The callosum is complete by about **20 weeks** (front to back; the rostrum last). It's often not seen directly, so look for **indirect signs**:
-
-- **No cavum septum pellucidum** (it forms with the callosum)
-- **Colpocephaly:** teardrop ventricles with big occipital horns
-- **Widely spaced, parallel lateral ventricles**; frontal horns like a **steer's horns** or **Viking helmet**
-- A **midline cyst** between the hemispheres (third ventricle bulging up)
-
-A minority have **trisomy 8, 13 or 18**.
-
-### Absent cavum septum pellucidum
-
-The **CSP should always be seen** in the second trimester. If not, **first think callosal agenesis**; if the callosum is normal, think **septo-optic dysplasia** and recommend **fetal MRI**.
-
-### Hydranencephaly
-
-The **hemispheres are destroyed** (infarct or infection) and replaced by fluid, usually after a **previously normal** survey. Commonest cause: **both ICAs occluded in utero**. **Cerebellum, midbrain and falx survive** (the falx is fed by the external carotid).
-
-### Choroid plexus cyst
-
-- Round **anechoic cyst of 3 mm or more in the choroid**, seen in two planes. Very common; usually **resolves**.
-- Alone, with a normal serum screen, it's **incidental**. But it's a **hallmark of trisomy 18**, so look for other markers.
-- Mimic: **spongy choroid**, a normal mottled choroid.
+> No vermian hypoplasia/DW call before ~18 wk; cystic rhombencephalon (6–8 wk) = distractor; cisterna magna over 10 mm too big, too small → Chiari II
 
 > [!tip] Crack the Core
-> **An isolated choroid plexus cyst means nothing.** It's seen more often in **trisomy 18** (also 21, Turner and Klinefelter), so it should prompt a careful search.
+> Lemon 2nd trimester only; banana persists, more sensitive/specific; folate
 
-### Vein of Galen malformation
+> [!tip] Crack the Core
+> HPE: cyclopia, median cleft, pyriform aperture stenosis, single median maxillary incisor; absent falx vs hydranencephaly
 
-A dilated vein of Galen **in the pineal region**, fed by an AV fistula: a big **midline vascular** structure behind the third ventricle on color. As a **shunt**, it can cause **high-output failure and hydrops**.
+> [!tip] Crack the Core
+> Isolated CPC = nothing; ↑ in T18 (also T21, Turner, Klinefelter) → search for markers
+
+| | Hydranencephaly | Severe hydrocephalus | Alobar HPE |
+| --- | --- | --- | --- |
+| Cortex | Absent | Thinned | Around monoventricle |
+| Falx | Present | Present | Absent |
+| Thalami | Separate | Separate | Fused |
+| Cause | ICA occlusion, infection | Obstruction | Failed cleavage, T13 |
 
 ---
 
-## The fetal spine (about 2 min)
+## Fetal spine
 
-Back to the other end of the tube.
-
-- Axially, each vertebra has **three ossification centers**: one body (centrum) and one each side for the neural arch.
-- Sagittally, **two parallel bright lines converging at the sacrum**. Check the **skin over the whole length**, especially at the bottom.
-- To name a defect's level, count up from the **last ossified vertebra: S4 in the second trimester, S5 in the third**.
+- 3 ossification centers (centrum + 2 neural arch); sagittal parallel lines converging at sacrum; check skin
+- Level: last ossified = S4 (2nd trimester), S5 (3rd)
+- **Spina bifida**: meningocele or (more often) myelomeningocele; lumbar > cervical; cystic midline mass, splayed posterior elements, skin defect; check brain
+- **SCT**: solid-cystic; external, internal, or both; hydrops, dystocia, hemorrhage
 
 ![[CR p352 fig2.jpg|520]]
 
-*A normal spine in sagittal view: two bright parallel rows of ossification that come together at the sacrum, with continuous skin over the back.*
+- Normal sagittal: parallel lines converge at sacrum, intact skin
 
-### Spinal dysraphism
+*CR 2e p352*
 
-Incomplete neural tube closure. A posterior arch defect is **spina bifida**; through it comes a **meningocele** (meninges only) or, more often, a **myelomeningocele** (meninges and neural tissue). Most are **lumbar**, then cervical. Look for a **cystic midline back mass, splayed posterior elements and a skin defect**. The level matters for counseling; always check the brain for Chiari II.
-
-### Sacrococcygeal teratoma
-
-A **germ cell tumor from the sacrum and coccyx**, usually big and **mixed solid-cystic**. The **commonest tumor of the fetus and newborn** (CTC), about **80% benign**. Very vascular, so **high-output failure and hydrops**; also dystocia and bleeding. It can be mostly outside the body, mostly inside the pelvis, or both.
-
----
-
-## Lookalikes (about 3 min)
-
-### Brain findings
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
+| | Myelomeningocele | SCT |
 | --- | --- | --- |
-| ![[CR p348 fig1.jpg\|240]] | **Ventriculomegaly** | Big symmetric ventricles (14 mm here) with a **dangling choroid** (arrow). Normal is under 10 mm. |
-| ![[CR p348 fig2.jpg\|240]] | **Anencephaly** | Profile with **no skull vault above the orbits**; a tag of angiomatous stroma on top (arrow). |
-| ![[CR p350 fig1.jpg\|240]] | **Alobar holoprosencephaly** | **Fused thalami** across the midline (arrows), **no falx**, a fluid space replacing the brain behind. |
-| ![[CR p350 fig2.jpg\|240]] | **Agenesis of the corpus callosum** | **Teardrop ventricle** with a big occipital horn (calipers), running **parallel** to the midline. |
-| ![[CR p351 fig1.jpg\|240]] | **Choroid plexus cyst** | Small dark cyst (arrow) inside an otherwise normal bright choroid. Look for trisomy 18 markers. |
-| ![[CR p351 fig2.jpg\|240]] | **Vein of Galen malformation** | Large **midline color-filled** structure behind the third ventricle. Watch for heart failure. |
+| Content | Cystic sac ± neural tissue | Solid + cystic |
+| Spine | Splayed, skin defect | Normal taper, intact skin |
+| Brain | Chiari II | Normal |
+| Danger | Neuro deficit | High-output failure |
 
-*Images: Core Radiology 2e, pp. 348–351.*
+---
 
-### A head full of fluid
+## Lookalikes: fetal brain findings
 
-| | Hydranencephaly | Severe hydrocephalus | Alobar holoprosencephaly |
-| --- | --- | --- | --- |
-| Cortex | **Absent** | **Present**, thinned | Present, wrapped round the monoventricle |
-| Falx | **Present** | Present | **Absent** |
-| Thalami | Separate | Separate | **Fused** |
-| Cause | Both ICAs blocked, infection | Obstruction (aqueductal stenosis) | Failed cleavage; trisomy 13 |
-
-### Lower back masses
-
-| | Myelomeningocele | Sacrococcygeal teratoma |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| Content | Cystic sac of meninges ± neural tissue | **Solid and cystic** mass |
-| Spine | **Splayed posterior elements**, skin defect | **Normal taper**, intact skin |
-| Brain | **Always Chiari II** | **Normal** |
-| Danger | Neurologic deficit | **High-output failure, hydrops** |
+| ![[CR p348 fig1.jpg\|240]] | **Ventriculomegaly** | 14 mm atria, dangling choroid |
+| ![[CR p348 fig2.jpg\|240]] | **Anencephaly** | No vault above orbits; angiomatous stroma |
+| ![[CR p350 fig1.jpg\|240]] | **Alobar HPE** | Fused thalami, no falx, dorsal cyst |
+| ![[CR p350 fig2.jpg\|240]] | **ACC** | Teardrop occipital horn, parallel ventricle |
+| ![[CR p351 fig1.jpg\|240]] | **CPC** | Cyst in normal choroid |
+| ![[CR p351 fig2.jpg\|240]] | **Vein of Galen** | Midline color-filled structure |
+
+*CR 2e pp348–351*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- The atrium measures 8 mm, but there's 4 mm of fluid between the medial wall and the choroid. Normal?
-> **No.** More than 3 mm of separation suggests ventriculomegaly even under 10 mm.
+> [!question]- Atrium 8 mm, 4 mm choroid-medial wall gap?
+> Ventriculomegaly (gap over 3 mm)
 
-> [!question]- A previously normal fetus now has a head full of fluid with no cortical mantle, but the falx and thalami are present and separate.
-> **Hydranencephaly**, usually from bilateral ICA occlusion.
+> [!question]- Previously normal fetus: no cortex, falx present, thalami separate?
+> Hydranencephaly
 
-> [!question]- The cavum septum pellucidum isn't seen at 22 weeks, but the corpus callosum looks normal. Next step?
-> **Fetal MRI** for **septo-optic dysplasia**.
+> [!question]- No CSP at 22 wk, normal CC. Next?
+> Fetal MRI (septo-optic dysplasia)
 
-> [!question]- A 16-week scan shows a small vermis. Do you call Dandy-Walker?
-> **No.** The vermis isn't complete until about 18 weeks; rescan later.
+> [!question]- Small vermis at 16 wk: Dandy-Walker?
+> No; rescan after ~18 wk
 
-> [!question]- An isolated choroid plexus cyst with a normal serum screen. Significance?
-> **Incidental.** Only with other markers does it raise concern for trisomy 18.
+> [!question]- Isolated CPC, normal serum screen?
+> Incidental
 
-> [!question]- A fetus with a median cleft lip and hypotelorism. Which brain anomaly do you look for?
-> **Holoprosencephaly** ("the face predicts the brain"), and think trisomy 13.
+> [!question]- Median cleft lip + hypotelorism: brain anomaly?
+> Holoprosencephaly; T13
 
-> [!question]- A large mixed solid-cystic mass at the sacrum, spine tapering normally, brain normal. Diagnosis and main fetal risk?
-> **Sacrococcygeal teratoma;** high-output heart failure and hydrops.
-
----
-
-Want more? Read the full [[OB - Second and third trimesters#8. Fetal brain|fetal brain]] and [[OB - Second and third trimesters#9. Fetal spine|fetal spine]] sections, or go on to [[OB - Second and third trimesters#10. Fetal face and neck|the fetal face and neck]].
+> [!question]- Solid-cystic sacral mass, normal taper, normal brain?
+> SCT; high-output failure, hydrops

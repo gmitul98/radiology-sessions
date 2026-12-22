@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 4 of 9*
 
-← [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] →
+← [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Thoracic aorta - Questions|Practice questions]] · [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Thoracic aorta|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Thoracic aorta|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Thoracic aorta - Questions|Question bank (9)]]
 
 > [!summary] If you remember nothing else
 > - **TAA:** ascending **>4 cm**, descending **>3.5 cm**. Always measure on **double-oblique true short-axis** images. Repair ascending **>5.5 cm**, descending **>6 cm**, or growth **>1 cm/yr**; **4.5 cm** for connective tissue disease or bicuspid valve aortopathy.
@@ -76,7 +76,7 @@ A **thoracic aortic aneurysm (TAA)** is an **ascending aorta >4 cm** or a **desc
 **Loeys-Dietz syndrome** behaves like a more severe Marfan. Prognosis is poor and the aorta ruptures readily. The classic look is **markedly tortuous arteries**, especially the **vertebral arteries**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Loeys-Dietz triad: hypertelorism, bifid uvula or cleft palate, and aortic aneurysm with tortuosity.** Twisty vertebral arteries on a neck CTA should make you think of it.
+> **Loeys-Dietz triad: hypertelorism, bifid uvula or cleft palate, and aortic aneurysm with tortuosity.** Twisty vertebral arteries on a neck CTA → Loeys-Dietz.
 
 **Ehlers-Danlos syndrome** is a collagen disorder (stretchy skin, hypermobile joints, fragile vessels with bleeding). Its aortic aneurysms resemble Marfan's and often involve the root. **Visceral artery aneurysms** are common.
 
@@ -93,7 +93,7 @@ A **thoracic aortic aneurysm (TAA)** is an **ascending aorta >4 cm** or a **desc
 | Clues | Tall, ectopic lens, pectus | **Hypertelorism, bifid uvula** | Stretchy skin, hypermobile joints; avoid catheter angiography |
 
 ### Sinus of Valsalva aneurysm (CTC)
-Rare in practice but a favorite test topic. More common in **Asian men**, usually involves the **right sinus**, and can be congenital or acquired (infection). **VSD** is the most commonly associated anomaly. **Rupture can cause cardiac tamponade** (or a fistula into a right heart chamber). Repaired with a **Bentall** procedure.
+Rare. More common in **Asian men**, usually involves the **right sinus**, and can be congenital or acquired (infection). **VSD** is the most commonly associated anomaly. **Rupture can cause cardiac tamponade** (or a fistula into a right heart chamber). Repaired with a **Bentall** procedure.
 
 > [!figure] Figure 68.3
 > ![[CTC2 p319 d1 crop.jpg|520]]
@@ -114,7 +114,7 @@ Rare in practice but a favorite test topic. More common in **Asian men**, usuall
 
 **Inflammatory** causes of thoracic aortitis: giant cell arteritis, Takayasu arteritis, rheumatologic disease, and radiation. **Infectious** causes: syphilis, tuberculosis, pyogenic bacteria (especially **Salmonella**), HIV, and mycotic infection.
 
-CTC's framing: all vasculitides look about the same (wall thickening, stenosis or occlusion, dilation, aneurysm). You tell them apart by the patient's **age, sex, ethnicity**, and **which vessels** are hit.
+All vasculitides look about the same (wall thickening, stenosis or occlusion, dilation, aneurysm). You tell them apart by the patient's **age, sex, ethnicity**, and **which vessels** are hit.
 
 ### Giant cell arteritis (GCA)
 - A **medium- and large-vessel vasculitis** of **older patients (typically >50)**. CTC calls it the most common primary systemic vasculitis.
@@ -136,7 +136,7 @@ CTC's framing: all vasculitides look about the same (wall thickening, stenosis o
 > Giant cell arteritis: axial CT (with a magnified inset, top right) shows wall thickening of the subclavian and axillary arteries (arrows), the "armpit" distribution. <span class="fig-src">Crack the Core, p. 336</span>
 
 > [!pearl] Pearl · Crack the Core
-> **GCA trivia:** markedly raised ESR and CRP, responds to steroids, linked to **polymyalgia rheumatica** (history of morning stiffness in the shoulders and hips). It can be shown as a thick-walled **temporal artery on ultrasound** or as **"armpit" vessel** thickening on CTA (the area crutches press on).
+> **GCA:** markedly raised ESR and CRP, responds to steroids, linked to **polymyalgia rheumatica** (history of morning stiffness in the shoulders and hips). It can be shown as a thick-walled **temporal artery on ultrasound** or as **"armpit" vessel** thickening on CTA.
 
 ### Takayasu arteritis
 - An idiopathic **large-vessel vasculitis** of the **thoracic and abdominal aorta**, subclavian, carotid, **pulmonary**, and large mesenteric arteries.
@@ -156,7 +156,7 @@ CTC's framing: all vasculitides look about the same (wall thickening, stenosis o
 > Takayasu arteritis: sagittal CT (left), axial CT (middle, arrow), and coronal image (right) show circumferential wall thickening of the aorta. <span class="fig-src">Crack the Core, p. 335</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"The pulseless disease."** If the stem says **Asian** or shows a vasculitis **of the aorta itself**, pick Takayasu. The disease is classified into five types by which segments are involved; the widespread pattern (arch branches plus the descending and abdominal aorta) is the most common.
+> **"The pulseless disease."** **Asian** patient or vasculitis **of the aorta itself** → Takayasu. The disease is classified into five types by which segments are involved; the widespread pattern (arch branches plus the descending and abdominal aorta) is the most common.
 
 *CTC says "type 3, arch plus abdominal aorta" is the most common. In the standard (Numano) classification, type V, the widespread combined pattern, is the most common; type III is the descending thoracic plus abdominal aorta and renals.*
 
@@ -232,7 +232,7 @@ A **congenital focal narrowing of the proximal descending aorta**.
 **Kinking or buckling** of an elongated aorta that looks like a coarctation, **but there is no pressure gradient, so there are no collaterals and no rib notching**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pseudocoarctation = no gradient, no collaterals, no rib notching** (the most likely question). Second most likely: the aorta **beyond** the kink can become **aneurysmal** and should be followed.
+> **Pseudocoarctation = no gradient, no collaterals, no rib notching**. Also: the aorta **beyond** the kink can become **aneurysmal** and should be followed.
 
 <div class="tbl-cap"><b>Table 68.3</b></div>
 
@@ -261,10 +261,10 @@ A **stenosis or occlusion of the proximal subclavian artery** (before the verteb
 > Subclavian steal: occlusion of the proximal left subclavian (circle) before the vertebral origin; flow goes up the right vertebral, across the basilar, and down the left vertebral (reversed, arrow) into the left subclavian. <span class="fig-src">Crack the Core, p. 129</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Phenomenon vs syndrome:** subclavian steal **phenomenon** = proximal subclavian stenosis with reversed vertebral flow. Subclavian steal **syndrome** = the same **plus cerebral ischemic symptoms**. The difference makes a classic distractor.
+> **Phenomenon vs syndrome:** subclavian steal **phenomenon** = proximal subclavian stenosis with reversed vertebral flow. Subclavian steal **syndrome** = the same **plus cerebral ischemic symptoms**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Cause: atherosclerosis in about 98%.** Other testable causes: **Takayasu** (a teenager or 20-year-old), radiation, preductal coarctation, and a **Blalock-Taussig shunt**.
+> **Cause: atherosclerosis in about 98%.** Other causes: **Takayasu** (a teenager or 20-year-old), radiation, preductal coarctation, and a **Blalock-Taussig shunt**.
 
 The ultrasound waveforms of steal (from early "bunny" steal to complete reversal) are in [[Vascular - Vascular ultrasound#Subclavian steal|Vascular ultrasound]].
 
@@ -286,7 +286,7 @@ The ultrasound waveforms of steal (from early "bunny" steal to complete reversal
 > Hot quadrate sign: contrast CT (left) shows a focal area of intense enhancement in the medial left lobe (segment IV) from SVC obstruction collaterals; the paired chest radiograph (right) shows a central venous catheter, the risk factor for SVC occlusion. <span class="fig-src">Crack the Core, p. 111</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The "hot quadrate" pseudolesion means SVC obstruction.** They may pair the liver CT with a chest film showing a **central line**, because catheters are a classic cause. Fibrosing mediastinitis → think **histoplasmosis**.
+> **The "hot quadrate" pseudolesion means SVC obstruction.** Often paired with a chest film showing a **central line**; catheters are a classic cause. Fibrosing mediastinitis → think **histoplasmosis**.
 
 ### Congenital SVC anomalies
 Normally the **right anterior cardinal vein** becomes the SVC and the left one regresses.
@@ -352,4 +352,4 @@ Normally the **right anterior cardinal vein** becomes the SVC and the left one r
 
 ---
 
-← [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] →
+← [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Thoracic aorta - Questions|Practice questions]] · [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] →

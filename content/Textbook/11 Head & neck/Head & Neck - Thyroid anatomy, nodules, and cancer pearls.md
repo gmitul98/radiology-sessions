@@ -12,16 +12,16 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 12 of 12*
 
-← [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] →
+← [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls - Questions|Practice questions]] · [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CTC1 - Endocrine#3 Thyroid|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CTC1 - Endocrine#3 Thyroid|CTC]] · Questions: [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - **The thyroid starts at the foramen cecum** (tongue base) and descends along the thyroglossal duct; ectopic tissue and duct cysts can sit anywhere on that path.
 > - **The tubercle of Zuckerkandl** is the knob on the back of each lobe; the **recurrent laryngeal nerve usually runs just medial (deep) to it**.
 > - **A toxic (hyperfunctioning) adenoma is hot and suppresses the rest of the gland**, which looks colder than normal.
 > - **Nodule size doesn't predict cancer**, but it sets the size threshold for FNA once a nodule looks suspicious. **More nodules = lower risk per nodule.**
-> - **Thyroglossal duct cysts: infrahyoid is the most common single level, but "at or above the hyoid" combined is larger in Crack the Core's numbers.** Read the answer choices.
+> - **Thyroglossal duct cysts: infrahyoid is the most common single level, but "at or above the hyoid" combined is larger in Crack the Core's numbers.**
 > - **Hürthle (oncocytic) cancer takes up little iodine → follow it with FDG-PET.**
 
 > [!contents] In this chapter
@@ -37,7 +37,7 @@ cssclasses: [textbook, sys-head-neck]
 *CTC pp. 484–485*
 
 ### Anatomy
-The thyroid is a butterfly: two lobes joined across the front of the trachea by an **isthmus**. Embryologically it begins at the **foramen cecum** in the midline at the back of the tongue and migrates down the **thyroglossal duct** in front of the hyoid to the lower neck. A thin **pyramidal lobe** may persist upward from the isthmus along that route (it lights up nicely in Graves).
+Two lobes joined across the front of the trachea by an **isthmus**. Embryologically it begins at the **foramen cecum** in the midline at the back of the tongue and migrates down the **thyroglossal duct** in front of the hyoid to the lower neck. A thin **pyramidal lobe** may persist upward from the isthmus along that route (avid in Graves).
 
 The **tubercle of Zuckerkandl** is a posterior nodular extension of each lobe. Surgeons use it as a landmark: the **recurrent laryngeal nerve** usually runs in the tracheoesophageal groove **medial (deep) to the tubercle**. A large tubercle can also mimic a nodule behind the gland, or a parathyroid lesion.
 
@@ -60,7 +60,7 @@ The **tubercle of Zuckerkandl** is a posterior nodular extension of each lobe. S
 ## 2. Nodule fine print
 *CTC p. 484*
 
-The main risk features are in [[Head & Neck - Thyroid and parathyroid#2. Thyroid nodules|Chapter 107]]. These are the extra points that make easy test questions.
+The main risk features are in [[Head & Neck - Thyroid and parathyroid#2. Thyroid nodules|Chapter 107]].
 
 <div class="tbl-cap"><b>Table 164.1</b> Thyroid nodule fine print</div>
 
@@ -98,9 +98,9 @@ In children this is the **commonest congenital cyst of the neck**: a thin-walled
 | Infrahyoid | ~45% | **~65%** |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Read every option.** If the choices are suprahyoid, hyoid and infrahyoid, pick **infrahyoid**. If one choice is "at or above the hyoid," Crack the Core's numbers make that the answer (25 + 30 > 45). With Core Radiology's numbers infrahyoid wins either way.
+> If the choices are suprahyoid, hyoid and infrahyoid, pick **infrahyoid**. If one choice is "at or above the hyoid," Crack the Core's numbers make that the answer (25 + 30 > 45). With Core Radiology's numbers infrahyoid wins either way.
 
-**Why it matters:** TGDCs can get **infected**, can contain **ectopic thyroid tissue**, and rarely that tissue grows a **papillary carcinoma** (an enhancing solid nodule in the cyst wall).
+TGDCs can get **infected**, can contain **ectopic thyroid tissue**, and rarely that tissue grows a **papillary carcinoma** (an enhancing solid nodule in the cyst wall).
 
 ### Lingual and other ectopic thyroid
 - Ectopic thyroid can be anywhere on the descent path. **The tongue base is by far the most common site (~90%): lingual thyroid.**
@@ -163,4 +163,4 @@ In children this is the **commonest congenital cyst of the neck**: a thin-walled
 
 ---
 
-← [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] →
+← [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls - Questions|Practice questions]] · [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] →

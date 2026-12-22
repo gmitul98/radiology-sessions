@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-physics]
 ---
 *Chapter 15 · Physics & contrast — section 1 of 4*
 
-← [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] →
+← [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Acute reaction to contrast media - Questions|Practice questions]] · [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · [[DXIT/DXIT - Statistics-QA-Safety]] · Index: [[Catalog/CR 15 - Imaging Physics#Acute reaction to contrast media|Core Rad]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · [[DXIT/DXIT - Statistics-QA-Safety]] · Index: [[Catalog/CR 15 - Imaging Physics#Acute reaction to contrast media|Core Rad]] · Questions: [[Physics - Acute reaction to contrast media - Questions|Question bank (13)]]
 
 > [!summary] If you remember nothing else
 > - Reactions are either **allergic-like** or **physiologic (non-allergic, "physiochemotoxic")**, and each can be mild, moderate, or severe. **Only allergic-like reactions are an indication for premedication.**
@@ -46,8 +46,7 @@ Both types range from mild and self-limited to severe and life-threatening. The 
 
 ### Who is at risk
 - **Asthma** increases the risk of an allergic-like reaction.
-- **A prior allergic-like reaction to contrast** is the strongest predictor of another one *(standard background, ACR Manual)*.
-- **Shellfish, seafood, or povidone-iodine (Betadine) allergies do not** increase risk more than any other allergy. *(Standard background: "iodine allergy" is a misnomer; iodine itself is not the allergen.)*
+- **Shellfish, seafood, or povidone-iodine (Betadine) allergies do not** increase risk more than any other allergy.
 - **Mild nausea, a feeling of warmth, and flushing are expected physiologic effects**, not reactions. They don't need treatment or a note in the chart as an allergy.
 
 <div class="tbl-cap"><b>Table 141.1</b></div>
@@ -61,7 +60,7 @@ Both types range from mild and self-limited to severe and life-threatening. The 
 > **Many "allergies" are really vasovagal reactions.** CTC makes this point about lidocaine: once you take a real history, most reported reactions turn out to be vasovagal episodes or side effects of the epinephrine mixed in. The same thinking applies to contrast: ask what actually happened.
 
 > [!pearl] Pearl · Crack the Core
-> **A prior contrast reaction shows up in IR contraindication tables.** CTC lists contrast reaction among the contraindications for descending venography and percutaneous nephrostomy, so expect it as a distractor in "what is a contraindication" questions.
+> **A prior contrast reaction shows up in IR contraindication tables.** CTC lists contrast reaction among the contraindications for descending venography and percutaneous nephrostomy.
 
 ---
 
@@ -149,7 +148,7 @@ A **vasovagal reaction** (bradycardia plus hypotension) is uncommon with IV cont
 *\*Standard background (ACR Manual): current ACR tables give atropine as 0.6–1 mg IV per dose, up to about 0.04 mg/kg (3 mg) total, and allow IM epinephrine to be repeated every 5–15 minutes up to 1 mg total. Core Radiology's 0.5 mg atropine dose is an older value. Newer ACR tables write epinephrine as mg/mL (1 mg/mL for IM, 0.1 mg/mL for IV) rather than 1:1,000 and 1:10,000.*
 
 ### Vasovagal vs anaphylaxis
-This is the most testable comparison in the section, because both present with low blood pressure.
+Both present with low blood pressure.
 
 <div class="tbl-cap"><b>Table 141.5</b></div>
 
@@ -163,7 +162,7 @@ This is the most testable comparison in the section, because both present with l
 | Premedicate next time? | No | Yes (or avoid contrast) |
 
 ### Epinephrine doses
-Two concentrations, two routes. Mixing them up is a classic error.
+Two concentrations, two routes.
 
 <div class="tbl-cap"><b>Table 141.6</b></div>
 
@@ -175,7 +174,7 @@ Two concentrations, two routes. Mixing them up is a classic error.
 *Ratio check: 1:1,000 = 1 mg/mL; 1:10,000 = 0.1 mg/mL. Never give the 1 mg/mL concentration IV.*
 
 > [!pearl] Pearl · Crack the Core
-> **Know the reversal agents in the room.** CTC's sedation trivia: **flumazenil reverses midazolam (Versed)** and **naloxone (Narcan) reverses opioids**. These come up when a "reaction" is actually oversedation during a procedure.
+> **Reversal agents (CTC):** **flumazenil reverses midazolam (Versed)** and **naloxone (Narcan) reverses opioids**. Relevant when a "reaction" is actually oversedation during a procedure.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Lidocaine toxicity can mimic a contrast reaction.** The earliest signs are **tinnitus and dizziness**; intra-arterial injection can cause immediate seizures. The maximum dose is about **4–5 mg/kg plain (7 mg/kg with epinephrine)**.
@@ -207,4 +206,4 @@ Two concentrations, two routes. Mixing them up is a classic error.
 
 ---
 
-← [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] →
+← [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Acute reaction to contrast media - Questions|Practice questions]] · [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] →

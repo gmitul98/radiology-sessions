@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 5 of 11*
 
-← [[GI - Pancreas|2.4 Pancreas]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Esophagus|2.6 Esophagus]] →
+← [[GI - Pancreas|2.4 Pancreas]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Spleen - Questions|Practice questions]] · [[GI - Esophagus|2.6 Esophagus]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Spleen|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Spleen|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Spleen - Questions|Question bank (16)]]
 
 > [!summary] If you remember nothing else
 > - **Most things in the spleen are benign.** The two malignancies to know are **lymphoma (most common)** and **angiosarcoma (most common primary non-lymphoid)**.
@@ -48,7 +48,7 @@ The spleen reaches adult size by about age 15. It is made of **red pulp** (full 
 
 - **CT:** a little less dense than the liver on non-contrast images.
 - **Ultrasound:** slightly more echogenic than the liver, about equal to the left kidney.
-- **MRI:** think of the spleen as a big lymph node. It is **T2 bright and T1 dark relative to the liver, and it restricts diffusion.**
+- **MRI:** like a lymph node, **T2 bright and T1 dark relative to the liver, and it restricts diffusion.**
 - The **splenic artery is essentially an end artery** with few collaterals, so occluding it causes infarction.
 
 > [!figure] Figure 15.1
@@ -65,25 +65,25 @@ The spleen reaches adult size by about age 15. It is made of **red pulp** (full 
 *Core Rad p. 163 · CTC pp. 217–218, 348*
 
 ### Splenule (accessory spleen)
-A splenule is a separate nodule of normal splenic tissue, left behind when the embryonic splenic buds fail to fuse. The **most common location is the splenic hilum.** It is usually an incidental finding, but it matters in a few settings:
+A splenule is a separate nodule of normal splenic tissue, left behind when the embryonic splenic buds fail to fuse. The **most common location is the splenic hilum.** Usually incidental; relevant when:
 
 - **After splenectomy for a consumptive cytopenia** (ITP, autoimmune hemolytic anemia), leftover splenic tissue can keep destroying cells, so the operation may fail.
 - In an odd location it can look like a **lymph node or a mass**. An **intrapancreatic splenule** can look like a hypervascular pancreatic tail tumor.
 - It should **follow the spleen on every MRI sequence and every CT phase**. If there is doubt, a **Tc-99m sulfur colloid** or **heat-damaged Tc-99m RBC** scan confirms it is splenic tissue.
 
 > [!pearl] Pearl · Crack the Core
-> **Splenunculus** is another name for a splenule, used to trip you up. Classic scenario: a patient had a splenectomy for ITP, the splenule **hypertrophies, and the ITP comes back**. A splenule also stripes on the arterial phase just like the spleen.
+> **Splenunculus** is another name for a splenule. Classic scenario: a patient had a splenectomy for ITP, the splenule **hypertrophies, and the ITP comes back**. A splenule also stripes on the arterial phase just like the spleen.
 
 ### Splenosis
 After the spleen is shattered by trauma (or spilled at surgery), bits of it implant and grow their own blood supply. The implants are usually **multiple round nodules in the upper abdominal peritoneum**, but they can be anywhere. If the diaphragm was torn they can sit on the **pleura**. Splenosis is common, reported in 40–60% of splenic trauma. Sulfur colloid or heat-damaged RBC scans prove the nodules are spleen.
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship:** if the spleen is absent or small and nodular, and there are lots of soft-tissue nodules in the abdomen or chest, think **splenosis**, especially with a history of trauma. Before calling "metastases," check that the spleen is actually there.
+> If the spleen is absent or small and nodular, and there are lots of soft-tissue nodules in the abdomen or chest, think **splenosis**, especially with a history of trauma.
 
 ### Polysplenia and asplenia (heterotaxy)
 **Polysplenia syndrome** is heterotaxy (abnormal arrangement of the organs) plus multiple separate spleens. The spleens may be on the right or left but are **always on the same side as the stomach**. It usually comes with severe congenital heart disease, and most patients die in childhood; a few with mild heart defects are found incidentally as adults. Venous associations are **interrupted IVC with azygos or hemiazygos continuation** and, less often, a **preduodenal portal vein**.
 
-Crack the Core frames heterotaxy as "two left sides vs two right sides." The spleen is a left-sided organ, so **bilateral left-sidedness = polysplenia**, and **bilateral right-sidedness = asplenia**. The lungs give it away on a chest film: two fissures on both sides (a left minor fissure) means two right sides.
+The spleen is a left-sided organ, so **bilateral left-sidedness = polysplenia**, and **bilateral right-sidedness = asplenia**. Chest film: two fissures on both sides (a left minor fissure) means two right sides.
 
 > [!figure] Figure 15.2
 > ![[CTC1 p218 d3.jpg|520]]
@@ -107,7 +107,7 @@ Crack the Core frames heterotaxy as "two left sides vs two right sides." The spl
 | Other | Preduodenal portal vein, biliary atresia | Howell-Jolly bodies, infection risk |
 
 > [!pearl] Pearl · Crack the Core
-> **Polysplenia = azygos continuation; asplenia = more cardiac malformations.** Remember that the IVC belongs to the right side: if both sides are "left," there is no normal IVC, so blood returns through the azygos.
+> **Polysplenia = azygos continuation; asplenia = more cardiac malformations.** The IVC belongs to the right side: if both sides are "left," there is no normal IVC, so blood returns through the azygos.
 
 ### Wandering spleen
 A **normal spleen with lax or absent ligaments**, so it drifts out of the left upper quadrant (often into the lower abdomen or pelvis). It can present as an **abdominal mass** or as acute pain from **torsion**. If the entire spleen doesn't enhance, think torsion of a wandering spleen.
@@ -118,14 +118,14 @@ A **normal spleen with lax or absent ligaments**, so it drifts out of the left u
 > Wandering spleen: axial (left image) and coronal (right image) contrast-enhanced CT shows a normal-sized spleen (arrows) in the left pelvis. There are no findings to suggest torsion. <span class="fig-src">Core Radiology, p. 163</span>
 
 > [!pearl] Pearl · Crack the Core
-> The ligament laxity behind a wandering spleen goes with **abnormal intestinal rotation**. The trivia: an abnormal location sets it up for **torsion and infarction**, and **chronic partial torsion can cause gastric varices**.
+> The ligament laxity behind a wandering spleen goes with **abnormal intestinal rotation**. An abnormal location sets it up for **torsion and infarction**, and **chronic partial torsion can cause gastric varices**.
 
 ---
 
 ## 3. Overview of splenic lesions
 *Core Rad p. 164*
 
-Core Radiology sorts splenic lesions by how they look. The less common entities in the list (SANT, IMT, PSCS) are rarely tested but are there for completeness.
+Core Radiology sorts splenic lesions by appearance.
 
 <div class="tbl-cap"><b>Table 15.2</b></div>
 
@@ -148,7 +148,7 @@ Core Radiology sorts splenic lesions by how they look. The less common entities 
 Cystic lesions of the spleen are overwhelmingly benign.
 
 ### Congenital true (epithelial) cyst
-A true cyst is defined by an **epithelial lining**. It can contain **septations**, but **mural calcification is uncommon**. Oddly, an epithelial cyst can **raise CA19-9, CA-125, and CEA**, even though it is completely benign. Crack the Core calls these **epidermoid cysts**: the **second most common** splenic cyst, usually solitary (80%), often large (around 10 cm when found), with peripheral calcification in about a quarter.
+A true cyst is defined by an **epithelial lining**. It can contain **septations**, but **mural calcification is uncommon**. An epithelial cyst can **raise CA19-9, CA-125, and CEA**. Crack the Core calls these **epidermoid cysts**: the **second most common** splenic cyst, usually solitary (80%), often large (around 10 cm when found), with peripheral calcification in about a quarter.
 
 > [!figure] Figure 15.5
 > ![[CR p165 fig1.jpg|520]]
@@ -159,7 +159,7 @@ A true cyst is defined by an **epithelial lining**. It can contain **septations*
 The end stage of a resolving splenic hematoma. Its wall is **fibrous tissue, not epithelium**. Septations are uncommon, but **mural calcification may be present**. On imaging it is a well-circumscribed, fluid-density lesion **without peripheral enhancement**.
 
 > [!pearl] Pearl · Crack the Core
-> **The post-traumatic pseudocyst is the most common cystic lesion of the spleen** (it can also follow infarction, infection, or a pancreatic pseudocyst). "Pseudo" because it has **no epithelial lining**. Order for the exam: pseudocyst → epidermoid (true) cyst → hydatid cyst.
+> **The post-traumatic pseudocyst is the most common cystic lesion of the spleen** (it can also follow infarction, infection, or a pancreatic pseudocyst). "Pseudo" because it has **no epithelial lining**. Frequency: pseudocyst → epidermoid (true) cyst → hydatid cyst.
 
 <div class="tbl-cap"><b>Table 15.3</b></div>
 
@@ -210,10 +210,10 @@ A rare, benign lesion made of **malformed red pulp**, sometimes associated with 
 > Splenic hamartoma: T2-weighted (top image) and arterial-phase enhanced T1-weighted (bottom image) MRI shows a vague T2 isointense splenic mass (arrows) that enhances heterogeneously. <span class="fig-src">Core Radiology, p. 166</span>
 
 ### Littoral cell angioma
-A rare vascular tumor that Crack the Core flags as possible trivia. **Clinical hypersplenism is almost always present.** It shows up as many small foci that are low density on late portal venous images and dark on T1 and T2 from hemosiderin.
+A rare vascular tumor. **Clinical hypersplenism is almost always present.** It shows up as many small foci that are low density on late portal venous images and dark on T1 and T2 from hemosiderin.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Littoral cell angioma = multiple small splenic lesions + hypersplenism.** Rare, but a classic zebra.
+> **Littoral cell angioma = multiple small splenic lesions + hypersplenism.**
 
 ---
 
@@ -224,7 +224,7 @@ A rare vascular tumor that Crack the Core flags as possible trivia. **Clinical h
 Noncaseating granulomas. When sarcoid involves the spleen, the most common finding is **splenomegaly**, often with hepatomegaly and adenopathy. Less often it makes **many 1–3 cm low-density nodules that barely enhance**. The nodules are **dark on all MRI sequences** and stand out best on **T2 and early post-contrast** images against the brightly enhancing spleen. They can look **identical to lymphoma**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> The spleen is involved in **50–80%** of sarcoid patients, usually as plain splenomegaly. Separate trivia: the **gastric antrum** is the most common site of sarcoid in the GI tract.
+> The spleen is involved in **50–80%** of sarcoid patients, usually as plain splenomegaly. The **gastric antrum** is the most common site of sarcoid in the GI tract.
 
 ### Inflammatory pseudotumor
 A rare collection of inflammatory cells of unclear cause. Patients often have fever and malaise. The appearance varies, but typically it is a **well-circumscribed, heterogeneously enhancing mass**.
@@ -249,7 +249,7 @@ Usually **multiple and tiny (<1 cm)**, and nearly always in immunocompromised pa
 **Pneumocystis jiroveci** in the spleen is rare, almost always in advanced AIDS, and classically makes **multiple calcified splenic lesions**.
 
 ### Granulomatous infection and calcified granulomas
-Crack the Core adds the calcification trivia:
+Calcifications (CTC):
 - **Histoplasmosis** is the most common splenic infection seen on imaging, with **multiple small round calcifications**. TB looks the same but is less common in the US.
 - **Brucellosis** makes a **solitary, larger (≥2 cm) calcified lesion**, sometimes with a low-density center ringed by calcium (bull's eye).
 
@@ -293,7 +293,7 @@ Splenic metastases are **rare (2–9% of cancer patients)**, and most patients a
 > Splenic metastasis from lung cancer: contrast-enhanced axial CT shows a hypoattenuating, irregular mass in the inferior anterior spleen (arrows) with wispy, heterogeneous enhancement. <span class="fig-src">Core Radiology, p. 168</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Trivia: **melanoma** is the classic primary to metastasize to the spleen. (Core Radiology lists breast, lung, ovary, and melanoma together.)
+> **Melanoma** is the classic primary to metastasize to the spleen. (Core Radiology lists breast, lung, ovary, and melanoma together.)
 
 ### Angiosarcoma
 A rare, **extremely aggressive** tumor with about **20% survival at 6 months**. It usually presents as a **large, heterogeneous mass** that can replace the whole spleen, with variable, heterogeneous enhancement. Core Radiology says the links to Thorotrast, vinyl chloride, and arsenic seen with liver angiosarcoma are **not well established** in the spleen; Crack the Core says Thorotrast exposure can cause it.
@@ -323,7 +323,7 @@ Caused mostly by **emboli in older patients** and **thrombosis in younger patien
 > Splenic infarct: axial contrast-enhanced CT shows a posterior peripheral wedge-shaped region of splenic non-enhancement (arrows). <span class="fig-src">Core Radiology, p. 169</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **On a multiple-choice test, the cause of splenic infarction is sickle cell disease.** Sickle cell also gives you a small, calcified spleen (autosplenectomy).
+> **Classic cause of splenic infarction: sickle cell disease.** Sickle cell also gives you a small, calcified spleen (autosplenectomy).
 
 ### Gamna-Gandy bodies
 Many tiny foci of **hemosiderin** (old microhemorrhage), a consequence of **portal hypertension**. Look for the rest of the picture: splenomegaly, varices, a recanalized umbilical vein, ascites, and a nodular liver. The foci are **dark on all sequences** and **bloom on in-phase gradient echo**, because the in-phase echo time is longer, so there is more time for T2* dephasing.
@@ -345,7 +345,7 @@ Many tiny foci of **hemosiderin** (old microhemorrhage), a consequence of **port
 Rare **blood-filled cystic spaces** in a solid organ. In the spleen it is almost always accompanied by **peliosis of the liver**. It is usually silent but can **rupture spontaneously**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Peliosis associations for the test:** women on oral contraceptives, men on anabolic steroids, AIDS, renal transplant patients (up to 20%), and Hodgkin lymphoma.
+> **Peliosis associations:** women on oral contraceptives, men on anabolic steroids, AIDS, renal transplant patients (up to 20%), and Hodgkin lymphoma.
 
 ### Gaucher disease
 Autosomal recessive **glucocerebrosidase deficiency**, so glucocerebrosides pile up in the reticuloendothelial system.
@@ -464,7 +464,7 @@ Core Radiology defines splenomegaly as **>14 cm in the sagittal plane**.
 > **Gamna-Gandy bodies** (hemosiderin from portal hypertension). Blooming on the longer-TE in-phase sequence is the clue.
 
 > [!question]- A peripheral, wedge-shaped non-enhancing defect in the spleen of a young patient with a hemoglobinopathy.
-> **Splenic infarct.** The test answer for cause is **sickle cell disease**.
+> **Splenic infarct.** Classic cause: **sickle cell disease**.
 
 > [!question]- A trauma CT shows a bright focus in the spleen on the portal venous phase that has the same size and fades on 5-minute delayed images.
 > **Contained vascular injury: pseudoaneurysm or AV fistula** (AAST grade IV). Only angiography can tell them apart; treat (usually embolization) because a pseudoaneurysm is likely to rupture. If it had grown on delayed images it would be active extravasation.
@@ -473,8 +473,8 @@ Core Radiology defines splenomegaly as **>14 cm in the sagittal plane**.
 > **Angiosarcoma** (spontaneous rupture in ~30%). Very poor prognosis.
 
 > [!question]- A 6 cm cystic splenic lesion with a few septations and no calcification; CA19-9 is mildly elevated.
-> **Congenital epithelial (true) cyst.** Septations favor a true cyst over a post-traumatic pseudocyst, and the tumor marker rise is a known benign quirk.
+> **Congenital epithelial (true) cyst.** Septations favor a true cyst over a post-traumatic pseudocyst; tumor markers can rise with this benign cyst.
 
 ---
 
-← [[GI - Pancreas|2.4 Pancreas]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Esophagus|2.6 Esophagus]] →
+← [[GI - Pancreas|2.4 Pancreas]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Spleen - Questions|Practice questions]] · [[GI - Esophagus|2.6 Esophagus]] →

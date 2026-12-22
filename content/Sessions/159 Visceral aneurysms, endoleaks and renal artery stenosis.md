@@ -7,154 +7,132 @@ id: M210
 system: IR
 topics: ["Aneurysmal disease", "Renal artery stenosis"]
 parts: [B302, B303]
-minutes: 13
+minutes: 9
 knowledge: "[[IR - Arterial interventions]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Visceral aneurysms, endoleaks and renal artery stenosis
+# IR: Visceral aneurysms, endoleaks, renal artery stenosis
 
-⏱ about 13 minutes · Session 159 of 398 · Mon Jul 26, 2027 · Full notes: [[IR - Arterial interventions#6. Aneurysmal disease|Aneurysmal disease]] · [[IR - Arterial interventions#7. Renal artery stenosis|Renal artery stenosis]]
+Session 159 of 398 · Mon Jul 26, 2027 · ~9 min · Notes: [[IR - Arterial interventions#6. Aneurysmal disease|Aneurysmal disease]] · [[IR - Arterial interventions#7. Renal artery stenosis|Renal artery stenosis]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A 30-year-old woman with left upper quadrant pain who hopes to become pregnant. Selective angiogram:
+**Case 1.** Selective angiogram.
 
 ![[CR p615 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Which vessel is injected, and what is at the arrow?
-2. Name three reasons to treat it.
-3. How is it treated, and in what order?
+Vessel and arrow? Indications to treat? Technique?
 
-> [!success]- Answer (tap to open)
-> **Splenic artery aneurysm**, the most common visceral aneurysm.
-> 1. The **splenic artery**, with a rounded outpouching near its origin (arrow) and a spleen that blushes normally.
-> 2. **Symptoms** (pain, as here), **size over 2–2.5 cm**, and **a woman who may become pregnant**, because rupture is more likely in pregnancy. Any pseudoaneurysm qualifies too.
-> 3. **Coil embolization**, placing coils **beyond the neck first, then before it**, so collaterals can't refill the sac from behind. Afterward this one no longer filled.
+> [!success]- Answer
+> **Splenic artery aneurysm** (most common visceral aneurysm)
+> - Selective splenic DSA; outpouching in proximal splenic artery (arrow)
+> - Treat: **symptomatic**, **>2.5 cm** (CTC >2 cm), **planned pregnancy** (↑rupture), any **pseudoaneurysm**
+> - **Coil embolization**: **distal to neck first, then proximal** (blocks collateral back-fill)
+> - Post-coiling: no filling
 >
-> *Image: Core Radiology 2e, p. 615*
+> *CR 2e p615*
 
 ---
 
-## The one idea (about 1 min)
+## Aneurysmal disease
 
-Arteries go wrong in two directions: they **balloon** or they **narrow**. For an aneurysm, every decision comes back to **rupture risk**, judged by size, growth and who the patient is. For a narrowed renal artery, **where the narrowing sits** tells you the disease and how to treat it: the origin means atherosclerosis and medicine first; the middle of a young woman's artery means FMD and a balloon.
+- Aneurysm = **1.5×** normal diameter
+- True: all 3 layers; **pseudoaneurysm**: 1–2 layers; trauma, infection, malignancy
+- Management driven by **rupture risk** (size, growth)
+- EVAR vs open: **lower 30-day mortality**, same long-term mortality, **more re-interventions**
+
+**Visceral aneurysms**
+- **Splenic**: most common; risk = multiparity, portal HTN; ↑rupture in pregnancy
+- **Hepatic**: 2nd; same size rules; **any size if FMD or PAN**; R hepatic → embolize **distal to cystic artery** (else ischemic cholecystitis)
+- **Pancreaticoduodenal arcade**: collateral enlarges from **celiac stenosis** (often **median arcuate ligament**) → aneurysm
+- **SMA**: rare; **treat all** (rupture, mesenteric ischemia)
 
 > [!tip] Crack the Core
-> A hypervascular "mass" in the pancreas right next to the splenic artery may be an **aneurysm**. **Do not biopsy it.**
+> Hypervascular "pancreatic mass" beside splenic artery may be aneurysm → **don't biopsy**
 
----
-
-## Aneurysmal disease (about 4 min)
-
-An aneurysm is an artery at **1.5 times its normal width**. A true aneurysm has all three wall layers; a **pseudoaneurysm** has one or two and follows trauma, infection or tumor.
-
-For aortic aneurysms, EVAR has **lower 30-day mortality** than open repair, the same long-term mortality, and **more re-interventions**.
-
-### Visceral aneurysms
-
-- **Splenic:** the commonest (see the unknown). Treat for symptoms, size over 2–2.5 cm, possible pregnancy, or any pseudoaneurysm. Coil beyond the neck, then before it.
-- **Hepatic:** second commonest. Same rules, and **treat any size with FMD or PAN**. When embolizing the right hepatic, stay **past the cystic artery**, or the gallbladder infarcts.
-- **Pancreaticoduodenal arcade:** the arcade enlarges as a collateral because the **celiac is narrowed** (often by the **median arcuate ligament**), then forms aneurysms.
-- **SMA:** rare, but **treat them all**: high rupture risk and bowel ischemia.
-
-### Endoleaks after EVAR
+**Endoleaks after EVAR**
 
 ![[CTC2 p370 d1.jpg|520]]
 
-Read the drawing left to right. **Type 1**: the seal leaks at the top (1A) or bottom (1B). **Type 2** (about 80%): a branch artery such as the IMA or a lumbar fills the sac backward. **Type 3**: the graft tears or its pieces pull apart. **Type 4**: blood seeps through porous fabric. (**Type 5**, endotension, is a growing sac with no leak you can see.)
+- 1A/1B seal failure; 2 (~80%) branch back-fill (IMA, lumbar); 3 graft defect/separation; 4 porous fabric; 5 endotension (no visible leak)
 
-- **Types 1 and 3** are high pressure: **fix promptly** (balloon, cuff, bare stent, or a new liner graft).
-- **Type 2** is usually **watched**; treat if it persists or the sac grows more than 5 mm, via the SMA and arc of Riolan or by **direct translumbar sac puncture**.
-- **Type 4** settles within about two days.
+*CTC2 p370*
+
+- **I, III**: high pressure → **prompt** fix (balloon, cuff, bare stent; reline for III)
+- **II**: watch; treat if persistent or sac grows **>5 mm** → SMA → arc of Riolan → IMA, or **translumbar** sac puncture
+- **IV**: resolves ~48 h
 
 > [!tip] Crack the Core
-> The most feared complication of an aortic stent graft is **paraplegia**, especially with long coverage of T9–T12. New leg weakness afterward → **CSF drainage**.
+> Most feared stent-graft complication = **paraplegia** (long T9–T12 coverage). New leg weakness → **CSF drainage**
 
 ---
 
-## Renal artery stenosis (about 3 min)
+## Renal artery stenosis
 
-From arteries that widen to one that narrows. Two diseases do it:
-
-- **Origin and first third** of the artery, older patient with vascular disease → **atherosclerosis**.
-- **Middle to distal** main renal artery, young woman, "string of beads" → **fibromuscular dysplasia (FMD)**.
-
-Whether stenting helps atherosclerotic RAS is **debated**. The CORAL trial found no added benefit over medical therapy, so **best medical therapy comes first**. FMD, by contrast, does well with a **balloon alone**; a stent is only for a complication such as a flow-limiting dissection or rupture.
-
-> [!tip] Crack the Core
-> **Ostial atherosclerotic RAS → medical therapy; FMD → angioplasty without a stent**, when the pressure ratio across it (distal renal over aortic) is below 0.90. Use an **LAO** projection to open up the renal origins.
-
-### When to offer angioplasty for atherosclerotic RAS
-
-Angioplasty, with or without a stent (balloon-expandable), may still be offered for a **hemodynamically significant** stenosis plus one of these:
-
-1. **Resistant hypertension**
-2. **Declining kidney function**
-3. **Bilateral** disease
-4. **Unexplained heart failure** or **repeated flash pulmonary edema**
-
-### What can go wrong during renal angioplasty
-
-- **Thrombosis or spasm** → heparin, calcium channel blockers.
-- **Dissection or rupture** → stent.
-
-> [!tip] Crack the Core
-> Start with a **non-selective aortogram** to count the renal arteries and see ostial disease, then select each one.
-
----
-
-## Lookalikes (about 3 min)
-
-### The other visceral aneurysms
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
+| | Atherosclerotic RAS | FMD |
 | --- | --- | --- |
-| — | **Hepatic artery aneurysm** | Second most common; treat any size with FMD or PAN; spare the cystic artery when embolizing. |
-| ![[CTC2 p410 d1 crop.jpg\|240]] | **Pancreaticoduodenal arcade aneurysm** | An SMA run fills a **large, winding collateral arcade** that refills the hepatic artery backward. |
-| ![[CTC2 p325 d1.jpg\|240]] | **Median arcuate ligament compression** (the cause) | Sagittal CT: the proximal celiac is **hooked downward and pinched**, worse when the patient breathes out. |
-| — | **SMA aneurysm** | Rare, but **treat them all**. |
+| Patient | Older, vascular disease | Young woman |
+| Site | **Ostium**, proximal ⅓ | **Mid–distal** main renal artery, string of beads |
+| Tx | **Best medical therapy** (CORAL: stent no benefit); if fails → angioplasty + balloon-expandable stent | **Angioplasty alone** if gradient |
+| Stent | Yes (ostial) | Only for complication (dissection, rupture) |
 
-*Images: Crack the Core Vol 2, pp. 325, 410.*
+**Angioplasty for atherosclerotic RAS**: hemodynamically significant + one of
+1. Resistant hypertension
+2. Worsening renal function
+3. Bilateral disease
+4. Unexplained heart failure / recurrent **flash pulmonary edema**
 
-### Narrowed renal arteries
+**Complications**
+- Thrombosis, spasm → heparin, CCB
+- Dissection, rupture → stent
 
-| Image | Diagnosis | What gives it away |
+> [!tip] Crack the Core
+> Ostial atherosclerotic RAS → medical; FMD → balloon, no stent, if distal renal/aortic pressure ratio **<0.90**. **LAO** view for renal origins
+
+---
+
+## Lookalikes: other visceral aneurysms
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Atherosclerotic RAS** | Older patient, **ostial** narrowing in the proximal third. If medicine fails or isn't an option: **angioplasty plus a balloon-expandable stent**. |
-| — | **Fibromuscular dysplasia** | Young woman, **beaded** mid-to-distal main renal artery. **Balloon angioplasty only**. |
-| — | **Standing waves** (artifact) | Small, **evenly spaced, symmetric** ripples that **move or vanish on the next run**. FMD is ragged, uneven, and stays put. |
+| — | **Hepatic artery aneurysm** | 2nd most common; any size if FMD/PAN; spare cystic artery |
+| ![[CTC2 p410 d1 crop.jpg\|240]] | **Pancreaticoduodenal arcade** | SMA run fills dilated collateral arcade → retrograde hepatic artery |
+| ![[CTC2 p325 d1.jpg\|240]] | **Median arcuate ligament compression** | Sagittal CT: hooked proximal celiac narrowing, worse on expiration |
+| — | **SMA aneurysm** | Rare; treat all |
+
+*CTC2 pp325, 410*
+
+## Lookalikes: narrowed renal artery
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Atherosclerotic RAS** | Older; ostial, proximal ⅓; medical first |
+| — | **FMD** | Young woman; beaded mid–distal; balloon only |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A year after EVAR, the sac has grown 7 mm and CT shows contrast in the sac fed by the IMA. What is it and what do you do?
-> **Type II endoleak with sac growth → treat it** by embolizing the feeding vessels and the nidus (transarterial through the arc of Riolan, or translumbar).
+> [!question]- 1 y post EVAR, sac +7 mm, IMA-fed contrast in sac?
+> Type II with growth → embolize feeders + nidus (arc of Riolan or translumbar)
 
-> [!question]- A bleeding aneurysm of the pancreaticoduodenal arcade is found. Which other vessel should you check?
-> **The celiac artery**, for stenosis, often from median arcuate ligament compression.
+> [!question]- Bleeding pancreaticoduodenal arcade aneurysm. Check which vessel?
+> Celiac (stenosis, median arcuate ligament)
 
-> [!question]- Why embolize the right hepatic artery beyond the cystic artery origin?
-> To spare the gallbladder: closing it proximal to the cystic artery risks **ischemic cholecystitis**.
+> [!question]- Why embolize R hepatic beyond cystic artery origin?
+> Avoid ischemic cholecystitis
 
-> [!question]- A 32-year-old woman has hypertension and a beaded mid renal artery with a pressure ratio of 0.82. Treatment?
-> **Balloon angioplasty without a stent.** This is FMD with a significant gradient.
+> [!question]- 32F, hypertension, beaded mid renal artery, pressure ratio 0.82?
+> Balloon angioplasty, no stent (FMD)
 
-> [!question]- A 70-year-old with ostial RAS has well-controlled blood pressure and stable creatinine on medication. Stent?
-> **No.** Atherosclerotic RAS gets best medical therapy first; stenting added nothing in the CORAL trial.
+> [!question]- 70-year-old, ostial RAS, BP and creatinine controlled on meds. Stent?
+> No; medical therapy (CORAL)
 
-> [!question]- A 68-year-old with bilateral ostial RAS has had three episodes of flash pulmonary edema. Is intervention reasonable?
-> **Yes.** Recurrent flash pulmonary edema (and bilateral disease) is one of the accepted reasons to offer **angioplasty and stenting**.
-
----
-
-Want more? Read the full [[IR - Arterial interventions#6. Aneurysmal disease|aneurysmal disease section]] and [[IR - Arterial interventions#7. Renal artery stenosis|renal artery stenosis section]], or go on to [[IR - Arterial interventions#8. Upper extremity arteries|upper extremity arteries]].
+> [!question]- Bilateral ostial RAS, three episodes of flash pulmonary edema. Intervene?
+> Yes; angioplasty + stent

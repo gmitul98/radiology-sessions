@@ -53,7 +53,7 @@ Below are the pectoralis muscle, ribs, and chest wall.
 > Normal breast ultrasound zonal anatomy: echogenic dermis at the top, hypoechoic premammary fat, echogenic fibroglandular tissue, the pectoralis muscle, and ribs (oval hypoechoic structures with shadowing) at the bottom. <span class="fig-src">Core Radiology, p. 397</span>
 
 ### Fat looks different in the breast
-**Normal breast fat is hypoechoic**, unlike fat almost everywhere else in the body. In contrast, the **fat in a lymph node hilum, in a lipoma, and in fat necrosis can be hyperechoic**.
+**Normal breast fat is hypoechoic**, unlike fat almost everywhere else. The **fat in a lymph node hilum, in a lipoma, and in fat necrosis can be hyperechoic**.
 
 > [!pearl] Pearl · Crack the Core
 > **Normal intramammary lymph nodes** sit along the pectoral muscle near vessels, not inside the fibroglandular tissue. **Hamartomas** are obvious on mammography ("breast within a breast") but **blend into the background on ultrasound**.
@@ -94,10 +94,10 @@ A lesion **completely within the echogenic dermis** can be confidently called a 
 > Epidermal inclusion cysts in two different patients. Transverse ultrasound of the axilla (top image) shows a heterogeneously hypoechoic, oval circumscribed mass partly within the dermis, with dermis wrapping around it (claw sign, yellow arrow). In a second patient (bottom image), a hypoechoic lesion just deep to the epidermis has a tract to the skin surface (red arrow). <span class="fig-src">Core Radiology, p. 398</span>
 
 ### Don't stick a needle in it
-A ruptured epidermal inclusion or sebaceous cyst can set off a **severe inflammatory reaction (chemical dermatitis)**. So **avoid core biopsy** when you suspect one; if tissue is needed, **surgical excision** is better.
+A ruptured epidermal inclusion or sebaceous cyst can set off a **severe inflammatory reaction (chemical dermatitis)**. **Avoid core biopsy** when you suspect one; if tissue is needed, **surgical excision** is better.
 
 ### Why the exact layer matters
-Lesions in the **hypodermis (subcutaneous fat)** have a much broader differential, including **papilloma, fibroadenoma, and breast cancer**. Work hard to decide whether a lesion is truly dermal.
+Lesions in the **hypodermis (subcutaneous fat)** have a much broader differential, including **papilloma, fibroadenoma, and breast cancer**.
 
 ---
 
@@ -121,7 +121,7 @@ Use the **clock face for ultrasound and quadrants for mammography**. The clock i
 ## 4. BI-RADS ultrasound mass lexicon
 *Core Rad pp. 400–402 · CTC pp. 470, 480, 482*
 
-Using the BI-RADS words lets the report itself place a mass on the scale from benign to malignant. For every mass, describe **size and position, shape, orientation, margin, echo pattern, and posterior features**.
+For every mass, describe **size and position, shape, orientation, margin, echo pattern, and posterior features**.
 
 ### Size and position
 Measure in **three orthogonal planes**; give the **clock position and distance from the nipple**.
@@ -164,7 +164,7 @@ Benign masses are usually **circumscribed**. Non-circumscribed margins are descr
 > Ultrasound mass margins: circumscribed, indistinct, angular, microlobulated, and spiculated. <span class="fig-src">Core Radiology, p. 402</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Obscured" is a distractor on ultrasound.** Ultrasound margins are circumscribed, indistinct, angular, microlobulated, spiculated; mammography swaps angular for **obscured**.
+> **"Obscured" is not an ultrasound term.** Ultrasound margins are circumscribed, indistinct, angular, microlobulated, spiculated; mammography swaps angular for **obscured**.
 
 ### Echo pattern
 Most benign **and** malignant lesions are hypoechoic, so **margins are more reliable than echogenicity**. Echogenicity is judged against **mammary fat**:
@@ -187,7 +187,7 @@ How the sound beam behaves deep to the lesion:
 >
 > Ultrasound echo patterns (anechoic, hypoechoic, hyperechoic, isoechoic, complex cystic and solid) and posterior features (none, enhancement, shadowing, combined). <span class="fig-src">Core Radiology, p. 402</span>
 
-Shadowing with no definable mass deserves special respect, because it is the classic look of lobular cancer:
+Shadowing with no definable mass is the classic look of lobular cancer:
 
 > [!figure] Figure 38.8
 > ![[CTC2 p482 d1.jpg|520]]
@@ -216,7 +216,7 @@ A solid mass with **only benign features** can sometimes be called BI-RADS 3 and
 | Other | **No malignant features at all** | — | **Size**, homogeneous vs heterogeneous texture |
 
 > [!nextstep] Next step · Crack the Core
-> **Posterior enhancement doesn't make a solid mass benign.** Mucinous, medullary, papillary, and triple-negative cancers can all be circumscribed with enhancement. Rapid growth or internal flow should push you to biopsy.
+> **Posterior enhancement doesn't make a solid mass benign.** Mucinous, medullary, papillary, and triple-negative cancers can all be circumscribed with enhancement. Rapid growth or internal flow → biopsy.
 
 > [!pearl] Pearl · Crack the Core
 > **Fibroadenoma**, the most common palpable mass in young women: an **oval, circumscribed, homogeneously hypoechoic, parallel** mass, sometimes with a central echogenic band. **Phyllodes** looks the same but **grows fast** in women in their **40s–50s**, so a rapidly growing "fibroadenoma" in an older woman gets biopsied.

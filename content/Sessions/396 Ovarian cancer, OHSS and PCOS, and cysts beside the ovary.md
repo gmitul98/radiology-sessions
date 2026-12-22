@@ -7,226 +7,216 @@ id: M106
 system: GU
 topics: ["Ovarian cancer", "Ovarian hyperstimulation and PCOS", "Adnexal cystic lesions and the fallopian tube"]
 parts: [B211, B212, B213]
-minutes: 19
+minutes: 12
 knowledge: "[[GU - Ovaries and adnexa]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Ovarian cancer, OHSS and PCOS, and cysts beside the ovary
+# GU: Ovarian cancer, OHSS and PCOS, cysts beside the ovary
 
-⏱ about 19 minutes · Session 396 of 398 · Wed Jul 5, 2028 · Full notes: [[GU - Ovaries and adnexa#7. Ovarian cancer|Ovarian cancer]] · [[GU - Ovaries and adnexa#8. Ovarian hyperstimulation and PCOS|OHSS and PCOS]] · [[GU - Ovaries and adnexa#9. Adnexal cystic lesions and the fallopian tube|Adnexal cysts and the tube]]
+Session 396 of 398 · Wed Jul 5, 2028 · ~12 min · Notes: [[GU - Ovaries and adnexa#7. Ovarian cancer|Ovarian cancer]] · [[GU - Ovaries and adnexa#8. Ovarian hyperstimulation and PCOS|OHSS and PCOS]] · [[GU - Ovaries and adnexa#9. Adnexal cystic lesions and the fallopian tube|Adnexal cysts and the tube]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 62-year-old woman with bloating and early satiety. Axial fat-suppressed T2 MRI of the pelvis:
+**Case 1.** Axial fat-suppressed T2 MRI, pelvis.
 
 ![[CR p321 fig1.jpg|520]]
 
-1. What are the structures at the yellow arrows, and what surrounds them?
-2. What is the most likely diagnosis?
-3. Where should you hunt for spread?
+Yellow arrows and surroundings? Dx? Where to look for spread?
 
-> [!success]- Answer (tap to open)
-> **Bilateral serous ovarian carcinoma with peritoneal spread.**
-> 1. **Both adnexa hold mixed cystic and solid masses** (yellow arrows), floating in a lot of **ascites**. The dark round thing in the midline is a fibroid.
-> 2. **Serous cystadenocarcinoma**, the most common ovarian cancer and often bilateral. Pathology confirmed papillary serous carcinoma.
-> 3. **Peritoneal implants**, which favor the pouch of Douglas, the paracolic gutters, the bowel surface, the omentum and the liver surface. Here an enhancing implant sits behind the uterus (red arrow):
+> [!success]- Answer
+> **Bilateral serous ovarian carcinoma, peritoneal spread** (papillary serous)
+> - Bilateral enhancing adnexal masses (yellow); ascites; T2-dark fibroids
+> - Serous = commonest, often bilateral
+> - Implants: pouch of Douglas, paracolic gutters, bowel surface, omentum, liver surface; here retrouterine (red)
 >
 > ![[CR p321 fig4.jpg|420]]
 >
-> *Image: Core Radiology 2e, p. 321*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/bilateral-serous-cystadenocarcinoma)
+> *CR 2e p321* · [Radiopaedia](https://radiopaedia.org/cases/bilateral-serous-cystadenocarcinoma)
 
-### Case 2
-
-A 26-year-old with irregular periods, acne, excess hair growth and difficulty conceiving. Coronal T2 MRI:
+**Case 2.** Coronal T2 MRI.
 
 ![[CR p322 fig3.jpg|520]]
 
-1. Describe the ovaries (arrows).
-2. What is the diagnosis?
-3. What normal situation can look the same, and how do you tell them apart on ultrasound?
+Ovaries? Dx? Mimic and US discriminator?
 
-> [!success]- Answer (tap to open)
-> **Polycystic ovarian syndrome.**
-> 1. **Both ovaries are enlarged**, and many small follicles line up around the edge, the **"string of pearls"** (arrows).
-> 2. **PCOS**: excess androgen produces anovulation, hirsutism, obesity and insulin resistance.
-> 3. **Ovaries on oral contraceptives** can look similar, but they **lack the very vascular stroma** that PCOS shows on Doppler.
+> [!success]- Answer
+> **PCOS**
+> - Enlarged ovaries, peripheral small follicles ("string of pearls")
+> - Androgen excess: anovulation, hirsutism, obesity, insulin resistance
+> - Mimic: OCP ovaries, but no hypervascular stroma
 >
-> *Image: Core Radiology 2e, p. 322*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/32857)
+> *CR 2e p322* · [Radiopaedia](https://radiopaedia.org/cases/32857)
 
-### Case 3
-
-A 34-year-old with a past history of pelvic infection and trouble conceiving. Coronal T2 MRI:
+**Case 3.** Coronal T2 MRI.
 
 ![[CR p323 fig1.jpg|520]]
 
-1. What shape is the bright right adnexal structure (arrow), and what is it?
-2. What would internal echoes on ultrasound mean?
-3. What is its most common cause?
+Structure (arrow)? Internal echoes meaning? Commonest cause?
 
-> [!success]- Answer (tap to open)
-> **Right hydrosalpinx.**
-> 1. A **folded, tubular** fluid-bright structure that bends back on itself (arrow), separate from the ovary. It did not enhance after contrast. A fluid-filled fallopian tube.
-> 2. Echoes inside mean the tube holds **blood** (hematosalpinx, from a ruptured ectopic or endometriosis) or **pus** (pyosalpinx, from PID).
-> 3. **PID.** Others: endometriosis, tubal cancer, hysterectomy that left the tubes, tubal ligation.
+> [!success]- Answer
+> **Right hydrosalpinx**
+> - Tubular T2-bright structure, non-enhancing
+> - Echoes: hematosalpinx (ruptured ectopic, endometriosis) or pyosalpinx (PID)
+> - Commonest: PID; also endometriosis, tubal cancer, hysterectomy without salpingectomy, ligation
 >
-> *Image: Core Radiology 2e, p. 323*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/hydrosalpinx-mri)
+> *CR 2e p323* · [Radiopaedia](https://radiopaedia.org/cases/hydrosalpinx-mri)
 
 ---
 
-## The one idea (about 1 min)
+## Ovarian cancer
 
-For any cystic adnexal finding, ask three things in turn: **does it look malignant, how many cysts and in what setting, and is it even ovarian?**
+- 10th commonest women's cancer, 5th in deaths (late presentation)
+- Epithelial ~90%: serous > endometrioid > mucinous > clear cell (CR lists mucinous 2nd)
+- Germ cell (young): dysgerminoma, yolk sac, immature teratoma
+- Mets (~10%, CTC): stomach, colon, pancreas, breast, melanoma, lung, endometrium; bilateral, solid; **Krukenberg** = mucinous GI (gastric)
+- US malignant features: solid/mural nodules, papillary projections, walls/septa over 3 mm, high flow, ascites
+- MRI characterizes (not stages): over 10 cm, enhancing solid parts, necrosis, ascites, peritoneal nodules
+- FIGO staging
 
-- **Malignant features** (solid parts with flow, papillary projections, thick septa, ascites) mean the surgeon. Imaging's job is **benign or malignant**, not the exact histology.
-- **Both ovaries full of cysts:** cyst **size plus the clinical story** separates PCOS, OHSS and theca lutein cysts.
-- **Not every adnexal cyst is ovarian:** ask **where the ovary is** and **whether the fluid has its own wall**.
+| | Serous | Mucinous |
+| --- | --- | --- |
+| Frequency | Commonest | Less |
+| Locules | Unilocular, few septa | Multilocular |
+| Papillary projections | Common | Less |
+| Bilateral | Often | Usually unilateral |
+| Fluid | Simple | Mucin (T1 bright) |
+| Complication | Carcinomatosis, ascites | Pseudomyxoma peritonei |
+
+- Serous: ~60% benign, ~15% borderline; ~70% peritoneal spread at Dx
+- Mucinous: older; smoking; pseudomyxoma scallops liver, spleen
+- Endometrioid, clear cell: endometriosis
 
 > [!tip] Crack the Core
-> **Knee-jerk management:** a nodule with flow, or many septations, means **call the surgeon**. A solid nodule **without** flow gets an **MRI to exclude a dermoid plug** first; if it is not a dermoid, call the surgeon.
+> Endometrioid: 2nd commonest; bilateral ~15%; endometrial cancer ~25%. Ovarian mass + thick endometrium → endometrioid or granulosa-theca tumor
+
+> [!tip] Crack the Core
+> Septations or nodule with flow → surgeon; nodule without flow → MRI to exclude dermoid plug
+
+> [!tip] Crack the Core
+> Big adult abdominal mass: mucinous/serous ovarian, desmoid (Gardner), sarcoma
 
 ---
 
-## Ovarian cancer (about 4 min)
+## OHSS and PCOS
 
-Ovarian cancer ranks only about 10th in frequency among women's cancers but 5th in cancer deaths, because it shows up late. On ultrasound, the worrying features are:
-- **Solid parts and mural nodules**, especially with **flow**
-- **Papillary projections**
-- **Thick or irregular walls or septa** (over 3 mm)
-- **Ascites**
+| | PCOS | OHSS | Theca lutein |
+| --- | --- | --- | --- |
+| Setting | Obesity, anovulation, hirsutism | Fertility drugs | High hCG (mole, twins, drugs) |
+| Follicles | Many small (≤9 mm), peripheral | Many large | Several large |
+| Ovary | Over 10 mL (may be normal) | Over 5 cm, bilateral | Enlarged, bilateral |
+| Extra | Vascular stroma | Ascites, effusion | Look for mole |
 
-MRI **characterizes an indeterminate mass**; it is not the staging test. FIGO staging covers the ovaries, tubes, uterus, pelvis, retroperitoneal nodes, washings and distant spread.
-
-Epithelial tumors are about 90% of ovarian cancers. Order: **serous > endometrioid > mucinous > clear cell** (compared in the lookalikes). Younger patient with a malignant mass? Think **germ cell**: dysgerminoma, yolk sac tumor, immature teratoma.
-
-> [!tip] Crack the Core
-> **Ovarian mass plus a thick endometrium** on a test means **endometrioid cancer**, or an estrogen-making **granulosa-theca cell tumor** that has thickened the lining.
-
----
-
-## Ovarian hyperstimulation and PCOS (about 4 min)
-
-Three conditions fill both ovaries with cysts:
-- **Small and peripheral** in an anovulatory woman: **PCOS**.
-- **Large** in a woman on **fertility drugs**, with fluid in the belly or chest: **OHSS**.
-- **Large** with **high hCG** (a mole, twins, fertility drugs): **theca lutein cysts**.
-
-**PCOS numbers (Core Rad):** more than 12 small follicles, mostly peripheral, none over 9 mm, and ovarian volume over 10 mL (length × width × height × 0.52). CTC uses 10 or more follicles under 5 mm, and about 30% of patients have normal-volume ovaries.
-
-> [!tip] Crack the Core
-> The classic PCOS stem is an **overweight woman with infertility, acne and hirsutism**, with follicles strung around the edge of the ovary.
-
-### OHSS in a nutshell
-
-OHSS complicates about 5% of fertility treatment and is thought to be capillary leak driven by **VEGF**. The picture is pain, **bilateral, symmetric spoke-wheel ovaries over 5 cm**, and **ascites or hydrothorax**, plus a lab or clinical marker (hematocrit 45% or more, WBC over 15,000, raised LFTs, renal failure, or dyspnea).
+- **PCOS (CR)**: over 12 follicles, none over 9 mm, volume over 10 mL (L × W × H × 0.52)
+- **PCOS (CTC)**: ≥10 under 5 mm; ~30% normal volume
+- **OHSS**: ~5% of fertility Rx; VEGF capillary leak; pain + spoke-wheel ovaries over 5 cm + ascites/hydrothorax + Hct ≥45%, WBC over 15,000, LFTs, renal failure, or dyspnea
+- OHSS risks: torsion, ectopic, coagulopathy, hypovolemia, shock
 
 ![[CR p322 fig2.jpg|520]]
 
-Right upper quadrant view from an OHSS patient: a large pocket of ascites (arrow). *Core Radiology 2e, p. 322.*
+- OHSS: large RUQ ascites (arrow)
 
-The dangers are **torsion** of the heavy ovaries, **ectopic pregnancy**, clotting problems, low blood volume and shock. A single solid mass with ascites and pleural effusion is a different story: **Meigs syndrome** (a benign fibroma).
+*CR 2e p322*
 
 > [!tip] Crack the Core
-> **How a test shows OHSS:** ovaries stuffed with **theca lutein cysts**, then **ascites and pleural effusions** (sometimes a pericardial effusion) in a patient on fertility drugs.
+> PCOS stem: overweight, infertility, acne, hirsutism; string of pearls
+
+> [!tip] Crack the Core
+> OHSS: theca lutein ovaries + ascites, pleural (± pericardial) effusions on fertility drugs
 
 ---
 
-## Adnexal cystic lesions and the fallopian tube (about 4 min)
+## Adnexal cysts and the tube
 
-Outside the ovary itself:
-- **Separate from the ovary**, round, slides away with probe pressure: **paraovarian cyst**.
-- **Ovary trapped inside or at the edge**, fluid molded to the pelvis with no wall of its own: **peritoneal inclusion cyst**. Adhesions cannot absorb fluid like normal peritoneum, so fluid from an active ovary gets trapped and the pocket grows.
-- **Tubular** with incomplete septa: **dilated tube**.
-- **Arises from the ovary** with its own wall and thick septa, pushing things aside: **cystadenoma**.
+| | Paraovarian | Peritoneal inclusion | Cystadenoma |
+| --- | --- | --- | --- |
+| Shape | Round, simple | Passive, pelvic-shaped | Round, own wall |
+| Ovary | Separate, moves away | Trapped inside/edge | Origin |
+| Septa | None | Thin | Thick |
+| Mass effect | Minimal | None | Yes |
+| History | — | Surgery, PID, endometriosis | — |
+
+- Paraovarian: Wolffian remnant; 10–20% of adnexal masses; normal under 5 cm
+- Inclusion cyst: adhesions cannot absorb ovarian fluid → trapped
 
 > [!tip] Crack the Core
-> **Peritoneal inclusion cyst vignette:** a reproductive-age woman with **prior pelvic surgery, endometriosis or PID** and pain, with fluid that fills the pelvic recesses and wraps an ovary. **Don't send it to surgery**; more surgery means more adhesions.
+> CTC: clearly non-ovarian simple paraovarian cyst → no follow-up at any size
 
 > [!tip] Crack the Core
-> **Hydrosalpinx buzzwords:** a **"cogwheel"** look from thick folds seen end-on, **incomplete septa**, and a **"waist sign"** where opposite walls dimple inward. The waist helps tell a tube from an ovarian mass.
+> Inclusion cyst vignette: prior surgery/PID/endometriosis, pain, fluid wrapping ovary → no surgery
 
-**PID** is usually gonorrhea or chlamydia. Ultrasound shows a hydrosalpinx or pyosalpinx, and the uterine edge may blur (the "indefinite uterus"). It can progress to a **tubo-ovarian abscess**.
+> [!tip] Crack the Core
+> Hydrosalpinx: cogwheel, incomplete septa, waist sign; PID commonest; rare tubal torsion
 
-**Ovarian vein thrombophlebitis** strikes in the first 10 days or so after delivery, with fever and pelvic pain; about **80% are on the right**.
+- **PID**: gonorrhea, chlamydia; hydro/pyosalpinx; "indefinite uterus"; → TOA
+- **Ovarian vein thrombophlebitis**: postpartum (≤~10 d), fever; ~80% right; enhancing wall + low-density thrombus; PE risk; anticoagulation (± antibiotics)
 
 ![[CTC1 p428 d1.jpg|520]]
 
-> **Crack the Core, p. 428:** a tubular structure beside the psoas along the right ovarian vein (arrow). On real CT, look for a low-density clot inside an enhancing wall. The fear is **pulmonary embolism**; treat with anticoagulation.
+- Right ovarian vein thrombus beside psoas (arrow)
+
+*CTC1 p428*
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: epithelial cancers and mimics
 
-### The epithelial cancers and their mimics
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p424 d1.jpg\|240]] | **Serous** | Big **unilocular** cyst with only a few septa; papillary projections; **often bilateral**; ascites and carcinomatosis. |
-| — | **Mucinous** | **Huge, unilateral, multilocular**; locules full of mucin (T1 bright, low-level echoes). Can cause **pseudomyxoma peritonei**, which scallops the liver and spleen. |
-| — | **Endometrioid / clear cell** | Arise from **endometriosis**. Endometrioid is bilateral in about 15% and travels with endometrial cancer in about 25%. |
-| — | **Metastases (Krukenberg)** | **Bilateral and solid**. Primaries: stomach, colon, pancreas, breast, melanoma. Krukenberg means a mucin-making GI primary, usually gastric. |
+| ![[CTC1 p424 d1.jpg\|240]] | **Serous** | Large unilocular cyst, few septa |
+| — | **Mucinous** | Huge, unilateral, multilocular; pseudomyxoma |
+| — | **Endometrioid/clear cell** | Endometriosis |
+| — | **Krukenberg** | Bilateral solid; gastric primary |
 
-*Image: Crack the Core Vol 1, p. 424.*
+*CTC1 p424*
 
-### Cysts in and beside the ovary
+## Lookalikes: cysts in and beside the ovary
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p322 fig3.jpg\|240]] | **PCOS** | Many **small peripheral** follicles, enlarged ovaries; vascular stroma on Doppler. |
-| ![[CR p322 fig1.jpg\|240]] | **OHSS** | Ovary **over 8 cm** packed with large follicles; the same patient had a lot of **ascites**. On infertility treatment. |
-| ![[CTC1 p418 d2.jpg\|240]] | **Theca lutein cysts** | Several **large thin-walled cysts** in a spoke-wheel pattern, usually bilateral. Look for a **mole** or twins. |
-| — | **Ovaries on the pill** | Can look polycystic, but the stroma is **not hypervascular**. |
-| ![[CR p323 fig2.jpg\|240]] | **Hydrosalpinx** | Sagittal view of the Case 3 tube: a curving, sausage-shaped T2-bright structure (arrow). |
-| ![[CTC1 p428 d2 crop.jpg\|240]] | **Peritoneal inclusion cyst** | Fluid surrounds the ovary in the middle; adhesions, not a wall, give it its shape. **No mass effect.** |
-| — | **Paraovarian cyst** | Simple, round, **does not distort the ovary**, moves away with gentle pressure. Normal under 5 cm. |
-| — | **Cystadenoma** | Comes from the ovary, has its own wall and **thick septa**, and **pushes** neighbors aside. |
+| ![[CR p322 fig3.jpg\|240]] | **PCOS** | Peripheral small follicles |
+| ![[CR p322 fig1.jpg\|240]] | **OHSS** | Ovary over 8 cm, large follicles |
+| ![[CTC1 p418 d2.jpg\|240]] | **Theca lutein** | Large thin-walled cysts, spoke-wheel |
+| — | **OCP ovaries** | No hypervascular stroma |
+| ![[CR p323 fig2.jpg\|240]] | **Hydrosalpinx** | Sagittal tubular T2-bright (arrow) |
+| ![[CTC1 p428 d2 crop.jpg\|240]] | **Inclusion cyst** | Fluid entrapping ovary |
+| — | **Paraovarian** | Separate, moves away |
+| — | **Cystadenoma** | Own wall, thick septa, mass effect |
 
-*Images: Core Radiology 2e, pp. 322–323; Crack the Core Vol 1, pp. 418, 428.*
-
----
-
-## Check yourself (about 3 min)
-
-> [!question]- A postmenopausal woman has bilateral mixed cystic and solid adnexal masses with papillary projections, ascites and omental nodules. Diagnosis?
-> **Serous cystadenocarcinoma** with peritoneal carcinomatosis, the most common ovarian cancer and often bilateral.
-
-> [!question]- A huge multilocular pelvic cystic mass has T1-bright locules, and the liver surface is scalloped. What is it?
-> **Mucinous cystadenocarcinoma** with **pseudomyxoma peritonei**.
-
-> [!question]- An ovarian cyst has a solid nodule with no Doppler flow. What is the next step?
-> **MRI to look for fat**, so a dermoid plug is not sent to surgery. No fat, then surgical referral.
-
-> [!question]- A woman on fertility treatment has bilateral 9 cm ovaries full of large cysts, ascites and a right pleural effusion. Diagnosis, and what complication do you watch for?
-> **OHSS.** The big heavy ovaries can **torse**, and fluid shifts cause hypovolemia.
-
-> [!question]- Ascites and a right pleural effusion, but the ovarian lesion is a single solid mass. What is it now?
-> **Meigs syndrome** (a benign fibroma), not OHSS.
-
-> [!question]- Multiple large bilateral ovarian cysts in a second-trimester pregnancy. What should you look for?
-> **A molar pregnancy or twins**, since these are theca lutein cysts from high hCG.
-
-> [!question]- After a hysterectomy, a woman has a septated pelvic fluid collection wrapped around her left ovary, filling the recesses, with no mass effect. What is it, and what do you advise?
-> **Peritoneal inclusion cyst.** It is benign; **avoid surgery**, which only makes more adhesions.
-
-> [!question]- A 6 cm simple cyst sits beside a normal ovary and slides away from it with probe pressure. What is it?
-> **Paraovarian cyst.** CTC says a clearly non-ovarian simple paraovarian cyst needs no follow-up at any size.
-
-> [!question]- A woman 5 days postpartum has fever and right pelvic pain; CT shows a tubular structure with low-density contents and an enhancing wall along the right psoas. Diagnosis?
-> **Right ovarian vein thrombophlebitis.** Watch for pulmonary embolism.
+*CR 2e pp322–323 · CTC1 pp418, 428*
 
 ---
 
-Want more? Read the [[GU - Ovaries and adnexa#What makes a mass look malignant|malignant features list]], review [[GU - Ovaries and adnexa#Theca lutein cysts|theca lutein cysts]], or test yourself on the [[GU - Ovaries and adnexa#10. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Postmenopausal: bilateral mixed masses, papillary projections, ascites, omental nodules?
+> Serous cystadenocarcinoma with carcinomatosis
+
+> [!question]- Huge multilocular T1-bright cystic mass, scalloped liver?
+> Mucinous + pseudomyxoma peritonei
+
+> [!question]- Cyst with solid nodule, no flow. Next?
+> MRI for fat (dermoid plug)
+
+> [!question]- Fertility Rx, bilateral 9 cm cystic ovaries, ascites, right effusion. Dx; risk?
+> OHSS; torsion, hypovolemia
+
+> [!question]- Ascites + right effusion but single solid ovarian mass?
+> Meigs (fibroma)
+
+> [!question]- Bilateral large ovarian cysts, 2nd trimester?
+> Theca lutein → mole or twins
+
+> [!question]- Post-hysterectomy septated fluid wrapping left ovary, no mass effect?
+> Peritoneal inclusion cyst; avoid surgery
+
+> [!question]- 6 cm simple cyst separate from ovary, moves away?
+> Paraovarian (CTC: no follow-up)
+
+> [!question]- Postpartum day 5, fever, right tubular structure with enhancing wall along psoas?
+> Right ovarian vein thrombophlebitis

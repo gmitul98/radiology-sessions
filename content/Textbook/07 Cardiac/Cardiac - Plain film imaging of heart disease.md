@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 2 of 9*
 
-← [[Cardiac - Nuclear cardiology|7.1 Nuclear cardiology]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] →
+← [[Cardiac - Nuclear cardiology|7.1 Nuclear cardiology]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Plain film imaging of heart disease - Questions|Practice questions]] · [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Plain film imaging of heart disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Plain film imaging of heart disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Plain film imaging of heart disease - Questions|Question bank (14)]]
 
 > [!summary] If you remember nothing else
 > - **Cardiothoracic ratio ≥0.55 on a PA film = enlarged silhouette.** Then look at the **left atrium and aorta**: big heart + big LA = **mitral regurgitation**; normal heart + big LA = **mitral stenosis**; big heart + big aorta = **aortic regurgitation**; normal heart + big aorta = **aortic stenosis** (or aneurysm).
@@ -43,7 +43,7 @@ cssclasses: [textbook, sys-cardiac]
 ## 1. Reading the heart on a chest radiograph
 *Core Rad p. 501*
 
-A systematic look at the chest film tells you a lot about heart disease. Start with **the size of the cardiac silhouette**. A **cardiothoracic ratio of 0.55 or more on a PA film** suggests enlargement (the ratio is unreliable on AP films).
+Start with **the size of the cardiac silhouette**. A **cardiothoracic ratio of 0.55 or more on a PA film** suggests enlargement (the ratio is unreliable on AP films).
 
 ### Enlarged silhouette
 Causes: cardiomyopathy from congestive heart failure, **valve regurgitation** (aortic, mitral, tricuspid), high-output or volume overload states, dilated cardiomyopathy, **pericardial effusion**, and a paracardiac mass.
@@ -89,7 +89,7 @@ Forms the **left heart border**. Enlargement displaces the apex **to the left an
 > Chamber enlargement patterns on the frontal film: right atrial enlargement shifts the right heart border outward; right ventricular enlargement tilts the apex up and out; left ventricular enlargement tilts the apex down and out. <span class="fig-src">Crack the Core, p. 119</span>
 
 > [!pearl] Pearl · Crack the Core
-> **RV enlargement: apex tilted up. LV enlargement: apex tilted down.** For RA enlargement, most people use a right heart border more than about 3 cm from midline. CTC admits these patterns are unreliable in real life but very testable.
+> **RV enlargement: apex tilted up. LV enlargement: apex tilted down.** For RA enlargement, most people use a right heart border more than about 3 cm from midline. CTC notes these patterns are unreliable in practice.
 
 ### Left atrium
 The **most posterior** chamber, and the one with the most reliable signs. It enlarges with **mitral regurgitation** (big heart) or **mitral stenosis** (normal-sized heart).
@@ -221,7 +221,7 @@ The **pump** attaches to the **LV apex**, and a **driveline** exits through the 
 ## 5. Great vessels and congenital heart on the chest film (CTC)
 *CTC pp. 127–128, 130–131*
 
-Congenital heart disease gets its own pediatric note; this is just the plain-film pattern recognition that belongs alongside the adult chest film. The CTC approach for a single-answer congenital case: **(1) which side is the arch on, (2) how big is the heart, (3) what does the pulmonary blood flow look like**, and you must be told whether the patient is cyanotic.
+The CTC approach for a single-answer congenital case: **(1) which side is the arch on, (2) how big is the heart, (3) what does the pulmonary blood flow look like**, and you must be told whether the patient is cyanotic.
 
 ### Arch side
 Arch "sidedness" is defined by the arch's relationship to the **trachea**.
@@ -235,7 +235,7 @@ Arch "sidedness" is defined by the arch's relationship to the **trachea**.
 - **Right arch with aberrant left subclavian** (arising from the **back** of the arch) is a vascular ring with the left ligamentum, usually without heart disease.
 
 > [!pearl] Pearl · Crack the Core
-> **Mirror-image right arch → TOF (about 90%) or truncus (about 6%).** But if a patient has **truncus**, a right arch is present in about **a third** (TOF about 25%). So **TOF is more common overall; truncus is more closely associated.** Expect the question to hinge on that wording.
+> **Mirror-image right arch → TOF (about 90%) or truncus (about 6%).** But if a patient has **truncus**, a right arch is present in about **a third** (TOF about 25%). So **TOF is more common overall; truncus is more closely associated.**
 
 ### Classic silhouettes (Aunt Minnies)
 
@@ -379,7 +379,7 @@ Runs in the **right AV groove**, mirroring the LCx.
 - **Codominant ~7%** (RCA gives the PDA, LCx gives the PLA).
 
 > [!pearl] Pearl · Crack the Core
-> High-yield supply numbers: **RCA supplies the SA node ~60% and the AV node ~90%.** The **conus branch is the first RCA branch about half the time** and supplies the RV outflow tract. "**LAD for D**iagonals; **circumflex for OM**."
+> Supply numbers: **RCA supplies the SA node ~60% and the AV node ~90%.** The **conus branch is the first RCA branch about half the time** and supplies the RV outflow tract. "**LAD for D**iagonals; **circumflex for OM**."
 
 <div class="tbl-cap"><b>Table 58.7</b></div>
 
@@ -432,7 +432,7 @@ An anomalous artery is clinically benign **if it does not pass between the aorta
 > Malignant course of an anomalous RCA: sequential axial coronary CTA images show the RCA (arrow) arising from the left coronary sinus and coursing between the aorta and the right ventricular outflow tract (RVOT). <span class="fig-src">Core Radiology, p. 510</span>
 
 > [!pearl] Pearl · Crack the Core
-> For multiple choice: **left coronary from the right cusp always gets fixed; right coronary from the left cusp gets fixed if symptomatic.** A malignant interarterial anomaly is the **second most common cause of sudden cardiac death in young patients** (after hypertrophic cardiomyopathy).
+> **Left coronary from the right cusp always gets fixed; right coronary from the left cusp gets fixed if symptomatic.** A malignant interarterial anomaly is the **second most common cause of sudden cardiac death in young patients** (after hypertrophic cardiomyopathy).
 
 <div class="tbl-cap"><b>Table 58.8</b></div>
 
@@ -452,7 +452,7 @@ The **left coronary arises from the pulmonary artery**. Very rare but serious. M
 > ALCAPA: the left coronary artery (arrow) arises from the pulmonary artery (PA) rather than the aorta (Ao). <span class="fig-src">Crack the Core, p. 122</span>
 
 > [!pearl] Pearl · Crack the Core
-> ALCAPA has two types: **infantile** (heart failure and dilated cardiomyopathy) and **adult** (still at risk of sudden death). The likely question is **"steal"**: as pulmonary pressure falls after birth, flow in the left coronary **reverses** into the PA, stealing blood from the myocardium.
+> ALCAPA has two types: **infantile** (heart failure and dilated cardiomyopathy) and **adult** (still at risk of sudden death). **"Steal"**: as pulmonary pressure falls after birth, flow in the left coronary **reverses** into the PA, stealing blood from the myocardium.
 
 ### Myocardial bridging
 A band of **myocardium overlying a segment of coronary artery**, most often the **mid or distal LAD**. Usually asymptomatic, but it can cause angina, MI, or rarely death because the segment is squeezed in systole. If it is suspected to cause symptoms, the next step is **exercise myocardial perfusion** imaging.
@@ -479,7 +479,7 @@ An abnormal connection from a coronary artery to a **coronary vein**, a lower-pr
 > Coronary-cameral fistula. Left: 3D volume rendering shows a tortuous, diffusely aneurysmal LAD and two diagonal branches converging on a large bilobed aneurysm at the apex. Right: CT shows communication (arrow) between the distal aneurysm and the right ventricle. <span class="fig-src">Core Radiology, p. 511</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Coronary fistula usually involves the RCA and drains into the right heart.** If you see wildly dilated coronaries, think fistula.
+> **Coronary fistula usually involves the RCA and drains into the right heart.** Markedly dilated coronaries → fistula.
 
 ---
 
@@ -579,4 +579,4 @@ A segment **>1.5 times the normal diameter**. **Adults: atherosclerosis** is the
 
 ---
 
-← [[Cardiac - Nuclear cardiology|7.1 Nuclear cardiology]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] →
+← [[Cardiac - Nuclear cardiology|7.1 Nuclear cardiology]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Plain film imaging of heart disease - Questions|Practice questions]] · [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] →

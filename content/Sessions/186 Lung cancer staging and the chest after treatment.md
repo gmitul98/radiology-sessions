@@ -7,149 +7,151 @@ id: M014
 system: Thoracic
 topics: ["Staging", "After treatment (CTC)"]
 parts: [B718, B719]
-minutes: 14
+minutes: 10
 knowledge: "[[Thoracic - Lung cancer]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Lung cancer staging and the chest after treatment
+# Chest: Lung cancer staging, chest after treatment
 
-⏱ about 14 minutes · Session 186 of 398 · Wed Sep 1, 2027 · Full notes: [[Thoracic - Lung cancer#8. Staging|Staging]] · [[Thoracic - Lung cancer#9. After treatment (CTC)|After treatment]]
+Session 186 of 398 · Wed Sep 1, 2027 · ~10 min · Notes: [[Thoracic - Lung cancer#8. Staging|Staging]] · [[Thoracic - Lung cancer#9. After treatment (CTC)|After treatment]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 68-year-old smoker has a newly diagnosed left upper lobe lung cancer. Staging CT of the chest and upper abdomen:
+**Case 1.** Lung cancer staging CT: axial chest, coronal upper abdomen.
 
 ![[CR p45 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. What do the arrows on the chest image show?
-2. What do the arrows on the coronal image show?
-3. What is the M category and the overall stage?
+Chest arrows? Coronal arrows? M category, stage?
 
-> [!success]- Answer (tap to open)
-> **Stage IVB lung cancer (M1c) from bilateral adrenal metastases.**
-> 1. A **left upper lobe mass** with enlarged **left hilar nodes** (arrows).
-> 2. **Both adrenal glands** are replaced by masses (arrows), proven to be metastases.
-> 3. **M1c**: more than one metastasis outside the chest. In the 8th edition, a **single** extrathoracic metastasis is **M1b** (oligometastatic, which may still be treated aggressively); **several** is M1c. Both adrenals involved means stage IVB, which is not a surgical case.
+> [!success]- Answer
+> **Stage IVB (M1c)**
+> - LUL mass + ipsilateral hilar nodes
+> - Bilateral adrenal masses = metastases
+> - Multiple extrathoracic mets = **M1c**; single = M1b (oligometastatic)
+> - Stage IV: generally nonsurgical
 >
-> *Image: Core Radiology 2e, p. 45*
+> *CR 2e p45*
 
 ---
 
-## The one idea (about 1 min)
+## Staging
 
-Staging is about one question: **can surgery cure it?** The lines that end surgery are **N3 nodes**, **malignant effusion**, and **distant spread**. After treatment, the question flips to **is this change expected, or is something wrong?** A pneumonectomy space should fill with fluid, and radiation scar should have straight edges; air coming back or a round, growing opacity is trouble.
+- 8th ed TNM (2018); same for SCLC and NSCLC
+- T steps per cm; survival falls each cm to 7 cm (= T4)
+- Subsolid: measure **solid part** only
 
----
-
-## Staging (about 4 min)
-
-The 8th edition TNM (used for small cell and non-small cell alike) steps the T category **every centimeter**, because survival falls with each centimeter up to 7 cm.
-
-- **T1** ≤3 cm · **T2** >3–5 cm · **T3** >5–7 cm · **T4** >7 cm
-- **N1** same-side hilar · **N2** same-side mediastinal or subcarinal · **N3** opposite-side nodes or any supraclavicular
-- **M1a** inside the chest (opposite lung, malignant effusion) · **M1b** one distant metastasis · **M1c** several
-
-For a part-solid nodule, measure **only the solid part** for T.
-
-> [!tip] Crack the Core
-> The most testable nodal boundary is **station 1 vs station 2**, at the **top of the manubrium and lower clavicles**. Above it is supraclavicular (**N3**, unresectable); below it is upper paratracheal (**N2**).
-
-### The pair people mix up, pulmonary vein inside or outside the pericardium
+| T | Size | Or |
+| --- | --- | --- |
+| T1 | ≤3 cm (a ≤1, b 1–2, c 2–3) | Surrounded by lung/visceral pleura |
+| T2 | >3–5 (a 3–4, b 4–5) | Visceral pleura; main bronchus sparing carina; atelectasis to hilum |
+| T3 | >5–7 | Chest wall, pericardium, phrenic; nodule same lobe |
+| T4 | >7 | Mediastinum, diaphragm, heart, great vessels, RLN, carina, trachea, esophagus, spine; nodule other ipsilateral lobe |
 
 ![[CTC1 p69 d1.jpg|520]]
 
-Draw a line from the pericardium across the pulmonary vein (dashed line). If tumor reaches the vein **deep to that line** (the checkered, intrapericardial part), it is **T4**.
+- Line from pericardium across pulmonary vein; tumor in intrapericardial segment = **T4**
+
+*CTC1 p69*
 
 > [!tip] Crack the Core
-> **Second nodule: same lobe T3, other lobe same side T4, opposite lung M1a.** And **CT is weak for nodal staging; PET-CT is much better**, which is why surgical candidates get one.
+> 2nd nodule: same lobe T3; other ipsilateral lobe T4; contralateral lung M1a. Synchronous primaries staged separately
 
----
-
-## After treatment (about 3 min)
-
-### Surgery choice
-
-A peripheral stage I tumor **under 2 cm** may get a **wedge resection**; tumors **over 3 cm** usually get a **lobectomy**.
-
-### The pneumonectomy space
-
-After a **pneumonectomy**, the empty hemithorax should **fill with fluid** over days to weeks. The air pocket shrinks, the air-fluid level **climbs**, and the mediastinum drifts **toward** the operated side. Anything moving the other way, especially a **falling** air-fluid level, means air is getting in: a **bronchopleural fistula**.
-
-| | Normal | Bronchopleural fistula |
-| --- | --- | --- |
-| Space fills with | Fluid | Air |
-| Air-fluid level | Rises | Drops, or new air appears |
-| Mediastinum | Moves toward the operated side | May move away |
+**N**
+- N1: ipsilateral hilar/intrapulmonary (10–14); resectable
+- N2: ipsilateral mediastinal incl. subcarinal (2–9); often not resectable
+- N3: contralateral mediastinal/hilar, any supraclavicular/scalene (1); **unresectable**
+- Stations: 5 = AP window, 7 = subcarinal; R/L boundary for 2, 4 = **left lateral tracheal wall**
 
 > [!tip] Crack the Core
-> **A dropping air-fluid level in a pneumonectomy space = bronchopleural fistula.** A **xenon ventilation scan** can confirm it, because the inhaled xenon turns up in the pneumonectomy space. The main risk factor is an **ischemic bronchial stump** (long stump, aggressive node dissection).
-
-### Radiation and ablation
-
-- **Radiation pneumonitis** (about 1–3 months): ground glass or patchy consolidation inside the treatment field.
-- **Radiation fibrosis** (later): dense consolidation with **traction bronchiectasis and volume loss**, with **straight edges** that match the radiation port. Ribs in the field may fracture.
-- **After ablation (RFA or microwave):** gas bubbles in the treated lesion right afterward are expected.
+> Station 1 (N3) vs 2 (N2): top of manubrium / lower clavicles
 
 > [!tip] Crack the Core
-> Radiation scar is rarely round. A **round, growing opacity in the radiation field** is suspicious for recurrence. Other red flags: **enlarging enhancing tissue at the staple line**, new nodes over 1 cm short axis, and a new effusion that persists. Most recurrences happen in the **first 2 years**.
+> CT unreliable for nodes; PET-CT far better. Station 3a (prevascular) hard to reach by mediastinoscopy
+
+**M**
+- M1a: contralateral nodule, malignant pleural/pericardial effusion or pleural nodules
+- M1b: single extrathoracic met (incl. one distant node)
+- M1c: multiple extrathoracic
+
+**Stage → treatment**
+- ≤IIB (some IIIA): surgery ± chemo/RT
+- IIIB (N3, or T4N2): unresectable
+- IV: no surgery, except sometimes solitary adrenal/brain met
+
+> [!tip] Crack the Core
+> Unresectable: N3 (or bulky N2), malignant effusion, multilobar. Not lobectomy: crosses fissure, main bronchus/central vessels, upper + lower lobe bronchi
 
 ---
 
-## Lookalikes (about 3 min)
+## After treatment
 
-### Where the extra disease sits
+- Wedge: peripheral stage I <2 cm; >3 cm → lobectomy
+- Post-pneumonectomy: fluid fills space, air-fluid level **rises**, mediastinum shifts **toward** side
+- **BPF**: air returns, level **drops** (or new air); risk = ischemic stump (long stump, aggressive node dissection)
 
-Cover the right two columns and stage the extra finding, then check.
-
-| Image | Category | What gives it away |
+| | Normal | BPF |
 | --- | --- | --- |
-| ![[CR p45 fig1.jpg\|240]] | **N2 → stage IIIA** | Peripheral right upper lobe mass over 3 cm (T2) with a **same-side paratracheal node** (right panel, arrow). Still resectable. |
-| ![[CR p45 fig2.jpg\|240]] | **M1a → stage IVA** | Large right upper lobe mass plus a small nodule in the **opposite lung** (arrow) that proved malignant. |
-| — | **T3** | A second nodule in the **same lobe**, or invasion of chest wall, pericardium or phrenic nerve. |
-| — | **T4** | A second nodule in a **different lobe of the same lung**, or invasion of mediastinum, heart, great vessels, carina, spine or diaphragm. |
-| — | **N3 → IIIB** | Opposite-side mediastinal or hilar node, or a supraclavicular node on either side. **Not resectable.** |
+| Fills with | Fluid | Air |
+| Air-fluid level | Rises | Drops |
+| Mediastinum | Toward | May shift away |
 
-*Images: Core Radiology 2e, p. 45.*
+> [!tip] Crack the Core
+> Falling air-fluid level = BPF; xenon ventilation scan confirms (xenon in space). Postpneumonectomy syndrome = remaining lung herniates, mediastinum swings
 
-### Normal vs fistula after pneumonectomy
+- Radiation pneumonitis (~1–3 mo): GGO/patchy consolidation in field
+- Radiation fibrosis (late): dense consolidation, traction bronchiectasis, volume loss, **straight port edges**; rib fractures
+- Post-RFA/microwave: bubbles in lesion = normal
+- Recurrence: mostly first 2 yr; check field margins, nodes, stump
+- Red flags: **round growing opacity in field**, enlarging enhancing tissue at resection line, new nodes >1 cm short axis, new persistent effusion
 
-| Image | Course | What gives it away |
+---
+
+## Lookalikes: extra disease
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p71 d1.jpg\|240]] | **Normal post-pneumonectomy space** | Days 1 to 3: the black air pocket gets **smaller** as fluid rises. |
-| ![[CTC1 p71 d2.jpg\|240]] | **Bronchopleural fistula** | Days 1 to 3: the air pocket gets **bigger** and the fluid level **falls**. |
-| — | **Postpneumonectomy syndrome** | The remaining lung **overinflates and herniates** across, swinging the mediastinum over. |
+| ![[CR p45 fig1.jpg\|240]] | **IIIA (T2 N2)** | RUL mass >3 cm + ipsilateral paratracheal node; resectable |
+| ![[CR p45 fig2.jpg\|240]] | **IVA (M1a)** | RUL mass + malignant contralateral nodule |
+| — | **T3** | Nodule same lobe; chest wall/pericardium/phrenic |
+| — | **T4** | Nodule other ipsilateral lobe; mediastinum, carina, spine |
+| — | **N3 (IIIB)** | Contralateral or supraclavicular node |
 
-*Images: Crack the Core Vol 1, p. 71.*
+*CR 2e p45*
 
----
+## Lookalikes: after pneumonectomy
 
-## Check yourself (about 3 min)
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CTC1 p71 d1.jpg\|240]] | **Normal** | Air pocket shrinks days 1–3 |
+| ![[CTC1 p71 d2.jpg\|240]] | **BPF** | Air grows, fluid level falls |
+| — | **Postpneumonectomy syndrome** | Remaining lung herniates; mediastinum swings |
 
-> [!question]- A 4 cm right upper lobe mass with an enlarged right supraclavicular node. Resectable?
-> **No.** A supraclavicular node on either side is N3, so this is at least stage IIIB.
-
-> [!question]- A 2.5 cm adenocarcinoma has a single brain metastasis and nothing else. M category?
-> **M1b**, a single extrathoracic metastasis. Stage IV, though a solitary brain or adrenal metastasis is sometimes treated surgically.
-
-> [!question]- A lung cancer patient has a pleural effusion that is positive on cytology. M category?
-> **M1a.** A malignant pleural or pericardial effusion counts as intrathoracic spread.
-
-> [!question]- Two days after a left pneumonectomy, the air-fluid level that had been rising has fallen by 3 cm. Diagnosis?
-> **Bronchopleural fistula.** A normal space should keep filling with fluid, not air.
-
-> [!question]- Eight months after radiation, the treated area shows straight-edged consolidation with traction bronchiectasis that has not changed for 3 months. Recurrence or expected change?
-> **Expected radiation fibrosis.** Straight margins matching the port and stability favor scar.
-
-> [!question]- A year after radiation, a round opacity in the radiation bed has grown since the last scan. What should you worry about?
-> **Local recurrence.** A round and enlarging opacity is not how fibrosis behaves.
+*CTC1 p71*
 
 ---
 
-Want more? Read the full [[Thoracic - Lung cancer#8. Staging|staging section]] for the T table and nodal station map, and the [[Thoracic - Lung cancer#9. After treatment (CTC)|after-treatment section]], then try the [[Thoracic - Lung cancer#10. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- 4 cm RUL mass + right supraclavicular node. Resectable?
+> No; N3 → ≥IIIB
+
+> [!question]- 2.5 cm adeno + single brain met. M?
+> M1b; sometimes solitary met treated surgically
+
+> [!question]- Cytology-positive pleural effusion. M?
+> M1a
+
+> [!question]- Post-pneumonectomy air-fluid level falls 3 cm?
+> BPF
+
+> [!question]- 8 mo post-RT: straight-edged consolidation, traction bronchiectasis, stable 3 mo?
+> Radiation fibrosis
+
+> [!question]- 1 yr post-RT: round enlarging opacity in bed?
+> Local recurrence

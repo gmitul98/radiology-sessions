@@ -7,201 +7,187 @@ id: M138
 system: Breast
 topics: ["Saline implant rupture and other implant complications (ctc)", "Reduction mammoplasty and mastopexy", "Lumpectomy, radiation, and recurrence (CTC)"]
 parts: [B048, B049, B050]
-minutes: 18
+minutes: 12
 knowledge: "[[Breast - Postsurgical imaging]]"
 done: false
 tags: [radiology/session, radiology/breast]
 ---
 
-# Breast: Implant complications, reduction mammoplasty, lumpectomy and recurrence
+# Breast: Implant complications, reduction, lumpectomy, recurrence
 
-⏱ about 18 minutes · Session 339 of 398 · Wed Apr 12, 2028 · Full notes: [[Breast - Postsurgical imaging#4. Saline implant rupture|Saline rupture]] · [[Breast - Postsurgical imaging#5. Other implant complications (CTC)|Other implant complications]] · [[Breast - Postsurgical imaging#6. Reduction mammoplasty and mastopexy|Reduction and mastopexy]] · [[Breast - Postsurgical imaging#7. Lumpectomy, radiation, and recurrence (CTC)|Lumpectomy and recurrence]]
+Session 339 of 398 · Wed Apr 12, 2028 · ~12 min · Notes: [[Breast - Postsurgical imaging#4. Saline implant rupture|Saline rupture]] · [[Breast - Postsurgical imaging#5. Other implant complications (CTC)|Other implant complications]] · [[Breast - Postsurgical imaging#6. Reduction mammoplasty and mastopexy|Reduction and mastopexy]] · [[Breast - Postsurgical imaging#7. Lumpectomy, radiation, and recurrence (CTC)|Lumpectomy and recurrence]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A woman says her left breast suddenly got smaller after a fall. MLO view:
+**Case 1.** MLO mammogram.
 
 ![[CR p435 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the arrows pointing at?
-2. Diagnosis?
-3. Does she need ultrasound or MRI?
+Arrows? Dx? US or MRI needed?
 
-> [!success]- Answer (tap to open)
-> **Ruptured saline implant.**
-> 1. A **crumpled, folded implant shell** at the back of the image, behind the pectoralis (arrows). There's no rounded implant left.
-> 2. **Saline rupture.** The shell collapses on itself and the body absorbs the salt water, so the breast shrinks quickly.
-> 3. **No.** The story and the mammogram are enough; refer her to the plastic surgeon.
+> [!success]- Answer
+> **Saline implant rupture**
+> - Collapsed retropectoral shell (arrows)
+> - Shell folds, saline absorbed → sudden breast shrinkage
+> - No further imaging; clinically obvious
 >
-> *Image: Core Radiology 2e, p. 435*
+> *CR 2e p435*
 
-### Case 2
-
-Screening mammogram in a woman with old surgical scars on both breasts. CC views on the left, MLO views on the right:
+**Case 2.** Bilateral CC (left) and MLO (right).
 
 ![[CR p435 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What do the red arrows show, and is it one-sided or both?
-2. What do the yellow arrows show?
-3. What operation explains it, and what BI-RADS?
+Red arrows? Yellow arrows? Procedure?
 
-> [!success]- Answer (tap to open)
-> **Reduction mammoplasty, BI-RADS 2.**
-> 1. **Swirled, curving distortion in the lower breast on both sides** (red arrows), easiest to see on the MLO views. It is symmetric.
-> 2. **Skin thickening** of the lower inner breasts (yellow arrows).
-> 3. **Breast reduction.** Tissue and skin come out of the lower breast and the nipple is moved up, so you also see **high nipples**. Symmetric expected changes are benign.
+> [!success]- Answer
+> **Reduction mammoplasty (expected, benign)**
+> - Red: symmetric lower-breast distortion, best on MLO
+> - Yellow: lower medial skin thickening
+> - Nipples displaced superiorly
 >
-> *Image: Core Radiology 2e, p. 435*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/breast-reduction-mammoplasty)
+> *CR 2e p435* · [Radiopaedia](https://radiopaedia.org/cases/breast-reduction-mammoplasty)
 
 ---
 
-## The one idea (about 1 min)
+## Saline rupture and other implant complications
 
-**Expected postsurgical change is symmetric, explained by the operation, and stable or improving; anything one-sided, unexplained or getting worse needs a work-up.** Implants follow their own rule: **saline fails loudly, silicone fails quietly**. A burst saline implant deflates, the patient notices, and the mammogram shows an empty shell; silicone rupture is usually silent and needs MRI. After reduction, the matching swirl on both sides is the surgery. After lumpectomy and radiation, changes peak early and then only improve, so a scar that worsens later is recurrence until proven otherwise.
+| | Saline | Silicone |
+| --- | --- | --- |
+| Mammo | See-through, valve, dense rim | Uniformly dense, no valve |
+| Rupture | Deflates; capsule irrelevant | Intra- ± extracapsular |
+| Presentation | Obvious deflation; collapsed shell | Often silent |
+| Test | Exam/mammo | Noncontrast MRI |
 
----
-
-## Saline rupture and other implant complications (about 3 min)
-
-A ruptured saline implant shows a **wadded-up empty shell**. The capsule doesn't matter for saline.
-
-The other complications to know:
-- **Capsular contracture** is the **most common**: the fibrous capsule tightens, making the implant **round, hard and misshapen**, progressing over serial films. Most common with **subglandular silicone** implants.
-- **Rupture:** the top risk factor is **implant age**. It can happen on its own; breaking one during mammographic compression is rare.
-- **Gel bleed:** silicone molecules seep through an **intact** shell and can reach the axillary nodes.
-- **BIA-ALCL:** lymphoma tied to **textured** implants, showing up years later as **fluid (or a mass) around the implant**, classically new peri-implant fluid **more than 12 months after placement**.
+- **Capsular contracture**: most common; round, firm, distorted, progressive; subglandular silicone
+- **Gel bleed**: silicone through intact shell → axillary nodes
+- **Rupture**: top risk factor = implant age; compression rupture rare
+- **BIA-ALCL**: textured implants; peri-implant effusion/mass years later; new fluid over 12 mo after placement → aspirate for cytology ([[Breast - Breast masses]])
 
 > [!tip] Crack the Core
-> **Most common implant complication: capsular contracture. Biggest risk factor for rupture: how old the implant is.**
-
-**The silicone node.** A silicone-filled ("snowstorm") node doesn't prove rupture, because gel bleed can do it through an intact shell.
+> Most common complication = capsular contracture; #1 rupture risk = implant age
 
 > [!tip] Crack the Core
-> **Silicone in an axillary node may just be gel bleed.** The next step is **MRI** to look for intracapsular rupture.
+> Silicone axillary node may be gel bleed (intact shell) → MRI for intracapsular rupture
 
 ---
 
-## Reduction mammoplasty and mastopexy (about 2 min)
+## Reduction mammoplasty and mastopexy
 
-From implants to operations that remove tissue. A reduction takes tissue and skin from the **lower** breast and lifts the nipple, so the scar pattern is the same on both sides. Expect:
+**Reduction**: lower-breast tissue + skin removed, nipple raised
+- Elevated nipples
+- Tissue redistributed inferiorly
+- Curvilinear lower-breast distortion (swirl), best on MLO
+- Skin thickening, areola + lower breast
+- Oil cysts, suture/dermal Ca, displaced tissue islands
 
-- **High nipples**
-- Breast tissue **shifted into the lower breast**
-- A **curving swirl of distortion** in the lower breast, best on the MLO
-- **Thick skin** over the areola and lower breast
-- **Oil cysts (fat necrosis)**, suture and skin calcifications, and stray islands of displaced tissue
-
-A **mastopexy** (lift for sagging breasts) is mostly **skin removal** with the nipple moved up. Same findings, milder.
+**Mastopexy**: lift for ptosis; mainly skin removal, nipple raised; milder findings
+- Both: keyhole incision (circumareolar + down to IMF)
 
 ![[CTC2 p497 d2.jpg|520]]
 
-*Keyhole incisions: a ring around the areola with lines running down to the inframammary fold. The left drawing is the reduction pattern; the right, with one vertical limb, is the mastopexy pattern. Crack the Core Vol 2, p. 497.*
+*CTC2 p497*: keyhole incisions
 
 > [!tip] Crack the Core
-> **Swirled distortion in both lower breasts, matching on each side, with high nipples: reduction mammoplasty.** Oil cysts afterward are expected. Distortion that is **on one side only or growing** needs a different explanation.
+> Bilateral symmetric lower-breast swirl + high nipples = reduction; oil cysts expected; unilateral or growing distortion → different cause
 
 ---
 
-## Lumpectomy, radiation and recurrence (about 4 min)
+## Lumpectomy, radiation, recurrence
 
-**Treatment changes peak early and then only improve.** Scarring and distortion are at their worst on the **first post-op mammogram** (usually 6 to 12 months out); skin and trabecular thickening peak on the **first film after radiation**. From then on, every film should look better.
-
-> [!tip] Crack the Core
-> **The classic three films:** film 1 after radiation shows thick skin and trabeculae, film 2 is better, **film 3 is worse → recurrence** (possibly inflammatory cancer). Also get a **pre-radiation mammogram**: leftover calcifications found then can still be re-excised, but once she's had radiation the answer is mastectomy.
-
-### The specimen radiograph
-
-After a localized excision, the specimen is imaged to answer two questions: **is the target in it** (mass, calcifications or clip), and **is it at or near the edge?**
+- Lumpectomy = cancer removed; excisional = whole lesion; incisional = part
+- Specimen radiograph: target included? at/near edge?
+- Target at edge → ~80% positive margin → call surgeon while in OR
 
 ![[CTC2 p499 d1.jpg|520]]
 
-Here the spiculated cancer touches the specimen edge. That predicts about an **80% chance of a positive margin**, so **call the surgeon while the patient is still in the OR** to take more tissue.
+*CTC2 p499*: spiculated cancer at specimen margin
 
-*Image: Crack the Core Vol 2, p. 499.*
-
-Terms: a **lumpectomy** removes a cancer; an **excisional biopsy** removes a whole lesion; an **incisional biopsy** removes part of one.
-
-### Recurrence numbers worth knowing
-- Local recurrence after breast conservation: about **6 to 8% with radiation**, about **35% without**. Peak at about **4 years** (mostly 1 to 7).
-- **Early (under 3 years) recurrences are in the tumor bed**; later ones tend to appear elsewhere.
-- Risk factors: **premenopausal**, extensive intraductal component, vascular invasion, multicentric tumor, **positive margins**, inadequate first treatment.
-- **Calcifications left near the lumpectomy bed** carry about a **60%** local recurrence rate.
-- **Sentinel node biopsy misses about 5%**, so an abnormal axillary node can appear later despite a "negative" sentinel node.
-- After **flap reconstruction**, recurrence comes from **leftover breast tissue or along the skin scar**, not the moved fat or muscle.
+**Expected change**
+- First post-op mammo 6–12 mo: distortion worst, then improves
+- US scar thin, linear; mass-like scar thickening → suspicious
+- Fat necrosis, dystrophic Ca: first 1–2 y; main recurrence mimics; MRI fat necrosis T1/T2 bright, drops on fat sat
+- Radiation skin/trabecular thickening peaks on first post-RT film
 
 > [!tip] Crack the Core
-> **Scar getting denser, calcifications showing up around year 4, or a mass inside a linear scar on ultrasound: recurrence until proven otherwise.** Benign post-op change only improves.
+> Post-RT film 1 thick, film 2 better, film 3 worse → recurrence (? inflammatory cancer). Pre-RT mammo: residual Ca re-excisable before RT; after RT → mastectomy
+
+**Recurrence**
+- With RT ~6–8%; without ~35%; peak ~4 y (1–7)
+- Under 3 y → tumor bed; later → elsewhere
+- Risk: premenopausal, EIC, vascular invasion, multicentric, positive margins, inadequate initial treatment
+- Residual Ca near bed → ~60% recurrence
+- Recurrent DCIS ~75% as Ca
+- Sentinel node false negative ~5%
+- Flap reconstruction: recurrence in residual breast tissue or skin scar
+- Secondary angiosarcoma ~6 y post-RT: red skin plaques/nodules, T2 bright
+
+| | Expected | Recurrence |
+| --- | --- | --- |
+| Timing | Worst at 6–12 mo, then improves | ~4 y |
+| Scar | Less dense; thin linear | Denser, mass-like |
+| Ca | Dystrophic, coarse, ~2 y | Fine pleomorphic/linear, ~4 y |
+| Skin | Peaks post-RT, improves | Worsens |
+| MRI | Fat necrosis drops on fat sat; enhancement fades by ~18 mo | New nodular enhancement |
+
+> [!tip] Crack the Core
+> Denser scar, Ca around year 4, or mass in linear scar on US = recurrence until proven otherwise
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: implant problems
 
-### Implant problems
-
-Cover the right two columns and name each.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p435 fig1.jpg\|240]] | **Saline rupture** | Collapsed shell behind the pectoralis (arrows); sudden shrinkage on exam. |
-| ![[CR p434 fig1.jpg\|240]] | **Extracapsular silicone rupture** | Dense silicone blobs **outside** the implant edge in the breast (arrows). The implant itself still looks full. |
-| — | **Capsular contracture** | Implant turns **round, firm and distorted**, getting worse over serial mammograms. |
-| — | **Gel bleed** | Silicone in an **axillary node** while the shell is intact. |
-| — | **BIA-ALCL** | **New peri-implant fluid more than 12 months after placement**, textured implant. |
+| ![[CR p435 fig1.jpg\|240]] | **Saline rupture** | Collapsed shell |
+| ![[CR p434 fig1.jpg\|240]] | **Extracapsular silicone rupture** | Dense silicone outside implant |
+| — | **Capsular contracture** | Round, firm, progressive |
+| — | **Gel bleed** | Silicone node, intact shell |
+| — | **BIA-ALCL** | New fluid over 12 mo, textured |
 
-### Expected postsurgical change vs something to biopsy
+## Lookalikes: postsurgical change vs biopsy
 
-| Image | Finding | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p497 d1.jpg\|240]] | **Reduction mammoplasty** | Dotted lines trace the curving distortion low in the breast on the MLO; the dashed lines on the CC follow the scar. |
-| — | **Mastopexy** | Like a reduction but gentler: mostly skin taken, nipple raised. |
-| — | **Distortion that needs a biopsy** | **One-sided**, not at a known incision, or **getting worse** over time. |
-| — | **Expected lumpectomy scar** | Gets **less dense** with time; on ultrasound a **thin, linear** scar. |
-| — | **Recurrence in the scar** | Scar becoming **denser**, or **mass-like thickening** in the scar on ultrasound. |
-| — | **Fat necrosis / dystrophic calcifications** | Appear over the first year or two; coarse, early (around **2 years**). On MRI, fat necrosis is bright on T1 and T2 and **goes dark with fat suppression**. |
-| — | **Recurrent DCIS** | About **75%** returns as calcifications, **fine pleomorphic or linear**, appearing later (around **4 years**). |
-| — | **Secondary angiosarcoma** | About **6 years** after radiation: **red skin plaques or nodules**, bright on T2. |
+| ![[CTC2 p497 d1.jpg\|240]] | **Reduction** | Keyhole scar, lower-breast swirl on MLO |
+| — | **Mastopexy** | Milder; skin only |
+| — | **Suspicious distortion** | Unilateral, not at incision, or growing |
+| — | **Fat necrosis / dystrophic Ca** | Coarse, ~2 y; fat-sat drop |
+| — | **Recurrent DCIS** | Fine pleomorphic/linear Ca, ~4 y |
+| — | **Angiosarcoma** | ~6 y post-RT, red skin plaques |
 
-*Images: Core Radiology 2e, pp. 434–435; Crack the Core Vol 2, p. 497.*
+*CR 2e pp434–435; CTC2 p497*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- Eight years after textured implants, a woman has a new large fluid collection around one implant. Next step?
-> **Ultrasound-guided aspiration for cytology (CD30)**, to look for BIA-ALCL.
+> [!question]- Years after textured implants, new large peri-implant fluid. Next?
+> Aspirate for cytology (BIA-ALCL)
 
-> [!question]- A woman with a saline implant has sudden deflation, and the mammogram shows a collapsed shell. Should you order MRI?
-> **No.** Saline rupture is obvious clinically and on mammography; nothing more is needed.
+> [!question]- Sudden saline implant deflation, collapsed shell. MRI?
+> No
 
-> [!question]- What's the most common implant complication?
-> **Capsular contracture**, most often with subglandular silicone implants.
+> [!question]- Most common implant complication?
+> Capsular contracture (subglandular silicone)
 
-> [!question]- Bilateral mammograms show raised nipples, matching swirled distortion in both lower breasts, and a few oil cysts. Report?
-> **Reduction mammoplasty, BI-RADS 2.** All expected postoperative findings.
+> [!question]- High nipples, symmetric lower swirl, oil cysts?
+> Reduction mammoplasty; expected, benign
 
-> [!question]- On which view is the post-reduction swirl easiest to see?
-> **The MLO.** The distortion lies in the lower breast.
+> [!question]- View best showing post-reduction swirl?
+> MLO
 
-> [!question]- What's the main difference between a reduction and a mastopexy?
-> **Reduction removes breast tissue and skin; mastopexy mostly removes skin.** Both lift the nipple.
+> [!question]- Reduction vs mastopexy?
+> Reduction: tissue + skin; mastopexy: mostly skin; both raise nipple
 
-> [!question]- Four years after lumpectomy and radiation, the scar is denser than last year and there are new fine pleomorphic calcifications in the bed. What now?
-> **Treat it as local recurrence:** magnification views, ultrasound, and biopsy (BI-RADS 4 to 5).
+> [!question]- Year 4 post-lumpectomy: denser scar, new fine pleomorphic Ca in bed?
+> Recurrence until proven otherwise → biopsy
 
-> [!question]- A specimen radiograph shows the spiculated mass touching the edge. What do you do?
-> **Call the surgeon in the OR.** There's about an 80% chance of a positive margin, so more tissue should come out.
+> [!question]- Specimen: spiculated mass at edge?
+> Call surgeon in OR (~80% positive margin)
 
-> [!question]- Skin thickening was worst on the first post-radiation film and better on the second. On the third it's worse again. Concern?
-> **Recurrence**, possibly inflammatory cancer. Radiation change should only improve.
-
-Want more? Read [[Breast - Postsurgical imaging#5. Other implant complications (CTC)|other implant complications]], compare with [[Breast - Postsurgical imaging#3. Silicone implant rupture|silicone rupture]], or work through the [[Breast - Postsurgical imaging#8. Practice cases|practice cases]].
+> [!question]- Post-RT skin: worst film 1, better film 2, worse film 3?
+> Recurrence (? inflammatory cancer)

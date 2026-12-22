@@ -83,7 +83,7 @@ The SUV is a rough number for how much FDG a region takes up:
 - **Very dense oral contrast or metal (joint prostheses, pacemakers)** can cause **artifactual uptake**, because the attenuation correction over-corrects.
 
 > [!nextstep] Next step · Crack the Core
-> **Classic question: a pacemaker or hip prosthesis looks hot on PET.** It's an attenuation-correction artifact. **Next step: look at the non-attenuation-corrected (source) images.** Real uptake is still there; artifact disappears.
+> **A pacemaker or hip prosthesis that looks hot on PET** is an attenuation-correction artifact. **Next step: look at the non-attenuation-corrected (source) images.** Real uptake is still there; artifact disappears.
 
 ### Patient preparation
 FDG uptake in both normal and abnormal tissue depends on **blood glucose and insulin**.
@@ -96,7 +96,7 @@ FDG uptake in both normal and abnormal tissue depends on **blood glucose and ins
 - **Dose: 10–25 mCi F-18 FDG IV**, then the patient **rests quietly for 60 minutes** before imaging. Talking makes the **vocal cords** hot; walking makes the **muscles** hot.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **PET with diffuse muscle uptake = insulin was given.** Why not just give insulin to lower the glucose? Because it drives the FDG into muscle. High glucose (>150–200) causes **artificially low SUVs**.
+> **PET with diffuse muscle uptake = insulin was given.** Insulin drives the FDG into muscle. High glucose (>150–200) causes **artificially low SUVs**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Forearm muscle uptake** is the classic picture of the nervous patient squeezing the chair. Make the patient sit quietly after injection.
@@ -197,7 +197,7 @@ PET-CT is used for **initial staging** and for **treatment response**.
 ### Lymphoma
 - PET-CT is central to **staging and restaging** lymphoma.
 - **Most Hodgkin and non-Hodgkin lymphomas are FDG avid.** **Low-grade types (small lymphocytic, mantle cell)** are less avid.
-- **Marrow uptake is tricky.** **Diffuse** marrow uptake may be **G-CSF stimulation**, rebound after chemotherapy, or diffuse infiltration. **Focal** marrow uptake is more likely lymphoma.
+- **Diffuse** marrow uptake may be **G-CSF stimulation**, rebound after chemotherapy, or diffuse infiltration. **Focal** marrow uptake is more likely lymphoma.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Thymic rebound vs recurrent lymphoma:** rebound is only **warm** and keeps the normal triangular thymus shape draped over the heart. Recurrent lymphoma is **hot** and **round like a ball**.
@@ -219,7 +219,7 @@ PET-CT is used for **initial staging** and for **treatment response**.
 - **Not** used to look for small nodal metastases and **not routine for stage I–III** disease.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Inject FDG in the arm opposite the breast cancer**, and scan supine with arms up. Screening with FDG isn't done (too many false positives). A testable indication is a patient who needs problem-solving MRI but can't have it (pacemaker, orbital metal).
+> **Inject FDG in the arm opposite the breast cancer**, and scan supine with arms up. Screening with FDG isn't done (too many false positives). An indication is a patient who needs problem-solving MRI but can't have it (pacemaker, orbital metal).
 
 ### Esophageal cancer
 - The main job is finding **stage IV disease** (not a surgical candidate).
@@ -278,7 +278,7 @@ PET-CT is used for **initial staging** and for **treatment response**.
 - **Misregistration** of ureter or bladder activity can mimic disease; check the source images and keep the PET-to-CT time short. **Vesicovaginal fistulas** spill urinary FDG and falsely raise SUVs.
 
 > [!nextstep] Next step · Crack the Core
-> **Grandma's ovaries should not be hot.** Ovarian or endometrial FDG uptake after menopause is suspicious; the next step is **ultrasound**.
+> Ovarian or endometrial FDG uptake after menopause is suspicious; the next step is **ultrasound**.
 
 ---
 
@@ -331,7 +331,7 @@ Because FDG does poorly in prostate cancer, several other tracers have been deve
 > Normal F-18 fluciclovine: coronal PET MIP shows intense uptake in the liver and pancreas and variable uptake in muscle. The foci at the right arm are the injection site. <span class="fig-src">Core Radiology, p. 451</span>
 
 > [!pearl] Pearl · Crack the Core
-> **ProstaScint trivia:** In-111 capromab pendetide is a monoclonal antibody against PSMA. It finds **soft-tissue metastases, not bone metastases**, and its **critical organ is the liver**. Done for a rising PSA with a negative bone scan.
+> **ProstaScint:** In-111 capromab pendetide is a monoclonal antibody against PSMA. It finds **soft-tissue metastases, not bone metastases**, and its **critical organ is the liver**. Done for a rising PSA with a negative bone scan.
 
 <div class="tbl-cap"><b>Table 47.5</b></div>
 
@@ -347,7 +347,7 @@ Because FDG does poorly in prostate cancer, several other tracers have been deve
 *CTC pp. 492–495, 568–569*
 
 ### Tracer energies and half-lives
-Crack the Core's high-yield table. Know the analog, the energy class, and the half-life.
+Crack the Core's table.
 
 <div class="tbl-cap"><b>Table 47.6</b></div>
 
@@ -392,7 +392,7 @@ The **target organ** is where you want the tracer to go. The **critical organ** 
 > Critical organs: liver (In-111 ProstaScint, I-131 MIBG, IV sulfur colloid); spleen (octreotide, damaged RBCs, In-111 WBC); gallbladder wall (HIDA); stomach (pertechnetate); renal cortex (thallium, DMSA); proximal colon (oral sulfur colloid, sestamibi); distal colon (gallium); bladder (MAG3, I-123 MIBG, MDP by some sources). <span class="fig-src">Crack the Core, p. 568</span>
 
 ### What scan is it?
-A favorite exam format: an unlabeled whole-body image, and you name the tracer. Start with **are the bones visible?**, then the **spleen**, then **heart, kidneys and liver**.
+Naming the tracer on an unlabeled whole-body image: start with **are the bones visible?**, then the **spleen**, then **heart, kidneys and liver**.
 
 > [!figure] Figure 47.9
 > ![[CTC1 p492 d1 crop.jpg|520]]
@@ -433,7 +433,7 @@ A favorite exam format: an unlabeled whole-body image, and you name the tracer. 
 > **Suspicious.** Postmenopausal ovarian uptake is not physiologic; **next step pelvic ultrasound**.
 
 > [!question]- A well-differentiated small bowel neuroendocrine tumor with liver lesions that are FDG negative. What PET tracer?
-> **Ga-68 DOTATATE** (somatostatin receptor imaging). Expect a normally intense spleen.
+> **Ga-68 DOTATATE** (somatostatin receptor imaging). Normally intense spleen.
 
 > [!question]- A whole-body planar image shows no bone uptake, no cardiac uptake, no liver, but stomach, salivary glands and bladder activity.
 > **Radioiodine (I-123 or I-131).** No bones, no heart, no liver → iodine.

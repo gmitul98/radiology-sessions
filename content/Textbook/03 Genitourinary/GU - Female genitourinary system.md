@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 9 of 18*
 
-← [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female pelvis|3.10 Female pelvis]] →
+← [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female genitourinary system - Questions|Practice questions]] · [[GU - Female pelvis|3.10 Female pelvis]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Female genitourinary system|Core Rad]] · [[Catalog/CTC1 - Reproductive#3 Uterine & Vaginal Masses|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Female genitourinary system|Core Rad]] · [[Catalog/CTC1 - Reproductive#3 Uterine & Vaginal Masses|CTC]] · Questions: [[GU - Female genitourinary system - Questions|Question bank (9)]]
 
 > [!summary] If you remember nothing else
 > - **Female urethral diverticulum** = a cyst that wraps around the mid-urethra in a **saddlebag / U shape**, usually from the posterolateral wall. It can grow **stones**, and cancer inside it is usually **adenocarcinoma**.
@@ -71,7 +71,7 @@ A urethral diverticulum is an outpouching of the urethra, and it is **far more c
 > **Buzzword: "saddlebag."** Most female urethral diverticula sit at the **mid-urethra, posterolateral wall**, and the classic history is **recurrent UTIs**. Around 60% of patients also have stress incontinence.
 
 > [!pearl] Pearl · Crack the Core
-> **Cancer in a urethral diverticulum is usually adenocarcinoma (~60%)**, a high-yield factoid. Compare the urethra as a whole: prostatic urethra gets transitional cell carcinoma, bulbar and penile urethra get squamous cell carcinoma.
+> **Cancer in a urethral diverticulum is usually adenocarcinoma (~60%)**. Compare the urethra as a whole: prostatic urethra gets transitional cell carcinoma, bulbar and penile urethra get squamous cell carcinoma.
 
 > [!figure] Figure 29.4
 > ![[CTC1 p399 d2 crop.jpg|520]]
@@ -85,7 +85,7 @@ A urethral diverticulum is an outpouching of the urethra, and it is **far more c
 
 ### Anatomy
 - The vagina is an **8–10 cm fibromuscular tube** with an orifice, a vault, and anterior, posterior, and lateral **fornices** around the cervix.
-- The **posterior fornix** is covered by the peritoneum of the **rectouterine pouch (pouch of Douglas)**, which is why fluid in the cul-de-sac sits right behind it.
+- The **posterior fornix** is covered by the peritoneum of the **rectouterine pouch (pouch of Douglas)**; fluid in the cul-de-sac sits right behind it.
 - It is supported by the **levator ani**, the transverse cervical (cardinal), pubocervical, and uterosacral ligaments, and the **perineal body**.
 - **Skene (paraurethral) glands** are paired glands on either side of the urethral opening. They are the female **homolog of the prostate** and secrete mucus at the meatus.
 - **Bartholin glands** are paired, pea-sized glands posterolateral to the vaginal opening (part of the vulva). They are the female equivalent of the male **bulbourethral (Cowper) glands** and secrete lubricating fluid.
@@ -93,7 +93,7 @@ A urethral diverticulum is an outpouching of the urethra, and it is **far more c
 ### Blood supply and lymphatics
 - **Arteries:** vaginal, uterine, internal pudendal, and middle rectal arteries, all branches of the **internal iliac**.
 - **Veins:** drain to the internal iliac veins.
-- **Lymph drains in thirds**, which matters for cancer staging:
+- **Lymph drains in thirds** (relevant to cancer staging):
 
 <div class="tbl-cap"><b>Table 29.1</b></div>
 
@@ -146,7 +146,7 @@ A retention cyst from **obstruction of the Bartholin duct** (from prior infectio
 > Bartholin gland cyst: Axial T2-weighted MRI at the level of the inferior margin of the pubic symphysis shows a cyst (arrow) along the left posterolateral aspect of the inferior vagina. <span class="fig-src">Core Radiology, p. 295</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Bartholin is below** the pubic symphysis (and posterior, near the anus). **Gartner is above** it, in the anterolateral upper vagina. That one landmark separates the two most commonly tested vaginal cysts.
+> **Bartholin is below** the pubic symphysis (and posterior, near the anus). **Gartner is above** it, in the anterolateral upper vagina.
 
 <div class="tbl-cap"><b>Table 29.2</b></div>
 
@@ -159,7 +159,7 @@ A retention cyst from **obstruction of the Bartholin duct** (from prior infectio
 | **Urethral diverticulum** | Wraps around mid-urethra (U shape) | At the level of the urethra | Ruptured infected Skene gland, communicates with urethra |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gartner duct cysts come from the Wolffian (mesonephric) duct**, a classic embryology question. Nabothian cysts come from plugged cervical mucous glands.
+> **Gartner duct cysts come from the Wolffian (mesonephric) duct**. Nabothian cysts come from plugged cervical mucous glands.
 
 ---
 
@@ -191,7 +191,7 @@ A retention cyst from **obstruction of the Bartholin duct** (from prior infectio
 *Core Rad p. 297 · CTC p. 415*
 
 ### Vaginal cancer
-An unexpected solid vaginal mass is usually bad news. It may be **secondary** (cervical or uterine cancer growing down into the vagina, or a metastasis) or **primary**.
+A solid vaginal mass may be **secondary** (cervical or uterine cancer growing down into the vagina, or a metastasis) or **primary**.
 - **Squamous cell carcinoma:** **80–85%** of primary vaginal cancers, in **older women**, and linked to **HPV** just like cervical cancer.
 - **Adenocarcinoma:** about 15%, in **younger women**, and can arise from **vaginal adenosis**.
 - **Clear cell adenocarcinoma:** rare, and linked to **in utero diethylstilbestrol (DES)** exposure. These patients often also have a **T-shaped uterus** (see the uterine anomalies in the Uterus note).
@@ -200,7 +200,7 @@ An unexpected solid vaginal mass is usually bad news. It may be **secondary** (c
 - **Leiomyoma** of the vagina is rare and usually in the anterior wall (CTC).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Clear cell adenocarcinoma of the vagina = mother took DES.** Pair it with a **T-shaped uterus**, and that's essentially all you need to know.
+> **Clear cell adenocarcinoma of the vagina = mother took DES.** Pair it with a **T-shaped uterus**.
 
 > [!pearl] Pearl · Crack the Core
 > **Vaginal rhabdomyosarcoma:** a **solid, T2-bright, enhancing mass** in the vagina or lower uterus of a **child**, usually off the anterior wall near the cervix. It can involve the uterus, but usually by spreading there.
@@ -214,7 +214,7 @@ Spread to the vagina comes from the upper genital tract or the GI tract, and **l
 - **Lower third, usually posterior wall** → **GI tract** (rectum, colon).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Upper anterior = upper genital tract; lower posterior = GI tract** (each "always," about 90% of the time). The location makes sense: the uterus sits above and in front, the rectum below and behind.
+> **Upper anterior = upper genital tract; lower posterior = GI tract** (each "always," about 90% of the time).
 
 <div class="tbl-cap"><b>Table 29.4</b></div>
 
@@ -250,4 +250,4 @@ Spread to the vagina comes from the upper genital tract or the GI tract, and **l
 
 ---
 
-← [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female pelvis|3.10 Female pelvis]] →
+← [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female genitourinary system - Questions|Practice questions]] · [[GU - Female pelvis|3.10 Female pelvis]] →

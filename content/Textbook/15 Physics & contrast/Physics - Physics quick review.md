@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-physics]
 ---
 *Chapter 15 · Physics & contrast — section 4 of 4*
 
-← [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Strategy - Exam approach and gamesmanship|16.1 Exam approach and gamesmanship]] →
+← [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Physics quick review - Questions|Practice questions]] · [[Strategy - Exam approach and gamesmanship|16.1 Exam approach and gamesmanship]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · Index: [[Catalog/CR 15 - Imaging Physics#Physics quick review|Core Rad]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · Index: [[Catalog/CR 15 - Imaging Physics#Physics quick review|Core Rad]] · Questions: [[Physics - Physics quick review - Questions|Question bank (92)]]
 
 > [!summary] If you remember nothing else
 > - **Units:** Gy = absorbed dose (J/kg); Sv = equivalent and effective dose (Gy × WR × WT). **1 Gy = 100 rad, 1 Sv = 100 rem, 1 Ci = 3.7 × 10¹⁰ Bq.**
@@ -49,7 +49,7 @@ cssclasses: [textbook, sys-physics]
 *Core Rad p. 1202*
 
 ### From the beam to the patient
-These quantities build on each other, starting with what is in the air and ending with a risk estimate for the whole person.
+From air to whole-person risk:
 
 - **Exposure:** the charge of electrons freed per unit mass of **air**, in **coulombs per kilogram (C/kg)**. The old unit is the roentgen.
 - **Air kerma** (kinetic energy released per unit mass): the energy transferred from photons to electrons in air, in **gray (Gy = J/kg)**. It describes the intensity of the incident beam.
@@ -82,7 +82,7 @@ Electrons are accelerated from the cathode and hit a **target on the anode**. Fo
 - **About 99% of the electrons' energy becomes heat; only about 1% becomes X-rays.**
 - **~90% of X-rays are bremsstrahlung** ("braking radiation"): the electron is slowed by the electric field of a nucleus and gives off a photon. This makes a continuous spectrum. **The maximum photon energy (keV) equals the tube kV; the average is about one-third of the maximum.**
 - **~10% are characteristic X-rays.** An incoming electron knocks out a **K-shell electron**, an outer-shell electron drops in to fill the hole, and the energy difference leaves as a photon of a specific energy.
-- **No characteristic X-rays are produced if the kV is below the K-shell binding energy.** For tungsten the **K-edge is ~70 keV** (69.5 keV), so its K characteristic X-rays fall below 70 keV *(standard background: Kα ≈ 59 keV, Kβ ≈ 67 keV)*.
+- **No characteristic X-rays are produced if the kV is below the K-shell binding energy.** For tungsten the **K-edge is ~70 keV** (69.5 keV), so its K characteristic X-rays fall below 70 keV.
 
 *Core Rad lists tungsten's "atomic weight" as 74; 74 is its atomic number (Z).*
 
@@ -151,13 +151,11 @@ Energy from an ejected electron is absorbed locally because energetic electrons 
 | Modality | Typical HVL |
 | --- | --- |
 | **Mammography** | **~0.3 mm Al** |
-| **Radiography** | **~3 mm Al** (Core Rad: state rules require **HVL >2.5 mm Al at 80 kVp**)* |
+| **Radiography** | **~3 mm Al** (Core Rad: state rules require **HVL >2.5 mm Al at 80 kVp**) |
 | **CT** | **~8–9 mm Al** |
 
-*\*Standard background: the current FDA minimum HVL for new equipment at 80 kVp is about 2.9 mm Al; 2.5 mm Al is the classic total-filtration rule for tubes above 70 kVp. Know Core Rad's number for the exam but don't be thrown by either.*
-
 ### Film optical density and the characteristic curve
-Film is mostly historical but still tested.
+Film is mostly historical.
 - **Optical density (OD) = log₁₀(incident light / transmitted light).** OD 1 = 10% of light gets through; OD 2 = 1%; OD 3 = 0.1%.
 - A film "looks right" at an **average OD of ~1.5**, which takes about **5 µGy** at the screen-film.
 - The **characteristic (H&D) curve** plots OD against log(exposure): a low-exposure **toe**, a steep **linear region**, and a high-exposure **shoulder**. **Base + fog** (darkening with no exposure) is about **0.2 OD**.
@@ -187,7 +185,7 @@ All of these except the xenon chamber are **solid-state**. CsI and selenium syst
 
 ### Contrast, blur, and resolution
 - **The most important step for contrast is getting enough photons to the detector** (adequate film density).
-- **Less scatter → more contrast.** **Collimation** cuts scatter *and* dose, a rare case where you improve the image and lower dose at the same time.
+- **Less scatter → more contrast.** **Collimation** cuts scatter *and* dose.
 - **Higher kV → less contrast** (with automatic exposure control).
 - **Only three things cause blur, and none of them affect contrast:**
   1. **Focal spot blur** (bigger focal spot → more blur)
@@ -200,7 +198,7 @@ All of these except the xenon chamber are **solid-state**. CsI and selenium syst
 *Core Rad pp. 1207–1208 · CTC Vol 2 pp. 461, 463, 517–518*
 
 ### How mammography differs from radiography
-Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumor attenuate almost the same). Everything about the technique is tuned to **squeeze out contrast** and **see tiny calcifications**.
+Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumor attenuate almost the same). The technique maximizes **contrast** and **detection of tiny calcifications**.
 
 <div class="tbl-cap"><b>Table 144.8</b></div>
 
@@ -260,7 +258,7 @@ Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumo
 >
 > Grid-line artifact: three examples of fine parallel lines across the mammogram from a grid that didn't move properly. <span class="fig-src">Crack the Core, p. 463</span>
 
-**Blur** comes from patient motion or inadequate compression (typically the inferior breast on the MLO), or an exposure that was too long. A useful check is **Cooper ligaments**: they should be thin, crisp white lines. If they look thick and fuzzy but the skin is normal, it's blur; if the skin is thick too, think edema.
+**Blur** comes from patient motion or inadequate compression (typically the inferior breast on the MLO), or an exposure that was too long. Check **Cooper ligaments**: they should be thin, crisp white lines. If they look thick and fuzzy but the skin is normal, it's blur; if the skin is thick too, think edema.
 
 > [!figure] Figure 144.2
 > ![[CTC2 p463 d1.jpg|520]]
@@ -272,7 +270,7 @@ Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumo
 - A **quality control program** is required.
 - **Phantom testing is weekly.** The phantom's **average glandular dose (AGD) must be <3 mGy per view with a grid** (<1 mGy without a grid).
 - A typical AGD is **~1.5–1.8 mGy per view** (digital slightly lower).
-- Core Rad calls the **3 mGy AGD** a federal limit "per view per breast," and notes that the only other federal dose regulation is the **fluoroscopy limit of 100 or 200 mGy/min** (see the fluoroscopy section for the exact FDA values).
+- Core Rad calls the **3 mGy AGD** a federal limit "per view per breast," and notes that the only other federal dose regulation is the **fluoroscopy limit of 100 or 200 mGy/min**.
 
 *CTC's version is more precise: the 3 mGy limit applies to the standard phantom, not to individual patients. A large or dense breast can legitimately exceed 3 mGy per view.*
 
@@ -304,9 +302,7 @@ Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumo
 
 ### Technique
 - **Continuous fluoro runs at ~1–5 mA** (typically 3 mA), giving only **~0.01 µGy per frame** at the detector, about **500 times fewer photons** than a chest radiograph (5 µGy).
-- **Federal limit: 100 mGy/min entrance air kerma** (Core Rad's rounded value). **High-level mode** (with audible and visual alarms) allows **200 mGy/min** for large patients.
-
-*Standard background: the exact FDA (21 CFR 1020.32) limits are **88 mGy/min (10 R/min)** for normal mode and **176 mGy/min (20 R/min)** for high-level mode; Core Rad rounds these to 100 and 200.*
+- **Federal limit: 100 mGy/min entrance air kerma** **High-level mode** (with audible and visual alarms) allows **200 mGy/min** for large patients.
 - Typical **skin dose rate is 10–30 mGy/min**. At the maximum high-level rate, **2 Gy (the threshold for skin erythema) can be reached in 10 minutes.** **Large patients are at higher risk** of skin injury.
 
 ### Electronic magnification
@@ -371,7 +367,6 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 | Pelvis | 0.017 |
 | Legs | 0.0008 |
 
-*Standard background: other common tables (AAPM Report 96) give chest 0.014 and abdomen or pelvis 0.015; use Core Rad's numbers for its worked examples. ACR CT accreditation CTDIvol reference values are **75 mGy for an adult head** (16 cm phantom), **25 mGy for an adult abdomen** (32 cm phantom), and **20 mGy for a pediatric (5-year-old) abdomen** (16 cm phantom).*
 
 **Worked example:** abdominal CT with DLP 900 mGy·cm → 900 × 0.017 ≈ **15 mSv**.
 
@@ -401,18 +396,6 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 | **TIPS** | **~100** |
 
 ### CT artifacts
-Core Rad doesn't cover CT artifacts in this section; this table is standard background for the physics exam.
-
-<div class="tbl-cap"><b>Table 144.15</b></div>
-
-| Artifact | Cause | Appearance | Fix |
-| --- | --- | --- | --- |
-| **Beam hardening** | Low-energy photons filtered out by dense material, so the beam "hardens" | Dark streaks between dense objects (posterior fossa), **cupping** | Filtration, beam-hardening correction, dual energy |
-| **Metal streak** | Photon starvation and beam hardening from metal | Bright and dark streaks radiating from metal | Metal artifact reduction, higher kV, dual energy |
-| **Photon starvation** | Too few photons through a wide or dense part (shoulders) | Horizontal streaky noise | Tube current modulation, raise mAs |
-| **Partial volume** | A voxel contains two tissues | Wrong HU, blurred edges, false "enhancement" in small cysts | Thinner slices |
-| **Motion** | Patient or cardiac motion | Blurring, doubled edges, streaks | Breath hold, gating, faster scanning |
-| **Ring** | **Miscalibrated or failed detector element** (3rd-generation scanners) | Concentric rings | Recalibrate or replace detector |
 
 > [!nextstep] Next step · Crack the Core
 > **Beam hardening from Lipiodol** after chemoembolization can hide residual enhancing tumor around the treated lesion, so look carefully at the margins on follow-up CT.
@@ -436,7 +419,6 @@ Core Rad doesn't cover CT artifacts in this section; this table is standard back
 - **RF power deposition** that raises **core temperature by 1 °C**
 - **Acoustic noise >140 dB**
 
-*Standard background: current FDA guidance sets the static-field significant-risk level at >8 T for adults and children over 1 month, and >4 T for infants under 1 month.*
 
 **SAR (specific absorption rate).** The **RF power absorbed per kilogram** of tissue (W/kg). SAR increases with the **number of RF pulses per unit time**, **flip angle**, field strength, and patient size, and depends on the RF waveform and coil. Fast spin echo with many 180° pulses is SAR-heavy.
 
@@ -458,7 +440,7 @@ Core Rad doesn't cover CT artifacts in this section; this table is standard back
 | **Asphyxia** | **Quench** (helium) | Vent pipe, oxygen monitor, evacuate |
 
 > [!pearl] Pearl · Crack the Core
-> **An aortic valve replacement and a mitral annuloplasty ring (the incomplete metal ring) are MRI safe** (in current labeling terms, almost all are "MR conditional" at 1.5 and 3 T). CTC shows them on a chest radiograph as a reminder that a valve on the scout is not a reason to cancel the MRI.
+> **An aortic valve replacement and a mitral annuloplasty ring (the incomplete metal ring) are MRI safe** (in current labeling terms, almost all are "MR conditional" at 1.5 and 3 T). A valve on the scout is not a reason to cancel the MRI.
 
 ### Signal-to-noise ratio
 **SNR ∝ voxel volume × √(NEX) / √(bandwidth) × f(field strength) × tissue signal**
@@ -494,23 +476,9 @@ Core Rad doesn't cover CT artifacts in this section; this table is standard back
 | **Proton density** | **Long** | **Short** | Tissue with more protons | **Highest SNR, least contrast** |
 
 ### MRI artifacts
-Core Rad doesn't list MRI artifacts in this section; this table is standard background.
-
-<div class="tbl-cap"><b>Table 144.19</b></div>
-
-| Artifact | Cause | Appearance | Fix |
-| --- | --- | --- | --- |
-| **Chemical shift (type 1)** | Fat and water precess at slightly different frequencies | Bright and dark bands at fat–water edges along the **frequency-encoding** direction | **Wider bandwidth**, swap phase and frequency, fat saturation |
-| **Chemical shift (type 2, India ink)** | Fat and water out of phase in the same voxel | Black line at every fat–water boundary on **opposed-phase GRE** | Used on purpose for adrenal adenoma and fatty liver |
-| **Susceptibility** | Metal, air, or blood products distort the local field | Signal void with bright rim and distortion, worst on **GRE**, "blooming" | Spin echo, shorter TE, wider bandwidth |
-| **Aliasing (wraparound)** | Anatomy outside the FOV in the **phase** direction | Body part folds onto the other side | Bigger FOV, phase oversampling, saturation bands |
-| **Motion and pulsation ghosting** | Motion during phase encoding | Ghost copies along the **phase-encoding** direction | Breath hold, gating, saturation bands |
-| **Truncation (Gibbs)** | Too few phase-encoding steps at sharp edges | Parallel lines near sharp boundaries (can mimic a syrinx) | Larger matrix |
-| **Zipper** | RF leak (door open, electronics) | Line of noise across the image | Close the door, service call |
-| **Magic angle** | Tendon fibers at ~55° to B₀ on short-TE images | Falsely bright tendon | Check on a long-TE (T2) sequence |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Chemical shift at the fat–fluid interface** is a favorite trick. CTC's example: lipoma arborescens shown on gradient echo with chemical shift artifact outlining the fatty fronds in a joint effusion.
+> **Chemical shift at the fat–fluid interface.** CTC's example: lipoma arborescens shown on gradient echo with chemical shift artifact outlining the fatty fronds in a joint effusion.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Don't put air in a joint before MRI.** Air bubbles cause **susceptibility (blooming) artifact** that can hide pathology, which is why an MR arthrogram needle position is confirmed with a small amount of contrast, not air.
@@ -576,21 +544,6 @@ Axial resolution examples: **2 MHz → SPL ~2 mm, resolution ~1 mm; 4 MHz → ~0
 | **Frame rate** | (both are receive-side processing; overall receiver gain also doesn't change output) |
 
 ### Ultrasound artifacts
-Core Rad doesn't list ultrasound artifacts here; this table is standard background.
-
-<div class="tbl-cap"><b>Table 144.22</b></div>
-
-| Artifact | Cause | Appearance | Classic example |
-| --- | --- | --- | --- |
-| **Acoustic shadowing** | Strong reflection or absorption | Dark band behind the object | Gallstones, kidney stones, calcification |
-| **Posterior enhancement** | Weak attenuation by fluid | Bright band behind | Simple cyst |
-| **Reverberation** | Sound bounces between two strong parallel reflectors | Evenly spaced repeating bright lines | Near-field noise in cysts and bladder |
-| **Comet tail** | Short-path reverberation in a tiny reflector | Short, tapering bright tail | **Adenomyomatosis** (cholesterol crystals) |
-| **Ring-down** | Resonance of fluid trapped between gas bubbles | Long, continuous bright streak | Bowel gas, emphysematous infection, pneumobilia |
-| **Mirror image** | Strong curved reflector (diaphragm) | Duplicate image deep to the reflector | Liver appears above the diaphragm |
-| **Refraction (edge shadowing)** | Beam bends at curved edges | Thin shadows from cyst edges; duplicated structures | Rectus muscle duplication |
-| **Twinkling** | Rough, strongly reflective surface on color Doppler | Rapid red-blue color behind the object | **Stones** |
-| **Aliasing** | Velocity above the Nyquist limit (PRF/2) | Color or spectral wraparound | High-velocity stenotic jet |
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Comet-tail artifact from the gallbladder wall is highly specific for adenomyomatosis.** Cholesterol crystals in the Rokitansky-Aschoff sinuses create the artifact.
@@ -679,7 +632,7 @@ Stable light nuclei have about **equal neutrons and protons**. As Z rises, stabl
 > Critical organs by tracer: liver (In-ProstaScint, I-131 MIBG, IV sulfur colloid), spleen (octreotide, damaged RBCs, In-WBC), stomach (pertechnetate), gallbladder wall (HIDA), renal cortex (thallium, DMSA), proximal colon (oral sulfur colloid, sestamibi), distal colon (gallium), bladder (MAG3, I-123 MIBG, MDP). <span class="fig-src">Crack the Core, p. 568</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Critical organ vs target organ:** the **target organ** is where you want the tracer to go; the **critical organ** is the one that gets the **highest radiation dose** and limits how much you can give. A shortcut: pick the organ where the tracer **spends the most time** (gallium → colon, MAG3/DTPA → bladder, DMSA → kidney).
+> **Critical organ vs target organ:** the **target organ** is where you want the tracer to go; the **critical organ** is the one that gets the **highest radiation dose** and limits how much you can give. Usually the organ where the tracer **spends the most time** (gallium → colon, MAG3/DTPA → bladder, DMSA → kidney).
 
 ### Quality control
 
@@ -752,7 +705,6 @@ Stable light nuclei have about **equal neutrons and protons**. As Z rises, stabl
 | **Moist desquamation** | **15 Gy** | Begins ~4 weeks |
 | **Vascular damage**, ulceration, necrosis | **>20 Gy** | Ulceration and depigmentation are late effects (dermal damage) |
 
-*Standard background: since 2011 the ICRP has lowered its threshold for radiation cataract to about 0.5 Gy, and some exams now use this number.*
 
 ### Acute radiation syndrome (whole-body dose)
 **LD50/X** = the dose that kills 50% of a population within X days.
@@ -777,7 +729,6 @@ Stable light nuclei have about **equal neutrons and protons**. As Z rises, stabl
 - **Cancer risk (acute, from atomic bomb survivors): about 8% per Gy** (e.g., 4 Gy → ~24%). **Leukemia: about 1% per Sv** acute. **Chronic, low dose-rate exposure (radiation workers): about 4% per Gy.**
 - Core Rad calls the **thyroid** the most radiosensitive tissue in the body.
 
-*Standard background: the thyroid is especially sensitive to radiation-induced cancer in children. In the ICRP tissue weighting factors, the organs with the highest WT (0.12) are bone marrow, colon, lung, stomach, and breast.*
 
 ### Classic exposure histories
 
@@ -824,7 +775,6 @@ These effects apply to **significant exposures** (Core Rad's example: ~2 Gy); th
 - The public limit (1 mSv/year) is actually **lower than the 5 mSv allowed for the fetus of a radiation worker**.
 - A **lead apron cuts the externally measured dose about 20-fold**, and the mother's tissues roughly halve the fetal dose again.
 
-*Standard background: ICRP recommends a lower lens limit of 20 mSv/year averaged over 5 years; the NRC limit of 150 mSv is the one Core Rad uses.*
 
 > [!pearl] Pearl · Crack the Core
 > **NRC numbers in rem:** **5 rem** total body per year, **50 rem** to skin, extremity, or any organ, **0.5 rem** to the embryo/fetus over the whole pregnancy, **100 mrem** per year to the public, and no more than **2 mrem per hour** in an unrestricted area.
@@ -834,7 +784,6 @@ These effects apply to **significant exposures** (Core Rad's example: ~2 Gy); th
 - Using a doubling dose of ~1 Gy, 3 mSv/year adds about **0.3%** to the baseline mutation rate.
 - **Radon is about 55% of background** (Core Rad). It is an **alpha emitter** with a half-life of about **3–4 days** (3.8 days), and its parent is **radium** (half-life 1,600 years). Its effective dose is high because **WR = 20** (alpha) and only the lung is irradiated (WT ~0.1). Radon is blamed for roughly **20,000 deaths per year** (in the US).
 
-*Standard background (NCRP Report 160): natural background in the US is about 3.1 mSv/year, of which radon and thoron give about 2.3 mSv (~73% of natural background, ~37% of the 6.2 mSv total that includes medical exposure).*
 
 ### Ways to lower dose
 - **Time:** less fluoro time, pulsed fluoro.
@@ -867,12 +816,11 @@ These effects apply to **significant exposures** (Core Rad's example: ~2 Gy); th
 
 ### ROC curve
 A **receiver operating characteristic (ROC) curve** plots **true-positive fraction (sensitivity)** against **false-positive fraction (1 − specificity)** as the decision threshold changes.
-- Picture two overlapping bell curves: normals and abnormals. Where you set the cutoff decides how many of each land on the "positive" side.
 - **Lowering the threshold** (calling more cases positive) moves the point **up and to the right**: **sensitivity rises, but so does the false-positive rate**.
 - A better test bows toward the upper left corner; the area under the curve (AUC) summarizes overall performance (0.5 = coin flip, 1.0 = perfect).
 
 > [!pearl] Pearl · Crack the Core
-> **Screening mammography PPV1** (anything other than BI-RADS 1 or 2 on a screen) should be **about 4%**, with **3–8 cancers found per 1,000 screens**. Expect these numbers in a question that asks you to judge an audit.
+> **Screening mammography PPV1** (anything other than BI-RADS 1 or 2 on a screen) should be **about 4%**, with **3–8 cancers found per 1,000 screens**.
 
 ---
 
@@ -904,4 +852,4 @@ A **receiver operating characteristic (ROC) curve** plots **true-positive fracti
 
 ---
 
-← [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Strategy - Exam approach and gamesmanship|16.1 Exam approach and gamesmanship]] →
+← [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Physics quick review - Questions|Practice questions]] · [[Strategy - Exam approach and gamesmanship|16.1 Exam approach and gamesmanship]] →

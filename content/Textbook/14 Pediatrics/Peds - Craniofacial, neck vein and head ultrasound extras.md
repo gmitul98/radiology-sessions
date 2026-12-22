@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 8 of 9*
 
-← [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] →
+← [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Craniofacial, neck vein and head ultrasound extras - Questions|Practice questions]] · [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CTC1 - Pediatrics#3 Head & Neck - Select Topics|CTC head and neck]] · [[Catalog/CTC1 - Pediatrics#2 Brain - Select Topics|CTC brain]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CTC1 - Pediatrics#3 Head & Neck - Select Topics|CTC head and neck]] · [[Catalog/CTC1 - Pediatrics#2 Brain - Select Topics|CTC brain]] · Questions: [[Peds - Craniofacial, neck vein and head ultrasound extras - Questions|Question bank (9)]]
 
 > [!summary] If you remember nothing else
 > - **Treacher Collins** = bilateral, symmetric underdevelopment of the **zygomas and mandible**: missing cheekbones, a small retruded jaw with a **concave lower border**, and a hard airway to intubate.
@@ -36,15 +36,15 @@ cssclasses: [textbook, sys-peds]
 ## 1. Treacher Collins syndrome
 *CTC p. 170*
 
-Treacher Collins syndrome, also called **mandibulofacial dysostosis**, is an inherited (usually autosomal dominant) failure of the facial bones that grow out of the first and second pharyngeal arches. Its imaging signature is that the deficiency is **bilateral and roughly symmetric**. Think of the face as missing its lateral and lower scaffolding:
+Treacher Collins syndrome, also called **mandibulofacial dysostosis**, is an inherited (usually autosomal dominant) failure of the facial bones that grow out of the first and second pharyngeal arches. The deficiency is **bilateral and roughly symmetric**:
 
 - **Zygomas (malar bones):** small or absent, and the **zygomatic arches may be missing**. The cheeks look flat and the lateral orbital rims slope down.
-- **Mandible:** hypoplastic, with a **retruded chin**. Seen from below, the lower border curves **upward (concave)** in front of the angle instead of running straight; this is the antegonial notch. A normal mandible is a smooth horseshoe.
+- **Mandible:** hypoplastic, with a **retruded chin**. Seen from below, the lower border curves **upward (concave)** in front of the angle instead of running straight (antegonial notch).
 - **Maxilla:** also underdeveloped, but it can *look* relatively prominent and narrow because the jaw and cheeks behind it are so small.
 - **Ears:** microtia, external canal atresia and middle ear ossicle anomalies are common. The inner ear is usually spared because it comes from a different germ layer.
 - **Choanal atresia** is a recognized association (see [[Peds - Pediatric airway]]).
 
-The clinical point is the airway. A small, posteriorly placed jaw pushes the tongue back, so these infants are **difficult to intubate** and can obstruct during sleep.
+Airway: the small, posteriorly placed jaw pushes the tongue back, so these infants are **difficult to intubate** and can obstruct during sleep.
 
 <div class="tbl-cap"><b>Table 150.1</b> Small-face syndromes that involve the first and second arches</div>
 
@@ -56,21 +56,21 @@ The clinical point is the airway. A small, posteriorly placed jaw pushes the ton
 | Ears | Bilateral microtia / atresia | Ear anomaly on the affected side, ± preauricular tags |
 | Extras | Lower lid notches (colobomas), downslanting eyes | Epibulbar dermoids and vertebral anomalies in Goldenhar |
 
-*Crack the Core says no other condition affects both the first and second arches. That is not right: craniofacial microsomia and Goldenhar syndrome are also first- and second-arch disorders. Use symmetry to tell them apart.*
+*Crack the Core says no other condition affects both the first and second arches; craniofacial microsomia and Goldenhar syndrome are also first- and second-arch disorders. Use symmetry to tell them apart.*
 
 > [!pearl] Pearl · Crack the Core
-> A newborn with **flat cheeks (absent zygomatic arches) and a tiny, set-back jaw on both sides** is Treacher Collins until proven otherwise. Expect the question to be about the **airway**: intubation is hard.
+> A newborn with **flat cheeks (absent zygomatic arches) and a tiny, set-back jaw on both sides** is Treacher Collins until proven otherwise. **Airway**: intubation is hard.
 
 ---
 
 ## 2. Jugular vein phlebectasia
 *CTC p. 173*
 
-Phlebectasia is a **focal, spindle-shaped widening of a jugular vein**, most often the internal jugular and more often on the right. It is idiopathic, probably a weakness of the vein wall, and benign. The child (or parent) notices a soft lump on the side of the neck that **appears or grows when the child strains, cries, coughs or does a Valsalva maneuver** and disappears at rest.
+Phlebectasia is a **focal, spindle-shaped widening of a jugular vein**, most often the internal jugular and more often on the right. It is idiopathic, probably a weakness of the vein wall, and benign. Presents as a soft lump on the side of the neck that **appears or grows when the child strains, cries, coughs or does a Valsalva maneuver** and disappears at rest.
 
-What makes it a diagnosis rather than a symptom:
+Diagnostic features:
 - The vein is big **without a downstream narrowing**. No stenosis, no thrombus, no collateral veins, and no other sign of venous congestion.
-- It is a vein, not a mass: it **compresses** and fills with flow on Doppler, and it gets bigger during Valsalva.
+- It **compresses** and fills with flow on Doppler, and it gets bigger during Valsalva.
 
 **Ultrasound with and without Valsalva** is the test. Treatment is reassurance in almost all cases.
 
@@ -88,34 +88,34 @@ What makes it a diagnosis rather than a symptom:
 | Next step | Look at the lungs for septic emboli | Nothing more; reassure |
 
 > [!pitfall] Pitfall · Crack the Core
-> A **neck mass that enlarges with Valsalva** is the buzzword. In a child, phlebectasia is the answer; a **laryngocele** also inflates with Valsalva but is an air-filled sac off the larynx, usually in adults (see [[Head & Neck - Mucosal spaces]]).
+> **Neck mass that enlarges with Valsalva** in a child = phlebectasia; a **laryngocele** also inflates with Valsalva but is an air-filled sac off the larynx, usually in adults (see [[Head & Neck - Mucosal spaces]]).
 
 ---
 
 ## 3. Venous vs lymphatic malformation in the neck
 *CTC p. 173*
 
-Slow-flow vascular malformations of the neck are common in children, and venous and lymphatic types overlap heavily. On CT or MRI both can look like a **large, multicystic mass that crosses several neck spaces** and wraps around structures instead of pushing them aside. Both are bright on T2 and both can contain **fluid-fluid levels** from old bleeding, although layering is more typical of lymphatic lesions. Many lesions are actually **mixed venolymphatic** malformations, so a fair exam question has to rely on one of the features below.
+Slow-flow vascular malformations of the neck are common in children, and venous and lymphatic types overlap heavily. On CT or MRI both can look like a **large, multicystic mass that crosses several neck spaces** and wraps around structures instead of pushing them aside. Both are bright on T2 and both can contain **fluid-fluid levels** from old bleeding, although layering is more typical of lymphatic lesions. Many lesions are actually **mixed venolymphatic** malformations.
 
 <div class="tbl-cap"><b>Table 150.3</b> Telling the two apart</div>
 
 | Feature | Venous malformation | Lymphatic malformation |
 | --- | --- | --- |
 | What enhances | **The lumens themselves fill in** (slowly, often patchy at first) | **Only the walls and septa**; the cyst contents stay dark |
-| Phleboliths | **Yes, when present they are the giveaway** (round calcifications, dark on all MRI sequences) | No |
-| Doppler | Slow venous flow you can sometimes see, compressible | No flow in the cysts |
+| Phleboliths | **Yes; diagnostic when present** (round calcifications, dark on all MRI sequences) | No |
+| Doppler | Slow venous flow sometimes seen, compressible | No flow in the cysts |
 | Valsalva | May swell | No change |
 | Fluid-fluid levels | Possible | Classic, especially after a bleed |
 
 > [!pearl] Pearl · Crack the Core
-> **Phleboliths = venous.** Otherwise look at *where* the contrast goes: inside the spaces means venous, along the septa means lymphatic. Expect real lesions to be mixed.
+> **Phleboliths = venous.** Otherwise look at *where* the contrast goes: inside the spaces means venous, along the septa means lymphatic.
 
 ---
 
 ## 4. The newborn thyroid screen and the ectopic thyroid search
 *CTC p. 171*
 
-Developed countries screen every newborn for **congenital hypothyroidism** with a heel-prick blood test. A positive screen leads to imaging to find out *why* the thyroid isn't working. The main possibilities are:
+Developed countries screen every newborn for **congenital hypothyroidism** with a heel-prick blood test. A positive screen leads to imaging for the cause:
 - **No thyroid** (agenesis).
 - **Ectopic thyroid**, tissue that stopped somewhere along its descent from the foramen cecum at the tongue base. The **lingual thyroid** at the back of the tongue is the most common ectopic site.
 - **A normally placed gland that can't make hormone** (an enzyme defect, dyshormonogenesis).
@@ -125,7 +125,7 @@ Developed countries screen every newborn for **congenital hypothyroidism** with 
 *Crack the Core names "Tc-MIBI" as a thyroid tracer for this purpose. The standard agents for finding ectopic thyroid are I-123 and Tc-99m pertechnetate; sestamibi is used for parathyroid imaging.*
 
 > [!nextstep] Next step · Crack the Core
-> Before anyone removes a **midline neck mass** in a child, **confirm a normal thyroid in the normal place** with ultrasound (± nuclear scan). The "mass" may be the child's only thyroid tissue, and taking it out leaves the child hypothyroid for life.
+> Before anyone removes a **midline neck mass** in a child, **confirm a normal thyroid in the normal place** with ultrasound (± nuclear scan). The "mass" may be the only thyroid tissue; removing it leaves the child hypothyroid.
 
 The rest of the ectopic thyroid and thyroglossal duct story is in [[Head & Neck - Mucosal spaces]] and [[Nucs - Thyroid]].
 
@@ -134,9 +134,9 @@ The rest of the ectopic thyroid and thyroglossal duct story is in [[Head & Neck 
 ## 5. A head ultrasound mimic, frontal horn coarctation
 *CTC p. 166*
 
-When you screen premature infants for germinal matrix hemorrhage, you will see small cysts next to the frontal horns, and some of them are normal. **Frontal horn coarctation** (also called **connatal cysts**) happens when the walls of the upper outer corner of each frontal horn touch and seal off a small pocket of CSF. It is a normal developmental variant, often bilateral, and it shrinks or disappears over the first months.
+On head US screening of premature infants for germinal matrix hemorrhage, some small cysts next to the frontal horns are normal. **Frontal horn coarctation** (also called **connatal cysts**) happens when the walls of the upper outer corner of each frontal horn touch and seal off a small pocket of CSF. It is a normal developmental variant, often bilateral, and it shrinks or disappears over the first months.
 
-The question is always: normal variant, or the cyst left behind by a bleed or an infection? **Location** answers it.
+**Location** separates a normal variant from a cyst left by a bleed or infection.
 
 <div class="tbl-cap"><b>Table 150.4</b> Cysts beside the frontal horns on neonatal head US</div>
 
@@ -175,4 +175,4 @@ The question is always: normal variant, or the cyst left behind by a bleed or an
 
 ---
 
-← [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] →
+← [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Craniofacial, neck vein and head ultrasound extras - Questions|Practice questions]] · [[Peds - Swallowed foreign bodies|14.9 Swallowed foreign bodies]] →

@@ -7,141 +7,128 @@ id: M289
 system: Spine
 topics: ["Primary tumors in adolescents and young adults", "Vertebral hemangioma and non-neoplastic extradural lesions"]
 parts: [B668, B669]
-minutes: 13
+minutes: 9
 knowledge: "[[Spine - Extradural lesions]]"
 done: false
 tags: [radiology/session, radiology/spine]
 ---
 
-# Spine: Young-patient spine tumors, hemangioma and disc fragments
+# Spine: Young-patient tumors, hemangioma, disc fragments
 
-⏱ about 13 minutes · Session 137 of 398 · Wed Jun 23, 2027 · Full notes: [[Spine - Extradural lesions#4. Primary tumors in adolescents and young adults|Tumors in young patients]] · [[Spine - Extradural lesions#5. Vertebral hemangioma|Vertebral hemangioma]] · [[Spine - Extradural lesions#6. Non-neoplastic extradural lesions|Non-neoplastic lesions]]
+Session 137 of 398 · Wed Jun 23, 2027 · ~9 min · Notes: [[Spine - Extradural lesions#4. Primary tumors in adolescents and young adults|Tumors in young patients]] · [[Spine - Extradural lesions#5. Vertebral hemangioma|Vertebral hemangioma]] · [[Spine - Extradural lesions#6. Non-neoplastic extradural lesions|Non-neoplastic lesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-An adult has low back pain and leg symptoms. Sagittal T2 of the lumbar spine:
+**Case 1.** Sagittal T2 lumbar spine.
 
 ![[CR p880 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which compartment is the lesion in?
-2. What is the most likely diagnosis, even though its signal differs from the disc?
-3. Which sequence settles it if you are unsure?
+Compartment? Most likely Dx despite signal differing from disc? Sequence to settle it?
 
-> [!success]- Answer (tap to open)
-> **Sequestered disc fragment.**
-> 1. **Extradural.** The mass (arrow) sits in front of the thecal sac, behind the lower endplate of a mid-lumbar body, and pushes the sac back.
-> 2. **A free disc fragment.** Odd-looking fragments are far more common than epidural tumors, so they are the default answer for an extradural mass in the canal, even when the signal doesn't match the parent disc.
-> 3. **Post-contrast T1.** A fragment stays dark, with at most a thin enhancing rim; a tumor enhances through and through.
+> [!success]- Answer
+> **Sequestered disc fragment**
+> - Extradural: anterior to thecal sac, behind inferior endplate of mid-lumbar body (arrow)
+> - Disc fragments ≫ epidural tumors → default answer, even if signal differs from parent disc
+> - **Post-contrast T1**: fragment dark ± thin rim; tumor enhances throughout
 >
-> *Image: Core Radiology 2e, p. 880*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/sequestered-lumbar-disc-with-cauda-equina-compression)
+> *CR 2e p880* · [Radiopaedia](https://radiopaedia.org/cases/sequestered-lumbar-disc-with-cauda-equina-compression)
 
 ---
 
-## The one idea (about 1 min)
+## Primary tumors in adolescents and young adults
 
-Most extradural lesions you'll name fall into two groups. In a **teenager or young adult**, a true spine tumor usually lives in the **posterior elements**, and size and fluid levels pick the name. At **any age**, the everyday benign answers are a **hemangioma** in the body (bright on T1 and T2) and a **disc fragment** in the canal (no central enhancement).
-
----
-
-## Primary tumors in adolescents and young adults (about 4 min)
-
-Three names cover most of the exam:
-
-- **Osteoid osteoma:** small (**under 1.5–2 cm**), dense sclerosis around a lucent nidus, **night pain that NSAIDs relieve**.
-- **Osteoblastoma:** the **bigger** version (over 1.5–2 cm), favoring the **cervical** spine.
-- **Aneurysmal bone cyst (ABC):** expansile, with **fluid-fluid levels**.
-
-The sacrum is the exception: there, think **giant cell tumor**.
+| | Osteoid osteoma | Osteoblastoma | ABC | Giant cell tumor |
+| --- | --- | --- | --- | --- |
+| Age | Teens–20s | <30 | <20–30 | Skeletally mature young adult |
+| Site | Posterior elements | Posterior elements, **cervical** | Posterior elements | **Sacrum** |
+| Size | **<1.5–2 cm** | **>1.5–2 cm** | Can be large | Large |
+| Look | Lucent nidus, dense sclerosis, lots of edema | Expansile, may look aggressive | Expansile, **fluid-fluid levels** | Lytic, expansile, **no sclerotic rim** |
+| Clinical | **Night pain, NSAID relief**, painful scoliosis | Dull pain | Pain, swelling | Pain |
 
 > [!tip] Crack the Core
-> **A lucent lesion in the posterior elements of a young patient: osteoblastoma, ABC, or metastasis.** ABCs are usually in the first two decades, can follow trauma, and can arise **secondarily** inside another lesion.
+> Lucent posterior-element lesion, young patient → osteoblastoma, ABC, met. ABC: first two decades, post-trauma, can be **secondary**
 
-### The pair people mix up, osteoid osteoma vs osteoblastoma
-
-Same tissue, same location, same age group. **Size is the tiebreaker**: under about 1.5–2 cm is osteoid osteoma, over that is osteoblastoma. The classic pain story (worse at night, gone with aspirin) belongs to osteoid osteoma.
+- Osteoid osteoma vs osteoblastoma: same tissue/site/age → **size** decides
 
 > [!tip] Crack the Core
-> About **75%** of spinal osteoid osteomas are in the posterior elements, and they are rare after 30. The scoliosis is **concave toward the lesion**. Ablation works, but is avoided within about **1 cm of a nerve**.
+> Spinal osteoid osteoma: 75% posterior elements, rare >30; scoliosis **concave toward lesion**; RFA avoided within ~1 cm of nerve
 
-### Fluid levels are not specific
-
-An ABC is the usual answer for fluid-fluid levels, but **telangiectatic osteosarcoma** and **giant cell tumor** can show them too.
+- Fluid-fluid levels not specific: also telangiectatic osteosarcoma, GCT
+- Chondroblastoma: rare in spine, ± secondary ABC
+- Osteosarcoma: malignant, osteoid matrix
 
 ---
 
-## Vertebral hemangioma (about 2 min)
+## Vertebral hemangioma
 
-From tumors to the benign lesion you'll see every week. A hemangioma is a slow-flow vascular malformation, the most common benign "tumor" of the spine, **bright on T1 and T2** because of fat and slow blood.
-
-### Why the striations
-
-The lesion resorbs some trabeculae and thickens the ones left behind. Seen from the side, the thick vertical struts look like **jail bars**; seen end-on on an axial slice, they look like **dots**.
+- Low-flow vascular malformation; most common benign spine "tumor"
+- **T1 and T2 bright** (fat + slow flow)
+- Resorbed + thickened trabeculae → **corduroy/jail bars** (sagittal, XR), **polka dots** (axial)
+- Aggressive: thoracic, women; epidural soft tissue → cord compression
 
 > [!tip] Crack the Core
-> Hemangiomas show up in about **one in ten** people. The bone part is bright on T1, but the **extraosseous part of an aggressive hemangioma usually has no fat and is T1 iso**, so it can pass for a met.
+> ~10% of people. Extraosseous aggressive component lacks fat → **T1 iso** → mimics met
+
+| | Typical | Aggressive | Metastasis |
+| --- | --- | --- | --- |
+| T1 | Bright | Bone bright, soft tissue iso | Dark |
+| CT | Corduroy / polka dots | + expansion, cortical breakthrough | Lytic/sclerotic, trabeculae destroyed |
+| Epidural mass | No | Yes | Often |
 
 ---
 
-## Non-neoplastic extradural lesions (about 1 min)
+## Non-neoplastic extradural lesions
 
-The **disc fragment** is the most likely extradural mass in the canal (see the unknown). It **doesn't enhance** in the middle.
+- **Sequestered fragment** = most likely extradural canal mass
+- Unsure → contrast: fragment no central enhancement (± thin rim); tumor enhances
 
 > [!tip] Crack the Core
-> **Disc doesn't enhance; scar and tumor do.** Before contrast, a fragment and scar look alike on T1. After contrast, the scar or tumor lights up and the disc stays dark apart from a thin rim.
+> Disc doesn't enhance; scar and tumor do. Pre-contrast T1: fragment ≈ scar
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: young-patient lineup
 
-### The young-patient lineup
-
-Cover the right two columns and name the tumor from the clue, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Osteoid osteoma** | Teens to 20s, posterior elements, **small** lucent nidus with heavy sclerosis, **lots of edema** for its size, painful scoliosis. |
-| — | **Osteoblastoma** | Under 30, posterior elements, **cervical**, **larger than 1.5–2 cm**, expansile, can look aggressive. |
-| — | **Aneurysmal bone cyst** | Expansile, posterior elements, **fluid-fluid levels**. Benign but keeps destroying bone. |
-| — | **Giant cell tumor** | Skeletally mature young adult, **sacrum**, **lytic and expansile with no sclerotic rim**. |
-| — | **Chondroblastoma** | Rare in the spine; may carry a **secondary ABC**. |
-| — | **Osteosarcoma** | Malignant, makes **osteoid matrix**. |
+| — | **Osteoid osteoma** | Small nidus, heavy sclerosis, edema out of proportion, painful scoliosis |
+| — | **Osteoblastoma** | >1.5–2 cm, cervical, expansile |
+| — | **ABC** | Expansile, posterior elements, fluid-fluid levels |
+| — | **Giant cell tumor** | Sacrum, lytic, expansile, no sclerotic rim |
+| — | **Chondroblastoma** | Rare; secondary ABC |
+| — | **Osteosarcoma** | Osteoid matrix |
 
-### A bright or odd vertebral body
+## Lookalikes: bright or odd vertebral body
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Typical hemangioma** | T1 and T2 bright. **Vertical "corduroy" striations** on sagittal CT and films; **polka dots** on axial CT. No soft tissue mass. |
-| — | **Aggressive hemangioma** | Usually **thoracic**, usually a **woman**. Expansion and an **epidural soft tissue part** that can press on the cord; that part is **T1 iso**, not bright. |
-| — | **Metastasis** | **T1 dark**, trabeculae destroyed, often an epidural mass. |
-| — | **Sequestered disc fragment** | Extradural, separate from the disc, **no central enhancement**. |
+| — | **Typical hemangioma** | T1/T2 bright, corduroy, polka dots, no soft tissue |
+| — | **Aggressive hemangioma** | Thoracic, woman, expansion, T1-iso epidural component |
+| — | **Metastasis** | T1 dark, trabeculae destroyed, epidural mass |
+| — | **Sequestered disc** | Extradural, separate from disc, no central enhancement |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 16-year-old with night pain relieved by ibuprofen has a painful scoliosis and a sclerotic L4 lamina with a small lucent center. Diagnosis?
-> **Osteoid osteoma** of the posterior elements. If it were larger than about 1.5–2 cm, call it osteoblastoma.
+> [!question]- 16-year-old, night pain relieved by ibuprofen, painful scoliosis, sclerotic L4 lamina with small lucent center?
+> Osteoid osteoma (>1.5–2 cm → osteoblastoma)
 
-> [!question]- A 12-year-old has an expansile posterior element lesion with many fluid-fluid levels on T2. Diagnosis and one caution?
-> **Aneurysmal bone cyst.** Fluid levels are not specific; telangiectatic osteosarcoma and a secondary ABC are possible.
+> [!question]- 12-year-old, expansile posterior-element lesion, many fluid-fluid levels. Dx, caution?
+> ABC; fluid levels nonspecific (telangiectatic OS, secondary ABC)
 
-> [!question]- A 25-year-old has a lytic, expansile sacral lesion with no sclerotic margin. Diagnosis?
-> **Giant cell tumor**, the sacral lesion of skeletally mature young adults.
+> [!question]- 25-year-old, lytic expansile sacral lesion, no sclerotic margin?
+> Giant cell tumor
 
-> [!question]- An incidental vertebral body lesion is bright on T1 and T2, with vertical striations on sagittal CT and dots on axial CT. Diagnosis?
-> **Vertebral hemangioma** (corduroy and polka-dot signs).
+> [!question]- T1/T2 bright vertebral body, vertical striations sagittal, dots axial?
+> Hemangioma
 
-> [!question]- A thoracic hemangioma in a woman has an epidural soft tissue part that is iso on T1 and compresses the cord. What is it?
-> **Aggressive hemangioma.** The soft tissue part lacks fat, so it can mimic a metastasis.
+> [!question]- Thoracic hemangioma in a woman, T1-iso epidural component compressing cord?
+> Aggressive hemangioma (mimics met)
 
-> [!question]- A mass behind L3 looks different from the L3–L4 disc. After contrast, only a thin rim enhances. Diagnosis?
-> **Sequestered disc fragment.** A tumor would enhance throughout.
-
-Want more? Read the full [[Spine - Extradural lesions#4. Primary tumors in adolescents and young adults|young-patient tumors]], [[Spine - Extradural lesions#5. Vertebral hemangioma|hemangioma]] and [[Spine - Extradural lesions#6. Non-neoplastic extradural lesions|non-neoplastic lesions]] sections, then try the [[Spine - Extradural lesions#7. Practice cases|practice cases]].
+> [!question]- Mass behind L3 unlike L3–L4 disc; thin rim enhancement only?
+> Sequestered disc fragment

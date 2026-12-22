@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-thoracic]
 ---
 *Chapter 1 · Thoracic — section 6 of 11*
 
-← [[Thoracic - Lung cancer|1.5 Lung cancer]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Diffuse lung disease|1.7 Diffuse lung disease]] →
+← [[Thoracic - Lung cancer|1.5 Lung cancer]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Pulmonary vascular disease - Questions|Practice questions]] · [[Thoracic - Diffuse lung disease|1.7 Diffuse lung disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Thoracic]] · Index: [[Catalog/CR 01 - Thoracic Imaging#Pulmonary vascular disease|Core Rad]] · [[Catalog/CTC1 - Thoracic|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Thoracic]] · Index: [[Catalog/CR 01 - Thoracic Imaging#Pulmonary vascular disease|Core Rad]] · [[Catalog/CTC1 - Thoracic|CTC]] · Questions: [[Thoracic - Pulmonary vascular disease - Questions|Question bank (3)]]
 
 > [!summary] If you remember nothing else
 > - **Acute PE = central filling defect** (often at a bifurcation, "polo mint" in cross-section). **Chronic PE = eccentric, wall-adherent thrombus, webs, abrupt narrowing/pruning, mosaic attenuation**, sometimes calcified.
@@ -60,7 +60,7 @@ PE comes in two forms. **Acute PE** causes the familiar dyspnea, tachycardia, an
 - **Pleural effusions** often develop after several days. After CHF, parapneumonic effusion, and malignancy, **pulmonary infarct is the 4th most common cause of a pleural effusion**.
 
 > [!pearl] Pearl · Crack the Core
-> Infarcts **"melt"** from the outside in, resolving slowly and keeping their shape, and they can **cavitate**. A cavitating peripheral opacity in an afebrile patient gets mistaken for cancer or TB; plenty of infarcts have been biopsied.
+> Infarcts **"melt"** from the outside in, resolving slowly and keeping their shape, and they can **cavitate**. A cavitating peripheral opacity in an afebrile patient gets mistaken for cancer or TB.
 
 ### The heart and right heart strain
 Always look at the heart in acute PE, because **right heart dysfunction predicts death**. On CT, right heart strain looks like:
@@ -92,7 +92,7 @@ The category depends on the **blood pressure** and on **RV strain**.
 > **Massive = hypotension. Submassive = normal blood pressure but RV dysfunction or positive cardiac enzymes.** The clot burden on CT doesn't define either one.
 
 ### Radiograph signs of PE
-CTPA is the real test, but you should recognize PE on a radiograph in case nobody suspected it. The chest film is usually normal or nonspecific.
+The chest film is usually normal or nonspecific.
 - **Fleischner sign:** a **widened pulmonary artery** stuffed with clot.
 - **Westermark sign:** **regional oligemia** (lucent lung with few vessels) beyond the clot.
 - **Hampton hump:** a **peripheral wedge-shaped opacity** at the pleura, which is an **infarct**.
@@ -214,7 +214,7 @@ Core Radiology summarizes the vessel changes of chronic PE and pulmonary hyperte
 | **5** | Miscellaneous | **Sarcoidosis** (rare), **fibrosing mediastinitis**, compression by tumor | Mixed |
 
 > [!pearl] Pearl · Crack the Core
-> CTC's simpler way to think about it: **primary** (idiopathic) is rare, classically in **young women in their 20s**. **Secondary** is the vast majority: chronic PE, heart disease, and lung disease (emphysema, fibrosis).
+> CTC: **primary** (idiopathic) is rare, classically in **young women in their 20s**. **Secondary** is the vast majority: chronic PE, heart disease, and lung disease (emphysema, fibrosis).
 
 ### Imaging signs
 - **Main PA diameter ≥2.9 cm** suggests pulmonary hypertension, but it is neither very sensitive nor specific, and pulmonary hypertension can exist with a normal-sized PA.
@@ -231,10 +231,10 @@ Core Radiology summarizes the vessel changes of chronic PE and pulmonary hyperte
 > Pulmonary hypertension: in the top image, the chest radiograph (upper panel) shows an abnormal convex mediastinal bulge from an enlarged main pulmonary artery (red arrow). Noncontrast CT (top image, lower panel) and gated contrast-enhanced cardiac CT (bottom image) show pulmonary arterial atherosclerotic plaque with calcified (arrow on noncontrast image) and noncalcified (arrow on contrast image) components. The main pulmonary artery (PA) is clearly larger than the aortic root. <span class="fig-src">Core Radiology, p. 51</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> If forced to pick a number, **29 mm** is the PA cutoff, but the better rule is **PA bigger than the aorta = abnormal**. In COPD patients, a PA:aorta ratio >1 predicts higher mortality.
+> **29 mm** is the PA cutoff, but the better rule is **PA bigger than the aorta = abnormal**. In COPD patients, a PA:aorta ratio >1 predicts higher mortality.
 
 > [!pearl] Pearl · Crack the Core
-> Two morphology tricks on CT. **Banana and egg:** if you can see the main PA (the egg) at the level of the aortic arch (the banana), the PA is too big. **Carina crossover:** the right PA crosses the midline in front of the carina at a higher level than normal.
+> Two morphology signs on CT. **Banana and egg:** if you can see the main PA (the egg) at the level of the aortic arch (the banana), the PA is too big. **Carina crossover:** the right PA crosses the midline in front of the carina at a higher level than normal.
 
 ### Big pulmonary artery vs mediastinal mass
 An enlarged PA on a radiograph can look like a mediastinal mass.
@@ -267,11 +267,11 @@ An enlarged PA on a radiograph can look like a mediastinal mass.
 
 ### PVOD and pulmonary capillary hemangiomatosis (WHO 1′, postcapillary)
 - **Pulmonary veno-occlusive disease** is fibrous obliteration of the **small pulmonary veins and venules**. It can be idiopathic or tied to **pregnancy, drugs (especially bleomycin), and bone marrow transplant**.
-- Imaging: **interlobular septal thickening**, patchy or **centrilobular ground glass**, enlarged pulmonary arteries, mosaic attenuation, and pleural effusions. In other words, it looks like **pulmonary edema plus pulmonary hypertension with a normal-sized left atrium**.
+- Imaging: **interlobular septal thickening**, patchy or **centrilobular ground glass**, enlarged pulmonary arteries, mosaic attenuation, and pleural effusions. It looks like **pulmonary edema plus pulmonary hypertension with a normal-sized left atrium**.
 - **Pulmonary capillary hemangiomatosis** is proliferation of capillaries, causing pulmonary hypertension in **children and young adults**; centrilobular nodules can be seen.
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship: pulmonary hypertension + NORMAL wedge pressure = PVOD.** The normal wedge separates it from the other postcapillary causes: **left atrial myxoma, mitral stenosis, pulmonary vein stenosis**. Vasodilators given for PAH can cause **pulmonary edema** in PVOD.
+> **Pulmonary hypertension + NORMAL wedge pressure = PVOD.** The normal wedge separates it from the other postcapillary causes: **left atrial myxoma, mitral stenosis, pulmonary vein stenosis**. Vasodilators given for PAH can cause **pulmonary edema** in PVOD.
 
 <div class="tbl-cap"><b>Table 6.7</b></div>
 
@@ -309,11 +309,11 @@ Covered in section 2: eccentric thrombus, webs, mosaic attenuation; treated with
 ## 6. Pulmonary artery aneurysms and vessel anomalies (CTC)
 *CTC pp. 104–105, 107*
 
-Core Radiology doesn't cover these in this section, but they come from the same Crack the Core chapter and are high-yield.
+Core Radiology doesn't cover these in this section; from the same Crack the Core chapter.
 
 ### Pulmonary artery aneurysm and pseudoaneurysm
-Three causes to think of on a multiple-choice test:
-1. **Iatrogenic from a Swan-Ganz catheter** (the most common; the stem will say "ICU patient").
+Three causes:
+1. **Iatrogenic from a Swan-Ganz catheter** (the most common; ICU patient).
 2. **Behçet disease** (buzzwords: **Turkish descent**, **oral and genital ulcers**). **Hughes-Stovin syndrome** is a related (maybe the same) entity with recurrent thrombophlebitis and PA aneurysms.
 3. **Chronic PE.**
 
@@ -364,7 +364,7 @@ Congenital absence of the proximal right or left PA, with the distal arteries st
 > Proximal interruption of the pulmonary artery: only one main PA branch is seen at the level of the heart (the expected opposite PA is missing at the white arrow), with collateral vessels supplying the lung (black arrows). <span class="fig-src">Crack the Core, p. 105</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The interrupted PA is on the side opposite the aortic arch** (absent right PA with a left arch, absent left PA with a right arch). It is associated with PDA; an interrupted **left** PA goes with tetralogy and truncus. Patients get recurrent infections. On the exam: a small hemithorax, then a CT with only one PA.
+> **The interrupted PA is on the side opposite the aortic arch** (absent right PA with a left arch, absent left PA with a right arch). It is associated with PDA; an interrupted **left** PA goes with tetralogy and truncus. Patients get recurrent infections. Imaging: a small hemithorax; CT shows only one PA.
 
 ---
 
@@ -396,4 +396,4 @@ Congenital absence of the proximal right or left PA, with the distal arteries st
 
 ---
 
-← [[Thoracic - Lung cancer|1.5 Lung cancer]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Diffuse lung disease|1.7 Diffuse lung disease]] →
+← [[Thoracic - Lung cancer|1.5 Lung cancer]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Pulmonary vascular disease - Questions|Practice questions]] · [[Thoracic - Diffuse lung disease|1.7 Diffuse lung disease]] →

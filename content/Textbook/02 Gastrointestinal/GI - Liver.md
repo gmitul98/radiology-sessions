@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 1 of 11*
 
-← [[Thoracic - Lung transplantation and loose ends|1.11 Lung transplantation and loose ends]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] →
+← [[Thoracic - Lung transplantation and loose ends|1.11 Lung transplantation and loose ends]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Liver - Questions|Practice questions]] · [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Liver|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Liver|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Liver - Questions|Question bank (53)]]
 
 > [!summary] If you remember nothing else
 > - **A hypervascular mass in a cirrhotic liver is HCC until proven otherwise.** Classic look: arterial enhancement, washout, and an enhancing capsule.
@@ -45,14 +45,14 @@ cssclasses: [textbook, sys-gi]
 *Core Rad pp. 96–97 · CTC pp. 304–306*
 
 ### Couinaud segments
-The Couinaud system divides the liver into **eight functional segments**. "Functional" is the key word: each segment has its own portal inflow, hepatic venous outflow, and bile duct, so a surgeon can remove one segment without harming the others. Each segment has a **central portal triad** (portal vein, hepatic artery, bile duct) and drains at its edges into hepatic vein tributaries and then the IVC.
+The Couinaud system divides the liver into **eight functional segments**. Each segment has its own portal inflow, hepatic venous outflow, and bile duct, so a surgeon can remove one segment without harming the others. Each segment has a **central portal triad** (portal vein, hepatic artery, bile duct) and drains at its edges into hepatic vein tributaries and then the IVC.
 
 - **The portal veins split the liver into upper and lower segments.** The left and right portal veins run horizontally; segments above them are superior, segments below are inferior.
 - **The hepatic veins form the vertical borders:**
   - **Right hepatic vein** separates 7 from 8 (above) and 6 from 5 (below).
   - **Middle hepatic vein** separates 4a from 8 and 4b from 5. It divides the **functional left lobe (2–4) from the right lobe (5–8).** The same plane is **Cantlie's line**, which runs from the IVC to the middle of the gallbladder fossa.
   - **Left hepatic vein / falciform ligament / fissure for the ligamentum teres** separates 4a from 2 and 4b from 3.
-- Numbering runs **clockwise** on a frontal view. Mnemonic: superior segments left to right are **2, 4, 8, 7, 1** (2 doubled is 4, 4 doubled is 8, 8 minus 1 is 7); inferior segments are **3, 4, 5, 6**. Segments 6 and 7 are posterior and mostly hidden on a frontal view.
+- Numbering runs **clockwise** on a frontal view. Superior segments left to right are **2, 4, 8, 7, 1**; inferior segments are **3, 4, 5, 6**. Segments 6 and 7 are posterior and mostly hidden on a frontal view.
 - The most common portal vein pattern is a split into right and left portal veins, with the right then dividing into anterior and posterior branches.
 
 > [!figure] Figure 11.1
@@ -71,7 +71,7 @@ The Couinaud system divides the liver into **eight functional segments**. "Funct
 > Cantlie's line runs from the IVC to the middle of the gallbladder fossa and divides the functional right lobe (5, 8) from the left (4a, 4b). <span class="fig-src">Crack the Core, p. 304</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Know which vein divides which segments.** Right HV: 7/8 and 6/5. Middle HV: 4a/8 and 4b/5. Left HV/falciform: 4a/2 and 4b/3. Portal vein: upper vs lower.
+> Right HV: 7/8 and 6/5. Middle HV: 4a/8 and 4b/5. Left HV/falciform: 4a/2 and 4b/3. Portal vein: upper vs lower.
 
 ### The caudate lobe
 The caudate (segment 1) **drains directly into the IVC** through its own small veins, not through the main hepatic veins, and it gets portal blood from **both** the right and left portal veins. That is why it is spared and grows (compensatory hypertrophy) in **cirrhosis** and **Budd-Chiari**.
@@ -83,7 +83,7 @@ The **papillary process** is a medial tongue of the caudate. On a single axial s
 - The **right portal vein has a longer course inside the liver** than the left. Fibrosis squeezes it first (so the right lobe shrinks in cirrhosis), and blood-borne infection tends to land in the right lobe.
 - **Most common arterial variant:** replaced right hepatic artery arising from the SMA.
 - **Most common biliary variant:** the right posterior duct draining into the left hepatic duct.
-- **Normal MRI signal:** the liver is a little T1 brighter and T2 darker than the spleen (the spleen behaves like a bag of water). The **pancreas is the brightest T1 organ.**
+- **Normal MRI signal:** the liver is a little T1 brighter and T2 darker than the spleen. The **pancreas is the brightest T1 organ.**
 - **Fetal circulation:** placenta → umbilical vein → ductus venosus (later the ligamentum venosum) → IVC.
 
 ### Ultrasound anatomy of the porta hepatis
@@ -105,7 +105,7 @@ At the porta hepatis, the bile duct sits in front of the portal vein, with the h
 *Core Rad pp. 98–99 · CTC pp. 310–311*
 
 ### CT
-- A routine abdominal CT is done in the **portal venous phase (~70 s)**. The portal and hepatic veins are opacified and the liver enhances evenly, which makes steatosis, cirrhosis, and **most metastases (hypovascular, so dark)** easy to see.
+- A routine abdominal CT is done in the **portal venous phase (~70 s)**. The portal and hepatic veins are opacified and the liver enhances evenly, which makes steatosis, cirrhosis, and **most metastases (hypovascular, so dark)** visible.
 - Some breast cancer metastases can be isodense in the portal venous phase and show up better on the non-contrast scan.
 - **Most primary liver masses, benign or malignant, are hypervascular** and show best in the **late arterial phase (~45 s in Core Rad; 25–30 s in CTC)**. You know you are in the late arterial phase when the hepatic artery and portal vein are opacified but the hepatic veins are not.
 - A suspected primary liver mass (hemangioma, FNH, HCC) gets **multiphase CT or MRI:** non-contrast, arterial, portal venous, and delayed.
@@ -134,10 +134,10 @@ MRI has **better lesion-to-liver contrast** than CT and no radiation, so many ph
 Hepatocyte-specific agents enter cells through the **OATP transporter**. Normal hepatocytes take it up and turn bright on the 20-minute image, so anything without working hepatocytes (metastases, most HCC, cysts) is a **dark hole on a white background**. FNH, made of hypertrophied hepatocytes, stays bright.
 
 > [!pearl] Pearl · Crack the Core
-> **Highly testable exception:** a **well-differentiated HCC can keep OATP function and stay bright** on the 20-minute Eovist image. Three good reasons to use Eovist: prove an FNH, look for a **bile leak**, and hunt for new metastases.
+> **Exception:** a **well-differentiated HCC can keep OATP function and stay bright** on the 20-minute Eovist image. Uses of Eovist: prove an FNH, look for a **bile leak**, and hunt for new metastases.
 
 > [!pearl] Pearl · Crack the Core
-> **MultiHance has only ~5% biliary excretion.** It can still show a bile leak, but you have to wait much longer (45 min to 3 hours). Manganese is the old-school biliary agent; it also works by T1 shortening.
+> **MultiHance has only ~5% biliary excretion.** It can still show a bile leak, but you have to wait much longer (45 min to 3 hours). Manganese is an older biliary agent; it also works by T1 shortening.
 
 ### Ultrasound
 Ultrasound is the first test for abnormal LFTs and the usual **screening tool for HCC** in high-risk patients. It is cheap and radiation-free, but a mass found on ultrasound needs CT or MRI to characterize it. **Doppler** shows flow to, within, and out of the liver and is used to follow transplants and TIPS (see the Hepatic Doppler note).
@@ -150,9 +150,8 @@ Ultrasound is the first test for abnormal LFTs and the usual **screening tool fo
 ### Hepatic steatosis
 Nonalcoholic fatty liver disease affects **more than 25% of the population**. About 5% have **steatohepatitis** (NASH, with inflammation and abnormal LFTs), which can progress to cirrhosis. Other causes include alcohol, **chemotherapy, steroids, and cystic fibrosis.** Fat can be diffuse, focal, geographic, nodular, or diffuse with focal sparing.
 
-How to call it on each modality:
 - **Ultrasound:** the liver is **brighter than the right kidney cortex** (normally they are equal), and sound is attenuated so deep structures are hard to see.
-- **Non-contrast CT:** the liver is normally a little denser than the spleen. Classic rule: steatosis if the liver is **≥10 HU less than the spleen** (newer work says even 1 HU lower may count). CTC: an absolute liver value **below ~40 HU** is a slam dunk.
+- **Non-contrast CT:** the liver is normally a little denser than the spleen. Classic rule: steatosis if the liver is **≥10 HU less than the spleen** (newer work says even 1 HU lower may count). CTC: an absolute liver value **below ~40 HU** is diagnostic.
 - **Contrast CT** is less reliable. In a good portal venous phase, call it if the liver is **≥25 HU less than the spleen** (CTC adds: and below ~100 HU).
 - **MRI:** **signal loss on out-of-phase images** compared to in-phase. It can grade severity. **Biopsy** remains the gold standard and is the only way to diagnose steatohepatitis and early fibrosis.
 
@@ -167,7 +166,7 @@ How to call it on each modality:
 > Diffuse hepatic steatosis: in-phase (left image) and out-of-phase (right image) MRI demonstrate diffuse loss of liver signal on the out-of-phase image. When water and fat protons sit in the same voxel, their signals add on in-phase images and cancel on out-of-phase images. <span class="fig-src">Core Radiology, p. 100</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Fat drops out on the OUT-of-phase image** (the "India ink" one, TE ~2.2 ms at 1.5 T). The trick: signal loss is **greatest at 50% fat**. Above 50%, the drop-out actually gets smaller, so a very fatty liver can look less impressive than a moderately fatty one.
+> **Fat drops out on the OUT-of-phase image** (the "India ink" one, TE ~2.2 ms at 1.5 T). Signal loss is **greatest at 50% fat**. Above 50%, the drop-out actually gets smaller, so a very fatty liver can look less impressive than a moderately fatty one.
 
 ### Focal fat and focal sparing
 Uneven portal venous supply makes some areas fattier (or less fatty) than the rest. **Focal fat has no mass effect and vessels run straight through it.** Typical spots:
@@ -201,7 +200,7 @@ Whatever the cause, an iron-loaded liver is **darker than the paraspinal muscles
 > Secondary hemochromatosis (hemosiderosis) in a transfusion-dependent anemia patient: in-phase (left image), out-of-phase (middle image), and T2-weighted (right image) MRI show diffusely low signal in both the liver and spleen, with more signal loss on the in-phase than on the out-of-phase image, consistent with iron deposition. <span class="fig-src">Core Radiology, p. 101</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Primary = Pancreas, Secondary = Spleen."** Watch for the picture where the **spleen is missing**: chronic hemolytic anemia patients often had a splenectomy, so they'll show you a single T2 image with a liver darker than muscle and no spleen.
+> **"Primary = Pancreas, Secondary = Spleen."** Chronic hemolytic anemia patients often had a splenectomy: a liver darker than muscle with **no spleen**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Iron is the opposite of fat on chemical shift:** **fat drops out on OUT-of-phase (TE 2.2 ms); iron drops out on IN-phase (TE 4.4 ms)** at 1.5 T. "Iron on In-phase."
@@ -245,7 +244,7 @@ Cirrhosis is the replacement of working hepatocytes by **fibrosis and regenerati
 
 **Cryptogenic cirrhosis** (no known cause) is probably mostly from nonalcoholic fatty liver disease.
 
-Crack the Core explains the shape changes physiologically. Fibrosis squeezes the **right portal vein** first because of its long course in the liver, so **segments 6 and 7 (and 4) shrink**, while the **caudate and segments 2–3 hypertrophy**.
+Fibrosis squeezes the **right portal vein** first because of its long course in the liver, so **segments 6 and 7 (and 4) shrink**, while the **caudate and segments 2–3 hypertrophy**.
 
 ### The morphologic signs
 1. Nodular liver contour
@@ -273,7 +272,7 @@ Crack the Core explains the shape changes physiologically. Fibrosis squeezes the
 - **Expanded gallbladder fossa sign:** fat replaces the liver around the gallbladder.
 
 > [!pearl] Pearl · Crack the Core
-> **Massive caudate hypertrophy:** think **Budd-Chiari**, **primary sclerosing cholangitis**, or **primary biliary cholangitis**. PSC's cirrhotic pattern has its own buzzword: **"central regenerative hypertrophy."**
+> **Massive caudate hypertrophy:** think **Budd-Chiari**, **primary sclerosing cholangitis**, or **primary biliary cholangitis**. PSC cirrhotic pattern: **"central regenerative hypertrophy."**
 
 ### Secondary signs and nodule size
 - **Portal hypertension:** splenomegaly, varices and portosystemic collaterals, including a **recanalized paraumbilical vein**.
@@ -369,7 +368,7 @@ HCC is the **most common primary liver cancer.** The major risk factor is **cirr
 > **HCC invades the portal vein; cholangiocarcinoma encases it.** Hepatic vein invasion is rarer but more specific for HCC. HCCs can also **rupture and cause spontaneous hepatic hemorrhage.**
 
 > [!nextstep] Next step · Crack the Core
-> **"Doubling time"** is a classic (and poorly designed) question. Published values vary widely; if forced to pick, about **300 days** is the middle answer. Practically, follow-up is every 3–4.5 months.
+> **Doubling time:** published values vary widely; about **300 days** is the middle answer. Practically, follow-up is every 3–4.5 months.
 
 **LI-RADS** grades the probability of HCC on CT/MRI from **LR-1 (definitely benign) to LR-5 (definitely HCC).** It applies **only to high-risk patients** (cirrhosis, chronic hepatitis B), **not** to cirrhosis from cardiac or vascular causes. Major criteria set the score; ancillary features are tie-breakers.
 - **Major:** arterial-phase hyperenhancement; **non-peripheral washout**; an **enhancing capsule** (portal venous or delayed); **threshold growth** (≥50% size increase in ≤6 months).
@@ -400,9 +399,9 @@ A rare HCC subtype in **young patients (<35) without cirrhosis and with a normal
 > **Central scar, THIS vs THAT:** **FNH scar is T2 bright and enhances on delays** (mass may be sulfur colloid avid). **Fibrolamellar scar is T2 dark and doesn't enhance** (mass is gallium avid).
 
 ### Mass-forming (intrahepatic) cholangiocarcinoma
-One of three subtypes of intrahepatic cholangiocarcinoma. It is usually a **large, fairly well-defined, lobulated mass with delayed, progressive enhancement**, often with **peripheral biliary dilation** upstream. Even though it's a bile duct cancer, it belongs on the differential for any liver mass.
+One of three subtypes of intrahepatic cholangiocarcinoma. It is usually a **large, fairly well-defined, lobulated mass with delayed, progressive enhancement**, often with **peripheral biliary dilation** upstream. Belongs on the differential for any liver mass.
 
-Think of it as a **scar-making tumor**: the fibrosis enhances on delayed images (like myocardial scar) and pulls on the liver, causing **capsular retraction** and ductal dilation. There is **no tumor capsule.**
+A **scar-making tumor**: the fibrosis enhances on delayed images and pulls on the liver, causing **capsular retraction** and ductal dilation. There is **no tumor capsule.**
 
 > [!pearl] Pearl · Crack the Core
 > **Cholangiocarcinoma's four classic features:** delayed enhancement, peripheral biliary dilation, capsular retraction, no capsule. Risk factors: **PSC** (main one in the West; a hint can be ulcerative colitis), recurrent pyogenic cholangitis (main one in the East), Caroli disease, liver flukes (Clonorchis), and Thorotrast. Klatskin tumors (at the hilar bifurcation) are covered in the biliary note.
@@ -501,7 +500,7 @@ Variants:
 - **Flash-filling hemangioma:** small (<2 cm), fills completely in the arterial phase, then **stays isodense to blood pool** instead of washing out like HCC.
 
 > [!nextstep] Next step · Crack the Core
-> **Hemangioma trivia:** it is the **only liver lesion that can change its ultrasound appearance during a single exam.** **Tc-99m labeled RBC scan** confirms it (lesions >2 cm). If you must biopsy, use a **core** needle; FNA gets only blood. Calcification is extremely rare.
+> Hemangioma is the **only liver lesion that can change its ultrasound appearance during a single exam.** **Tc-99m labeled RBC scan** confirms it (lesions >2 cm). If you must biopsy, use a **core** needle; FNA gets only blood. Calcification is extremely rare.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **The enhancement must be discontinuous.** A complete enhancing ring is a metastasis or abscess pattern, not a hemangioma.
@@ -509,7 +508,7 @@ Variants:
 ### Focal nodular hyperplasia (FNH)
 The **second most common benign liver tumor**: a hamartoma of disorganized normal liver tissue (hepatocytes, abnormal bile ductules, Kupffer cells) with **no malignant potential.** Thought to start as a vascular malformation. More common in women but **not caused by oral contraceptives** (they may, controversially, promote growth). Can appear after **oxaliplatin** chemotherapy.
 
-FNH is a **"stealth lesion"**: it looks like normal liver on every sequence and modality **except the arterial phase**, where it enhances brightly and homogeneously. About **15% have a central scar** made of ductules and venules (not true fibrous scar). **No capsule.**
+FNH is a **"stealth lesion"**: looks like normal liver on every sequence and modality **except the arterial phase**, where it enhances brightly and homogeneously. About **15% have a central scar** made of ductules and venules (not true fibrous scar). **No capsule.**
 
 - **MRI with Eovist is the best test.** FNH is iso to liver on T1 and T2, arterially hyperenhancing, and **iso- or hyperintense to liver on the 20-minute hepatobiliary phase** (it has hepatocytes and ductules). The scar is **T2 bright**, **enhances late with extracellular agents**, and does not take up Eovist.
 - **CT:** hard to see on non-contrast or portal venous images. Bright homogeneous arterial enhancement except the scar; the scar enhances on ~5-minute delays.
@@ -527,14 +526,14 @@ FNH is a **"stealth lesion"**: it looks like normal liver on every sequence and 
 > FNH as a stealth lesion: nearly invisible on T1 and T2 (arrows), then homogeneous arterial enhancement with a central scar. <span class="fig-src">Crack the Core, p. 312</span>
 
 > [!nextstep] Next step · Crack the Core
-> **FNH arterial enhancement should be about as bright as the IVC, not the aorta** (hemangioma matches the aorta). **Sulfur colloid uptake is always the multiple-choice answer**, even though only 30–40% are actually hot. **Biopsy trivia:** you have to hit the scar, or pathology just reads "normal hepatocytes."
+> **FNH arterial enhancement should be about as bright as the IVC, not the aorta** (hemangioma matches the aorta). **Sulfur colloid uptake** (only 30–40% are actually hot). **Biopsy:** you have to hit the scar, or pathology just reads "normal hepatocytes."
 
 ### Hepatic adenoma
 A benign tumor of **hepatocytes with scattered Kupffer cells and no bile ducts.** That is why it is **cold on HIDA** (FNH is hot). Usually photopenic on sulfur colloid too, but not always, so nuclear medicine is rarely decisive.
 
 **Who gets it:** usually a **young woman on oral contraceptives**; in men, **anabolic steroids.** Also glycogen storage disease type I (**von Gierke**), collagen vascular disease, and obesity/diabetes. **Multiple adenomas** suggest glycogen storage disease or adenomatosis. About 75% are in the **right lobe**.
 
-**Why it matters:** adenomas **bleed** (often the presenting symptom) and rarely turn into HCC. **Stop OCPs and re-image**; many shrink. **Smaller than 5 cm, watch; larger than 5 cm, usually resect.**
+Adenomas **bleed** (often the presenting symptom) and rarely turn into HCC. **Stop OCPs and re-image**; many shrink. **Smaller than 5 cm, watch; larger than 5 cm, usually resect.**
 
 **Imaging:** hypervascular in the arterial phase, then iso- or hypo- to liver on portal venous and delayed phases. They can look heterogeneous because of **fat or hemorrhage.** Some contain **intracellular fat** (T1 bright, **signal loss on out-of-phase**). A late-enhancing fibrous pseudocapsule may be present. Ultrasound appearance is variable (hyper-, iso-, or hypoechoic). **No imaging test reliably separates adenoma from HCC**, so tissue is often needed.
 
@@ -559,7 +558,7 @@ A benign tumor of **hepatocytes with scattered Kupffer cells and no bile ducts.*
 | Unclassified | — | — |
 
 > [!nextstep] Next step · Crack the Core
-> **Adenoma management:** stop the OCPs and re-image; **<5 cm watch, >5 cm usually resect** because they **bleed** and can rarely become HCC. Mnemonic picture: a young woman with diabetes and glycogen storage disease (von Gierke).
+> **Adenoma management:** stop the OCPs and re-image; **<5 cm watch, >5 cm usually resect** because they **bleed** and can rarely become HCC.
 
 <div class="tbl-cap"><b>Table 11.8</b></div>
 
@@ -616,7 +615,7 @@ Hepatitis B and C become chronic; the others are acute. **Imaging is usually nor
 > Viral hepatitis: sagittal ultrasound of the liver (left image) shows increased echogenicity of the portal triads, seen as numerous bright dots (arrows), the starry sky appearance. Sagittal view of the gallbladder in the same patient (right image) shows marked diffuse wall thickening (calipers), common in acute hepatitis. <span class="fig-src">Core Radiology, p. 116</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Starry sky is **nonspecific**: it is just liver edema making the periportal fat look brighter. Trivia: **acute hepatitis B** (not just chronic) can give rise to HCC.
+> Starry sky is **nonspecific**: it is just liver edema making the periportal fat look brighter. **Acute hepatitis B** (not just chronic) can give rise to HCC.
 
 ### Pyogenic abscess
 Usually from a **bowel source seeded through the portal vein** (diverticulitis, appendicitis, Crohn disease, bowel surgery). **E. coli is the most common organism.** **Cholangitic abscesses** come from bacterial cholangitis or reflux of bowel contents into the bile ducts after stents, sphincterotomy, or hepaticojejunostomy. Blood-borne abscesses favor the **right lobe**.
@@ -630,7 +629,7 @@ Usually from a **bowel source seeded through the portal vein** (diverticulitis, 
 > Pyogenic abscess: grayscale ultrasound (left image) shows a heterogeneously hypoechoic lesion. Non-contrast CT (middle image) shows a hypodense lesion with a gas focus, and T2-weighted MRI (right image) shows heterogeneous T2 hyperintensity; it also enhanced and restricted diffusion (not shown). <span class="fig-src">Core Radiology, p. 116</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword: "double target" sign** on CT = central low density, an enhancing rim, and an outer ring of low-density edema. For multiple choice, a **single abscess = Klebsiella, multiple = E. coli.**
+> **Buzzword: "double target" sign** on CT = central low density, an enhancing rim, and an outer ring of low-density edema. A **single abscess = Klebsiella, multiple = E. coli.**
 
 ### Granulomatous and fungal infection
 - **Tuberculosis:** granulomatous hepatitis, usually blood-borne from lung TB. Many small hypoechoic, hypoenhancing nodules (micronodular) or, rarely, larger masses; often hepatosplenomegaly.
@@ -671,7 +670,7 @@ Caused by *Entamoeba histolytica*. **Pain is almost universal (99%).** Most ofte
 | Treatment | Antibiotics + drainage | Antimicrobials (drain if left lobe) | Albendazole/mebendazole, often surgery |
 
 > [!pearl] Pearl · Crack the Core
-> **Other infection buzzwords:** **schistosomiasis = "tortoise shell"** liver (calcified septa). **Fitz-Hugh-Curtis syndrome** = right upper quadrant pain with **pelvic inflammatory disease** (gonorrhea/chlamydia); imaging shows **enhancement of the anterior liver capsule**, perihepatic fluid, and septations. They may show a tubo-ovarian abscess as the clue.
+> **Other infection buzzwords:** **schistosomiasis = "tortoise shell"** liver (calcified septa). **Fitz-Hugh-Curtis syndrome** = right upper quadrant pain with **pelvic inflammatory disease** (gonorrhea/chlamydia); imaging shows **enhancement of the anterior liver capsule**, perihepatic fluid, and septations. A tubo-ovarian abscess may be the clue.
 
 ---
 
@@ -759,10 +758,10 @@ Periportal edema, a little ascites, a right pleural effusion, and a small perihe
 **PTLD** is an **EBV-driven lymphoma** after solid organ or marrow transplant. **Renal transplant patients are at particular risk,** and it can appear anywhere regardless of the transplanted organ. Its look is nonspecific. Treatment is to **reduce immunosuppression.**
 
 > [!pearl] Pearl · Crack the Core
-> **In a transplanted liver, the hepatic artery is king:** it is the **only blood supply to the bile ducts**, so hepatic artery thrombosis causes **biliary necrosis**. HAT comes early (<15 days) or late (years; associated with chronic rejection and sepsis). **Tardus-parvus is more often from stenosis than thrombosis.** (The Doppler signs are in the Hepatic Doppler note.)
+> **In a transplanted liver, the hepatic artery** is the **only blood supply to the bile ducts**, so hepatic artery thrombosis causes **biliary necrosis**. HAT comes early (<15 days) or late (years; associated with chronic rejection and sepsis). **Tardus-parvus is more often from stenosis than thrombosis.** (The Doppler signs are in the Hepatic Doppler note.)
 
 > [!pearl] Pearl · Crack the Core
-> **Transplant trivia:** the liver can double in size in ~3 weeks. **Hepatitis C** is the most common indication (then alcohol and cryptogenic cirrhosis). Adults usually receive a **right lobe (5–8)**; children a **left lateral segment (2–3)**. There are four anastomoses: IVC, hepatic artery, portal vein, bile duct. **Portal hypertension is not a contraindication**; extrahepatic cancer, advanced heart or lung disease, and active substance abuse are.
+> The liver can double in size in ~3 weeks. **Hepatitis C** is the most common indication (then alcohol and cryptogenic cirrhosis). Adults usually receive a **right lobe (5–8)**; children a **left lateral segment (2–3)**. There are four anastomoses: IVC, hepatic artery, portal vein, bile duct. **Portal hypertension is not a contraindication**; extrahepatic cancer, advanced heart or lung disease, and active substance abuse are.
 
 ---
 
@@ -770,7 +769,7 @@ Periportal edema, a little ascites, a right pleural effusion, and a small perihe
 *Core Rad pp. 121–122 · CTC pp. 320, 348*
 
 ### Budd-Chiari syndrome
-**Hepatic venous outflow obstruction**, thrombotic or non-thrombotic. Thrombotic causes are hypercoagulable states: blood disorders, **pregnancy** (the classic exam history), oral contraceptives, malignancy, infection, trauma (CTC: most cases are idiopathic). A congenital hepatic vein web is very rare.
+**Hepatic venous outflow obstruction**, thrombotic or non-thrombotic. Thrombotic causes are hypercoagulable states: blood disorders, **pregnancy**, oral contraceptives, malignancy, infection, trauma (CTC: most cases are idiopathic). A congenital hepatic vein web is very rare.
 
 - **Acute:** the clinical triad of **hepatomegaly, ascites, and abdominal pain.**
 - **Vessels:** no flow or contrast in the hepatic veins, **thrombus in the hepatic veins or IVC**, and intrahepatic collaterals that look like a **spider web** on venography.
@@ -794,7 +793,7 @@ After stem cell transplant, the main alternative is **graft-versus-host disease*
 A rare benign disorder of **dilated sinusoids and blood-filled spaces.** Often idiopathic, but linked to **steroids (anabolic), oral contraceptives, tamoxifen, methotrexate**, immunosuppression (HIV, transplant), and infections (HIV, TB, **Bartonella**). On CT/MRI it shows **early central enhancement that spreads outward (centrifugal)**, the opposite of a hemangioma. Ultrasound may show a nonspecific echogenic mass.
 
 > [!pearl] Pearl · Crack the Core
-> **Peliosis exam list:** women on OCPs, men on anabolic steroids, AIDS, renal transplant (up to 20%), Hodgkin lymphoma. Usually silent but can **rupture.** Splenic peliosis almost always comes with liver involvement.
+> **Peliosis:** women on OCPs, men on anabolic steroids, AIDS, renal transplant (up to 20%), Hodgkin lymphoma. Usually silent but can **rupture.** Splenic peliosis almost always comes with liver involvement.
 
 ### Cardiac hepatopathy (passive congestion)
 Backed-up venous pressure from **heart failure, constrictive pericarditis, right-sided valve disease**, or cardiac surgery. It can eventually lead to cirrhosis. Findings:
@@ -804,7 +803,7 @@ Backed-up venous pressure from **heart failure, constrictive pericarditis, right
 - Ascites; on Doppler, increased **portal venous pulsatility**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Who gets a nutmeg liver?** Budd-Chiari, veno-occlusive disease, right heart failure, and constrictive pericarditis.
+> **Nutmeg liver:** Budd-Chiari, veno-occlusive disease, right heart failure, and constrictive pericarditis.
 
 <div class="tbl-cap"><b>Table 11.13</b></div>
 
@@ -846,4 +845,4 @@ Backed-up venous pressure from **heart failure, constrictive pericarditis, right
 
 ---
 
-← [[Thoracic - Lung transplantation and loose ends|1.11 Lung transplantation and loose ends]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] →
+← [[Thoracic - Lung transplantation and loose ends|1.11 Lung transplantation and loose ends]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Liver - Questions|Practice questions]] · [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] →

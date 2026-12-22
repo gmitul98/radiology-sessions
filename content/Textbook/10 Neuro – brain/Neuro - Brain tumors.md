@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 9 of 16*
 
-← [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - White matter disease|10.10 White matter disease]] →
+← [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain tumors - Questions|Practice questions]] · [[Neuro - White matter disease|10.10 White matter disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Brain tumors|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Brain tumors|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Brain tumors - Questions|Question bank (20)]]
 
 > [!summary] If you remember nothing else
 > - **Work every brain mass the same way:** one or many → intra- or extra-axial → patient age → exact location → then signal, enhancement, and diffusion.
@@ -45,7 +45,7 @@ cssclasses: [textbook, sys-neuro]
 ## 1. Approach to a brain mass
 *Core Rad pp. 704–707 · CTC pp. 191–193, 200, 210, 219–220*
 
-Crack the Core's strategy is the same one Core Radiology walks through: (1) decide if there is **one mass or many**, (2) note the **age**, because adults and children have completely different lists, (3) pin down the **location**, and only then (4) use the **imaging features** to choose among the 3–4 entities left.
+Strategy: (1) decide if there is **one mass or many**, (2) note the **age**, because adults and children have completely different lists, (3) pin down the **location**, and only then (4) use the **imaging features** to choose among the 3–4 entities left.
 
 ### First: are there tumor-related emergencies?
 CT is a good screening test for the **three H's**, the surgical emergencies that complicate brain tumors:
@@ -64,7 +64,7 @@ Abscess, subacute infarct, tumefactive demyelination, aneurysm, and developmenta
 - **More than one lesion → metastases** most likely. Multifocal/multicentric GBM and primary CNS lymphoma are the other considerations. Genetic syndromes (neurofibromatosis, tuberous sclerosis) also give multiple tumors.
 
 > [!nextstep] Next step · Crack the Core
-> **Next-step gamesmanship:** the most common intra-axial mass in an adult is a metastasis, so if they show a solitary or multiple masses and ask for the next step, the answer is **look for the primary** (lung, breast, colon). About **50% of mets are solitary**, so one lesion does not exclude a met. If they want you to choose between mets and abscess, they must show you diffusion: **abscess restricts**.
+> The most common intra-axial mass in an adult is a metastasis, so if they show a solitary or multiple masses and ask for the next step, the answer is **look for the primary** (lung, breast, colon). About **50% of mets are solitary**, so one lesion does not exclude a met. If they want you to choose between mets and abscess, they must show you diffusion: **abscess restricts**.
 >
 > **Primary tumors that like to be multifocal:** lymphoma, multicentric GBM, gliomatosis cerebri. **Tumors that become multiple by CSF seeding:** medulloblastoma, ependymoma, GBM, oligodendroglioma. And syndromes (NF1, NF2, tuberous sclerosis, VHL) give multiple tumors.
 
@@ -123,7 +123,7 @@ Other signs are less specific. **Vasogenic edema** is more common with intra-axi
 > Corpus callosum lesions: top, a "butterfly" mass crossing the splenium (GBM or lymphoma); bottom, a small oval lesion in the splenium (transient cytotoxic lesion, e.g., from seizure medications). <span class="fig-src">Crack the Core, p. 220</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Midline crossing** on a test is most likely **GBM or lymphoma**. Sneaky alternatives: radiation necrosis, a big tumefactive MS plaque, PML, diffuse axonal injury, Marchiafava-Bignami, and a falx meningioma pretending to cross. Infarct essentially never crosses the corpus callosum because of its rich, redundant blood supply.
+> **Midline crossing** on a test is most likely **GBM or lymphoma**. Alternatives: radiation necrosis, a big tumefactive MS plaque, PML, diffuse axonal injury, Marchiafava-Bignami, and a falx meningioma pretending to cross. Infarct essentially never crosses the corpus callosum because of its rich, redundant blood supply.
 
 > [!pearl] Pearl · Crack the Core
 > **Chordoma is always midline** (clivus, C2, sacrum; most common in the sacrum, then the clivus) and T2 bright. **Chondrosarcoma** is its main clival differential: also T2 bright, but **off midline** with "arcs and rings" chondroid matrix on CT.
@@ -150,7 +150,7 @@ On non-contrast CT most tumors are near brain density and can be hard to see wit
 **Enhancement.** Things enhance when they are **outside the blood-brain barrier** (extra-axial tumors, the pituitary, pineal, choroid plexus) or when they have **broken the barrier down** (high-grade tumors, infection). Almost all extra-axial and non-glial intra-axial tumors enhance. Among gliomas, no enhancement suggests lower grade, but it's unreliable: about **a third of high-grade gliomas don't enhance**, and some low-grade tumors do.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Low-grade tumors that enhance anyway = ganglioglioma and pilocytic astrocytoma** (and SEGA, because it is intraventricular). These exceptions are always testable.
+> **Low-grade tumors that enhance anyway = ganglioglioma and pilocytic astrocytoma** (and SEGA, because it is intraventricular).
 
 **Fat** is characteristic of lipoma, dermoid, and teratoma.
 
@@ -164,7 +164,7 @@ On non-contrast CT most tumors are near brain density and can be hard to see wit
 **Hypercellularity** = **dark on T2 and restricted diffusion**: lymphoma, medulloblastoma, germinoma, some GBMs. Metastatic adenocarcinomas are often T2 dark too.
 
 > [!pearl] Pearl · Crack the Core
-> **Restriction rules:** supratentorial restricting mass = **abscess or lymphoma** (stroke too); enhancement sorts them out, since lymphoma enhances homogeneously. GBM can restrict, but on a multiple-choice test lymphoma is far more likely. A restricting mass in the **CP angle = epidermoid**. A dirty trick is herpes encephalitis restricting in the temporal lobes.
+> **Restriction rules:** supratentorial restricting mass = **abscess or lymphoma** (stroke too); enhancement sorts them out, since lymphoma enhances homogeneously. GBM can restrict, but lymphoma is far more likely. A restricting mass in the **CP angle = epidermoid**. Herpes encephalitis restricts in the temporal lobes.
 
 > [!figure] Figure 92.6
 > ![[CTC2 p200 d1.jpg|520]]
@@ -179,8 +179,6 @@ On non-contrast CT most tumors are near brain density and can be hard to see wit
 - Cysts **without** nodular or thick enhancement are usually non-neoplastic: arachnoid, dermoid, epidermoid, neuroenteric, pineal, colloid, neuroglial, choroidal fissure, hippocampal sulcus remnant, porencephalic, and parasitic cysts.
 
 ### Ring-enhancing lesions: the lookalikes
-Crack the Core's enhancement-pattern cartoons are the version to have in your head:
-
 > [!figure] Figure 92.7
 > ![[CTC2 p220 d1.jpg|520]]
 >
@@ -310,7 +308,7 @@ They grow **very slowly**, often only visibly over years. As mutations pile up t
 > T2-FLAIR mismatch: the tumor is uniformly bright on T2, but on FLAIR it becomes nearly isointense with only a bright rim. Seen with WHO grade 2 (diffuse) and 3 (anaplastic) astrocytomas, not grade 1 tumors. <span class="fig-src">Crack the Core, p. 204</span>
 
 > [!pearl] Pearl · Crack the Core
-> **T2-FLAIR mismatch is NOT seen with 1p/19q co-deletion**, so it means astrocytoma, not oligodendroglioma. Its cortical cousin, the DNET "bright rim" sign, looks similar but the lesion is usually smaller.
+> **T2-FLAIR mismatch is NOT seen with 1p/19q co-deletion**, so it means astrocytoma, not oligodendroglioma. The DNET "bright rim" sign, looks similar but the lesion is usually smaller.
 
 **Anaplastic astrocytoma** has a non-specific look: either non-enhancing T2 signal that could be a low-grade tumor, or an enhancing lesion that could be GBM or a metastasis.
 
@@ -325,7 +323,7 @@ They grow **very slowly**, often only visibly over years. As mutations pile up t
 > Anaplastic astrocytoma in a different patient: axial post-contrast T1-weighted MRI shows an enhancing lesion in the right temporal lobe (arrow). This could also be a GBM or a metastasis. <span class="fig-src">Core Radiology, p. 711</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Astrocytoma rule of thumb:** grade 2 = no enhancement, grade 3 = mild enhancement, grade 4 (GBM) = ring or heterogeneous enhancement. **Central locations (e.g., thalamus) do worse.**
+> **Astrocytoma:** grade 2 = no enhancement, grade 3 = mild enhancement, grade 4 (GBM) = ring or heterogeneous enhancement. **Central locations (e.g., thalamus) do worse.**
 
 ### Oligodendroglioma
 A **poorly circumscribed, T2-bright, cortically based mass**, most often **frontal** (then temporal). **Most calcify.** An **expansile cortical mass with gyriform calcification** is specific for IDH-mutant, 1p/19q co-deleted oligodendroglioma. On DWI it often has **high ADC**, and it often has **mildly elevated rCBV**, one of the few low-grade tumors that can (meningioma is another).
@@ -336,7 +334,7 @@ A **poorly circumscribed, T2-bright, cortically based mass**, most often **front
 > Oligodendroglioma: axial FLAIR (top image) shows a hyperintense, expansile, cortically based mass centered in the right precentral gyrus. Axial non-contrast CT (bottom image) shows the mass is partially calcified. <span class="fig-src">Core Radiology, p. 711</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Buzzword: "expands the cortex."** On a test, a **calcified intra-axial tumor = oligodendroglioma**: it calcifies ~90% of the time on CT (vs ~20% for astrocytoma), classically in a **ribbon** pattern, and is most common in the **frontal lobe**. Preoperative calcification predicts 1p/19q co-deletion. In real life a calcified glioma is still often an astrocytoma, simply because astrocytomas are more common. (CTC lists the age as 40s–50s; Core Rad says 30–40.)
+> **Buzzword: "expands the cortex."** A **calcified intra-axial tumor = oligodendroglioma**: it calcifies ~90% of the time on CT (vs ~20% for astrocytoma), classically in a **ribbon** pattern, and is most common in the **frontal lobe**. Preoperative calcification predicts 1p/19q co-deletion. In real life a calcified glioma is still often an astrocytoma, simply because astrocytomas are more common. (CTC lists the age as 40s–50s; Core Rad says 30–40.)
 
 ---
 
@@ -397,7 +395,7 @@ Compared with diffuse gliomas they occur in **younger patients** and have a **be
 > Ganglioglioma: axial FLAIR shows a cystic right temporal lesion with a large solid nodule (arrows), mild surrounding edema, and mild leftward midline shift. <span class="fig-src">Core Radiology, p. 713</span>
 
 > [!pearl] Pearl · Crack the Core
-> Ganglioglioma "occurs at any age, anywhere, and looks like anything." The test version: **a 13-year-old with seizures and a cystic and solid temporal lobe mass with calcification**, maybe with remodeling of the overlying bone. It is a low-grade tumor that **enhances**.
+> Ganglioglioma "occurs at any age, anywhere, and looks like anything." Classic: **a 13-year-old with seizures and a cystic and solid temporal lobe mass with calcification**, maybe with remodeling of the overlying bone. It is a low-grade tumor that **enhances**.
 
 ### Multinodular and vacuolating neuronal tumor (MVNT)
 A newly recognized **WHO grade 1** lesion in young and middle-aged adults, presenting with seizures or found incidentally. Temporal or frontal, in the **deep cortex and juxtacortical white matter**. Classic look: a **cluster of small T2-bright bubbles**, usually without enhancement or mass effect.
@@ -483,7 +481,7 @@ Posterior fossa tumors are **more common in children**. (Extra-axial posterior f
 > JPA vs hemangioblastoma: both are cerebellar cysts with a nodule. The cyst wall of a JPA can enhance (about half), while the hemangioblastoma cyst wall does not. <span class="fig-src">Crack the Core, p. 202</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Gamesmanship:** if they don't give the age, look at the **cyst wall**. Wall enhancement favors **JPA**; a non-enhancing wall with flow voids favors **hemangioblastoma**.
+> Without the age, look at the **cyst wall**. Wall enhancement favors **JPA**; a non-enhancing wall with flow voids favors **hemangioblastoma**.
 
 ### Ependymoma
 - **WHO grade 2** tumor from the ependymal lining of the ventricles and central canal (anaplastic = grade 3). Benign relatives: **subependymoma** and **myxopapillary ependymoma** (Spine chapter).
@@ -568,7 +566,7 @@ Posterior fossa tumors are **more common in children**. (Extra-axial posterior f
 - A third have germline SMARCB1/SMARCA4 mutations (**rhabdoid tumor predisposition syndrome**), also linked to **malignant rhabdoid tumor of the kidney**.
 
 > [!pearl] Pearl · Crack the Core
-> **AT/RT vs medulloblastoma** for test purposes: **AT/RT is a 2-year-old** (rare after 6) **with calcifications**; **medulloblastoma is a 6-year-old**. AT/RT is a big, necrotic, heterogeneously enhancing mass; buzzword **"increased head circumference."**
+> **AT/RT vs medulloblastoma:** **AT/RT is a 2-year-old** (rare after 6) **with calcifications**; **medulloblastoma is a 6-year-old**. AT/RT is a big, necrotic, heterogeneously enhancing mass; buzzword **"increased head circumference."**
 
 ### Dysplastic cerebellar gangliocytoma (Lhermitte-Duclos)
 - **WHO grade 1** neuronal lesion, called a hamartoma by some.
@@ -622,7 +620,7 @@ Age and location sort out the intra-axial cyst-with-nodule:
 | **Young to middle-aged adult** | Cerebellar | **Hemangioblastoma** (flow voids, VHL) |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"I say posterior fossa cyst with a nodule in a kid, you say JPA. I say it in an adult, you say hemangioblastoma."**
+> **Posterior fossa cyst with a nodule: kid = JPA; adult = hemangioblastoma.**
 
 ---
 
@@ -671,7 +669,7 @@ A solid mass in the **trigone of the lateral ventricle** in **older adults**. It
 - It is told apart from a subependymal nodule at the caudothalamic groove by **growth on serial scans or size >1 cm**.
 
 > [!pearl] Pearl · Crack the Core
-> **SEGA vs subependymal nodule:** SEGA **grows**, sits **at the foramen of Monro**, and is bigger; SENs stay stable, can be anywhere along the ventricle, and are far more common. Both can calcify. Pearl: an **enhancing, partly calcified lesion at the foramen of Monro bigger than 5 mm is a SEGA**. Expect renal AMLs, seizures, or developmental delay in the stem (average age ~11).
+> **SEGA vs subependymal nodule:** SEGA **grows**, sits **at the foramen of Monro**, and is bigger; SENs stay stable, can be anywhere along the ventricle, and are far more common. Both can calcify. An **enhancing, partly calcified lesion at the foramen of Monro bigger than 5 mm is a SEGA**. Associated renal AMLs, seizures, or developmental delay (average age ~11).
 
 ### Choroid plexus xanthogranuloma
 The **most common choroid plexus mass in adults**, also called a **degenerative choroid plexus cyst** (cholesterol and lipid-laden histiocytes). Usually in the **atria**. **T2 bright, doesn't fully suppress on FLAIR, and restricts diffusion.**
@@ -682,7 +680,7 @@ The **most common choroid plexus mass in adults**, also called a **degenerative 
 > Choroid plexus xanthogranulomas: small masses in both atrial choroid plexuses (arrows) that are bright on DWI (right). <span class="fig-src">Crack the Core, p. 198</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Xanthogranulomas restrict, which is the trap.** They are benign, common (~7%), and should be **left alone**, not worked up.
+> **Xanthogranulomas restrict.** They are benign, common (~7%), and should be **left alone**, not worked up.
 
 ### Choroid plexus tumors
 - In order of frequency: **choroid plexus papilloma (WHO 1)**, atypical papilloma (2), **choroid plexus carcinoma (3)**. Imaging can't reliably tell them apart; higher grade means bigger with more white matter edema.
@@ -779,7 +777,7 @@ Most common in the **trigone** (choroid plexus blood supply). The most common pr
 > Post-contrast T1-weighted MRI shows intense, fairly homogeneous enhancement without central necrosis. <span class="fig-src">Core Radiology, p. 724</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"I say restricting brain tumor, you say lymphoma"** (GBM can too). Classic picture: an **intensely, homogeneously enhancing periventricular mass that restricts**. Seen in AIDS and transplant patients; EBV plays a role.
+> **Restricting brain tumor = lymphoma** (GBM can too). Classic picture: an **intensely, homogeneously enhancing periventricular mass that restricts**. Seen in AIDS and transplant patients; EBV plays a role.
 
 > [!figure] Figure 92.50
 > ![[CTC2 p205 d1.jpg|520]]
@@ -801,7 +799,7 @@ Most common in the **trigone** (choroid plexus blood supply). The most common pr
 | Practical approach | Biopsy if no response | **Empiric anti-toxo therapy + short-interval follow-up** |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic multiple-choice fact: lymphoma is thallium HOT, toxo is thallium COLD.** Toxo is ring enhancing with **lots of edema** and doesn't restrict.
+> **Lymphoma is thallium HOT, toxo is thallium COLD.** Toxo is ring enhancing with **lots of edema** and doesn't restrict.
 
 ### Secondary CNS lymphoma
 CNS spread in a patient with known systemic lymphoma. **More often extra-axial**: leptomeninges, dura, and/or skull. Less often a parenchymal mass.
@@ -823,7 +821,7 @@ CNS spread in a patient with known systemic lymphoma. **More often extra-axial**
 - A **solitary hemorrhagic neoplasm** is usually a metastasis or GBM. A tumor bleed can look like a hypertensive or amyloid hemorrhage at first; suspect tumor if there is an **enhancing component** or the hematoma **doesn't resolve** on follow-up.
 
 > [!pearl] Pearl · Crack the Core
-> **Mets trivia:** most common CNS met in a **child = neuroblastoma**, which goes to **bone, dura, and orbit, not brain**. Mets are usually **round**, favor the **cerebrum over the cerebellum** (blood flow), and have **more edema** than a primary tumor of the same size.
+> Most common CNS met in a **child = neuroblastoma**, which goes to **bone, dura, and orbit, not brain**. Mets are usually **round**, favor the **cerebrum over the cerebellum** (blood flow), and have **more edema** than a primary tumor of the same size.
 
 ### Extra-axial metastasis
 - **Leptomeningeal metastases (carcinomatous meningitis):** **serpentine enhancement along the pial surface** and **sulcal FLAIR hyperintensity**. The main causes of leptomeningeal enhancement with FLAIR sulcal signal are **infectious/inflammatory meningitis and metastases**. Non-enhancing sulcal FLAIR signal can also be subarachnoid hemorrhage.
@@ -856,7 +854,7 @@ CNS spread in a patient with known systemic lymphoma. **More often extra-axial**
 - Bone: reactive **hyperostosis**, or intraosseous/transosseous growth mimicking fibrous dysplasia or a sclerotic malignancy. Rarely a **primary intraosseous meningioma** arises in the calvarium.
 
 > [!pearl] Pearl · Crack the Core
-> **Meningioma trivia:** most common site is the **cerebral convexity**; it's one of the few brain tumors **more common in women**; it takes up **octreotide and Tc-MDP** on nuclear medicine. On MRS, **alanine = meningioma**. In the CPA, meningioma enhances more homogeneously than schwannoma, calcifies more, and usually doesn't widen the IAC, while schwannoma makes the "ice cream cone"/"trumpeted" IAC.
+> Most common site is the **cerebral convexity**; it's one of the few brain tumors **more common in women**; it takes up **octreotide and Tc-MDP** on nuclear medicine. On MRS, **alanine = meningioma**. In the CPA, meningioma enhances more homogeneously than schwannoma, calcifies more, and usually doesn't widen the IAC, while schwannoma makes the "ice cream cone"/"trumpeted" IAC.
 
 ### Solitary fibrous tumor / hemangiopericytoma
 - A rare **meningioma mimic**: solitary fibrous tumor (WHO 1) and hemangiopericytoma (grade 2–3). Outside the CNS hemangiopericytoma is now called SFT, but neuropathology still uses the old name.
@@ -944,7 +942,7 @@ The most common pineal region **neoplasms** are **germ cell tumors, pineal paren
 > Pineal cyst: a round, simple-appearing cyst replacing the pineal gland behind the 3rd ventricle. <span class="fig-src">Crack the Core, p. 209</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> A pineal cyst is a **meaningless incidental finding that people obsess over**. Thin rim enhancement and calcification (25%) are allowed.
+> A pineal cyst is a **meaningless incidental finding**. Thin rim enhancement and calcification (25%) are allowed.
 
 ### Other pineal region masses
 - **Gliomas** (usually astrocytomas) of nearby brain: **tectum, thalamus, splenium**.
@@ -990,7 +988,7 @@ The most common pineal region **neoplasms** are **germ cell tumors, pineal paren
 | **Retinoblastoma** (germline) | **Pineoblastoma** (trilateral) | Bilateral retinoblastoma |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Tumors everywhere = NF2.** Remember there are **no neurofibromas in NF2**, which makes "neurofibroma" a classic distractor.
+> **Tumors everywhere = NF2.** There are **no neurofibromas in NF2**.
 
 ---
 
@@ -1028,4 +1026,4 @@ The most common pineal region **neoplasms** are **germ cell tumors, pineal paren
 
 ---
 
-← [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - White matter disease|10.10 White matter disease]] →
+← [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain tumors - Questions|Practice questions]] · [[Neuro - White matter disease|10.10 White matter disease]] →

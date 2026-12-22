@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 13 of 20*
 
-← [[MSK - Basics of MRI|13.12 Basics of MRI]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Knee|13.14 Knee]] →
+← [[MSK - Basics of MRI|13.12 Basics of MRI]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Foot and ankle - Questions|Practice questions]] · [[MSK - Knee|13.14 Knee]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Foot and ankle|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Foot and ankle|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Foot and ankle - Questions|Question bank (14)]]
 
 > [!summary] If you remember nothing else
 > - **Proximal fifth metatarsal:** zone 1 avulsion (common, boot) vs **zone 2 Jones fracture** at the metaphyseal-diaphyseal junction (poor blood supply, nonunion, may need surgery).
@@ -172,7 +172,7 @@ A **bipartite sesamoid** is a normal variant that can mimic a fracture. How to t
 *Core Rad pp. 998–999 · CTC p. 60*
 
 ### Anatomy
-The **Lisfranc joint** is the **tarsometatarsal joint**, named after a surgeon in Napoleon's army who amputated through it. The second metatarsal base is recessed between the cuneiforms like a **keystone**, which locks the joint. Many ligaments stabilize it, but the most important is the **Lisfranc ligament**, an interosseous ligament from the **medial (1st) cuneiform to the base of the 2nd metatarsal**. It has three bands, and the **plantar band is the strongest**. There is no ligament between the bases of the first and second metatarsals, which is why the joint fails there.
+The **Lisfranc joint** is the **tarsometatarsal joint**. The second metatarsal base is recessed between the cuneiforms like a **keystone**, which locks the joint. Many ligaments stabilize it, but the most important is the **Lisfranc ligament**, an interosseous ligament from the **medial (1st) cuneiform to the base of the 2nd metatarsal**. It has three bands, and the **plantar band is the strongest**. There is no ligament between the bases of the first and second metatarsals, which is why the joint fails there.
 
 ### The injury
 A **Lisfranc fracture-dislocation** is the **most common dislocation of the foot**. The mechanism is **extreme plantar flexion with an axial load** (or a crush). Treatment is **surgical**. A missed injury leads to **debilitating osteoarthritis and collapse of the longitudinal arch**.
@@ -277,7 +277,7 @@ The **calcaneus is the most commonly fractured tarsal bone** (about 60% of tarsa
 >
 > Boehler angle (normal 20–40°; flatter than 20° = calcaneal fracture) and the critical angle of Gissane (gets wider when the posterior facet is depressed). <span class="fig-src">Crack the Core, p. 59</span>
 
-*Crack the Core gives 95–105° as normal for the Gissane angle; most references quote about 120–145°. The concept to know is that an intra-articular fracture runs through the angle of Gissane, and depression of the posterior facet makes it wider.*
+*Crack the Core gives 95–105° as normal for the Gissane angle; most references quote about 120–145°. An intra-articular fracture runs through the angle of Gissane, and depression of the posterior facet makes it wider.*
 
 > [!nextstep] Next step · Crack the Core
 > **Bilateral calcaneal fractures → next step: look at the spine (T12–L2)** for a compression or burst fracture from the same axial load (the "Casanova fracture").
@@ -395,7 +395,7 @@ Coalition is a cause of a **rigid flat foot**, which means **hindfoot valgus**. 
 *Core Rad pp. 1004–1006 · CTC p. 61*
 
 ### Ligaments on axial PD images
-Going from proximal to distal on axial images, the ligaments come into view in a predictable order. Two tricks for knowing where you are:
+Going from proximal to distal on axial images, the ligaments come into view in a predictable order. Two landmarks:
 - At the level of the **syndesmotic** (tibiofibular) ligaments the medial border of the fibula is **flat**.
 - At the level of the **talofibular** ligaments (ATFL, PTFL) the medial fibula has a **comma shape** (the malleolar fossa).
 
@@ -610,7 +610,7 @@ The **Achilles** is the **largest tendon** in the body (fused gastrocnemius and 
 | Clinical clue | Weekend warrior, fluoroquinolones | **Very high cholesterol** (familial hyperlipidemia) |
 
 > [!pearl] Pearl · Crack the Core
-> **Plantaris rupture ("tennis leg")**: the classic trick is "the Achilles looks ruptured but the patient can still plantar flex." MRI shows a fluid collection **between the soleus and the medial head of the gastrocnemius**. The plantaris is absent in about 10% of people.
+> **Plantaris rupture ("tennis leg")**: "the Achilles looks ruptured but the patient can still plantar flex." MRI shows a fluid collection **between the soleus and the medial head of the gastrocnemius**. The plantaris is absent in about 10% of people.
 
 ### Tendons on ultrasound
 Normal tendons are **bright and fibrillar**. **Anisotropy** is the big pitfall: if the beam isn't perpendicular to the tendon, a normal tendon looks **dark** and can be mistaken for tendinosis or a tear. Re-angle the probe before calling it abnormal. A real tear is a focal hypoechoic gap. **Tenosynovitis** is **fluid in the tendon sheath**, often with hyperemia on Doppler.
@@ -725,7 +725,7 @@ Inflammation of the plantar fascia from repetitive trauma (overuse, obesity), ab
 > Plantar fasciitis on ultrasound: thickened, hypoechoic plantar fascia (PF, calipers) at its insertion on the calcaneus (CALC). <span class="fig-src">Crack the Core, p. 125</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Calipers on the plantar fascia in an ultrasound question → plantar fasciitis.** Threshold: **>4 mm** thick. The fascia has three bands, not two, and the central one is most often involved.
+> **Thick plantar fascia on ultrasound → plantar fasciitis.** Threshold: **>4 mm** thick. The fascia has three bands, not two, and the central one is most often involved.
 
 ### Morton neuroma vs intermetatarsal bursitis
 A **Morton neuroma** is a teardrop-shaped soft-tissue mass in the **third intermetatarsal space** (between the 3rd and 4th metatarsal heads). It isn't a tumor at all; it is **perineural fibrosis** of the plantar digital nerve squeezed by the intermetatarsal ligament. **Mulder sign** is pain (or a mass popping out on ultrasound) when the forefoot is squeezed.
@@ -785,4 +785,4 @@ Also called the Mulholland deformity. The **deformity** is the bony bump of a **
 
 ---
 
-← [[MSK - Basics of MRI|13.12 Basics of MRI]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Knee|13.14 Knee]] →
+← [[MSK - Basics of MRI|13.12 Basics of MRI]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Foot and ankle - Questions|Practice questions]] · [[MSK - Knee|13.14 Knee]] →

@@ -7,7 +7,7 @@ id: M395
 system: Physics
 topics: ["Fluoroscopy", "CT"]
 parts: [B652, B653]
-minutes: 12
+minutes: 9
 knowledge: "[[Physics - Physics quick review]]"
 done: false
 tags: [radiology/session, radiology/physics]
@@ -15,119 +15,100 @@ tags: [radiology/session, radiology/physics]
 
 # Physics: Fluoroscopy and CT dose and artifacts
 
-⏱ about 12 minutes · Session 244 of 398 · Tue Nov 23, 2027 · Full notes: [[Physics - Physics quick review#5. Fluoroscopy|Fluoroscopy]] · [[Physics - Physics quick review#6. CT|CT physics]]
+Session 244 of 398 · Tue Nov 23, 2027 · ~9 min · Notes: [[Physics - Physics quick review#5. Fluoroscopy|Fluoroscopy]] · [[Physics - Physics quick review#6. CT|CT physics]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## The one idea (about 1 min)
+## Fluoroscopy
 
-Both modalities are about **managing dose you can't see**. In fluoroscopy each frame is cheap but the minutes add up, so **skin dose is the thing to manage**. In CT the dose numbers build in a chain (**CTDIw → CTDIvol → DLP → effective dose**), and each step answers a different question. Both sections of the notes are text only, so there's no unknown case today; the tables do the work.
+- Continuous fluoro ~1–5 mA (typ. 3 mA); ~0.01 µGy/frame at detector (~500× fewer photons than CXR)
+- Entrance air kerma limit: **100 mGy/min**; high-level mode (audible/visual alarm) **200 mGy/min** (CR rounding; FDA exact 88 / 176)
+- Typical skin dose 10–30 mGy/min; at high-level max → **2 Gy erythema in ~10 min**; large patients highest risk
+- **Electronic magnification**: halve FOV → image 4× dimmer → AEC raises skin dose ~4×; 10 → 7 cm ≈ 2×
+
+| Change | Dose | Why |
+| --- | --- | --- |
+| ↑ source-to-skin distance | ↓ | Inverse square |
+| Add filtration | ↓ | Removes soft photons |
+| Remove grid (peds) | ↓ | No Bucky factor; more scatter |
+| Collimate | ↓ | Less tissue, less scatter |
+| Pulsed fluoro, last-image hold | ↓ | Fewer frames |
+| Dose spreading (move beam) | ↓ peak skin | More skin area |
+| Magnification | ↑ (up to 4×) | AEC compensation |
+| Large patient | ↑ | AEC raises output |
 
 > [!tip] Crack the Core
-> Fluoroscopy shares federal dose regulation with only one other thing: the **mammography phantom**, which must stay **under 3 mGy per image with a grid**. Note that this is a phantom rule, and there's **no limit for an individual patient**.
+> Only other federal dose rule: mammography **phantom** under 3 mGy/image with grid; no individual patient limit
 
 ---
 
-## Fluoroscopy (about 4 min)
+## CT
 
-### The numbers
+- Rotating fan beam; reconstruct µ per pixel
+- **HU = 1000 × (µ − µwater)/µwater**; water 0, air −1000; 10 HU = 1%; GM vs WM ~0.5%; 2× water = +1000
 
-- Continuous fluoro runs at about **1 to 5 mA**, roughly **0.01 µGy per frame** at the detector, about **500 times fewer photons** than a chest film.
-- **Federal cap on entrance air kerma: 100 mGy/min** in normal mode, raised to **200 mGy/min** when high-level mode is switched on (it must sound and show an alarm). These are Core Radiology's rounded figures; the exact FDA values are **88 and 176 mGy/min**.
-- Typical skin dose rate is **10 to 30 mGy/min**. At the high-level maximum, the **2 Gy erythema threshold can be reached in about 10 minutes**. **Big patients** are most at risk.
+| Quantity | Formula | Unit | Meaning |
+| --- | --- | --- | --- |
+| CTDIw | ⅔ periphery + ⅓ center | mGy | One rotation, phantom (16 cm head reads higher than 32 cm body) |
+| CTDIvol | CTDIw / pitch | mGy | Volume average; length-independent |
+| DLP | CTDIvol × length | mGy·cm | Best for risk |
+| Effective dose | DLP × k | mSv | Whole-body estimate |
 
-### Why magnification costs dose
+- Pitch under 1 → overlap, more dose; over 1 → gaps, less dose
+- k (CR): head 0.0023, neck 0.0054, chest 0.019, abdomen/pelvis 0.017, legs 0.0008
+- Other tables (AAPM 96): chest 0.014, abdomen/pelvis 0.015
+- Example: DLP 900 × 0.017 ≈ 15 mSv
+- ACR CTDIvol reference: adult head 75, adult abdomen 25, peds abdomen 20 mGy
 
-Halve the field of view (10 cm to 5 cm) and that small area is spread across the whole output phosphor, so the picture is **4 times dimmer**. The automatic control answers by turning up the input, so **skin dose rises about 4 times**. Going from 10 to 7 cm roughly doubles it.
-
-### What raises and lowers dose
-
-Cover the right column and say which way dose goes.
-
-| Change | Effect on dose |
+| Exam | mSv |
 | --- | --- |
-| **Move the tube farther from the skin** | **Down.** Inverse-square law. |
-| **Add filtration** | **Down.** Removes soft photons that would only be absorbed in skin. |
-| **Take out the grid** (children) | **Down.** No Bucky penalty, at the price of more scatter. |
-| **Collimate** | **Down.** Less tissue irradiated and less scatter. |
-| **Pulsed fluoro, last-image hold** | **Down.** Fewer frames. |
-| **Shift the beam angle during a long case** | **Peak skin dose down.** The entrance dose is spread over more skin. |
-| **Electronic magnification** | **Up**, as much as **4 times** when the field of view is halved. |
-| **Large patient** | **Up.** Automatic exposure control boosts output. |
-
----
-
-## CT (about 4 min)
-
-From the fluoro room to the CT scanner, where the dose is a calculated chain.
-
-### The dose chain
-
-1. **CTDIw** = ⅔ peripheral + ⅓ central dose from **one rotation** in a phantom (16 cm head or 32 cm body; the **16 cm phantom always reads higher**).
-2. **CTDIvol = CTDIw / pitch.** Pitch under 1 overlaps and adds dose; pitch over 1 leaves gaps and saves dose. It's the average dose in the scanned volume and **ignores scan length**.
-3. **DLP = CTDIvol × scan length** (mGy·cm). It counts how much of the patient was covered, so it's **the best CT number for risk**.
-4. **Effective dose ≈ DLP × a body-region factor** (Core Radiology: head 0.0023, chest 0.019, abdomen and pelvis 0.017 mSv per mGy·cm).
-
-Worked example: an abdomen with DLP 900 gives 900 × 0.017, about **15 mSv**.
-
-### Hounsfield units in three facts
-
-- **HU = 1000 × (µ tissue − µ water) / µ water.** Water 0, air −1000.
-- **10 HU is a 1% attenuation difference.**
-- Gray and white matter differ by only about **0.5%**, which is why CT's contrast resolution matters.
+| Knee XR | 0.005 |
+| PA + lat CXR | 0.1 |
+| Mammogram | 0.4 |
+| Head CT | 2 |
+| Chest CT | 7 |
+| Abdomen CT | 8 |
+| TIPS | ~100 |
 
 > [!tip] Crack the Core
-> A rise of **less than 10 HU** between non-contrast and contrast scans sits within CT's technical noise and **doesn't count as enhancement**. This **pseudoenhancement** mainly fools you in small cysts, and gets rare once a cyst passes 1.5 cm.
+> Pseudoenhancement: rise under 10 HU ≠ enhancement; mostly small cysts, rare over 1.5 cm
 
-### Doses worth knowing (mSv)
-
-| Exam | Effective dose |
-| --- | --- |
-| Chest radiograph (PA and lateral) | **0.1** |
-| Mammogram | **0.4** |
-| Head CT | **2** |
-| Chest CT | **7** |
-| Abdomen CT | **8** |
-| TIPS | about **100** |
+> [!tip] Crack the Core
+> Lipiodol beam hardening after chemoembolization can hide residual tumor at margins
 
 ---
 
-## Lookalikes: CT artifacts (about 2 min)
+## Lookalikes: CT artifacts
 
-Cover the right column and name the artifact.
-
-| Artifact | What gives it away |
-| --- | --- |
-| **Beam hardening** | **Dark streaks between dense structures** (posterior fossa) and **cupping**. Dense material filters out the soft photons. |
-| **Metal streak** | Bright and dark rays **fanning out from metal**. Photon starvation plus beam hardening. |
-| **Photon starvation** | **Horizontal streaky noise** through a wide part like the shoulders. Fix with tube current modulation. |
-| **Partial volume** | A voxel holds two tissues: wrong HU, soft edges, fake "enhancement" in a small cyst. Thinner slices help. |
-| **Ring** | **Concentric circles** from a miscalibrated or failed detector element on a third-generation scanner. |
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- The fluoroscopist switches from a 10 cm to a 5 cm field of view. What happens to skin dose?
-> **It rises about 4 times**, because the automatic exposure control makes up for a 4-times dimmer image.
-
-> [!question]- How long at the high-level maximum rate to reach the threshold for skin erythema?
-> **About 10 minutes** (200 mGy/min to reach 2 Gy).
-
-> [!question]- Name two changes that cut patient dose without changing the field of view.
-> **Any two of:** more tube-to-skin distance, extra filtration, removing the grid, collimating, pulsed fluoro or last-image hold.
-
-> [!question]- A CT abdomen has CTDIvol 15 mGy over 40 cm. Estimate DLP and effective dose.
-> **DLP 600 mGy·cm; effective dose about 10 mSv** (600 × 0.017).
-
-> [!question]- Which CT dose number best reflects the patient's overall risk, and why?
-> **DLP**, because it includes how much length was scanned; CTDIvol doesn't.
-
-> [!question]- A tiny renal cyst goes from 8 HU to 15 HU after contrast. Enhancing?
-> **No.** A 7 HU rise is under the 10 HU threshold, so call it pseudoenhancement.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Beam hardening** | Dark streaks between dense objects (posterior fossa), cupping; fix: filtration, correction, dual energy |
+| — | **Metal streak** | Bright/dark rays from metal; MAR, higher kV, dual energy |
+| — | **Photon starvation** | Horizontal streaky noise (shoulders); tube current modulation |
+| — | **Partial volume** | Wrong HU, soft edges, fake cyst enhancement; thinner slices |
+| — | **Motion** | Blur, doubled edges; breath hold, gating |
+| — | **Ring** | Concentric rings; miscalibrated/failed detector (3rd gen) |
 
 ---
 
-Want more? Read the full [[Physics - Physics quick review#5. Fluoroscopy|fluoroscopy]] and [[Physics - Physics quick review#6. CT|CT]] sections, review [[Physics - Physics quick review#11. Radiation protection and dose limits|radiation protection]], or go on to [[Physics - Physics quick review#7. MRI|MRI]].
+## Check yourself
+
+> [!question]- FOV 10 → 5 cm: skin dose?
+> ~4× higher
+
+> [!question]- Time to erythema threshold at high-level max?
+> ~10 min (200 mGy/min → 2 Gy)
+
+> [!question]- Two dose cuts without changing FOV?
+> Distance, filtration, grid removal, collimation, pulsed fluoro/last-image hold
+
+> [!question]- CTDIvol 15 mGy over 40 cm abdomen: DLP and E?
+> 600 mGy·cm; ~10 mSv
+
+> [!question]- CT dose metric best for risk?
+> DLP (includes length)
+
+> [!question]- Small renal cyst 8 → 15 HU. Enhancing?
+> No (under 10 HU; pseudoenhancement)

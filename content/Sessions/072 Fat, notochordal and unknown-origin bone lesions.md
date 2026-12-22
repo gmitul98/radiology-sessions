@@ -7,7 +7,7 @@ id: M310
 system: MSK
 topics: ["Fat and notochordal lesions", "Lesions of unknown origin"]
 parts: [B373, B374]
-minutes: 13
+minutes: 9
 knowledge: "[[MSK - Bone lesions organized by cell of origin]]"
 done: false
 tags: [radiology/session, radiology/msk]
@@ -15,147 +15,132 @@ tags: [radiology/session, radiology/msk]
 
 # MSK: Fat, notochordal and unknown-origin bone lesions
 
-⏱ about 13 minutes · Session 72 of 398 · Mon Mar 22, 2027 · Full notes: [[MSK - Bone lesions organized by cell of origin#8. Fat and notochordal lesions|Fat and notochordal lesions]] · [[MSK - Bone lesions organized by cell of origin#9. Lesions of unknown origin|Lesions of unknown origin]]
+Session 72 of 398 · Mon Mar 22, 2027 · ~9 min · Notes: [[MSK - Bone lesions organized by cell of origin#8. Fat and notochordal lesions|Fat and notochordal lesions]] · [[MSK - Bone lesions organized by cell of origin#9. Lesions of unknown origin|Lesions of unknown origin]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-An older adult has months of coccygeal pain and constipation. Sagittal fat-suppressed T2 MRI of the pelvis:
+**Case 1.** Sagittal FS T2 pelvis.
 
 ![[CR p957 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the mass: signal, shape, and where it sits.
-2. What's the diagnosis?
-3. Name the other two classic sites.
-4. If the mass contains calcium, what does it mean?
+Signal, shape, site? Dx? Two other sites? Meaning of calcium?
 
-> [!success]- Answer (tap to open)
-> **Sacrococcygeal chordoma.**
-> 1. A **lobulated, very T2-bright** mass (arrows) growing out of the lower sacrum, destroying the coccyx and pushing into the tissues around the rectum. It stays mostly in the **midline**.
-> 2. **Chordoma**, a malignant tumor of leftover **notochord**. On the post-contrast images it enhances only patchily, mostly along septa.
-> 3. The **clivus** (spheno-occipital) and the **vertebral bodies**, with **C2** the favorite.
-> 4. Not bone formation. Calcium in a chordoma comes from **necrosis**.
+> [!success]- Answer
+> **Sacrococcygeal chordoma**
+> - Lobulated, **very T2 bright**, lower sacrum, coccyx destroyed, pararectal extension; **midline**
+> - Notochord remnant; patchy septal enhancement
+> - Other sites: **clivus**, **vertebral body (C2)**
+> - Calcium = **necrosis**, not bone formation
 >
-> *Image: Core Radiology 2e, p. 957*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/chordoma-14)
+> *CR 2e p957* · [Radiopaedia](https://radiopaedia.org/cases/chordoma-14)
 
-### Case 2
-
-A child has sudden leg pain after a minor fall. Frontal (left) and lateral (right) radiographs of the proximal tibia:
+**Case 2.** Child. Proximal tibia, frontal (L) + lateral (R).
 
 ![[CR p958 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the lesion within the bone, and what does it do to the cortex?
-2. What is the small dense sliver inside it?
-3. What's the diagnosis?
-4. Would fluid–fluid levels on MRI change your answer?
+Position and cortex? Dense sliver? Dx? Fluid levels change it?
 
-> [!success]- Answer (tap to open)
-> **Simple (unicameral) bone cyst with a pathologic fracture.**
-> 1. **Central** in the metaphysis, mildly expanding and thinning the cortex (yellow arrows). There is no periosteal reaction.
-> 2. A piece of broken cortex that has dropped into the bottom of the fluid-filled cyst (red arrows): the **fallen fragment sign**, which is pathognomonic in this setting.
-> 3. **Simple bone cyst.** Up to two-thirds fracture.
-> 4. **No.** Fluid levels show up in simple cysts after fracture, and also in ABC, GCT and telangiectatic osteosarcoma, so they are nonspecific. This one had several:
+> [!success]- Answer
+> **Simple bone cyst, pathologic fracture**
+> - **Central** metaphyseal, mild expansion, thinned cortex; no periosteal reaction
+> - **Fallen fragment sign** (pathognomonic in this setting)
+> - Up to ~2/3 fracture
+> - Fluid levels nonspecific (SBC after fracture, ABC, GCT, telangiectatic OS)
 >
 > ![[CR p958 fig2.jpg|520]]
 >
-> Axial fat-suppressed T2 MRI with stacked fluid–fluid levels (arrows) inside the cyst.
+> - Axial FS T2: stacked fluid–fluid levels
 >
-> *Images: Core Radiology 2e, p. 958*
+> *CR 2e p958*
 
 ---
 
-## The one idea (about 1 min)
+## Fat and notochordal lesions
 
-Each lesion here has a one-line rule. **Chordoma lives in the midline.** **Intraosseous lipoma is fat with a calcified center.** And the "cystic" trio (simple cyst, ABC, telangiectatic osteosarcoma) splits on **position, expansion and solid tissue**. In the calcaneus, where several of these meet, **position predicts the lesion**.
+- **Chordoma**: notochord remnant → always **midline**; sacrum (S4–S5) > clivus > vertebral body (C2)
+- Destructive lytic, scalloped margins; **very T2 bright**; heterogeneous enhancement; Ca from necrosis
+- **Benign notochordal cell tumor**: midline, **sclerotic on CT**, usually **no enhancement**
+- **Intraosseous lipoma**: **calcaneus**, intertrochanteric femur, distal tibia/fibula, metatarsals
+- **Central/ring calcification** (fat necrosis) → lipoma
+
+> [!tip] Crack the Core
+> **Chordoma = midline**; commonest primary sacral malignancy; spine: **≥2 adjacent bodies + intervening disc**
+
+**Calcaneus map**
+- Anterior third: lipoma, simple cyst, pseudocyst
+- Superior "epiphysis" (talocalcaneal): **chondroblastoma**
+- Posterior (fused apophysis): **GCT**; infection, mets (rich blood supply)
+
+> [!tip] Crack the Core
+> Calcaneus: **central Ca → lipoma** (fat on all sequences); **fallen fragment → SBC**; older pt + subtalar OA → **geode**
 
 ---
 
-## Fat and notochordal lesions (about 3 min)
+## Lesions of unknown origin
 
-- **Chordoma:** sacrum first (S4–S5), then the clivus, then a vertebral body. It destroys bone and is very bright on T2. Its lookalike, the **benign notochordal cell tumor**, is also midline but sclerotic on CT and usually doesn't enhance.
-- **Intraosseous lipoma:** favorite sites are the **calcaneus**, the intertrochanteric femur, the distal tibia and fibula, and the metatarsals. Central or ring-like calcification from fat necrosis favors lipoma.
+| | Simple bone cyst | ABC | Telangiectatic OS |
+| --- | --- | --- | --- |
+| Position | **Always central** | Central or **eccentric** | Metaphyseal, destructive |
+| Expansion | Mild | **Marked** | Aggressive |
+| Periosteum | None unless fractured | Smooth **buttressing** | Aggressive |
+| Fluid levels | After fracture | **Many** | Yes |
+| Solid nodules | No | Thin septa only | **Yes** |
+| Buzzword | **Fallen fragment** | Posterior elements; secondary to GCT | ABC that isn't |
+
+- SBC: children/teens; proximal humerus/femur; Rx option **methylprednisolone injection**
+- ABC: <30 y; usually metaphyseal, reaches epiphysis after physeal closure
+- Secondary ABC: **GCT**, osteoblastoma, chondroblastoma
 
 > [!tip] Crack the Core
-> **"I say chordoma, you say midline."** It is the commonest primary malignancy of the sacrum. In the spine, the classic story is a lesion involving **two or more neighboring vertebral bodies and the disc between them**.
-
-### The calcaneus as a lesion map
-
-Crack the Core treats the calcaneus like a small long bone with its own "epiphysis" and "metaphysis." Lipoma, simple cyst and pseudocyst share the front third; **chondroblastoma** likes the superior "epiphysis" near the talocalcaneal joint; **giant cell tumor** likes the posterior region once the apophysis has fused; infection and metastases also favor the well-supplied **posterior** region.
+> SBC shown as **fractured proximal humerus + fallen fragment** or **anterior calcaneal lucency**; rare >30 y
 
 > [!tip] Crack the Core
-> In the calcaneus: **central calcification means lipoma** (fat on every sequence); a **fallen fragment means simple bone cyst**; an older patient with subtalar arthritis has a **geode**.
+> Up to **40% of secondary ABCs → GCT**; biopsy "ABC" in aggressive lesion → true tumor may be unsampled
 
 ---
 
-## Lesions of unknown origin (about 3 min)
+## Lookalikes: calcaneus and midline
 
-- **Simple bone cyst:** always **central**, only mildly expansile, no periosteal reaction unless broken.
-- **Aneurysmal bone cyst:** central **or eccentric**, **markedly** expansile, smooth **buttressing** periosteal reaction at its ends, many fluid levels.
-- **Telangiectatic osteosarcoma:** looks like an ABC, but has **solid nodular enhancement** and an aggressive edge.
-
-> [!tip] Crack the Core
-> The simple cyst is usually shown one of two ways: a **broken proximal humerus cyst with a fallen fragment**, or a **lucent lesion in the anterior calcaneus**. It's unusual after age 30.
-
-> [!tip] Crack the Core
-> **Up to 40% of secondary ABCs arise in a giant cell tumor.** So if an aggressive-looking lesion is biopsied and the report says "ABC," the real tumor may not have been sampled.
-
-Other parents of a secondary ABC: osteoblastoma and chondroblastoma. ABC is usually metaphyseal and can reach the epiphysis once the physis closes.
-
----
-
-## Lookalikes (about 4 min)
-
-Cover the right two columns and name each, then check.
-
-### The calcaneus and the midline
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p957 fig1.jpg\|240]] | **Anterior calcaneal lucency** (lipoma vs simple cyst vs ABC) | Well-defined lucency with a thin sclerotic rim (arrows) in the front third. Nonspecific: **central calcification** would make it a lipoma. |
-| ![[CTC2 p92 d3.jpg\|240]] | **Calcaneal pseudocyst** (bottom drawing) | A normal sparse-trabecula triangle (arrow) in the same spot as lipoma and simple cyst. Thin trabeculae persist and a nutrient foramen may show. |
-| ![[CTC2 p92 d2.jpg\|240]] | **Osteoid osteoma** (top), **osteomyelitis** and **metastases** (bottom) | Nidus with a sclerotic halo near the upper "epiphysis." Infection and metastases favor the **posterior** region, which has a rich blood supply. |
-| — | **Benign notochordal cell tumor** | Chordoma's lookalike: also midline, but **sclerotic on CT** and usually **doesn't enhance**. |
+| ![[CR p957 fig1.jpg\|240]] | **Anterior calcaneal lucency** (lipoma vs SBC vs ABC) | Thin sclerotic rim, front third; central Ca → lipoma |
+| ![[CTC2 p92 d3.jpg\|240]] | **Pseudocyst** (bottom) | Normal sparse triangle; thin trabeculae, nutrient foramen |
+| ![[CTC2 p92 d2.jpg\|240]] | **Osteoid osteoma** (top); **osteomyelitis/mets** (bottom) | Nidus near superior epiphysis; infection/mets posterior |
+| — | **Benign notochordal cell tumor** | Midline, sclerotic, non-enhancing |
 
-### The fluid-level lesions
+## Lookalikes: fluid-level lesions
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Simple bone cyst** (Case 2) | Kids; proximal humerus or femur shaft end; always central; fallen fragment. |
-| — | **Aneurysmal bone cyst** | Under 30; balloon-like, can be eccentric; posterior elements of the spine; thin septa only. |
-| ![[CR p941 fig4.jpg\|240]] | **Telangiectatic osteosarcoma** | Fluid level (blue arrow) like an ABC, but enhancing **solid nodules** elsewhere in the mass. |
-| — | **Adamantinoma** | Rare malignant, **soap-bubbly** tibial lesion; can mimic fibrous dysplasia. |
+| — | **SBC** | Child; proximal humerus/femur; central; fallen fragment |
+| — | **ABC** | <30; balloon-like, ± eccentric; posterior elements; thin septa |
+| ![[CR p941 fig4.jpg\|240]] | **Telangiectatic OS** | Fluid level + enhancing solid nodules |
+| — | **Adamantinoma** | Malignant, soap-bubbly tibia; mimics FD |
 
-*Images: Core Radiology 2e, pp. 941, 957; Crack the Core Vol 2, p. 92.*
+*CR 2e pp941, 957; CTC2 p92*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A lucent anterior calcaneal lesion has a central calcified fleck and is fat signal on every MRI sequence. Diagnosis?
-> **Intraosseous lipoma.** The central calcification comes from fat necrosis.
+> [!question]- Anterior calcaneal lucency, central calcified fleck, fat on all sequences?
+> Intraosseous lipoma
 
-> [!question]- A destructive, lobulated, T2-bright mass sits in the midline of the clivus. Leading diagnosis?
-> **Chordoma.** Clivus is its second favorite site after the sacrum.
+> [!question]- Destructive lobulated T2-bright midline clival mass?
+> Chordoma
 
-> [!question]- A midline vertebral lesion is sclerotic on CT and does not enhance. What should you think of before chordoma?
-> **Benign notochordal cell tumor.**
+> [!question]- Midline vertebral lesion, sclerotic, non-enhancing?
+> Benign notochordal cell tumor
 
-> [!question]- A 9-year-old has a fractured, central lucent lesion of the proximal humerus with a bone sliver lying in its dependent part. Diagnosis?
-> **Simple bone cyst** with the fallen fragment sign.
+> [!question]- 9 y, fractured central proximal humeral lucency, dependent bone sliver?
+> Simple bone cyst (fallen fragment)
 
-> [!question]- A teenager has a very expansile, multicystic lesion in a lumbar posterior element. Diagnosis?
-> **Aneurysmal bone cyst.** Simple cysts don't favor the posterior elements; ABCs do.
+> [!question]- Teen, very expansile multicystic lumbar posterior element lesion?
+> Aneurysmal bone cyst
 
-> [!question]- Name a nonsurgical treatment for a simple bone cyst.
-> **Methylprednisolone injection** into the cyst, which stimulates bone formation.
-
-Want more? Read the full [[MSK - Bone lesions organized by cell of origin#8. Fat and notochordal lesions|fat and notochordal]] and [[MSK - Bone lesions organized by cell of origin#9. Lesions of unknown origin|unknown origin]] sections, or go on to [[MSK - Bone lesions organized by cell of origin#10. Osseous metastases|osseous metastases]].
+> [!question]- Nonsurgical SBC treatment?
+> Intralesional methylprednisolone

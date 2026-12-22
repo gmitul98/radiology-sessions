@@ -7,7 +7,7 @@ id: M163
 system: Cardiac
 topics: ["Stress testing", "Imaging protocols"]
 parts: [B068, B069]
-minutes: 13
+minutes: 9
 knowledge: "[[Cardiac - Nuclear cardiology]]"
 done: false
 tags: [radiology/session, radiology/cardiac]
@@ -15,113 +15,91 @@ tags: [radiology/session, radiology/cardiac]
 
 # Cardiac: Stress testing and imaging protocols
 
-⏱ about 13 minutes · Session 29 of 398 · Tue Jan 19, 2027 · Full notes: [[Cardiac - Nuclear cardiology#3. Stress testing|Stress testing]] · [[Cardiac - Nuclear cardiology#4. Imaging protocols|Imaging protocols]]
+Session 29 of 398 · Tue Jan 19, 2027 · ~9 min · Notes: [[Cardiac - Nuclear cardiology#3. Stress testing|Stress testing]] · [[Cardiac - Nuclear cardiology#4. Imaging protocols|Imaging protocols]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections are about drugs and protocols and have no images, so today starts with the core idea.
-
-## The one idea (about 1 min)
-
-A perfusion study has two halves: **how you stress the heart** and **how you image it**.
-
-**Stress** comes in only two kinds:
-- **Raise demand**: **exercise** or **dobutamine** (a beta-1 agonist). The heart works harder.
-- **Dilate the arteries**: **dipyridamole, adenosine, regadenoson**. Healthy beds open up 3 to 5 times; arterioles beyond a tight stenosis are **already maximally dilated** and can't, so that territory looks relatively dark. Cardiac work doesn't rise.
-
-**Imaging** follows two facts about Tc-99m:
-1. **Tc-99m agents don't move after injection.** The picture shows **perfusion at the moment of injection**, whenever you scan. That's why there's no rush, and why you can re-image a patient who moved.
-2. **The second injection sits on top of the first.** In a one-day study the later dose must be **about three times bigger** so it swamps what's left over.
-
-Thallium is the opposite: it **redistributes**, so timing matters and the delayed images carry the viability information.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Stress testing (about 4 min)
+## Stress testing
 
-The demand-versus-dilation split explains the drug interactions. **Caffeine blocks vasodilators**, so hold it for at least 12 hours. **Aminophylline reverses them.** **Beta-blockers blunt exercise and dobutamine.**
+- 2 kinds of stress:
+  - **↑ Demand**: exercise, dobutamine (β1 agonist)
+  - **Vasodilation**: dipyridamole, adenosine, regadenoson → normal beds ↑ flow 3–5×; arterioles past a critical stenosis already maximally dilated → relative defect; no ↑ cardiac work
+- **Caffeine/theophylline block vasodilators** → hold ≥12 h
+- **Aminophylline** reverses vasodilators
+- **β-blockers** blunt exercise/dobutamine
+
+**Prep**
+
+- Fast: CR 6 h; CTC 4 h
+- Hold β-blockers, CCBs, long-acting nitrates (CTC: ideally 24 h) → otherwise ↓ sensitivity
+- Exercise target: **85% of max predicted HR (220 − age)**, Bruce protocol
+
+**No exercise:** MI <48 h, high-risk unstable angina, unstable ventricular arrhythmia, acute dissection, PE, pericarditis, severe symptomatic AS, decompensated HF, can't exercise
 
 > [!tip] Crack the Core
-> **LBBB artifact: a false-positive reversible septal defect that spares the apex.** Faster heart rates make it worse, so avoid exercise and dobutamine. **Use a vasodilator in LBBB.**
-
-### Getting the patient ready
-
-- **Fast beforehand** (Core Rad says 6 hours, CTC says 4).
-- Hold **beta-blockers, calcium channel blockers and long-acting nitrates** (CTC: ideally 24 hours) when looking for CAD; they cut sensitivity.
-- **No caffeine or theophylline for 12 hours** before a vasodilator.
-
-**Don't exercise** a patient with an MI in the last 48 hours, high-risk unstable angina, unstable ventricular arrhythmia, acute dissection, PE or pericarditis, severe symptomatic aortic stenosis, or decompensated heart failure.
+> **LBBB** → false-positive reversible septal defect, apex spared; worse with ↑ HR → avoid exercise/dobutamine; use **vasodilator**
 
 > [!tip] Crack the Core
-> If a patient **wheezes after regadenoson**, CTC's answer is **albuterol**; aminophylline also reverses the vasodilator.
+> Wheeze after regadenoson → **albuterol** (CTC); aminophylline also reverses it (CR)
 
 ---
 
-## Imaging protocols (about 3 min)
+## Imaging protocols
 
-Once the heart is stressed and the tracer is in, the protocol decides when and how much.
+- Tc-99m agents **fixed after injection** → image = perfusion **at injection**; no rush; re-image if patient moved
+- One-day study: 2nd dose ~**3×** the 1st to overwhelm residual activity
+- Thallium **redistributes** → image promptly; delayed images = viability
+- **Gated** images = wall motion **at scan time**; perfusion = flow **at injection**
+- Abnormal motion in ischemic territory on post-stress gated images = **post-stress stunning** → highly specific for significant obstructive CAD
+- SPECT-CT/PET-CT: CT for **attenuation correction**; bonus **coronary calcium score**
 
 > [!tip] Crack the Core
-> **Doing stress first lets you stop if it's normal.** And in any protocol, **rest gets the small dose and stress the big one**.
+> Stress first → stop if normal. Any protocol: rest = low dose, stress = high dose
 
 > [!tip] Crack the Core
-> Timing follows the tracer: **thallium is imaged right after injection** because it starts to redistribute; **sestamibi and tetrofosmin are imaged 30 to 90 minutes later** because they stay put.
+> Thallium: image right after injection. Sestamibi/tetrofosmin: 30–90 min later
 
-### Stunning after stress
-
-Gated images show **wall motion when you scan**, but the perfusion map shows **flow at injection**. A territory that was ischemic may already move normally by scan time. If it's **still moving badly** on the post-stress images, that's **post-stress stunning**, a very specific sign of significant obstructive CAD.
-
-In SPECT-CT and PET-CT, the CT is there for **attenuation correction**, and it can give a **coronary calcium score** as a bonus.
+| Protocol | Key points |
+| --- | --- |
+| **1-day Tc-99m rest–stress** | Rest 8–10 mCi → image → wait 1–4 h → stress 25–30 mCi → image; rest images 45–90 min post-injection, post-exercise ~30 min |
+| **2-day Tc-99m** | Full dose each day; better images, no residual; **obese**; stress first, skip rest if normal |
+| **Tl stress–redistribution** | Image within 10–15 min, again at 3–4 h; rarely used now |
+| **Tl rest–redistribution** | Rest injection; image 15 min + 3–4 h; **delayed uptake = viable** |
+| **PET perfusion (Rb-82, N-13)** | More accurate than SPECT; **absolute myocardial blood flow** |
+| **FDG PET viability** | 6 h fast → glucose load → insulin drives FDG in; uptake in normal + ischemic-viable muscle |
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: stress agents
 
-The note has no images for these sections, so every row is text only. Cover the right two columns and name the agent or protocol, then check.
-
-### The stress agents
-
-| Image | Agent | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Exercise** | Bruce protocol; must reach **85% of max predicted heart rate (220 − age)**. Not for LBBB or patients who can't walk. |
-| — | **Dipyridamole** | Indirect: stops cells **taking up adenosine**, so the body's own adenosine builds up. Reversed by aminophylline, but symptoms can **come back** because aminophylline wears off first. |
-| — | **Adenosine** | Direct receptor agonist, fast onset, worse side effects: **AV block**, wheezing. Half-life **under 10 s**, so reversal is rarely needed. |
-| — | **Regadenoson** | **Selective A2A agonist**, **fixed dose** over 10 s, **less bronchospasm**. Now the commonest agent. |
-| — | **Dobutamine** | **Beta-1 agonist**; raises demand like exercise. For **asthma, COPD, or recent caffeine**. No beta-blockers; avoid in LBBB. |
-
-### The protocols
-
-| Image | Protocol | How it runs |
-| --- | --- | --- |
-| — | **One-day Tc-99m rest–stress** | Rest dose 8 to 10 mCi, image; wait 1 to 4 h; stress dose **25 to 30 mCi**, image. Rest images 45 to 90 min after injection, post-exercise about 30 min. |
-| — | **Two-day Tc-99m** | Full dose each day. Cleaner images, no leftover activity. **For obese patients.** Stress first; skip rest if normal. |
-| — | **Thallium stress–redistribution** | Image **within 10 to 15 min** of stress, then again at **3 to 4 h**. Rarely used now. |
-| — | **Thallium rest–redistribution** | Inject at rest, image at 15 min and 3 to 4 h. **Late uptake = viable.** |
-| — | **PET perfusion (Rb-82, N-13)** | **More accurate than SPECT**; can measure **absolute myocardial blood flow**. |
-| — | **FDG PET viability** | 6-hour fast, then a **glucose load** so insulin drives FDG into the muscle. Normal and **ischemic-but-alive** muscle take it up. |
+| — | **Exercise** | Needs 85% max predicted HR; not for LBBB or can't-exercise |
+| — | **Dipyridamole** | Blocks adenosine reuptake → endogenous adenosine ↑; aminophylline reversal, symptoms can **recur** (shorter aminophylline half-life) |
+| — | **Adenosine** | Direct agonist; fast; worse side effects (**AV block**, wheeze); half-life <10 s |
+| — | **Regadenoson** | **Selective A2A**; fixed dose over 10 s; less bronchospasm; most common agent |
+| — | **Dobutamine** | **β1 agonist**; ↑ demand; for asthma/COPD/recent caffeine; no β-blockers; avoid in LBBB |
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- A patient with LBBB needs a stress perfusion study. Which stress should you choose?
-> **A vasodilator** (regadenoson, adenosine or dipyridamole); exercise and dobutamine cause a false septal defect.
+> [!question]- LBBB patient needs stress perfusion. Stress choice?
+> Vasodilator (regadenoson, adenosine, dipyridamole)
 
-> [!question]- Dyspnea and wheeze after dipyridamole resolve with aminophylline, then come back two hours later. Why?
-> **Aminophylline has a shorter half-life than dipyridamole**, so the vasodilator effect returns. Monitor and re-dose.
+> [!question]- Wheeze after dipyridamole resolves with aminophylline, recurs 2 h later. Why?
+> Aminophylline half-life shorter than dipyridamole → monitor
 
-> [!question]- A patient with severe asthma had coffee this morning. Which stress agent?
-> **Dobutamine**, as long as the patient isn't on a beta-blocker.
+> [!question]- Severe asthma, coffee this morning. Agent?
+> Dobutamine (if not on β-blocker)
 
-> [!question]- In a one-day Tc-99m study, why is the stress dose about three times the rest dose?
-> So the second injection **overwhelms the activity left from the first**.
+> [!question]- One-day Tc-99m: why stress dose ~3× rest?
+> Overwhelms residual activity from 1st injection
 
-> [!question]- A stress-first two-day study is normal. What next?
-> **Stop.** You can **skip the rest study**, saving time and radiation.
+> [!question]- Stress-first 2-day study normal. Next?
+> Stop; skip rest (less time, less radiation)
 
-> [!question]- Post-stress gated SPECT shows a hypokinetic wall in an ischemic territory that moves normally at rest. What is it, and why does it matter?
-> **Post-stress stunning**, a highly specific sign of significant obstructive CAD.
-
-Want more? Read the full [[Cardiac - Nuclear cardiology#3. Stress testing|stress testing]] and [[Cardiac - Nuclear cardiology#4. Imaging protocols|imaging protocols]] sections, or go on to [[Cardiac - Nuclear cardiology#5. Reading a perfusion study|reading a perfusion study]].
+> [!question]- Post-stress gated SPECT: hypokinetic ischemic wall, normal at rest?
+> Post-stress stunning; highly specific for significant obstructive CAD

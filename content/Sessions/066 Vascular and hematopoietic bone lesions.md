@@ -7,7 +7,7 @@ id: M309
 system: MSK
 topics: ["Vascular lesions", "Hematopoietic lesions"]
 parts: [B371, B372]
-minutes: 13
+minutes: 9
 knowledge: "[[MSK - Bone lesions organized by cell of origin]]"
 done: false
 tags: [radiology/session, radiology/msk]
@@ -15,149 +15,124 @@ tags: [radiology/session, radiology/msk]
 
 # MSK: Vascular and hematopoietic bone lesions
 
-⏱ about 13 minutes · Session 66 of 398 · Fri Mar 12, 2027 · Full notes: [[MSK - Bone lesions organized by cell of origin#6. Vascular lesions|Vascular lesions]] · [[MSK - Bone lesions organized by cell of origin#7. Hematopoietic lesions|Hematopoietic lesions]]
+Session 66 of 398 · Fri Mar 12, 2027 · ~9 min · Notes: [[MSK - Bone lesions organized by cell of origin#6. Vascular lesions|Vascular lesions]] · [[MSK - Bone lesions organized by cell of origin#7. Hematopoietic lesions|Hematopoietic lesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-An adult with chronic low back pain has a lumbar spine series, then a CT. Lateral radiograph (left) and sagittal CT (right):
+**Case 1.** Lateral radiograph (L), sagittal CT (R).
 
 ![[CR p953 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is unusual about the trabeculae of this vertebral body?
-2. What's the diagnosis?
-3. What would the axial CT show?
-4. What MRI signal do you expect, and why?
+Trabeculae? Dx? Axial CT? MRI signal?
 
-> [!success]- Answer (tap to open)
-> **Vertebral hemangioma of L5.**
-> 1. The trabeculae are **coarse and run vertically** (arrows), like the ribs of corduroy fabric. The body has lost a little height. The striations are faint on the film and obvious on CT.
-> 2. **Hemangioma:** vascular channels eat away some trabeculae, and the ones left behind thicken.
-> 3. **Polka-dot sign:** the thick vertical struts, cut across, look like scattered dots:
+> [!success]- Answer
+> **Vertebral hemangioma, L5**
+> - Coarse **vertical** trabeculae = **corduroy**; mild height loss; subtle on film, obvious on CT
+> - Channels resorb bone; residual trabeculae thicken
+> - Axial: **polka-dot sign**
 >
 > ![[CR p953 fig2.jpg|520]]
 >
-> Left, axial CT with dots filling the whole medullary space of L5. Right, sagittal T2 MRI with high signal in the body.
+> - L: dots through whole L5 medulla; R: T2-bright body
+> - MRI: **T1 and T2 bright** (fat)
 >
-> 4. **Bright on T1 and T2**, because of the fat inside the lesion.
->
-> *Images: Core Radiology 2e, p. 953*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/polka-dot-sign-and-corduroy-sign-vertebral-haemangioma)
+> *CR 2e p953* · [Radiopaedia](https://radiopaedia.org/cases/polka-dot-sign-and-corduroy-sign-vertebral-haemangioma)
 
-### Case 2
-
-An 8-year-old girl has leg pain and a low-grade fever. Radiograph of the leg (left) and axial post-contrast fat-suppressed T1 MRI (right):
+**Case 2.** 8-year-old girl. Radiograph (L), axial post-contrast FS T1 (R).
 
 ![[CR p955 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the bone lesion. Which bone, which part of it?
-2. What does the MRI add?
-3. What's the leading diagnosis, and what infection can mimic it?
-4. Which other diagnoses belong on the list?
+Lesion and location? MRI adds? Leading Dx and infectious mimic? Other DDx?
 
-> [!success]- Answer (tap to open)
-> **Ewing sarcoma of the fibula.**
-> 1. **Permeative** lysis in the **shaft** of the distal fibula (yellow arrow), with periosteal new bone along it.
-> 2. A **large soft-tissue mass** wrapped around the fibula (red arrows), much bigger than the bone change suggests, plus enhancing tumor in the marrow (blue arrow).
-> 3. **Ewing sarcoma.** Fever and systemic symptoms are common, so it is often mistaken for **osteomyelitis**.
-> 4. For an aggressive lytic lesion in a child: Ewing, **osteomyelitis**, **eosinophilic granuloma** and **metastatic neuroblastoma**.
+> [!success]- Answer
+> **Ewing sarcoma, fibula**
+> - **Permeative** lysis, distal fibular **diaphysis**, periosteal new bone
+> - MRI: **large soft-tissue mass** around fibula + marrow enhancement
+> - Fever/systemic symptoms → mimics **osteomyelitis**
+> - Aggressive lytic lesion in child: Ewing, osteomyelitis, **EG**, **metastatic neuroblastoma**
 >
-> *Image: Core Radiology 2e, p. 955*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/23680)
+> *CR 2e p955* · [Radiopaedia](https://radiopaedia.org/cases/23680)
 
 ---
 
-## The one idea (about 1 min)
+## Vascular lesions
 
-Two cell families, two different first moves. For a **vascular** lesion in a vertebra, **recognize the benign fingerprint** (corduroy, polka dots, fat) so you don't biopsy it. For a lesion of **marrow cells**, **sort by age first**, then by location and margin.
-
----
-
-## Vascular lesions (about 2 min)
-
-A vertebral hemangioma is **benign, common and usually incidental**, made of endothelium-lined vascular channels. Its fingerprint is **corduroy** striations on the side view, **polka dots** on the axial view, and **fat signal** on MRI. Rarely, a soft-tissue part grows out of the bone and presses on the cord or nerve roots. The malignant member of the family is **angiosarcoma**, aggressive on imaging and often with **lung metastases**.
+- **Hemangioma**: benign, common, incidental; endothelium-lined channels; vertebral body
+- **Corduroy** (lateral), **polka dots** (axial), **fat** (T1 + T2 bright)
+- Rare soft-tissue component → cord/root compression
+- Fatty body + thick struts → hemangioma; lytic lesion + thick struts → plasmacytoma
+- **Angiosarcoma**: malignant, aggressive; **lung mets** often
 
 > [!tip] Crack the Core
-> Roughly **1 in 10 people** have one. The part inside the bone is bright on T1 and T2, but a component **outside the bone usually has no fat** and is T1 isointense. That is how an "aggressive" hemangioma ends up looking like a tumor.
-
-How to keep it apart from plasmacytoma: thick struts in a **fatty** body point to hemangioma; thick struts around a **lytic, soft-tissue** lesion point toward plasmacytoma.
+> Hemangioma in ~**10%**; extraosseous part **lacks fat** (T1 isointense) → "aggressive" hemangioma mimics tumor
 
 ---
 
-## Hematopoietic lesions (about 4 min)
+## Hematopoietic lesions
 
-These lesions come from marrow cells, and **age is the first sorting step**:
-
-- **Child 5–10:** Langerhans cell histiocytosis (eosinophilic granuloma).
-- **Child or teen:** Ewing sarcoma, the second most common primary bone tumor of childhood.
-- **Adult 20–40, closed physis:** giant cell tumor.
-- **Over 40:** multiple myeloma (the commonest primary bone malignancy at that age) and lymphoma.
+- Sort by **age** first
+- **5–10 y**: LCH (eosinophilic granuloma)
+- **Child/teen**: **Ewing** (2nd commonest pediatric primary bone tumor)
+- **20–40 y, closed physis**: **giant cell tumor**
+- **>40 y**: **myeloma** (commonest primary bone malignancy), lymphoma
 
 > [!tip] Crack the Core
-> **A permeative diaphyseal lesion in a child is Ewing** until shown otherwise (with infection and EG close behind). Ewing makes **no tumor osteoid**. It can cause reactive sclerosis in the bone, but its soft-tissue mass, present in about 80%, **rarely calcifies**, unlike osteosarcoma.
+> Permeative **diaphyseal** lesion in child → **Ewing** (or infection, EG); no tumor osteoid; reactive sclerosis in bone only; soft-tissue mass (~80%) rarely calcifies
 
-### The pair people mix up, osteosarcoma vs Ewing
-
-| | Conventional osteosarcoma | Ewing sarcoma |
+| | Conventional osteosarcoma | Ewing |
 | --- | --- | --- |
-| Where | **Metaphysis** about the knee | **Diaphysis** (femur), flat bones |
-| Matrix | Tumor osteoid, also in the mass | None; reactive sclerosis in bone only |
+| Site | **Metaphysis**, knee | **Diaphysis** (femur), flat bones |
+| Matrix | Tumor osteoid, incl. mass | None; reactive sclerosis in bone |
 | Periosteum | Sunburst, Codman | **Onion skin**, Codman |
-| Twist | — | Fever; mimics infection |
+| Twist | — | Fever, mimics infection |
 
 > [!tip] Crack the Core
-> **Giant cell tumor needs three things:** a **closed physis**, a **non-sclerotic** margin, and contact with the **articular surface**. The knee is the commonest site. About 5% send **lung metastases**, which can still be cured by resection.
+> **GCT**: **closed physis**, **non-sclerotic** margin, **abuts articular surface**; knee commonest; ~5% **lung mets**, still curable by resection
 
-Myeloma pearls: it usually **spares the pedicles** (little red marrow there) and is often **cold on bone scan**, so use a skeletal survey or, most sensitive, **MRI**. A single lesion is a **plasmacytoma**.
+**Myeloma**
+- **Spares pedicles** (little red marrow); mets involve pedicles
+- Often **cold on bone scan** → skeletal survey; **MRI most sensitive**
+- Solitary lesion = **plasmacytoma**
 
 ---
 
-## Lookalikes, vascular and marrow-cell lesions (about 4 min)
+## Lookalikes: vascular and marrow-cell lesions
 
-Cover the right two columns and name the lesion, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Typical hemangioma** (Case 1) | Vertical coarse striations, polka dots on axial CT, T1 and T2 bright. |
-| — | **Aggressive hemangioma** | Same striations inside the bone, but a soft-tissue part outside it that is **T1 isointense** (no fat) and may compress neural tissue. |
-| — | **Plasmacytoma** | A lytic lesion with **thick cortical struts**, the **"mini brain"** look. A solitary plasma cell lesion that often progresses to myeloma. |
-| — | **Angiosarcoma of bone** | The malignant vascular lesion: aggressive on imaging, and **lung metastases** are often present. |
-| ![[CR p954 fig1.jpg\|240]] | **Giant cell tumor** | Mature skeleton; **eccentric** lucency in the proximal tibia that runs up to the **joint surface** (arrows), with no sclerotic rim. |
-| ![[CR p954 fig2.jpg\|240]] | **Eosinophilic granuloma** | 12-year-old with a flattened C6 body, **vertebra plana** (arrow). |
-| ![[CR p956 fig1.jpg\|240]] | **Multiple myeloma** | Skull speckled with **tiny punched-out lucencies**; femur with permeative lysis (arrow). Over 40. |
-| — | **Lymphoma of bone** | Rare; adults over 40; **aggressive lytic** lesion with a soft-tissue mass. Also on the list for an **ivory vertebra**. |
+| — | **Typical hemangioma** | Vertical striations, polka dots, T1/T2 bright |
+| — | **Aggressive hemangioma** | Same + extraosseous T1-isointense part, ± neural compression |
+| — | **Plasmacytoma** | Lytic with thick cortical struts = **mini brain**; often → myeloma |
+| — | **Angiosarcoma** | Aggressive; lung mets |
+| ![[CR p954 fig1.jpg\|240]] | **Giant cell tumor** | Mature skeleton; eccentric proximal tibial lucency to joint surface; no sclerotic rim |
+| ![[CR p954 fig2.jpg\|240]] | **Eosinophilic granuloma** | 12 y; flattened C6 = **vertebra plana** |
+| ![[CR p956 fig1.jpg\|240]] | **Multiple myeloma** | Innumerable tiny punched-out skull lucencies; permeative femur; >40 |
+| — | **Lymphoma of bone** | Rare, >40; aggressive lytic + soft-tissue mass; ivory vertebra DDx |
 
-*Images: Core Radiology 2e, pp. 954 and 956.*
+*CR 2e pp954, 956*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- An axial CT through a lumbar vertebra shows many small dense dots throughout the body. Name the sign and the lesion.
-> **Polka-dot sign of a vertebral hemangioma.** The dots are thickened vertical trabeculae seen end-on.
+> [!question]- Axial CT, many small dense dots throughout vertebral body?
+> Polka-dot sign, hemangioma
 
-> [!question]- A T1- and T2-bright lesion in a vertebral body has a small T1-isointense component in the epidural space. Is that a reason to call it malignant?
-> **No.** The part outside the bone often lacks fat; this is how an aggressive hemangioma looks.
+> [!question]- T1/T2-bright vertebral lesion with small T1-isointense epidural part. Malignant?
+> No: aggressive hemangioma (extraosseous part lacks fat)
 
-> [!question]- What is the malignant vascular tumor of bone, and where do you look for spread?
-> **Angiosarcoma.** Check the lungs; metastases are common.
+> [!question]- Malignant vascular bone tumor; where to look for spread?
+> Angiosarcoma; lungs
 
-> [!question]- A child has a collapsed, pancake-flat vertebral body. What is your first diagnosis, and what changes in an adult?
-> **Eosinophilic granuloma** in a child. In an adult, think **metastasis or myeloma** (mnemonic MELT).
+> [!question]- Child, pancake-flat vertebral body? Adult?
+> Child: EG; adult: mets/myeloma (MELT)
 
-> [!question]- A 60-year-old has many lytic skull lesions, a normal bone scan and spared pedicles. Diagnosis?
-> **Multiple myeloma.** Cold bone scan and pedicle sparing both fit.
+> [!question]- 60 y, many lytic skull lesions, normal bone scan, spared pedicles?
+> Multiple myeloma
 
-> [!question]- A 25-year-old has an eccentric lucent lesion of the proximal tibia reaching the joint, with no sclerotic margin and closed physes. Diagnosis?
-> **Giant cell tumor.** It can harbor a secondary ABC and rarely spreads to the lungs.
-
-Want more? Read the full [[MSK - Bone lesions organized by cell of origin#6. Vascular lesions|vascular lesions]] and [[MSK - Bone lesions organized by cell of origin#7. Hematopoietic lesions|hematopoietic lesions]] sections, or go on to [[MSK - Bone lesions organized by cell of origin#8. Fat and notochordal lesions|fat and notochordal lesions]].
+> [!question]- 25 y, eccentric proximal tibial lucency to joint, no sclerotic rim, closed physes?
+> Giant cell tumor (± secondary ABC; rare lung mets)

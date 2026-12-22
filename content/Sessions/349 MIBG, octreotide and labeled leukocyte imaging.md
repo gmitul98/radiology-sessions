@@ -7,137 +7,153 @@ id: M159
 system: Nucs
 topics: ["Tumor imaging agents (MIBG and octreotide)", "Labeled leukocytes"]
 parts: [B553, B554]
-minutes: 12
+minutes: 9
 knowledge: "[[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]]"
 done: false
 tags: [radiology/session, radiology/nucs]
 ---
 
-# Nuc Med: MIBG, octreotide and labeled leukocyte imaging
+# Nucs: MIBG, octreotide, labeled leukocytes
 
-⏱ about 12 minutes · Session 349 of 398 · Wed Apr 26, 2028 · Full notes: [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#1. Tumor imaging agents (MIBG and octreotide)|MIBG and octreotide]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#2. Labeled leukocytes|Labeled leukocytes]]
+Session 349 of 398 · Wed Apr 26, 2028 · ~9 min · Notes: [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#1. Tumor imaging agents (MIBG and octreotide)|MIBG and octreotide]] · [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#2. Labeled leukocytes|Labeled leukocytes]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-Two adults with suspected pheochromocytoma had I-123 MIBG scans on the same day, labeled A and B:
+**Case 1.** Two I-123 MIBG scans, patients A and B.
 
 ![[CTC1 p553 d1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. What is different about patient B?
-2. Why did it happen?
-3. How is it prevented?
+Difference in B? Why? Prevention?
 
-> [!success]- Answer (tap to open)
-> **Unblocked thyroid on MIBG.**
-> 1. Patient B has an **intensely bright thyroid**; in patient A the thyroid is not seen.
-> 2. Some radioiodine comes off the MIBG molecule, and an unprotected thyroid traps that **free iodine**.
-> 3. **Thyroid blockade** before the scan with **Lugol's solution** (or SSKI or perchlorate). Patient B skipped it.
+> [!success]- Answer
+> **Unblocked thyroid on MIBG**
+> - B: intensely hot thyroid; A: thyroid not seen
+> - Free radioiodine trapped by thyroid
+> - Block with Lugol's (or SSKI, perchlorate); B didn't take it
 >
-> *Image: Crack the Core Vol 1, p. 553*
+> *CTC1 p553*
 
 ---
 
-## The one idea (about 1 min)
+## MIBG and octreotide
 
-**Each of these agents borrows something from the body, and its normal map tells you where it can and can't see.** MIBG copies **norepinephrine**; octreotide copies **somatostatin**; labeled leukocytes are the patient's own **neutrophils**. Learn which organs light up normally on each (kidneys, spleen, liver, bowel) and you know which tumor or infection each one is good for, and where it is blind.
-
----
-
-## MIBG and octreotide (about 3 min)
-
-- **MIBG copies norepinephrine.** Chromaffin cells take it up and store it in granules. Think **adrenal pheo** in adults and **neuroblastoma** in children. I-131 MIBG can also **treat** neuroblastoma.
-- **In-111 pentetreotide (Octreoscan) copies somatostatin.** Think **carcinoid** and **gastrinoma**; it is **poor for insulinoma** (about 30%). Now largely replaced by **Ga-68 DOTATATE PET**.
+**I-123 MIBG**
+- Norepinephrine analog; chromaffin cells, neurosecretory granules
+- Pheo (adults), neuroblastoma (children); also carcinoid, MTC, paraganglioma
+- I-131 MIBG → neuroblastoma therapy
+- Normal: salivary glands, heart, liver, bladder (CTC adds spleen, colon); adrenals faint/absent
+- Thyroid blocked
 
 > [!tip] Crack the Core
-> **Kidneys are not seen on MIBG**, which lets it find a neuroblastoma right beside the kidney. **A visible skeleton on MIBG means diffuse bone metastases**, and MIBG beats the MDP bone scan for neuroblastoma bone disease.
+> No kidneys on MIBG (neuroblastoma beside kidney visible); visible skeleton = diffuse bone mets; MIBG beats MDP for neuroblastoma bone mets
 
-*Core Radiology lists the kidneys in normal MIBG distribution; the note follows CTC, which teaches that renal uptake is absent.*
+- CR lists kidney in normal MIBG distribution; CTC: renal uptake absent
 
-**Drug and prep checklist:**
-- **Before MIBG, hold:** calcium-channel blockers, **labetalol** (other beta blockers are fine), reserpine, tricyclics, sympathomimetics. Block the thyroid.
-- **Before octreotide:** stop octreotide therapy about **3 days** ahead. In a suspected **insulinoma**, have **IV glucose** ready, since the drug can drop the sugar.
-- **Brown fat** is the commonest normal variant on I-123 MIBG (it has sympathetic nerves).
+> [!tip] Crack the Core
+> Hold: calcium-channel blockers, labetalol (other beta blockers OK), reserpine, TCAs, sympathomimetics. Brown fat = commonest normal variant
 
-| Tumor | First-line agent |
+> [!tip] Crack the Core
+> I-123 (159 keV, results within 24 h) vs I-131 (cheaper, delayed imaging, therapy planning); faint adrenals ~75% I-123 vs 15% I-131
+
+**In-111 pentetreotide**
+- In-111: cyclotron, electron capture, 171/245 keV, T½ 67 h; binds transferrin
+- Octreotide (somatostatin analog) + DTPA
+- Carcinoid, gastrinoma; poor for insulinoma; also paraganglioma, Merkel, SCLC, MTC, lymphoma, meningioma
+- Paraganglioma: better than MIBG
+- Normal: intense kidneys + spleen, less liver; thyroid, pituitary, GB, bowel, bladder
+- 4 h + 24 h; SPECT-CT
+
+> [!tip] Crack the Core
+> Hot spleen + kidneys, no bones = octreotide; stop octreotide ~3 days prior; insulinoma → hypoglycemia, have D50; meningioma takes up octreotide + MDP
+
+> [!tip] Crack the Core
+> "Indium scan" usually WBC, not always; critical organ: In-WBC spleen, In-octreotide spleen, In-ProstaScint liver
+
+| Tumor | First-line |
 | --- | --- |
-| Adrenal pheo, neuroblastoma | **MIBG** |
-| Carcinoid, gastrinoma | **Pentetreotide** (now DOTATATE) |
-| Paraganglioma | Pentetreotide more sensitive; most also FDG avid |
-| Insulinoma | Neither works well |
+| Adrenal pheo | I-123 MIBG |
+| Paraganglioma | MIBG or pentetreotide (more sensitive); FDG avid |
+| Neuroblastoma | MIBG |
+| Carcinoid | Pentetreotide (now Ga-68 DOTATATE) |
+| Gastrinoma | Pentetreotide (~85%) |
+| Insulinoma | Neither (~30%) |
+| Non-functioning islet cell | FDG PET (CTC) |
+| MTC | Pentetreotide over MIBG; rising calcitonin + negative → FDG |
 
-> [!tip] Crack the Core
-> **"Indium scan" usually means a WBC study, but not always.** Critical organ is the **spleen** for In-WBC and In-octreotide, the **liver** for In-ProstaScint.
-
----
-
-## Labeled leukocytes (about 2 min)
-
-That indium point leads straight into white cell imaging. Take the patient's own white cells (mostly **neutrophils**), tag them, give them back, and see where they gather. The **label** decides the trade-offs:
-
-- **In-111 oxine** is fat-soluble and slips into the cell. The cells must be separated from plasma first, or **transferrin** steals the indium. Normal: **spleen > liver >> marrow**, and **nothing in bowel, kidneys or bladder**. Image at **24 hours**.
-- **Tc-99m HMPAO** gives more counts at a lower dose and earlier pictures, but loose label shows up in the **kidneys early** and the **bowel after 1–2 hours**.
-
-> [!tip] Crack the Core
-> **Both have a hot spleen.** **Tc-WBC shows kidneys and bowel** (and lungs at 4 hours); **In-WBC does not.** Tc-WBC is the higher-count, cleaner-looking study.
-
-**In-111 WBC weak spots:**
-- Labeling is fiddly (handling blood) and the **radiation dose is higher**.
-- **Spine osteomyelitis** often looks **cold**, because the white cells don't collect there. Gallium is better for the spine.
-
-> [!tip] Crack the Core
-> **Cells damaged during labeling** release indium, which binds transferrin and raises **liver and marrow** activity. The labeling kills **lymphocytes**, so there is no cancer risk from them.
+More: [[Nucs - PET-CT#5. Other PET tracers]]
 
 ---
 
-## Lookalikes (about 3 min)
+## Labeled leukocytes
 
-### MIBG vs octreotide
+**In-111 oxine WBC**
+- Own neutrophils; lipophilic label; separate from plasma (transferrin competes)
+- Normal: **spleen > liver >> marrow**; no bowel, kidneys, bladder
+- Image at 24 h
+- vs gallium: no bowel activity → abdominal infection; but laborious, higher dose, spine osteomyelitis often cold
+- vs Tc-WBC: no bowel/renal activity, delayed imaging, simultaneous Tc SC or MDP (prosthesis, fracture)
 
-Cover the right two columns.
+**Tc-99m HMPAO WBC**
+- Higher activity → better counts, lower dose, earlier imaging → children, hands/feet (CTC)
+- Unbound label: kidneys early, bowel after 1–2 h; delayed imaging impractical
 
-| Image | Scan | What gives it away |
+| | In-WBC | Tc-WBC | Ga-67 |
+| --- | --- | --- | --- |
+| Time | 24 h | 1–4 h | 24–72 h |
+| Spleen vs liver | Spleen > liver | Spleen > liver | Liver > spleen |
+| Bowel | None | After 1–2 h | Colon |
+| Kidneys | None | Early | Up to 24 h |
+| Best for | Abdomen, prosthesis | Kids, hands/feet | Spine, chronic |
+| Dose | Higher | Lower | Higher |
+
+> [!tip] Crack the Core
+> Both hot spleen; Tc-WBC shows kidneys, bowel (lungs at 4 h); In-WBC doesn't; Tc-WBC higher count
+
+> [!tip] Crack the Core
+> Damaged cells → free In → transferrin → more liver/marrow; lymphocytes killed (no cancer risk)
+
+---
+
+## Lookalikes: MIBG vs octreotide
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p481 fig1.jpg\|240]] | **Normal I-123 MIBG** | Bright **liver**, salivary glands and bladder; **no kidneys**; thyroid blocked. |
-| — | **Normal octreotide** | **Very hot spleen and kidneys**, a bit less liver; no bones. Images at 4 h and 24 h, almost always with SPECT-CT. |
-| — | **MIBG with bone metastases** | The **skeleton shows**. Never normal. |
+| ![[CR p481 fig1.jpg\|240]] | **Normal I-123 MIBG** | Liver, salivary, bladder; no kidneys; thyroid blocked |
+| — | **Normal octreotide** | Hot spleen + kidneys; no bones |
+| — | **MIBG + bone mets** | Skeleton visible |
 
-*Image: Core Radiology 2e, p. 481.*
+## Lookalikes: infection agent
 
-### Which infection agent?
-
-The leukocyte section of the notes has no images. Cover the right two columns.
-
-| Image | Agent | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **In-111 WBC** | **No bowel or urinary activity**, so best for **abdominal infection**. Can run alongside a **Tc-99m sulfur colloid or MDP** scan (different energies), the method for an infected prosthesis. |
-| — | **Tc-99m HMPAO WBC** | **Children**, and **hands and feet** (CTC). Lower dose, better counts. Bowel activity after 1–2 hours limits the abdomen; delayed images aren't practical. |
-| — | **Ga-67** | **Liver > spleen**; colon activity; better for the **spine** and chronic infection. |
+| — | **In-111 WBC** | No bowel/urinary; abdomen; dual-isotope with SC/MDP |
+| — | **Tc-HMPAO WBC** | Kids, extremities; bowel after 1–2 h |
+| — | **Ga-67** | Liver > spleen; colon; spine |
+
+*CR 2e p481*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A child with an abdominal mass has salivary glands, heart, liver and bladder on a whole-body scan, no kidneys, and the skeleton is visible. Read?
-> **I-123 MIBG with diffuse bone metastases from neuroblastoma.**
+> [!question]- Child, abdominal mass; salivary, heart, liver, bladder, no kidneys, skeleton visible?
+> I-123 MIBG, neuroblastoma bone mets
 
-> [!question]- Which antihypertensive must be held before MIBG?
-> **Labetalol** (and calcium-channel blockers). Other beta blockers can continue.
+> [!question]- Antihypertensive to hold before MIBG?
+> Labetalol (+ CCBs)
 
-> [!question]- Which islet cell tumor is poorly seen on octreotide?
-> **Insulinoma** (about 30%).
+> [!question]- Islet cell tumor poorly seen on octreotide?
+> Insulinoma
 
-> [!question]- Suspected postoperative abdominal abscess. Gallium or In-111 WBC?
-> **In-111 WBC.** No normal bowel activity to hide the abscess.
+> [!question]- Post-op abdominal abscess: gallium or In-WBC?
+> In-WBC
 
-> [!question]- A Tc-99m WBC scan at 3 hours shows colon activity. Colitis?
-> **Not necessarily.** Bowel activity is normal on Tc-HMPAO WBC after 1–2 hours.
+> [!question]- Tc-WBC at 3 h, colon activity. Colitis?
+> Not necessarily; normal after 1–2 h
 
-> [!question]- Suspected diskitis on an In-111 WBC scan shows a cold vertebral body. Reassuring?
-> **No.** WBCs often fail to gather in spinal infection; use **gallium** instead.
-
-Want more? Read the full [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#1. Tumor imaging agents (MIBG and octreotide)|MIBG and octreotide]] and [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#2. Labeled leukocytes|labeled leukocytes]] sections, compare [[Nucs - PET-CT#5. Other PET tracers|Ga-68 DOTATATE]], then go on to [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation#3. Gallium-67 and thallium-201|gallium and thallium]].
+> [!question]- In-WBC: cold vertebral body in suspected diskitis. Reassuring?
+> No; use gallium

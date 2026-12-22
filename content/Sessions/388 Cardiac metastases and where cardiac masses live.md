@@ -7,115 +7,108 @@ id: M181
 system: Cardiac
 topics: ["Metastases", "Where cardiac masses live"]
 parts: [B052, B053]
-minutes: 12
+minutes: 8
 knowledge: "[[Cardiac - Adult cardiac masses]]"
 done: false
 tags: [radiology/session, radiology/cardiac]
 ---
 
-# Cardiac: Cardiac metastases and where cardiac masses live
+# Cardiac: Cardiac metastases, where cardiac masses live
 
-⏱ about 12 minutes · Session 388 of 398 · Thu Jun 22, 2028 · Full notes: [[Cardiac - Adult cardiac masses#5. Metastases|Metastases]] · [[Cardiac - Adult cardiac masses#6. Where cardiac masses live|Where cardiac masses live]]
+Session 388 of 398 · Thu Jun 22, 2028 · ~8 min · Notes: [[Cardiac - Adult cardiac masses#5. Metastases|Metastases]] · [[Cardiac - Adult cardiac masses#6. Where cardiac masses live|Where cardiac masses live]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections have no image of a metastasis and no images of their own, so the session starts with the core idea. The lookalike images come from earlier sections of the same note.
-
-## The one idea (about 1 min)
-
-Two shortcuts for any cardiac mass:
-
-- **Base rate:** a tumor in the heart is **far more likely to be a metastasis than a primary**, roughly thirty to one, and metastases land mostly on the **outside** of the heart.
-- **Location narrows a cardiac mass faster than signal does.** Ask where it sits, then pick from a short list.
-
-> [!tip] Crack the Core
-> **Read the wording of the question.** *Most common* cardiac metastasis = **lung cancer**, just because lung cancer is common. *Highest rate* of cardiac involvement = **melanoma**, which can seed the myocardium itself.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Metastases (about 3 min)
+## Metastases
 
-Metastases get to the heart by three routes:
+- Mets ~30× more common than primary cardiac tumors
 
 | Route | Example |
 | --- | --- |
-| **Direct spread** from a neighbor in the chest | Lung, breast |
-| **Up a vena cava** into the right atrium | **Renal cell carcinoma** climbing the IVC |
-| **Through the blood** | **Melanoma**, lymphoma |
-
-**The pericardium is by far the commonest site**, and the commonest sign is simply a **pericardial effusion**.
+| Direct extension | Lung, breast |
+| Via SVC/IVC | RCC up IVC (also HCC, adrenal carcinoma) |
+| Hematogenous | Melanoma, lymphoma |
 
 > [!tip] Crack the Core
-> In metastatic disease the **pericardium** is where to look. An **effusion** is the usual finding, and **pericardial thickening** tells you the tumor has invaded.
+> Most common cardiac met = lung (pericardium, epicardium); highest % involvement = melanoma (myocardium)
 
-### Who comes up the IVC
-
-When a filling defect climbs the **IVC into the right atrium**, think of the abdominal tumors that grow inside veins: **renal cell carcinoma** first, then **hepatocellular** and **adrenal carcinoma**.
+> [!tip] Crack the Core
+> Pericardium = commonest site; effusion = commonest sign; thickening = invasion
 
 ---
 
-## Where cardiac masses live (about 2 min)
+## Where cardiac masses live
 
-| Location | Think first of |
+| Location | Usual suspects |
 | --- | --- |
-| **Any chamber** | Thrombus, metastasis, lipoma, hemangioma |
-| **Left atrium** | **Myxoma**; the non-angio sarcomas (spindle cell, osteo-, leiomyo-, undifferentiated) |
-| **Right atrium** | **Angiosarcoma**, lymphoma |
-| **Pericardium** | Pericardial cyst, metastases, mesothelioma |
-| **Myocardium** | Fibroma, rhabdomyoma (children), metastases |
-| **Valves** | **Papillary fibroelastoma**, vegetations |
+| Any chamber | Thrombus, mets, lipoma, hemangioma |
+| Left atrium | Myxoma; spindle cell, osteo-, undifferentiated, leiomyosarcoma |
+| Right atrium | Angiosarcoma, lymphoma |
+| Pericardium | Pericardial cyst, mets, mesothelioma |
+| Myocardium | Fibroma, rhabdomyoma (peds), mets |
+| Valves | Papillary fibroelastoma, vegetations |
+
+**CTC chart**
+
+| | Myxoma | Fibroelastoma | Angiosarcoma | Metastasis | Thrombus |
+| --- | --- | --- | --- | --- | --- |
+| Claim | Commonest adult primary | Commonest valve tumor | Commonest adult primary malignancy | Commonest tumor | Commonest "mass" |
+| Story | 30–60, emboli, syncope; young = Carney | 50–60, incidental, stroke/TIA | Right HF, tamponade | Lung, melanoma | AF, prior MI |
+| Site | Septum → LA | Aortic valve | RA, pericardium | Pericardium | LAA, LV apex |
+| Look | ~1/4 calcify; ball on stalk | Under 1 cm, mobile | Large, heterogeneous | Effusion, nodularity | Layering, no stalk |
+| Key | Prolapses through mitral valve | Spares free edge | Pericardial nodules + effusion | Thickening = invasion | No enhancement |
 
 > [!tip] Crack the Core
-> The classic left atrial mass is a **"ball on a stalk" attached to the interatrial septum**: a myxoma. It **enhances**, which is how you tell it from a thrombus.
-
-### The pair people mix up, LHIS vs lipoma
-
-Both are fat. **LHIS** is common, has **no capsule**, is a **dumbbell over 2 cm** that spares the fossa ovalis, and can be **hot on PET** from brown fat. A **lipoma** is round and **encapsulated**, usually in the right atrium, and if it sits in the septum it **doesn't spare** the fossa ovalis.
-
-> [!tip] Crack the Core
-> **Vegetation vs fibroelastoma:** vegetations sit on the **free edges** of the leaflets; a fibroelastoma doesn't. Fibroelastomas are very mobile on cine and commonly cause **stroke or TIA**.
+> Peds: rhabdomyoma (commonest fetal/infant, TS, ventricle, T2 bright, regresses) vs fibroma (septum, T1/T2 dark, enhances)
 
 ---
 
-## Lookalikes, CTC's cardiac mass chart by location (about 4 min)
+## Lookalikes: cardiac mass by location
 
-The "claims to fame" that get tested side by side, one location per row. There is no metastasis image, so that row is text only. Cover the right two columns and name the mass, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Metastasis** (pericardium) | **Most common cardiac tumor.** Pericardial effusion and nodularity; a **thickened pericardium means invasion**. |
-| ![[CR p535 fig2.jpg\|240]] | **Thrombus** (any chamber) | **Most common mass.** LA appendage in AF or LV apex after MI; layers, no stalk. Can hang from the septum, as here, but stays **dark after contrast**. |
-| ![[CR p535 fig4.jpg\|240]] | **Myxoma** (left atrium) | **Most common benign primary** in adults. Smooth round ball on a stalk tethered to the septum at the fossa ovalis. T2 bright, heterogeneous patchy LGE; often calcifies; can swing through the mitral valve. |
-| ![[CR p536 fig3.jpg\|240]] | **Papillary fibroelastoma** (valve) | **Most common valve tumor.** Tiny (<1 cm), mobile, on a stalk from an **aortic cusp**; low T2; stroke or TIA. |
-| ![[CR p538 fig1.jpg\|240]] | **Angiosarcoma** (right atrium) | **Most common primary malignancy** in adults. Big, mixed-signal right atrial mass with pericardial disease; FDG-hot on PET. |
-| ![[CR p536 fig2.jpg\|240]] | **Lipomatous hypertrophy of the septum** | Fat density in the interatrial septum; **spares the fossa ovalis** (dumbbell). Not a tumor; leave it alone. |
+| — | **Metastasis** | Pericardial effusion, nodularity, thickening |
+| ![[CR p535 fig2.jpg\|240]] | **Thrombus** | Septum-attached RA mass, no enhancement |
+| ![[CR p535 fig4.jpg\|240]] | **Myxoma** | LA mass on septum (arrow) |
+| ![[CR p536 fig3.jpg\|240]] | **Fibroelastoma** | Pedunculated lesion on noncoronary cusp |
+| ![[CR p538 fig1.jpg\|240]] | **Angiosarcoma** | Lobulated RA wall mass into tricuspid valve, epicardial fat |
+| ![[CR p536 fig2.jpg\|240]] | **LHIS** | Septal fat along right heart border |
 
-*Images: Core Radiology 2e, pp. 535–536, 538.*
+*CR 2e pp535–536, 538*
 
----
+## Lookalikes: fat in the septum
 
-## Check yourself (about 2 min)
-
-> [!question]- Which cancer most often spreads to the heart, and which has the highest percentage of cardiac involvement?
-> **Lung** most often (because it is common); **melanoma** has the highest rate.
-
-> [!question]- Tumor thrombus extends from the IVC into the right atrium. Name the classic primary.
-> **Renal cell carcinoma**; hepatocellular and adrenal carcinoma can do the same.
-
-> [!question]- A patient with known cancer has a new pericardial effusion and a thickened pericardium. What does the thickening suggest?
-> **Pericardial invasion** by metastatic disease; the pericardium is the commonest site of cardiac metastasis.
-
-> [!question]- A 7 mm mobile lesion on a stalk from the aortic side of an aortic cusp in a patient with a TIA. Diagnosis?
-> **Papillary fibroelastoma**, the commonest valve tumor; it embolizes, so it is resected.
-
-> [!question]- Bilobed septal fat that spares the fossa ovalis and is mildly FDG-avid. What is it?
-> **Lipomatous hypertrophy of the interatrial septum**; the uptake is brown fat, and it needs no treatment.
-
-> [!question]- Which two masses favor the right atrium?
-> **Angiosarcoma** and **lymphoma** (and lipomas usually sit there too).
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **LHIS** | Dumbbell over 2 cm, spares fossa ovalis, no capsule, PET hot |
+| — | **Lipoma** | Round, encapsulated, RA; does not spare fossa ovalis |
 
 ---
 
-Want more? Read the full [[Cardiac - Adult cardiac masses#5. Metastases|metastases section]] and [[Cardiac - Adult cardiac masses#6. Where cardiac masses live|location table]], review [[Cardiac - Adult cardiac masses#3. Benign primary tumors|benign primary tumors]], or try the [[Cardiac - Adult cardiac masses#7. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Commonest cardiac met source; highest % involvement?
+> Lung; melanoma
+
+> [!question]- IVC tumor thrombus into RA: classic primary?
+> RCC (also HCC, adrenal carcinoma)
+
+> [!question]- Known cancer, new effusion + thickened pericardium?
+> Pericardial invasion
+
+> [!question]- 7 mm mobile stalked lesion on aortic cusp, TIA?
+> Papillary fibroelastoma (embolic; resection)
+
+> [!question]- Bilobed septal fat sparing fossa ovalis, mildly FDG-avid?
+> LHIS (brown fat)
+
+> [!question]- Masses favoring RA?
+> Angiosarcoma, lymphoma
+
+> [!question]- Commonest valve tumor?
+> Papillary fibroelastoma
+
+> [!question]- Commonest adult primary cardiac malignancy?
+> Angiosarcoma

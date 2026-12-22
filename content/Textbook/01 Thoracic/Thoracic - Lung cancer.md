@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-thoracic]
 ---
 *Chapter 1 · Thoracic — section 5 of 11*
 
-← [[Thoracic - Pulmonary edema and ICU imaging|1.4 Pulmonary edema and ICU imaging]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Pulmonary vascular disease|1.6 Pulmonary vascular disease]] →
+← [[Thoracic - Pulmonary edema and ICU imaging|1.4 Pulmonary edema and ICU imaging]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Lung cancer - Questions|Practice questions]] · [[Thoracic - Pulmonary vascular disease|1.6 Pulmonary vascular disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Thoracic]] · Index: [[Catalog/CR 01 - Thoracic Imaging#Lung cancer|Core Rad]] · [[Catalog/CTC1 - Thoracic|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Thoracic]] · Index: [[Catalog/CR 01 - Thoracic Imaging#Lung cancer|Core Rad]] · [[Catalog/CTC1 - Thoracic|CTC]] · Questions: [[Thoracic - Lung cancer - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - **Benign calcification patterns:** diffuse (solid), laminated, central, and **popcorn (hamartoma)**. Eccentric or stippled calcification is suspicious. **Fat in a nodule = hamartoma (benign).**
@@ -55,7 +55,7 @@ Lung cancer is the **leading cause of cancer death in the United States**. Count
 > **Pack-years = packs per day × years smoked.** **20 pack-years** is the threshold that qualifies a patient for screening.
 
 > [!pearl] Pearl · Crack the Core
-> Testable distribution trivia: lung cancer is **1.5× more common on the right** and **70% are in the upper lobes**. The exception is **pulmonary fibrosis**, where cancers tend to be **peripheral and basal** (where the fibrosis is).
+> Lung cancer is **1.5× more common on the right** and **70% are in the upper lobes**. The exception is **pulmonary fibrosis**, where cancers tend to be **peripheral and basal** (where the fibrosis is).
 
 ---
 
@@ -98,7 +98,7 @@ A **solitary pulmonary nodule** is a well-defined round or oval lesion **≤3 cm
 - **Subsolid nodules** (pure ground glass or part-solid) are more likely to be malignant than solid ones.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Ground glass vs consolidation** is a favorite definition question. **Ground glass preserves** the vessel and bronchial markings; **consolidation obscures** them.
+> **Ground glass preserves** the vessel and bronchial markings; **consolidation obscures** them.
 
 > [!figure] Figure 5.2
 > ![[CTC1 p63 d1.jpg|520]]
@@ -167,7 +167,7 @@ Crack the Core's abbreviated table for **solid** nodules:
 - **More than ~5 nodules makes cancer statistically less likely** (think old infection or metastases).
 
 > [!nextstep] Next step · Crack the Core
-> **Gamesmanship:** the laziest possible chest question is "here is a nodule of size X, what is the follow-up?" Know the Fleischner cut points (**<6, 6–8, >8 mm**) cold.
+> Fleischner cut points: **<6, 6–8, >8 mm**.
 
 ### Lung cancer screening (Lung-RADS)
 **Low-dose CT screening** is recommended for adults **aged 50–80** with a **20 pack-year** history who **currently smoke or quit within 15 years** (USPSTF). It is one of the rare screening programs that clearly lowers mortality (NELSON trial: about 25% lower lung cancer mortality).
@@ -322,7 +322,7 @@ Usually a **large (>4 cm), peripheral solid mass** with irregular margins and so
 | Prognosis | Excellent | Worse |
 
 > [!pearl|margin] Pearl · Crack the Core
-> For multiple choice, carcinoid has **no association with smoking**. **Up to ~25% are cold on FDG PET**, so an **octreotide (somatostatin receptor) scan** is the better way to find it.
+> Carcinoid has **no association with smoking**. **Up to ~25% are cold on FDG PET**, so an **octreotide (somatostatin receptor) scan** is the better way to find it.
 
 > [!pearl] Pearl · Crack the Core
 > Carcinoid syndrome from a **bronchial** carcinoid damages the **left-sided valves (mitral and aortic)**, the opposite of GI carcinoid, which hits the **right side** (tricuspid and pulmonic). Bronchial carcinoid metastasizing to the eye goes to the **uvea**; GI carcinoid goes to the extraocular muscles.
@@ -378,7 +378,7 @@ Lung involvement by systemic Hodgkin or non-Hodgkin lymphoma. **Much more common
 > **New lung nodules in the first year after transplant = PTLD** until proven otherwise. Late cases (>1 year) behave more aggressively.
 
 ### Kaposi sarcoma vs lymphoma in AIDS
-- **Kaposi sarcoma** is the **most common lung tumor in AIDS** (CD4 <200). It favors the tracheobronchial mucosa and perihilar lung. **Buzzword: "flame-shaped" perihilar opacities.** Bloody pleural effusions are common. Patients often look much better than their lungs do.
+- **Kaposi sarcoma** is the **most common lung tumor in AIDS** (CD4 <200). It favors the tracheobronchial mucosa and perihilar lung. **Buzzword: "flame-shaped" perihilar opacities.** Bloody pleural effusions are common.
 - **AIDS-related lymphoma** is second. It is a high-grade NHL linked to EBV, seen with **CD4 <100**, most often as **multiple peripheral nodules (1–5 cm)**, plus effusions and adenopathy.
 
 <div class="tbl-cap"><b>Table 5.9</b></div>
@@ -424,7 +424,7 @@ A **superior sulcus tumor** is a lung cancer at the **lung apex**. On a radiogra
 > Superior sulcus tumor: chest radiograph (top image) shows nearly imperceptible increased opacity in the right apex (arrow). A superior sulcus mass is clearly evident on CT (bottom image, arrows), with encasement of the vasculature and effacement of the superior mediastinal fat. <span class="fig-src">Core Radiology, p. 42</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Shoulder pain" in the question stem is the hint.** **MRI** is the staging tool of choice because it shows the **brachial plexus**. Usual contraindications to resection: **>50% vertebral body invasion**, spinal canal invasion, **brachial plexus involvement at C8 or higher**, **phrenic nerve involvement (diaphragm paralysis)**, and distant metastases.
+> **Shoulder pain** is a clue. **MRI** is the staging tool of choice because it shows the **brachial plexus**. Usual contraindications to resection: **>50% vertebral body invasion**, spinal canal invasion, **brachial plexus involvement at C8 or higher**, **phrenic nerve involvement (diaphragm paralysis)**, and distant metastases.
 
 > [!note] Where the books differ
 > Core Radiology says a superior sulcus tumor is a **T3** tumor. Crack the Core splits it: **T3 if it only involves the T1–T2 roots**, **T4 if it involves C8 or higher** (or vertebral body, canal, or subclavian vessels).
@@ -444,7 +444,7 @@ Crack the Core sorts lung metastases into three groups:
 - **Lymphangitic carcinomatosis:** the most common cause of **unilateral** lymphangitic spread is **lung cancer itself**. Extrathoracic culprits: **breast, stomach, pancreas, prostate**. Septa are thickened but the lobule is **not distorted** (unlike fibrosis).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Feeding vessel sign** (a pulmonary vessel leading into a nodule) on multiple choice = **hematogenous metastases or septic emboli**.
+> **Feeding vessel sign** (a pulmonary vessel leading into a nodule) = **hematogenous metastases or septic emboli**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A new nodule in a patient with head and neck cancer is more likely a new lung primary than a metastasis**, because the two share risk factors.
@@ -497,10 +497,10 @@ Station numbers to know: 1 supraclavicular (low cervical), 2 upper paratracheal,
 | Surgery | Resectable (worse prognosis, same management) | Often not resectable; depends on extent | **Not resectable** |
 
 > [!pearl] Pearl · Crack the Core
-> **The most testable nodal boundary is station 1 (N3) vs station 2 (N2):** the line is the **top of the manubrium / lower clavicles**. Above it is supraclavicular (N3, unresectable); below it is upper paratracheal (N2).
+> **Station 1 (N3) vs station 2 (N2):** the line is the **top of the manubrium / lower clavicles**. Above it is supraclavicular (N3, unresectable); below it is upper paratracheal (N2).
 
 > [!nextstep] Next step · Crack the Core
-> **CT is unreliable for nodal staging; PET-CT is far better**, which is why nearly every surgical candidate gets a PET. Trivia: **prevascular (station 3a) nodes can't easily be reached by mediastinoscopy.**
+> **CT is unreliable for nodal staging; PET-CT is far better**, which is why nearly every surgical candidate gets a PET. **Prevascular (station 3a) nodes can't easily be reached by mediastinoscopy.**
 
 ### M (metastasis)
 - **M0:** no metastases.
@@ -514,7 +514,7 @@ Station numbers to know: 1 supraclavicular (low cervical), 2 upper paratracheal,
 - **Stage IV** is generally not operated on, except sometimes for a **solitary adrenal or brain metastasis**.
 
 > [!pearl] Pearl · Crack the Core
-> Findings that make a tumor unresectable on the exam: **N3 nodes** (or bulky N2), **malignant effusion**, **multilobar disease**, and for lobectomy specifically, **growth across a fissure**, invasion of the main bronchus or central pulmonary vessels, or involvement of both upper and lower lobe bronchi.
+> Findings that make a tumor unresectable: **N3 nodes** (or bulky N2), **malignant effusion**, **multilobar disease**, and for lobectomy specifically, **growth across a fissure**, invasion of the main bronchus or central pulmonary vessels, or involvement of both upper and lower lobe bronchi.
 
 ### Staging examples
 
@@ -544,7 +544,7 @@ Station numbers to know: 1 supraclavicular (low cervical), 2 upper paratracheal,
 ## 9. After treatment (CTC)
 *CTC p. 71*
 
-Core Radiology doesn't cover this part, but Crack the Core has a few easy-to-test points.
+Core Radiology doesn't cover this part.
 
 ### Surgery
 **Wedge resection** can be considered for a peripheral stage I tumor **<2 cm** (it saves lung). Tumors **>3 cm** generally get a **lobectomy**.
@@ -608,4 +608,4 @@ After a pneumonectomy the empty space **slowly fills with fluid**, so the air-fl
 
 ---
 
-← [[Thoracic - Pulmonary edema and ICU imaging|1.4 Pulmonary edema and ICU imaging]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Pulmonary vascular disease|1.6 Pulmonary vascular disease]] →
+← [[Thoracic - Pulmonary edema and ICU imaging|1.4 Pulmonary edema and ICU imaging]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Lung cancer - Questions|Practice questions]] · [[Thoracic - Pulmonary vascular disease|1.6 Pulmonary vascular disease]] →

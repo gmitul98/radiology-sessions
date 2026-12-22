@@ -7,143 +7,154 @@ id: M348
 system: MSK
 topics: ["Elbow trauma", "Forearm fracture-dislocations"]
 parts: [S22, S50]
-minutes: 14
+minutes: 10
 knowledge: "[[MSK - Elbow and forearm]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Elbow trauma, forearm fracture-dislocations and distal radius fractures
+# MSK: Elbow trauma, forearm fracture-dislocations, distal radius
 
-⏱ about 14 minutes · Session 333 of 398 · Tue Apr 4, 2028 · Full notes: [[MSK - Elbow and forearm#1. Elbow dislocation and the terrible triad|Terrible triad]] · [[MSK - Elbow and forearm#2. Radial head fracture and the fat pad sign|Radial head and fat pads]] · [[MSK - Elbow and forearm#3. Forearm fracture-dislocations|Forearm fracture-dislocations]] · [[MSK - Elbow and forearm#4. Distal radius fractures|Distal radius]]
+Session 333 of 398 · Tue Apr 4, 2028 · ~10 min · Notes: [[MSK - Elbow and forearm#1. Elbow dislocation and the terrible triad|Terrible triad]] · [[MSK - Elbow and forearm#2. Radial head fracture and the fat pad sign|Radial head and fat pads]] · [[MSK - Elbow and forearm#3. Forearm fracture-dislocations|Forearm fracture-dislocations]] · [[MSK - Elbow and forearm#4. Distal radius fractures|Distal radius]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-An adult fell on an outstretched hand and can't fully extend the elbow. Lateral radiograph:
+**Case 1.** Adult. Lateral elbow radiograph.
 
 ![[CR p1066 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the two arrows pointing to?
-2. Which of the two is the more specific finding?
-3. What injury do you presume in an adult?
-4. If you can't see a fracture, what next?
+Arrows? More specific sign? Presumed injury? No fracture seen → next?
 
-> [!success]- Answer (tap to open)
-> **Elbow effusion with a lifted fat pad: radial head fracture.**
-> 1. The **yellow arrow** (front) is the anterior fat pad pushed forward into a triangle, the **sail sign**. The **red arrow** (back) is a displaced **posterior fat pad**.
-> 2. The **posterior fat pad.** It hides in the olecranon fossa and should never be seen, so seeing it nearly means a fracture. A thin anterior fat pad can be normal.
-> 3. **Radial head fracture**, the most common elbow fracture in adults. The frontal view in this patient showed a nondisplaced radial head fracture.
-> 4. **Radial head views or CT.**
+> [!success]- Answer
+> **Effusion with elevated fat pads → radial head fracture**
+> - Yellow: anterior fat pad lifted (**sail sign**); red: posterior fat pad displaced
+> - Posterior fat pad more specific (normally hidden in olecranon fossa); thin anterior pad can be normal
+> - Radial head = commonest adult elbow fx; frontal showed nondisplaced fx
+> - Next: radial head views or CT
 >
-> *Image: Core Radiology 2e, p. 1066*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/radial-head-fracture-16)
+> *CR 2e p1066* · [Radiopaedia](https://radiopaedia.org/cases/radial-head-fracture-16)
 
 ---
 
-## The one idea (about 1 min)
+## Elbow dislocation and terrible triad
 
-**Find one injury, then look for the second.** At the elbow, a visible posterior fat pad means an effusion, which means a fracture until proven otherwise (usually the radial head); if the elbow also dislocated, hunt for the **coronoid**. In the forearm, the radius and ulna form a **ring**, like the pelvis: snap a ring and it breaks in two places, so **one forearm fracture usually comes with a second fracture or a dislocation**. When you find a shaft fracture, image the joint at the other end.
+- 2nd most dislocated adult joint (after shoulder); nearly always **posterior**
+- Starts **laterally**: **LUCL** (cradles radial head, lateral epicondyle → ulna) tears first
+- Associated fx: radial head, coronoid
+- **Terrible triad** = posterior dislocation + radial head fx + coronoid fx; poor outcome
+- Radial head fx + instability → **CT** (any coronoid fx = unstable)
 
 > [!tip] Crack the Core
-> **"Posterior is positive, posterior is position-dependent."** The posterior fat pad is the specific sign, but it can look falsely lifted if the lateral isn't a true 90° flexed lateral.
-
----
-
-## Elbow dislocation and the terrible triad (about 3 min)
-
-The elbow is the **second most commonly dislocated adult joint**, nearly always **posterior**. The injury starts **laterally**, with the **LUCL** (which cradles the radial head), and spreads around the joint. If the elbow dislocated or is unstable, get **CT**: even a tiny coronoid fracture makes the elbow unstable and completes the **terrible triad** (posterior dislocation + radial head fracture + coronoid fracture). It does badly and is usually surgical.
+> PLRI sequence: LUCL tear → perched (coronoid on trochlea) → full posterior dislocation; medial UCL last
 
 > [!tip] Crack the Core
-> **Posterolateral rotatory instability** happens in order: **LUCL tear, then partial dislocation (coronoid perched on the trochlea), then full posterior dislocation**, with the medial UCL torn last.
+> Capitellum fx associated with posterior dislocation; usual partners = radial head + coronoid
 
 ---
 
-## Radial head fracture and the fat pad sign (about 1 min)
+## Radial head fracture and fat pads
 
-The **most common adult elbow fracture**, often **nondisplaced** and subtle; the effusion on the lateral is the clue. If the fracture is **comminuted**, look at the wrist too (Essex-Lopresti, below).
-
----
-
-## Forearm fracture-dislocations (about 3 min)
+- Commonest adult elbow fx; often nondisplaced, subtle
+- Posterior fat pad visible → nearly diagnostic of fx
+- Sail sign (anterior) → less specific
+- Fat pad sign, no fx → radial head view or CT
 
 > [!tip] Crack the Core
-> **Next step for a forearm fracture: image the joint at the other end.** **Ulna fracture → elbow film** (Monteggia). **Radius fracture → wrist film** (Galeazzi). Mnemonic **MUGR**: Monteggia = Ulna, Galeazzi = Radius; the *other* bone dislocates.
-
-- **Monteggia:** ulnar shaft fracture + **radial head dislocation**. Mostly children; check the radiocapitellar line.
-- **Galeazzi:** distal-third radius fracture + **DRUJ dislocation**. Adults; unstable, usually fixed.
-- **Essex-Lopresti:** **radial head fracture** + **interosseous membrane tear** + **DRUJ dislocation**.
+> "Posterior is positive, posterior is position-dependent": false elevation if not true 90° flexed lateral
 
 ---
 
-## Distal radius fractures (about 2 min)
+## Forearm fracture-dislocations
 
-- **Colles:** **dorsal angulation**, classic "dinner fork." FOOSH in an older woman; ulnar styloid often broken too. The classic Colles is **extra-articular**; Core Radiology calls it usually intra-articular, but standard teaching and Crack the Core use the extra-articular definition.
-- **Smith:** the **reverse Colles**: **volar** angulation. Type II is intra-articular (a "reverse Barton").
-- **Barton:** intra-articular **rim fracture** with **radiocarpal subluxation**; usually surgical.
-- **Chauffeur (Hutchinson):** **radial styloid** fracture into the joint; check for **scapholunate** injury.
-- **Volar tilt:** normally about **11°** on a true lateral. Most surgeons won't accept tilt past neutral.
+- Radius + ulna = ring → one fx usually means second fx or dislocation
+
+| | Monteggia | Galeazzi | Essex-Lopresti |
+| --- | --- | --- | --- |
+| Fracture | Proximal/mid ulna | Distal third radius | Radial head |
+| Dislocation | Radial head (elbow) | Distal ulna (DRUJ) | DRUJ + interosseous membrane tear |
+| Patient | Child | Adult | Adult, fall from height |
+| Extra view | Elbow | Wrist | Wrist |
+
+- Monteggia: radial head dislocates toward ulnar fx apex (usually anterior); rare in adults; check radiocapitellar line
+- Essex-Lopresti: whole forearm unstable; comminuted radial head fx → check wrist
 
 > [!tip] Crack the Core
-> **Colles is the classic fracture of an older woman with osteoporosis.** In an **older man with a Colles fracture, the next step is a DEXA scan.**
+> Forearm fx → image other joint: ulna fx → elbow; radius fx → wrist. MUGR: Monteggia = Ulna, Galeazzi = Radius; other bone dislocates
 
 ---
 
-## Lookalikes (about 4 min)
+## Distal radius fractures
 
-### The elbow dislocation family
+| | Colles | Smith | Barton | Chauffeur |
+| --- | --- | --- | --- | --- |
+| Displacement | Dorsal | Volar | Dorsal (classic) or volar (reverse) rim | Radial styloid |
+| Intra-articular | Variable | I no; II yes (reverse Barton) | Yes + radiocarpal subluxation | Yes |
+| Remember | Dinner fork, DEXA | Carpal tunnel | Surgical (redislocates) | Scapholunate injury |
 
-Cover the right two columns and name it, then check.
+- Colles: commonest distal forearm injury; FOOSH; ulnar styloid fx ~50%
+- CR: Colles usually intra-articular; CTC/standard: classic Colles extra-articular
+- Smith type I (extra-articular transverse) most common
+- Barton: CTC → volar (reverse) type more common
+- Volar tilt ~11° on true lateral; past neutral usually unacceptable
+- True lateral: pisiform palmar cortex midway between scaphoid and capitate palmar cortices
 
-| Image | Diagnosis | What gives it away |
+> [!tip] Crack the Core
+> Colles = older woman, osteoporosis; older man with Colles → DEXA
+
+> [!tip] Crack the Core
+> Smith healed with volar displacement → carpal tunnel syndrome
+
+> [!tip] Crack the Core
+> Chauffeur fx → scapholunate dissociation, perilunate dislocation
+
+---
+
+## Lookalikes: elbow dislocation family
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1066 fig2.jpg\|240]] | **Radial head fracture** | Often **nondisplaced** and subtle (arrow); the effusion on the lateral is the clue. Most common adult elbow fracture. |
-| ![[CR p1065 fig2.jpg\|240]] | **Coronoid fracture** | Displaced fragment off the **front of the ulna** under the trochlea (arrow), best on sagittal CT. Same patient as the triad below. Any size makes the elbow unstable. |
-| ![[CR p1065 fig1.jpg\|240]] | **Terrible triad** | **Posterior dislocation** (humerus perched on the coronoid, top) + **radial head fracture** (red arrow, bottom) + **coronoid fracture**. Does badly; usually surgical. |
-| ![[CR p1065 fig3.jpg\|240]] | **Posterior elbow dislocation** | Second most commonly dislocated adult joint. The drawing shows where it starts, **laterally**: the **LUCL** tears first, then the injury spreads around the joint. |
+| ![[CR p1066 fig2.jpg\|240]] | **Radial head fx** | Nondisplaced, subtle; effusion on lateral |
+| ![[CR p1065 fig2.jpg\|240]] | **Coronoid fx** | Sagittal CT: displaced anterior ulnar fragment |
+| ![[CR p1065 fig1.jpg\|240]] | **Terrible triad** | Humerus perched on coronoid + radial head fx + coronoid fx |
+| ![[CR p1065 fig3.jpg\|240]] | **Posterior dislocation (LUCL)** | Lateral start; LUCL tears first |
 
-### Forearm and distal radius
+## Lookalikes: forearm and distal radius
 
-| Image | Injury | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1066 fig3.jpg\|240]] | **Monteggia** | **Ulnar shaft fracture** (yellow) + **radial head dislocation** at the elbow (red). Mostly children. |
-| ![[CR p1067 fig2.jpg\|240]] | **Galeazzi** | **Distal-third radius fracture** (yellow) + **distal ulna dislocated at the DRUJ** (red). Adults; unstable, usually fixed. |
-| — | **Essex-Lopresti** | **Radial head fracture** + **interosseous membrane tear** + **DRUJ dislocation**. Check the wrist with any comminuted radial head fracture. |
-| ![[CTC2 p21 d1 crop.jpg\|240]] | **Colles** | Distal radius with **dorsal angulation**, classic "dinner fork." |
-| — | **Smith** | **Volar** angulation, the reverse Colles. |
+| ![[CR p1066 fig3.jpg\|240]] | **Monteggia** | Mid ulnar fx + radial head dislocation |
+| ![[CR p1067 fig2.jpg\|240]] | **Galeazzi** | Distal-third radius fx + distal ulna dislocation |
+| — | **Essex-Lopresti** | Radial head fx + IOM tear + DRUJ dislocation |
+| ![[CTC2 p21 d1 crop.jpg\|240]] | **Colles** | Dorsal displacement, dinner fork |
+| — | **Smith** | Volar angulation |
 
-*Images: Core Radiology 2e, pp. 1065–1067; Crack the Core Vol 2, p. 21.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- An adult's lateral elbow shows a lifted anterior fat pad and a visible posterior fat pad, but no fracture.
-> **Occult fracture, most likely the radial head.** Get radial head views or CT.
-
-> [!question]- A reduced posterior elbow dislocation; CT shows a radial head fracture and a tiny coronoid tip fracture.
-> **Terrible triad.** The coronoid fracture makes it unstable, however small.
-
-> [!question]- A child's forearm film shows an angulated ulnar shaft fracture. What next?
-> **Dedicated elbow radiographs** to look for a radial head dislocation (Monteggia); check the radiocapitellar line.
-
-> [!question]- Distal third radius fracture with the ulnar head displaced at the wrist.
-> **Galeazzi fracture-dislocation.** Unstable; usually surgical.
-
-> [!question]- After a fall from height, a comminuted radial head fracture and wrist pain.
-> Suspect **Essex-Lopresti**: image the wrist for DRUJ dislocation; the interosseous membrane is torn.
-
-> [!question]- A 70-year-old man has a dorsally angulated distal radius fracture after a fall. Diagnosis and next step?
-> **Colles fracture; DEXA scan** for osteoporosis.
-
-> [!question]- A radial styloid fracture runs into the radiocarpal joint. Name it, and what else do you check?
-> **Chauffeur (Hutchinson) fracture**; look for a **scapholunate** ligament injury.
+*CR 2e pp1065–1067; CTC2 p21*
 
 ---
 
-Want more? Read the full [[MSK - Elbow and forearm#1. Elbow dislocation and the terrible triad|terrible triad]], [[MSK - Elbow and forearm#2. Radial head fracture and the fat pad sign|radial head]], [[MSK - Elbow and forearm#3. Forearm fracture-dislocations|forearm fracture-dislocations]] and [[MSK - Elbow and forearm#4. Distal radius fractures|distal radius]] sections, or go on to [[MSK - Elbow and forearm#5. The pediatric elbow|the pediatric elbow]].
+## Check yourself
+
+> [!question]- Adult lateral: sail sign + visible posterior fat pad, no fx?
+> Occult radial head fx; radial head views or CT
+
+> [!question]- Reduced posterior dislocation; CT: radial head fx + tiny coronoid tip fx?
+> Terrible triad; unstable regardless of fragment size
+
+> [!question]- Child, angulated ulnar shaft fx. Next?
+> Elbow series; radiocapitellar line (Monteggia)
+
+> [!question]- Distal-third radius fx, ulnar head displaced at wrist?
+> Galeazzi
+
+> [!question]- Fall from height, comminuted radial head fx, wrist pain?
+> Essex-Lopresti; image wrist (DRUJ)
+
+> [!question]- Older man, dorsally angulated distal radius fx. Dx, next?
+> Colles; DEXA
+
+> [!question]- Radial styloid fx into radiocarpal joint. Name, check?
+> Chauffeur (Hutchinson); scapholunate injury

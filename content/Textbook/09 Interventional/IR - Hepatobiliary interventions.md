@@ -62,7 +62,7 @@ The needle goes through a hepatic vein, so **the liver capsule is never puncture
 > Transjugular liver biopsy: sheath from the right internal jugular vein down the IVC into the right hepatic vein, where the biopsy needle is angled into the parenchyma. <span class="fig-src">Crack the Core, p. 400</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Go transjugular for severe coagulopathy, massive ascites**, failed percutaneous biopsy, massive obesity, mechanical ventilation, or when another vascular procedure (TIPS, pressures) is needed. **Right IJ is best.** Biopsy from the **right hepatic vein angled anteriorly**; never biopsy anteriorly from the middle hepatic vein (capsular perforation). Bonus: you can measure hepatic venous pressures.
+> **Go transjugular for severe coagulopathy, massive ascites**, failed percutaneous biopsy, massive obesity, mechanical ventilation, or when another vascular procedure (TIPS, pressures) is needed. **Right IJ is best.** Biopsy from the **right hepatic vein angled anteriorly**; never biopsy anteriorly from the middle hepatic vein (capsular perforation). Hepatic venous pressures can be measured.
 
 <div class="tbl-cap"><b>Table 80.1</b></div>
 
@@ -98,7 +98,7 @@ Less common: percutaneous stone treatment (endoscopy is usually used) and pre-pl
 > Normal biliary anatomy (~57%): the vertical right anterior duct (segments 5 and 8) and horizontal right posterior duct (segments 6 and 7) join to form the right hepatic duct, which joins the left to form the common hepatic duct. <span class="fig-src">Crack the Core, p. 393</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Most common variant: the right posterior duct drains into the left hepatic duct.** Second: **trifurcation** of the right anterior, right posterior, and left ducts. Matters because one drain may (or may not) drain the whole liver.
+> **Most common variant: the right posterior duct drains into the left hepatic duct.** Second: **trifurcation** of the right anterior, right posterior, and left ducts. One drain may (or may not) drain the whole liver.
 
 ### Right-sided access
 - **Right midaxillary line, two-puncture technique.** Insert the needle **just over the top of a rib**, because the intercostal neurovascular bundle runs under each rib.
@@ -167,7 +167,7 @@ Less common: percutaneous stone treatment (endoscopy is usually used) and pre-pl
 > **"Rigors after the injection" = cholangitis/biliary sepsis from injecting too forcefully** into an obstructed system. Next steps: resuscitate, **place a drain**, and tell the primary team or ICU.
 
 > [!nextstep] Next step · Crack the Core
-> **Next-step scenarios:** right-sided access with no filling of the left ducts → **roll the patient right side up** (the right ducts are dependent) before calling an obstruction. Expecting stones → **dilute the contrast** (200–250 mg/mL) so it doesn't hide filling defects. Can't cross the obstruction → **leave an external pigtail drain and try again in ~48 hours** when the edema settles.
+> Right-sided access with no filling of the left ducts → **roll the patient right side up** (the right ducts are dependent) before calling an obstruction. Expecting stones → **dilute the contrast** (200–250 mg/mL) so it doesn't hide filling defects. Can't cross the obstruction → **leave an external pigtail drain and try again in ~48 hours** when the edema settles.
 
 ---
 
@@ -266,7 +266,7 @@ All of these must be true:
 > **Leave the tube in until the tract matures even if symptoms resolve right away**, or the patient gets a bile leak. Confirm a patent cystic duct with a cholangiogram, and many centers **clamp the tube for 48 hours** before pulling it to prove internal drainage works.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Sneaky trap: Chilaiditi syndrome** (bowel interposed in front of the liver). Check that bowel isn't in the path; some list it as a contraindication. If the stem stresses **bleeding risk**, pick **transperitoneal**; otherwise pick **transhepatic**. In acalculous cholecystitis with no other sepsis source, cholecystostomy helps about 60% of the time.
+> **Chilaiditi syndrome** (bowel interposed in front of the liver). Check that bowel isn't in the path; some list it as a contraindication. **Bleeding risk** → **transperitoneal**; otherwise **transhepatic**. In acalculous cholecystitis with no other sepsis source, cholecystostomy helps about 60% of the time.
 
 ---
 
@@ -286,7 +286,7 @@ The **corrected sinusoidal gradient** (the hepatic venous pressure gradient) est
 > The **normal portosystemic gradient is 3–6 mm Hg**. Portal hypertension = **portal pressure >10 mm Hg or gradient >5 mm Hg**. Most common cause in North America: **alcohol**. Ultrasound signs: portal vein >1.3 cm, splenic vein >1.2 cm, splenomegaly, ascites, a recanalized umbilical vein, and **slow (<16 cm/s) or reversed portal flow**.
 
 ### Collateral pathways
-When portal pressure rises, portal blood finds its way back to the systemic veins:
+When portal pressure rises, portal blood returns to the systemic veins via:
 
 <div class="tbl-cap"><b>Table 80.5</b></div>
 
@@ -329,7 +329,7 @@ A **transjugular intrahepatic portosystemic shunt** lowers portal pressure by cr
 - **Severe hepatic encephalopathy**: TIPS makes it worse (ammonia-rich blood skips the liver).
 
 > [!pearl] Pearl · Crack the Core
-> **Numbers to know:** **MELD >18** = high risk of early death after elective TIPS. **Child-Pugh B and C** are risk factors for variceal bleeding. **Simplest prognostic measure: serum bilirubin; >3 mg/dL** raises 30-day mortality after TIPS. Relative contraindications: cavernous transformation of the portal vein, severe encephalopathy, uncontrolled infection.
+> **MELD >18** = high risk of early death after elective TIPS. **Child-Pugh B and C** are risk factors for variceal bleeding. **Simplest prognostic measure: serum bilirubin; >3 mg/dL** raises 30-day mortality after TIPS. Relative contraindications: cavernous transformation of the portal vein, severe encephalopathy, uncontrolled infection.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **The first step of the TIPS is measuring right heart pressure.** If it is elevated (~10–12 mm Hg; normal is about 5), **stop**.
@@ -337,7 +337,7 @@ A **transjugular intrahepatic portosystemic shunt** lowers portal pressure by cr
 ### How TIPS is done
 - Usually the **right hepatic vein is connected to the right portal vein** with a **covered stent**. The right hepatic vein has constant anatomy and tends to be larger than the left.
 - After the hepatic vein is catheterized, **wedged balloon-occlusion CO2 venography** fills the portal veins backward. **CO2 is used because it is ~400 times less viscous than iodinated contrast** and slips through the sinusoids.
-- **Getting into the portal vein is the hardest part.** Then the tract is dilated and stented, aiming for a **portosystemic gradient <12 mm Hg**.
+- After portal vein access, the tract is dilated and stented, aiming for a **portosystemic gradient <12 mm Hg**.
 - Patency is followed with Doppler ultrasound (see the GI chapter).
 
 > [!figure] Figure 80.16

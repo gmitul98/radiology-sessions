@@ -7,7 +7,7 @@ id: M238
 system: Neuro
 topics: ["CT of hemorrhage", "MRI of hemorrhage"]
 parts: [B480, B481]
-minutes: 13
+minutes: 9
 knowledge: "[[Neuro - Intraparenchymal hemorrhage]]"
 done: false
 tags: [radiology/session, radiology/neuro]
@@ -15,140 +15,134 @@ tags: [radiology/session, radiology/neuro]
 
 # Neuro: Dating hemorrhage on CT and MRI
 
-⏱ about 13 minutes · Session 185 of 398 · Tue Aug 31, 2027 · Full notes: [[Neuro - Intraparenchymal hemorrhage#1. CT of hemorrhage|CT of hemorrhage]] · [[Neuro - Intraparenchymal hemorrhage#2. MRI of hemorrhage|MRI of hemorrhage]]
+Session 185 of 398 · Tue Aug 31, 2027 · ~9 min · Notes: [[Neuro - Intraparenchymal hemorrhage#1. CT of hemorrhage|CT of hemorrhage]] · [[Neuro - Intraparenchymal hemorrhage#2. MRI of hemorrhage|MRI of hemorrhage]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-An adult has sudden right-sided weakness and headache. Axial non-contrast CT:
+**Case 1.** Axial noncontrast CT.
 
 ![[CR p693 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the finding, and roughly how old is it by density?
-2. A CTA is done next. What small sign inside the clot would worry you?
-3. What does that sign predict?
+Finding, age by density? Worrying sign on CTA? What it predicts?
 
-> [!success]- Answer (tap to open)
-> **Acute left frontal intraparenchymal hemorrhage, with a CTA spot sign.**
-> 1. A large **hyperdense** hematoma in the left frontal lobe (arrow). Dense blood means **acute**, roughly 1 hour to 3 days old.
-> 2. A **spot sign**: a small bright dot inside the hematoma that is **not connected to any vessel** and was **absent on the plain scan** (red arrow below).
-> 3. **Active bleeding**, so the hematoma is likely to **grow**, and the outcome is worse.
+> [!success]- Answer
+> **Acute left frontal IPH with CTA spot sign**
+> - Hyperdense hematoma = acute (1 h–3 d)
+> - CTA: enhancing focus in clot, separate from vessels, absent on NCCT (red arrow)
+> - = active bleeding → **expansion, poor outcome**
 >
 > ![[CR p693 fig2.jpg|420]]
 >
-> *Images: Core Radiology 2e, p. 693*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/24481/discussion?lang=us)
+> *CR 2e p693* · [Radiopaedia](https://radiopaedia.org/cases/24481/discussion?lang=us)
 
 ---
 
-## The one idea (about 1 min)
+## CT of hemorrhage
 
-Blood is a **clock** on both machines. On **CT**, density rises when blood clots and then fades as it is broken down. On **MRI**, hemoglobin moves through five forms in a fixed order (oxy-Hb, deoxy-Hb, intracellular met-Hb, extracellular met-Hb, hemosiderin), and each form has its own T1 and T2 signal. CT comes first; MRI dates the clot more finely.
+- NCCT first: sudden deficit, headache, seizure, ↓ consciousness
+- Acute blood denser than brain and CSF
+- Pitfall: Hb <8 → acute blood ≈ water
 
-> [!tip] Crack the Core
-> Blood dating may be the single highest-yield neuro topic. On CT the classic question is the **subdural that is isodense to brain** (subacute). On MRI, "George Washington Bridge" gives the T1 sequence (gray, white, black) and "Oreo cookie" gives T2 (black, white, black).
-
----
-
-## CT of hemorrhage (about 3 min)
-
-**Non-contrast CT comes first** for any sudden deficit, headache, seizure or drop in consciousness, because fresh clotted blood is **brighter than brain and CSF**. Then read the density:
-
-| Age | CT density |
+| Age | CT |
 | --- | --- |
-| Hyperacute, under 1 hour | May be **dark** (not yet clotted) |
-| Acute, 1 hour to 3 days | **Bright** |
-| Subacute, 4 days to 3 weeks | Fades to **match brain**; the rim may enhance |
-| Chronic, over 3 weeks | **Dark** |
+| Hyperacute <1 h | May be hypodense (unclotted) |
+| Acute 1 h–3 d | Hyperdense |
+| Subacute 4 d–3 wk | → isodense; ± rim enhancement |
+| Chronic >3 wk | Hypodense |
 
-One trap: in **severe anemia** (hemoglobin under 8), even acute blood can look nearly like water.
+- **Spot sign** (CTA): active bleeding
+- **Swirl sign** (NCCT): low-density unclotted blood within clot
 
 > [!tip] Crack the Core
-> **A swirl sign is a bad sign: the clot is still bleeding.** The dark center is fresh, unclotted blood surrounded by clotted acute blood. It is the plain-CT partner of the CTA spot sign.
+> Swirl = active bleeding; noncontrast counterpart of spot sign
+
+> [!tip] Crack the Core
+> Blood age = highest-yield neuro topic; CT classic = subacute subdural isodense to brain
 
 ---
 
-## MRI of hemorrhage (about 3 min)
+## MRI of hemorrhage
 
-Two shortcuts carry most of the load:
+- Oxy-Hb → deoxy-Hb → intracellular met-Hb → extracellular met-Hb → hemosiderin/ferritin
+- Valid for **intra-axial** blood (macrophage clearance); not for extra-axial (subdural)
+- T1: only **met-Hb bright** (intra- or extracellular)
+- T2: dark after hyperacute, except **extracellular met-Hb bright**
 
-- **On T1, only methemoglobin is bright** (whether inside or outside the red cells).
-- **On T2, almost everything after the first hours is dark.** The one exception is **free (extracellular) methemoglobin**, which is bright.
+| Stage | CR timing | Hb | T1 | T2 |
+| --- | --- | --- | --- | --- |
+| Hyperacute | <6 h | Intracellular oxy (diamagnetic) | Iso | Iso–bright, **dark rim** |
+| Acute | 6–72 h | Intracellular deoxy | Iso–dark | Dark |
+| Early subacute | 3 d–1 wk | Intracellular met | **Bright** | Dark |
+| Late subacute | 1 wk–months | Extracellular met | **Bright** | **Bright** |
+| Chronic | Months+ | Hemosiderin, ferritin | Iso–dark | Dark rim, GRE bloom |
 
-This dating works for **blood inside the brain**, because the timeline depends on macrophages cleaning up. Don't try to date a subdural this way.
+- CTC cutoffs: hyperacute <24 h, acute 1–3 d, early subacute >3 d, late >7 d, chronic >14 d; same order/signals
+- Hyperacute dark rim best on GRE
+- Met-Hb T1 bright via **PEDDI**; after lysis T2 rises toward CSF
+- Late subacute and chronic: possible peripheral enhancement
 
 ![[CTC2 p223 d1.jpg|520]]
 
-*Crack the Core's blood clock, read clockwise: start at hyperacute on the right, move to acute, climb to early subacute, cross to late subacute, then drop to the dark chronic ring. Image: Crack the Core Vol 2, p. 223.*
+- Clock (T1 vertical, T2 horizontal), clockwise: hyperacute → acute → early subacute → late subacute → chronic dark ring
+
+*CTC2 p223*
 
 > [!tip] Crack the Core
-> Memorize the T1/T2 pairs in order: hyperacute **iso/bright**, acute **iso/dark**, early subacute **bright/dark**, late subacute **bright/bright**, chronic **dark/dark**. The "It Be, Iddy Biddy, BaBy, Doo-Doo" mnemonic encodes exactly this sequence.
+> T1 "George Washington Bridge" (gray, white, black); T2 "Oreo" (black, white, black); "It Be, Iddy Biddy, BaBy, Doo-Doo"
 
-### Why early subacute blood is bright on T1
+> [!tip] Crack the Core
+> Pairs: hyperacute iso/bright; acute iso/dark; early subacute bright/dark; late subacute bright/bright; chronic dark/dark
 
-Methemoglobin is paramagnetic. It shortens T1 through **proton-electron dipole-dipole interactions (PEDDI)**, which stays true after the cells lyse. What changes at lysis is T2: the trapped met-Hb no longer creates the local field differences that darken T2, so signal climbs toward CSF.
-
-### A trap that looks like blood or enhancement
-
-Slow-moving oxygenated blood is slightly T2 bright. Normally the flow void hides it, but in **venous hypertension** or **moyamoya** the flow is too slow for a void, so vessels look bright. That is the native blood signal being unmasked, not enhancement.
+**Slow flow mimic**
+- Oxygenated blood slightly T2 bright, normally hidden by flow void
+- Venous hypertension, moyamoya → no void → bright vessels = unmasking, not enhancement
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: active bleeding on CT
 
-### Signs of active bleeding on CT
-
-Cover the right two columns and name the sign from the image, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p693 fig2.jpg\|240]] | **CTA spot sign** | Bright dot at the edge of the clot on CTA, separate from vessels, not seen without contrast. |
-| ![[CTC2 p222 d1.jpg\|240]] | **Swirl sign** | Plain CT: a **darker swirl inside a dense hematoma** (arrow). Fresh blood mixing with clot. |
-| — | **Hyperacute blood** | Under an hour old: can be **low density** before it clots. |
-| — | **Anemic patient** | Acute blood looks **nearly water dense** when hemoglobin is under 8. |
-| — | **Subacute hematoma** | Days to weeks: **isodense to brain**, may show **rim enhancement**; don't mistake it for a tumor ring. |
+| ![[CR p693 fig2.jpg\|240]] | **Spot sign** | CTA dot, separate from vessels, absent on NCCT |
+| ![[CTC2 p222 d1.jpg\|240]] | **Swirl sign** | NCCT dark swirl in dense clot |
+| — | **Hyperacute blood** | <1 h, may be hypodense |
+| — | **Anemia** | Hb <8, acute blood ≈ water |
+| — | **Subacute** | Isodense, ± rim enhancement |
 
-*Images: Core Radiology 2e, p. 693; Crack the Core Vol 2, p. 222.*
+*CR 2e p693; CTC2 p222*
 
-### Five ages of blood on MRI
+## Lookalikes: MRI ages
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Hyperacute** (under ~6 h) | Oxy-Hb is diamagnetic. Center iso on T1, iso to bright on T2, plus a **thin dark T2 rim** where the outer cells are already losing oxygen. GRE shows the rim best. |
-| — | **Acute** (~6 to 72 h) | Cells have desaturated to deoxy-Hb, so the **whole clot goes dark on T2**. T1 is iso or a little dark. |
-| — | **Early subacute** (~3 days to 1 week) | Met-Hb forms but is still **trapped in cells**: **bright T1, dark T2**. |
-| — | **Late subacute** (1 week to months) | Cells break open and met-Hb is free: **bright on both T1 and T2**. A thin enhancing rim is allowed. |
-| — | **Chronic** (months on) | Iron is locked away as **hemosiderin and ferritin**: a **dark rim or scar on T2**, which **blooms on GRE/SWI**. |
-
-*Timing follows Core Radiology. Crack the Core uses tighter cutoffs (hyperacute under a day, chronic after two weeks), but the order and signals are identical.*
+| — | **Hyperacute** | T1 iso, T2 iso–bright, dark rim |
+| — | **Acute** | T2 dark throughout |
+| — | **Early subacute** | T1 bright, T2 dark |
+| — | **Late subacute** | T1 + T2 bright |
+| — | **Chronic** | Dark T2 rim, GRE/SWI bloom |
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- On CTA, a hematoma contains a small enhancing dot that is not connected to any vessel and was not visible on the plain scan. What is it, and what does it mean?
-> **CTA spot sign:** active bleeding that predicts **hematoma expansion and a poor outcome**.
+> [!question]- CTA dot in hematoma, no vessel connection, absent on NCCT?
+> Spot sign; expansion, poor outcome
 
-> [!question]- A dense hematoma has a central darker swirl on non-contrast CT. What does the dark part represent?
-> **Hyperacute, unclotted blood**, a sign of ongoing bleeding (swirl sign).
+> [!question]- Dark central swirl in dense hematoma on NCCT?
+> Unclotted hyperacute blood; active bleeding
 
-> [!question]- A two-week-old hematoma is now the same density as brain, with a thin enhancing rim. What is happening?
-> **Normal subacute evolution.** Blood fades to isodense between about 4 days and 3 weeks, and the rim can enhance.
+> [!question]- 2-wk hematoma isodense with enhancing rim?
+> Normal subacute evolution
 
-> [!question]- A parenchymal hematoma is bright on T1 and dark on T2. How old is it?
-> **Early subacute, about 3 days to a week.** Methemoglobin is bright on T1 but still sits inside intact cells, which keeps T2 dark.
+> [!question]- IPH T1 bright, T2 dark?
+> Early subacute (3 d–1 wk)
 
-> [!question]- The same hematoma two weeks later is bright on both T1 and T2. What changed?
-> **The red cells lysed.** Extracellular methemoglobin stays T1 bright and now turns T2 bright as well (late subacute).
+> [!question]- Same, 2 wk later T1 + T2 bright. Why?
+> RBC lysis → extracellular met-Hb (late subacute)
 
-> [!question]- Which stage of blood shows a dark peripheral rim on T2 around a nearly iso center, best seen on GRE?
-> **Hyperacute (under about 6 hours).** Oxy-Hb in the middle is diamagnetic, and only the outer cells have started to desaturate.
-
----
-
-Want more? Read the full [[Neuro - Intraparenchymal hemorrhage#1. CT of hemorrhage|CT of hemorrhage]] and [[Neuro - Intraparenchymal hemorrhage#2. MRI of hemorrhage|MRI of hemorrhage]] sections, or go on to [[Neuro - Intraparenchymal hemorrhage#3. Treatment|treatment]].
+> [!question]- Dark T2 rim, near-iso center, best on GRE?
+> Hyperacute (<6 h)

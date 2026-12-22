@@ -7,140 +7,148 @@ id: M223
 system: IR
 topics: ["Dialysis access", "Central venous access"]
 parts: [B325, B326]
-minutes: 14
+minutes: 10
 knowledge: "[[IR - Lines, tubes and drains]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Dialysis access and central venous access
+# IR: Dialysis access, central venous access
 
-⏱ about 14 minutes · Session 373 of 398 · Wed May 31, 2028 · Full notes: [[IR - Lines, tubes and drains#1. Dialysis access|Dialysis access]] · [[IR - Lines, tubes and drains#2. Central venous access|Central venous access]]
+Session 373 of 398 · Wed May 31, 2028 · ~10 min · Notes: [[IR - Lines, tubes and drains#1. Dialysis access|Dialysis access]] · [[IR - Lines, tubes and drains#2. Central venous access|Central venous access]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-This part of the notes has no case images of a single diagnosis, so the session starts with the core idea.
-
-## The one idea (about 1 min)
-
-Venous access is planned around **the patient's veins over a lifetime**.
-
-- **Permanent dialysis access** (fistula or graft) **usually fails on the vein side**, so a struggling access means a **venous stenosis** until proven otherwise, and you can usually find it **by feeling the access**.
-- **A central line** is chosen by three questions: **how long** it's needed (days, weeks, or months to years), **whether the patient is bacteremic** (if so, nothing tunneled and no port yet), and **whether a fistula might be needed one day** (if so, **leave the arm veins alone**). The default vein is the **right internal jugular**, under ultrasound.
-
-> [!tip] Crack the Core
-> Order a fistulogram for "slow flows" when flow drops **below 600 mL/min in a graft or 500 mL/min in a fistula**. But the very first step for the patient is a **physical exam**.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Dialysis access (about 4 min)
+## Dialysis access
 
-- An **AV fistula** sews an artery to the patient's **own vein**. Slow to get going, but it lasts.
-- An **AV graft** joins artery and vein with a **synthetic PTFE tube**. Ready fast, but wears out sooner.
-
-| | Fistula | Graft |
+| | AV fistula | AV graft (PTFE) |
 | --- | --- | --- |
-| Usable after | **3–4 months** (about 30% never mature) | **About 2 weeks** |
-| Open at 2 years | **About 85%** | **About 50%** |
-| Fails at | Vein just past the anastomosis, or outflow | **Venous anastomosis** or outflow |
-| Declot | Harder | **Easier** (clot stays in the tube) |
-| Preferred? | **Yes** | When a fistula isn't possible |
+| Conduit | Native vein | Synthetic tube |
+| Usable | 3–4 mo (~30% never mature) | ~2 wk |
+| 2-yr patency | ~85% | ~50% |
+| Flow to stay open | Low | Higher |
+| Infection | Fewer | More |
+| Fails at | Juxta-anastomotic / outflow vein | Venous anastomosis / outflow (neointimal hyperplasia) |
+| Declot | Harder | Easier (clot in graft) |
+| Preference | Preferred | If fistula not possible |
 
-### What your hands tell you
+- Fistula sites: radial → cephalic (wrist); brachial → forearm vein
 
-A normal access has a soft pulse, a **low-pitched continuous** bruit, and a thrill only at the arterial end.
+**Exam**
 
-| On exam | Problem |
+| Finding | Meaning |
 | --- | --- |
-| **Pulsatile, no thrill** (or high recirculation) | **Venous outflow stenosis** |
-| **Weak pulse, weak thrill** | **Arterial inflow stenosis** |
-| No pulse at all | **Thrombosed access** |
-| **Swollen arm or breast, chest wall collaterals** | **Central venous stenosis** |
-| **Cold, pale, painful hand during dialysis**, better when the access is pressed | **Steal**, which goes to **surgery** (DRIL or banding) |
+| Pulsatile, no thrill; high recirculation | Venous outflow stenosis |
+| Weak pulse, poor thrill | Arterial inflow stenosis |
+| No arterial pulse | Arterial thrombosis |
+| Pulseless access | Thrombosed |
+| Arm/breast swelling, chest wall collaterals | Central venous stenosis |
+| Cold, pale, painful hand on dialysis, better with compression | Steal (DASS) → surgery (DRIL, banding) |
 
-### Fixing it
+- Normal: soft pulse, low-pitched continuous bruit, thrill only at arterial anastomosis
+- Stenosis: high-pitched systolic discontinuous bruit; water-hammer before, weak pulse after
 
-- Outflow stenosis → **angioplasty**, often with **high-pressure or cutting balloons**. Success means the thrill and pulse come back, or a venous-to-brachial pressure ratio **under 0.4**.
-- A clotted access almost always hides a **venous stenosis**: clear the clot (drugs or device), then treat the narrowing too.
+![[CTC2 p386 d2.jpg|520]]
+
+- Radial–basilic graft, venous anastomotic stenosis: forceful upstream pulse; high-pitched bruit, strong thrill at narrowing
+
+*CTC2 p386*
 
 > [!tip] Crack the Core
-> **The only absolute contraindication is an infected access.** A stenosis in an access **less than 30 days old** is a surgical problem: send it back. Lesions **longer than 7 cm** do poorly. Contrast allergy? Use **CO2**.
+> Fistulogram for slow flow: under 600 mL/min graft, under 500 mL/min fistula; first step = physical exam
+
+**Treatment**
+- Outflow stenosis → angioplasty (high-pressure/cutting balloons)
+- Success: thrill + pulse return, or venous:brachial pressure ratio under 0.4 (CTC: under 30% residual)
+- Heparin 3000–5000 U, 5–6 F sheath, 6–8 mm balloon, prolonged inflation, keep wire across
+- Stent: elastic recoil or restenosis within 3 mo; nitroglycerin separates spasm from stenosis
+- Restenosis ~75% at 6 mo
+- Thrombosed access: underlying venous stenosis → lyse/thrombectomy + treat stenosis
+
+> [!tip] Crack the Core
+> Only absolute contraindication: infected access. Access under 30 days with stenosis → back to surgeon. Over 7 cm lesions do poorly. Contrast allergy → CO2. Antegrade puncture toward venous anastomosis; occlude outflow to reflux into arterial anastomosis
 
 ---
 
-## Central venous access (about 3 min)
+## Central venous access
 
-Dialysis patients are also the reason to be careful with every other line, because the arm veins you spend today are the fistula you can't build tomorrow.
-
-> [!tip] Crack the Core
-> The **right IJ** is the shortest, straightest path to the **cavoatrial junction** and clots less than the subclavian, so it's first choice, especially for dialysis catheters. The order: **RIJ, then LIJ, then right EJ, then left EJ**. Femoral is last because of infection.
-
-**Small details that get asked:** take out the **entire cuff** when removing a tunneled line, and send the tip for culture if infection is suspected. Make the port pocket **snug** so the port can't flip over. An ordinary needle **cores out the silicone** of a port with each stick.
+- Indications: poor peripheral access, frequent draws, chemo, pressors, TPN, dialysis, plasmapheresis
+- IJ preferred (EJ if occluded); US-guided; aspirate, flush with heparinized saline
+- Complications: infection, arterial puncture, bleeding, pneumothorax
 
 > [!tip] Crack the Core
-> **Septic patient? No tunneled line and no port.** Give a temporary line until the cultures clear.
+> RIJ first (shortest path to cavoatrial junction, less thrombosis than subclavian). KDOQI: RIJ > LIJ > REJ > LEJ; femoral last. Avoid subclavian in future-fistula patients
 
-### Choosing the PICC vein
+| | Nontunneled | Tunneled | Port | PICC |
+| --- | --- | --- | --- | --- |
+| Placed | Bedside/ICU, local | IR, sedation | IR, sedation + antibiotics | Bedside or IR |
+| Duration | Days | Weeks–years | Months–years | Weeks–months |
+| Use | Resuscitation, up to 5 lumens | Chemo, TPN, pheresis, dialysis | Intermittent chemo | Antibiotics, TPN |
+| Removal | Bedside | Bedside (whole cuff) | Surgical/IR | Bedside |
+
+- Tunneled: cuff ~1 cm from skin exit; infection/positive cultures = contraindication; send tip if infected
+- Port: IR uses IJ, surgeons subclavian; snug pocket (no flipping); **Huber** needle only (regular needle cores silicone)
+
+> [!tip] Crack the Core
+> Septic → no tunneled line or port; temporary line until cultures clear
+
+**PICC vein**
 
 ![[CR p648 fig1 crop.jpg|520]]
 
-A slice through the upper arm (veins blue, artery red, nerves yellow). The **paired brachial veins** huddle against the brachial artery and median nerve in the neurovascular bundle. The other two blue dots, sitting alone in the fat, are the **basilic** and **cephalic** veins: no artery or nerve next to them.
+- Paired brachial veins beside brachial artery + median nerve; basilic, cephalic isolated in fat
 
-*Image: Core Radiology 2e, p. 648*
+*CR 2e p648*
 
-| Vein | Rank | Why |
-| --- | --- | --- |
-| **Basilic** | **First** | Medial and superficial, away from the bundle |
-| **Cephalic** | Second (Core Rad), third (CTC) | Superficial, but takes a **sharp turn** into the axillary or subclavian vein |
-| **Brachial** | Second (CTC), third (Core Rad) | Risk of hitting the **median nerve** and **brachial artery** |
+| | Basilic | Brachial | Cephalic |
+| --- | --- | --- | --- |
+| Rank | 1st | 2nd (CTC) | 2nd (CR) / 3rd (CTC) |
+| Position | Medial, superficial | Deep, paired, by artery | Lateral, superficial |
+| Problem | — | Median nerve, artery injury | Sharp curve into axillary/subclavian |
 
----
-
-## Lookalikes (about 3 min)
-
-### Fistula vs graft
-
-| Image | Access | What gives it away |
-| --- | --- | --- |
-| ![[CTC2 p384 d1 crop.jpg\|240]] | **AV fistula** | The artery (dark) is joined **directly** to a neighboring vein (light); the arrows mark the anastomosis. No tube. |
-| ![[CTC2 p384 d2 crop.jpg\|240]] | **AV graft** | A synthetic **loop** (black) bridges the artery and the vein. |
-| ![[CTC2 p386 d2.jpg\|240]] | **Graft stenosis at the venous anastomosis** | Straight radial-to-basilic graft. **Forceful pulse** upstream in the graft; **high-pitched bruit and strong thrill** right at the narrowing where it meets the vein. |
-
-*Images: Crack the Core Vol 2, pp. 384, 386.*
-
-### Which line?
-
-| Image | Line | What gives it away |
-| --- | --- | --- |
-| — | **Nontunneled** | Bedside in the ICU, for an unstable patient. Up to **5 lumens**. Days only. |
-| — | **Tunneled** | IR suite with sedation. **Weeks to years**: chemo, TPN, plasmapheresis, dialysis. A **cuff** sits about 1 cm in from the skin exit. |
-| — | **Port** | Under the skin, **months to years**, intermittent chemo. Sedation **plus antibiotics**. Enter only with a **Huber needle**. |
-| — | **PICC** | Placed in the arm, weeks to months: antibiotics, TPN. **Not in CKD patients** who may need a fistula. |
+> [!tip] Crack the Core
+> PICC: non-dominant arm; no PICC in CRF, dialysis, CKD 4–5 ("Fistula First")
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: fistula vs graft
 
-> [!question]- A graft is very pulsatile with no thrill. Where is the problem, and how do you fix it?
-> **Venous outflow stenosis**, usually at the venous anastomosis. **Angioplasty**, often with a high-pressure or cutting balloon.
+| Image | Access | Discriminator |
+| --- | --- | --- |
+| ![[CTC2 p384 d1 crop.jpg\|240]] | **AV fistula** | Artery sewn directly to vein (arrows) |
+| ![[CTC2 p384 d2 crop.jpg\|240]] | **AV graft** | Synthetic loop bridges artery and vein |
 
-> [!question]- A patient with a left arm fistula has a swollen left arm and breast with chest wall collaterals. Where's the narrowing?
-> **Central veins** (subclavian or brachiocephalic), often from old lines. Image the central veins on the fistulogram and treat with angioplasty.
+*CTC2 p384*
 
-> [!question]- The fingers go cold and painful during dialysis and improve when the fistula is compressed. Who treats it?
-> **Surgery.** This is **steal**; options are DRIL or banding to reduce flow.
+## Lookalikes: which line
 
-> [!question]- A patient with CKD stage 4 needs 6 weeks of IV antibiotics. Which line?
-> **A tunneled IJ catheter, ideally right-sided**, not a PICC. The arm veins are saved for a future fistula.
-
-> [!question]- A patient with positive blood cultures needs long-term TPN. Tunneled line today?
-> **No.** Place a **temporary nontunneled line** until the cultures clear.
-
-> [!question]- Why is the brachial vein a poor choice for a PICC?
-> It runs right beside the **brachial artery and median nerve**, so a stick can injure either.
+| Image | Line | Discriminator |
+| --- | --- | --- |
+| — | **Nontunneled** | ICU bedside, days, up to 5 lumens |
+| — | **Tunneled** | Weeks–years; cuff |
+| — | **Port** | Subcutaneous; Huber needle |
+| — | **PICC** | Arm; not in CKD |
 
 ---
 
-Want more? Read the full [[IR - Lines, tubes and drains#1. Dialysis access|dialysis access]] and [[IR - Lines, tubes and drains#2. Central venous access|central venous access]] sections, or go on to [[IR - Lines, tubes and drains#3. Fluid drainage and aspiration|fluid drainage]].
+## Check yourself
+
+> [!question]- Graft pulsatile, no thrill. Problem; fix?
+> Venous outflow stenosis; angioplasty (high-pressure/cutting balloon)
+
+> [!question]- Left arm fistula; swollen arm, breast, chest wall collaterals?
+> Central venous stenosis
+
+> [!question]- Cold painful fingers during dialysis, better with compression. Who treats?
+> Surgery (steal: DRIL, banding)
+
+> [!question]- CKD 4, 6 weeks IV antibiotics. Line?
+> Tunneled IJ (right), not PICC
+
+> [!question]- Positive blood cultures, needs long-term TPN. Tunneled line now?
+> No; temporary line until cultures clear
+
+> [!question]- Why avoid brachial vein for PICC?
+> Adjacent brachial artery, median nerve

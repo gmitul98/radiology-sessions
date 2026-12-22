@@ -86,7 +86,7 @@ The breasts are normal.
 ### Category 2 – benign
 A finding is described, but it is **definitely benign**. No extra workup or follow-up is needed. Examples: **vascular and other typically benign calcifications, simple cysts, intramammary lymph nodes**. CTC adds **secretory calcifications** and **fat-containing lesions** (oil cysts, lipomas, galactoceles, hamartomas).
 
-A classic BI-RADS 2 trap is multiple masses. Multiple masses sound bad, but if there are **at least three, in both breasts, all circumscribed and similar**, it's benign:
+Multiple masses: if there are **at least three, in both breasts, all circumscribed and similar**, it's benign:
 
 > [!figure] Figure 36.1
 > ![[CTC2 p486 d1.jpg|520]]
@@ -111,7 +111,7 @@ A classic BI-RADS 2 trap is multiple masses. Multiple masses sound bad, but if t
 > **"Can you BR-3 a new finding?" No.** BR-3 is for a baseline exam after callback. The typical story: a 45-year-old's first screener shows a focal asymmetry; workup finds a mass that looks like a fibroadenoma; it gets BR-3 and 6-month follow-up for 2 years. Any change → BR-4 and biopsy.
 
 > [!nextstep] Next step · Crack the Core
-> **Palpable fibroadenoma-like mass:** classic teaching is that palpable lesions can't be BR-3, but newer data show <2% risk. It is controversial, so a test is unlikely to force you either way. In a **woman under 30**, an ultrasound-BR-3 lesion like a fibroadenoma gets **6-month follow-up for 2 years**.
+> **Palpable fibroadenoma-like mass:** classic teaching is that palpable lesions can't be BR-3, but newer data show <2% risk. It is controversial. In a **woman under 30**, an ultrasound-BR-3 lesion like a fibroadenoma gets **6-month follow-up for 2 years**.
 
 ### Category 4 – suspicious
 Probability of malignancy **>2% and <95%**. Subdivided into **4A** (least suspicious), **4B**, and **4C** (most suspicious). **Action: biopsy.** A concordant benign result is acceptable.
@@ -139,7 +139,7 @@ For a lesion already **proven malignant by biopsy**, imaged before definitive tr
 ## 3. BI-RADS lexicon words (CTC)
 *CTC pp. 470–471*
 
-Crack the Core lists the lexicon words worth memorizing; these are covered in more depth in the mammography, ultrasound, and MRI notes.
+Crack the Core's lexicon words; covered in more depth in the mammography, ultrasound, and MRI notes.
 
 - **Mammographic mass** (seen on two views): **shape** round, oval, irregular; **margin** circumscribed, obscured, microlobulated, indistinct, spiculated; **density** fat, low, equal, high.
 - **Asymmetries:** **asymmetry** (one view only), **global asymmetry** (≥ a quadrant of extra tissue), **focal asymmetry** (two views, less than a quadrant), **developing asymmetry** (new or larger).
@@ -150,7 +150,7 @@ Crack the Core lists the lexicon words worth memorizing; these are covered in mo
 > **Margin is the single most reliable descriptor** for telling benign from malignant masses.
 
 > [!pearl] Pearl · Crack the Core
-> **Retired words make good distractors.** "Lobulated" (shape), "smooth" (MRI margin), "enhancing internal septations," "central enhancement," "reticular," and "dendritic" are **not** current BI-RADS terms. **Clustered ring** non-mass enhancement is a buzzword for DCIS or invasive cancer.
+> **Retired words:** "Lobulated" (shape), "smooth" (MRI margin), "enhancing internal septations," "central enhancement," "reticular," and "dendritic" are **not** current BI-RADS terms. **Clustered ring** non-mass enhancement is a buzzword for DCIS or invasive cancer.
 
 ---
 

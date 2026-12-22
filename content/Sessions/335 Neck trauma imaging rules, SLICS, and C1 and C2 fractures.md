@@ -7,145 +7,130 @@ id: M297
 system: Spine
 topics: ["When to image and how to grade", "C1 and C2 fractures"]
 parts: [B690, S12]
-minutes: 13
+minutes: 9
 knowledge: "[[Spine - Spine trauma]]"
 done: false
 tags: [radiology/session, radiology/spine]
 ---
 
-# Spine: Neck trauma imaging rules, SLICS, and C1 and C2 fractures
+# Spine: Neck trauma imaging rules, SLICS, C1 and C2 fractures
 
-⏱ about 13 minutes · Session 335 of 398 · Thu Apr 6, 2028 · Full notes: [[Spine - Spine trauma#3. When to image and how to grade|When to image]] · [[Spine - Spine trauma#4. Craniocervical junction and C1|Craniocervical junction and C1]] · [[Spine - Spine trauma#5. C2 fractures|C2 fractures]]
+Session 335 of 398 · Thu Apr 6, 2028 · ~9 min · Notes: [[Spine - Spine trauma#3. When to image and how to grade|When to image]] · [[Spine - Spine trauma#4. Craniocervical junction and C1|Craniocervical junction and C1]] · [[Spine - Spine trauma#5. C2 fractures|C2 fractures]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-A 78-year-old fell forward and hit his head; he has neck pain but no deficit. Sagittal CT of the upper cervical spine:
+**Case 1.** Sagittal CT, upper cervical spine.
 
 ![[CR p900 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. Where exactly is the fracture line?
-2. Which type of injury is this, by the three-type scheme?
-3. Is it stable, and how is it usually treated?
-4. What normal variant can a fracture higher up be confused with?
+Fracture location? Type? Stability, treatment? Variant mimic?
 
-> [!success]- Answer (tap to open)
-> **Type II odontoid fracture.**
-> 1. **Across the base of the dens** (arrow), mildly displaced and angulated, without extending into the C2 body.
-> 2. **Type II**, the most common type. Type I is the tip; type III runs down into the C2 body.
-> 3. **Unstable**, with a high nonunion rate, so it usually goes to **surgical fusion**.
-> 4. **Os odontoideum** (and os terminale) can mimic a **type I** tip fracture.
+> [!success]- Answer
+> **Type II odontoid fracture**
+> - Base of dens (arrow), mildly displaced/angulated; not into C2 body
+> - Most common type
+> - Unstable, high nonunion → surgical fusion
+> - Os odontoideum / os terminale mimic a **type I** tip fx
 >
-> *Image: Core Radiology 2e, p. 900*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/odontoid-fracture-type-2-1)
+> *CR 2e p900* · [Radiopaedia](https://radiopaedia.org/cases/odontoid-fracture-type-2-1)
 
 ---
 
-## The one idea (about 1 min)
+## When to image and how to grade
 
-Neck trauma is three decisions, then pattern recognition. **Image only if the patient fails NEXUS or the Canadian C-spine Rule; image with CT first; add MRI for suspected cord or ligament injury.** Once you have the CT, at C1 and C2 the **mechanism predicts the fracture**: **axial load** bursts the C1 ring (Jefferson), **hyperextension** snaps the C2 pars (hangman), **flexion** breaks the dens. The Jefferson and hangman both break a ring outward, so the canal gets **bigger** and the cord is often spared, but both are still unstable.
+- ACR, age 16+: passes NEXUS or Canadian C-spine Rule → **no imaging**
+- Indicated → **CT first** (more sensitive; replaced films)
+- **MRI**: suspected cord injury/compression or ligament injury; never first (weaker for fx)
 
----
-
-## When to image (about 2 min)
-
-These follow the ACR criteria for patients 16 and older.
-
-1. **Image at all?** Only if the patient **fails NEXUS or the Canadian C-spine Rule**. If they pass, no imaging, not even "just a film."
-2. **Which test first?** **CT.** It beats radiographs for sensitivity and has largely replaced them.
-3. **When MRI?** For suspected **cord injury, cord compression, or ligament injury**. MRI is weaker than CT for fractures, so it never goes first.
-
-> [!tip] Crack the Core
-> A **drunk patient can't be cleared clinically** under NEXUS. And the textbook "dangerous mechanism" is **diving into shallow water**, which drives an axial load through the head.
-
-### The two decision rules
-
-Cover the right column and decide which rule each trigger belongs to, then check.
-
-| Trigger | Rule |
+| NEXUS (any → image) | Canadian high-risk |
 | --- | --- |
-| **Focal neurologic deficit** | NEXUS |
-| **Tenderness in the midline** of the spine | NEXUS |
-| **Altered consciousness or intoxication** | NEXUS |
-| **Distracting injury** | NEXUS |
-| **Age over 65** | Canadian (high risk) |
-| **Tingling in the limbs** | Canadian (high risk) |
-| **Dangerous mechanism**: fall from more than 3 ft or 5 stairs, diving, high-speed crash, pedestrian hit | Canadian (high risk) |
-
-Any one NEXUS item means image. Any Canadian high-risk factor means image.
-
-### Grading with SLICS
-
-The **Subaxial Injury Classification and Severity** scale scores the neck below C2 on three things: **how the injury looks (morphology), the disc and ligament complex, and the neurologic exam.** A total **above 4** usually means **surgery**. You don't need the individual point values.
-
-The thoracolumbar version, **TLICS**, uses the same three ingredients (see [[Spine - Spine trauma#9. Thoracolumbar trauma|thoracolumbar trauma]]).
-
----
-
-## C1: the Jefferson fracture (about 1 min)
-
-An **axial load** (the shallow-water dive again) drives the skull onto C1 and breaks the ring **front and back**. On the open-mouth view the **C1 lateral masses overhang C2**. CT confirms it.
+| Focal neuro deficit | Age over 65 |
+| Midline tenderness | Extremity paresthesias |
+| Altered consciousness | Dangerous mechanism: fall over 3 ft / 5 stairs, diving, high-speed crash, pedestrian struck |
+| Intoxication | |
+| Distracting injury | |
 
 > [!tip] Crack the Core
-> **Jefferson fractures rarely injure the cord**, because the ring blows outward. **About a third also have a C2 fracture**, so keep looking.
+> Intoxicated → can't be cleared under NEXUS; shallow-water dive = classic dangerous mechanism (axial load)
+
+**SLICS** (subaxial)
+- Morphology + discoligamentous complex + neuro status
+- Over 4 → usually surgery; points not needed
+- TLICS = same 3 parts, thoracolumbar ([[Spine - Spine trauma#9. Thoracolumbar trauma|thoracolumbar trauma]])
 
 ---
 
-## C2: dens and pars (about 2 min)
+## C1: Jefferson
 
-**Odontoid fractures** come from flexion and are sorted into three types:
-- **Type I:** oblique fracture of the **tip**, an alar ligament avulsion. Stable.
-- **Type II:** across the **base** of the dens. The most common, **unstable**, high nonunion rate, usually **fused**.
-- **Type III:** from the dens base **down into the C2 body**. Best healing prognosis.
-
-**Os odontoideum** is the classic mimic: a **smooth, corticated** rounded ossicle with a **hypoplastic dens**. It is prone to C1–C2 instability and linked to Morquio syndrome. A fracture has sharp, uncorticated edges. **Os terminale** can also mimic a type I tip fracture.
-
-**Hangman fracture:** **bilateral C2 pars or pedicle** fractures from **hyperextension** (chin into the dashboard). On the lateral film the **spinolaminar line is broken**. More than 3 mm of C2-on-C3 slip is likely unstable.
+- Axial load to vertex (diving) → anterior + posterior C1 arch fx
+- Open-mouth: C1 lateral masses displaced lateral to C2
+- Best on axial CT
 
 > [!tip] Crack the Core
-> **Hangman: traction is contraindicated.** The pars break widens the canal, so the cord is often spared. Look for an associated anteroinferior C2 corner avulsion.
+> Jefferson rarely injures cord (ring blows out, canal widens); ~1/3 have C2 fx
 
 ---
 
-## Lookalikes: the upper cervical spine (about 3 min)
+## C2 fractures
 
-Cover the right two columns and name the injury, then check.
+| | Type I | Type II | Type III |
+| --- | --- | --- | --- |
+| Site | Tip (alar avulsion) | Base of dens | Base into C2 body |
+| Frequency | Rare | Most common | — |
+| Stability | Stable | Unstable, nonunion | Variable, usually unstable |
+| Treatment | Conservative | Fusion | Varies; best healing |
 
-| Image | Diagnosis | What gives it away |
+- Odontoid fx: usually flexion
+- Os terminale: unfused tip ossicle, normal dens
+- **Os odontoideum**: rounded ossicle + hypoplastic dens; C1–C2 instability; Morquio
+
+> [!tip] Crack the Core
+> Os odontoideum = smooth corticated ossicle + hypoplastic dens (orthotopic vs dystopic/fused to clivus); fx = sharp uncorticated edges
+
+**Hangman**
+- Bilateral C2 pars/pedicle fx; hyperextension + distraction
+- Broken **spinolaminar line**
+- C2-on-C3 over 3 mm → likely unstable
+
+> [!tip] Crack the Core
+> Hangman: chin on dashboard; canal widens (cord often spared); anteroinferior C2 corner avulsion; **no traction**
+
+---
+
+## Lookalikes: upper cervical spine
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p900 fig1.jpg\|240]] | **Jefferson fracture** | Axial CT: the C1 ring broken **front and back** (yellow and red arrows). On the open-mouth view the **C1 lateral masses overhang C2**. Diving into shallow water. |
-| — | **Hangman fracture** | **Bilateral C2 pars or pedicle** fractures from hyperextension. **Spinolaminar line broken** on the lateral. |
-| ![[CR p900 fig2.jpg\|240]] | **Type III odontoid fracture** | The line runs from the dens base **down into the C2 body** (yellow arrow); callus anteriorly (red arrow) means subacute. |
-| ![[CR p900 fig4.jpg\|240]] | **Type I odontoid fracture** | An oblique fracture of the **tip of the dens** (arrow), an alar ligament avulsion. Stable. |
-| — | **Os odontoideum** | A **smooth, corticated** ossicle with a **hypoplastic dens**. A fracture has sharp, uncorticated edges. |
+| ![[CR p900 fig1.jpg\|240]] | **Jefferson** | Axial CT: anterior + bilateral posterior C1 arch fx |
+| — | **Hangman** | Bilateral C2 pars fx; spinolaminar line broken |
+| ![[CR p900 fig2.jpg\|240]] | **Type III odontoid** | Into C2 body; anterior callus = subacute |
+| ![[CR p900 fig4.jpg\|240]] | **Type I odontoid** | Oblique tip fx; stable |
+| — | **Os odontoideum** | Corticated ossicle, hypoplastic dens |
 
-*Images: Core Radiology 2e, p. 900.*
+*CR 2e p900*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- An alert, sober 30-year-old after a low-speed fender-bender has no midline tenderness, no deficit and no distracting injury. Imaging?
-> **None.** The patient passes NEXUS.
+> [!question]- Alert, sober, no midline tenderness, no deficit, no distracting injury. Imaging?
+> None (passes NEXUS)
 
-> [!question]- Imaging is indicated after a fall. What is the first test?
-> **CT of the cervical spine.**
+> [!question]- Imaging indicated. First test?
+> CT
 
-> [!question]- CT is negative, but the patient has new arm weakness. Next test?
-> **MRI**, to look for cord or ligament injury.
+> [!question]- Negative CT, new arm weakness?
+> MRI (cord/ligament)
 
-> [!question]- A diver hits the bottom of a shallow pool. The open-mouth view shows both C1 lateral masses overhanging C2. Next step?
-> **CT.** It's a Jefferson fracture; look for an associated C2 fracture.
+> [!question]- Shallow dive; open-mouth: C1 lateral masses overhang C2. Next?
+> CT; Jefferson; look for C2 fx
 
-> [!question]- A rounded, smoothly corticated ossicle sits above a short dens. Fracture?
-> **No: os odontoideum.** It can still make C1–C2 unstable.
+> [!question]- Smooth corticated ossicle above short dens. Fracture?
+> No; os odontoideum (can be unstable)
 
-> [!question]- Which odontoid fracture type is unstable with a high nonunion rate?
-> **Type II** (base of the dens). It usually needs fusion.
-
-Want more? Read the full [[Spine - Spine trauma#4. Craniocervical junction and C1|craniocervical junction and C1]] and [[Spine - Spine trauma#5. C2 fractures|C2 fractures]] sections, or review [[Spine - Spine trauma#2. Reading the lateral cervical spine|reading the lateral C-spine]] for the four lines.
+> [!question]- Odontoid type with high nonunion?
+> Type II → fusion

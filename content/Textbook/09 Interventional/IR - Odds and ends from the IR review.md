@@ -36,10 +36,10 @@ cssclasses: [textbook, sys-ir]
 ## 1. Esophageal stents
 *CTC p. 409*
 
-The usual reason for an esophageal stent is **palliation of esophageal cancer** (dysphagia). Gastroenterology places most of them, but the technique is still fair game.
+The usual reason for an esophageal stent is **palliation of esophageal cancer** (dysphagia). Gastroenterology places most of them.
 
 **Sizing and placement:**
-- Choose a stent that extends **at least 2 cm past the tumor at both ends**. In practice one stent covers almost any lesion.
+- Choose a stent that extends **at least 2 cm past the tumor at both ends**.
 - Go in **through the mouth**. Outline the tumor with oral contrast, pass a stiff (**Amplatz**) wire into the stomach, and deploy a **self-expanding** stent over it.
 - Balloon dilation after deployment is not routine.
 
@@ -64,7 +64,7 @@ The usual reason for an esophageal stent is **palliation of esophageal cancer** 
 ## 2. Vertebroplasty
 *CTC p. 441*
 
-Vertebroplasty injects bone cement into a fractured vertebral body. (Kyphoplasty first inflates a balloon to create a cavity.) Two sham-controlled trials published in 2009 found no benefit over a sham procedure, and later trials have had mixed results. The procedure is still done, and board questions treat its indications as settled.
+Vertebroplasty injects bone cement into a fractured vertebral body. (Kyphoplasty first inflates a balloon to create a cavity.) Two sham-controlled trials published in 2009 found no benefit over a sham procedure, and later trials have had mixed results. The procedure is still done.
 
 <div class="tbl-cap"><b>Table 183.2</b> Vertebroplasty facts</div>
 
@@ -81,10 +81,10 @@ Vertebroplasty injects bone cement into a fractured vertebral body. (Kyphoplasty
 ## 3. HSG and fallopian tube recanalization
 *CTC p. 439*
 
-The diagnostic HSG (normal findings, salpingitis isthmica nodosa, PID patterns) is in [[GU - Female pelvis]]. CTC adds procedural trivia.
+The diagnostic HSG (normal findings, salpingitis isthmica nodosa, PID patterns) is in [[GU - Female pelvis]]. CTC adds procedural points.
 
 ### HSG technique points
-- Done like a speculum exam: prep with antiseptic, find the cervix, and cannulate it with a vacuum cup, tenaculum and cannula, or balloon catheter. Then inject contrast and take images.
+- Speculum exam: prep with antiseptic, find the cervix, and cannulate it with a vacuum cup, tenaculum and cannula, or balloon catheter. Then inject contrast and take images.
 - **Timing: the proliferative phase** (about days 7–12), when the endometrium is thin and pregnancy is unlikely.
 - **Contraindications:** pregnancy, active pelvic infection, recent pregnancy or uterine/tubal surgery.
 - **False occlusion:** a tube that looks blocked often opens on a repeat study (spasm, sedation, narcotics).
@@ -142,7 +142,7 @@ The general rules for pancreatic drains (when to drain, 75% reduction in 10 days
 ## 7. Indications and contraindications at a glance
 *CTC pp. 447–448*
 
-CTC ends with a grid of common procedures. Most items appear in the individual chapters; this table collects them.
+CTC's grid of common procedures.
 
 <div class="tbl-cap"><b>Table 183.3</b> Common IR procedures: when and when not</div>
 
@@ -160,7 +160,7 @@ CTC ends with a grid of common procedures. Most items appear in the individual c
 | **Cholecystostomy** | Cholecystitis in a non-surgical patient; unexplained sepsis with other sources excluded; biliary access when other routes failed | No absolute. **Relative:** large ascites, coagulopathy |
 | **Nephrostomy** | Obstructive uropathy (an obstruction causing harm, not just hydronephrosis); urinary diversion for leak or fistula; access for stone or ureteral work | Uncorrectable coagulopathy; contrast reaction (relative) |
 
-*CTC's grid says sepsis, including septic thrombophlebitis, is not a contraindication to an IVC filter. Core Radiology lists bacteremia as a relative contraindication (see [[IR - Venous interventions]]). The two views fit together: infection alone does not stop a filter when one is truly needed, but avoid it if you can.*
+*CTC's grid says sepsis, including septic thrombophlebitis, is not a contraindication to an IVC filter. Core Radiology lists bacteremia as a relative contraindication (see [[IR - Venous interventions]]).*
 
 ---
 

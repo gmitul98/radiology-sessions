@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 4 of 20*
 
-← [[MSK - Bone tumors|13.3 Bone tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] →
+← [[MSK - Bone tumors|13.3 Bone tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone lesions organized by cell of origin - Questions|Practice questions]] · [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Bone lesions organized by cell of origin|Core Rad]] · [[Catalog/CTC2 - MSK#5 Lucent Lesions|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Bone lesions organized by cell of origin|Core Rad]] · [[Catalog/CTC2 - MSK#5 Lucent Lesions|CTC]] · Questions: [[MSK - Bone lesions organized by cell of origin - Questions|Question bank (32)]]
 
 The general approach to a bone lesion (aggressive or not, zone of transition, periosteal reaction, matrix, age, location) is in [[MSK - Bone tumors]]. This note goes entity by entity, grouped by the cell the lesion comes from.
 
@@ -50,7 +50,7 @@ The general approach to a bone lesion (aggressive or not, zone of transition, pe
 *Core Rad pp. 937–939 · CTC pp. 89, 93–94, 97, 299*
 
 ### Enostosis (bone island)
-An extremely common incidental finding: a small **spiculated sclerotic focus in the medullary bone**. It matters only because it can occasionally be hard to tell from an osteoblastic metastasis, an osteoid osteoma, or a low-grade osteosarcoma. A **giant bone island (>2 cm)** is the hardest to separate from low-grade osteosarcoma. **Bone scan is usually normal.**
+An extremely common incidental finding: a small **spiculated sclerotic focus in the medullary bone**. It can occasionally be hard to tell from an osteoblastic metastasis, an osteoid osteoma, or a low-grade osteosarcoma. A **giant bone island (>2 cm)** is the hardest to separate from low-grade osteosarcoma. **Bone scan is usually normal.**
 
 > [!nextstep] Next step · Crack the Core
 > **Next step for "prostate met vs bone island?" = bone scan.** A bone island is mildly active or not active at all; a prostate metastasis is hot.
@@ -60,7 +60,7 @@ An extremely common incidental finding: a small **spiculated sclerotic focus in 
 - **Osteopathia striata** is a benign, asymptomatic sclerotic dysplasia with **linear longitudinal bands** of sclerosis in the long bones and **fan-like sclerosis in the pelvis**. Bone scan is typically normal.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Multiple sclerotic lesions clustered around joints = osteopoikilosis; scattered everywhere = sclerotic metastases.** Trivia link: osteopoikilosis patients tend to form keloids.
+> **Multiple sclerotic lesions clustered around joints = osteopoikilosis; scattered everywhere = sclerotic metastases.** Osteopoikilosis patients tend to form keloids.
 
 ### Osteoma
 A slow-growing, densely sclerotic lesion that arises from the **cortex** (in contrast to a bone island, which arises in the medullary canal), typically in the **skull or the frontal and ethmoid sinuses**. **Gardner syndrome** is an autosomal dominant syndrome of **multiple osteomas, intestinal polyposis, and soft-tissue desmoid tumors**.
@@ -89,7 +89,7 @@ A benign osteoblastic lesion: a **nidus** of osteoid tissue surrounded by reacti
 > Osteoid osteoma: axial (left) and sagittal (right) CT in the top image show a radiolucent nidus in the left sacral ala (posterior element location) with a large central calcification (yellow arrows) and adjacent sclerosis (red arrows). In the bottom image, the lesion is less conspicuous on MRI and very low signal on the T1-weighted image (left, yellow arrow); the posterior Tc-99m MDP bone scan (right) shows increased uptake at the nidus (yellow arrow) with a double density sign (red arrow, reactive sclerosis). <span class="fig-src">Core Radiology, p. 938</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **MRI buzzword: "a large amount of edema for the size of the lesion."** On bone scan the double density sign is round; a **stress fracture is linear**, which is the common distractor.
+> **MRI buzzword: "a large amount of edema for the size of the lesion."** On bone scan the double density sign is round; a **stress fracture is linear**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Painful scoliosis: the convexity points away from the lesion.** Other associations: growth deformity (longer, thicker bone), synovitis and effusion if intra-articular, and secondary arthritis.
@@ -118,7 +118,7 @@ Histologically the same as an osteoid osteoma but **larger than 2 cm**, and abou
 | --- | --- | --- |
 | Size | Nidus **<2 cm** | **>2 cm** |
 | Pain | Night pain, **relieved by aspirin** | Pain, usually **not** relieved by aspirin |
-| Favorite site | Femur/tibia diaphysis (femoral neck classic); spine posterior elements ~20% | **Posterior elements of the spine** |
+| Typical site | Femur/tibia diaphysis (femoral neck classic); spine posterior elements ~20% | **Posterior elements of the spine** |
 | Look | Small lucent nidus, dense surrounding sclerosis | Expansile lytic lesion with mineralization; can have secondary ABC |
 
 ---
@@ -126,7 +126,7 @@ Histologically the same as an osteoid osteoma but **larger than 2 cm**, and abou
 ## 2. Osteosarcoma
 *Core Rad pp. 940–943 · CTC pp. 81–82*
 
-Osteosarcoma is a group of malignant tumors whose cells make **osteoid**. The hallmarks are **bone destruction, osteoid matrix, aggressive periosteal reaction, and a soft-tissue mass**; very early tumors may show only subtle sclerosis. It can be **primary** or **secondary** (after radiation, or in **Paget disease**, where it is extremely aggressive). There are more than 10 subtypes; four matter.
+Osteosarcoma is a group of malignant tumors whose cells make **osteoid**. The hallmarks are **bone destruction, osteoid matrix, aggressive periosteal reaction, and a soft-tissue mass**; very early tumors may show only subtle sclerosis. It can be **primary** or **secondary** (after radiation, or in **Paget disease**, where it is extremely aggressive). There are more than 10 subtypes; four are covered here.
 
 ### Conventional (intramedullary) osteosarcoma
 About **75–85%** of osteosarcomas. **Adolescents and young adults**, usually about the **knee in the metaphysis of the femur or tibia**. Imaging: intramedullary osteoid matrix (cloud-like), intramedullary and cortical destruction, **aggressive periosteal reaction (sunburst or Codman triangle)**, and a soft-tissue mass.
@@ -147,7 +147,7 @@ Early tumors can be very subtle on the radiograph:
 > **Skip lesions** (a second focus in the same bone or across the joint, separated by normal marrow) occur in about 5%. That is why staging **MRI covers the entire bone**. Staging also includes **chest CT** (lung metastases) and bone scan.
 
 > [!nextstep] Next step · Crack the Core
-> **Treatment trivia:** osteosarcoma gets **chemotherapy first** (to treat micrometastases), then wide excision. Tumor necrosis on the resected specimen (~90% or more) predicts a good outcome. Most relapses (~80%) are in the lung, usually within 2 years.
+> **Treatment:** osteosarcoma gets **chemotherapy first** (to treat micrometastases), then wide excision. Tumor necrosis on the resected specimen (~90% or more) predicts a good outcome. Most relapses (~80%) are in the lung, usually within 2 years.
 
 ### Telangiectatic osteosarcoma
 An **osteolytic, destructive** sarcoma made of large blood-filled cystic spaces. It **does not produce bony matrix**, and it **mimics a benign aneurysmal bone cyst**. MRI shows cystic spaces with **fluid–fluid levels**; the **solid, nodular enhancing components** are what separate it from an ABC. With modern treatment, survival is now slightly better than conventional osteosarcoma.
@@ -329,10 +329,10 @@ A benign lesion **eccentric in the epiphysis** of a long bone in a **skeletally 
 - Treated with curettage, cryosurgery, or RF ablation; low risk of local recurrence; very rarely malignant.
 
 > [!pearl] Pearl · Crack the Core
-> **Two classic ways it's shown:** in the epiphysis of the tibia in a 15-year-old, or in an **epiphyseal equivalent** (patella, calcaneus, carpals, apophyses such as the greater trochanter). In the hip, it **favors the greater trochanter** over the femoral epiphysis. MRI can show a lot of surrounding edema that makes it look scarier than it is.
+> **Two classic presentations:** in the epiphysis of the tibia in a 15-year-old, or in an **epiphyseal equivalent** (patella, calcaneus, carpals, apophyses such as the greater trochanter). In the hip, it **favors the greater trochanter** over the femoral epiphysis. MRI can show a lot of surrounding edema.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship:** if it looks like a chondroblastoma but the patient is an **adult**, think **clear cell chondrosarcoma**, the malignant epiphyseal lesion.
+> If it looks like a chondroblastoma but the patient is an **adult**, think **clear cell chondrosarcoma**, the malignant epiphyseal lesion.
 
 ### Chondromyxoid fibroma
 A very rare benign cartilage tumor, **eccentric in the tibial or femoral metaphysis about the knee**. It rarely shows chondroid matrix, usually has **sclerotic margins**, and is **T2 bright**.
@@ -426,7 +426,7 @@ A benign congenital, **non-neoplastic** condition of children and young adults i
 > A lucent lesion of the right iliac bone (yellow arrows, top image) is intermediate to hyperintense on proton-density MRI (bottom image), with a subtle fluid level (red arrow). The differential for a cystic supra-acetabular lesion in a young adult includes cystic fibrous dysplasia and unicameral bone cyst. <span class="fig-src">Core Radiology, p. 951</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Long lesion in a long bone with ground-glass matrix" = fibrous dysplasia.** Watch for the synonym **"lytic lesion with a hazy matrix."** Helms' discriminator: **no periosteal reaction and no pain**. Pelvic disease usually comes with **ipsilateral femoral** disease (shepherd's crook).
+> **"Long lesion in a long bone with ground-glass matrix" = fibrous dysplasia.** Synonym: **"lytic lesion with a hazy matrix."** Helms' discriminator: **no periosteal reaction and no pain**. Pelvic disease usually comes with **ipsilateral femoral** disease (shepherd's crook).
 
 In the **skull base**, fibrous dysplasia is typically **expansile** and can look bizarre on MRI. The main differential is **Paget disease**, and **age** is the key: fibrous dysplasia in children and young adults, Paget in older adults.
 
@@ -507,7 +507,7 @@ A lucent lesion at the **articular end of a long bone** in a **skeletally mature
 > **Three criteria for GCT: the physis must be closed, the margin is non-sclerotic, and it abuts the articular surface.** Knee is the most common site; age 20–30 is classic.
 
 > [!nextstep] Next step · Crack the Core
-> **Trick question: can GCT give lung metastases? Yes**, about 5% ("quasi-malignant"), and those mets are still curable by resection. GCT also has fluid levels on MRI and can contain a **secondary ABC**. In the spine, GCT favors the **sacrum**. Because it reaches the articular surface, treatment often needs arthroplasty.
+> **GCT can give lung metastases**, about 5% ("quasi-malignant"), and those mets are still curable by resection. GCT also has fluid levels on MRI and can contain a **secondary ABC**. In the spine, GCT favors the **sacrum**. Because it reaches the articular surface, treatment often needs arthroplasty.
 
 ### Langerhans cell histiocytosis (eosinophilic granuloma)
 An abnormal proliferation of histiocytes, mostly in **children 5–10** (discussed further in pediatrics). Classic skeletal appearances:
@@ -527,7 +527,7 @@ An abnormal proliferation of histiocytes, mostly in **children 5–10** (discuss
 > LCH: a beveled-edge lucent skull lesion on the lateral skull radiograph (left) and vertebra plana on sagittal CT (right). <span class="fig-src">Crack the Core, p. 242 (Vol 1)</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Vertebra plana: in a kid say EG** (neuroblastoma metastasis is the alternative); **in an adult say metastasis or myeloma**. Vertebra plana DDx mnemonic **MELT**: Mets/myeloma, EG, Lymphoma, Trauma/TB.
+> **Vertebra plana: in a kid, EG** (neuroblastoma metastasis is the alternative); **in an adult, metastasis or myeloma**. Vertebra plana DDx mnemonic **MELT**: Mets/myeloma, EG, Lymphoma, Trauma/TB.
 
 > [!pitfall] Pitfall · Crack the Core
 > EG can contain a **sequestrum**. Sequestrum DDx: osteomyelitis, lymphoma, fibrosarcoma, EG (osteoid osteoma's nidus can mimic one). EG and **Brodie abscess** can look identical in the same pediatric age group.
@@ -595,7 +595,7 @@ An uncommon benign neoplasm. Common sites: **calcaneus**, subtrochanteric (inter
 >
 > Lateral radiograph of the ankle shows a nonspecific circumscribed lucent lesion in the calcaneus (arrows) with a thin rim of peripheral sclerosis. The differential includes intraosseous lipoma, simple bone cyst, and aneurysmal bone cyst; central or ring-like calcification would favor intraosseous lipoma. <span class="fig-src">Core Radiology, p. 957</span>
 
-The calcaneus is a favorite place to show these lesions. CTC treats it as a "hybrid long bone" with its own epiphyses, metaphyses, and diaphysis: **chondroblastoma** favors the superior epiphysis near the talocalcaneal joint, and **GCT** favors the posterior metaphysis/epiphysis (closed physis).
+CTC treats it as a "hybrid long bone" with its own epiphyses, metaphyses, and diaphysis: **chondroblastoma** favors the superior epiphysis near the talocalcaneal joint, and **GCT** favors the posterior metaphysis/epiphysis (closed physis).
 
 > [!figure] Figure 119.39
 > ![[CTC2 p92 d2.jpg|520]]
@@ -626,7 +626,7 @@ A malignant tumor from **notochord remnants**, so it is always **midline** in th
 > Sacral chordoma: sagittal T2-weighted fat-suppressed MRI (top image) shows a lobulated, T2 hyperintense mass (yellow arrows) arising from the sacrum with destruction of the coccyx, mostly midline and extending into the perineal and pararectal tissues. Axial post-contrast T1-weighted fat-suppressed MRI (bottom image) shows that the mass is largely hypovascular (red arrows), with septal enhancement anteriorly (blue arrows). <span class="fig-src">Core Radiology, p. 957</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"I say chordoma, you say midline."** Most common site: **sacrum** (lower sacrum, S4–S5), then clivus, then vertebral body (C2). Chordoma is the **most common primary malignancy of the sacrum and of the spine**. Classic vertebral story: **two or more adjacent vertebral bodies plus the intervening disc**.
+> **Chordoma = midline.** Most common site: **sacrum** (lower sacrum, S4–S5), then clivus, then vertebral body (C2). Chordoma is the **most common primary malignancy of the sacrum and of the spine**. Classic vertebral story: **two or more adjacent vertebral bodies plus the intervening disc**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Benign notochordal cell tumor** is the lookalike: also midline, but **sclerotic on CT** and usually **doesn't enhance**.
@@ -651,7 +651,7 @@ A benign local disturbance of bone growth in **children and adolescents**, hollo
 > Simple bone cyst: frontal and lateral radiographs of the proximal tibia in a skeletally immature patient (top image) show a central, expansile lesion with a pathologic fracture and a displaced fragment (red arrow), the fallen fragment sign. Axial T2-weighted fat-suppressed MRI (bottom image) shows multiple fluid levels (yellow arrows). The differential includes an ABC. Case courtesy Michael Callahan, MD, Boston Children's Hospital. <span class="fig-src">Core Radiology, p. 958</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **It will be shown one of two ways: a fractured cyst in the proximal humerus (with a fallen fragment), or a lucent lesion in the anterior calcaneus.** Unusual after age 30.
+> **Two classic presentations: a fractured cyst in the proximal humerus (with a fallen fragment), or a lucent lesion in the anterior calcaneus.** Unusual after age 30.
 
 ### Aneurysmal bone cyst (ABC)
 An **expansile, multicystic** lesion of **children and adolescents** (<30), made of blood-filled sinusoids and solid fibrous elements.
@@ -734,7 +734,7 @@ A very rare **malignant**, lytic, **soap-bubbly** lesion of the **tibia** that c
 > Myositis ossificans: lateral radiograph of the elbow shows peripheral ossification within a mass abutting the anterior humeral cortex (arrows), suggesting myositis ossificans at least 5 weeks old. The main differential is parosteal osteosarcoma, but peripheral ossification favors myositis ossificans; close-interval follow-up confirmed it. <span class="fig-src">Core Radiology, p. 959</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Myositis ossificans calcifies from the outside in (lucent center); osteosarcoma's "reverse zoning" is densest in the center.** Early MRI can look scary from edema and avid enhancement. Answer: follow-up, not biopsy.
+> **Myositis ossificans calcifies from the outside in (lucent center); osteosarcoma's "reverse zoning" is densest in the center.** Early MRI can look aggressive from edema and avid enhancement. Follow-up, not biopsy.
 
 <div class="tbl-cap"><b>Table 119.10</b></div>
 
@@ -760,7 +760,7 @@ A benign lytic lesion of **hyperparathyroidism**, from osteoclast activation (ac
 > Brown tumor: axial CT (top image) shows a nonspecific lytic lesion with a faint sclerotic margin in the left superior pubic ramus (arrow) in a patient with renal osteodystrophy and secondary hyperparathyroidism. Sagittal CT (bottom image) shows rugger jersey spine, with sclerotic endplate bands (yellow arrows) and relative central lucency (red arrow). <span class="fig-src">Core Radiology, p. 960</span>
 
 > [!nextstep] Next step · Crack the Core
-> **They have to tell you about hyperparathyroidism first**, either outright or by showing subperiosteal resorption (side of a finger, end of a clavicle, under a rib). Brown tumors can **heal and become sclerotic** once the hyperparathyroidism is treated.
+> **Requires evidence of hyperparathyroidism**, clinical or subperiosteal resorption (side of a finger, end of a clavicle, under a rib). Brown tumors can **heal and become sclerotic** once the hyperparathyroidism is treated.
 
 ### Osteomyelitis
 Can cause a permeative or lytic lesion indistinguishable from an aggressive malignancy (covered in the infection note). Infection belongs on the differential at **any age**.
@@ -832,7 +832,7 @@ A classic **"don't touch" lesion**: a **chronic tug lesion** at the attachment o
 > **Low-grade chondrosarcoma** arising from an enchondroma: pain, size >4–5 cm, scalloping >2/3 of the cortex, and loss of matrix.
 
 > [!question]- A 25-year-old has an eccentric lucent lesion of the proximal tibia that reaches the articular surface, with no sclerotic margin. The physes are closed.
-> **Giant cell tumor.** Remember ~5% can have lung metastases, and it can harbor a secondary ABC.
+> **Giant cell tumor.** ~5% can have lung metastases, and it can harbor a secondary ABC.
 
 > [!question]- A 9-year-old fell on an outstretched arm. There is a central lucent lesion of the proximal humeral metadiaphysis with a fracture and a bone fragment lying in its dependent part.
 > **Simple (unicameral) bone cyst** with the fallen fragment sign.
@@ -845,4 +845,4 @@ A classic **"don't touch" lesion**: a **chronic tug lesion** at the attachment o
 
 ---
 
-← [[MSK - Bone tumors|13.3 Bone tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] →
+← [[MSK - Bone tumors|13.3 Bone tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone lesions organized by cell of origin - Questions|Practice questions]] · [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] →

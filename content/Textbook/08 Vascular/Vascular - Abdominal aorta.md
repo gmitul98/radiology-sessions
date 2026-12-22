@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 5 of 9*
 
-← [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] →
+← [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Abdominal aorta - Questions|Practice questions]] · [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Abdominal aorta|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Abdominal aorta|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Abdominal aorta - Questions|Question bank (5)]]
 
 > [!summary] If you remember nothing else
 > - **AAA = abdominal aorta ≥3 cm.** Most are **infrarenal** and atherosclerotic. Repair at **>5.5 cm**, growth **>5 mm/yr**, or symptoms.
@@ -61,14 +61,14 @@ An **abdominal aortic aneurysm (AAA)** is an aortic **diameter ≥3 cm**. (In ge
 | >5.5 cm | Surgery recommended |
 
 > [!pearl] Pearl · Crack the Core
-> **"Sac size matters":** maximum diameter is the most common reason for elective repair. CTC quotes thresholds of about 5–6 cm (lower for collagen vascular disease); the standard number to give is **5.5 cm**.
+> **"Sac size matters":** maximum diameter is the most common reason for elective repair. CTC quotes thresholds of about 5–6 cm (lower for collagen vascular disease); the standard number is **5.5 cm**.
 
 ---
 
 ## 2. Aortic rupture
 *Core Rad pp. 555–556 · CTC p. 320*
 
-Rupture is the diagnosis you must exclude in a patient with **acute abdominal or chest pain, hypotension, and a pulsatile abdominal mass**.
+Rupture must be excluded in a patient with **acute abdominal or chest pain, hypotension, and a pulsatile abdominal mass**.
 
 - **Where it ruptures:** **80% into the retroperitoneum**, 20% into the peritoneum, and rarely into the **IVC (aortocaval fistula)** or **bowel (aortoenteric fistula)**.
 - **Risk factors for rupture:** larger size (especially **>7 cm**), a **lower thrombus-to-lumen ratio**, and **infection**.
@@ -189,7 +189,7 @@ A type II endoleak can be reached by a **direct translumbar puncture of the sac*
 > Translumbar aortic puncture: with the patient prone, the needle enters from the left, crosses the psoas, and reaches the aneurysm sac (drawn around a bifurcated graft), staying away from the IVC on the right. A right-sided approach may be used with a duplicated IVC. <span class="fig-src">Crack the Core, p. 361</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Translumbar access trivia:** prone position, usually a **left-sided** approach to avoid the IVC, typically "high" near the T12 endplate. A **psoas hematoma** and mild backache are nearly universal and rarely matter. A known **supraceliac aneurysm is a contraindication**.
+> **Translumbar access:** prone position, usually a **left-sided** approach to avoid the IVC, typically "high" near the T12 endplate. A **psoas hematoma** and mild backache are nearly universal and rarely matter. A known **supraceliac aneurysm is a contraindication**.
 
 ---
 
@@ -229,7 +229,7 @@ CTC adds: they are usually **saccular**, usually **pseudoaneurysms**, and prone 
 > Mycotic aneurysm due to *Staphylococcus aureus*: Sagittal (top image) and coronal (bottom image) contrast-enhanced CT show marked periaortic inflammatory change (red arrows) around a saccular aortic aneurysm (yellow arrows). <span class="fig-src">Core Radiology, p. 559</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship: a saccular aneurysm of the abdominal aorta = infection first.** Saccular aneurysms above the diaphragm are more often from a penetrating ulcer.
+> **A saccular aneurysm of the abdominal aorta = infection first.** Saccular aneurysms above the diaphragm are more often from a penetrating ulcer.
 
 ### Inflammatory aneurysm (CTC)
 - Usually **symptomatic**, more common in **young men**, and at **higher risk of rupture regardless of size**.
@@ -349,4 +349,4 @@ Mentioned by Core Radiology as a rare route of rupture and as a complication of 
 
 ---
 
-← [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] →
+← [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Abdominal aorta - Questions|Practice questions]] · [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] →

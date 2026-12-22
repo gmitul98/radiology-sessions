@@ -7,209 +7,172 @@ id: M185
 system: Vascular
 topics: ["Mechanism and where it happens", "Imaging findings", "Minimal aortic injury and pseudoaneurysm"]
 parts: [B777, B778, B779]
-minutes: 16
+minutes: 11
 knowledge: "[[Vascular - Traumatic aortic injury]]"
 done: false
 tags: [radiology/session, radiology/vascular]
 ---
 
-# Vascular: Traumatic aortic injury, from mechanism to pseudoaneurysm
+# Vascular: Traumatic aortic injury to pseudoaneurysm
 
-⏱ about 16 minutes · Session 74 of 398 · Wed Mar 24, 2027 · Full notes: [[Vascular - Traumatic aortic injury#1. Mechanism and where it happens|Mechanism and sites]] · [[Vascular - Traumatic aortic injury#2. Imaging findings|Imaging findings]] · [[Vascular - Traumatic aortic injury#3. Minimal aortic injury|Minimal aortic injury]] · [[Vascular - Traumatic aortic injury#4. Pseudoaneurysm|Pseudoaneurysm]]
+Session 74 of 398 · Wed Mar 24, 2027 · ~11 min · Notes: [[Vascular - Traumatic aortic injury#1. Mechanism and where it happens|Mechanism and sites]] · [[Vascular - Traumatic aortic injury#2. Imaging findings|Imaging findings]] · [[Vascular - Traumatic aortic injury#3. Minimal aortic injury|Minimal aortic injury]] · [[Vascular - Traumatic aortic injury#4. Pseudoaneurysm|Pseudoaneurysm]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A driver arrives after a head-on crash at highway speed. Supine chest radiograph (left) and the CT that followed (right):
+**Case 1.** Car crash. Supine CXR (L), CT (R).
 
 ![[CR p547 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Name two abnormal findings on the radiograph.
-2. What should they prompt?
-3. What does the CT arrow show?
-4. Why does the aorta tear where it does?
+Two CXR findings? Next step? CT arrow? Why here?
 
-> [!success]- Answer (tap to open)
-> **Blunt traumatic aortic injury.**
-> 1. The **mediastinum is wide and blurry** and the **endotracheal tube is pushed to the right** (arrow). Other film clues are a depressed left main bronchus, an NG tube shifted right, and a left apical cap.
-> 2. **CTA of the chest.** The radiograph can only suggest mediastinal blood.
-> 3. Mediastinal hematoma with a **traumatic flap** in the aorta, and a fuzzy lateral arch wall.
-> 4. In sudden deceleration the mobile parts keep moving while the **tethered** parts stay put, so the wall shears at the fixed points.
+> [!success]- Answer
+> **Blunt traumatic aortic injury**
+> - CXR: **wide indistinct mediastinum**, **ETT shifted right**
+> - Others: depressed left main bronchus, NG tube right, left apical cap
+> - Next: **chest CTA**
+> - CT: mediastinal hematoma, traumatic flap, indistinct lateral arch
+> - Deceleration: mobile parts move, **tethered** points shear
 >
-> *Image: Core Radiology 2e, p. 547*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/traumatic-thoracic-aorta-injury)
+> *CR 2e p547* · [Radiopaedia](https://radiopaedia.org/cases/traumatic-thoracic-aorta-injury)
 
-### Case 2
-
-A motorcyclist is thrown from his bike. Axial CTA at the level of the aortic isthmus:
+**Case 2.** Axial CTA at isthmus.
 
 ![[CR p547 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the linear structure at the arrow?
-2. Name the diagnosis.
-3. Which test is the gold standard for it?
-4. How is it usually repaired today?
+Linear structure? Dx? Gold standard? Repair?
 
-> [!success]- Answer (tap to open)
-> **Acute traumatic aortic injury at the isthmus.**
-> 1. An **intimal flap** with focal disruption of the wall, and a thin rim of **periaortic hematoma** touching the aorta.
-> 2. Blunt aortic injury at its most common surviving site.
-> 3. **CTA.**
-> 4. **Repair, now usually endovascular** (stent graft).
+> [!success]- Answer
+> **Acute traumatic aortic injury, isthmus**
+> - **Intimal flap**, focal wall disruption, thin **periaortic hematoma** touching aorta
+> - Gold standard: **CTA**
+> - Repair: usually **endovascular** stent graft
 >
-> *Image: Core Radiology 2e, p. 547*
+> *CR 2e p547*
 
-### Case 3
-
-A 60-year-old who was in a serious car crash decades ago has a chest CTA for another reason. Sagittal oblique image:
+**Case 3.** Older patient, remote crash; CTA for other reason. Sagittal oblique.
 
 ![[CR p548 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the abnormality, and what lines it?
-2. What is it?
-3. How did it form?
-4. Does the calcium make it more or less dangerous?
+Location and lining? What? How formed? Calcium effect?
 
-> [!success]- Answer (tap to open)
-> **Chronic post-traumatic pseudoaneurysm at the isthmus.**
-> 1. A bulge off the **isthmus** (arrow) with a **thin shell of calcium** around it. The 3D view shows the same sac:
+> [!success]- Answer
+> **Chronic post-traumatic pseudoaneurysm, isthmus**
+> - Bulge off isthmus with thin **calcified rim**
 >
 > ![[CR p548 fig3.jpg|420]]
 >
-> 2. A **contained rupture**: not all three wall layers are intact, and the surrounding tissue holds it.
-> 3. An aortic injury that was **missed or never treated** at the time; it may also hold thrombus.
-> 4. **Less.** The rim calcification is thought to **protect against rupture**.
+> - **Contained rupture** (not all 3 layers); from **missed/untreated** injury; ± thrombus
+> - Rim calcification thought **protective** against rupture
 >
-> *Images: Core Radiology 2e, p. 548*
+> *CR 2e p548*
 
 ---
 
-## The one idea (about 1 min)
+## Mechanism and sites
 
-**The aorta tears where it is anchored, and you grade the tear by how deep it goes.** Look at the three fixed points (root, isthmus, hiatus) plus the arch branch origins. Then ask two questions of every trauma CTA: is there a **direct sign in the wall**, and does the **blood touch the aorta**? Intima-only tears with a normal contour are minimal injuries; a bulging contour means a pseudoaneurysm.
-
----
-
-## Mechanism and where it happens (about 2 min)
-
-In sudden deceleration the mobile parts keep moving and the tethered parts stay put. The three anchors:
-
-1. **The root**, at the heart.
-2. **The isthmus**, held by the **ligamentum arteriosum**: by far the most common site you'll see.
-3. **The diaphragmatic hiatus**, where the crus grips it.
-
-Also check the **origins of the arch branches** (brachiocephalic, left carotid, left subclavian), which are often hurt at the same time.
+- **Rapid deceleration**: tears at fixed points
+- **Root** → **isthmus** (ligamentum arteriosum; commonest seen) → **diaphragmatic hiatus** (crus)
+- Check **arch branch origins** (brachiocephalic, left CCA, left subclavian)
+- CXR clues: wide mediastinum, indistinct arch, **NG/ETT right**, **depressed left main bronchus**, **left apical cap**
 
 > [!tip] Crack the Core
-> The **isthmus accounts for about 90%** of traumatic pseudoaneurysms in living patients. Ascending injuries may be just as common or more, but those patients mostly **die at the scene**.
+> **Isthmus ≈ 90%** of traumatic pseudoaneurysms in survivors; ascending injuries ≥ as common but **die at scene**
 
 > [!tip] Crack the Core
-> Shown a trauma film with a **wide mediastinum, right-shifted NG tube, depressed left main bronchus, or left apical cap**? The expected answer is **suspect aortic injury and get a CTA**.
+> Trauma film with wide mediastinum, right NG tube, depressed left bronchus or apical cap → **suspect aortic injury → CTA**
 
 ---
 
-## Imaging findings (about 2 min)
+## Imaging findings
 
-1. **Is there a direct sign in the aortic wall?** Intimal irregularity, a **flap**, a **pseudoaneurysm** (contour bulge), or an **intramural hematoma**.
-2. **Does the mediastinal blood touch the aorta?** Blood kept off the aorta by a **clean fat plane**, with a smooth wall, is presumed **venous** and managed **conservatively**. Blood **against the aortic wall** suggests aortic injury.
+- **CTA = gold standard**
+- Direct signs: **intimal irregularity, flap, pseudoaneurysm (contour bulge), IMH**
 
-### Venous vs aortic, side by side
-
-- **Venous:** fat plane present, aorta smooth, **observe**.
-- **Aortic:** blood abuts the wall, wall irregular (flap, contour bulge, IMH), **repair**.
-
-> [!tip] Crack the Core
-> **Don't call the ductus bump an injury.** The normal bump at the isthmus is **smooth with gentle shoulders** on the inner curve. A tear has **sharp edges, a flap, or blood around it**.
-
----
-
-## Minimal aortic injury and pseudoaneurysm (about 3 min)
-
-Grade the injury by **how many layers are torn**.
-
-- **Minimal aortic injury** (10–30% of blunt injuries): **intima only**. Small flap **under 1 cm**, little or no hematoma, **normal outer contour**. Mechanisms include deceleration, shearing, a sudden pressure spike (**water-hammer**), and the aorta being pinched against the spine (**osseous pinch**).
-- **Pseudoaneurysm:** the tear goes deeper; the **contour bulges** and only surrounding tissue holds the blood in. Higher rupture risk than a true aneurysm.
-
-### True aneurysm vs pseudoaneurysm
-
-| | True | Pseudo |
+| | Venous mediastinal hemorrhage | Aortic injury |
 | --- | --- | --- |
-| Wall | All 3 layers | Not all 3 (contained rupture) |
-| Shape | Fusiform | Often saccular with a neck |
+| Relation | **Fat plane** to aorta | Blood **abuts wall** |
+| Wall | Smooth, intact | Flap, irregular contour, pseudoaneurysm, IMH |
+| Rx | Conservative | Repair (usually endovascular) |
+
+> [!tip] Crack the Core
+> **Ductus bump** = smooth, gently sloping lesser-curve bulge; injury = sharp edges, flap, periaortic blood
+
+---
+
+## Minimal aortic injury and pseudoaneurysm
+
+- **Minimal injury** (10–30%): **intima only**; flap **<1 cm**; little/no hematoma; **normal contour**
+- Mechanisms: deceleration, shear, **water-hammer**, **osseous pinch** against spine
+- **Pseudoaneurysm**: deeper tear, **contour bulge**, contained by surrounding tissue; higher rupture risk
+
+| | True aneurysm | Pseudoaneurysm |
+| --- | --- | --- |
+| Wall | All 3 layers; ≥1.5× normal | Not all 3 (contained rupture) |
+| Shape | **Fusiform** | Often **saccular**, neck |
+| US | — | Yin-yang; **to-and-fro** in neck |
 | Rupture risk | Lower | **Higher** |
 
 > [!tip] Crack the Core
-> **Fusiform usually means true; saccular may be false.** On ultrasound, the **yin-yang swirl** can appear in a saccular true aneurysm too, so the better clue is **to-and-fro flow in the neck**, plus the history.
+> Fusiform → usually true; saccular → maybe false; yin-yang also in saccular true aneurysm → best clue **to-and-fro flow in neck** + history
 
 > [!tip] Crack the Core
-> Classic causes of pseudoaneurysm: **trauma, groin catheter access, infection (mycotic), pancreatitis, and vasculitis**.
+> Pseudoaneurysm causes: **trauma, groin access, mycotic, pancreatitis, vasculitis**
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: which fixed point?
 
-Cover the right two columns and name each one, then check.
-
-### Which fixed point?
-
-| Image | Site | What gives it away |
+| Image | Site | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p318 d1.jpg\|240]] | **Isthmus (classic pseudoaneurysm)** | Focal outpouching (arrow) on the underside of the aorta **just past the left subclavian origin**; in trauma, from blunt deceleration. |
-| ![[CR p548 fig1.jpg\|240]] | **Diaphragmatic hiatus** | Sagittal CT: abrupt contour break of the descending aorta **at the crus** (arrow). Same direct signs as an isthmus injury, different place. |
-| — | **Aortic root / ascending** | The first fixed point; you rarely see it on CT because most of these patients die before arrival. |
-| — | **Arch branch origins** | Irregularity or flap at the brachiocephalic, left carotid or left subclavian origin; easy to miss if you look only at the aorta. |
+| ![[CTC2 p318 d1.jpg\|240]] | **Isthmus pseudoaneurysm** | Underside outpouching just beyond left subclavian origin |
+| ![[CR p548 fig1.jpg\|240]] | **Diaphragmatic hiatus** | Abrupt contour break at crus |
+| — | **Root/ascending** | Rarely seen; most die before arrival |
+| — | **Arch branch origins** | Flap/irregularity at branch origin |
 
-### Injury or not, and how deep?
+## Lookalikes: injury or not, how deep?
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p547 fig3.jpg\|240]] | **Aortic injury** | Focal break at the isthmus with a flap and **hematoma hugging the wall** (arrow). |
-| — | **Venous mediastinal hemorrhage** | Blood present but a **fat plane** separates it from a **smooth, intact** aorta. Conservative care. |
-| — | **Ductus bump** | Smooth, gently sloping bulge on the lesser curve; no flap, no adjacent blood. Normal. |
-| — | **Minimal aortic injury** | Tiny flap **under 1 cm**, intima only, little or no hematoma, **normal contour**. |
-| — | **Chronic pseudoaneurysm** | Case 3: isthmus, **rim-calcified**, often found years later. |
-| — | **True aneurysm** | All **three layers intact**, at least 1.5 times normal size, usually **fusiform**. |
+| ![[CR p547 fig3.jpg\|240]] | **Aortic injury** | Isthmus break, flap, hematoma hugging wall |
+| — | **Venous hemorrhage** | Fat plane, smooth aorta |
+| — | **Ductus bump** | Smooth lesser-curve bulge; normal |
+| — | **Minimal aortic injury** | Flap <1 cm, intima only, normal contour |
+| — | **Chronic pseudoaneurysm** | Isthmus, rim-calcified, found years later |
+| — | **True aneurysm** | 3 layers, ≥1.5×, fusiform |
 
-*Images: Crack the Core Vol 2, p. 318; Core Radiology 2e, pp. 547–548.*
+*CTC2 p318; CR 2e pp547–548*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- Where is the most common site of aortic injury in patients who reach the hospital, and what holds it in place?
-> **The isthmus**, tethered by the **ligamentum arteriosum**.
+> [!question]- Commonest injury site in survivors; what tethers it?
+> Isthmus; ligamentum arteriosum
 
-> [!question]- A crush victim's sagittal CT shows sudden narrowing and an irregular contour of the descending aorta at the crus. Diagnosis?
-> **Aortic injury at the diaphragmatic hiatus**, the third fixed point.
+> [!question]- Crush victim, abrupt narrowing/irregular descending aorta at crus?
+> Injury at diaphragmatic hiatus
 
-> [!question]- The trauma radiograph shows a left apical cap and a right-deviated NG tube. Next step?
-> **CTA of the chest** to look for aortic injury.
+> [!question]- Trauma CXR: left apical cap, NG tube right. Next?
+> Chest CTA
 
-> [!question]- A trauma CT shows mediastinal blood, but clean fat separates it from a smooth aorta. Management?
-> **Conservative.** It is presumed venous.
+> [!question]- Mediastinal blood, fat plane to smooth aorta. Management?
+> Conservative (venous)
 
-> [!question]- List the four direct signs of aortic injury on CTA.
-> **Intimal irregularity, flap, pseudoaneurysm, and intramural hematoma.**
+> [!question]- Four direct CTA signs?
+> Intimal irregularity, flap, pseudoaneurysm, IMH
 
-> [!question]- A smooth bulge with gentle slopes sits on the underside of the isthmus with no blood around it. Injury?
-> **No**, it's a **ductus bump**, a normal variant.
+> [!question]- Smooth gently sloping isthmus underside bulge, no blood?
+> Ductus bump
 
-> [!question]- After a fall, CTA shows a 6 mm intimal flap in the descending aorta, no hematoma, and a normal contour. Diagnosis?
-> **Minimal aortic injury**: only the intima is torn.
+> [!question]- 6 mm flap, no hematoma, normal contour?
+> Minimal aortic injury
 
-> [!question]- Which is more likely to rupture, a true aneurysm or a pseudoaneurysm of the same size?
-> **The pseudoaneurysm**; its wall is not made of all three layers.
+> [!question]- Same size: true aneurysm or pseudoaneurysm more likely to rupture?
+> Pseudoaneurysm
 
-> [!question]- On Doppler, what finding in the neck of a saccular sac best points to a pseudoaneurysm?
-> **To-and-fro flow** through the neck.
-
-Want more? Read the full [[Vascular - Traumatic aortic injury#1. Mechanism and where it happens|mechanism]], [[Vascular - Traumatic aortic injury#2. Imaging findings|imaging findings]], [[Vascular - Traumatic aortic injury#3. Minimal aortic injury|minimal aortic injury]] and [[Vascular - Traumatic aortic injury#4. Pseudoaneurysm|pseudoaneurysm]] sections.
+> [!question]- Doppler finding in saccular neck favoring pseudoaneurysm?
+> To-and-fro flow

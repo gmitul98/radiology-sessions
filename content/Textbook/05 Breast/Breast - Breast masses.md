@@ -42,7 +42,7 @@ cssclasses: [textbook, sys-breast]
 ## 1. Fat-containing masses
 *Core Rad pp. 412–414 · CTC p. 478*
 
-Diagnosis of a breast mass often needs mammography, ultrasound, and sometimes MRI together. The easiest group comes first: **every circumscribed mass that is entirely fat, or contains fat, is benign (BI-RADS 2).**
+Diagnosis of a breast mass often needs mammography, ultrasound, and sometimes MRI together. **Every circumscribed mass that is entirely fat, or contains fat, is benign (BI-RADS 2).**
 
 ### Lipoma
 A benign tumor of mature fat that may present as a palpable lump. **Mammography is enough:** a **radiolucent mass**, sometimes with a thin rim. **Unlike an oil cyst, a lipoma doesn't calcify.** Ultrasound is only needed if the palpable lipoma isn't obvious on mammography, or the patient is very young, pregnant, or male; it shows an oval, circumscribed mass that is iso- to hyperechoic and **looks just like the surrounding fat**.
@@ -211,7 +211,7 @@ A benign **stromal/myofibroblast proliferation**, probably hormone-driven.
 - **No malignant potential**, though it can grow or recur after excision. Most patients get imaging follow-up.
 
 > [!nextstep] Next step · Crack the Core
-> **PASH = a benign thing with a scary name.** Typically a large (4–6 cm), solid, oval, well-defined mass in women 18–50; annual follow-up is typical.
+> **PASH:** typically a large (4–6 cm), solid, oval, well-defined mass in women 18–50; annual follow-up is typical.
 
 ### Intraductal papilloma
 A benign tumor of the ducts, usually in women **30–50**.
@@ -227,7 +227,7 @@ A benign tumor of the ducts, usually in women **30–50**.
 > Intraductal papilloma: axial MRI (top image) shows a round enhancing mass in the anterior inner right breast (arrow). Targeted ultrasound (bottom images) shows an oval, circumscribed, hypoechoic mass with internal vascularity on Doppler. Biopsy: papilloma without atypia. <span class="fig-src">Core Radiology, p. 418</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Papilloma: the most common intraductal mass and most common cause of bloody discharge**, classically **within 1 cm of the nipple (90%)**. Galactography shows a **solitary filling defect with a dilated duct**. For the exam it is a **high-risk lesion that comes out** after biopsy.
+> **Papilloma: the most common intraductal mass and most common cause of bloody discharge**, classically **within 1 cm of the nipple (90%)**. Galactography shows a **solitary filling defect with a dilated duct**. A **high-risk lesion that comes out** after biopsy.
 
 ### Circumscribed breast cancer
 Cancer is rarely circumscribed, but **a new circumscribed mass, especially after menopause, is suspicious**. Subtypes that can be round or oval and circumscribed: **triple-negative, medullary, mucinous, papillary** (see [[Breast - Introduction to breast cancer]]).
@@ -251,7 +251,7 @@ Size is a poor predictor of malignancy, but a few entities tend to be big at pre
 A **giant fibroadenoma** is simply one **>8 cm**. A **juvenile fibroadenoma** grows rapidly in adolescents and may become giant.
 
 ### Phyllodes tumor
-Formerly "cystosarcoma phyllodes." Rare, **rapidly growing**, usually **large** when found, in women **40–50** (older than the fibroadenoma crowd).
+Formerly "cystosarcoma phyllodes." Rare, **rapidly growing**, usually **large** when found, in women **40–50** (older than fibroadenoma patients).
 - Mammography: **large, oval, circumscribed**. Ultrasound: circumscribed and **heterogeneous**. Differential: big fibroadenoma or cancer.
 - Most are benign, but about **25% are malignant, and 20% of those metastasize**. Imaging can't tell benign from malignant, so treatment is **wide excision**; incomplete excision recurs.
 
@@ -273,7 +273,7 @@ Formerly "cystosarcoma phyllodes." Rare, **rapidly growing**, usually **large** 
 Seen in the **second or third trimester or postpartum**. A freely mobile mass, tender if it grew fast. **Benign; no excision after biopsy**; it **regresses after lactation ends**.
 
 > [!nextstep] Next step · Crack the Core
-> **Lactating adenomas look like fibroadenomas** (possibly an estrogen-stimulated fibroadenoma) and are often multiple. If asked about follow-up: **ultrasound 4–6 months after lactation stops**, when they should have regressed. Biopsying a lactating breast is allowed, but carries a small risk of a **milk fistula**.
+> **Lactating adenomas look like fibroadenomas** (possibly an estrogen-stimulated fibroadenoma) and are often multiple. Follow-up: **ultrasound 4–6 months after lactation stops**, when they should have regressed. Biopsying a lactating breast is allowed, but carries a small risk of a **milk fistula**.
 
 > [!figure|panels] Figure 40.15
 > ![[CR p420 fig1.jpg|520]] ![[CR p420 fig2.jpg|520]]
@@ -309,7 +309,7 @@ Definition: **at least three circumscribed masses, with at least one in each bre
 > Multiple masses, "sounds bad but actually BR-2": at least three bilateral circumscribed masses without suspicious features. <span class="fig-src">Crack the Core, p. 486</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The classic trick: multiple masses in only one breast.** That doesn't qualify; they must be **bilateral** to call BI-RADS 2.
+> **Multiple masses in only one breast don't qualify;** they must be **bilateral** to call BI-RADS 2.
 
 ### Multiple intraductal papillomas
 Compared with a solitary papilloma: **younger patients, peripheral, often bilateral**, and **rarely cause discharge**. They carry a **slightly increased cancer risk**. Mammography shows one or several round or oval circumscribed masses in the peripheral breast, sometimes in a **segmental** distribution (they follow ducts), or calcifications without a mass.
@@ -319,7 +319,7 @@ Compared with a solitary papilloma: **younger patients, peripheral, often bilate
 >
 > Multiple intraductal papillomas: MLO mammogram (top image) shows numerous round circumscribed masses in the inferior breast (arrows). Ultrasound (bottom image) shows two round, hypoechoic, indistinct masses in one frame (arrows), with more nearby. <span class="fig-src">Core Radiology, p. 422</span>
 
-Two confusing names:
+Terminology:
 - **Papillomatosis** is a **pathology** term (microscopic papillary intraductal hyperplasia), not an imaging finding.
 - **Juvenile papillomatosis** is a rare **fibroadenoma-like mass** in adolescents and women up to 40.
 
@@ -352,7 +352,7 @@ Two confusing names:
 > Steatocystoma multiplex: CC (top image) and MLO (bottom image) mammograms show many subcutaneous fat-density masses in the left breast and axilla. <span class="fig-src">Core Radiology, p. 423</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **NF1 has an Aunt Minnie look:** many skin nodules, classically peri-areolar but really everywhere. Many fat-density skin "oil cysts" = **steatocystoma multiplex**.
+> **NF1:** many skin nodules, classically peri-areolar but really everywhere. Many fat-density skin "oil cysts" = **steatocystoma multiplex**.
 
 ---
 
@@ -434,7 +434,7 @@ Without the history, a scar can look exactly like cancer. Helpful clues: **volum
 > [!nextstep] Next step · Crack the Core
 > **Loss of the central fatty hilum is the most specific sign of a bad node.** Biopsy thresholds quoted: cortex >2.3 mm (some say 3 mm) or irregular outer margins. Staging trivia: **Rotter nodes are treated like level 2.**
 
-Two Aunt Minnie nodes from CTC: dense specks from old **gold therapy** for rheumatoid arthritis, and the **"snowstorm" node** of silicone from a ruptured or leaking implant.
+CTC: dense specks from old **gold therapy** for rheumatoid arthritis, and the **"snowstorm" node** of silicone from a ruptured or leaking implant.
 
 > [!figure] Figure 40.26
 > ![[CTC2 p491 d1.jpg|520]]

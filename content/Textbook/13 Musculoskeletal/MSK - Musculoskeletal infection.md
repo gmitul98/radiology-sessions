@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 6 of 20*
 
-← [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] →
+← [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal infection - Questions|Practice questions]] · [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Musculoskeletal infection|Core Rad]] · [[Catalog/CTC2 - MSK#3 Infection|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Musculoskeletal infection|Core Rad]] · [[Catalog/CTC2 - MSK#3 Infection|CTC]] · Questions: [[MSK - Musculoskeletal infection - Questions|Question bank (11)]]
 
 > [!summary] If you remember nothing else
 > - **Septic arthritis is a clinical emergency and is diagnosed by aspiration, not imaging.** Radiographs are often normal. Joint fluid WBC >50,000 is ~92% specific.
@@ -122,7 +122,7 @@ The illustration shows how a metaphyseal focus evolves: the first nidus is usual
 - **Brodie abscess:** subacute osteomyelitis with a central lucency and a sclerotic rim (see section 5).
 
 > [!pearl] Pearl · Crack the Core
-> **Classic radiographic look of osteomyelitis = bone destruction plus periosteal new bone.** Expect the vocabulary itself to be tested: sequestrum (dead), involucrum (living sheath), cloaca (hole), sinus tract (to the skin).
+> **Classic radiographic look of osteomyelitis = bone destruction plus periosteal new bone.** Sequestrum (dead), involucrum (living sheath), cloaca (hole), sinus tract (to the skin).
 
 ---
 
@@ -246,7 +246,7 @@ Chronic osteomyelitis is an indolent infection lasting **more than 6 weeks**. De
 > **The most specific sign of active chronic osteomyelitis is a sequestrum, best seen on CT.** On MRI, **healed** osteomyelitis is diagnosed by the **return of normal fatty marrow**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Trivia:** a draining sinus tract from chronic osteomyelitis is a risk factor for **squamous cell carcinoma**.
+> A draining sinus tract from chronic osteomyelitis is a risk factor for **squamous cell carcinoma**.
 
 ### Sclerosing osteomyelitis (Garré)
 An uncommon form of chronic osteomyelitis with **dense sclerosis and thickening of the bone** and little or no lysis. Its differential is the other causes of a dense, thick bone: **lymphoma, sclerotic metastasis, and osteoid osteoma.**
@@ -263,10 +263,10 @@ An uncommon form of chronic osteomyelitis with **dense sclerosis and thickening 
 - **Tuberculosis:** the most common musculoskeletal TB infection is the **spine (Pott disease)**.
 
 > [!pearl] Pearl · Crack the Core
-> **"I say this, you say that":** osteomyelitis in the spine = **IV drug user**. Spine osteomyelitis with a focal kyphosis (**gibbus deformity**) = **TB**. Unilateral SI joint infection = **IV drug user**. Psoas abscess = **TB**.
+> Osteomyelitis in the spine = **IV drug user**. Spine osteomyelitis with a focal kyphosis (**gibbus deformity**) = **TB**. Unilateral SI joint infection = **IV drug user**. Psoas abscess = **TB**.
 
 ### Tuberculosis
-TB involves the musculoskeletal system in under 5% of patients, but it shows up on tests far more often than that.
+TB involves the musculoskeletal system in under 5% of patients.
 
 **Pott disease (spinal TB)** behaves differently from ordinary bacterial discitis:
 - The **vertebral bodies** are involved, but the **disc is relatively spared until late**.
@@ -315,7 +315,7 @@ In **children**, the disc still has its own blood supply, so they can get **isol
 - **Later MRI:** marrow is T1 dark and T2 bright on both sides of the disc, with enhancement.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Pediatric discitis classic scenario:** a child **under about 4** with a recent upper respiratory infection and **lumbar back pain**. Isolated discitis is basically never seen in adults.
+> **Pediatric discitis:** a child **under about 4** with a recent upper respiratory infection and **lumbar back pain**. Isolated discitis is essentially never seen in adults.
 
 > [!pearl] Pearl · Crack the Core
 > **Epidural abscess:** an infected collection between the dura and the periosteum. **T1 dark, T2 bright, peripheral enhancement, restricted diffusion.** Classic patient: HIV, poorly controlled diabetic, IV drug user. **Staph aureus** is the most common organism, and ESR/CRP are elevated about 80% of the time.
@@ -440,7 +440,7 @@ The characteristic radiograph and CT finding is **gas in the soft tissues**:
 > Necrotizing fasciitis: unenhanced CT through the proximal thigh shows several tiny locules of gas (arrow) in the medial subcutaneous tissues. <span class="fig-src">Core Radiology, p. 980</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Gas is only seen in a minority of cases, but if they show you soft-tissue gas, the answer is necrotizing fasciitis.** On cross-sectional imaging look for **fascial thickening and enhancement** along the deep fascia. Classic patients: diabetics, alcoholics, HIV and transplant patients. In the scrotum and perineum it is called **Fournier gangrene**.
+> **Gas is only seen in a minority of cases, but soft-tissue gas = necrotizing fasciitis.** On cross-sectional imaging look for **fascial thickening and enhancement** along the deep fascia. Classic patients: diabetics, alcoholics, HIV and transplant patients. In the scrotum and perineum it is called **Fournier gangrene**.
 
 > [!nextstep] Next step · Crack the Core
 > **Because gas is often absent, a CT without gas does not exclude necrotizing fasciitis.** It is a clinical diagnosis, and imaging should not delay surgery.
@@ -495,4 +495,4 @@ Bacterial infection of skeletal muscle, often with an intramuscular abscess.
 
 ---
 
-← [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] →
+← [[MSK - Soft tissue tumors|13.5 Soft tissue tumors]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal infection - Questions|Practice questions]] · [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] →

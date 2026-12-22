@@ -23,7 +23,7 @@ cssclasses: [textbook, sys-thoracic]
 > - **Golden (reverse) S sign** = RUL collapse around a central mass. **Luftsichel** = LUL collapse with a hyperexpanded superior segment of the LLL wrapping the aortic arch.
 > - **RML collapse silhouettes the right heart border; RLL collapse does not** (it silhouettes the medial right hemidiaphragm instead).
 > - **Round atelectasis needs all five criteria**, above all an abnormal adjacent pleura and the comet tail. No pleural disease → treat it as cancer.
-> - On the lateral CXR the **"dark hole" is the left upper lobe bronchus**; an opacity in the **retrotracheal (Raider) triangle** on the exam = **aberrant right subclavian artery**.
+> - On the lateral CXR the **"dark hole" is the left upper lobe bronchus**; an opacity in the **retrotracheal (Raider) triangle** = **aberrant right subclavian artery**.
 > - The **azygos fissure has 4 layers of pleura**; the left hilum normally sits about **1 cm higher** than the right.
 
 > [!contents] In this chapter
@@ -48,14 +48,14 @@ The right lung has three lobes (upper, middle, lower) and **10 segments**; the l
 - **Left upper lobe (4):** apicoposterior, anterior, and the lingula (superior and inferior).
 - **Left lower lobe (4):** superior, anteromedial basal, lateral basal, posterior basal.
 
-The bronchus intermedius is the short segment of the right airway between the right upper lobe bronchus and the middle/lower lobe bronchi. It matters later because obstructing it collapses both the middle and lower lobes.
+The bronchus intermedius is the short segment of the right airway between the right upper lobe bronchus and the middle/lower lobe bronchi. Obstructing it collapses both the middle and lower lobes.
 
 > [!figure] Figure 1.1
 > ![[CTC1 p49 d1.jpg|520]]
 >
 > Bronchial tree with segmental branches: right upper (3), right middle (2), right lower (5); left upper (4, including the two lingular segments) and left lower (4). <span class="fig-src">Crack the Core, p. 49</span>
 
-Crack the Core memorizes the segments with a "box diagram" you can sketch over and over: one stack of boxes for each lobe, with the basal segments drawn as a cube.
+Crack the Core's segment "box diagram": one stack of boxes for each lobe, with the basal segments drawn as a cube.
 
 > [!figure] Figure 1.2
 > ![[CTC1 p49 d2.jpg|520]]
@@ -66,11 +66,11 @@ Crack the Core memorizes the segments with a "box diagram" you can sketch over a
 > **Count: right = 10 segments (3-2-5), left = 8 (4-4).** The left side loses two because the apical and posterior segments of the upper lobe fuse (apicoposterior) and the anterior and medial basal segments of the lower lobe fuse (anteromedial).
 
 ### Variant airways
-- **Tracheal bronchus ("pig bronchus"):** a bronchus to the right upper lobe that comes directly off the trachea, above the carina. Usually meaningless, but it can cause air trapping or **recurrent right upper lobe pneumonia in a child**.
+- **Tracheal bronchus ("pig bronchus"):** a bronchus to the right upper lobe that comes directly off the trachea, above the carina. Can cause air trapping or **recurrent right upper lobe pneumonia in a child**.
 - **Cardiac bronchus:** arises from the medial bronchus intermedius, opposite the right upper lobe bronchus. Often blind-ending, and the **only true supernumerary bronchus**. It can also cause recurrent infection.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Trigger: recurrent RUL pneumonia in a kid → tracheal (pig) bronchus.** The cardiac bronchus is the one that is a true extra (supernumerary) bronchus.
+> **Recurrent RUL pneumonia in a child → tracheal (pig) bronchus.** The cardiac bronchus is the one that is a true extra (supernumerary) bronchus.
 
 ### Interlobar fissures
 - The **minor (horizontal) fissure** separates the right upper lobe from the right middle lobe. It is seen on **both frontal and lateral** views as a fine horizontal line.
@@ -95,7 +95,7 @@ Crack the Core memorizes the segments with a "box diagram" you can sketch over a
 The azygos "lobe" is not a real extra lobe. It is a piece of the right upper lobe, cut off when the azygos vein fails to migrate medially during development and drags pleura down with it.
 
 > [!pearl|margin] Pearl · Crack the Core
-> If they show an **azygos fissure**, the question is probably **how many layers of pleura: 4** (two parietal and two visceral).
+> **Azygos fissure: 4 layers of pleura** (two parietal and two visceral).
 
 ### The hila
 On the frontal view the **hilar point** (hilar angle) is where the superior pulmonary vein crosses the descending (interlobar) pulmonary artery. The **left hilum is normally about 1 cm higher than the right**, because the left pulmonary artery arches over the left main bronchus.
@@ -113,7 +113,7 @@ On the lateral view the classic landmark is the **"dark hole"**: the left upper 
 > Normal hilum on the lateral view. The round "dark hole" (arrow) is the left upper lobe bronchus seen end-on. The right pulmonary artery (R) lies anterior to it and the left pulmonary artery (L) hooks over and behind the left main bronchus. <span class="fig-src">Crack the Core, p. 47</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Left in the back."** The right PA passes anterior to the right main bronchus; the left PA hooks up and over the left main bronchus. A classic anatomy question is simply "identify the left upper lobe bronchus on the lateral."
+> **"Left in the back."** The right PA passes anterior to the right main bronchus; the left PA hooks up and over the left main bronchus. Know the left upper lobe bronchus on the lateral.
 
 ### The lateral radiograph: which side is which?
 **Right vs left hemidiaphragm.** Three ways to tell:
@@ -126,7 +126,7 @@ On the lateral view the classic landmark is the **"dark hole"**: the left upper 
 >
 > Lateral radiograph: left hemidiaphragm (dotted line) has the stomach bubble under it and fades out anteriorly where the heart sits on it; the right (solid line) is higher and seen all the way to the front. <span class="fig-src">Crack the Core, p. 46</span>
 
-**Right vs left ribs.** A lateral CXR is taken with the left side against the detector. The right ribs are farther from the detector, so they are **magnified more**: the **bigger, more posterior ribs are the right ribs**. This is the same geometric magnification that makes the heart look bigger on an AP than a PA film.
+**Right vs left ribs.** A lateral CXR is taken with the left side against the detector. The right ribs are farther from the detector, so they are **magnified more**: the **bigger, more posterior ribs are the right ribs**.
 
 > [!figure] Figure 1.7
 > ![[CTC1 p46 d2.jpg|520]]
@@ -150,7 +150,7 @@ Posterior ribs run **horizontally** and are seen better. Anterior ribs slope dow
 > **"The horizon is in the back":** horizontal ribs are posterior. The other ones are anterior.
 
 ### Retrotracheal (Raider) triangle
-The dark triangle behind the trachea on the lateral view, above the aortic arch, bounded in front by the posterior tracheal wall and behind by the upper thoracic spine. It should be black. In real life many things can fill it (goiter, Zenker diverticulum, and so on).
+The dark triangle behind the trachea on the lateral view, above the aortic arch, bounded in front by the posterior tracheal wall and behind by the upper thoracic spine. It should be black. Many things can fill it (goiter, Zenker diverticulum, and so on).
 
 > [!figure] Figure 1.10
 > ![[CTC1 p47 d2.jpg|520]]
@@ -163,7 +163,7 @@ The dark triangle behind the trachea on the lateral view, above the aortic arch,
 > Aberrant right subclavian artery: arises as the last branch of the arch and crosses right-to-left behind the esophagus and trachea (axial CT and 3D drawing). <span class="fig-src">Crack the Core, p. 47</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Opacity in the Raider triangle on multiple choice = aberrant right subclavian artery.**
+> **Opacity in the Raider triangle = aberrant right subclavian artery.**
 
 ### Mediastinal compartments
 The classic anatomic division uses four compartments:
@@ -178,7 +178,7 @@ The classic anatomic division uses four compartments:
 > Sagittal drawings of the four classic mediastinal compartments (arrows): superior, anterior, middle, posterior. <span class="fig-src">Crack the Core, p. 50</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Trivia: **the thymus is the most anterior structure in the superior mediastinum.**
+> **The thymus is the most anterior structure in the superior mediastinum.**
 
 ### Pulmonary veins
 Usually there are **four**: right superior and inferior, left superior and inferior. Variants are common:
@@ -221,7 +221,7 @@ Key points about **obstructive atelectasis**:
 > Patterns of atelectasis. A peripheral (P) obstruction gives a small plate-like band; a central (C) obstruction collapses the whole lung. Bottom row: lobar, subsegmental, and diffuse patterns. <span class="fig-src">Crack the Core, p. 51</span>
 
 > [!pearl] Pearl · Crack the Core
-> The **vocabulary words, mechanisms, and causes are all testable.** Adhesive atelectasis is the one tied to **surfactant** (RDS in preemies, ARDS, PE). Cicatricial is the one tied to **TB and radiation**.
+> Adhesive atelectasis is the one tied to **surfactant** (RDS in preemies, ARDS, PE). Cicatricial is the one tied to **TB and radiation**.
 
 ### Direct and indirect signs
 **Direct signs** come from the collapsed lobe itself:
@@ -244,7 +244,7 @@ Key points about **obstructive atelectasis**:
 > Left: the collapsed lung is the "shadow" (arrow). Middle: pneumonia takes up space and pushes. Right: atelectasis loses volume and pulls; the right hilum rises and the diaphragm tents up. <span class="fig-src">Crack the Core, p. 52</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pneumonia pushes, atelectasis pulls.** Also testable: **acute atelectasis favors diaphragm and mediastinal shift; chronic atelectasis favors compensatory overinflation** of the remaining lung.
+> **Pneumonia pushes, atelectasis pulls.** **Acute atelectasis favors diaphragm and mediastinal shift; chronic atelectasis favors compensatory overinflation** of the remaining lung.
 
 <div class="tbl-cap"><b>Table 1.3</b></div>
 
@@ -264,10 +264,10 @@ Lobar atelectasis is collapse of a whole lobe, usually from **central bronchial 
 - **Acute** lobar collapse is most likely a **mucus plug**. Plugs are most common in the lower lobes and least common in the left upper lobe.
 - Lobar collapse in an **outpatient** means an **obstructing central tumor must be excluded**.
 
-Each of the five lobes collapses in its own predictable direction, so each has a recognizable picture.
+Each lobe collapses in a predictable direction.
 
 ### Right upper lobe
-The RUL collapses **upward and medially, like a fan hinged at the hilum**. The minor fissure is pulled up and bows upward, the hilum may rise, and on the lateral view the upper half of the major fissure is pulled forward so the lobe becomes a wedge at the top.
+The RUL collapses **upward and medially, hinged at the hilum**. The minor fissure is pulled up and bows upward, the hilum may rise, and on the lateral view the upper half of the major fissure is pulled forward so the lobe becomes a wedge at the top.
 
 > [!figure|panels] Figure 1.16
 > ![[CR p5 fig2.jpg|520]] ![[CR p5 fig3.jpg|520]]
@@ -282,7 +282,7 @@ The **reverse S sign of Golden** (usually just called the Golden S sign) appears
 > Right upper lobe collapse. Top: frontal and lateral, the lobe folds up like a fan toward the hilum, the minor fissure rises, and the upper major fissure moves forward. Bottom: the reverse S of Golden, a concave collapsed lobe laterally and a convex central mass medially. <span class="fig-src">Crack the Core, p. 52</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Golden S = RUL collapse + central obstructing mass.** On an exam, that means a central lung cancer until proven otherwise.
+> **Golden S = RUL collapse + central obstructing mass**: central lung cancer until proven otherwise.
 
 ### Juxtaphrenic peak
 A small triangular peak on the dome of the hemidiaphragm, caused by traction on an inferior accessory fissure or the inferior pulmonary ligament. It is seen with **upper lobe volume loss from any cause**, right or left.
@@ -307,7 +307,7 @@ The **luftsichel** ("air sickle") sign is a crescent of lucency next to the aort
 >
 > Luftsichel sign: lucent crescent around the aortic arch from the hyperinflated superior segment of the left lower lobe, pinned between the collapsed upper lobe and the arch. <span class="fig-src">Crack the Core, p. 54</span>
 
-It is important to recognize LUL collapse and **not call it pneumonia or a pleural effusion**, since an obstructing mass may be the cause.
+Don't call LUL collapse **pneumonia or a pleural effusion**; an obstructing mass may be the cause.
 
 > [!pearl] Pearl · Crack the Core
 > **LUL collapse is subtle**: a veil-like haze, no defined borders, maybe loss of the aortic knob. Look for the **luftsichel** around the arch and a little **peaking of the diaphragm** (juxtaphrenic peak) from upward traction.
@@ -333,7 +333,7 @@ The **flat waist sign** is flattening of the left heart border and hilum, becaus
 > Left lower lobe collapse: retrocardiac triangle on the frontal view, posterior triangle on the lateral, and the flattened left heart/hilar contour (flat waist sign). <span class="fig-src">Crack the Core, p. 54</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Always look behind the heart.** LLL collapse is the one that hides on the frontal; the lateral makes it obvious as a posterior triangle.
+> **Look behind the heart.** LLL collapse hides on the frontal; the lateral makes it obvious as a posterior triangle.
 
 ### Right lower lobe
 The mirror image of LLL collapse: a **triangular opacity in the right lower zone with its apex pointing at the hilum**, obscuring the **medial right hemidiaphragm**. The **right heart border is preserved**. Lower lobe collapse is not well seen on the lateral because the lobes collapse mostly medially.
@@ -364,7 +364,7 @@ Findings can be subtle on the frontal view. The collapsed medial segment **silho
 > "The two towers." RML collapse (left): opacity at the right heart border with loss of the border, anterior wedge on the lateral. RLL collapse (right): opacity at the right base but the right heart border is preserved, posterior triangle on the lateral. <span class="fig-src">Crack the Core, p. 53</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The critical distinction is the right heart border.** RML collapse erases it. RLL collapse does not; the border may even be easier to see because the middle lobe hyperexpands.
+> **Right heart border:** RML collapse erases it. RLL collapse does not; the border may even be easier to see because the middle lobe hyperexpands.
 
 <div class="tbl-cap"><b>Table 1.4</b></div>
 
@@ -390,7 +390,7 @@ Obstruction of the **bronchus intermedius** collapses both lobes. Both the **rig
 > Combined RML + RLL collapse: opacity over the right lower chest erasing both the right heart border and the right hemidiaphragm. <span class="fig-src">Crack the Core, p. 53</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Loss of both the right heart border and the right hemidiaphragm** = combined middle and lower lobe collapse, i.e., something blocking the **bronchus intermedius**. Uncommon, and a favorite sneaky move.
+> **Loss of both the right heart border and the right hemidiaphragm** = combined middle and lower lobe collapse, i.e., something blocking the **bronchus intermedius**. Uncommon.
 
 ### Lobar collapse at a glance
 <div class="tbl-cap"><b>Table 1.5</b></div>
@@ -428,7 +428,7 @@ Obstruction of the **bronchus intermedius** collapses both lobes. Both the **rig
 > Round atelectasis: a rounded peripheral opacity against thickened pleura, with bronchovascular structures swirling into it (comet tail). <span class="fig-src">Crack the Core, p. 79</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Gamesmanship: no adjacent pleural thickening = not round atelectasis. Treat it as cancer.** Next step is PET/CT and biopsy.
+> **No adjacent pleural thickening = not round atelectasis. Treat it as cancer.** Next step is PET/CT and biopsy.
 
 <div class="tbl-cap"><b>Table 1.6</b></div>
 
@@ -445,11 +445,11 @@ Obstruction of the **bronchus intermedius** collapses both lobes. Both the **rig
 ## 5. Localizing a lesion on the radiograph
 *CTC p. 55*
 
-Crack the Core collects several old-school radiograph localization signs that remain board favorites. They all depend on the **silhouette sign**: two structures of the same density that touch lose the line between them.
+Crack the Core's radiograph localization signs all depend on the **silhouette sign**: two structures of the same density that touch lose the line between them.
 
-- **Silhouette sign:** an opacity that erases the right heart border is in the middle lobe (anterior); one that erases the hemidiaphragm is in a lower lobe. This is the logic behind the lobar collapse pictures above.
+- **Silhouette sign:** an opacity that erases the right heart border is in the middle lobe (anterior); one that erases the hemidiaphragm is in a lower lobe.
 - **Hilum overlay sign:** if the hilar vessels can still be seen through a "hilar" mass, the mass is not touching them, so it is in front of or behind the hilum (for example, an anterior mediastinal mass). If they are obscured, the mass is in the hilum.
-- **Cervicothoracic sign:** the anterior mediastinum ends at the clavicles. A mass that extends above the clavicles (with its edge still outlined by lung) is **not in the anterior mediastinum**; it is posterior or arises from the neck. The classic example given is a **thyroid goiter**. The posterior junction line also extends above the clavicles; the anterior junction line does not.
+- **Cervicothoracic sign:** the anterior mediastinum ends at the clavicles. A mass that extends above the clavicles (with its edge still outlined by lung) is **not in the anterior mediastinum**; it is posterior or arises from the neck. Classic example: **thyroid goiter**. The posterior junction line also extends above the clavicles; the anterior junction line does not.
 - **Incomplete border sign:** a mass in the pleura or chest wall has one sharp edge and one hazy edge. A mass inside the lung has a sharp border all the way around.
 
 > [!figure] Figure 1.32
@@ -458,7 +458,7 @@ Crack the Core collects several old-school radiograph localization signs that re
 > Localization signs. Top: hilum overlay (hilar vessels visible through the mass = not in the hilum; vessels obscured = in the hilum). Middle: cervicothoracic sign (the anterior mediastinum ends at the clavicles; the posterior junction line extends above them). Bottom: incomplete border sign of a pleural or extrapleural lesion. <span class="fig-src">Crack the Core, p. 55</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Above the clavicles and still sharp = not anterior mediastinum.** And remember which junction line goes higher: the **posterior** junction line extends above the clavicles, the anterior does not.
+> **Above the clavicles and still sharp = not anterior mediastinum.** The **posterior** junction line extends above the clavicles, the anterior does not.
 
 ---
 
@@ -483,7 +483,7 @@ Crack the Core collects several old-school radiograph localization signs that re
 > **Round atelectasis** (all five criteria met, comet tail sign). If the adjacent pleura were normal, it would need workup as a cancer.
 
 > [!question]- On a lateral CXR the retrotracheal triangle is filled in by a soft-tissue density.
-> On multiple choice: **aberrant right subclavian artery**, which runs behind the esophagus and trachea. (In practice: goiter, Zenker diverticulum, and others.)
+> **Aberrant right subclavian artery**, which runs behind the esophagus and trachea. (Also goiter, Zenker diverticulum, and others.)
 
 > [!question]- A child has recurrent right upper lobe pneumonia; CT shows a bronchus arising from the trachea above the carina.
 > **Tracheal ("pig") bronchus** supplying the right upper lobe.

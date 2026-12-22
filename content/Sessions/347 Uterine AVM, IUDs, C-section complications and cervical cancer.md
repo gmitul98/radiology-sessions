@@ -7,168 +7,158 @@ id: M102
 system: GU
 topics: ["Uterine AVM, IUDs, and C-section complications", "Cervix and cervical cancer"]
 parts: [B236, B237]
-minutes: 15
+minutes: 10
 knowledge: "[[GU - Uterus]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Uterine AVM, IUDs, C-section complications and cervical cancer
+# GU: Uterine AVM, IUDs, C-section complications, cervical cancer
 
-⏱ about 15 minutes · Session 347 of 398 · Mon Apr 24, 2028 · Full notes: [[GU - Uterus#10. Uterine AVM, IUDs, and C-section complications|AVM, IUDs, C-section]] · [[GU - Uterus#11. Cervix and cervical cancer|Cervical cancer]]
+Session 347 of 398 · Mon Apr 24, 2028 · ~10 min · Notes: [[GU - Uterus#10. Uterine AVM, IUDs, and C-section complications|AVM, IUDs, C-section]] · [[GU - Uterus#11. Cervix and cervical cancer|Cervical cancer]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 36-year-old with an IUD has pelvic pain. Coronal 3D ultrasound reconstruction of the uterus:
+**Case 1.** Coronal 3D ultrasound reconstruction.
 
 ![[CR p311 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. Is the device in a normal position?
-2. What exactly is wrong?
-3. Why is 3D ultrasound the right tool here?
+Normal position? What's wrong? Why 3D?
 
-> [!success]- Answer (tap to open)
-> **IUD with one arm embedded in the myometrium.**
-> 1. The stem sits in the cavity, but the device is **not a clean T at the fundus**.
-> 2. The **right arm runs out of the cavity into the muscle** (arrows).
-> 3. The **coronal 3D reconstruction** shows both arms and their relation to the cavity better than any single 2D slice.
+> [!success]- Answer
+> **IUD with embedded arm**
+> - Not a normal T with both arms at fundus
+> - Right arm in myometrium (arrows)
+> - 3D coronal reconstruction best shows arms and position
 >
-> *Image: Core Radiology 2e, p. 311*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/intrauterine-device-embedded-in-the-myometrium)
+> *CR 2e p311* · [Radiopaedia](https://radiopaedia.org/cases/intrauterine-device-embedded-in-the-myometrium)
 
-### Case 2
-
-A 47-year-old has a cervical mass on exam; biopsy shows squamous cell carcinoma. Axial T2 MRI through the cervix:
+**Case 2.** Axial T2 MRI, cervix.
 
 ![[CR p313 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the tumor, and what normal structure has it replaced?
-2. Look at the red arrow. Has the tumor left the cervix?
-3. What stage, and does she go to surgery?
+Tumor, replaced structure? Red arrow? Stage, surgery?
 
-> [!success]- Answer (tap to open)
-> **Cervical carcinoma, stage IIB.**
-> 1. An intermediate-signal mass (yellow arrows) wraps almost all the way around the cervix, **replacing the normally dark cervical stroma**.
-> 2. **Yes.** On the left (red arrow) it breaks through the stromal ring into the **parametrium**.
-> 3. **Parametrial invasion = IIB**, which means **chemoradiation, not surgery**.
+> [!success]- Answer
+> **Cervical carcinoma, stage IIB**
+> - Near-circumferential cervical mass (yellow) replacing dark stroma
+> - Red: left parametrial spread through stromal ring
+> - IIB → chemoradiation, not surgery
 >
-> *Image: Core Radiology 2e, p. 313*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/cervical-cancer-13)
+> *CR 2e p313* · [Radiopaedia](https://radiopaedia.org/cases/cervical-cancer-13)
 
 ---
 
-## The one idea (about 1 min)
+## Uterine AVM and IUDs
 
-**Each of these lower-uterus problems turns on one clue.** Three procedure leftovers: a **uterine AVM** looks like molar pregnancy **but hCG is negative**; an **IUD** is normal only as a **T with both arms at the fundus**; a **C-section hematoma** is sorted by whether it sits **behind or in front of the bladder**. And in cervical cancer, the inner cervical stroma is a **dark ring on T2**: **ring intact, no parametrial invasion; ring broken, stage IIB**. That one line is the surgery-versus-chemoradiation decision: "IIB or not IIB."
-
----
-
-## Uterine AVM and IUDs (about 2 min)
+**Uterine AVM**
+- Uterine artery branches ↔ myometrial venous plexus
+- Mostly acquired: D&C, abortion, C-section, infection, trauma; severe bleeding
+- Enlarged heterogeneous uterus; cystic/tubular spaces with high-velocity turbulent flow
+- GTD mimic; **β-hCG negative**
 
 > [!tip] Crack the Core
-> **Uterine AVM:** a prior D&C or C-section, winding anechoic channels in the myometrium with **high-velocity color flow**, and a **negative hCG**.
+> Prior D&C/C-section + serpiginous anechoic myometrial channels with high-velocity flow + negative hCG = AVM
 
-**AVMs** are mostly **acquired**, after D&C, abortion, C-section, infection or trauma. Congenital ones are very rare. They can bleed heavily.
-
-**IUD types on ultrasound:** the hormonal (levonorgestrel) plastic IUD **casts a shadow**; the **copper IUD is very bright** with reverberation.
-
-**IUD complications** (all uncommon): malposition (low, rotated, or an arm in the muscle), **infection** (more with long use, notably **actinomycosis**), **ectopic pregnancy** if she conceives with it in place, and, extremely rarely, **perforation**.
+**IUD**
+- Levonorgestrel (plastic): shadowing
+- Copper: very echogenic, reverberation
+- 3D US coronal best
+- Complications (uncommon): malposition (low, rotated, embedded), infection (long use; actinomyces), ectopic if pregnant, perforation (extremely rare)
 
 ---
 
-## C-section hematomas: front or back of the bladder? (about 1 min)
+## C-section hematomas
 
-Both follow a **low transverse C-section**, are rare, and are fixed by different approaches.
+- Low transverse C-section; rare; different repair approaches
 
-| | Bladder-flap hematoma | Subfascial hematoma |
+| | Bladder-flap | Subfascial |
 | --- | --- | --- |
-| Space | **Vesicouterine** (between bladder and uterus) | **Prevesical** (space of Retzius) |
-| Peritoneum | **Intraperitoneal** | **Extraperitoneal** |
-| On ultrasound | Complex mass **behind** the bladder | Complex mass **in front of** the bladder |
+| Space | Vesicouterine | Prevesical (Retzius) |
+| Peritoneum | Intraperitoneal | Extraperitoneal |
+| US | Behind bladder | In front of bladder |
 
 ---
 
-## Cervical cancer (about 3 min)
+## Cervical cancer
 
-Moving down to the cervix itself. **Background:** third most common gynecologic cancer, falling for decades thanks to **Pap screening**. About 90% are **squamous**, driven by **HPV**. On MRI it's an **intermediate-to-bright T2 mass** where the dark stroma should be (dense fibrous tissue, continuous with the junctional zone above). Any cervical mass **over 1.5 cm gets MRI staging**.
+**Normal T2**
+- Endocervical canal bright (mucin); mucosa intermediate
+- Inner stroma **very dark** (fibrous), continuous with junctional zone; outer stroma intermediate
+
+**Carcinoma**
+- 3rd most common gynecologic cancer; falling (Pap screening); ~90% squamous, HPV
+- US: hypo/isoechoic mass ± necrosis; obstructed cavity fluid
+- MRI: intermediate–bright T2 mass replacing dark stroma
+- Mass over 1.5 cm → MRI staging (FIGO)
 
 > [!tip] Crack the Core
-> **Intact dark ring: no parametrial invasion, stage IIA or lower, surgery. Broken ring: parametrial invasion, IIB, chemoradiation.** The uterine artery runs through the parametrium, which is why invasion there takes surgery off the table. Lower-third vaginal spread also means chemoradiation.
+> Intact dark ring → no parametrial invasion (IIA or lower, surgery); broken ring → IIB (chemoradiation). Uterine artery in parametrium. Lower-third vagina → chemoradiation
 
 | Stage | Extent | Treatment |
 | --- | --- | --- |
-| IIA | Upper vagina, **parametrium clear** | Surgery |
-| **IIB** | **Parametrium**, not to the sidewall | **Chemoradiation** |
-| IIIA | Lower third of the vagina | Chemoradiation |
-| IIIB | Pelvic sidewall or **hydronephrosis** | Chemoradiation |
-| IVA | Bladder or rectal **mucosa** (proved at endoscopy) | Chemoradiation |
+| IIA | Upper vagina, parametrium clear | Surgery |
+| **IIB** | Parametrium, not sidewall | Chemoradiation |
+| IIIA | Lower third vagina | Chemoradiation |
+| IIIB | Sidewall or hydronephrosis | Chemoradiation |
+| IVA | Bladder/rectal mucosa (endoscopy) | Chemoradiation |
 
-**Nabothian cysts vs adenoma malignum**, the pair people mix up. Both are cysts in the cervix. Adenoma malignum is a rare, **well-differentiated mucinous adenocarcinoma** that still behaves badly: early peritoneal spread and poor response to chemo and radiation.
+**Adenoma malignum**
+- Well-differentiated mucinous adenocarcinoma (minimal deviation); poor prognosis (early peritoneal spread, poor RT/chemo response)
+- Multicystic mass with solid parts, glands → deep stroma
 
 | | Nabothian cysts | Adenoma malignum |
 | --- | --- | --- |
-| Depth | **Superficial** stroma | From the glands **into deep stroma** |
-| Solid part | **None** | **Enhancing solid tissue** |
-| Link | Chronic cervicitis, very common | **Peutz–Jeghers** (and mucinous ovarian tumors) |
-| Action | Ignore | Tissue diagnosis |
+| Depth | Superficial stroma | Into deep stroma |
+| Solid part | None | Enhancing |
+| Association | Chronic cervicitis | Peutz–Jeghers, mucinous ovarian tumors |
+| Action | Ignore | Biopsy/surgery |
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: IUDs and vascular
 
-### IUDs and vascular tangles
-
-Cover the right two columns and decide.
-
-| Image | Finding | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p311 fig2.jpg\|240]] | **Normal IUD** | 3D coronal view: a neat T with **both arms out at the fundus** and the stem down the middle of the cavity. |
-| ![[CR p311 fig1.jpg\|240]] | **Low, rotated IUD** | The device (arrows) sits down in the **lower uterine segment and cervix**, twisted out of line. |
-| ![[CR p311 fig3.jpg\|240]] | **Embedded arm** | One arm (arrows) leaves the cavity and pushes into the **myometrium**. |
-| — | **Uterine AVM** | Enlarged, uneven uterus with **many cystic or tubular spaces** full of **fast, turbulent flow**. hCG negative. |
-| — | **Gestational trophoblastic disease** | Can look almost the same on Doppler, but **hCG is positive**. |
+| ![[CR p311 fig2.jpg\|240]] | **Normal IUD** | T, both arms at fundus |
+| ![[CR p311 fig1.jpg\|240]] | **Low, rotated IUD** | Lower segment/cervix, malrotated |
+| ![[CR p311 fig3.jpg\|240]] | **Embedded arm** | Arm in myometrium |
+| — | **Uterine AVM** | Turbulent high-velocity spaces; hCG negative |
+| — | **GTD** | Similar Doppler; hCG positive |
 
-### Is the ring intact?
+## Lookalikes: stromal ring
 
-| Image | Stage | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p414 d2 crop.jpg\|240]] | **No parametrial invasion** | Axial T2: the dark stromal rim runs **all the way around** the tumor. |
-| ![[CTC1 p414 d3 crop.jpg\|240]] | **IIB** | The dark rim is **broken** (arrows) and tumor pushes out into the parametrium. |
-| ![[CR p312 fig2.jpg\|240]] | **Local tumor, ring holds** | T2: a well-circumscribed intermediate-signal cervical mass (arrows) that touches but **doesn't invade** the parametrium. |
-| ![[CR p313 fig1.jpg\|240]] | **IIB, sagittal view** | Same patient as Case 2. Tumor (yellow arrows) spreads up into the lower uterine segment and into the front vaginal fornix (*), with nodular parametrial spread (red arrows). A fibroid ("fib") sits on top. |
+| ![[CTC1 p414 d2 crop.jpg\|240]] | **No parametrial invasion** | Ring intact |
+| ![[CTC1 p414 d3 crop.jpg\|240]] | **IIB** | Ring broken (arrows) |
+| ![[CR p312 fig2.jpg\|240]] | **Local cervical cancer** | Well-circumscribed; abuts, doesn't invade parametrium |
+| ![[CR p313 fig1.jpg\|240]] | **IIB, sagittal** | Into lower segment + anterior fornix (*); nodular parametrial invasion; subserosal fibroid |
 
-*Images: Core Radiology 2e, pp. 311–313; Crack the Core Vol 1, p. 414.*
+*CR 2e pp311–313; CTC1 p414*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- Heavy bleeding after a D&C. The myometrium is full of tubular anechoic channels with high-velocity, turbulent flow. hCG is negative. Diagnosis?
-> **Acquired uterine AVM.** It mimics gestational trophoblastic disease, but the negative hCG separates them.
+> [!question]- Post-D&C bleeding; tubular myometrial channels, turbulent high-velocity flow; hCG negative?
+> Acquired uterine AVM
 
-> [!question]- A woman conceives with an IUD in place. What should you worry about?
-> **Ectopic pregnancy.** A pregnancy with an IUD in place is more likely to be ectopic.
+> [!question]- Pregnant with IUD in place. Concern?
+> Ectopic pregnancy
 
-> [!question]- After a low transverse C-section, ultrasound shows a complex collection in front of the bladder. Which hematoma?
-> **Subfascial hematoma**, in the extraperitoneal prevesical space. Behind the bladder would be a bladder-flap hematoma.
+> [!question]- Post-C-section complex collection anterior to bladder?
+> Subfascial hematoma (prevesical, extraperitoneal)
 
-> [!question]- Axial T2: cervical tumor, dark stromal ring intact all around, upper vagina involved. Stage and treatment?
-> **IIA, treated surgically.** The parametrium is spared because the ring is intact.
+> [!question]- Stromal ring intact, upper vagina involved. Stage, treatment?
+> IIA; surgery
 
-> [!question]- Cervical cancer with hydronephrosis. Stage?
-> **IIIB.** Pelvic sidewall involvement or hydronephrosis; chemoradiation.
+> [!question]- Cervical cancer with hydronephrosis?
+> IIIB
 
-> [!question]- A woman with Peutz–Jeghers has a multicystic cervical mass with enhancing solid parts reaching deep into the stroma. Diagnosis?
-> **Adenoma malignum.** Poor prognosis despite its well-differentiated look.
-
-Want more? Read the full [[GU - Uterus#10. Uterine AVM, IUDs, and C-section complications|AVM, IUD and C-section]] and [[GU - Uterus#11. Cervix and cervical cancer|cervical cancer]] sections, compare with [[GU - Uterus#4. Endometrial cancer|endometrial cancer staging]], or try the [[GU - Uterus#12. Practice cases|practice cases]].
+> [!question]- Peutz–Jeghers; multicystic cervical mass with enhancing solid parts into deep stroma?
+> Adenoma malignum

@@ -7,148 +7,135 @@ id: M345
 system: MSK
 topics: ["Biceps tendon", "Instability overview and labral anatomy"]
 parts: [B439, B440]
-minutes: 13
+minutes: 9
 knowledge: "[[MSK - Shoulder]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Biceps tendon, shoulder instability and labral variants
+# MSK: Biceps tendon, shoulder instability, labral variants
 
-⏱ about 13 minutes · Session 314 of 398 · Wed Mar 8, 2028 · Full notes: [[MSK - Shoulder#6. Biceps tendon|Biceps tendon]] · [[MSK - Shoulder#7. Instability overview and labral anatomy|Instability and labral anatomy]]
+Session 314 of 398 · Wed Mar 8, 2028 · ~9 min · Notes: [[MSK - Shoulder#6. Biceps tendon|Biceps tendon]] · [[MSK - Shoulder#7. Instability overview and labral anatomy|Instability and labral anatomy]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-A 60-year-old fell onto an outstretched arm and now has weak internal rotation. Axial fat-suppressed T1 MR arthrogram:
+**Case 1.** Axial fat-suppressed T1 MR arthrogram.
 
 ![[CR p1053 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is at the red arrow, and what should be there?
-2. Where is the structure at the yellow arrow?
-3. Which tendon (blue arrows) must you now scrutinize, and why?
-4. Name the diagnosis.
+Red arrow? Yellow arrow? Tendon at blue arrows and why? Dx?
 
-> [!success]- Answer (tap to open)
-> **Medial dislocation of the long head of the biceps, inside the joint.**
-> 1. **An empty bicipital groove.** The long biceps tendon normally sits there, held by the transverse ligament and the pulley.
-> 2. **The biceps tendon**, displaced **medially** into the joint, in front of the humeral head.
-> 3. **The subscapularis.** Its fibers help roof the groove, so a medial biceps dislocation goes with a **subscapularis tear** (and transverse ligament / pulley injury).
-> 4. **Biceps tendon dislocation.** The coronal image of the same patient showed the tendon lying medially too.
+> [!success]- Answer
+> **Medial intra-articular dislocation of the long head of biceps**
+> - Red: **empty bicipital groove**
+> - Yellow: biceps tendon displaced medially into joint
+> - Blue: **subscapularis** → check for tear (medial dislocation goes with subscapularis tear, transverse ligament/pulley injury)
+> - Coronal (same patient): tendon medial inside joint
 >
-> *Image: Core Radiology 2e, p. 1053*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/15276)
+> *CR 2e p1053* · [Radiopaedia](https://radiopaedia.org/cases/15276)
 
 ---
 
-## The one idea (about 1 min)
+## Biceps tendon
 
-**The biceps and the labrum are tied together at the top of the glenoid, and both are judged by where they *should* be.** An **empty groove** means the biceps has torn and retracted or has slipped medially (look at the subscapularis). A labral "tear" **above 3 o'clock** in the anterosuperior quadrant might be a normal variant; **anything below the 3 o'clock equator is real**.
+- LHB origin: superior labrum (biceps anchor) → intertubercular groove
+- Sheath communicates with joint → some fluid normal
+- **Pulley** = SGHL + CHL + distal subscapularis fibers; **transverse humeral ligament** bridges groove
+- **Tear:** ~33% of supraspinatus tears have biceps tear/degeneration (impingement under arch); complete tear → distal retraction
+- **Empty groove** = complete tear with retraction, or dislocation
+- **Dislocation:** transverse ligament ± pulley injury; **medial dislocation ↔ subscapularis tear**
+- **Axial MRI** best: empty groove, tendon medial (intra-articular or within torn subscapularis)
 
 > [!tip] Crack the Core
-> **Subscapularis tear = medial dislocation of the long biceps.** If the groove is empty, look medially, then check the subscapularis. (Biceps *tears* go with **supraspinatus** tears.)
+> Subscapularis tear = medial LHB dislocation; empty groove → look medially, then subscapularis (biceps tears ↔ supraspinatus tears)
 
 ---
 
-## The biceps tendon (about 3 min)
+## Instability
 
-**Anatomy.** The long head starts at the **superior labrum** (the biceps anchor) and runs down the **bicipital groove**. Its sheath **communicates with the joint**, so a little fluid around it can be normal. The **biceps pulley** (SGHL + CHL + the deepest subscapularis fibers) holds it at the top of the groove, and the **transverse humeral ligament** bridges the groove between the tuberosities.
+- Abnormal head motion on glenoid: pain, clicking, looseness; dislocation, subluxation, microinstability
+- Dynamic stabilizers: cuff, biceps
+- Static: capsulo-labro-ligamentous complex (glenoid, labrum, CHL, 3 GH ligaments)
+- Report by direction; **anterior ~95%**
 
-**Tears.** About **one third of supraspinatus tears** come with biceps tearing or degeneration, because the biceps runs partly under the supraspinatus in the arch and gets impinged too. An acute complete tear lets the muscle **retract distally**. **An empty groove means a complete tear with retraction, or a dislocation.**
-
-**Dislocation.** Subluxation and dislocation follow injury to the **transverse ligament** and often the **pulley**. **Medial dislocation goes with a subscapularis tear.** **Axial MRI** shows it best: an empty groove with the tendon sitting medially, either inside the joint or within a torn subscapularis.
-
----
-
-## Instability and the labrum (about 4 min)
-
-**Instability** is abnormal movement of the humeral head on the glenoid, felt as pain, clicking or looseness; it may be a dislocation, a subluxation or microinstability. The joint has little bony stability, so soft tissue does the work:
-
-- **Dynamic stabilizers:** rotator cuff and biceps.
-- **Static stabilizers:** the capsulo-labro-ligamentous complex (glenoid, labrum, CHL, the three GH ligaments).
-
-**Clinical patterns** (radiologists usually just give the direction; **anterior is ~95%**):
-
-| Pattern | Stands for | Who |
+| Pattern | Meaning | Who |
 | --- | --- | --- |
-| **TUBS** | Traumatic, Unidirectional, Bankart, Surgery | After a real dislocation |
-| **AIOS** | Acquired Instability from Overstress, Surgery | Athletes with repeated microinstability |
-| **AMBRI** | Atraumatic, Multidirectional, Bilateral, Rehabilitation, Inferior capsular shift | Born lax |
+| TUBS | Traumatic, Unidirectional, Bankart, Surgery | Post-dislocation |
+| AIOS | Acquired Instability from Overstress, Surgery | Athletes, microinstability |
+| AMBRI | Atraumatic, Multidirectional, Bilateral, Rehabilitation, Inferior capsular shift | Congenital laxity |
 
-**The glenoid labrum** is a fibrocartilage ring that **deepens the socket**, widens the contact area and adds **suction**. The GH ligaments, biceps and capsule all attach to it. Describe tears by **sextant** or **clock face**: **12 o'clock is superior, 3 o'clock anterior**.
+## Glenoid labrum
+
+- Fibrocartilage ring: deepens socket, increases contact, suction
+- GH ligaments, biceps, capsule attach
+- Location: sextants or clock face (**12 = superior, 3 = anterior**)
 
 ![[CR p1055 fig1.jpg|520]]
 
-> **Core Radiology, p. 1055:** The glenoid face seen from the side, split into six labral zones. The biceps attaches at the top, the SGHL and MGHL along the front, and the IGHL (anterior band, axillary pouch, posterior band) slings around the bottom.
+- Sextants; biceps superior; SGHL, MGHL anterior; IGHL anterior band, axillary pouch, posterior band inferior
 
-**Labral variants that mimic tears** all sit in the **anterosuperior quadrant**, above 3 o'clock:
+*CR 2e p1055*
 
-- **Sublabral recess:** the labrum is incompletely attached at **12 o'clock, the biceps anchor**. Mimics a SLAP tear.
-- **Sublabral foramen** (~10%): the labrum from **1 to 3 o'clock** is present but **not attached** to the glenoid.
-- **Buford complex** (up to 6.5% per Core Radiology, ~1% per Crack the Core): **no anterosuperior labrum** plus a **thick, cord-like MGHL**.
+## Labral variants (anterosuperior, above 3 o'clock)
 
-*Core Radiology's text runs the sublabral recess and foramen together; the standard teaching separates them by position, as above.*
+- **Sublabral recess:** incomplete attachment at 12 o'clock (biceps anchor); mimics SLAP
+- **Sublabral foramen** (~10%): labrum 1–3 o'clock present but unattached
+- **Buford complex** (up to 6.5% CR; ~1% CTC): absent anterosuperior labrum + thick cord-like MGHL
+- CR blends recess and foramen; standard teaching separates by location
 
 > [!tip] Crack the Core
-> **An anterosuperior "tear" that stays above 3 o'clock may be a variant; anything below the equator is a real tear.** The 12 o'clock position has the poorest blood supply, so both injuries and variants gather there.
+> Anterosuperior "tear" above 3 o'clock may be variant; below equator = real tear; 12 o'clock poorest blood supply → injuries and variants cluster
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: variant or tear
 
-### Variant or tear?
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p36 d1 crop.jpg\|240]] | **Sublabral recess (left) vs SLAP tear (right)** | The recess is a **smooth** cleft that **follows the glenoid surface** medially. The SLAP tear is **ragged** and runs **laterally** into the labrum. |
-| ![[CTC2 p37 d1.jpg\|240]] | **Sublabral foramen** | Labrum present from **1 to 3 o'clock** but lifted off the glenoid (arrow); it must not cross below 3 o'clock. |
-| ![[CTC2 p37 d2.jpg\|240]] | **Buford complex** | **Missing anterosuperior labrum** and a **thick, rope-like MGHL** (arrows), on the diagram and the axial MRI. |
+| ![[CTC2 p36 d1 crop.jpg\|240]] | **Sublabral recess (left) vs SLAP (right)** | Recess smooth, follows glenoid medially; SLAP irregular, extends laterally |
+| ![[CTC2 p37 d1.jpg\|240]] | **Sublabral foramen** | Labrum 1–3 o'clock detached (arrow); not below 3 o'clock |
+| ![[CTC2 p37 d2.jpg\|240]] | **Buford complex** | Absent anterosuperior labrum, cord-like MGHL (arrows) |
 
 | | Sublabral recess | SLAP tear |
 | --- | --- | --- |
-| Direction | **Follows the glenoid** (points medially) | **Points laterally** into the labrum |
-| Edge | Smooth | Irregular |
-| Where | Biceps anchor only | Biceps anchor, extending backward |
-| Width | < 3 mm | Can be > 3 mm |
+| Direction | Follows glenoid (medial) | Lateral into labrum |
+| Margin | Smooth | Irregular |
+| Location | Biceps anchor only | Anchor, extends posteriorly |
+| Width | Under 3 mm | Can exceed 3 mm |
 
-### Where did the biceps go?
+## Lookalikes: where did the biceps go?
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1053 fig2.jpg\|240]] | **Intra-articular medial dislocation** | Coronal arthrogram: the tendon (arrows) lies **medially inside the joint** instead of in the groove. |
-| ![[CR p1054 fig1.jpg\|240]] | **Dislocation into the subscapularis** | Axial arthrogram: the tendon (yellow arrow) is wedged **within** a torn subscapularis (blue arrow). |
-| ![[CTC2 p40 d2 crop.jpg\|240]] | **Subluxation with subscapularis tear** | Drawing: subscapularis fibers crossing the groove act as the transverse ligament; on the MRI the tendon has slid medially out of the groove. |
-| — | **Complete tear with retraction** | Groove empty, **no tendon nearby**; the muscle belly balls up distally. |
+| ![[CR p1053 fig2.jpg\|240]] | **Intra-articular medial dislocation** | Coronal: tendon medial inside joint |
+| ![[CR p1054 fig1.jpg\|240]] | **Dislocation into subscapularis** | Tendon (yellow) within interstitial subscapularis tear (blue) |
+| ![[CTC2 p40 d2 crop.jpg\|240]] | **Subluxation, subscapularis tear** | Subscapularis fibers = transverse ligament; tear → tendon slips medially |
+| — | **Complete tear** | Empty groove, no tendon nearby; distal retraction |
 
-*Images: Core Radiology 2e, pp. 1053–1054; Crack the Core Vol 2, pp. 36–37, 40.*
+*CR 2e pp1053–1055; CTC2 pp36–37, 40*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- Axial MRI: the bicipital groove is empty and the biceps tendon sits medially within the subscapularis.
-> **Medial biceps dislocation with a subscapularis tear** (and transverse ligament / pulley injury).
+> [!question]- Empty groove, biceps tendon within subscapularis on axial MRI?
+> Medial biceps dislocation + subscapularis tear (transverse ligament/pulley injury)
 
-> [!question]- A coronal arthrogram shows a smooth 2 mm cleft at the biceps anchor that curves medially along the glenoid. Tear?
-> **No, likely a sublabral recess.** A SLAP tear is irregular and points laterally.
+> [!question]- Smooth 2 mm cleft at biceps anchor curving medially along glenoid. Tear?
+> No; sublabral recess
 
-> [!question]- An axial MRI shows no labrum at 1–2 o'clock and a thick cord running in front of the glenoid.
-> **Buford complex** (absent anterosuperior labrum + cord-like MGHL), a normal variant.
+> [!question]- No labrum at 1–2 o'clock, thick anterior cord?
+> Buford complex
 
-> [!question]- A labral detachment is seen at 4 o'clock. Could it be a sublabral foramen?
-> **No.** Variants stay above the 3 o'clock equator; at 4 o'clock it is a real tear.
+> [!question]- Labral detachment at 4 o'clock. Sublabral foramen?
+> No; below equator = real tear
 
-> [!question]- A patient has loose shoulders on both sides with no injury, and is treated with physiotherapy. Which instability pattern?
-> **AMBRI** (atraumatic, multidirectional, bilateral, rehabilitation, inferior capsular shift).
+> [!question]- Bilateral loose shoulders, no injury, physiotherapy. Pattern?
+> AMBRI
 
-> [!question]- Which cuff tear goes with biceps tendon tears, and which with biceps dislocation?
-> **Supraspinatus** with biceps tears; **subscapularis** with medial biceps dislocation.
-
-Want more? Read the full [[MSK - Shoulder#6. Biceps tendon|biceps]] and [[MSK - Shoulder#7. Instability overview and labral anatomy|instability and labral anatomy]] sections, or go on to [[MSK - Shoulder#8. Glenohumeral dislocation|glenohumeral dislocation]].
+> [!question]- Cuff tear with biceps tear? With biceps dislocation?
+> Supraspinatus; subscapularis

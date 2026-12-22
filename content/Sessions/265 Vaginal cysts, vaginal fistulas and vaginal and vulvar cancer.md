@@ -7,173 +7,153 @@ id: M095
 system: GU
 topics: ["Benign vaginal cysts", "Fistulas involving the vagina and malignant vaginal and vulvar disease"]
 parts: [B182, B183]
-minutes: 13
+minutes: 9
 knowledge: "[[GU - Female genitourinary system]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Vaginal cysts, vaginal fistulas and vaginal and vulvar cancer
+# GU: Vaginal cysts, vaginal fistulas, vaginal and vulvar cancer
 
-⏱ about 13 minutes · Session 265 of 398 · Mon Dec 27, 2027 · Full notes: [[GU - Female genitourinary system#3. Benign vaginal cysts|Benign vaginal cysts]] · [[GU - Female genitourinary system#4. Fistulas involving the vagina|Vaginal fistulas]] · [[GU - Female genitourinary system#5. Malignant vaginal and vulvar disease|Vaginal and vulvar cancer]]
+Session 265 of 398 · Mon Dec 27, 2027 · ~9 min · Notes: [[GU - Female genitourinary system#3. Benign vaginal cysts|Benign vaginal cysts]] · [[GU - Female genitourinary system#4. Fistulas involving the vagina|Vaginal fistulas]] · [[GU - Female genitourinary system#5. Malignant vaginal and vulvar disease|Vaginal and vulvar cancer]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A 32-year-old has a tender lump at the vaginal opening. Axial T2-weighted MRI at the lower edge of the pubic symphysis:
+**Case 1.** Axial T2 MRI at the inferior margin of the pubic symphysis.
 
 ![[CR p295 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where exactly is the cyst?
-2. Is that above or below the pubic symphysis?
-3. What's the diagnosis, and how is it treated if it hurts?
+Location? Above or below symphysis? Dx and treatment if symptomatic?
 
-> [!success]- Answer (tap to open)
-> **Left Bartholin gland cyst.**
-> 1. A small bright cyst (arrow) on the **left posterolateral wall of the lower vagina**.
-> 2. **Below** the symphysis; this slice is at its lowest edge.
-> 3. **Bartholin gland cyst**, a blocked Bartholin duct. Most need nothing; painful or infected ones are **drained or marsupialized** (stitched open so they keep draining).
+> [!success]- Answer
+> **Left Bartholin gland cyst**
+> - Arrow: cyst, **left posterolateral lower vagina**
+> - **Below** symphysis
+> - Obstructed Bartholin duct; usually no treatment; symptomatic/infected → drain or **marsupialize**
 >
-> *Image: Core Radiology 2e, p. 295*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/bartholin-gland-cyst-8)
+> *CR 2e p295* · [Radiopaedia](https://radiopaedia.org/cases/bartholin-gland-cyst-8)
 
-### Case 2
-
-A woman with locally advanced rectal cancer has urine leaking constantly from the vagina. Sagittal CT cystogram:
+**Case 2.** Locally advanced rectal cancer. Sagittal CT cystogram.
 
 ![[CR p296 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where has the bladder contrast gone?
-2. What's the diagnosis?
-3. Which imaging plane shows these tracts best?
+Where did bladder contrast go? Dx? Best plane?
 
-> [!success]- Answer (tap to open)
-> **Vesicovaginal fistula.**
-> 1. Contrast passes from the back of the bladder through a tract (yellow arrow) into the upper vagina, and lines the lower vagina (red arrow).
-> 2. **Vesicovaginal fistula**, here from tumor eroding between the organs. A ureteral stent and a Foley catheter are also visible.
-> 3. **Sagittal.** On MRI it is the most reliable plane; fluoroscopy and CT cystography work by putting contrast into the suspected source and watching where it leaks.
+> [!success]- Answer
+> **Vesicovaginal fistula**
+> - Yellow arrow: tract bladder → upper vagina; red arrow: contrast in vagina
+> - Tumor-related here; ureteral stents, Foley present
+> - **Sagittal** most reliable on MRI; fluoro/CT cystography: contrast into suspected source
 >
-> *Image: Core Radiology 2e, p. 296*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/vesicovaginal-fistula-16)
+> *CR 2e p296* · [Radiopaedia](https://radiopaedia.org/cases/vesicovaginal-fistula-16)
 
 ---
 
-## The one idea (about 1 min)
+## Benign vaginal cysts
 
-Around the vagina, **location is the diagnosis**. Cysts are named by where they sit relative to the **pubic symphysis**; fistulas are named by the two organs they join; and vaginal metastases point to their source by **level and wall**. The one thing that breaks the "usually harmless" rule is a **solid** vaginal mass, which is usually malignant.
-
-> [!tip] Crack the Core
-> **Bartholin is below** the pubic symphysis, back toward the anus. **Gartner is above** it, in the anterolateral upper vagina. That one landmark separates the two cysts tested most.
-
----
-
-## Benign vaginal cysts (about 3 min)
-
-Most vaginal and periurethral cysts are **harmless retention cysts** found by chance on MRI.
+- Mostly incidental retention cysts; landmark = **pubic symphysis**
 
 ![[CTC1 p416 d1 crop.jpg|520]]
 
-*A sagittal map: the Nabothian cyst is in the cervix, the Gartner duct cyst in the front wall of the upper vagina, the Skene cyst beside the urethra, and the Bartholin cyst low and back near the introitus. Image: Crack the Core Vol 1, p. 416.*
+- Nabothian (cervix), Gartner (anterolateral upper vagina), Skene (beside urethra), Bartholin (low, posterior)
 
-- **Bartholin cyst:** posterolateral lower vagina near the labia majora, below the symphysis. Protein or infection changes its signal (**T1 varies, T2 can be mixed**); infection makes a **Bartholin abscess**.
-- **Gartner duct cyst:** anterolateral upper vagina, above the symphysis. Usually needs nothing.
-- **Skene duct cyst:** beside the urethral meatus, anterior and near midline, below the symphysis. Bleeding can make fluid-fluid levels.
-- **Nabothian cysts:** plugged cervical mucous glands in the cervical stroma.
-- **Urethral diverticulum:** the odd one out. It **wraps around** the mid-urethra in a U shape and **communicates** with it, rather than sitting beside it as a closed cyst.
+*CTC1 p416*
+
+| Cyst | Location | Symphysis | Origin / note |
+| --- | --- | --- | --- |
+| **Nabothian** | Cervix | Above | Occluded cervical glands |
+| **Gartner duct** | Anterolateral upper vagina | **Above** | **Wolffian** remnant; low ones can compress urethra |
+| **Skene duct** | Anterior, beside meatus | Below | Paraurethral ducts; hemorrhage → fluid-fluid levels |
+| **Bartholin** | Posterolateral lower ⅓, labia majora | **Below** | Duct obstruction; T1 variable, T2 heterogeneous; abscess |
+| **Urethral diverticulum** | U around mid-urethra | Urethral level | **Communicates** with urethra |
 
 > [!tip] Crack the Core
-> **Gartner duct cysts come from the Wolffian (mesonephric) duct**, a favorite embryology question. Nabothian cysts are plugged cervical mucous glands.
+> **Bartholin below** symphysis (posterior, near anus); **Gartner above** (anterolateral upper vagina)
+
+> [!tip] Crack the Core
+> Gartner = **Wolffian (mesonephric)** duct; Nabothian = plugged cervical glands
 
 ---
 
-## Fistulas involving the vagina (about 2 min)
+## Fistulas involving the vagina
 
-From closed cysts to abnormal tracts. Each fistula has its typical cause:
-
-- **Vesicovaginal:** obstructed labor or **hysterectomy** (pelvic surgery is a leading cause); also tumor, as in Case 2. Urine leaks continuously.
-- **Urethrovaginal:** incontinence after a **urethral diverticulum** has been removed.
-- **Anovaginal:** **Crohn disease** or an obstetric tear; gas or stool through the vagina and repeated vaginal infections.
-
-Image in the **sagittal** plane, and on fluoroscopy or CT put contrast into the suspected source and watch where it goes.
-
----
-
-## Malignant vaginal and vulvar disease (about 3 min)
-
-An unexpected **solid vaginal mass** is usually malignant. Check first for **cervical or uterine cancer growing down** into it.
-
-- **Squamous cell carcinoma:** **80 to 85%** of primary vaginal cancers. **Older women**, linked to **HPV** like cervical cancer.
-- **Adenocarcinoma:** about 15%, **younger women**, can arise from vaginal adenosis.
-- **Clear cell adenocarcinoma:** rare; **in utero DES** exposure.
-- **Rhabdomyosarcoma (sarcoma botryoides):** the commonest vaginal tumor in **children**, peaks at **2 to 6 and 14 to 18**. A solid, T2-bright, enhancing mass, usually off the front wall near the cervix.
-- **Vaginal melanoma:** rare, usually postmenopausal, aggressive.
-- **Metastases:** the **upper third, anterior wall** points to the upper genital tract; the **lower third, posterior wall** points to the GI tract.
-- **Vulvar cancer:** involves the labia, up to 5% of female genital cancers, peaks at 65 to 70.
-
-> [!tip] Crack the Core
-> **Clear cell adenocarcinoma of the vagina means the mother took DES.** Pair it with a **T-shaped uterus** and you've covered what gets asked.
-
-> [!tip] Crack the Core
-> **Upper and anterior means upper genital tract; lower and posterior means GI tract**, right about nine times in ten. The uterus sits above and in front; the rectum below and behind.
-
----
-
-## Lookalikes (about 3 min)
-
-### Cysts around the vagina and urethra
-
-Cover the right two columns and name each one from the image.
-
-| Image | Diagnosis | What gives it away |
+| Fistula | Cause | Clue |
 | --- | --- | --- |
-| ![[CR p295 fig3.jpg\|240]] | **Skene duct cyst** | Sagittal T2: a small bright cyst (yellow arrow) **at the urethral opening**, below the symphysis (red arrow). |
-| ![[CR p295 fig2.jpg\|240]] | **Gartner duct cyst and Nabothian cysts** | Axial T2: the larger cyst on the right anterolateral upper vagina (red arrow) is the Gartner cyst; the two tiny ones in the cervical stroma (yellow arrows) are Nabothian. |
-| ![[CR p293 fig2.jpg\|240]] | **Urethral diverticulum** | **Wraps around** the mid-urethra in a U shape (yellow arrows) and connects to it; the collapsed urethra sits in the middle (red arrow). |
-| — | **Bartholin cyst, complicated** | Protein or infection changes the signal: **T1 varies and T2 can be mixed**. |
+| **Vesicovaginal** | Obstructed labor, pelvic surgery (hysterectomy), cancer, radiation | Continuous vaginal urine leak; contrast in vagina |
+| **Urethrovaginal** | Urethral diverticulectomy | Incontinence |
+| **Anovaginal** | Crohn, obstetric tear, pelvic floor surgery, radiation | Gas/stool per vagina; recurrent infections |
 
-### Vaginal cancers and fistulas
+- MRI: **sagittal** most reliable; fluoro, CT cystography
 
-| Image | Diagnosis | What gives it away |
+---
+
+## Malignant vaginal and vulvar disease
+
+- Solid vaginal mass → usually malignant; secondary (cervical/uterine extension, met) or primary
+
+| | SCC | Adenocarcinoma | Clear cell adenoCA | Rhabdomyosarcoma |
+| --- | --- | --- | --- | --- |
+| Share | 80–85% | ~15% | Rare | Most common in kids |
+| Age | Older | Younger | Young | 2–6 and 14–18 |
+| Association | HPV | Vaginal adenosis | **DES**, T-shaped uterus | Sarcoma botryoides |
+
+- **Melanoma:** rare, postmenopausal, aggressive
+- **Leiomyoma:** rare, anterior wall
+- **Rhabdomyosarcoma:** solid, T2 bright, enhancing; anterior wall near cervix
+- **Vulvar cancer:** labia; up to 5% of female genital cancers; peak 65–70
+- **Mets:** upper ⅓ anterior → upper genital tract (endometrium, cervix, ovary); lower ⅓ posterior → GI (rectum, colon)
+
+> [!tip] Crack the Core
+> Vaginal clear cell adenocarcinoma = **DES** + T-shaped uterus
+
+> [!tip] Crack the Core
+> Upper anterior = genital tract; lower posterior = GI (~90%)
+
+---
+
+## Lookalikes: cysts
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p296 fig2.jpg\|240]] | **Vesicovaginal fistula, axial and fluoroscopy** | Same patient as Case 2: the tract (yellow arrow) between bladder and a rectal mass (blue arrows), then a follow-up cystogram filling the vaginal fornices (red arrows). |
-| — | **Squamous cell carcinoma** | Most primary vaginal cancers; **older women**, **HPV**. |
-| — | **Adenocarcinoma** | **Younger women**, from vaginal adenosis. |
-| — | **Clear cell adenocarcinoma** | **DES** exposure, T-shaped uterus. |
-| — | **Rhabdomyosarcoma** | A **child** with a solid, T2-bright, enhancing upper vaginal mass. |
+| ![[CR p295 fig3.jpg\|240]] | **Skene duct cyst** | At urethral meatus (yellow), below symphysis (red) |
+| ![[CR p295 fig2.jpg\|240]] | **Gartner + Nabothian cysts** | Right anterolateral upper vagina (red); cervical stroma (yellow) |
+| ![[CR p293 fig2.jpg\|240]] | **Urethral diverticulum** | U around urethra (yellow); urethra central (red) |
+| — | **Complicated Bartholin cyst** | Variable T1, heterogeneous T2 |
 
-*Images: Core Radiology 2e, pp. 293–296.*
+## Lookalikes: cancers and fistulas
 
----
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p296 fig2.jpg\|240]] | **Vesicovaginal fistula (axial + fluoro)** | Tract (yellow), rectal mass (blue), fornices fill (red) |
+| — | **SCC** | Older, HPV |
+| — | **Adenocarcinoma** | Younger, adenosis |
+| — | **Clear cell adenoCA** | DES |
+| — | **Rhabdomyosarcoma** | Child, solid enhancing upper vaginal mass |
 
-## Check yourself (about 2 min)
-
-> [!question]- An incidental 1.5 cm bright cyst sits in the anterolateral wall of the upper vagina, above the pubic symphysis. What is it, and where does it come from?
-> **Gartner duct cyst**, a remnant of the mesonephric (Wolffian) duct. Usually it needs nothing.
-
-> [!question]- A cyst beside the urethral meatus, anterior and near midline, below the symphysis. Skene or Bartholin?
-> **Skene duct cyst.** Bartholin cysts are posterolateral, at the lower vagina near the labia majora.
-
-> [!question]- What makes a urethral diverticulum different from all the other cysts on this list?
-> **It communicates with the urethra** and wraps around it, rather than sitting beside it as a closed retention cyst.
-
-> [!question]- A 4-year-old girl has vaginal bleeding and a solid, T2-bright, enhancing mass in the upper vagina. Diagnosis?
-> **Vaginal rhabdomyosarcoma (sarcoma botryoides)**, the most common vaginal tumor in children.
-
-> [!question]- A metastasis sits in the posterior wall of the lower third of the vagina. Where is the primary?
-> **The GI tract**, usually rectum or colon.
-
-> [!question]- Urine leaks continuously from the vagina after a hysterectomy, and a CT cystogram shows contrast in the vaginal vault. Diagnosis?
-> **Vesicovaginal fistula.** Pelvic surgery is a leading cause; sagittal images show the tract best.
+*CR 2e pp293–296*
 
 ---
 
-Want more? Read the full [[GU - Female genitourinary system#3. Benign vaginal cysts|benign vaginal cysts]], [[GU - Female genitourinary system#4. Fistulas involving the vagina|fistulas]] and [[GU - Female genitourinary system#5. Malignant vaginal and vulvar disease|malignant vaginal and vulvar disease]] sections, or try the [[GU - Female genitourinary system#6. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Incidental cyst, anterolateral upper vagina, above symphysis. Dx and origin?
+> Gartner duct cyst; Wolffian remnant
+
+> [!question]- Cyst beside meatus, anterior, below symphysis: Skene or Bartholin?
+> Skene
+
+> [!question]- What sets urethral diverticulum apart from the other cysts?
+> Communicates with and wraps around urethra
+
+> [!question]- Young child, solid T2-bright enhancing upper vaginal mass?
+> Rhabdomyosarcoma (sarcoma botryoides)
+
+> [!question]- Met in posterior wall of lower ⅓ vagina: primary?
+> GI tract (rectum, colon)
+
+> [!question]- Continuous vaginal urine leak post-hysterectomy; cystogram contrast in vault?
+> Vesicovaginal fistula

@@ -7,212 +7,190 @@ id: M076
 system: GU
 topics: ["Malignant or potentially malignant masses", "Diffuse adrenal disorders", "The pediatric adrenal (CTC)"]
 parts: [B172, B173, B174]
-minutes: 19
+minutes: 13
 knowledge: "[[GU - Adrenal glands]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Malignant adrenal masses, diffuse disease and the pediatric adrenal
+# GU: Malignant adrenal masses, diffuse disease, pediatric adrenal
 
-⏱ about 19 minutes · Session 52 of 398 · Mon Feb 22, 2027 · Full notes: [[GU - Adrenal glands#5. Malignant or potentially malignant masses|Malignant adrenal masses]] · [[GU - Adrenal glands#6. Diffuse adrenal disorders|Diffuse adrenal disorders]] · [[GU - Adrenal glands#7. The pediatric adrenal (CTC)|The pediatric adrenal]]
+Session 52 of 398 · Mon Feb 22, 2027 · ~13 min · Notes: [[GU - Adrenal glands#5. Malignant or potentially malignant masses|Malignant adrenal masses]] · [[GU - Adrenal glands#6. Diffuse adrenal disorders|Diffuse adrenal disorders]] · [[GU - Adrenal glands#7. The pediatric adrenal (CTC)|Pediatric adrenal]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 40-year-old has blood pressure that won't come down and spells of headache and sweating. Coronal CT before and after contrast:
+**Case 1.** Refractory HTN, headache and sweating spells.
 
 ![[CR p239 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the mass, and how does it behave with contrast?
-2. What's the diagnosis?
-3. What would it look like on T2-weighted MRI?
-4. What should be checked before anyone biopsies it?
+Location? Enhancement? T2 look? Test before biopsy?
 
-> [!success]- Answer (tap to open)
-> **Left adrenal pheochromocytoma.**
-> 1. A rounded **left adrenal** mass (arrow) above the kidney that is soft tissue on the plain scan and **enhances strongly** after contrast.
-> 2. **Pheochromocytoma**, a catecholamine-secreting tumor of the medulla, fits the spells and the refractory hypertension.
-> 3. **Very bright on T2**, the "light bulb" sign. Here is the same patient:
+> [!success]- Answer
+> **Left adrenal pheochromocytoma**
+> - Left adrenal mass (arrow); avid enhancement
+> - T2: very bright = **light bulb sign**
 >
 > ![[CR p239 fig2.jpg|420]]
 >
-> The coronal T2 image shows the left adrenal mass (arrow) brighter and more mottled than the surrounding tissues.
-> 4. **Plasma or urine metanephrines and catecholamines.** Needling an unsuspected pheo can trigger a hypertensive crisis.
+> - Coronal T2: mass brighter and more mottled than surroundings
+> - Before biopsy: **plasma/urine metanephrines, catecholamines** (needle → hypertensive crisis)
 >
-> *Images: Core Radiology 2e, p. 239*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/phaeochromocytoma-4)
+> *CR 2e p239* · [Radiopaedia](https://radiopaedia.org/cases/phaeochromocytoma-4)
 
-### Case 2
-
-A patient on anticoagulation has an adrenal protocol CT for a right adrenal "mass" that wasn't there on a scan two weeks ago. Non-contrast (left) and 60-second (right) images:
+**Case 2.** Anticoagulated; new right adrenal "mass" vs CT 2 weeks earlier. Non-contrast (L), 60 s (R).
 
 ![[CR p240 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Does the mass enhance?
-2. What's the diagnosis?
-3. How do you confirm it without a biopsy?
+Enhances? Dx? Confirmation?
 
-> [!success]- Answer (tap to open)
-> **Right adrenal hemorrhage.**
-> 1. **No.** The heterogeneous right adrenal mass (arrows) measured the same, about 46 HU, on the plain, 60-second and delayed images.
-> 2. **Adrenal hemorrhage.** A mass that appears within weeks, especially on anticoagulation or after trauma, and doesn't enhance is blood until proven otherwise. A bleeding tumor underneath is the thing to exclude.
-> 3. **Follow-up imaging** should show it getting smaller.
+> [!success]- Answer
+> **Right adrenal hemorrhage**
+> - No enhancement: ~46 HU on plain, 60 s and delayed
+> - New mass + anticoagulation/trauma + no enhancement → blood; exclude underlying bleeding tumor
+> - Confirm: **follow-up imaging** → shrinks
 >
-> *Image: Core Radiology 2e, p. 240*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/spontaneous-adrenal-hemorrhage)
+> *CR 2e p240* · [Radiopaedia](https://radiopaedia.org/cases/spontaneous-adrenal-hemorrhage)
 
-### Case 3
-
-A newborn delivered breech has anemia on day 2. Ultrasound of the right suprarenal region (drawn as a diagram):
+**Case 3.** Newborn, breech delivery. Right suprarenal US (diagram).
 
 ![[CTC1 p474 d1.jpg|520]]
 
-Before you open the answer, decide:
-1. What does the gland contain?
-2. What's the diagnosis?
-3. What's the main alternative, and what's the next step to tell them apart?
+Contents? Dx? Main alternative and next step?
 
-> [!success]- Answer (tap to open)
-> **Neonatal adrenal hemorrhage.**
-> 1. An enlarged adrenal with a dark, **anechoic** center and no solid echogenic tissue.
-> 2. **Hemorrhage** after a stressful birth. Breech delivery is the classic setup, and about three quarters occur on the **right**.
-> 3. **Neuroblastoma.** Get **serial ultrasound**: a bleed shrinks (and may later calcify); a tumor doesn't. Choose ultrasound over MRI because it's cheap and needs no sedation.
+> [!success]- Answer
+> **Neonatal adrenal hemorrhage**
+> - Enlarged gland, **anechoic** center, no echogenic solid tissue
+> - Breech/birth stress; ~75% **right**
+> - DDx **neuroblastoma** → **serial US** (bleed shrinks, may calcify; tumor doesn't)
+> - US over MRI: cheaper, no sedation
 >
-> *Image: Crack the Core Vol 1, p. 474*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/adrenal-haemorrhage-newborn)
+> *CTC1 p474* · [Radiopaedia](https://radiopaedia.org/cases/adrenal-haemorrhage-newborn)
 
 ---
 
-## The one idea (about 1 min)
+## Malignant or potentially malignant masses
 
-**Past the simple adenoma, ask two questions: is it a discrete mass that looks dangerous, or is the whole gland abnormal, and how old is the patient?** Three things move a mass away from "just an adenoma": **size, heterogeneity and hyperenhancement**. A diffusely abnormal gland is thick, bleeding or calcified. In a baby, the same gland gets its own short list, with **neuroblastoma vs hemorrhage** at its center.
+- Red flags beyond adenoma: **size, heterogeneity, hyperenhancement**
+- **Cortical carcinoma**: big, necrotic, mixed hormone output
+- **Pheochromocytoma**: avid enhancement, T2 bright, spells
+- **Metastasis**: lipid-poor adenoma lookalike failing washout in cancer pt → met until proven otherwise
+
+> [!tip] Crack the Core
+> Pheo disguised as washout problem: **>120 HU arterial/PV phase → not adenoma**, regardless of washout
+
+**Pheo associations**
+- **MEN 2A/2B**: usually **bilateral**; MEN 2 + adrenal mass = pheo
+- **VHL**, **NF1**
+- **Carney triad** = paraganglioma + gastric GIST + pulmonary chondroma (≠ **Carney complex**: cardiac myxoma, skin pigmentation)
+- **Bladder wall** paraganglioma → headache/syncope right after voiding
+- Extra-adrenal/metastatic: **I-123 MIBG**, Ga-68 DOTATATE PET/CT, octreotide, MRI
+- MIBG > octreotide (octreotide uptake in adjacent kidneys)
+
+> [!tip] Crack the Core
+> **Rule of 10s** (extra-adrenal, bilateral, pediatric, hereditary, silent) still tested; note: hereditary now ~**1/3** on genetic testing → 10% outdated
 
 ---
 
-## Malignant or potentially malignant masses (about 4 min)
+## Diffuse adrenal disorders
 
-- Big, necrotic, and making a jumble of hormones: **cortical carcinoma**.
-- Avid enhancement and T2 glow, with spells: **pheochromocytoma**.
-- Looks like a lipid-poor adenoma but fails the washout rules in a patient with cancer: **metastasis** until proven otherwise.
-
-> [!tip] Crack the Core
-> They can show you a pheo dressed up as an "adenoma washout" problem with reassuring numbers. **If the mass reaches more than 120 HU on the arterial or portal venous phase, you can't call it an adenoma**, whatever the washout.
-
-### Pheo associations worth one line each
-
-- **MEN 2A and 2B:** pheos are usually **bilateral**. MEN 2 plus an adrenal mass means pheo.
-- **Von Hippel-Lindau** and **NF1**.
-- **Carney triad:** paraganglioma, gastric GIST and pulmonary chondroma. Not the same as **Carney complex** (cardiac myxoma, skin pigmentation).
-- A paraganglioma in the **bladder wall** causes headache or fainting **right after urinating**.
-- For extra-adrenal or metastatic disease: **I-123 MIBG**, Ga-68 DOTATATE PET/CT, octreotide imaging or MRI. MIBG wins over octreotide because octreotide also lights up the kidneys next door.
+- Whole gland abnormal: **thick** (hyperplasia), **bleeding** (hemorrhage), **calcified**, infant metabolic disease
+- Hyperplasia: adrenal shape kept; limbs thick, lumpy
+- Hemorrhage: anticoagulation, trauma (right > left), underlying tumor; no enhancement; shrinks on follow-up
 
 > [!tip] Crack the Core
-> The **"rule of 10s"** (10% extra-adrenal, bilateral, pediatric, hereditary, silent) is still how the trivia gets asked. The note flags that genetic testing now finds a hereditary cause in about **a third** of patients, so the hereditary 10% is outdated.
+> Enlarged = **length >20 mm** or **limb >4 mm**; US hyperplasia = big gland, **cerebriform** (wrinkled) outline
+
+**Calcification**
+- Benign: **old hemorrhage, TB, histoplasmosis**, GPA; rarely → adrenal insufficiency
+- Tumors: **cortical carcinoma, neuroblastoma, myelolipoma**, melanoma mets
+
+> [!tip] Crack the Core
+> **Wolman disease** (Aunt Minnie): infant, **bilateral enlarged calcified adrenals**
 
 ---
 
-## Diffuse adrenal disorders (about 3 min)
+## The pediatric adrenal
 
-When the **whole gland** is abnormal rather than holding a discrete nodule, think of four things: it's **thick** (hyperplasia), it's **bleeding** (hemorrhage, Case 2), it's **calcified** (old blood or old granulomatous infection), or, in an infant, it's a rare metabolic disease. Hyperplasia keeps the adrenal shape; the limbs are just fatter and lumpier.
-
-> [!tip] Crack the Core
-> "Enlarged" usually means a gland **longer than 20 mm** or a **limb thicker than 4 mm**. On ultrasound, hyperplasia gives a big gland with a **wrinkled, brain-like** edge.
-
-### Who calcifies
-
-- Benign: **old hemorrhage, TB, histoplasmosis**, granulomatosis with polyangiitis. Rarely enough to cause adrenal failure.
-- Tumors that can calcify: **cortical carcinoma, neuroblastoma, myelolipoma**, and melanoma metastases.
+- DDx boxes: **normal, congenital variant, neuroblastoma, hemorrhage, hyperplasia**
+- Normal infant gland: large; **triple stripe** (dark cortex / bright medulla / dark cortex)
+- **Pancake (discoid)**: flat, elongated; ipsilateral renal agenesis
+- **Horseshoe**: fused across midline → **asplenia (right isomerism)**: bilateral trilobed lungs, midline liver, malrotation, CHD (TAPVR most often)
 
 > [!tip] Crack the Core
-> **Wolman disease** is an Aunt Minnie: an infant with **bilateral enlarged, calcified adrenals**. If you see that picture, name it.
+> Test rule: **neuroblastoma echogenic, hemorrhage anechoic**; both can enlarge gland/be partly cystic → Doppler + follow-up
 
----
-
-## The pediatric adrenal (about 3 min)
-
-For any baby with an "adrenal case," run through five boxes: **normal, congenital variant, neuroblastoma, hemorrhage, or hyperplasia**. The normal infant gland is big and has a **triple stripe** on ultrasound: dark cortex, bright medulla, dark cortex. Departures from that pattern sort the rest.
-
-> [!tip] Crack the Core
-> For multiple choice: **neuroblastoma is echogenic, hemorrhage is anechoic.** Both can enlarge the gland and both can be partly cystic, so lean on Doppler flow and the follow-up scan.
-
-### Two congenital shapes
-
-- **Pancake (discoid) adrenal:** flat and long because the kidney below it never formed.
-- **Horseshoe adrenal:** the two glands join across the midline. It goes with **asplenia (right isomerism)**: two trilobed lungs, a midline liver, malrotation and congenital heart disease, most often TAPVR.
-
-> [!tip] Crack the Core
-> **Ambiguous genitalia in a newborn means 21-hydroxylase deficiency** until shown otherwise; it accounts for over 90% of congenital adrenal hyperplasia. Boys tend to present instead with **salt wasting** and may later grow **testicular adrenal rests**.
-
----
-
-## Lookalikes (about 5 min)
-
-### The worrying adrenal masses
-
-Cover the right two columns and name each one from the image.
-
-| Image | Diagnosis | What gives it away |
+| | Neonatal hemorrhage | Neuroblastoma |
 | --- | --- | --- |
-| ![[CR p238 fig1.jpg\|240]] | **Pheochromocytoma, large** | Big heterogeneous left suprarenal mass with a dark necrotic center; the coronal image shows the kidney separate below it. |
-| ![[CTC1 p479 d1.jpg\|240]] | **Paraganglioma, organ of Zuckerkandl** | Very T2-bright mass beside the lower aorta. This is the commonest site outside the adrenal, near the IMA down to the bifurcation. |
-| ![[CR p239 fig3.jpg\|240]] | **Adrenal cortical carcinoma** | A large complex mass replacing the left adrenal, with a tiny dense streak inside (blue arrow) that could be mineral or blood. Usually over 5 cm, often functional, invades and spreads to nodes. |
-| — | **Metastasis** | No signature look; it mimics a lipid-poor adenoma. Lung cancer and melanoma are the usual primaries. Sort it out with washout CT, chemical shift MRI, PET or biopsy. |
-| — | **Lymphoma** | Primary adrenal lymphoma is rare. Think of it when the spleen is big or nodes are enlarged elsewhere. |
+| Echo | Anechoic | Echogenic |
+| Doppler | No flow | Flow |
+| Follow-up | Shrinks, may calcify | No shrinkage |
+| Setting | Breech, birth stress | Any; ± mets |
 
-### The diffusely abnormal or neonatal gland
+**CAH**
+- >90% **21-hydroxylase deficiency**
+- Girls: ambiguous genitalia; boys: salt wasting; later **testicular adrenal rests**
+- Limbs >4 mm, cerebriform, may lose bright central stripe
 
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CTC1 p472 d2.jpg\|240]] | **Normal neonatal adrenal** | A Y-shaped gland with a thin bright center line between two dark layers: the triple stripe. |
-| ![[CTC1 p474 d2 crop.jpg\|240]] | **Hyperplasia** (adult or congenital) | An enlarged gland whose outline is crinkled like the surface of a brain; limbs over 4 mm; in an infant the bright central stripe can disappear. On CT the limbs stay Y-shaped but thick. Cause: ACTH excess, long stress, or CAH. |
-| ![[CTC1 p473 d1.jpg\|240]] | **Neuroblastoma** | The gland is replaced by a mixed mass with bright solid parts and cystic spaces. Flow on Doppler; does not shrink. |
-| ![[CR p240 fig2.jpg\|240]] | **Hemorrhage** | Delayed image from Case 2: the right adrenal mass is still the same gray as before contrast. No enhancement on any phase. |
-| ![[CR p240 fig3.jpg\|240]] | **Calcification** | A coarse bright fleck in the left adrenal (arrow). Usually old bleeding or old TB or histoplasmosis. |
-| — | **Wolman disease** | An **infant** with **both adrenals big and calcified**, from a fatal inborn error of lipid metabolism. |
-| ![[CTC1 p475 d1.jpg\|240]] | **Infradiaphragmatic extralobar sequestration** | Mimics a left suprarenal mass (arrow), but a feeding artery comes straight off the aorta. Classic patient: a newborn boy with breathing trouble. |
-
-*Images: Core Radiology 2e, pp. 238–240; Crack the Core Vol 1, pp. 472–475, 479.*
+> [!tip] Crack the Core
+> Newborn **ambiguous genitalia → 21-hydroxylase deficiency** until proven otherwise
 
 ---
 
-## Check yourself (about 3 min)
+## Lookalikes: worrying adrenal masses
 
-> [!question]- A 9 cm necrotic left adrenal mass with retroperitoneal nodes, in a patient with Cushing features and virilization. Diagnosis?
-> **Adrenal cortical carcinoma.** Large, necrotic and secreting a mix of hormones.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p238 fig1.jpg\|240]] | **Pheo, large** | Heterogeneous left suprarenal mass, necrotic center; coronal: separate from kidney |
+| ![[CTC1 p479 d1.jpg\|240]] | **Paraganglioma, organ of Zuckerkandl** | Very T2 bright, para-aortic; IMA → bifurcation; commonest extra-adrenal site |
+| ![[CR p239 fig3.jpg\|240]] | **Cortical carcinoma** | Large complex mass replacing left adrenal; dense streak (mineral/blood); usually >5 cm, functional, invades, nodes |
+| — | **Metastasis** | No signature; lung, melanoma; washout CT, chemical shift MRI, PET, biopsy |
+| — | **Lymphoma** | Primary rare; splenomegaly/adenopathy elsewhere |
 
-> [!question]- A 3 cm adrenal mass reaches 150 HU on portal venous phase and washes out 65%. The patient has episodic headaches. Adenoma?
-> **No, pheochromocytoma.** Enhancement above 120 HU overrides the washout; confirm with metanephrines.
+## Lookalikes: diffuse or neonatal gland
 
-> [!question]- A man nearly faints every time he finishes urinating. Where is the tumor?
-> **In the bladder wall**: an extra-adrenal paraganglioma.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CTC1 p472 d2.jpg\|240]] | **Normal neonatal** | Y shape, triple stripe |
+| ![[CTC1 p474 d2 crop.jpg\|240]] | **Hyperplasia** | Cerebriform outline, limbs >4 mm; CT: thick Y; ACTH, stress, CAH |
+| ![[CTC1 p473 d1.jpg\|240]] | **Neuroblastoma** | Mixed echogenic + cystic; flow; no shrinkage |
+| ![[CR p240 fig2.jpg\|240]] | **Hemorrhage** | Case 2 delayed: same density as unenhanced |
+| ![[CR p240 fig3.jpg\|240]] | **Calcification** | Coarse fleck; old blood, TB, histo |
+| — | **Wolman** | Infant, both adrenals big + calcified |
+| ![[CTC1 p475 d1.jpg\|240]] | **Infradiaphragmatic extralobar sequestration** | Left suprarenal "mass" with aortic feeder; newborn boy, respiratory distress |
 
-> [!question]- After a car crash, which adrenal is more likely to bleed?
-> **The right.** Traumatic adrenal hemorrhage favors the right side.
+*CR 2e pp238–240; CTC1 pp472–475, 479*
 
-> [!question]- Both adrenal limbs measure 6 mm thick but keep their normal shape, in a patient with a pituitary adenoma. What is this?
-> **Adrenal hyperplasia** from ACTH excess (Cushing disease). Over 4 mm of limb thickness counts as enlarged.
+---
 
-> [!question]- An infant's abdominal film and ultrasound show two large, calcified adrenals. Name the zebra.
-> **Wolman disease**, a fatal inborn error of lipid metabolism.
+## Check yourself
 
-> [!question]- A newborn has an echogenic, vascular suprarenal mass that is the same size on the 2-week follow-up scan. Diagnosis?
-> **Neuroblastoma.** Echogenic, with flow, and not shrinking; a hemorrhage would be anechoic and get smaller.
+> [!question]- 9 cm necrotic left adrenal mass, nodes, Cushing + virilization?
+> Adrenal cortical carcinoma
 
-> [!question]- A CT shows both lungs with three lobes and a midline liver. How are the adrenals likely shaped?
-> **Horseshoe adrenal**, fused across the midline, as part of asplenia (right isomerism).
+> [!question]- 3 cm mass, 150 HU PV phase, 65% washout, episodic headaches. Adenoma?
+> No: pheo (>120 HU overrides washout); check metanephrines
 
-> [!question]- A boy with congenital adrenal hyperplasia has small masses in both testes. What are they?
-> **Testicular adrenal rests**, a known complication in boys with CAH.
+> [!question]- Near-syncope after every void. Tumor site?
+> Bladder wall paraganglioma
 
-Want more? Read the full [[GU - Adrenal glands#5. Malignant or potentially malignant masses|malignant masses]], [[GU - Adrenal glands#6. Diffuse adrenal disorders|diffuse disorders]] and [[GU - Adrenal glands#7. The pediatric adrenal (CTC)|pediatric adrenal]] sections, review [[GU - Adrenal glands#3. Adenoma and the indeterminate adrenal mass|adenoma and the indeterminate mass]], or try the [[GU - Adrenal glands#8. Practice cases|practice cases]].
+> [!question]- Post-trauma adrenal hemorrhage: which side?
+> Right
+
+> [!question]- Both limbs 6 mm, normal shape, pituitary adenoma?
+> ACTH-driven hyperplasia (Cushing disease); >4 mm = enlarged
+
+> [!question]- Infant, two large calcified adrenals?
+> Wolman disease
+
+> [!question]- Newborn, echogenic vascular suprarenal mass, unchanged at 2 weeks?
+> Neuroblastoma
+
+> [!question]- Bilateral trilobed lungs, midline liver. Adrenal shape?
+> Horseshoe adrenal (asplenia)
+
+> [!question]- Boy with CAH, bilateral small testicular masses?
+> Testicular adrenal rests

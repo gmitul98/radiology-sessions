@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 12 of 18*
 
-← [[GU - Uterus|3.11 Uterus]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal transplant|3.13 Renal transplant]] →
+← [[GU - Uterus|3.11 Uterus]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ovaries and adnexa - Questions|Practice questions]] · [[GU - Renal transplant|3.13 Renal transplant]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Ovaries and adnexa|Core Rad]] · [[Catalog/CTC1 - Reproductive#4 Ovary / Adnexa|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Ovaries and adnexa|Core Rad]] · [[Catalog/CTC1 - Reproductive#4 Ovary / Adnexa|CTC]] · Questions: [[GU - Ovaries and adnexa - Questions|Question bank (15)]]
 
 > [!summary] If you remember nothing else
 > - **Torsion: the most constant finding is a big ovary (>4 cm).** The ovary has a **dual blood supply**, so **Doppler flow does NOT exclude torsion**. Whirlpool sign is specific but uncommon. Dermoid is the classic lead point.
@@ -44,7 +44,7 @@ cssclasses: [textbook, sys-gu]
 *Core Rad p. 314 · CTC pp. 417–419*
 
 ### Blood supply
-The ovary has a **dual blood supply**, and this fact drives the whole torsion discussion below:
+The ovary has a **dual blood supply**:
 - The **ovarian artery** comes directly off the **aorta** and supplies the lateral ovary.
 - A branch of the **uterine artery** (from the **internal iliac**) supplies the medial ovary.
 
@@ -91,7 +91,7 @@ The **cumulus oophorus** is a small mound of cells protruding into a mature domi
 > **Three general rules:** never biopsy (or recommend biopsy of) an ovary; on CT, if you can't find the ovary, **follow the gonadal vein**; and blood inside a cystic mass usually means it's benign.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **If the question doesn't say whether she is pre- or postmenopausal, use age 50** as the cutoff.
+> **If menopausal status is unknown, use age 50** as the cutoff.
 
 ---
 
@@ -124,7 +124,7 @@ CT and MRI show the same things. **An enlarged ovary is the most common (nonspec
 > Ovarian torsion: axial T2-weighted MRI shows an enlarged right ovary displaced into the pouch of Douglas. Note the edematous central stroma (yellow arrow) and peripherally distributed small follicles (red arrows). The heterogeneously T2 hyperintense lesion within the right ovary may have been the lead point. The normal left ovary is partially imaged (blue arrow). <span class="fig-src">Core Radiology, p. 315</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The ovary is not a testicle.** The most constant finding in torsion is a **big ovary**; flow does not rule it out. **Big ovary + pain = torsion** until proven otherwise.
+> The most constant finding in torsion is a **big ovary**; flow does not rule it out. **Big ovary + pain = torsion** until proven otherwise.
 
 <div class="tbl-cap"><b>Table 32.1</b></div>
 
@@ -171,7 +171,7 @@ A corpus luteum that fails to involute and keeps growing; like the follicular cy
 | RI (CTC) | 0.4–0.7 | **<0.4 or >0.7** (specific, not sensitive) |
 
 ### Theca lutein cysts
-Usually **multiple** and caused by **high hCG**. The ovary looks multilocular with large cysts, a **"spoke-wheel"** appearance. Think of:
+Usually **multiple** and caused by **high hCG**. The ovary looks multilocular with large cysts, a **"spoke-wheel"** appearance. Causes:
 - **Molar pregnancy** (gestational trophoblastic disease)
 - **Multiple gestations**
 - **Fertility treatment** (gonadotropins or clomiphene) and ovarian hyperstimulation
@@ -182,7 +182,7 @@ Usually **multiple** and caused by **high hCG**. The ovary looks multilocular wi
 > Theca lutein cysts: an enlarged ovary replaced by multiple large thin-walled cysts in a spoke-wheel pattern. <span class="fig-src">Crack the Core, p. 418</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Theca lutein cyst trivia:** usually **bilateral** and most often seen in the **second trimester**. If they show you these, look for a mole, twins, or fertility drugs in the stem.
+> **Theca lutein cysts:** usually **bilateral** and most often seen in the **second trimester**. Look for a mole, twins, or fertility drugs.
 
 ### Hemorrhagic cyst
 Bleeding into a functional cyst, most often a **corpus luteum**. The look changes with the age of the clot:
@@ -273,11 +273,11 @@ A well-defined complex cyst with **homogeneous low-level internal echoes** ("gro
 > Endometrioma on ultrasound: coronal grayscale ultrasound demonstrates a right ovarian mass with uniform low-level internal echoes, posterior acoustic enhancement (arrows), and no internal flow on color Doppler. <span class="fig-src">Core Radiology, p. 318</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Small echogenic foci stuck to the wall** (about 30%) make endometrioma more likely; don't confuse them with a true mural nodule. The practical clue: **endometriomas don't change on follow-up; hemorrhagic cysts do.**
+> **Small echogenic foci stuck to the wall** (about 30%) make endometrioma more likely; don't confuse them with a true mural nodule. **Endometriomas don't change on follow-up; hemorrhagic cysts do.**
 
 ### MRI
 - **T1 bright** (blood), often **multiple**.
-- **T2 "shading":** a gradient of dark signal on T2, from concentrated iron and protein. This is the buzzword.
+- **T2 "shading":** a gradient of dark signal on T2, from concentrated iron and protein.
 - **Does not suppress on fat-sat** (unlike a dermoid).
 - Less often, it is bright on both T1 and T2. Tiny hemorrhagic implants show up as small T1-bright dots.
 
@@ -357,7 +357,7 @@ About **1%** undergo malignant change (endometrioid or clear cell). Risk factors
 > Dermoid causing ovarian torsion: axial contrast-enhanced CT shows the right ovary displaced into the left adnexa. The lead point is a right ovarian mass (arrows) containing fat, soft tissue, and calcification. <span class="fig-src">Core Radiology, p. 320</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Dermoid gamesmanship:** a **fat-containing ovarian mass on CT** = dermoid. The **"tooth trick"**: a tooth in the pelvis on a radiograph, on CT, or as dark susceptibility on MRI. "Dot-dash" = hair.
+> **Dermoid:** a **fat-containing ovarian mass on CT** = dermoid. A tooth in the pelvis on a radiograph, on CT, or as dark susceptibility on MRI. "Dot-dash" = hair.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Rare cancers from benign lesions:** **dermoid → squamous cell carcinoma** (about 1%; risk factors size >10 cm and age >50). **Endometrioma → clear cell** (or endometrioid) carcinoma.
@@ -375,7 +375,7 @@ A benign solid tumor of middle-aged women that behaves a lot like a fibroid: **h
 A teratoma made mostly of thyroid tissue. Look for a **multilocular, mostly cystic mass with an intensely enhancing solid part**. On MRI, the "cystic" spaces are **very dark on T2** because they are full of thick colloid.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Struma ovarii:** expect the stem to say the patient is **hyperthyroid or in thyroid storm**, even though that is rare in real life.
+> **Struma ovarii:** can present with **hyperthyroidism or thyroid storm** (rare).
 
 ---
 
@@ -409,7 +409,7 @@ In order of frequency: **serous > endometrioid > mucinous > clear cell**.
 | Signature complication | Peritoneal carcinomatosis, ascites | **Pseudomyxoma peritonei** |
 
 > [!pearl] Pearl · Crack the Core
-> **Endometrioid carcinoma** is the second most common ovarian cancer and is **bilateral in about 15%**. About **25% have endometrial cancer too** (the uterus is usually the primary). **Gamesmanship: ovarian mass + thick endometrium** = endometrioid cancer, or an estrogen-making **granulosa-theca cell tumor** causing endometrial hyperplasia.
+> **Endometrioid carcinoma** is the second most common ovarian cancer and is **bilateral in about 15%**. About **25% have endometrial cancer too** (the uterus is usually the primary). **Ovarian mass + thick endometrium** = endometrioid cancer, or an estrogen-making **granulosa-theca cell tumor** causing endometrial hyperplasia.
 
 ### Germ cell malignancies
 Younger patients: **dysgerminoma, endodermal sinus (yolk sac) tumor, immature teratoma**.
@@ -436,7 +436,7 @@ Uncommon (CTC: about 10% of malignant ovarian tumors), from **stomach, colon, pa
 **FIGO** staging is based on spread to one or both ovaries, the tubes, the uterus, other pelvic tissues, retroperitoneal nodes, malignant cells in peritoneal washings, and peritoneal or distant metastases.
 
 > [!nextstep] Next step · Crack the Core
-> **Knee-jerk management:** multiple thin or thick septations → call the surgeon. **Nodule with flow → call the surgeon.** Solid nodule **without** flow → get an **MRI to exclude a dermoid plug**; if it isn't a dermoid, call the surgeon. Imaging's job is benign vs malignant, not histology.
+> **Management:** multiple thin or thick septations → call the surgeon. **Nodule with flow → call the surgeon.** Solid nodule **without** flow → get an **MRI to exclude a dermoid plug**; if it isn't a dermoid, call the surgeon. Imaging's job is benign vs malignant, not histology.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Big mass in the adult abdomen ("BFM"):** think **mucinous or serous ovarian tumor**, **desmoid** (Gardner syndrome), and **sarcoma**.
@@ -457,7 +457,7 @@ A complication of **infertility treatment** (CTC: about 5%), thought to come fro
 > Ovarian hyperstimulation syndrome: sagittal grayscale ultrasound of the right upper quadrant (top image) shows a large amount of ascites (arrow). Right lower quadrant ultrasound (bottom image) shows a markedly enlarged ovary (calipers measure more than 8 cm) with numerous enlarged follicles. The patient was receiving infertility treatment. <span class="fig-src">Core Radiology, p. 322</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **How they show OHSS:** ovaries full of **theca lutein cysts**, then **ascites and pleural effusions** (sometimes pericardial effusion) in a patient on fertility drugs.
+> **OHSS:** ovaries full of **theca lutein cysts**, then **ascites and pleural effusions** (sometimes pericardial effusion) in a patient on fertility drugs.
 
 ### Polycystic ovarian syndrome (PCOS)
 A clinical syndrome of **obesity, insulin resistance, anovulation, and hirsutism** from excess androgens.
@@ -471,7 +471,7 @@ A clinical syndrome of **obesity, insulin resistance, anovulation, and hirsutism
 > PCOS: coronal T2 MRI shows enlarged ovaries with multiple peripherally located small follicles in the classic string of pearls configuration (arrows). <span class="fig-src">Core Radiology, p. 322</span>
 
 > [!pearl] Pearl · Crack the Core
-> CTC's version: **10 or more small (<5 mm) peripheral follicles** in a **"string of pearls"**, with ovaries usually **>10 mL**, though about **30% of patients have normal-volume ovaries**. The classic stem is an overweight woman with infertility, acne, and hirsutism.
+> CTC's version: **10 or more small (<5 mm) peripheral follicles** in a **"string of pearls"**, with ovaries usually **>10 mL**, though about **30% of patients have normal-volume ovaries**. Classic presentation: an overweight woman with infertility, acne, and hirsutism.
 
 <div class="tbl-cap"><b>Table 32.7</b></div>
 
@@ -508,7 +508,7 @@ A **septated fluid collection formed by adhesions**, almost always after **prior
 > Peritoneal inclusion cyst: fluid surrounding and entrapping the ovary (center), molded by adhesions rather than having its own wall. <span class="fig-src">Crack the Core, p. 428</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Classic vignette:** reproductive-age woman with **prior pelvic surgery, endometriosis, or PID**, now with pain, and a fluid collection that **fills the pelvic recesses and wraps around an ovary**.
+> **Classic presentation:** reproductive-age woman with **prior pelvic surgery, endometriosis, or PID**, now with pain, and a fluid collection that **fills the pelvic recesses and wraps around an ovary**.
 
 <div class="tbl-cap"><b>Table 32.8</b></div>
 
@@ -574,4 +574,4 @@ Usually **postpartum**, with pelvic pain and fever within about 10 days of deliv
 
 ---
 
-← [[GU - Uterus|3.11 Uterus]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal transplant|3.13 Renal transplant]] →
+← [[GU - Uterus|3.11 Uterus]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ovaries and adnexa - Questions|Practice questions]] · [[GU - Renal transplant|3.13 Renal transplant]] →

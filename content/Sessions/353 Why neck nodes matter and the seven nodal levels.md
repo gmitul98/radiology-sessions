@@ -7,122 +7,129 @@ id: M280
 system: Head & Neck
 topics: ["Why the nodes matter", "The seven levels"]
 parts: [B245, B246]
-minutes: 12
+minutes: 9
 knowledge: "[[Head & Neck - Cervical lymph nodes]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Why neck nodes matter and the seven nodal levels
+# Head & Neck: Why neck nodes matter, the seven nodal levels
 
-⏱ about 12 minutes · Session 353 of 398 · Tue May 2, 2028 · Full notes: [[Head & Neck - Cervical lymph nodes#1. Why the nodes matter|Why the nodes matter]] · [[Head & Neck - Cervical lymph nodes#2. The seven levels|The seven levels]]
+Session 353 of 398 · Tue May 2, 2028 · ~9 min · Notes: [[Head & Neck - Cervical lymph nodes#1. Why the nodes matter|Why the nodes matter]] · [[Head & Neck - Cervical lymph nodes#2. The seven levels|The seven levels]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-**In adult head and neck cancer the diagnosis is usually known; your job is staging, and the nodes drive it.** Roughly **9 in 10 cancers are squamous cell carcinoma**, the endoscopist sees the primary, and a **single metastatic node cuts SCC survival roughly in half**. So the neck is divided into **seven levels** that surgeons, oncologists and radiologists all share. The levels are drawn from **landmarks you can see on CT**, not fascial planes, and they follow how lymph drains. Learn **two horizontal lines and four vertical edges** and you can place almost any node. Nodes here are measured in the **long axis**.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Why the nodes matter: the abnormal node (about 2 min)
+## Why the nodes matter
 
-The two cancers that make **cystic nodes** are **papillary thyroid cancer** and **head and neck SCC**, especially the **HPV-driven** oropharyngeal kind. A "new branchial cleft cyst" in an adult belongs on that list first.
+- ~**90%** of adult H&N cancers = SCC → radiologist's job = **staging**
+- One metastatic node → SCC survival down ~**50%**
+- 7 AJCC levels: CT-visible landmarks (not fascial planes); follow lymphatic spread
+- H&N nodes measured in **long axis**
+- **Cystic nodes**: papillary thyroid cancer; H&N SCC (esp. HPV oropharyngeal)
+- **Rouvière** (lateral retropharyngeal) nodes: outside levels I–VII → name separately
 
 > [!tip] Crack the Core
-> **Young adult with a new cystic level II node = HPV-related oropharyngeal SCC** until proven otherwise. Don't call it a branchial cleft cyst; go look at the tonsils and tongue base.
+> Young adult + new cystic level II node = HPV oropharyngeal SCC, not branchial cleft cyst → check tonsils, tongue base
 
 > [!tip] Crack the Core
-> **Microcalcifications in a neck node** is the buzzword for **papillary thyroid cancer**. The same nodes can be bright on T1 (thyroglobulin and colloid) and cystic.
+> Microcalcifications in a node → papillary thyroid cancer (also cystic, T1 bright from colloid/thyroglobulin)
 
 > [!tip] Crack the Core
-> Nasopharyngeal cancer has nodal spread in **about 90%** of patients, and it goes to the **retropharyngeal nodes** first.
-
-The lateral retropharyngeal nodes (**nodes of Rouvière**) sit **outside levels I to VII**, so name them separately in the report.
+> Nasopharyngeal cancer: nodes in ~90%; retropharyngeal first
 
 ---
 
-## The seven levels (about 4 min)
+## The seven levels
 
-- **Horizontal:** the **bottom of the hyoid** splits II from III; the **bottom of the cricoid** splits III from IV and VA from VB. The clavicle is the floor.
-- **Vertical:** the **anterior belly of the digastric** (IA | IB), the **back of the submandibular gland** (IB | IIA), the **back of the internal jugular vein** (IIA | IIB), and the **back of the SCM** (II–IV | V).
+**Horizontal lines**
+- Bottom of **hyoid**: II | III
+- Bottom of **cricoid**: III | IV and VA | VB
+- Clavicle = floor
+
+**Vertical edges**
+- Anterior belly of **digastric**: IA | IB
+- Back of **submandibular gland** (stylohyoid): IB | IIA
+- Back of **IJV**: IIA | IIB
+- Back of **SCM**: II–IV | V
 
 ![[CTC2 p268 d1.jpg|520]]
 
-Side-view map: I under the jaw, II at the top of the jugular chain, III and IV running down along the SCM, V behind it, VI in front of the airway, VII in the upper chest. The dashed lines are the hyoid and cricoid cutoffs. *Crack the Core Vol 2, p. 268.*
+- Lateral map: I under jaw; II upper jugular; III, IV down SCM; V behind; VI anterior to airway; VII upper chest
+- Dashed lines: lower hyoid, lower cricoid
+
+*CTC2 p268*
 
 ![[CR p853 fig2 crop.jpg|520]]
 
-The same levels drawn over their boundary structures: IA and IB under the mandible, IIA and IIB split by the jugular vein, III and IV down the front of the SCM split at the cricoid, and VA and VB behind the SCM, also split at the cricoid. *Core Radiology 2e, p. 853.*
+- Levels over boundary structures; IIA/IIB split by IJV; VA/VB split at cricoid
 
-Level by level:
-- **I** (above the hyoid, below the mandible): **IA** submental, between the two anterior digastric bellies; **IB** submandibular, lateral to them back to the rear of the gland.
-- **II** (skull base to bottom of hyoid): **IIA** in front of the back edge of the IJV; **IIB** behind it.
-- **III** (hyoid to cricoid) and **IV** (cricoid to clavicle): along the jugular chain, in front of the back edge of the SCM (lower down, the anterior scalene).
-- **V** (behind the SCM): **VA** above the cricoid, **VB** below.
-- **VI**: the central compartment between the carotid sheaths, **hyoid to top of the manubrium**.
-- **VII**: superior mediastinum, **manubrium to the brachiocephalic vein**.
+*CR 2e p853*
+
+| Level | Name | Limits | Separator |
+| --- | --- | --- | --- |
+| IA | Submental | Mandible–hyoid | Between anterior digastric bellies |
+| IB | Submandibular | Mandible–hyoid | Lateral to digastric; to back of gland |
+| IIA | Upper jugular | Skull base–lower hyoid | Anterior to back edge of IJV |
+| IIB | Upper jugular | Skull base–lower hyoid | Behind IJV, anterior to back of SCM |
+| III | Mid jugular | Lower hyoid–lower cricoid | Anterior to back of SCM |
+| IV | Lower jugular | Lower cricoid–clavicle | Anterior to back of SCM, then anterior scalene |
+| VA | Posterior triangle | Skull base–lower cricoid | Behind SCM |
+| VB | Posterior triangle | Lower cricoid–clavicle | Behind SCM |
+| VI | Central | Lower hyoid–top of manubrium | Between carotid sheaths |
+| VII | Superior mediastinal | Manubrium–brachiocephalic vein | Medial to carotid sheaths |
+
+**Drainage**
+- IA: lip, anterior floor of mouth, tongue tip
+- III: larynx, hypopharynx
+- IV: larynx, thyroid, hypopharynx
+- V: nasopharynx; TB adenitis
 
 > [!tip] Crack the Core
-> The borders that get tested: **anterior digastric** for IA vs IB, **stylohyoid / back of the submandibular gland** for IB vs IIA, **jugular vein** for IIA vs IIB. Heights: **II/III at the lower hyoid, III/IV at the lower cricoid.**
-
-**Who drains where:**
-- **IA:** lip, front floor of mouth, tongue tip.
-- **III:** larynx and hypopharynx.
-- **IV:** larynx, thyroid, hypopharynx.
-- **V:** nasopharynx; TB adenitis likes this level.
+> Tested borders: digastric (IA/IB), stylohyoid/back of submandibular gland (IB/IIA), IJV (IIA/IIB); II/III = lower hyoid, III/IV = lower cricoid
 
 > [!tip] Crack the Core
-> **Delphian (level VI) nodes** sit in front of the larynx and thyroid. Hashimoto commonly enlarges them, but on a test a sick-looking Delphian node means **laryngeal cancer**.
+> Delphian (VI) node: anterior to larynx/thyroid; Hashimoto enlarges it; on exam → laryngeal cancer
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: abnormal neck node
 
-### The abnormal neck node
-
-Cover the right two columns and name the source, then check.
-
-| Image | Likely source | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **HPV oropharyngeal SCC** | **Cystic** level II node in a **young adult**, often a nonsmoker; primary in the tonsil or tongue base. |
-| — | **Papillary thyroid cancer** | Node with **microcalcifications**; may be cystic, echogenic on US, hyperenhancing on CT, **T1 bright** on MRI from colloid. |
-| — | **Nasopharyngeal carcinoma** | **Retropharyngeal** (lateral, Rouvière) node first; these sit outside levels I to VII, so name them separately. |
+| — | **HPV oropharyngeal SCC** | Cystic level II node, young adult; tonsil/tongue base primary |
+| — | **Papillary thyroid cancer** | Microcalcifications; cystic, echogenic (US), hyperenhancing (CT), T1 bright |
+| — | **Nasopharyngeal carcinoma** | Lateral retropharyngeal (Rouvière) node first; outside I–VII |
 
-### Neighboring levels
+## Lookalikes: neighboring levels
 
-Cover the right column and name the separator, then check.
-
-| Image | Pair | What separates them |
-| --- | --- | --- |
-| — | **IA vs IB** | IA lies **between** the two anterior digastric bellies (submental); IB lies lateral, back to the rear edge of the submandibular gland. |
-| — | **IIA vs IIB** | A node in front of, beside, or **touching** the back of the IJV is IIA. IIB is **behind** the IJV with a **clear fat plane**. |
-| — | **III vs IV** | Both lie in front of the back edge of the SCM; III is **hyoid to cricoid**, IV is **cricoid to clavicle**. |
-| — | **VA vs VB** | Both are **behind the SCM** (posterior triangle); the **cricoid** splits upper from lower. |
-| — | **VI vs VII** | VI runs from the **hyoid to the top of the manubrium** between the carotid sheaths; VII continues from the manubrium down to the **brachiocephalic vein**. |
+| Pair | Separator |
+| --- | --- |
+| **IA vs IB** | IA between digastric bellies; IB lateral, to back of submandibular gland |
+| **IIA vs IIB** | Anterior to / touching back of IJV = IIA; behind with clear fat plane = IIB |
+| **III vs IV** | III hyoid–cricoid; IV cricoid–clavicle |
+| **VA vs VB** | Behind SCM; split at cricoid |
+| **VI vs VII** | VI hyoid–top of manubrium; VII manubrium–brachiocephalic vein |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- Roughly how much does a single metastatic neck node lower survival in head and neck SCC?
-> **About 50%**, which is why nodal staging matters so much.
+> [!question]- Survival effect of one metastatic node in H&N SCC?
+> ~50% reduction
 
-> [!question]- A 25-year-old has a cystic level IIA node with tiny echogenic foci on ultrasound. Where is the primary?
-> **The thyroid**: papillary thyroid cancer, given the microcalcifications.
+> [!question]- 25-year-old, cystic IIA node with echogenic foci. Primary?
+> Thyroid (papillary cancer, microcalcifications)
 
-> [!question]- Are the lateral retropharyngeal nodes of Rouvière part of the seven neck levels?
-> **No.** Report them separately; they are the first stop for nasopharyngeal carcinoma.
+> [!question]- Rouvière nodes part of levels I–VII?
+> No; report separately; first stop for nasopharyngeal cancer
 
-> [!question]- A necrotic node lies behind the IJV at C2 with fat between it and the vein. Which level?
-> **IIB**; if it touched the back of the vein it would be IIA.
+> [!question]- Necrotic node behind IJV at C2, fat plane present. Level?
+> IIB (touching = IIA)
 
-> [!question]- An enlarged node lies behind the SCM, below the cricoid. Which level?
-> **VB**, the lower posterior triangle.
+> [!question]- Node behind SCM, below cricoid?
+> VB
 
-> [!question]- A node sits midline just in front of the cricothyroid membrane. Which level, and what cancer do you worry about?
-> **Level VI (Delphian)**; on a test, **laryngeal cancer**.
-
-Want more? Read the full [[Head & Neck - Cervical lymph nodes#1. Why the nodes matter|why the nodes matter]] and [[Head & Neck - Cervical lymph nodes#2. The seven levels|seven levels]] sections, or try the [[Head & Neck - Cervical lymph nodes#3. Practice cases|practice cases]].
+> [!question]- Midline node anterior to cricothyroid membrane. Level; worry?
+> VI (Delphian); laryngeal cancer

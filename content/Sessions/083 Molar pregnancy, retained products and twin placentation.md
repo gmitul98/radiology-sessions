@@ -7,195 +7,160 @@ id: M109
 system: OB
 topics: ["Molar pregnancy and retained products", "Multiple gestations and placentation"]
 parts: [S53, B560]
-minutes: 14
+minutes: 11
 knowledge: "[[OB - First trimester pregnancy]]"
 done: false
 tags: [radiology/session, radiology/ob]
 ---
 
-# OB: Molar pregnancy, retained products and twin placentation
+# OB: Molar pregnancy, retained products, twin placentation
 
-⏱ about 14 minutes · Session 83 of 398 · Tue Apr 6, 2027 · Full notes: [[OB - First trimester pregnancy#6. Gestational trophoblastic disease|Gestational trophoblastic disease]] · [[OB - First trimester pregnancy#7. Retained products of conception|Retained products]] · [[OB - First trimester pregnancy#8. Multiple gestations and placentation|Multiple gestations]]
+Session 83 of 398 · Tue Apr 6, 2027 · ~11 min · Notes: [[OB - First trimester pregnancy#6. Gestational trophoblastic disease|Gestational trophoblastic disease]] · [[OB - First trimester pregnancy#7. Retained products of conception|Retained products]] · [[OB - First trimester pregnancy#8. Multiple gestations and placentation|Multiple gestations]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A routine scan of a twin pregnancy. Ultrasound where the dividing membrane meets the placenta:
+**Case 1.** Twin pregnancy; membrane–placenta junction.
 
 ![[CR p335 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Is the dividing membrane thick or thin (yellow arrows)?
-2. What shape does it make where it meets the placenta (red arrow)?
-3. Name the chorionicity and amnionicity.
-4. Which complications does this type put the twins at risk for?
+Membrane thick or thin (yellow)? Shape at placenta (red)? Placentation? Risks?
 
-> [!success]- Answer (tap to open)
-> **Monochorionic diamniotic twins.**
-> 1. **Thin**: just two layers of amnion.
-> 2. A **T**: the membrane meets the placenta at a right angle with no wedge of tissue between its layers.
-> 3. **One placenta, two sacs (mono/di).** These twins are **monozygotic**, from a split at about 4–8 days.
-> 4. Shared-placenta problems: **twin-twin transfusion, acardiac twin (TRAP), and twin embolization**.
+> [!success]- Answer
+> **Monochorionic diamniotic twins**
+> - Thin membrane (2 amnion layers)
+> - **T sign** at placental insertion, no tissue wedge
+> - Mono/di → monozygotic, split ~4–8 d
+> - Risks: **TTTS, TRAP (acardiac twin), twin embolization**
 >
-> *Image: Core Radiology 2e, p. 335*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/monochorionic-diamniotic-pregnancy)
+> *CR 2e p335* · [Radiopaedia](https://radiopaedia.org/cases/monochorionic-diamniotic-pregnancy)
 
 ---
 
-## The one idea (about 1 min)
+## Gestational trophoblastic disease
 
-Three topics, one habit: **name what's in the uterus and how it's built.** For a mass in the cavity, the **β-hCG plus the history** sorts it: a **very high hCG** with no fetus and a vascular cystic mass is a **mole**; **bleeding after a delivery, miscarriage or termination** with an echogenic endometrial mass is **retained products**. For twins, **state the chorionicity and amnionicity** at the first scan, because **the more the twins share, the higher the risk**.
+- Placental trophoblast overgrowth: **complete mole → invasive mole → choriocarcinoma**
+- **Complete mole**: no fetal parts; empty egg + sperm → diploid, all paternal, usually 46,XX
+  - Hyperemesis, **very high β-hCG**, uterus large for dates, ± painless bleeding
+  - US: enlarged uterus, heterogeneous multicystic vascular mass; fetal parts → partial
+  - **Theca lutein cysts** (bilateral, multilocular)
+  - Rx: suction curettage → **hCG follow-up 6 mo**
+- **Partial mole**: triploid (2 sperm + 1 egg); abnormal nonviable fetus; cystic enlarged placenta; lower malignant potential
+- **Invasive mole**: myometrial invasion, ~10% post-evacuation; Doppler abnormal myometrial flow; MRI better
+- **Choriocarcinoma**: rare, malignant; after mole, normal pregnancy, ectopic or loss; Dx by mets; hematogenous
 
 > [!tip] Crack the Core
-> **Snowstorm vs grapes:** in the first trimester a complete mole is an echogenic, solid-looking, very vascular "snowstorm"; by the second trimester the vesicles grow into visible cysts, the "bunch of grapes." Moles are more common **over 40** and after a **prior mole**.
-
----
-
-## Gestational trophoblastic disease (about 3 min)
-
-Abnormal overgrowth of **placental trophoblast**, from benign to malignant: **complete mole → invasive mole → choriocarcinoma**.
-
-### Complete hydatidiform mole
-
-- **No fetal parts.** An egg that has lost its DNA is fertilized by a sperm, so the karyotype is **diploid and all paternal**, usually **46,XX**.
-- **Classic story:** **hyperemesis**, **very high β-hCG**, **uterus large for dates**, sometimes painless bleeding.
-- **Ultrasound:** enlarged uterus filled with a **heterogeneous, multicystic, vascular mass**. Fetal parts point to a **partial** mole instead.
-- **Theca lutein cysts** (big, multilocular, usually bilateral ovaries) from the high hCG are the clue to look for a mole.
-- **Treatment:** **suction curettage**, then **hCG follow-up for 6 months**.
-
-### Partial mole
-
-**Triploid** (69 chromosomes), usually **two sperm and one egg**. There **is a fetus**, but it's severely abnormal and can't survive; the placenta is enlarged with cystic spaces. **Less likely** to turn into choriocarcinoma.
-
-### Invasive mole and choriocarcinoma
-
-- **Invasive mole:** trophoblast **invading the myometrium**, after about **10%** of molar evacuations. Color Doppler shows abnormal myometrial flow; **MRI** shows the masses, vessels, bleeding and necrosis better.
-- **Choriocarcinoma:** rare and **malignant**; it can follow a mole, a normal pregnancy, an ectopic or a loss. It's diagnosed by **metastases**, spreading **through the blood** anywhere.
+> 1st trimester complete mole = echogenic vascular "snowstorm"; 2nd trimester = "bunch of grapes"; risk ↑ >40 yo, prior mole
 
 > [!tip] Crack the Core
-> **Choriocarcinoma story:** β-hCG **rises again 8–10 weeks after a molar evacuation**. It's a highly echogenic, very vascular mass, treated with **methotrexate**.
+> Choriocarcinoma: β-hCG rises again 8–10 wk after evacuation; echogenic, very vascular; **methotrexate**
 
----
-
-## Retained products of conception (about 2 min)
-
-**RPOC** is placental or fetal tissue left behind after delivery, miscarriage or termination. Untreated, it causes **ongoing bleeding** and **endometritis**.
-
-- Clot and RPOC can look alike, but an **endometrial mass, with or without flow**, in the right story **strongly suggests RPOC**.
-- A **thin, linear endometrium without flow** has a **high negative predictive value**.
-
-![[CR p332 fig2.jpg|520]]
-
-*Color Doppler of an echogenic mass in the cavity shows internal vessels; curettage proved retained products. Flow helps, but its absence does not exclude RPOC.*
-
-> [!tip] Crack the Core
-> **Classic story:** bleeding that won't stop after delivery or an abortion. Flow can be **none to a lot**. A sneaky way to show it: endometrium **over 10 mm** with bright, shadowing bits, or **over 5 mm after D&C**. Associations: **medical termination**, **second-trimester loss**, **placenta accreta**.
-
----
-
-## Multiple gestations and placentation (about 3 min)
-
-From tissue that shouldn't be in the cavity to two pregnancies that should. **Ultrasound can't tell zygosity**, so we describe:
-
-- **Chorionicity = number of placentas.** **Amnionicity = number of amniotic sacs** (usually the same as the number of **yolk sacs**). Chorionicity is said first: "mono/di".
-- **Di/di:** prematurity and low birth weight. **Mono/di:** add **TTTS, TRAP and twin embolization**. **Mono/mono:** all of that plus **cord entanglement and conjoined twins**.
-
-### Counting early
-
-- **Two gestational sacs = di/di** (zygosity still unknown).
-- **One sac with two yolk sacs = mono/di**, and the twins are **monozygotic**.
-
-### Where twins come from
-
-- **Dizygotic** (two eggs, two sperm): **always di/di**. **Only dizygotic twins can differ in sex.**
-- **Monozygotic** (one egg that splits): the **timing of the split** sets the placentation:
-
-| Split | Share of monozygotic twins | Result |
+| | Complete | Partial |
 | --- | --- | --- |
-| **0–4 days** | About a third | **Di/di** |
-| **4–8 days** | About two-thirds | **Mono/di** |
-| **After 8 days** | About 1% | **Mono/mono** |
-| **After 13 days** (incomplete) | Rare | **Conjoined** (always mono/mono) |
-
-![[CTC1 p468 d1 crop.jpg|520]]
-
-*The four arrangements, left to right: one placenta and one sac; one placenta and two sacs; two sacs with two placentas fused together; two sacs with two separate placentas.*
-
-> [!tip] Crack the Core
-> **A twin peak excludes a monochorionic pregnancy; a T sign means monochorionic.** Thick membranes (easy to see, 1–2 mm, four layers) suggest dichorionic and thin ones (two layers) monochorionic, but thickness is a judgment call. **The later the split, the worse the outcome.**
-
-### Mono/mono
-
-One placenta, one sac, **no membrane**. **Tangled cords prove it.** But **a membrane you can't find isn't enough**: mono/mono is so rare that a missed membrane in mono/di twins is likelier. With neither a membrane nor tangled cords, call amnionicity **indeterminate**.
-
----
-
-## Lookalikes (about 3 min)
-
-### Tissue in the cavity
-
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p331 fig2.jpg\|240]] | **Complete hydatidiform mole** | Enlarged uterus filled with a **multicystic, vascular mass**, **no fetal parts**. Hyperemesis, **very high hCG**, uterus large for dates, often **theca lutein cysts**. |
-| — | **Partial mole** | Similar cystic placenta, but there **is a fetus**, severely abnormal. Triploid; hCG less high; lower malignant potential. |
-| ![[CR p332 fig1.jpg\|240]] | **Retained products of conception** | **Echogenic endometrial mass** (arrows) after a delivery or pregnancy loss, with ongoing bleeding. Flow can be anything from none to a lot. |
-| — | **Intrauterine clot** | Can look like RPOC, but **no Doppler flow** and it can change shape over time. |
-| — | **Endometritis** | Thick, heterogeneous endometrium, maybe fluid or gas, with **fever and a tender uterus** after C-section or long labor. |
-| — | **Uterine AVM** | After D&C or C-section: serpiginous myometrial channels with **high-velocity, turbulent flow**. Mimics GTD, but the **β-hCG is negative**. |
-
-*Images: Core Radiology 2e, pp. 331–332. Uterine AVM is in [[GU - Uterus#Uterine arteriovenous malformation|the uterus note]].*
-
-| | Complete mole | Partial mole |
-| --- | --- | --- |
-| Karyotype | Diploid, 46,XX (all paternal) | Triploid, 69 chromosomes |
-| How | Sperm fertilizes an **empty egg** | **Two sperm**, one egg |
+| Karyotype | Diploid, 46,XX, paternal | Triploid, 69 |
+| Mechanism | Sperm + empty egg | 2 sperm + 1 egg |
 | Fetus | None | Present, abnormal |
 | Placenta | All molar | Enlarged, focal cysts |
 | hCG | Very high | Less high |
 | Malignant potential | Higher | Lower |
 
-### Twin types
+---
 
-| Image | Type | What gives it away |
+## Retained products of conception
+
+- Tissue retained after delivery, miscarriage, termination → bleeding, endometritis
+- Endometrial mass ± flow + right history → **strongly suggests RPOC**
+- Thin linear endometrium, no flow → high NPV
+
+![[CR p332 fig2.jpg|520]]
+
+- Color Doppler: vascular intracavitary mass; RPOC at curettage; absent flow does not exclude
+
+*CR 2e p332*
+
+> [!tip] Crack the Core
+> Persistent bleeding post-delivery/abortion; flow none → a lot; endometrium >10 mm with shadowing echoes, or >5 mm post-D&C; assoc: medical termination, 2nd-trimester loss, accreta
+
+---
+
+## Multiple gestations and placentation
+
+- US cannot give zygosity → report **chorionicity (placentas)** then **amnionicity (sacs ≈ yolk sacs)**
+- More shared → more risk
+  - **Di/di**: prematurity, low birth weight
+  - **Mono/di**: + TTTS, TRAP, twin embolization
+  - **Mono/mono**: + cord entanglement, conjoined
+- Early: 2 gestational sacs = di/di; 1 sac + 2 yolk sacs = mono/di (monozygotic)
+- **Dizygotic** → always di/di; only DZ can differ in sex
+
+| MZ split | Share | Result |
 | --- | --- | --- |
-| ![[CR p335 fig1.jpg\|240]] | **Di/di** | **Twin peak (lambda)**: a wedge of placenta (arrow) pokes into the base of a **thick** membrane. Different sexes also prove it. |
-| ![[CTC1 p468 d2 crop.jpg\|240]] | **Twin peak vs T sign** | Left: the outlined tissue wedge, so **dichorionic**. Right: a thin line meeting the placenta at a right angle, so **monochorionic**. |
-| — | **Mono/di** | **Thin** membrane, **T sign**; one sac with two yolk sacs early on. Risks: TTTS, TRAP, embolization. |
-| — | **Mono/mono** | **No membrane** plus **tangled cords**; one sac, one amnion. Adds cord entanglement and conjoined twins. |
+| 0–4 d | ~1/3 | Di/di |
+| 4–8 d | ~2/3 | Mono/di |
+| >8 d | ~1% | Mono/mono |
+| >13 d (incomplete) | Rare | Conjoined |
 
-*Images: Core Radiology 2e, p. 335; Crack the Core Vol 1, p. 468.*
+![[CTC1 p468 d1 crop.jpg|520]]
 
----
+- L → R: mono/mono; mono/di; di/di fused placenta; di/di separate placentas
 
-## Check yourself (about 2 min)
+*CTC1 p468*
 
-> [!question]- A 42-year-old with hyperemesis and a very high hCG has a uterus full of a vascular multicystic mass, no fetus, and large multilocular cysts in both ovaries.
-> **Complete mole with theca lutein cysts.** Suction curettage, then **hCG follow-up for 6 months**.
+> [!tip] Crack the Core
+> Twin peak excludes monochorionic; T sign = monochorionic; thick (1–2 mm, 4 layers) vs thin (2 layers) = subjective; later split → worse outcome
 
-> [!question]- Two weeks after a medical termination, a patient is still bleeding. TVUS shows an echogenic endometrial mass with no color flow. Can you call it clot?
-> **No. RPOC is still likely**, since flow ranges from none to a lot. A thin, linear endometrium without flow is the reassuring finding.
-
-> [!question]- After a molar evacuation, color Doppler shows a new focus of abnormal flow within the myometrium. What is it?
-> **Invasive mole** (about 10% of evacuations): trophoblast invading the myometrium. MRI shows it better than ultrasound.
-
-> [!question]- After a molar evacuation, the hCG falls and then rises again at 9 weeks. Next thought and treatment?
-> **Choriocarcinoma** (or invasive mole); choriocarcinoma is treated with **methotrexate**.
-
-> [!question]- A first-trimester scan shows one gestational sac containing two yolk sacs. Chorionicity, amnionicity and zygosity?
-> **Mono/di, monozygotic.** Yolk sacs usually match the number of amniotic sacs.
-
-> [!question]- Twins are a boy and a girl. What's the placentation?
-> **Di/di.** Different sexes mean dizygotic, and dizygotic twins are always di/di.
-
-> [!question]- You can't see a dividing membrane between twins and the cords look separate. Mono/mono?
-> **Not yet: call it indeterminate.** Only tangled cords prove mono/mono; a missed membrane in mono/di twins is more likely.
+- **Mono/mono**: no membrane; **tangled cords** diagnostic; no membrane alone ≠ mono/mono → **indeterminate**
 
 ---
 
-Want more? Read the full [[OB - First trimester pregnancy#7. Retained products of conception|retained products]] and [[OB - First trimester pregnancy#8. Multiple gestations and placentation|twin placentation]] sections, or go on to [[OB - First trimester pregnancy#9. Complications of monochorionic twins|monochorionic twin complications]].
+## Lookalikes: tissue in the cavity
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p331 fig2.jpg\|240]] | **Complete mole** | Multicystic vascular mass, no fetus; very high hCG; theca lutein cysts |
+| — | **Partial mole** | Cystic placenta + abnormal fetus; triploid |
+| ![[CR p332 fig1.jpg\|240]] | **RPOC** | Echogenic endometrial mass post-delivery/loss; flow variable |
+| — | **Clot** | No flow; may change shape |
+| — | **Endometritis** | Thick heterogeneous endometrium ± fluid/gas; fever, tender uterus |
+| — | **Uterine AVM** | Post-D&C/C-section; serpiginous channels, high-velocity turbulent flow; **hCG negative** |
+
+*Uterine AVM: [[GU - Uterus#Uterine arteriovenous malformation|uterus note]]*
+
+## Lookalikes: twin types
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p335 fig1.jpg\|240]] | **Di/di** | Twin peak (lambda) into thick membrane; different sexes |
+| ![[CTC1 p468 d2 crop.jpg\|240]] | **Twin peak vs T** | Wedge = dichorionic; right-angle thin line = monochorionic |
+| — | **Mono/di** | Thin membrane, T sign; 1 sac, 2 yolk sacs |
+| — | **Mono/mono** | No membrane + tangled cords |
+
+*CR 2e pp331–335; CTC1 p468*
+
+---
+
+## Check yourself
+
+> [!question]- 42 yo, hyperemesis, very high hCG; vascular multicystic intrauterine mass, no fetus; bilateral multilocular ovarian cysts?
+> Complete mole + theca lutein cysts; suction curettage, hCG f/u 6 mo
+
+> [!question]- 2 wk post medical termination, bleeding; echogenic endometrial mass, no flow: clot?
+> No; RPOC still likely (flow variable)
+
+> [!question]- Post-evacuation, new abnormal myometrial flow?
+> Invasive mole (~10%); MRI better
+
+> [!question]- Post-evacuation hCG falls then rises at 9 wk: Dx, Rx?
+> Choriocarcinoma (or invasive mole); methotrexate
+
+> [!question]- 1 gestational sac, 2 yolk sacs?
+> Mono/di, monozygotic
+
+> [!question]- Boy + girl twins: placentation?
+> Di/di (dizygotic)
+
+> [!question]- No membrane seen, cords separate: mono/mono?
+> Indeterminate; only tangled cords prove it

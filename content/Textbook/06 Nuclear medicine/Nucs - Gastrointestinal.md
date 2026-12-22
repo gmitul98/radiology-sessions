@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-nucs]
 ---
 *Chapter 6 · Nuclear medicine — section 4 of 11*
 
-← [[Nucs - Parathyroid|6.3 Parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Pulmonary|6.5 Pulmonary]] →
+← [[Nucs - Parathyroid|6.3 Parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Gastrointestinal - Questions|Practice questions]] · [[Nucs - Pulmonary|6.5 Pulmonary]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Nuclear Medicine]] · Index: [[Catalog/CR 06 - Nuclear and Molecular Imaging#Gastrointestinal|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine#7 GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Nuclear Medicine]] · Index: [[Catalog/CR 06 - Nuclear and Molecular Imaging#Gastrointestinal|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine#7 GI|CTC]] · Questions: [[Nucs - Gastrointestinal - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - **Tc-99m sulfur colloid goes to the reticuloendothelial system: liver ~85%, spleen ~10%, marrow ~5%.** **Colloid shift** (spleen and marrow brighter than liver) = liver dysfunction, usually **cirrhosis**.
@@ -69,7 +69,7 @@ cssclasses: [textbook, sys-nucs]
 - **HIDA** can help: FNH contains **bile ductules** and takes up HIDA tracer.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic multiple choice: FNH is hot on sulfur colloid** (in reality only ~30–40% are hot). A **hepatic adenoma is cold**.
+> **FNH is classically hot on sulfur colloid** (in reality only ~30–40% are hot). A **hepatic adenoma is cold**.
 
 <div class="tbl-cap"><b>Table 51.1</b></div>
 
@@ -236,13 +236,11 @@ Pertechnetate is taken up and secreted by **gastric mucosa** (mucin-secreting ce
 
 <div class="tbl-cap"><b>Table 51.3</b></div>
 
-| | Tagged RBC scan | CTA | Catheter angiography |
-| --- | --- | --- | --- |
-| Detectable bleeding rate | **0.05–0.1 mL/min** | ~0.3–0.5 mL/min | ~1 mL/min |
-| Strength | Intermittent bleeds; long imaging window | Fast, anatomic | Treats (embolization) |
-| Weakness | Localization only approximate | Needs active bleeding at scan time | Needs brisk active bleeding |
-
-*CTA rate is standard teaching, not from the books, included for comparison.*
+| | Tagged RBC scan | Catheter angiography |
+| --- | --- | --- |
+| Detectable bleeding rate | **0.05–0.1 mL/min** | ~1 mL/min |
+| Strength | Intermittent bleeds; long imaging window | Treats (embolization) |
+| Weakness | Localization only approximate | Needs brisk active bleeding |
 
 ---
 
@@ -267,7 +265,7 @@ Pertechnetate is taken up and secreted by **gastric mucosa** (mucin-secreting ce
 - **Morphine allergy:** image out to **4 hours** instead.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Doses to know:** CCK **0.02 µg/kg** (over ~30–60 min); morphine **0.02–0.04 mg/kg**. **Never give CCK and morphine within 30 minutes of each other.** Narcotics taken before the study don't stop the gallbladder from filling but can **delay bowel visualization**, mimicking obstruction (ideally hold them ~6 h).
+> **Doses:** CCK **0.02 µg/kg** (over ~30–60 min); morphine **0.02–0.04 mg/kg**. **Never give CCK and morphine within 30 minutes of each other.** Narcotics taken before the study don't stop the gallbladder from filling but can **delay bowel visualization**, mimicking obstruction (ideally hold them ~6 h).
 
 ### Normal HIDA
 - **Liver by 5 minutes.**
@@ -410,4 +408,4 @@ HIDA is an accurate way to show a **bile leak** after cholecystectomy, other sur
 
 ---
 
-← [[Nucs - Parathyroid|6.3 Parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Pulmonary|6.5 Pulmonary]] →
+← [[Nucs - Parathyroid|6.3 Parathyroid]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Gastrointestinal - Questions|Practice questions]] · [[Nucs - Pulmonary|6.5 Pulmonary]] →

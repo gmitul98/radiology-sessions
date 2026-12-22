@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 15 of 16*
 
-← [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] →
+← [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends - Questions|Practice questions]] · [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Mesial temporal sclerosis = small hippocampus + high T2/FLAIR signal + lost internal architecture.** It is the most common cause of focal (complex partial) epilepsy in adults. Compare with the other side, but remember both sides are involved in about 1 in 10.
@@ -81,10 +81,8 @@ A routine brain MRI misses many epileptogenic lesions. A dedicated epilepsy prot
 | **T2\* GRE or SWI** | Blood products and calcification: cavernous malformations, tubers in tuberous sclerosis, Sturge-Weber, calcified tumors such as ganglioglioma, old trauma |
 | Contrast (selected cases) | Tumor, infection, Sturge-Weber pial enhancement |
 
-*Beyond CTC: focal cortical dysplasia type II is a common surgical lesion in children. It shows blurred gray-white junction, cortical thickening, and sometimes a funnel of T2/FLAIR signal pointing from the cortex toward the ventricle (the transmantle sign).*
-
 > [!pearl] Pearl · Crack the Core
-> Match the question to the sequence: **cortical thickness → T1, gliosis → FLAIR, calcium or blood → SWI/GRE.**
+> **Cortical thickness → T1, gliosis → FLAIR, calcium or blood → SWI/GRE.**
 
 ---
 
@@ -92,7 +90,7 @@ A routine brain MRI misses many epileptogenic lesions. A dedicated epilepsy prot
 *CTC p. 132*
 
 ### Midline cava
-Three CSF-filled spaces in the midline are normal variants. They are a common "what is this?" question.
+Three CSF-filled spaces in the midline are normal variants.
 
 <div class="tbl-cap"><b>Table 176.2</b> The midline cava</div>
 
@@ -121,11 +119,10 @@ Most of the cortex is six-layered neocortex. The hippocampus is **three-layered 
 ## 4. Extra Chiari vocabulary
 *CTC p. 165*
 
-Chiari I, II and III are covered in [[Peds - Pediatric neuroimaging]]. Two more terms show up in question stems:
+Chiari I, II and III are covered in [[Peds - Pediatric neuroimaging]]. Two more terms:
 
 - **Chiari 1.5:** a Chiari I tonsillar herniation **plus downward displacement of the brainstem**, with the obex below the foramen magnum and an elongated medulla. It is a hybrid between types I and II but, despite the low brainstem, it is **not associated with a neural tube defect**.
-- **Chiari IV:** a historical label for **severe cerebellar hypoplasia without herniation**. It has fallen out of use; the condition is now simply called cerebellar hypoplasia. If it appears as an answer choice, that is what it means.
-- *Beyond CTC: "Chiari 0" describes a syrinx that improves after posterior fossa decompression even though the tonsils are not low.*
+- **Chiari IV:** a historical label for **severe cerebellar hypoplasia without herniation**. It has fallen out of use; the condition is now simply called cerebellar hypoplasia.
 
 <div class="tbl-cap"><b>Table 176.3</b> Chiari types at a glance</div>
 
@@ -201,4 +198,4 @@ Early shunt failure (proximal block, distal pseudocyst, overshunting, infection)
 
 ---
 
-← [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] →
+← [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends - Questions|Practice questions]] · [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] →

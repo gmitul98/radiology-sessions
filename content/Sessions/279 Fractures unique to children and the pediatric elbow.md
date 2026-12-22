@@ -7,229 +7,183 @@ id: M380
 system: Peds
 topics: ["Fractures unique to children", "The pediatric elbow"]
 parts: [B621, S51]
-minutes: 14
+minutes: 11
 knowledge: "[[Peds - Pediatric musculoskeletal]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: Fractures unique to children and the pediatric elbow
+# Peds: Fractures unique to children, pediatric elbow
 
-⏱ about 14 minutes · Session 279 of 398 · Tue Jan 18, 2028 · Full notes: [[Peds - Pediatric musculoskeletal#1. Fractures unique to children|Fractures unique to children]] · [[Peds - Pediatric musculoskeletal#2. The pediatric elbow|The pediatric elbow]]
+Session 279 of 398 · Tue Jan 18, 2028 · ~11 min · Notes: [[Peds - Pediatric musculoskeletal#1. Fractures unique to children|Fractures unique to children]] · [[Peds - Pediatric musculoskeletal#2. The pediatric elbow|The pediatric elbow]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 13-year-old twisted her ankle playing soccer. Frontal ankle radiograph:
+**Case 1.** Frontal ankle radiograph.
 
 ![[CR p1160 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. Which part of the distal tibia is broken (arrow)?
-2. Which Salter-Harris type is it?
-3. Why does it happen at this age?
-4. What separates it from its three-plane cousin?
+Which part is broken? SH type? Why this age? Difference from triplane?
 
-> [!success]- Answer (tap to open)
-> **Juvenile Tillaux fracture.**
-> 1. A vertical line runs through the **lateral distal tibial epiphysis** down to the joint, and the fragment has shifted slightly outward.
-> 2. **Salter-Harris III**: physis plus epiphysis, so it enters the joint.
-> 3. The distal tibial physis **fuses from medial to lateral** in early adolescence. While the lateral part is still open, the ligament pulls off the **anterolateral** corner of the epiphysis.
-> 4. A **triplane fracture** (SH IV) adds a coronal break through the **posterior metaphysis**. CT sorts them out.
+> [!success]- Answer
+> **Juvenile Tillaux fracture**
+> - Vertical line through **lateral distal tibial epiphysis** into joint; fragment displaced laterally
+> - **SH III** (physis + epiphysis, intra-articular)
+> - Distal tibial physis fuses **medial → lateral**; open lateral part → anterolateral fragment pulled off
+> - Triplane (SH IV) adds coronal/oblique line through **posterior metaphysis**; CT separates
 >
-> *Image: Core Radiology 2e, p. 1160*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/37458)
+> *CR 2e p1160* · [Radiopaedia](https://radiopaedia.org/cases/37458)
 
-### Case 2
-
-A 6-year-old fell from the monkey bars onto an outstretched hand. Lateral elbow radiograph:
+**Case 2.** Lateral elbow radiograph.
 
 ![[CR p1162 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the dark stripe behind the distal humerus, and what does it mean?
-2. What's the diagnosis?
-3. Which line do you draw to confirm it, and where should it fall?
+Yellow arrow? Dx? Which line confirms?
 
-> [!success]- Answer (tap to open)
-> **Supracondylar fracture of the distal humerus.**
-> 1. **A visible posterior fat pad** (yellow arrow). The posterior fat pad should never be seen; when it is, there's an effusion, and after trauma that means a fracture until proven otherwise.
-> 2. **Supracondylar fracture**, the most common pediatric elbow fracture (over 60%), usually from a fall on an outstretched hand. The red arrow points to the bony step along the posterior humerus.
-> 3. **Anterior humeral line** on a true lateral. Normally it crosses the **middle third of the capitellum**. With a supracondylar fracture the capitellum slips back, so the line crosses the anterior third or misses it.
+> [!success]- Answer
+> **Supracondylar fracture**
+> - Yellow arrow: **posterior fat pad** → effusion → fracture until proven otherwise
+> - Red arrow: bony step, posterior humerus
+> - Most common peds elbow fracture (over 60%); FOOSH
+> - **Anterior humeral line** misses middle third of capitellum (capitellum displaced back)
 >
-> *Image: Core Radiology 2e, p. 1162*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/99447)
+> *CR 2e p1162* · [Radiopaedia](https://radiopaedia.org/cases/99447)
 
 ---
 
-## The one idea (about 1 min)
+## Fractures unique to children
 
-**A child's skeleton fails at its soft spots, so you hunt for indirect signs.** Bone bends before it breaks (buckle, greenstick, bowing), and the open **physis** is the weakest link, so a force that only sprains an adult ligament breaks a child's growth plate. At the elbow, much of the skeleton is still cartilage: know which ossification centers should be there for the age (**CRITOE**, about ages 1-3-5-7-9-11), look for the **posterior fat pad**, and draw **two lines** (anterior humeral and radiocapitellar). Most fractures show up as a broken rule rather than a visible line.
+- Elastic bone → **buckle**, **greenstick**, **plastic bowing**; remodels completely
+- Periosteal reaction ~**7–10 d**; healed ~**12 wk**
+- Often no periosteal reaction: **metaphyseal, skull, costochondral** fractures
+- Equivocal film → **repeat in 7–10 d**
+- Unfused **physis** = weakest link; adult sprain = child physeal fracture
+- **ZPC** (next to metaphysis) = growth zone; fails in rickets
 
-> [!tip] Crack the Core
-> **The importance of "IT":** the **internal (medial) epicondyle** always appears before the **trochlea**. If you see a "trochlea" but no medial epicondyle, that "trochlea" is probably the avulsed medial epicondyle sitting in the joint.
-
----
-
-## Fractures unique to children (about 4 min)
-
-### Bending, healing and dating
-
-- Elastic bone gives **buckle (torus)**, **greenstick** and **plastic bowing** injuries, and children remodel so well that old fractures can vanish.
-- **Periosteal reaction** shows up in roughly **7–10 days**; healing is usually done by about **12 weeks**. **Metaphyseal, skull and costochondral fractures** often heal with no periosteal reaction at all.
-- If the first film is equivocal, **repeat it in 7–10 days** to catch the periosteal new bone.
-
-### The physis and Salter-Harris
-
-The growth plate's **zone of provisional calcification**, next to the metaphysis, is where cartilage calcifies and new bone forms; it is also the zone that fails in rickets. **The higher the Salter-Harris number, the higher the risk of growth disturbance.**
-
-| Type | SALTR | Goes through | Notes |
+| SH | SALTR | Through | Notes |
 | --- | --- | --- | --- |
-| I | **S**lipped | Physis only | Often invisible: look for a widened physis or swelling and get the other side. SCFE, gymnast's wrist |
-| II | **A**bove | Physis + metaphysis | **Commonest, about 75%** |
-| III | **L**ower | Physis + epiphysis | Into the joint; Tillaux |
-| IV | **T**hrough | Metaphysis + physis + epiphysis | Growth arrest common, usually surgery; triplane |
-| V | **R**uined | Crushed physis | Missed at first; worst outlook; later a physeal bar |
+| I | Slipped | Physis | Often occult → widening, swelling, comparison view; SCFE, gymnast's wrist |
+| II | Above | Physis + metaphysis | **Most common (~75%)** |
+| III | Lower | Physis + epiphysis | Intra-articular; Tillaux |
+| IV | Through | Metaphysis + physis + epiphysis | Growth arrest; surgery; triplane |
+| V | Ruined | Crushed physis | Missed; worst prognosis; physeal bar |
 
-Another way to remember it is **SMETC**: slip, metaphysis, epiphysis, through, crushed.
+- Higher type → higher growth-disturbance risk; alt. mnemonic **SMETC**
+- **Gymnast's wrist**: chronic SH I widening of distal radial physis; mimics rickets
 
 ![[CTC1 p237 d2.jpg|520]]
 
-> **Crack the Core, p. 237:** The normal long bone labeled from shaft to end, then a type 2 break that exits through the metaphysis and a type 4 that cuts straight through metaphysis, physis and epiphysis.
+- Normal long bone; type 2 (exits metaphysis); type 4 (metaphysis + physis + epiphysis)
+
+*CTC1 p237*
 
 > [!tip] Crack the Core
-> **Type 3 is the backwards "E" for epiphysis.** Type 2 runs **above** the physis into the metaphysis, away from the joint, and makes up three-quarters of cases.
+> Type 3 = backwards "E" (epiphysis); type 2 = above, away from joint, 75%
 
-**Gymnast's wrist** is a chronic stress widening of the distal radial physis, a type I injury that can mimic rickets.
-
-### Tillaux and triplane
-
-- **Juvenile Tillaux = SH III** of the anterolateral distal tibial epiphysis (Case 1).
-- **Triplane = SH IV**, in three planes: **sagittal** through the epiphysis, **axial** through the physis, and **coronal or oblique** through the posterior metaphysis. That extra metaphyseal plane is the difference.
+**Tillaux vs triplane**
+- **Tillaux = SH III**, anterolateral distal tibial epiphysis
+- **Triplane = SH IV**: sagittal (epiphysis) + axial (physis) + coronal/oblique (posterior metaphysis)
 
 > [!tip] Crack the Core
-> **The distal tibial physis closes medial first**, leaving a window, roughly ages 12–15, when only the lateral side is open. That is why Tillaux takes the anterolateral piece.
+> Distal tibial physis closes **medial first** (~12–15 yr) → Tillaux takes anterolateral piece
 
-### Physeal bar
-
-A **bony bridge across the growth plate** is the late result of a physeal injury (usually trauma, sometimes infection) and causes shortening or angulation.
-
-> [!tip] Crack the Core
-> Growth arrest is usually tested by **showing you a physeal bar**. "Bony bridge across the physis" points to an old **Salter-Harris V** crush.
-
-### Buckle and toddler's fractures
-
-- **Buckle fracture:** the cortex crinkles without a clean break, classically at the **distal radius**. A child's cortex should be perfectly smooth, so **any little bump or kink counts as a buckle fracture**.
-- **Toddler's fracture:** an undisplaced **spiral or oblique** break of the distal tibial shaft from a twist, in a child just starting to walk (about **9 months to 3 years**). **Oblique views** find more of them. The **cuboid and calcaneus** can do the same thing, showing up as faint sclerotic bands.
+**Physeal bar**
+- Bony bridge across physis → shortening/angulation; trauma or infection
 
 > [!tip] Crack the Core
-> **A toddler's fracture needs a toddler who walks.** The same break in a child who can't walk yet should make you think **non-accidental trauma**. Other classic childhood stress fractures are the proximal posterior tibia and the **calcaneus once a cast comes off**.
+> Growth arrest tested by showing a **physeal bar** → old **SH V**
+
+**Buckle and toddler's**
+- **Buckle**: cortical kink without break; distal radius; any bump in a child's cortex = buckle
+- **Toddler's**: nondisplaced spiral/oblique distal tibial shaft, new walker (**9 mo–3 yr**); **oblique views** ↑ sensitivity
+- Variants: **cuboid, calcaneus** (faint sclerotic bands)
+
+> [!tip] Crack the Core
+> Toddler's fracture needs a walking toddler; non-ambulatory → **NAT**; other peds stress fractures: proximal posterior tibia, calcaneus after cast removal
 
 ---
 
-## The pediatric elbow (about 3 min)
+## Pediatric elbow
 
-The elbow is where these rules get tested most.
-
-### CRITOE
-
-| Center | About age | Notes |
+| CRITOE | ~Age | Note |
 | --- | --- | --- |
-| **C**apitellum | 1 | Meets the radial head |
-| **R**adial head | 3 | |
-| **I**nternal (medial) epicondyle | 5 | UCL and flexors attach; the **last to fuse**, so don't call a normal gap a fracture |
-| **T**rochlea | 7 | Can ossify in pieces and look fragmented, which is normal |
-| **O**lecranon | 9 | |
-| **E**xternal (lateral) epicondyle | 11 | |
+| Capitellum | 1 | Meets radial head |
+| Radial head | 3 | |
+| Internal (medial) epicondyle | 5 | UCL + flexors; last to fuse |
+| Trochlea | 7 | May look fragmented (normal) |
+| Olecranon | 9 | |
+| External epicondyle | 11 | |
 
-A center present **out of order** is the clue, not the number of centers.
-
-### Fat pads and lines
-
-- A thin **anterior** fat pad is normal. **"Posterior is positive":** a visible posterior fat pad means effusion and, after trauma, a fracture even when none is seen.
-- **Anterior humeral line** (true lateral): through the **middle third of the capitellum**.
-- **Radiocapitellar line:** through the capitellum **on every view**. If not, the radial head is dislocated.
+- Clue = center **out of order**, not count
+- Anterior fat pad thin = normal; **posterior fat pad visible = effusion** ("posterior is positive")
+- **Anterior humeral line** (true lateral) → middle third of capitellum
+- **Radiocapitellar line** → capitellum on **every** view; miss = radial head dislocation
 
 ![[CTC1 p238 d1.jpg|520]]
 
-> **Crack the Core, p. 238:** The anterior humeral line runs down the front of the humerus and should hit the middle third of the capitellum. The radiocapitellar line runs down the middle of the radius and should hit the capitellum **on every view**; if it doesn't, think radial head dislocation.
+- Anterior humeral line + radiocapitellar line on lateral elbow
 
-### Fractures by frequency
-
-1. **Supracondylar** (over 60%): fall on an outstretched hand.
-2. **Lateral condyle** (about 20%): through the capitello-trochlear groove, unstable, so **any displacement means surgery**. Internal oblique views help.
-3. **Medial epicondyle avulsion** (about 10%): **outside the joint, so there may be no effusion**, and the fragment can get **trapped in the joint** even without a dislocation.
-
-In adults the commonest elbow fracture is the **radial head**. A fall onto the **point of the elbow** or a hyperflexion injury should make you think of the **ulnar nerve**.
+*CTC1 p238*
 
 > [!tip] Crack the Core
-> After any elbow dislocation in a child around age 5 or older, ask **"where is the medial epicondyle?"** and find it on the post-reduction films.
+> "IT": trochlea never without internal epicondyle → "trochlea" alone = avulsed medial epicondyle in joint
 
-### Nursemaid's elbow and Monteggia
-
-- **Nursemaid's elbow:** a yank on the arm slips the radial head into the annular ligament. Films are usually normal, and supinating for the lateral view often fixes it.
-- **Monteggia:** ulnar shaft fracture plus radial head dislocation, common in children and rare in adults.
+**Fractures by frequency**
+1. **Supracondylar** (over 60%): FOOSH, hyperextension
+2. **Lateral condyle** (~20%): through capitello-trochlear groove; unstable; **any displacement → surgery**; internal oblique views
+3. **Medial epicondyle avulsion** (~10%): **extra-articular → may lack effusion**; can be trapped in joint
+- Adult: **radial head** most common
+- Fall on point of elbow / hyperflexion → **ulnar nerve**
 
 > [!tip] Crack the Core
-> **An ulnar shaft fracture on a forearm film means get dedicated elbow views next**, and check the radiocapitellar line for a Monteggia dislocation.
+> Elbow dislocation in child ~5+ → "where is the medial epicondyle?" on post-reduction films
+
+**Nursemaid's, Monteggia**
+- Nursemaid's: pull → radial head into annular ligament; films normal; supination for lateral often reduces
+- Monteggia: ulnar shaft fracture + radial head dislocation; common in kids
+
+> [!tip] Crack the Core
+> Ulnar shaft fracture on forearm film → **dedicated elbow views**; check radiocapitellar line
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes
 
-Cover the right two columns and name the injury from the image, then check.
-
-### Subtle fractures of the growing skeleton
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1163 fig1.jpg\|240]] | **Buckle fracture** | A small **kink in the distal radial cortex** (arrow) with no clean line through the bone. |
-| ![[CR p1163 fig2.jpg\|240]] | **Toddler's fracture** | Faint **spiral lucency** in the distal tibial shaft (yellow arrow) in a new walker; a sclerotic band runs toward the physis (red arrow). |
-| ![[CR p1160 fig5.jpg\|240]] | **Triplane fracture** | Sagittal CT: an **oblique line through the posterior metaphysis** joining the physis and epiphysis (arrows). Tillaux has no metaphyseal limb. |
-| — | **Physeal bar** | A **bony bridge** across the growth plate on CT, the late scar of a type V crush or an infection. |
+| ![[CR p1163 fig1.jpg\|240]] | **Buckle** | Kink in distal radial cortex (arrow), no line |
+| ![[CR p1163 fig2.jpg\|240]] | **Toddler's** | Spiral lucency distal tibia (yellow); sclerotic band toward physis (red) |
+| ![[CR p1160 fig5.jpg\|240]] | **Triplane** | Sagittal CT: oblique posterior metaphyseal line (arrows); Tillaux lacks it |
+| — | **Physeal bar** | Bony bridge across physis on CT |
+| ![[CR p1161 fig1.jpg\|240]] | **Normal CRITOE** | All six centers in order; fragmented trochlea can be normal |
+| ![[CR p1162 fig1.jpg\|240]] | **Supracondylar** | Posterior fat pad; AHL misses middle third |
+| — | **Lateral condyle** | Line through capitello-trochlear groove; displaced → surgery |
+| — | **Medial epicondyle avulsion** | No effusion possible; trochlea seen without medial epicondyle |
 
-*Images: Core Radiology 2e, pp. 1160, 1163.*
-
-### Three elbow fractures and the normal elbow
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p1161 fig1.jpg\|240]] | **Normal CRITOE** | Capitellum (~1), radial head (~3), internal epicondyle (~5), trochlea (~7), olecranon (~9), external epicondyle (~11). A center that's present out of order is the clue, not the number of centers. A fragmented-looking trochlea can be normal. |
-| ![[CR p1162 fig1.jpg\|240]] | **Supracondylar fracture** (>60%) | Posterior fat pad up, **anterior humeral line misses the middle third of the capitellum**. Hyperextension fall. |
-| — | **Lateral condyle fracture** (~20%) | Fracture through the capitello-trochlear groove; unstable, so **any displacement goes to surgery**. Internal-oblique views help show it. |
-| — | **Medial epicondyle avulsion** (~10%) | **Extra-articular, so there may be no effusion.** The fragment can be trapped in the joint. Missing medial epicondyle with a visible trochlea is the giveaway. |
-
-*Images: Core Radiology 2e, pp. 1161–1162.*
+*CR 2e pp1160–1163*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 6-year-old fell on an outstretched hand. The posterior fat pad is raised and the anterior humeral line passes through the anterior third of the capitellum, but no fracture line is seen. Diagnosis?
-> **Supracondylar fracture.** The effusion and the shifted line are enough, even without a visible lucency.
+> [!question]- Posterior fat pad up, AHL through anterior third of capitellum, no line seen?
+> Supracondylar fracture
 
-> [!question]- A toddler's arm was yanked; she won't use it, and the radiographs look normal. What happened?
-> **Nursemaid's elbow.** The radial head slips into the annular ligament; films are usually normal, and supinating the arm for the lateral view often reduces it.
+> [!question]- Toddler, arm pulled, won't use it, normal films?
+> Nursemaid's elbow; supination often reduces
 
-> [!question]- What is the most common elbow fracture in an adult, for contrast?
-> **Radial head fracture.** In children it's supracondylar.
+> [!question]- Most common adult elbow fracture?
+> Radial head
 
-> [!question]- A 7-month-old who isn't crawling yet has a spiral fracture of the distal tibia. What should worry you?
-> **Non-accidental trauma.** A toddler's fracture only makes sense in a child who walks.
+> [!question]- Non-ambulatory infant, spiral distal tibial fracture?
+> NAT
 
-> [!question]- Years after an ankle injury, a teenager's leg is short and CT shows bone bridging the distal tibial growth plate. Which injury was probably missed?
-> **Salter-Harris V**, a crush of the physis that leaves a **physeal bar**.
+> [!question]- Teen, short leg years after ankle injury, bone bridging distal tibial physis?
+> Missed SH V → physeal bar
 
-> [!question]- A forearm film is equivocal for fracture and the child is still sore. What is the simplest way to settle it?
-> **Repeat the radiograph in 7–10 days**, when periosteal reaction should be visible.
-
----
-
-Want more? Read the full [[Peds - Pediatric musculoskeletal#1. Fractures unique to children|fractures unique to children]] and [[Peds - Pediatric musculoskeletal#2. The pediatric elbow|pediatric elbow]] sections, or go on to [[Peds - Pediatric musculoskeletal#3. Avulsion and traction injuries|avulsion and traction injuries]].
+> [!question]- Equivocal forearm film, child still sore. Simplest next step?
+> Repeat radiograph in 7–10 d

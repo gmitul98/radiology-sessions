@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 2 of 20*
 
-← [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone tumors|13.3 Bone tumors]] →
+← [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Arthritis - Questions|Practice questions]] · [[MSK - Bone tumors|13.3 Bone tumors]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Arthritis|Core Rad]] · [[Catalog/CTC2 - MSK#8 Arthritis|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Arthritis|Core Rad]] · [[Catalog/CTC2 - MSK#8 Arthritis|CTC]] · Questions: [[MSK - Arthritis - Questions|Question bank (38)]]
 
 > [!summary] If you remember nothing else
 > - **OA = osteophytes, subchondral sclerosis and cysts, asymmetric narrowing, no erosions, normal mineralization.** Hand: DIPs > 1st CMC > PIPs. Hip: superolateral migration.
@@ -42,7 +42,7 @@ cssclasses: [textbook, sys-msk]
 ## 1. Overview and approach
 *Core Rad p. 910 · CTC pp. 111, 118*
 
-The hallmark of every arthritis is **cartilage destruction**, which shows up on radiographs as **joint space narrowing**. What separates one arthritis from another is everything *else*: whether there is bone production, erosions, osteopenia, and which joints are hit.
+The hallmark of every arthritis is **cartilage destruction**, seen as **joint space narrowing**. What separates them: whether there is bone production, erosions, osteopenia, and which joints are hit.
 
 Broad categories:
 - **Degenerative:** osteoarthritis (and neuropathic joint, "OA with a vengeance")
@@ -52,7 +52,7 @@ Broad categories:
 - **Metabolic:** hemochromatosis, acromegaly, ochronosis, and others
 
 > [!nextstep] Next step · Crack the Core
-> **A working algorithm** when the picture isn't an obvious Aunt Minnie:
+> **Algorithm:**
 > - **One joint** → think **infection** first.
 > - **Inflammatory** (symmetric narrowing, erosions): **no bone proliferation + proximal distribution = RA**; **bone proliferation + distal distribution = psoriatic, reactive, AS, IBD-related.**
 > - **Degenerative** (asymmetric narrowing, osteophytes): typical joint (hands, knees) = **OA**; atypical joint or atypical age = **post-traumatic, gout/CPPD, hemophilia**; severe "surgical" destruction = **neuropathic**.
@@ -79,7 +79,7 @@ OA is breakdown of articular cartilage from abnormal local mechanical forces in 
 You can call OA with confidence when there is **sclerosis, osteophytes, and subchondral cysts, with no erosions and no periarticular osteopenia.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The osteophyte is the poster child of OA.** Joint space narrowing in OA is **asymmetric** (not uniform like RA).
+> **Osteophyte = hallmark of OA.** Joint space narrowing in OA is **asymmetric** (not uniform like RA).
 
 ### OA in the hand
 The radiographic hallmarks are the same as elsewhere (narrowing, sclerosis, osteophytes, no erosions). In order of involvement: **DIPs > first CMC > PIPs**. Unlike RA, the **MCPs are usually spared**. Big osteophytes make the fingers look knobby:
@@ -92,7 +92,7 @@ The radiographic hallmarks are the same as elsewhere (narrowing, sclerosis, oste
 > Distribution of osteoarthritis in the hand: the DIPs, PIPs, and first CMC joint (highlighted). <span class="fig-src">Core Radiology, p. 910</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The first CMC separates OA from RA.** OA loves the first CMC. In RA the first CMC is classically spared or the last carpal joint to be involved (psoriatic arthritis also tends to hit it last).
+> **The first CMC separates OA from RA.** OA favors the first CMC. In RA the first CMC is classically spared or the last carpal joint to be involved (psoriatic arthritis also tends to hit it last).
 
 ### Erosive osteoarthritis
 An inflammatory variant of OA, typically in **elderly (postmenopausal) women**. Clinically it has the swelling of RA, but its distribution looks like OA. **Erosions are what separate it from ordinary OA.** It is limited to the hands and favors the **DIPs**. Central erosion plus marginal osteophytes makes the joint look like a seagull in flight, the **gull-wing** sign.
@@ -140,7 +140,7 @@ Axial (concentric) narrowing is the classic RA pattern, but because OA is so muc
 > Medial cartilage space narrowing (less common): frontal radiograph of the right hip in a different patient shows moderate-to-severe medial cartilage space narrowing (arrow) with small osteophytes. <span class="fig-src">Core Radiology, p. 912</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Hip migration is a classic teaching point: OA → superolateral; RA → axial (with protrusio when severe).**
+> **Hip migration: OA → superolateral; RA → axial (with protrusio when severe).**
 
 <div class="tbl-cap"><b>Table 117.2</b></div>
 
@@ -279,7 +279,7 @@ Late RA can rarely **ankylose the wrist**. Juvenile idiopathic arthritis does th
 The **MTP joints** (forefoot) and the **talocalcaneonavicular** joint (midfoot) are the usual targets. **Up to 20% of patients present first in an MTP joint.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Trivia: the 5th metatarsal head is the first spot in the foot to erode in RA.** If they show you an erosion there, the answer is RA.
+> **The 5th metatarsal head is the first spot in the foot to erode in RA.**
 
 ### RA in the hip
 Concentric acetabular cartilage loss drives the femoral head straight in (**axial migration**). When severe this becomes **protrusio**: the femoral head projects medial to the ilioischial line by **>3 mm in men or >6 mm in women**.
@@ -324,7 +324,7 @@ The signature is **atlantoaxial (C1–C2) subluxation**. It can be anterior (mos
 > **Atlantoaxial instability: think RA, Down syndrome, and juvenile RA.** **Dens erosions** are famously caused by **RA and CPPD**.
 
 ### RA associations
-A few named syndromes and findings travel with RA and show up as trivia:
+Named syndromes and findings with RA:
 
 > [!pearl] Pearl · Crack the Core
 > - **Felty syndrome:** RA (>10 years) + **splenomegaly** + **neutropenia**.
@@ -404,7 +404,7 @@ The fused spine is brittle and **fractures with minor trauma**. **Any AS patient
 > **Next step: ankylosing spondylitis or DISH + even minor trauma = CT of the whole spine.**
 
 > [!pearl] Pearl · Crack the Core
-> **AS has to hit the SI joints first.** If they show normal SI joints and then something in the spine, it is not AS. Buzzwords: **shiny corners** (early), **bamboo spine** (late). The SI joint actually **widens a little before it narrows**. Peripheral AS favors the **hips** (more common, very disabling) and shoulders; **heterotopic ossification** after hip replacement is so common these patients often get prophylactic low-dose radiation and NSAIDs.
+> **AS hits the SI joints first.** Normal SI joints with spine disease = not AS. Buzzwords: **shiny corners** (early), **bamboo spine** (late). The SI joint actually **widens a little before it narrows**. Peripheral AS favors the **hips** (more common, very disabling) and shoulders; **heterotopic ossification** after hip replacement is common enough that these patients often get prophylactic low-dose radiation and NSAIDs.
 
 ### Psoriatic arthritis
 Arthritis in a patient with skin psoriasis (seen in about 30% of psoriatics; the **skin comes first ~90% of the time**). It favors the **hands** (then feet). Unlike RA, **mineralization is preserved**. Sacroiliitis, when present, is **asymmetric**.
@@ -444,7 +444,7 @@ An inflammatory arthritis after **infectious diarrhea, urethritis, or cervicitis
 The **calcaneus** is a favorite: erosions, enthesophytes, and fluffy periosteal reaction. The **posterosuperior calcaneus erodes** from adjacent bursitis, often with Achilles tendinitis. Hands: IP joints with erosions and diaphyseal periostitis. Spine: coarse bridging, hard to tell from psoriatic.
 
 > [!pearl] Pearl · Crack the Core
-> **Reactive arthritis vs psoriatic:** both have bone proliferation, erosions, and asymmetric SI joints, and both are HLA-B27 associated. **Reactive is rare in the hands and favors things below the waist** (feet; urethritis). Classic triad: **urethritis, conjunctivitis, arthritis** ("can't see, can't pee, can't climb a tree").
+> **Reactive arthritis vs psoriatic:** both have bone proliferation, erosions, and asymmetric SI joints, and both are HLA-B27 associated. **Reactive is rare in the hands and favors things below the waist** (feet; urethritis). Classic triad: **urethritis, conjunctivitis, arthritis**.
 
 ### IBD-associated arthropathy
 Seen in about 20% of patients with Crohn disease or ulcerative colitis, in two forms: **axial** (SI joints and spine, symmetric like AS, often unrelated to bowel activity) and **peripheral** (tracks with bowel disease activity).
@@ -547,7 +547,7 @@ The hallmark is **chondrocalcinosis**:
 
 Radiographs of the **knees, wrists, and pubic symphysis** are nearly 100% sensitive for chondrocalcinosis. But chondrocalcinosis is common in people without symptoms, and crystals can be present without visible calcification, so **its presence doesn't prove CPP arthritis and its absence doesn't exclude it.**
 
-**Wrist:** chondrocalcinosis loves the **TFCC**. Chronic inflammation can destroy the scapholunate ligament, leading to **SLAC wrist** (the capitate migrates proximally between the separated scaphoid and lunate; also seen with RA and trauma).
+**Wrist:** chondrocalcinosis favors the **TFCC**. Chronic inflammation can destroy the scapholunate ligament, leading to **SLAC wrist** (the capitate migrates proximally between the separated scaphoid and lunate; also seen with RA and trauma).
 
 > [!figure] Figure 117.30
 > ![[CR p924 fig2.jpg|520]]
@@ -574,7 +574,7 @@ Radiographs of the **knees, wrists, and pubic symphysis** are nearly 100% sensit
 > CPP arthritis of the hand (same patient as the knees above): frontal radiograph shows MCP osteophytes with severe cartilage loss at the index finger (arrow) and prominent chondrocalcinosis of all the MCPs. <span class="fig-src">Core Radiology, p. 924</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Degenerative change in an uncommon joint" = CPPD.** Think of it with isolated **patellofemoral, radiocarpal, or talonavicular** disease, or degeneration of the shoulder or elbow. Also loves the **TFCC, the peri-odontoid tissue, and the discs**. Despite all that, the **knee** is still the most common joint. **Hooked MCP osteophytes + TFCC chondrocalcinosis** is the classic look. CPPD commonly causes **SLAC wrist**.
+> **"Degenerative change in an uncommon joint" = CPPD.** Think of it with isolated **patellofemoral, radiocarpal, or talonavicular** disease, or degeneration of the shoulder or elbow. Also the **TFCC, the peri-odontoid tissue, and the discs**. The **knee** is still the most common joint. **Hooked MCP osteophytes + TFCC chondrocalcinosis** is the classic look. CPPD commonly causes **SLAC wrist**.
 
 > [!pearl] Pearl · Crack the Core
 > **THIS vs THAT, OA vs CPPD:** both have narrowing, sclerosis, subchondral cysts, and osteophytes. CPPD gives itself away with an **atypical distribution** (patellofemoral, radiocarpal) and **subchondral cysts that are bigger than expected**.
@@ -647,7 +647,7 @@ Crystals deposit in **degenerating or hypoxic tendons** and set off inflammation
 > Calcific tendinopathy of the longus colli: axial contrast CT in bone window (top image) shows globular, featureless mineralization (arrow) anterior and to the left of the dens, in the left longus colli. Sagittal contrast CT in soft-tissue window (bottom image), just right of midline, shows a prevertebral fluid collection (red arrows) — without the calcification in view, this could be mistaken for an abscess. <span class="fig-src">Core Radiology, p. 928</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Hydroxyapatite = calcific tendinitis.** Most common site: **supraspinatus near the greater tuberosity**. The **longus colli** (anterior to C1–T3) is a favorite test location. Secondary causes: chronic renal disease, collagen vascular disease, tumoral calcinosis, hypervitaminosis D.
+> **Hydroxyapatite = calcific tendinitis.** Most common site: **supraspinatus near the greater tuberosity**. Also the **longus colli** (anterior to C1–T3). Secondary causes: chronic renal disease, collagen vascular disease, tumoral calcinosis, hypervitaminosis D.
 
 ### Milwaukee shoulder
 A rare **intra-articular** hydroxyapatite arthropathy that rapidly destroys the shoulder: **full-thickness rotator cuff tears, severe cartilage and bone destruction, and large bloody effusions**. Like a neuropathic joint, the bone loss can have sharp, atrophic margins.
@@ -658,7 +658,7 @@ A rare **intra-articular** hydroxyapatite arthropathy that rapidly destroys the 
 > Milwaukee shoulder (not pathologically confirmed): frontal radiograph (top image) shows destruction of the medial humeral head and indistinct mineralization in the axillary recess (yellow arrow). Coronal STIR MRI (bottom image) shows sharply marginated destruction of the medial humeral head (red arrow), extensive rotator cuff tearing with globular, medially retracted cuff tendons (blue arrow), and a low-signal effusion distending the axillary recess (yellow arrow). C-spine MRI showed no syrinx, and aspiration yielded a large amount of bloody fluid. <span class="fig-src">Core Radiology, p. 928</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Milwaukee shoulder classic history: an elderly woman with prior trauma to that shoulder.** The humeral head looks destroyed, almost neuropathic, with lots of intra-articular loose bodies.
+> **Milwaukee shoulder: an elderly woman with prior trauma to that shoulder.** The humeral head looks destroyed, almost neuropathic, with lots of intra-articular loose bodies.
 
 <div class="tbl-cap"><b>Table 117.11</b></div>
 
@@ -688,7 +688,7 @@ Arthropathy develops in **50%** of patients with hemochromatosis (autosomal rece
 > Hooked MCP osteophytes, CPPD vs hemochromatosis: hemochromatosis involves all the MCPs, while CPPD favors the index and middle fingers. <span class="fig-src">Crack the Core, p. 116</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **THIS vs THAT:** **hemochromatosis = uniform joint space loss at ALL the MCPs; CPPD = index and middle finger MCPs.** Trivia: treating the iron overload does **not** help the arthritis.
+> **THIS vs THAT:** **hemochromatosis = uniform joint space loss at ALL the MCPs; CPPD = index and middle finger MCPs.** Treating the iron overload does **not** help the arthritis.
 
 ### Acromegaly
 Excess growth hormone enlarges articular cartilage, which later degenerates. **Unlike every other arthropathy, the joint spaces are *widened* early** (cartilage hypertrophy); secondary OA with narrowing comes later. In the hand look for **beak-like metacarpal head osteophytes** and **spade-like enlargement of the tufts**.
@@ -774,7 +774,7 @@ The hallmark is **abnormal bone length or shape from hyperemia in a growing skel
 ## 9. Neuropathic arthropathy (Charcot joint)
 *Core Rad p. 933 · CTC p. 111*
 
-A destructive arthritis caused by **loss of sensation**: without protective feedback the joint wears itself out, with fragmentation of bone and cartilage. Clinically it is a **swollen, usually painless** joint.
+A destructive arthritis caused by **loss of sensation**, with fragmentation of bone and cartilage. Clinically it is a **swollen, usually painless** joint.
 
 Causes are anything that damages sensory nerves:
 - **Diabetic neuropathy** — the most common, in the **foot and ankle**
@@ -782,7 +782,7 @@ Causes are anything that damages sensory nerves:
 - Alcohol, amyloid, spinal tumors, and rarely syphilis or leprosy
 
 Two forms:
-- **Hypertrophic (more common):** "anarchy in the joint" — **destruction, dislocation, debris, disorganization, and dense bone (no demineralization)**.
+- **Hypertrophic (more common):** **destruction, dislocation, debris, disorganization, and dense bone (no demineralization)**.
 - **Atrophic:** most common in the **shoulder**; the humeral head is resorbed with a **sharp, surgical-looking margin**. **Upper-extremity neuropathic joint → get a cervical spine MRI to look for a syrinx.**
 
 > [!figure] Figure 117.49
@@ -791,7 +791,7 @@ Two forms:
 > Neuropathic arthropathy: lateral radiograph of the foot shows subluxation at the Lisfranc (tarsometatarsal) joint (yellow arrow) with hypertrophic degenerative change, without a history of trauma (top image). The AP radiograph in the same patient (bottom image) shows divergent lateral Lisfranc subluxation (arrow). (Part of the book's caption is printed beside the AP view.) <span class="fig-src">Core Radiology, p. 933</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Buzzword: "surgical-like margins."** Nothing else destroys a joint like this. The classic case is a shoulder that looks **amputated**, followed by an image of a **syrinx**. Neuropathic joint = "OA with a vengeance."
+> **Buzzword: "surgical-like margins."** Classic case: a shoulder that looks **amputated**, with a **syrinx**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Charcot foot** favors the **midfoot** and collapses the longitudinal arch into a **rocker-bottom foot**.
@@ -833,4 +833,4 @@ Two forms:
 
 ---
 
-← [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone tumors|13.3 Bone tumors]] →
+← [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Arthritis - Questions|Practice questions]] · [[MSK - Bone tumors|13.3 Bone tumors]] →

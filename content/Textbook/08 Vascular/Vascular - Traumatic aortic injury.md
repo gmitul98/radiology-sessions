@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 3 of 9*
 
-← [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] →
+← [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Traumatic aortic injury - Questions|Practice questions]] · [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Traumatic aortic in�ury|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Traumatic aortic in�ury|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Traumatic aortic injury - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - Deceleration injury tears the aorta where it is **tethered**: the **root**, the **isthmus**, and the **diaphragmatic hiatus**. **The isthmus is the most common site in survivors (about 90%).**
@@ -49,7 +49,7 @@ Injury can range from **minimal aortic injury** to **laceration**, **transection
 > **Isthmus ≈ 90% of traumatic pseudoaneurysms seen in living patients**, thought to be from tethering by the ligamentum arteriosum. The second and third most common sites are the **ascending aorta** and the **diaphragmatic hiatus**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Ascending aortic injury may actually be the most common overall**, but those patients usually die at the scene, which is why you mostly see isthmus injuries in the ER.
+> **Ascending aortic injury may actually be the most common overall**, but those patients usually die at the scene, so isthmus injuries predominate in the ER.
 
 ### Chest radiograph clues
 The plain film can only suggest injury, by showing mediastinal blood:
@@ -64,7 +64,7 @@ The plain film can only suggest injury, by showing mediastinal blood:
 > Aortic trauma: Chest radiograph in a trauma patient (left image) shows indistinct widening of the mediastinum, with the endotracheal tube displaced to the right (arrow). Contrast-enhanced CT (right image) shows a mediastinal hematoma and traumatic aortic dissection (arrow); indistinctness of the lateral arch of the aorta is concerning for tear. Case courtesy Michael Hanley, MD, University of Virginia Health System. <span class="fig-src">Core Radiology, p. 547</span>
 
 > [!pearl] Pearl · Crack the Core
-> If they show a **trauma chest film with a wide mediastinum, a right-shifted NG tube, a depressed left main bronchus, or a left apical cap**, the expected answer is to **suspect aortic injury and get a CTA**.
+> **Trauma chest film with a wide mediastinum, a right-shifted NG tube, a depressed left main bronchus, or a left apical cap** → **suspect aortic injury and get a CTA**.
 
 ---
 
@@ -80,7 +80,7 @@ The plain film can only suggest injury, by showing mediastinal blood:
 - **Intramural hematoma**
 
 ### Is the mediastinal blood aortic or venous?
-Traumatic mediastinal hemorrhage is **often venous**, but the aorta is what you're worried about. The fat plane decides it:
+Traumatic mediastinal hemorrhage is **often venous**. The fat plane decides:
 - Hemorrhage **separated from an intact aorta by a fat plane** can be presumed **venous**. Treatment is **conservative**.
 - Hemorrhage **in contact with the aortic wall** suggests **aortic injury** and needs repair.
 
@@ -191,4 +191,4 @@ A **true aneurysm** is a dilation to at least **1.5 times** the normal diameter 
 
 ---
 
-← [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] →
+← [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Traumatic aortic injury - Questions|Practice questions]] · [[Vascular - Thoracic aorta|8.4 Thoracic aorta]] →

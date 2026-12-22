@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 3 of 12*
 
-← [[Head & Neck - Orbits|11.2 Orbits]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Salivary glands|11.4 Salivary glands]] →
+← [[Head & Neck - Orbits|11.2 Orbits]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Face - Questions|Practice questions]] · [[Head & Neck - Salivary glands|11.4 Salivary glands]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Face|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#11 Face Trauma|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Face|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#11 Face Trauma|CTC]] · Questions: [[Head & Neck - Face - Questions|Question bank (6)]]
 
 > [!summary] If you remember nothing else
 > - **Nasal bone fractures are the most common facial fracture**; mandible fractures are second. **ZMC (tripod/tetrapod) is the most common fracture *pattern*.**
@@ -84,7 +84,7 @@ Management depends on **which parts are broken** (anterior table, posterior tabl
 > **Post-traumatic mucocele:** a fracture through the frontal sinus outflow tract (usually an NOE pattern) scars it shut. The buzzword is an **"airless, expanded sinus."** Mucoceles are usually **T1 bright with a thin rim of enhancement**, whereas tumors tend to enhance solidly. The **frontal sinus is the most common location.**
 
 > [!pearl] Pearl · Crack the Core
-> **CSF leak:** fractures of the facial bones, sinus walls, and skull base can all leak, but the **anterior skull base is the most common site.** "**Recurrent bacterial meningitis**" in a question stem should make you think of an occult CSF leak.
+> **CSF leak:** fractures of the facial bones, sinus walls, and skull base can all leak, but the **anterior skull base is the most common site.** **Recurrent bacterial meningitis** suggests an occult CSF leak.
 
 ---
 
@@ -92,14 +92,14 @@ Management depends on **which parts are broken** (anterior table, posterior tabl
 *Core Rad pp. 785–786*
 
 ### Orbital rims and walls as part of bigger patterns
-Fractures of the orbital rims and walls are components of several midface patterns covered below: **NOE, ZMC, and Le Fort II and III.** When the rim is broken, think about which of those patterns it belongs to.
+Fractures of the orbital rims and walls are components of several midface patterns covered below: **NOE, ZMC, and Le Fort II and III.**
 
 ### Blowout fracture
 A **blowout fracture** is a pure *internal* orbital fracture: it breaks an orbital wall but **spares the orbital rim**, and the wall is pushed outward so the orbital volume increases.
 - **Orbital floor** blowout is the most common type.
 - **Medial wall** (lamina papyracea) blowout is next.
 
-**Size matters for late cosmetic outcome.** A large blowout, roughly **>2 cm² defect or >1.5 mL of herniated orbital contents**, predicts **noticeable enophthalmos** once the acute swelling goes down. That number is what pushes a surgeon toward repair.
+**Size predicts late cosmetic outcome.** A large blowout, roughly **>2 cm² defect or >1.5 mL of herniated orbital contents**, predicts **noticeable enophthalmos** once the acute swelling goes down. That number is what pushes a surgeon toward repair.
 
 ### Trapdoor fracture
 A **trapdoor fracture** is a special floor blowout that happens mostly in **children**, whose bones are elastic. The floor fragment hinges down, orbital fat or the **inferior rectus** herniates through, and the fragment **snaps back** and pinches it. The result is restricted eye movement and possible **necrosis of the inferior rectus**. Because the fragment recoils, the fracture can look deceptively small on CT.
@@ -116,7 +116,7 @@ A **trapdoor fracture** is a special floor blowout that happens mostly in **chil
 | Main worry | Late enophthalmos if large | Inferior rectus entrapment and necrosis (urgent) |
 
 > [!pearl] Pearl · Crack the Core
-> Most orbital wall fractures on the boards come as part of a named pattern. If the **inferior orbital rim** and floor are broken with the pterygoid plates, think **Le Fort II**; if the **lateral orbital wall and zygomatic arch** are involved bilaterally with the plates, think **Le Fort III**; if the zygoma is detached on one side, think **ZMC**.
+> Most orbital wall fractures are part of a named pattern. If the **inferior orbital rim** and floor are broken with the pterygoid plates, think **Le Fort II**; if the **lateral orbital wall and zygomatic arch** are involved bilaterally with the plates, think **Le Fort III**; if the zygoma is detached on one side, think **ZMC**.
 
 ---
 
@@ -182,7 +182,7 @@ Le Fort fractures separate the **occlusion-bearing segment of the maxilla** (pal
 > **Essential component: all three Le Fort types share a pterygoid process fracture.** If the pterygoid plates are intact, it isn't a Le Fort fracture.
 
 ### The three levels
-Each level has one **unique** anterior landmark that is the fastest way to type it:
+Each level has one **unique** anterior landmark:
 
 > [!figure] Figure 99.3
 > ![[CR p786 fig1.jpg|520]]
@@ -218,7 +218,7 @@ Each level has one **unique** anterior landmark that is the fastest way to type 
 The non-occlusal parts of Le Fort II and III can be repaired as combinations of NOE, ZMC, and orbital fractures, so surgeons don't always plan by Le Fort type. But **Le Fort II and III are among the Denver screening criteria for blunt cerebrovascular injury**, so naming them triggers a **CTA of the neck arteries and circle of Willis**.
 
 > [!pearl] Pearl · Crack the Core
-> How it gets asked: **floating palate = I, pyramidal = II, face separated from the cranium = III.** Know the unique landmark too: **I = anterolateral nasal fossa, II = inferior orbital rim and floor, III = zygomatic arch and lateral orbital wall.**
+> **Floating palate = I, pyramidal = II, face separated from the cranium = III.** Unique landmarks: **I = anterolateral nasal fossa, II = inferior orbital rim and floor, III = zygomatic arch and lateral orbital wall.**
 
 ---
 
@@ -320,4 +320,4 @@ Because the mandible plus the two temporomandibular joints form a **ring**, **fr
 
 ---
 
-← [[Head & Neck - Orbits|11.2 Orbits]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Salivary glands|11.4 Salivary glands]] →
+← [[Head & Neck - Orbits|11.2 Orbits]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Face - Questions|Practice questions]] · [[Head & Neck - Salivary glands|11.4 Salivary glands]] →

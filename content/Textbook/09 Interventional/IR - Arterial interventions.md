@@ -78,7 +78,7 @@ cssclasses: [textbook, sys-ir]
 > AAST grade IV renal injury (gunshot): selective left renal DSA (top image) shows a devascularized lower pole and two foci of active extravasation (red arrows), treated with superselective coiling. Post-embolization unenhanced CT (bottom image) shows residual pooled contrast in the cortex (red arrow) and a large perinephric urinoma (yellow arrows), diagnostic of a grade IV injury. Bullet fragments lie in the left abdomen. <span class="fig-src">Core Radiology, p. 605</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Agent trivia for the kidney: **segmental renal artery aneurysm → coils; main renal artery aneurysm → covered stent; total renal ablation → absolute ethanol; partial renal embolization → glue.**
+> Agents for the kidney: **segmental renal artery aneurysm → coils; main renal artery aneurysm → covered stent; total renal ablation → absolute ethanol; partial renal embolization → glue.**
 
 ### Renal arteriovenous fistula
 - **Almost always acquired**, after trauma or **renal biopsy**.
@@ -113,10 +113,10 @@ cssclasses: [textbook, sys-ir]
 > Post-coiling intraprocedural image shows coils in the right pudendal artery (yellow arrow), with the catheter (red arrow) in the right internal iliac artery via a left femoral approach. <span class="fig-src">Core Radiology, p. 606</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Generic trauma → Gelfoam** (temporary, quick, lets the vessel recanalize later). Remember to look for a **corona mortis** in anterior pelvic ring fractures.
+> **Generic trauma → Gelfoam** (temporary, quick, lets the vessel recanalize later). Look for a **corona mortis** in anterior pelvic ring fractures.
 
 ### Splenic trauma (CTC)
-Crack the Core adds the splenic rules, which are commonly tested:
+Crack the Core's splenic rules:
 - A **laceration without active extravasation** is usually **not** an indication for angiography.
 - The spleen is an **end organ with no dual supply**, so aggressive distal embolization can infarct all of it.
 - **One focal bleeding site → selective (distal) embolization.**
@@ -173,7 +173,7 @@ Crack the Core adds the splenic rules, which are commonly tested:
 > **Hemoptysis = particles (>325–350 µm), never coils.** Big particles in the proximal bronchial artery slow the flow without infarcting tissue. **Look for the hairpin turn** of the artery of Adamkiewicz (usually left, T9–T12) before embolizing.
 
 ### The Rasmussen aneurysm trap (CTC)
-A **Rasmussen aneurysm** is a **pulmonary artery pseudoaneurysm** in a cavity from chronic infection, classically **reactivation TB in the upper lobes**. The trap: hemoptysis makes you think "bronchial artery."
+A **Rasmussen aneurysm** is a **pulmonary artery pseudoaneurysm** in a cavity from chronic infection, classically **reactivation TB in the upper lobes**.
 - Hemoptysis → **bronchial artery angiogram** first.
 - Bronchial angiogram negative, still bleeding, positive PPD → **pulmonary angiogram** to look for a Rasmussen aneurysm.
 - Rasmussen aneurysm found → **coil embolization** (the one hemoptysis case where coils are right).
@@ -245,7 +245,7 @@ Uterine artery anatomy and fibroid embolization are covered in [[IR - Genitourin
 - **IR embolization** if endoscopic hemostasis failed or the patient is too unstable for endoscopy, as long as a **definite bleed is seen on CTA or endoscopy**.
 - **Empiric (blind) embolization** of the **left gastric or gastroduodenal artery** can be considered when the angiogram is negative, because the **celiac and SMA collaterals are so rich** that the stomach and duodenum tolerate it. This is **not** true for the lower GI tract, where collaterals are poor and indiscriminate embolization risks **bowel infarction**.
 
-Crack the Core trivia:
+Crack the Core:
 - **~85% of upper GI bleeds come from the left gastric artery**, which is often embolized prophylactically if no source is seen. **Duodenal ulcer → embolize the GDA.**
 - After embolizing the GDA, **inject the SMA** to look for back-filling through the **inferior pancreaticoduodenal artery**, which may also need embolizing.
 - **Dieulafoy lesion:** a large submucosal artery in the stomach (usually the **lesser curvature**) that erodes through a tiny mucosal tear and bleeds briskly; treated endoscopically or by embolization.
@@ -476,7 +476,7 @@ Visceral aneurysms can occur in any branch; **splenic and hepatic are the most c
   - **bilateral** atherosclerotic RAS
   - **unexplained heart failure** or **recurrent flash pulmonary edema**
 
-Crack the Core adds the multiple-choice framing:
+Crack the Core:
 
 <div class="tbl-cap"><b>Table 77.7</b></div>
 
@@ -581,7 +581,7 @@ Crack the Core adds the multiple-choice framing:
 > Normal three-vessel lower extremity runoff. A (top image): CFA (yellow arrow), profunda femoris (blue), SFA (green). B (second image): SFA (green) and descending geniculate artery (blue). C (third image): tibioperoneal trunk (green), anterior tibial (blue), posterior tibial (yellow), and peroneal (red) arteries; note a small calf AVM fed by a posterior tibial branch and the superior medial geniculate artery. D (bottom image): dorsalis pedis (blue), posterior tibial (yellow), and deep plantar arch (green). <span class="fig-src">Core Radiology, p. 618</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Antegrade = toward the toes; retrograde = toward the heart** (named for the direction of arterial flow). For an SFA lesion the usual access is the **ipsilateral CFA, antegrade**; for an iliac or CFA lesion, the **contralateral CFA** (up and over). An **obese** patient in the stem is pushing you toward contralateral access.
+> **Antegrade = toward the toes; retrograde = toward the heart** (named for the direction of arterial flow). For an SFA lesion the usual access is the **ipsilateral CFA, antegrade**; for an iliac or CFA lesion, the **contralateral CFA** (up and over). An **obese** patient favors contralateral access.
 
 ---
 

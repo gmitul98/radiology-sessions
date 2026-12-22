@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 19 of 20*
 
-← [[MSK - Wrist and hand|13.18 Wrist and hand]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] →
+← [[MSK - Wrist and hand|13.18 Wrist and hand]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Osteochondral lesions, capitellum and wrist pearls - Questions|Practice questions]] · [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CTC2 - MSK#2 Osteoporosis, Osteopenia & AVN|CTC osteochondral]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC trauma]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CTC2 - MSK#2 Osteoporosis, Osteopenia & AVN|CTC osteochondral]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC trauma]] · Questions: [[MSK - Osteochondral lesions, capitellum and wrist pearls - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **"OCD" is now usually called an osteochondral lesion (OCL).** Classic sites: **femoral condyle** (most common in the knee), **patella, talus, capitellum**.
@@ -37,14 +37,14 @@ cssclasses: [textbook, sys-msk]
 
 **Osteochondritis dissecans (OCD)** describes a piece of subchondral bone, with its overlying cartilage, slowly separating from the rest of the joint surface without infection. If the piece comes loose, the joint surface fragments and secondary osteoarthritis follows. Many people now use the broader name **osteochondral lesion (OCL)** for the whole family. Most are thought to follow repetitive or single trauma; some are a form of avascular necrosis. The knee details (the classic spot on the lateral side of the medial femoral condyle, young males) are in [[MSK - Knee#8. Cartilage and osteochondral lesions|knee cartilage]].
 
-**Where they happen.** Four sites account for nearly every exam case:
+**Classic sites:**
 - **Femoral condyle** (the most common site in the knee)
 - **Patella**
 - **Talar dome** (see [[MSK - Foot and ankle|foot and ankle]])
 - **Capitellum** (section 2)
 
 ### Staging
-You mainly need to know that a staging system exists and what its ends mean. The four steps describe how attached the fragment is:
+The four stages describe how attached the fragment is:
 
 <div class="tbl-cap"><b>Table 170.1</b> Osteochondral lesion stages (as taught in CTC)</div>
 
@@ -55,7 +55,7 @@ You mainly need to know that a staging system exists and what its ends mean. The
 | **3** | Completely separated from the host bone; moves on probing | **Unstable** |
 | **4** | Out of its bed (displaced, a loose body) | **Unstable** |
 
-"Probing" refers to the arthroscopist pushing on it, so the radiologist's real task is to predict what that probe will find.
+"Probing" refers to the arthroscopist pushing on it.
 
 ### The MRI question: stable or unstable?
 - **Unstable:** a line of **fluid-bright T2 signal between the fragment and the parent bone**. Cysts under the fragment, a cartilage break with fluid tracking in, and an empty, fluid-filled crater (stage 4) point the same way.
@@ -63,7 +63,7 @@ You mainly need to know that a staging system exists and what its ends mean. The
 - **Traps:** marrow edema around the lesion can make an interface look brighter than it really is (a false call of instability). And **enhancing granulation tissue** in the interface after gadolinium does **not** mean the fragment is stuck down.
 
 > [!pearl] Pearl · Crack the Core
-> **Bright fluid undercutting the fragment = unstable; absence of that line = probably bridged and stable.** Don't let enhancement at the interface talk you into "healed".
+> **Bright fluid undercutting the fragment = unstable; absence of that line = probably bridged and stable.** Enhancement at the interface does not mean healed.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Surrounding bone edema can mimic an undercutting line.** Look for signal as bright as joint fluid, ideally continuous with the joint, before you call it unstable.
@@ -80,7 +80,7 @@ The capitellum takes the **lateral compression** of the throwing motion. Valgus 
 >
 > Valgus overload of the throwing elbow: arrows show tension on the medial side, compression between radial head and capitellum on the lateral side, and shear at the back of the joint where osteophytes form. The lateral compression arrows point at where a capitellar OCD develops. <span class="fig-src">Crack the Core, p. 28</span>
 
-Three things can look like a "hole" in the capitellum on an exam image, and each has a typical age and position.
+Three things can look like a "hole" in the capitellum:
 
 <div class="tbl-cap"><b>Table 170.2</b> Capitellum lesions</div>
 
@@ -117,7 +117,7 @@ Many wrist measurements, especially the **volar (palmar) tilt** of the distal ra
 On a true lateral the **pisiform's palmar edge sits in the middle, between the other two**. If the pisiform lies in front of the scaphoid, or behind the capitate, the wrist is rotated and the film should be repeated before you measure anything.
 
 > [!pearl] Pearl · Crack the Core
-> **Pisiform in the middle = true lateral.** It is the quickest quality check before you quote a volar tilt or a scapholunate angle.
+> **Pisiform in the middle = true lateral.**
 
 ---
 
@@ -126,7 +126,7 @@ On a true lateral the **pisiform's palmar edge sits in the middle, between the o
 
 De Quervain tenosynovitis is overuse inflammation of the **first extensor compartment**, which holds the **abductor pollicis longus (APL)** and **extensor pollicis brevis (EPB)**. Its classic patient, imaging and Finkelstein test are covered in [[MSK - Wrist and hand#8. Extensor compartments and tendon problems|extensor compartments]].
 
-The extra fact: in many people a **vertical septum** of fibrous tissue divides the first compartment into **two tunnels**, one for APL and one for EPB. Ultrasound or MRI can show it.
+In many people a **vertical septum** of fibrous tissue divides the first compartment into **two tunnels**, one for APL and one for EPB. Ultrasound or MRI can show it.
 
 - **No septum:** the compartment is one space, an injected steroid reaches both tendons, and the condition **almost always settles with conservative treatment**.
 - **Septum present:** each tendon has its own tunnel. A single injection may reach only one of them (usually APL), so treatment fails more often. Injections are then aimed into each tunnel, or the patient may go on to surgical release of both.
@@ -164,4 +164,4 @@ The extra fact: in many people a **vertical septum** of fibrous tissue divides t
 
 ---
 
-← [[MSK - Wrist and hand|13.18 Wrist and hand]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] →
+← [[MSK - Wrist and hand|13.18 Wrist and hand]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Osteochondral lesions, capitellum and wrist pearls - Questions|Practice questions]] · [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] →

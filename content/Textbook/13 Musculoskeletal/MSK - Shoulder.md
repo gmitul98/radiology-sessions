@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 16 of 20*
 
-← [[MSK - Hip|13.15 Hip]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Elbow and forearm|13.17 Elbow and forearm]] →
+← [[MSK - Hip|13.15 Hip]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Shoulder - Questions|Practice questions]] · [[MSK - Elbow and forearm|13.17 Elbow and forearm]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Shoulder|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Shoulder|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Shoulder - Questions|Question bank (16)]]
 
 > [!summary] If you remember nothing else
 > - **Anterior dislocation (~95%) → Hill-Sachs (posterolateral humeral head) + Bankart (anteroinferior glenoid/labrum).** Posterior dislocation (seizure, electrocution) → **trough sign** (reverse Hill-Sachs, anteromedial head), **lightbulb sign**, and reverse Bankart; easy to miss on the AP view.
@@ -72,7 +72,7 @@ On the scapula, the **coracoid process** points anteriorly and the **acromion** 
 > Grade III acromioclavicular injury: frontal radiograph of the right shoulder shows superior elevation of the clavicle at the AC joint, indicating tears of the acromioclavicular and coracoclavicular ligaments. <span class="fig-src">Core Radiology, p. 1045</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Grades I–II = CC ligaments intact; grade III and up = CC ligaments torn.** The direction words to remember are **IV = posterior** and **VI = inferior**.
+> **Grades I–II = CC ligaments intact; grade III and up = CC ligaments torn.** **IV = posterior** and **VI = inferior**.
 
 ---
 
@@ -109,10 +109,10 @@ The arch is formed by the **acromion**, the **coracoid**, and the **coracoacromi
 **Intrinsic (internal) impingement** comes from **glenohumeral instability** and cuff/capsule abnormalities, with a normal arch.
 
 > [!pearl] Pearl · Crack the Core
-> **Who pinches whom:** subacromial impingement (most common) damages the **supraspinatus**. Subcoracoid impingement damages the **subscapularis** (the coracoid is anterior, so is the subscapularis). Posterosuperior internal impingement damages the **infraspinatus** and posterior supraspinatus.
+> Subacromial impingement (most common) damages the **supraspinatus**. Subcoracoid impingement damages the **subscapularis** (the coracoid is anterior, so is the subscapularis). Posterosuperior internal impingement damages the **infraspinatus** and posterior supraspinatus.
 
 > [!pearl] Pearl · Crack the Core
-> **"Internal impingement" on the exam means posterosuperior internal impingement**: an overhead athlete (thrower, swimmer, tennis) in **abduction and external rotation (ABER)**, with the undersurface of the posterior supraspinatus/infraspinatus pinched between the **posterosuperior labrum** and the **greater tuberosity**. Look for a **posterosuperior labral tear** and **cystic change in the greater tuberosity**.
+> **"Internal impingement" usually means posterosuperior internal impingement**: an overhead athlete (thrower, swimmer, tennis) in **abduction and external rotation (ABER)**, with the undersurface of the posterior supraspinatus/infraspinatus pinched between the **posterosuperior labrum** and the **greater tuberosity**. Look for a **posterosuperior labral tear** and **cystic change in the greater tuberosity**.
 
 > [!pearl] Pearl · Crack the Core
 > **Secondary external impingement** has a normal arch and comes from **multidirectional instability** (generalized laxity, often both shoulders). The labrum is often normal and the arthrogram shows **increased joint volume**. Anterosuperior internal impingement (horizontal adduction and internal rotation) injures the biceps pulley and subscapularis.
@@ -144,7 +144,7 @@ The rotator cuff is the **dynamic stabilizer** of the glenohumeral joint, made o
 - **Supraspinatus, infraspinatus, teres minor**: behind the scapular body, inserting on the **greater tuberosity** (superior, middle, and inferior facets).
 - **Subscapularis**: in front of the scapula, inserting on the **lesser tuberosity**.
 
-Memory aid for the order on the greater tuberosity, front to back: **S-I-T**, then the **S**ubscapularis alone on the lesser tuberosity (SITS).
+Order on the greater tuberosity, front to back: **S-I-T**, then the **S**ubscapularis alone on the lesser tuberosity (SITS).
 
 > [!figure] Figure 130.2
 > ![[CR p1048 fig1.jpg|520]]
@@ -279,7 +279,7 @@ Radiographs are often normal but help exclude OA or calcific tendinopathy.
 > Adhesive capsulitis on sagittal T1: gray, smudgy tissue replaces the normal clean fat in the rotator interval. <span class="fig-src">Crack the Core, p. 35</span>
 
 > [!nextstep] Next step · Crack the Core
-> **The classic picture is a sagittal T1 with loss of the rotator interval fat.** Multiple-choice clue: a history of **trauma or surgery**. Other findings: thickened inferior/posterior capsule, enhancement of the rotator interval, and **decreased joint volume** on injection (the opposite of multidirectional instability, which has increased volume).
+> **Sagittal T1 with loss of the rotator interval fat.** Clue: a history of **trauma or surgery**. Other findings: thickened inferior/posterior capsule, enhancement of the rotator interval, and **decreased joint volume** on injection (the opposite of multidirectional instability, which has increased volume).
 
 ---
 
@@ -374,7 +374,7 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 > Buford complex: thick, cord-like middle glenohumeral ligament (arrows) with an absent anterosuperior labrum, shown schematically and on axial MRI. <span class="fig-src">Crack the Core, p. 37</span>
 
 > [!pearl] Pearl · Crack the Core
-> **A "tear" in the anterosuperior labrum that stays above 3 o'clock may be a variant. Anything below the equator (3 o'clock) is a real tear.** The 12 o'clock position has the worst blood supply, which is why both injuries and variants cluster there.
+> **A "tear" in the anterosuperior labrum that stays above 3 o'clock may be a variant. Anything below the equator (3 o'clock) is a real tear.** The 12 o'clock position has the worst blood supply; both injuries and variants cluster there.
 
 ---
 
@@ -384,7 +384,7 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 ### Anterior dislocation
 - **By far the most common** shoulder dislocation, usually from force on an abducted, externally rotated arm. The head goes **anteroinferiorly** (subcoracoid).
 - On recoil, the **posterolateral humeral head** slams into the **anteroinferior glenoid**, fracturing one or both.
-- **Hill-Sachs lesion:** impaction fracture of the **posterolateral humeral head** (**H**ill-Sachs and **H**umerus both start with H). Best on an **AP radiograph in internal rotation**. On axial images it should be **at or above the level of the coracoid**; below that, the head has a **normal flat spot** that can be mistaken for a chronic Hill-Sachs.
+- **Hill-Sachs lesion:** impaction fracture of the **posterolateral humeral head**. Best on an **AP radiograph in internal rotation**. On axial images it should be **at or above the level of the coracoid**; below that, the head has a **normal flat spot** that can be mistaken for a chronic Hill-Sachs.
 - **Bankart lesion:** injury of the **anteroinferior glenoid rim**, either labrum only (**soft-tissue Bankart**) or bone (**bony Bankart**).
 
 > [!figure] Figure 130.20
@@ -408,7 +408,7 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 > Hill-Sachs lesion: a normal internal-rotation view (left) vs a posterolateral humeral head notch (arrow, middle), and an axial slice at the level of the coracoid, where the defect is typically shown (right). <span class="fig-src">Crack the Core, p. 30</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Memory tool: hips dislocate posteriorly (dashboard), shoulders do the opposite (anteriorly).** In patients over 40, a **greater tuberosity avulsion** occurs in 10–15% of anterior dislocations. **Below the coracoid the head has a normal flat spot, the "pseudo-Hill-Sachs."**
+> **Hips dislocate posteriorly (dashboard), shoulders anteriorly.** In patients over 40, a **greater tuberosity avulsion** occurs in 10–15% of anterior dislocations. **Below the coracoid the head has a normal flat spot, the "pseudo-Hill-Sachs."**
 
 ### Posterior dislocation
 - Only **2–3%** of dislocations. Classic causes: **seizure** or **electrocution**, because the posterior muscles out-pull the anterior ones.
@@ -457,7 +457,7 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 ## 9. Anterior instability lesions
 *Core Rad pp. 1059–1060 · CTC pp. 38, 40*
 
-Almost all the "alphabet soup" lesions are **anteroinferior**, at the glenoid attachment of the **anterior band of the IGHL**, and go with anterior instability or a prior anterior dislocation. The key question for each is **what happened to the scapular periosteum**.
+Almost all the "alphabet soup" lesions are **anteroinferior**, at the glenoid attachment of the **anterior band of the IGHL**, and go with anterior instability or a prior anterior dislocation. Each is defined by **what happened to the scapular periosteum**.
 
 ### Bankart lesion
 - **Detachment of the anteroinferior labrum with tearing (stripping) of the scapular periosteum.**
@@ -523,7 +523,7 @@ The anteroinferior labrum is avulsed but **stays attached to the periosteum**, w
 An **anteroposteriorly oriented tear of the superior labrum centered at the biceps anchor**. The original 4 types (now up to 10):
 - **Type I:** fraying of the superior labrum, no frank tear, intact biceps.
 - **Type II (most common):** fraying plus **stripping of the superior labrum and biceps anchor** off the glenoid. Usually from repetitive microtrauma.
-- **Type III:** **bucket-handle** tear of the superior labrum (like a knee meniscus), biceps intact.
+- **Type III:** **bucket-handle** tear of the superior labrum, biceps intact.
 - **Type IV:** bucket-handle tear **extending into the biceps tendon**.
 
 > [!figure|panels] Figure 130.28
@@ -532,13 +532,13 @@ An **anteroposteriorly oriented tear of the superior labrum centered at the bice
 > Type II SLAP tear: coronal fat-suppressed T1-weighted MR arthrogram images (two adjacent slices) show high signal within the superior labrum (yellow arrows), which extended from anterior to posterior. Courtesy Kirstin M. Small, MD. <span class="fig-src">Core Radiology, p. 1061</span>
 
 > [!nextstep] Next step · Crack the Core
-> **SLAP facts:** the classic mechanism is **overhead activity** (swimmers, throwers); patients **over 40 usually have a cuff tear too**; SLAP tears are **usually not associated with instability**. When the tear reaches the biceps anchor (**type IV**), surgery changes from debridement to debridement **plus biceps tenodesis**.
+> The classic SLAP mechanism is **overhead activity** (swimmers, throwers); patients **over 40 usually have a cuff tear too**; SLAP tears are **usually not associated with instability**. When the tear reaches the biceps anchor (**type IV**), surgery changes from debridement to debridement **plus biceps tenodesis**.
 
 ### GLAD (glenolabral articular disruption)
 A **superficial tear of the anteroinferior labrum with injury to the adjacent glenoid cartilage**. Same location as Bankart/ALPSA/Perthes, but **usually not caused by or associated with instability**. It can lead to post-traumatic arthritis and loose bodies.
 
 ### Paralabral cysts
-Like parameniscal cysts at the knee, **paralabral cysts form next to labral tears**. They usually sit in the soft tissue near the labrum but can extend into bone. **A paralabral cyst is specific for a labral tear even if the labral signal looks normal.** It can compress a nerve (next section).
+**Paralabral cysts form next to labral tears**. They usually sit in the soft tissue near the labrum but can extend into bone. **A paralabral cyst is specific for a labral tear even if the labral signal looks normal.** It can compress a nerve (next section).
 
 > [!figure] Figure 130.29
 > ![[CR p1062 fig1.jpg|520]]
@@ -604,7 +604,7 @@ The **suprascapular nerve** supplies the **supraspinatus and infraspinatus**. It
 > Quadrilateral space syndrome: sagittal MRI showing isolated fatty atrophy of the teres minor (arrow). <span class="fig-src">Crack the Core, p. 41</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **They will likely show isolated teres minor atrophy.** The other classic question is the borders: **teres minor above, teres major below, humeral neck lateral, triceps (long head) medial.**
+> **Isolated teres minor atrophy.** Borders: **teres minor above, teres major below, humeral neck lateral, triceps (long head) medial.**
 
 ### Parsonage-Turner syndrome
 **Idiopathic brachial neuritis** that can cause cuff muscle denervation and atrophy. It is a **diagnosis of exclusion**: rule out a mass or cyst compressing the nerve first.
@@ -640,7 +640,7 @@ Four main types: humeral head resurfacing, hemiarthroplasty, total shoulder, and
 > **Total shoulder:** the most common complication is **loosening of the glenoid component**; **"anterior escape"** is anterior migration of the head after the **subscapularis fails**. **Reverse shoulder** doesn't need a cuff but **needs an intact deltoid**, and its signature complication is a **posterior acromion (scapular spine) fracture** from deltoid pull.
 
 > [!nextstep] Next step · Crack the Core
-> **Biopsy route trivia:** at the shoulder, avoid the **posterior two-thirds of the deltoid**. The axillary nerve runs posterior to anterior, so a posterior resection would denervate the remaining anterior deltoid.
+> **Biopsy route:** at the shoulder, avoid the **posterior two-thirds of the deltoid**. The axillary nerve runs posterior to anterior, so a posterior resection would denervate the remaining anterior deltoid.
 
 ---
 
@@ -677,4 +677,4 @@ Four main types: humeral head resurfacing, hemiarthroplasty, total shoulder, and
 
 ---
 
-← [[MSK - Hip|13.15 Hip]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Elbow and forearm|13.17 Elbow and forearm]] →
+← [[MSK - Hip|13.15 Hip]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Shoulder - Questions|Practice questions]] · [[MSK - Elbow and forearm|13.17 Elbow and forearm]] →

@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 5 of 9*
 
-← [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Valvular disease|7.6 Valvular disease]] →
+← [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Non-ischemic myocardial disease - Questions|Practice questions]] · [[Cardiac - Valvular disease|7.6 Valvular disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Non-ischemic myocardial disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Non-ischemic myocardial disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Non-ischemic myocardial disease - Questions|Question bank (27)]]
 
 > [!summary] If you remember nothing else
 > - **Takotsubo:** older woman, emotional stress, MI-like presentation, **normal coronaries, apical ballooning, NO delayed enhancement**.
@@ -77,7 +77,7 @@ Previously called **arrhythmogenic right ventricular dysplasia (ARVD)** because 
 > ARVC: axial image showing a dilated RV with fat in the RV wall (arrows). <span class="fig-src">Crack the Core, p. 142</span>
 
 > [!pearl] Pearl · Crack the Core
-> Features to know: **dilated RV with reduced function, fibrofatty myocardium, normal LV, and micro-aneurysms on cine.** Watch for **fat-sat images used to show fat in the RV wall**. If asked about the ECG, CTC's answer is a **left bundle branch block** pattern. *(Note that Core Rad points out fat is no longer a formal criterion.)*
+> **Dilated RV with reduced function, fibrofatty myocardium, normal LV, and micro-aneurysms on cine.** Watch for **fat-sat images used to show fat in the RV wall**. If asked about the ECG, CTC's answer is a **left bundle branch block** pattern. *(Note that Core Rad points out fat is no longer a formal criterion.)*
 
 ---
 
@@ -118,7 +118,7 @@ HCM is **autosomal dominant** and is **the most common cardiomyopathy**. The LV 
 > Hypertrophic cardiomyopathy: short-axis SSFP (top image) shows concentric LV hypertrophy (yellow arrows) without chamber enlargement and a small pericardial effusion. The three-chamber view (bottom image) better shows the septal predominance (arrows). <span class="fig-src">Core Radiology, p. 526</span>
 
 > [!pearl] Pearl · Crack the Core
-> The version they will show is **asymmetric septal hypertrophy**. HCM causes **sudden death**; Venturi forces pull the anterior mitral leaflet into the LVOT (**SAM**). **Patchy midwall LGE is an independent risk factor for sudden death.**
+> **Asymmetric septal hypertrophy**. HCM causes **sudden death**; Venturi forces pull the anterior mitral leaflet into the LVOT (**SAM**). **Patchy midwall LGE is an independent risk factor for sudden death.**
 
 > [!pitfall] Pitfall · Crack the Core
 > **Sarcoid can mimic HCM**: focal edema thickens the wall (often the septum). Look for patchy, non-territorial LGE and increased T2 signal.
@@ -177,7 +177,6 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 > [!pearl|margin] Pearl · Crack the Core
 > **DCM definition: end-diastolic diameter >55 mm with decreased EF.** It is often associated with **mitral regurgitation** from dilation of the mitral annulus.
 
-
 ### Lookalikes, the cardiomyopathies side by side
 
 <div class="tbl-cap"><b>Table 61.2</b></div>
@@ -197,8 +196,7 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 **Becker (mild) and Duchenne (severe)** are X-linked. Both ventricles have myocardium replaced by connective tissue and fat, with **midwall delayed enhancement**, and often a **dilated cardiomyopathy**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Think: a kid (boy) with a dilated heart and midwall enhancement → muscular dystrophy.**
-
+> **A kid (boy) with a dilated heart and midwall enhancement → muscular dystrophy.**
 
 ---
 
@@ -227,4 +225,4 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 
 ---
 
-← [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Valvular disease|7.6 Valvular disease]] →
+← [[Cardiac - Ischemic heart disease|7.4 Ischemic heart disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Non-ischemic myocardial disease - Questions|Practice questions]] · [[Cardiac - Valvular disease|7.6 Valvular disease]] →

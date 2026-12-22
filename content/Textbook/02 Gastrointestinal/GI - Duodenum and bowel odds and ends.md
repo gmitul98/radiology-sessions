@@ -11,7 +11,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 11 of 11*
 
-← [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GU - Retroperitoneum|3.1 Retroperitoneum]] →
+← [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Duodenum and bowel odds and ends - Questions|Practice questions]] · [[GU - Retroperitoneum|3.1 Retroperitoneum]] →
+
+Questions: [[GI - Duodenum and bowel odds and ends - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Clover leaf sign** = a duodenal bulb deformed by scarring from a **healed peptic ulcer**.
@@ -43,14 +45,12 @@ When a duodenal bulb ulcer heals, fibrosis pulls the bulb wall in at the ulcer s
 >
 > Barium study of the duodenal bulb, distorted into three rounded lobes around a central scar (compare with the small clover in the corner). This is the deformity left by a healed bulbar ulcer. <span class="fig-src">Crack the Core, p. 287</span>
 
-Related duodenal ulcer facts are in [[GI - Stomach]]: duodenal ulcers are never malignant on the exam, are usually single, and **multiple ulcers (especially post-bulbar or jejunal) mean Zollinger-Ellison**.
+Related duodenal ulcer facts are in [[GI - Stomach]]: duodenal ulcers are essentially never malignant, are usually single, and **multiple ulcers (especially post-bulbar or jejunal) mean Zollinger-Ellison**.
 
 ---
 
 ## 2. Duodenal inflammatory disease
 *CTC p. 288*
-
-The duodenum sits against the pancreas, gallbladder, and colon, so its folds thicken from outside disease as often as from its own.
 
 - **Adjacent inflammation:** pancreatitis and cholecystitis thicken the nearby duodenal folds and wall.
 - **Crohn disease:** involvement plus **fistulas** are usually secondary to **colonic** Crohn (a duodenocolic fistula from the transverse colon). Primary duodenal Crohn is very rare and comes with antral disease.
@@ -94,7 +94,7 @@ The imaging of the esophageal ones (a water-density cyst in the posterior medias
 - **A duodenal web does NOT increase the risk of small bowel adenocarcinoma.** The real risk factors are celiac disease, Crohn disease, and polyposis syndromes.
 - Small bowel lymphoma is usually non-Hodgkin and soft (rarely obstructs). The **Hodgkin type is more likely to provoke a desmoplastic reaction**, so it can narrow the bowel.
 - **Inflammatory bowel disease is associated with a higher risk of melanoma** (independent of the skin cancer risk from immunosuppressive drugs).
-- **CMV colitis** (immunosuppressed patients, deep ulcers that can perforate) has a classic Step 1 histology finding: **Cowdry type A intranuclear inclusion bodies** ("owl's eye" cells).
+- **CMV colitis** (immunosuppressed patients, deep ulcers that can perforate) shows **Cowdry type A intranuclear inclusion bodies** ("owl's eye" cells).
 
 ---
 
@@ -109,7 +109,7 @@ Look for:
 - A **spongiform (bubbly) pattern of trapped gas** within a mass, with a thick enhancing wall.
 - On ultrasound, a well-defined mass with a wavy echogenic internal pattern and strong posterior shadowing.
 
-It is a medicolegal "never event," so name it clearly when you see it.
+It is a medicolegal "never event."
 
 ---
 
@@ -144,4 +144,4 @@ When the block is **pre-hepatic** (portal vein thrombosis or tumor compression),
 
 ---
 
-← [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GU - Retroperitoneum|3.1 Retroperitoneum]] →
+← [[GI - Mesentery, peritoneum, and omentum|2.10 Mesentery, peritoneum, and omentum]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Duodenum and bowel odds and ends - Questions|Practice questions]] · [[GU - Retroperitoneum|3.1 Retroperitoneum]] →

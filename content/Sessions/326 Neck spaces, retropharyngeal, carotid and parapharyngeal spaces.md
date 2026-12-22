@@ -7,147 +7,166 @@ id: M278
 system: Head & Neck
 topics: ["Overview of the neck spaces and retropharyngeal space", "Carotid and parapharyngeal space masses"]
 parts: [B247, S57]
-minutes: 14
+minutes: 9
 knowledge: "[[Head & Neck - Extra-mucosal neck spaces]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Neck spaces, retropharyngeal, carotid and parapharyngeal spaces
+# Head & Neck: Neck spaces, retropharyngeal, carotid, parapharyngeal
 
-⏱ about 14 minutes · Session 326 of 398 · Fri Mar 24, 2028 · Full notes: [[Head & Neck - Extra-mucosal neck spaces#1. Overview of the neck spaces|Overview]] · [[Head & Neck - Extra-mucosal neck spaces#2. Retropharyngeal space|Retropharyngeal space]] · [[Head & Neck - Extra-mucosal neck spaces#3. Carotid space|Carotid space]] · [[Head & Neck - Extra-mucosal neck spaces#4. Parapharyngeal space|Parapharyngeal space]]
+Session 326 of 398 · Fri Mar 24, 2028 · ~9 min · Notes: [[Head & Neck - Extra-mucosal neck spaces#1. Overview of the neck spaces|Overview]] · [[Head & Neck - Extra-mucosal neck spaces#2. Retropharyngeal space|Retropharyngeal space]] · [[Head & Neck - Extra-mucosal neck spaces#3. Carotid space|Carotid space]] · [[Head & Neck - Extra-mucosal neck spaces#4. Parapharyngeal space|Parapharyngeal space]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 50-year-old has a painless, slowly growing lump at the angle of the right jaw. Axial contrast-enhanced CT:
+**Case 1.** Axial contrast-enhanced CT.
 
 ![[CR p846 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Which space is the mass in?
-2. What is it doing to the two arteries (red and blue arrows)?
-3. What's the diagnosis, and what MRI sign would you expect?
-4. What might the surgeon ask for before resection?
+Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
 
-> [!success]- Answer (tap to open)
-> **Carotid body tumor (carotid body paraganglioma).**
-> 1. **Carotid space**: the mass (yellow arrows) wraps the carotid vessels.
-> 2. It **splays the internal (red) and external (blue) carotid arteries apart** at the bifurcation, the defining feature.
-> 3. **Paraganglioma** at the bifurcation. On MRI, **"salt-and-pepper" flow voids** and bright T2; it's hypervascular and octreotide avid.
-> 4. **Pre-op embolization** may be needed because it's so vascular. Surgeons also want its distance from the skull base and its relation to the carotid.
+> [!success]- Answer
+> **Carotid body tumor (paraganglioma)**
+> - Carotid space; avid mass (yellow) surrounding carotids
+> - **Splays ICA (red) and ECA (blue)** at bifurcation
+> - MRI: salt-and-pepper flow voids, light-bulb T2; octreotide avid
+> - Surgery: distance from skull base (over 1 cm → neck approach), vascularity (pre-op embolization), relation to carotid
 >
-> *Image: Core Radiology 2e, p. 846*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/carotid-body-tumour-28)
+> *CR 2e p846* · [Radiopaedia](https://radiopaedia.org/cases/carotid-body-tumour-28)
 
 ---
 
-## The one idea (about 1 min)
+## Overview
 
-The deep cervical fascia chops the suprahyoid neck into compartments, and **each compartment has its own short differential**. So with any deep neck mass, the first question is **which space did it start in?** You answer it by watching how the mass shoves the fat and vessels around it. The **parapharyngeal fat** is your compass: a mass pushes it **away from where it started**.
+- Deep cervical fascia → suprahyoid spaces, each with short differential
+- First step: **space of origin**, from displacement of fat and vessels
 
 > [!tip] Crack the Core
-> A lesion that **stays in one space** is usually a primary lesion of that space. One that **crosses several spaces** suggests a **congenital malformation, an aggressive infection, or cancer**.
+> Single-space lesion → primary of that space; trans-spatial → congenital, aggressive infection, cancer
 
 ---
 
-## The retropharyngeal space (about 4 min)
+## Retropharyngeal space
 
-### The layers behind the throat
-
-Front to back: **pharynx → pharyngobasilar fascia → retropharyngeal space → alar fascia → danger space → prevertebral fascia → prevertebral space → vertebral body.**
+- Front → back: pharynx → pharyngobasilar fascia → **RPS** → alar fascia → **danger space** → prevertebral fascia → prevertebral space → vertebral body
+- RPS: skull base → ~C6–T1; carotid + parapharyngeal spaces lateral
+- Danger space → posterior mediastinum → diaphragm
 
 ![[CR p845 fig1 crop.jpg|520]]
 
-Axial sketch of the stacked layers between the pharynx and the spine; the longus muscles (red) live in the prevertebral space just in front of the bone. *Image: Core Radiology 2e, p. 845.*
+- Layers; longus muscles (red) in prevertebral space
 
-- The **retropharyngeal space** runs from the skull base to about **C6–T1**, with the carotid and parapharyngeal spaces just lateral.
-- The **danger space** keeps going down into the **posterior mediastinum** to the **diaphragm**.
-
-> [!tip] Crack the Core
-> Infection **behind the prevertebral fascia** usually starts in the **spine** (discitis or osteomyelitis), not the throat.
-
-### Abscess vs node
-
-An abscess **spreads across the whole width** of the space. A suppurative node is a **single round ball on one side**. Lymphoma can also involve the Rouvière nodes, but it **isn't necrotic until it has been treated**. The most common malignancy here is a **nodal metastasis**, most often from **nasopharyngeal SCC**.
+*CR 2e p845*
 
 > [!tip] Crack the Core
-> In an **adult**, retropharyngeal node infection is rare because those nodes have regressed. A necrotic node there is **metastatic SCC or papillary thyroid cancer**.
+> RPS ends ~C6–T1, danger space continues to mediastinum; infection behind prevertebral fascia = spine origin (discitis/osteomyelitis)
+
+- Benign: medially deviated ICA (mention it), lipoma, fibromyxoma, venous malformation, abscess
+- Malignant: **nodal mets** commonest (nasopharyngeal SCC; papillary thyroid, melanoma); direct nasopharyngeal spread
+
+| | Abscess | Suppurative Rouvière node |
+| --- | --- | --- |
+| Position | Midline, side to side | Lateral |
+| Shape | Bow-tie/rectangular | Round, rim-enhancing |
+| Who | Young children; adults post instrumentation/trauma | Young children (regress ~4 yr) |
+
+> [!tip] Crack the Core
+> Adult necrotic Rouvière node = metastasis (SCC, papillary thyroid); lymphoma not necrotic until treated
 
 ---
 
-## Carotid and parapharyngeal spaces (about 3 min)
+## Carotid space
 
-A carotid space mass pushes the parapharyngeal fat **forward**; a deep-lobe parotid mass pushes it **medially**. Inside the carotid space, **how the ICA and ECA move** separates the tumors.
+- = post-styloid parapharyngeal space; skull base → aortic arch
+- Contents: carotid, carotid body, IJV, CN IX–XII; **vagus only CN all the way to chest**
+- **No lymph nodes inside**
+- Vessel displacement = key
 
 > [!tip] Crack the Core
-> **"Parotid Mass Pushes Medially."** And the carotid space is also called the **post-styloid** (retro-styloid) parapharyngeal space; expect that name swap on a test.
+> Post-styloid/retro-styloid naming swap; classic tumors: paraganglioma, schwannoma, neurofibroma; nodal disease near carotid → metastatic SCC
 
-![[CR p847 fig1.jpg|520]]
-
-*Normal parapharyngeal fat (shaded), the triangle to read. Masticator mass → fat pushed **posteromedially**; parotid → **medially**; carotid → **anteriorly**; mucosal → **laterally**. Image: Core Radiology 2e, p. 847.*
-
-### Carotid body tumor vs glomus vagale
+| | Paraganglioma | Schwannoma | Neurofibroma |
+| --- | --- | --- | --- |
+| Vascularity | Hypervascular, blush | Enhances, not vascular on angio | Mild |
+| T2 | Light-bulb, salt-and-pepper | Heterogeneous bright | Target sign |
+| Carotids | Carotid body: splays; vagale: anteromedial | Anteromedial (vagal) | Variable |
+| Association | Familial; octreotide | NF2 | NF1 |
 
 ![[CTC2 p264 d2 crop.jpg|520]]
 
-> **Crack the Core, p. 264:** Paragangliomas by level. The **carotid body tumor** sits **at the bifurcation** and splays the arteries. **Glomus vagale** sits **higher**, between the bifurcation and the jugular foramen, and pushes both carotids **anteromedially**, like a vagal schwannoma. Glomus vagale has flow voids; the schwannoma doesn't.
+- Levels: tympanicum, jugulare, vagale (below jugular foramen, above bifurcation), carotid body (bifurcation)
+
+*CTC2 p264*
 
 > [!tip] Crack the Core
-> **Paragangliomas:** tumor blush, light-bulb T2, salt-and-pepper flow voids, octreotide avid. About **10% bilateral and 10% malignant**; multiple ones suggest a familial syndrome.
-
-Two more facts: the **vagus** is the only cranial nerve that runs the whole carotid space into the chest, and there are **no lymph nodes inside** the carotid space. In **NF1**, a carotid space mass with a bright T2 rim and dark center is a **neurofibroma** (target sign).
+> Paraganglioma: blush, light-bulb T2, flow voids, In-111 octreotide; ~10% bilateral, ~10% malignant; multiple → familial
 
 ---
 
-## Lookalikes (about 3 min)
+## Parapharyngeal space
 
-### Something behind the pharynx
+- Prestyloid fat triangle: lymphatics, internal maxillary/ascending pharyngeal branches, V3
+- Landmark: displacement shows origin
 
-Cover the right two columns and name the entity, then check.
+![[CR p847 fig1.jpg|520]]
 
-| Image | Diagnosis | What gives it away |
+*CR 2e p847*
+
+| Origin | PPS fat pushed | Example |
 | --- | --- | --- |
-| — | **Retropharyngeal abscess** | **Midline** collection filling the space side to side, bow-tie or rectangular; young children, or adults after instrumentation or trauma. |
-| — | **Suppurative node of Rouvière** | **Round, rim-enhancing node off to one side** (lateral retropharyngeal); young children, since these nodes shrink after about age 4. |
-| — | **Necrotic Rouvière node in an adult** | A **metastasis** until proven otherwise: nasopharyngeal SCC most often, also papillary thyroid and melanoma. |
-| — | **Medially deviated ICA** | A tubular enhancing vessel looping behind the pharynx; mimics a mass on endoscopy and is at risk in surgery. Mention it. |
-| — | **Lipoma, fibromyxoma, venous malformation** | Benign lesions that can occur here; fat density gives the lipoma away. |
+| Masticator | Posteromedially | Abscess |
+| Deep parotid | Medially | Pleomorphic adenoma |
+| Carotid | Anteriorly | Paraganglioma |
+| Mucosal | Laterally | Tonsil SCC |
 
-### Masses around the carotid
+> [!tip] Crack the Core
+> "Parotid Mass Pushes Medially"; PPS = vertical spread highway
 
-| Image | Diagnosis | What gives it away |
+- Benign: abscess (tonsil), 2nd branchial cleft cyst (often necrotic node), **pleomorphic adenoma** (commonest), rare schwannoma
+- Malignant: rare primary (mucoepidermoid, adenoid cystic, acinic cell); secondary invasion commoner
+- Fat plane from deep lobe → true PPS; continuous via stylomandibular tunnel → deep parotid
+
+---
+
+## Lookalikes: behind the pharynx
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Paraganglioma** (carotid body) | **Splays ICA and ECA** at the bifurcation. Avid enhancement, **flow voids**, light-bulb T2, octreotide avid (the unknown). |
-| — | **Vagal schwannoma** | Above the bifurcation; **pushes both carotids anteromedially without splaying** them. Enhances but **no flow voids**; not vascular on angiography. |
-| — | **Deep-lobe pleomorphic adenoma** | **Parotid** mass pushing the parapharyngeal fat **medially**, continuous with the deep lobe through the stylomandibular tunnel. A fat plane from the parotid means a true parapharyngeal lesion (still usually pleomorphic adenoma). |
+| — | **RP abscess** | Midline, space-filling, bow-tie |
+| — | **Suppurative Rouvière node** | Lateral, round, rim-enhancing, child |
+| — | **Adult necrotic Rouvière node** | Metastasis |
+| — | **Medial ICA** | Tubular vessel behind pharynx |
+
+## Lookalikes: around the carotid
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Carotid body tumor** | Splays ICA/ECA; flow voids |
+| — | **Vagal schwannoma** | Anteromedial push, no splay, no flow voids |
+| — | **Deep-lobe pleomorphic adenoma** | Medial fat push; continuous with deep lobe |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A retropharyngeal infection tracks below C7 into the posterior mediastinum. Which space carried it?
-> **The danger space**, behind the alar fascia, which reaches the diaphragm.
+> [!question]- RP infection reaches posterior mediastinum below C7. Space?
+> Danger space
 
-> [!question]- What is the most common malignancy in the retropharyngeal space?
-> **Nodal metastasis**, most often from **nasopharyngeal SCC**.
+> [!question]- Commonest RPS malignancy?
+> Nodal mets (nasopharyngeal SCC)
 
-> [!question]- A 3-year-old with fever has a round rim-enhancing lesion in the lateral retropharyngeal space. Diagnosis?
-> **Suppurative lateral retropharyngeal (Rouvière) node**; a midline space-filling collection would be an abscess.
+> [!question]- Febrile 3-yr-old, round rim-enhancing lateral RP lesion?
+> Suppurative Rouvière node
 
-> [!question]- A carotid space mass above the bifurcation pushes the ICA and ECA anteromedially without splaying them. It enhances but has no flow voids.
-> **Vagal schwannoma.** Glomus vagale moves the vessels the same way but is hypervascular with flow voids.
+> [!question]- Above bifurcation, anteromedial carotids, no splay, enhances, no flow voids?
+> Vagal schwannoma
 
-> [!question]- A mass pushes the parapharyngeal fat medially and is continuous with the deep lobe of the parotid.
-> **Deep-lobe parotid tumor**, most likely a **pleomorphic adenoma**.
+> [!question]- Mass pushes PPS fat medially, continuous with deep parotid?
+> Deep-lobe pleomorphic adenoma
 
-> [!question]- A patient with NF1 has a carotid space mass with a bright T2 rim and dark center. What is it?
-> **Neurofibroma** (target sign).
-
----
-
-Want more? Read the full [[Head & Neck - Extra-mucosal neck spaces#1. Overview of the neck spaces|overview]], [[Head & Neck - Extra-mucosal neck spaces#2. Retropharyngeal space|retropharyngeal]], [[Head & Neck - Extra-mucosal neck spaces#3. Carotid space|carotid]] and [[Head & Neck - Extra-mucosal neck spaces#4. Parapharyngeal space|parapharyngeal space]] sections.
+> [!question]- NF1, carotid space mass with bright T2 rim, dark center?
+> Neurofibroma (target sign)

@@ -7,151 +7,139 @@ id: M219
 system: IR
 topics: ["BRTO for gastric varices", "Tumor ablation"]
 parts: [B332, B333]
-minutes: 14
+minutes: 10
 knowledge: "[[IR - Oncologic interventions]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: BRTO for gastric varices and tumor ablation
+# IR: BRTO for gastric varices, tumor ablation
 
-⏱ about 14 minutes · Session 306 of 398 · Fri Feb 25, 2028 · Full notes: [[IR - Oncologic interventions#1. BRTO for gastric varices|BRTO]] · [[IR - Oncologic interventions#2. Tumor ablation|Tumor ablation]]
+Session 306 of 398 · Fri Feb 25, 2028 · ~10 min · Notes: [[IR - Oncologic interventions#1. BRTO for gastric varices|BRTO]] · [[IR - Oncologic interventions#2. Tumor ablation|Tumor ablation]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-One month after percutaneous ablation of a neuroendocrine metastasis in the left lobe of the liver. Contrast-enhanced T1 MRI (left) and subtraction image (right):
+**Case 1.** One month after ablation of a segment 2 neuroendocrine liver metastasis. Contrast-enhanced T1 MRI (left), subtraction (right).
 
 ![[CR p639 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. What does the treated area look like?
-2. Is the rim at the arrow residual tumor?
-3. What would make you call recurrence on a later scan?
-4. What's the follow-up schedule?
+Treated zone? Rim at arrow = tumor? What would mean recurrence? Follow-up?
 
-> [!success]- Answer (tap to open)
-> **Expected post-ablation appearance: benign peri-ablational enhancement.**
-> 1. A round, non-enhancing **zone of ablation** that covers the whole tumor.
-> 2. **No.** The arrow marks a **thin, smooth, even rim** at the edge, which is expected early on. The subtraction image helps prove there's no enhancement inside.
-> 3. Enhancement that is **nodular, eccentric, crescent-shaped or central**, a zone that **grows** after the early baseline, or new T2-bright tissue. On the **first** scan that would be called residual tumor; on a **later** scan, recurrence.
-> 4. Multiphase CT or MRI at **1 month** (re-treat if tumor remains), then every **3–6 months**.
+> [!success]- Answer
+> **Expected post-ablation appearance; benign peri-ablational enhancement**
+> - Non-enhancing zone of ablation covering whole tumor
+> - Arrow: thin, smooth, concentric rim = expected early; subtraction confirms no internal enhancement
+> - Tumor: nodular, eccentric, crescentic or central enhancement; zone growing after baseline; new T2-bright area (kidney)
+> - First study = residual; later study = recurrence
+> - Multiphase CT/MRI at **1 month** (re-treat if residual), then every **3–6 months**
 >
-> *Image: Core Radiology 2e, p. 639*
+> *CR 2e p639*
 
 ---
 
-## The one idea (about 1 min)
+## BRTO for gastric varices
 
-**Both procedures work only when the anatomy allows them, so the planning question comes first.** **BRTO needs a shunt to work through**: no gastrorenal (or gastrocaval) shunt, no BRTO. **Ablation needs a small tumor you can cover with a margin**, without a big vessel stealing the heat or a critical structure in the way. Get those questions right and the choice of technique follows.
-
-> [!tip] Crack the Core
-> **The gastrorenal shunt is mandatory; without it, BRTO is contraindicated.** The textbook BRTO patient bleeds from gastric varices that drain through that shunt, often with **encephalopathy** that makes TIPS unattractive. The **most common side effect is gross hematuria**.
-
----
-
-## BRTO for gastric varices (about 4 min)
-
-Gastric varices often drain on their own into the **left renal vein** by a **gastrorenal shunt** (or into the IVC by a gastrocaval one). BRTO comes up that shunt from below, **blocks its outflow with a balloon**, and fills the varices with sclerosant.
+- Balloon-occluded retrograde transvenous obliteration; bleeding **gastric varices** from portal HTN
+- More common in **Asia**; US/Europe: TIPS first-line, BRTO if endoscopy fails and TIPS not an option
+- Sclerosant into varix via **gastrorenal or gastrocaval shunt**, balloon occluding outflow
+- **No shunt → no BRTO**
 
 ![[CTC2 p392 d1 crop.jpg|520]]
 
-Gastric varices (GV) at the top of the stomach drain downward through a tortuous channel into the **left renal vein** (labeled gastro-renal shunt). The balloon catheter enters from the renal vein side and sits in that channel to block the outflow.
+- GV drain via gastrorenal shunt → left renal vein; balloon from renal vein side occludes shunt
 
-*Image: Crack the Core Vol 2, p. 392*
+*CTC2 p392*
 
-Because it **closes** a portosystemic shunt, BRTO does the opposite of TIPS: it **raises portal pressure** and sends more blood through the liver. **Better:** liver function and **encephalopathy**. **Worse:** **ascites** and **esophageal varices**. BRTO is done more in **Asia**. Compared with TIPS for stubborn gastric variceal bleeding, it controls bleeding about as well with **less rebleeding, less encephalopathy and fewer deaths**.
-
-**The steps**
-1. Venous access, usually **femoral**.
-2. Catheter into the **gastrorenal shunt from the left renal vein**.
-3. **Inflate the balloon** in the shunt outflow; venogram to map the anatomy.
-4. Inject **sclerosant** upstream into the varices.
-5. Leave the balloon up **4–24 hours** until the sclerosant stops moving. Newer versions close the shunt with **coils or a plug** instead.
-
-**Complications:** **hematuria**, worse esophageal varices, ascites, pleural effusion, spontaneous bacterial peritonitis, portal vein thrombosis.
-
-> [!tip] Crack the Core
-> A **splenorenal shunt** is a "good" collateral because it doesn't bleed into the gut, but a **big one causes encephalopathy**. On CT, look for a **large left renal vein** and a bulge of the IVC at the renal level.
-
-*Note: Crack the Core frames splenic vein thrombosis as the classic BRTO case. Standard teaching treats left-sided portal hypertension on the splenic side instead; BRTO is for cirrhotic gastric varices with a gastrorenal shunt.*
-
----
-
-## Tumor ablation (about 4 min)
-
-From closing veins to killing tumors. Ablation kills a tumor **in place**, by heat or cold, and it works best when the tumor is **small** (under 5 cm; Crack the Core says under 4 cm to aim for cure) and you can cover it plus a **0.5–1 cm rim of normal tissue**.
-
-Pick the technique by two questions:
-- **Is there a big vessel nearby?** Flowing blood carries heat away (**heat sink**), so tumor beside it can survive. RFA suffers most, microwave least.
-- **Is it next to something you mustn't burn**, like the renal collecting system? **Cryo** lets you **watch the iceball** and is gentler on those structures.
-
-| | RFA | Microwave | Cryo |
-| --- | --- | --- | --- |
-| Heat sink | **Worst** | **Least** | Vessels still warm the edge |
-| Grounding pad | **Yes** | No | No |
-| See the zone live | No | No | **Yes** |
-| Bleeding | Low | Low | **Higher** (no cautery) |
-| Pain | More | More | **Less** |
-| Special danger | Charring raises impedance | Zone unpredictable near critical structures | **Cryoshock**: DIC, organ failure after big liver freezes |
-
-**More numbers.** RFA kills tissue above about 55°C; overheating **chars** tissue and makes gas, both of which block current. Cryo uses **argon** to reach about **−190°C**, needs **at least two freeze–thaw cycles**, with probes **1–2 cm apart** and an iceball reaching **at least 0.5 cm past the tumor**.
-
-**After any ablation:** a low-grade fever and aches (**post-ablation syndrome**) get supportive care; a fever still there at **2–3 weeks** needs an abscess workup.
+- Physiology: closes shunt → **raises portal pressure** → more hepatic flow
+  - Better: liver function, **encephalopathy**
+  - Worse: **ascites, esophageal varices**
+- vs TIPS (refractory GV bleeding): similar efficacy; less rebleeding, encephalopathy, death
+- Steps:
+  1. Femoral (or jugular) venous access
+  2. Left renal vein → gastrorenal shunt
+  3. Balloon in shunt outflow; venogram
+  4. Sclerosant upstream into varices
+  5. Balloon up **4–24 h** until sclerosant static (newer: coils/plug)
+- Complications: **gross hematuria**, worse esophageal varices, ascites, pleural effusion, SBP, PV thrombosis
 
 > [!tip] Crack the Core
-> A **critical structure within 1 cm** (bowel, gallbladder, hilum) is a relative contraindication. When asked whether a superficial lesion can be ablated, **check for bowel next to it**.
+> Gastrorenal shunt required (absent = contraindication); classic patient = GV bleeding via gastrorenal shunt ± encephalopathy (TIPS poor choice); commonest side effect = gross hematuria
 
 > [!tip] Crack the Core
-> **Kidney rule:** burn superficial tumors, **freeze tumors near the collecting system** so it doesn't scar into a stricture. RFA doesn't lower GFR.
+> Splenorenal shunt = "good" collateral (no GI bleed) but large one → encephalopathy; CT: big left renal vein, IVC bulge at renal level
 
----
-
-## Lookalikes (about 3 min)
-
-### TIPS vs BRTO, the pair people mix up
+- CTC: splenic vein thrombosis = classic BRTO case; standard teaching: left-sided portal HTN → splenic-side treatment; BRTO = cirrhotic GV with gastrorenal shunt
 
 | | TIPS | BRTO |
 | --- | --- | --- |
-| Target | Esophageal varices, ascites; first-line for gastric variceal bleeding in the US and Europe | **Gastric varices with a gastrorenal or gastrocaval shunt** |
-| Portal pressure | **Lowers** | **Raises** |
+| Target | Esophageal varices, ascites; first-line GV bleed (US/Europe) | GV with gastrorenal/gastrocaval shunt |
+| Portal pressure | Lowers | **Raises** |
 | Encephalopathy | Worse | **Better** |
-| Ascites, esophageal varices | Better | **Worse** |
-| Route | Jugular → hepatic vein → portal vein | **Femoral** (or jugular) → **left renal vein** → shunt |
-
-### Three ways to kill a tumor
-
-| Image | Technique | What gives it away |
-| --- | --- | --- |
-| ![[CR p637 fig3.jpg\|240]] | **Radiofrequency (RFA)** | Three parallel probes in a kidney tumor. Current heats tissue by friction; needs a **grounding pad**. The zone isn't visible during the burn. |
-| ![[CR p638 fig1.jpg\|240]] | **Microwave (MWA)** | A **single antenna** in a peripheral liver lesion, with fluid placed around the liver (**artificial ascites**) to protect the diaphragm and body wall. |
-| ![[CR p639 fig1.jpg\|240]] | **Cryoablation** | A **dark, sharply outlined iceball** (arrow) around the probe, **visible in real time**. |
-
-*Images: Core Radiology 2e, pp. 637–639.*
+| Ascites, EV | Better | **Worse** |
+| Route | Jugular → hepatic vein → PV | Femoral (or jugular) → left renal vein → shunt |
 
 ---
 
-## Check yourself (about 2 min)
+## Tumor ablation
 
-> [!question]- A cirrhotic with encephalopathy bleeds from isolated gastric varices; CT shows a large gastrorenal shunt. Procedure?
-> **BRTO.** It improves encephalopathy, but ascites and esophageal varices may worsen afterward.
+- Best under **5 cm** (CTC: under 4 cm to cure; larger = debulk)
+- Margin **0.5–1 cm** of normal tissue
+- **Heat sink:** flowing blood cools tissue near vessel → tumor survives; RFA worst, MWA least
+- Critical structure near tumor → cryo (visible iceball, safer centrally)
 
-> [!question]- The day after BRTO the urine is red. What is it?
-> **Hematuria**, the most common side effect.
+| | RFA | Microwave | Cryo |
+| --- | --- | --- | --- |
+| Heat sink | **Worst** | **Least** | Vessels still warm edge |
+| Grounding pad | **Yes** | No | No |
+| Real-time zone | No | No | **Yes** |
+| Bleeding | Low | Low | **Higher** |
+| Pain | More | More | **Less** |
+| Special risk | Charring raises impedance | Unpredictable zone near critical structures | **Cryoshock** (DIC, organ failure) after large liver freeze |
 
-> [!question]- Same patient, but CT shows no gastrorenal or gastrocaval shunt. Can BRTO be done?
-> **No.** The shunt is the route in; without one, BRTO is impossible.
+- RFA: necrosis above ~55°C; too fast → **charring + gas** → impedance up, current blocked
+- Cryo: **argon** → ~**−190°C**; **at least 2** freeze–thaw cycles; probes **1–2 cm** apart; iceball **at least 0.5 cm** past tumor
+- **Post-ablation syndrome:** low fever, aches → supportive; fever at **2–3 weeks** → abscess workup
 
-> [!question]- A 3 cm renal tumor touches the renal pelvis in a poor surgical candidate. Which ablation?
-> **Cryoablation.** Safer near the collecting system, and you can see the iceball as it forms.
+> [!tip] Crack the Core
+> Critical structure within 1 cm (bowel, gallbladder, hilum) = relative contraindication; superficial lesion → look for adjacent bowel
 
-> [!question]- After RFA of a liver metastasis beside the IVC, tumor survives on the side facing the vessel. Why?
-> **Heat sink.** Blood flow cooled the tissue next to the vein; **microwave** is less affected.
+> [!tip] Crack the Core
+> Kidney: burn superficial, **freeze near collecting system** (avoid stricture); RFA doesn't lower GFR
 
-> [!question]- A thin smooth rim at 1 month is followed at 6 months by a new nodular enhancing focus at the margin. Call?
-> **Recurrent tumor.** Re-treat it.
+---
 
-Want more? Read the full [[IR - Oncologic interventions#1. BRTO for gastric varices|BRTO]] and [[IR - Oncologic interventions#2. Tumor ablation|ablation]] sections, review [[IR - Hepatobiliary interventions#6. TIPS and BRTO|TIPS]], or go on to [[IR - Oncologic interventions#3. HCC and liver metastases|HCC and liver metastases]].
+## Lookalikes: three ablation techniques
+
+| Image | Technique | Discriminator |
+| --- | --- | --- |
+| ![[CR p637 fig3.jpg\|240]] | **RFA** | Three probes in renal tumor; grounding pad; zone not visible during burn |
+| ![[CR p638 fig1.jpg\|240]] | **Microwave** | Single antenna, peripheral liver lesion; artificial ascites protects diaphragm/body wall |
+| ![[CR p639 fig1.jpg\|240]] | **Cryo** | Low-density sharply defined iceball (arrow), visible in real time |
+
+*CR 2e pp637–639*
+
+---
+
+## Check yourself
+
+> [!question]- Cirrhotic with encephalopathy, isolated GV bleed, large gastrorenal shunt. Procedure?
+> BRTO (encephalopathy improves; ascites/EV may worsen)
+
+> [!question]- Red urine the day after BRTO?
+> Gross hematuria; commonest side effect
+
+> [!question]- No gastrorenal or gastrocaval shunt on CT. BRTO possible?
+> No
+
+> [!question]- 3 cm renal tumor touching renal pelvis, poor surgical candidate. Technique?
+> Cryoablation (collecting system safer, iceball visible)
+
+> [!question]- Tumor survives on IVC side after RFA. Why?
+> Heat sink; microwave less affected
+
+> [!question]- Thin smooth rim at 1 month, new nodular marginal enhancement at 6 months?
+> Recurrent tumor → re-treat

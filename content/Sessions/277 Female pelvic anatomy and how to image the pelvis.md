@@ -7,127 +7,102 @@ id: M096
 system: GU
 topics: ["Pelvic anatomy", "Imaging the female pelvis"]
 parts: [B184, B185]
-minutes: 10
+minutes: 8
 knowledge: "[[GU - Female pelvis]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Female pelvic anatomy and how to image the pelvis
+# GU: Female pelvic anatomy and imaging the pelvis
 
-⏱ about 10 minutes · Session 277 of 398 · Thu Jan 13, 2028 · Full notes: [[GU - Female pelvis#1. Pelvic anatomy|Pelvic anatomy]] · [[GU - Female pelvis#2. Imaging the female pelvis|Imaging the female pelvis]]
+Session 277 of 398 · Thu Jan 13, 2028 · ~8 min · Notes: [[GU - Female pelvis#1. Pelvic anatomy|Pelvic anatomy]] · [[GU - Female pelvis#2. Imaging the female pelvis|Imaging the female pelvis]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-This is an anatomy and technique session, so there's no unknown case. Start with the core idea.
+## Pelvic anatomy
 
-## The one idea (about 1 min)
+**True vs false pelvis**
+- Divider = **linea terminalis**: arcuate line of ilium + iliopectineal line + pubic crest
+- True pelvis below (uterus, ovaries); false pelvis above
+- Full bladder rises into false pelvis, displaces small bowel → acoustic window
 
-Learn the midline as a **front-to-back sequence**, and then use the bladder as a tool.
+**Midline, front → back**
+- Pubis → **Retzius** → bladder → **uterovesical pouch** → uterus → **pouch of Douglas** → rectum
 
-**pubic bone → space of Retzius → bladder → uterovesical pouch → uterus → pouch of Douglas → rectum**
+| Space | Peritoneal? | Between | Relevance |
+| --- | --- | --- | --- |
+| **Retzius** (prevesical) | **Extra**peritoneal | Symphysis ↔ bladder | Hematoma → bladder pushed **back**; molar tooth = extraperitoneal bladder rupture |
+| **Uterovesical pouch** | Intraperitoneal | Bladder ↔ anterior uterus | Bladder flap hematoma after low transverse C-section |
+| **Pouch of Douglas** | Intraperitoneal | Posterior uterus ↔ rectum | Most dependent point → fluid, blood, drop mets first |
 
-Only the first space is **outside** the peritoneum; the two pouches are **inside** it. Knowing which side of the peritoneum a collection sits on tells you where it came from and where it can spread. And because a **full bladder** climbs out of the true pelvis and shoves small bowel aside, it becomes the acoustic window for the first step of pelvic imaging: **ultrasound first, MRI to solve problems, CT to stage.**
+**Bladder displacement**
+- Mass anterior (Retzius) → bladder **posterior**
+- Mass above/behind → bladder **inferior or anterior**
+- Cervix fixed to posterior bladder by **parametrium** (below uterovesical pouch)
+- Trauma: contrast around front/sides of bladder = Retzius; contrast outlining bowel = peritoneal cavity
+
+![[CTC1 p393 d1 crop.jpg|520]]
+
+- Left: normal prevesical space; middle: extraperitoneal tear; right: contrast fills Retzius (molar tooth)
+
+*CTC1 p393*
 
 > [!tip] Crack the Core
-> **Molar tooth sign means contrast in the space of Retzius, which means extraperitoneal bladder rupture.** Retzius is outside the peritoneum, so contrast there can't come from an intraperitoneal tear.
+> Molar tooth = contrast in Retzius = **extraperitoneal** bladder rupture
 
 ---
 
-## Pelvic anatomy (about 3 min)
+## Imaging the female pelvis
 
-### True and false pelvis
+- Usually **two-step** US: transabdominal → transvaginal
+- **Transabdominal**: **full bladder** (window); overview, large or high masses; lower resolution
+- **Transvaginal**: **empty bladder**; probe close → best resolution of endometrium/ovaries; small field
+- Sagittal plane **rotated 90°** between the two: TA bladder at top; TV probe at top, uterus seen from below
+- **MRI**: best anatomic detail; problem-solver when US indeterminate; shows adjacent structures + pelvic nodes
+- **CT**: **low sensitivity** for gynecologic disease; role = **staging**, mets
 
-The **linea terminalis** (the ilium's arcuate line, the iliopectineal line and the pubic crest) divides the **true pelvis** below from the **false pelvis** above. The uterus and ovaries normally live in the true pelvis. A full bladder rises into the false pelvis.
-
-### The three spaces
-
-- **Space of Retzius:** **extraperitoneal**, between the pubic symphysis and the bladder. A hematoma here pushes the bladder **backward**.
-- **Uterovesical pouch:** **intraperitoneal** fold between the bladder and the front of the uterus. Where a bladder flap hematoma collects after a low transverse C-section.
-- **Pouch of Douglas:** **intraperitoneal** fold between the back of the uterus and the rectum. The **lowest point** of the peritoneal cavity: free fluid, blood and drop metastases land here first.
-
-### Which way does the bladder move?
-
-- A mass **in front** of the bladder, in the space of Retzius, pushes it **back**.
-- A mass **above or behind** the bladder pushes it **down or forward**.
-- Below the uterovesical pouch, the cervix is tied to the back of the bladder by the **parametrium**.
-
-Put together: after trauma, contrast hugging the **front and sides of the bladder** sits in the space of Retzius, while contrast **outlining bowel loops** is in the peritoneal cavity.
-
----
-
-## Imaging the female pelvis (about 3 min)
-
-That full bladder brings us to technique. Pelvic ultrasound is usually a **two-step** exam:
-
-1. **Transabdominal, with a full bladder.** The bladder is the window that lets sound reach the deep pelvis. It gives the overview and sometimes is all you need.
-2. **Transvaginal, with an empty bladder.** The probe sits right next to the organs, so the resolution is better. Emptying the bladder is more comfortable and improves the view.
-
-Expect the picture to **rotate 90°** between the two. On a transabdominal sagittal image the bladder is at the top; on an endovaginal one the probe is at the top and you look at the uterus from below.
-
-**Rule to remember:** transabdominal needs a full bladder; transvaginal needs an empty one.
-
-### When to reach for each
-
-- Big mass or something high in the pelvis: **transabdominal**.
-- Detail of the endometrium or ovaries: **transvaginal**.
-- Ultrasound can't decide: **MRI**, with the best anatomic detail in the pelvis; it also shows nearby structures and pelvic nodes.
-- Known pelvic cancer, looking for spread: **CT**. It has **low sensitivity** for most gynecologic problems but is the workhorse for staging.
+| | TA US | TV US | MRI | CT |
+| --- | --- | --- | --- | --- |
+| Bladder | Full | Empty | — | — |
+| Strength | Overview | Resolution | Detail, problem-solving | Staging |
+| Weakness | Lower resolution | Small FOV | Cost, time | Low sensitivity |
 
 > [!tip] Crack the Core
-> Choosing the right test matters for uterine anomalies too: **HSG can't reliably separate a septate from a bicornuate uterus**, since both show two cavities. You need **MRI or 3D ultrasound** to see the outer contour of the fundus.
+> HSG cannot separate **septate vs bicornuate** (both two cavities) → **MRI or 3D US** for fundal contour
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: which study?
 
-### The three spaces
-
-Cover the right two columns and name the space from the clue.
-
-| Image | Space | What gives it away |
+| Image | Technique | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p393 d1 crop.jpg\|240]] | **Space of Retzius** | **Extraperitoneal**, between the pubic symphysis and the bladder. The diagram shows it empty, then torn into, then filled in a molar tooth shape. |
-| — | **Uterovesical pouch** | **Intraperitoneal**, bladder to front of uterus; bladder flap hematoma after C-section. |
-| — | **Pouch of Douglas** | **Intraperitoneal**, back of uterus to rectum; the **lowest point** where fluid collects first. |
+| ![[CR p299 fig1.jpg\|240]] | **Transabdominal US** | Full bladder across top; uterus below; wide field |
+| ![[CR p299 fig2.jpg\|240]] | **Transvaginal US** | Probe footprint at top; finer detail; calipers on endometrial stripe |
+| — | **MRI** | Best detail; used after indeterminate US |
+| — | **CT** | Staging only |
 
-*Image: Crack the Core Vol 1, p. 393.*
-
-### Which study is this?
-
-| Image | Technique | What gives it away |
-| --- | --- | --- |
-| ![[CR p299 fig1.jpg\|240]] | **Transabdominal ultrasound** | Sagittal view with a large black **full bladder across the top**, the uterus lying below it. Wide field, lower detail. |
-| ![[CR p299 fig2.jpg\|240]] | **Transvaginal ultrasound** | The curved probe footprint is **at the top**; the uterus fills the image in finer detail, with calipers on the endometrial stripe. |
-| — | **MRI** | Best anatomic detail; the problem-solver when ultrasound is indeterminate. |
-| — | **CT** | Low sensitivity for gynecologic disease; used for **staging**. |
-
-*Images: Core Radiology 2e, p. 299.*
+*CR 2e p299*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A pelvic hematoma displaces the bladder posteriorly. Which space is it in?
-> **The space of Retzius**, the extraperitoneal prevesical space.
+> [!question]- Pelvic hematoma pushes bladder posteriorly. Space?
+> Space of Retzius (extraperitoneal)
 
-> [!question]- Where does a small amount of free fluid collect first in a woman lying supine?
-> **The pouch of Douglas**, the most dependent part of the peritoneal cavity.
+> [!question]- First site of small-volume free fluid, supine woman?
+> Pouch of Douglas
 
-> [!question]- Which three bony landmarks make up the linea terminalis?
-> **The pubic crest, the iliopectineal line, and the ilium's arcuate line.** Together they separate the true pelvis below from the false pelvis above.
+> [!question]- Three parts of the linea terminalis?
+> Pubic crest, iliopectineal line, arcuate line of ilium
 
-> [!question]- The patient has just emptied her bladder. Which pelvic ultrasound approach is now suitable?
-> **Transvaginal.** It needs an empty bladder; transabdominal needs a full one.
+> [!question]- Patient just voided. Which pelvic US approach?
+> Transvaginal (empty bladder)
 
-> [!question]- Pelvic ultrasound can't tell whether an adnexal mass arises from the uterus or the ovary. Next test?
-> **MRI**, the problem-solver with the best anatomic detail.
+> [!question]- US cannot tell uterine vs ovarian origin of adnexal mass. Next?
+> MRI
 
-> [!question]- Why is CT a poor first test for pelvic pain of gynecologic origin?
-> **It has low sensitivity** for most gynecologic disease; its main role is staging tumors.
-
----
-
-Want more? Read the full [[GU - Female pelvis#1. Pelvic anatomy|pelvic anatomy]] and [[GU - Female pelvis#2. Imaging the female pelvis|imaging]] sections, or go on to [[GU - Female pelvis#3. Hysterosalpingogram|the hysterosalpingogram]].
+> [!question]- Why is CT a poor first test for gynecologic pelvic pain?
+> Low sensitivity; used for staging

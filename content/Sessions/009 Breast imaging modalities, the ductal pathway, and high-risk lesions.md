@@ -7,115 +7,101 @@ id: M119
 system: Breast
 topics: ["Key facts and imaging modalities", "The ductal pathway and high-risk lesions"]
 parts: [B026, B027]
-minutes: 12
+minutes: 9
 knowledge: "[[Breast - Introduction to breast cancer]]"
 done: false
 tags: [radiology/session, radiology/breast]
 ---
 
-# Breast: Breast imaging modalities, the ductal pathway, and high-risk lesions
+# Breast: Modalities, ductal pathway, high-risk lesions
 
-⏱ about 12 minutes · Session 9 of 398 · Thu Dec 17, 2026 · Full notes: [[Breast - Introduction to breast cancer#1. Key facts and imaging modalities|Key facts and modalities]] · [[Breast - Introduction to breast cancer#2. The ductal pathway and high-risk lesions|Ductal pathway and high-risk lesions]]
+Session 9 of 398 · Thu Dec 17, 2026 · ~9 min · Notes: [[Breast - Introduction to breast cancer#1. Key facts and imaging modalities|Key facts and modalities]] · [[Breast - Introduction to breast cancer#2. The ductal pathway and high-risk lesions|Ductal pathway and high-risk lesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections of the notes have no images, so there is no unknown case today.
-
-## The one idea (about 1 min)
-
-**Mammography finds it, ultrasound sorts it out, MRI is the most sensitive, and the core biopsy result decides whether it comes out.** Breast cancer is the most common cancer in American women, with roughly a **1 in 8** lifetime chance. Ductal cancer is thought to build up in steps, and the lesions along the way are graded by how often surgery finds something worse than the needle did.
-
-> [!tip] Crack the Core
-> **Age picks the first test for a lump.** Under 30, **ultrasound**. From 30 to 39, either one. Over 40, a **diagnostic mammogram first**, then ultrasound if it is negative or suspicious.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Key facts and imaging modalities (about 3 min)
+## Key facts and modalities
 
-Each modality has a job:
-- **Mammography** is first line. Screening sensitivity is about **68–90%**, diagnostic up to **93%**. **Tomosynthesis** is becoming standard because it **lowers recalls and finds more cancers** than 2D alone.
-- **Ultrasound** partners with diagnostic mammography and is the next step when a symptomatic woman's mammogram is negative. It also **guides procedures** (biopsy, localization) and helps evaluate **implants**.
-- **MRI** is the **most sensitive** test for cancer and the best test of **implant integrity**. Other MRI jobs: response to **neoadjuvant chemotherapy**, and residual disease after **positive margins** or recurrence after breast conservation.
-
-### The pair people mix up: average vs high risk
+- Commonest cancer in US women; lifetime risk ~**1 in 8**
+- **Mammography** = first line; sensitivity screening 68–90%, diagnostic ≤ 93%
+- **DBT** → fewer recalls, higher detection vs 2D; becoming standard
+- **US**: partner to diagnostic mammo; next step if symptomatic + negative mammo; first line < 30, pregnant, lactating; procedure guidance; implants
+- Supplemental screening US (dense breasts, high risk without MRI): +2–4 cancers/1,000, more biopsies → controversial
+- **MRI** = most sensitive; most definitive for implant integrity
+- MRI uses: high-risk screening (> 20%), extent of disease, neoadjuvant response, positive margins/recurrence after conservation, occult primary with axillary mets
 
 > [!tip] Crack the Core
-> - **Average risk (under 15% lifetime):** mammography or tomosynthesis. **MRI is not appropriate.**
-> - **High risk (BRCA, chest radiation, 20% or more):** **mammography plus MRI**, starting at 25 to 30, or 10 years before the youngest affected first-degree relative.
-> - **Intermediate (15 to 20%, prior breast cancer, atypia):** mammography, with MRI as an option.
+> Palpable lump: < 30 → US; 30–39 → US or mammo; ≥ 40 → diagnostic mammo first, then US if negative/suspicious
+
+| Risk group | Screening |
+| --- | --- |
+| **Average (< 15%)** | Mammo/DBT; MRI not appropriate |
+| **Intermediate (15–20%, prior breast cancer, atypia)** | Mammo/DBT ± MRI |
+| **High (BRCA, chest radiation, ≥ 20%)** | Mammo/DBT + MRI from 25–30 or 10 y before youngest affected 1st-degree relative |
+
+> [!tip] Crack the Core
+> Average risk → no MRI; high risk → mammo + MRI
 
 ---
 
-## The ductal pathway and high-risk lesions (about 2 min)
+## Ductal pathway and high-risk lesions
 
-Once imaging finds something and a needle samples it, the pathology report places it on this path:
-
-**Normal → FEA → ADH → DCIS → IDC**
-
-FEA and ADH are **non-obligate precursors**: they can progress, but don't have to. What decides whether a high-risk lesion found on core biopsy gets cut out is its **upgrade rate**, meaning how often surgery finds DCIS or invasive cancer that the needle missed. **ADH upgrades often (up to about 20%), so it is always excised.** For the other high-risk lesions the data are still settling, and practice varies.
-
-> [!tip] Crack the Core
-> For the exam, five high-risk lesions **come out**: **radial scar, ADH, ALH, LCIS, and papilloma**. Crack the Core quotes an ADH upgrade rate near 30%; Core Radiology says up to 20%. Either way, **ADH means excision**.
-
-### The pair people mix up: ADH vs DCIS
-- Both are atypical cells in the duct, and both usually show up as **calcifications**.
-- The difference is **extent** (and some architectural features), which is why a small core sample of "ADH" may turn out to be DCIS once the whole area is removed.
+- **Normal → FEA → ADH → DCIS → IDC**
+- FEA, ADH = **non-obligate precursors**
+- **Upgrade** = worse lesion (DCIS/invasive) at surgery than at core biopsy
+- Upgrade rate drives excision vs surveillance
+- ADH upgrade ≤ ~20% (CR) → **excise**; others: data evolving, practice varies
+- ADH vs DCIS: both atypical intraductal cells, usually calcs; differ by **extent** (± architecture) → small core "ADH" may be DCIS
 
 > [!tip] Crack the Core
-> **Radial scar** looks like a spiculated lesion without a central mass and is tied to **tubular carcinoma**. It's high risk, so it comes out.
+> Must come out: radial scar, ADH, ALH, LCIS, papilloma. ADH upgrade: CTC ~30%; CR ≤ 20% → excision either way
+
+> [!tip] Crack the Core
+> Radial scar: spiculated, no central mass ("black star"); tubular carcinoma; high risk → excise
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: which test
 
-Cover the right two columns and recall.
-
-### Which test for which job
-
-| Image | Situation | Best test |
+| Image | Situation | Test |
 | --- | --- | --- |
-| — | **Woman under 30, pregnant, or lactating with a lump** | **Ultrasound** first. |
-| — | **Dense breasts, or high risk but can't have MRI** | **Supplemental screening ultrasound**: about 2–4 extra cancers per 1,000 women, at the price of more biopsies. |
-| — | **Lifetime risk above 20%** | **Screening MRI** added to mammography. |
-| — | **New cancer: how far does it extend?** | **MRI** for extent of disease. |
-| — | **Axillary metastasis, no primary found** | **MRI** to look for an occult breast primary. |
-| — | **Checking an implant for rupture** | **MRI**, the most definitive test. |
+| — | **< 30, pregnant, lactating + lump** | US first |
+| — | **Dense breasts, high risk without MRI** | Supplemental US (+2–4/1,000; more biopsies) |
+| — | **Lifetime risk > 20%** | Add screening MRI |
+| — | **New cancer, extent** | MRI |
+| — | **Axillary met, no primary** | MRI (occult primary) |
+| — | **Implant rupture** | MRI |
 
-### The high-risk lesions
+## Lookalikes: high-risk lesions
 
-| Image | Lesion | What gives it away |
+| Image | Lesion | Discriminator |
 | --- | --- | --- |
-| — | **Flat epithelial atypia (FEA)** | Low-grade atypia of the **acini**; 3–5% of core biopsies; usually **grouped amorphous or punctate calcifications**; about 3× risk. |
-| — | **Atypical ductal hyperplasia (ADH)** | Like DCIS but **smaller in extent** or missing some features; 4–14% of cores; usually **calcifications**; 4–5× risk; **excise**. |
-| — | **Radial scar** | Not a real scar: fibrosis around ducts causing **architectural distortion**, a "black star" with **no central mass**. DCIS or IDC in 10–30%; linked to **tubular carcinoma**. |
-| — | **LCIS** | Usually **invisible on mammography**, found by chance at biopsy; a non-obligate precursor of **lobular** cancer; about 11× risk. |
-| — | **ALH** | Like LCIS but the lobule **isn't distended**; about 4–6× risk. |
-| — | **Papilloma** | The most common **intraductal mass** and the top cause of **bloody nipple discharge**; usually within 1 cm of the nipple; a **single filling defect** on galactography. |
+| — | **FEA** | Acinar low-grade atypia; 3–5% of cores; grouped amorphous/punctate calcs; ~3× risk |
+| — | **ADH** | DCIS-like, smaller extent/missing features; 4–14% of cores; calcs; 4–5× risk; excise |
+| — | **Radial scar** | Periductal fibrosis → distortion, no central mass; DCIS/IDC 10–30%; tubular carcinoma |
+| — | **LCIS** | Mammo-occult, incidental; precursor of ILC; ~11× risk |
+| — | **ALH** | LCIS-like, lobule not distended; ~4–6× risk |
+| — | **Papilloma** | Commonest intraductal mass; commonest bloody discharge; ≤ 1 cm from nipple; single filling defect on galactography |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A woman with a 25% lifetime risk asks about screening. What do you recommend?
-> **Annual mammography (or tomosynthesis) plus MRI.** She is above the 20% high-risk threshold.
+> [!question]- 25% lifetime risk. Screening?
+> Annual mammo/DBT + MRI
 
-> [!question]- A woman has metastatic carcinoma in an axillary node, but her mammogram and ultrasound are negative. Next test?
-> **Breast MRI** to look for an occult primary.
+> [!question]- Axillary nodal met, negative mammo and US. Next test?
+> Breast MRI (occult primary)
 
-> [!question]- Why is supplemental screening ultrasound for dense breasts still debated?
-> **It finds a few extra cancers (2–4 per 1,000) but causes more biopsies.**
+> [!question]- Why is supplemental US for dense breasts debated?
+> +2–4 cancers/1,000 but more biopsies
 
-> [!question]- Stereotactic biopsy of grouped amorphous calcifications returns ADH. Next step?
-> **Surgical excision.** ADH is upgraded to DCIS or invasive cancer at surgery in roughly a fifth to a third of cases.
+> [!question]- Stereotactic biopsy of grouped amorphous calcs = ADH. Next?
+> Surgical excision (upgrade ~20–30%)
 
-> [!question]- A woman has bloody discharge from one duct, and galactography shows a single filling defect near the nipple. Most likely lesion?
-> **Intraductal papilloma.** It is the most common cause of bloody nipple discharge and is usually subareolar.
+> [!question]- Single-duct bloody discharge, single filling defect near nipple?
+> Intraductal papilloma
 
-> [!question]- Which high-risk lesion is classically mammographically occult and found incidentally?
-> **LCIS.** It is a non-obligate precursor of invasive lobular carcinoma.
-
----
-
-Want more? Read the full [[Breast - Introduction to breast cancer#1. Key facts and imaging modalities|key facts]] and [[Breast - Introduction to breast cancer#2. The ductal pathway and high-risk lesions|ductal pathway]] sections, then the [[Breast - Introduction to breast cancer#3. Risk factors|risk factors]] and [[Breast - Introduction to breast cancer#4. Ductal carcinoma in situ (DCIS)|DCIS]].
+> [!question]- High-risk lesion classically mammo-occult, incidental?
+> LCIS (precursor of ILC)

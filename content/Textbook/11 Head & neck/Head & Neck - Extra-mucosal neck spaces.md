@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 8 of 12*
 
-← [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] →
+← [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Extra-mucosal neck spaces - Questions|Practice questions]] · [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Extra-mucosal neck spaces|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#15 Suprahyoid Neck|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Extra-mucosal neck spaces|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#15 Suprahyoid Neck|CTC]] · Questions: [[Head & Neck - Extra-mucosal neck spaces - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **Find the space, then the differential.** The fat of the **parapharyngeal space** is the compass: **masticator pushes it posteromedially, parotid (deep lobe) pushes it medially/anteromedially, carotid space pushes it anteriorly, mucosal space pushes it laterally.**
@@ -42,7 +42,7 @@ cssclasses: [textbook, sys-head-neck]
 ## 1. Overview of the neck spaces
 *Core Rad p. 845 · CTC p. 266*
 
-The layers of deep cervical fascia divide the suprahyoid neck into separate spaces. Each space has its own contents, so each has its own short list of diseases. **The first job with any deep neck mass is to decide which space it started in.** The main tool is how the mass pushes the surrounding fat and vessels.
+The layers of deep cervical fascia divide the suprahyoid neck into separate spaces. Each space has its own contents and its own differential. **First decide which space a deep neck mass started in**, based on how it pushes the surrounding fat and vessels.
 
 > [!pearl] Pearl · Crack the Core
 > **Congenital lesions and aggressive infection or cancer tend to be trans-spatial.** A mass that respects one space is more likely to be a primary lesion of that space's contents; one that crosses several is more likely a malformation, an aggressive infection, or a cancer.
@@ -55,7 +55,7 @@ The layers of deep cervical fascia divide the suprahyoid neck into separate spac
 ### Anatomy
 - A **potential space behind the pharynx**, separated from it by the **pharyngobasilar fascia**. It runs from the **skull base to the upper mediastinum**.
 - The **carotid and parapharyngeal spaces** sit directly lateral to it.
-- Behind it is the **alar fascia**, and behind that is the **danger space**, another potential space that is a **trapdoor for infection all the way from the neck to the diaphragm**.
+- Behind it is the **alar fascia**, and behind that is the **danger space**, another potential space that is a **route for infection from the neck to the diaphragm**.
 - Behind the danger space is the **prevertebral fascia** and the **prevertebral space** (the front part of the perivertebral space), right in front of the vertebral body.
 
 > [!figure] Figure 104.1
@@ -109,7 +109,7 @@ The layers of deep cervical fascia divide the suprahyoid neck into separate spac
 > Carotid space on an axial drawing: carotid artery, jugular vein, portions of CN IX, X, and XI, and the internal jugular chain nodes around it. Carotid space lesions push the parapharyngeal fat anteriorly. <span class="fig-src">Crack the Core, p. 264</span>
 
 > [!pearl] Pearl · Crack the Core
-> The carotid space is also called the **"post-styloid" or "retro-styloid" parapharyngeal space**. Expect that name swap on a test. The three classic tumors are **paraganglioma, schwannoma, and neurofibroma**. For **nodal disease near the carotid**, think **metastatic SCC**.
+> The carotid space is also called the **"post-styloid" or "retro-styloid" parapharyngeal space**. The three classic tumors are **paraganglioma, schwannoma, and neurofibroma**. For **nodal disease near the carotid**, think **metastatic SCC**.
 
 ### Paraganglioma
 Two paragangliomas occur in the carotid space. They look like paragangliomas everywhere: **avidly enhancing, with "salt-and-pepper" flow voids on MRI.**
@@ -130,7 +130,7 @@ Two paragangliomas occur in the carotid space. They look like paragangliomas eve
 > **Paragangliomas: hypervascular (tumor blush), "light-bulb" T2, salt-and-pepper flow voids, and In-111 octreotide avid** (somatostatin receptors). The "rule of 10s" applies: about 10% bilateral and 10% malignant, and multiple ones suggest a familial syndrome.
 
 > [!nextstep] Next step · Crack the Core
-> **Surgical planning trivia for carotid space tumors:** the **distance from the skull base** (>1 cm allows a neck approach), **how vascular it is** (may need pre-op embolization), and its **relationship to the carotid artery**.
+> **Surgical planning for carotid space tumors:** the **distance from the skull base** (>1 cm allows a neck approach), **how vascular it is** (may need pre-op embolization), and its **relationship to the carotid artery**.
 
 ### Schwannoma
 - Like glomus vagale, a **vagal schwannoma pushes the carotids anteromedially**.
@@ -156,7 +156,7 @@ Two paragangliomas occur in the carotid space. They look like paragangliomas eve
 
 ### Anatomy
 - The **prestyloid parapharyngeal space (PPS)** is a **triangle of fat** with some lymphatics, branches of the internal maxillary and ascending pharyngeal arteries, and the **V3 nerve** (CTC also lists the pterygoid veins).
-- Its real value is as a landmark. **A mass in a neighboring space pushes the PPS fat in a predictable direction**, which tells you where the mass came from.
+- **A mass in a neighboring space pushes the PPS fat in a predictable direction**, which tells you where the mass came from.
 
 > [!figure] Figure 104.6
 > ![[CR p847 fig1.jpg|520]]
@@ -178,7 +178,7 @@ Two paragangliomas occur in the carotid space. They look like paragangliomas eve
 | **Superficial mucosal space** | **Laterally** | Tonsil or pharyngeal SCC |
 
 > [!pearl] Pearl · Crack the Core
-> **"Parotid Mass Pushes Medially" (PMPM).** CTC's mnemonic for the displacement table. The PPS is also a highway: tumors and infections from the tonsil, tongue, and larynx can **spread vertically** through it.
+> **"Parotid Mass Pushes Medially" (PMPM).** The PPS is also a route of spread: tumors and infections from the tonsil, tongue, and larynx can **spread vertically** through it.
 
 ### Benign and inflammatory lesions
 - **Parapharyngeal abscess:** usually spreads from a neighboring source, most often the **palatine tonsil**, the pharynx, or a tooth.
@@ -346,4 +346,4 @@ The mandibular condyle sits in the **mandibular fossa** of the temporal bone, wi
 
 ---
 
-← [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] →
+← [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Extra-mucosal neck spaces - Questions|Practice questions]] · [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] →

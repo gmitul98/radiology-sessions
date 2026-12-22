@@ -7,131 +7,146 @@ id: M291
 system: Spine
 topics: ["Bulges and herniations", "Annular fissure, Modic changes, and Schmorl nodes"]
 parts: [B662, B663]
-minutes: 15
+minutes: 10
 knowledge: "[[Spine - Degenerative spine]]"
 done: false
 tags: [radiology/session, radiology/spine]
 ---
 
-# Spine: Disc bulges and herniations, fissures, Modic changes and Schmorl nodes
+# Spine: Bulges, herniations, fissures, Modic, Schmorl
 
-⏱ about 15 minutes · Session 187 of 398 · Thu Sep 2, 2027 · Full notes: [[Spine - Degenerative spine#3. Bulges and herniations|Bulges and herniations]] · [[Spine - Degenerative spine#4. Annular fissure, Modic changes, and Schmorl nodes|Fissure, Modic, Schmorl]]
+Session 187 of 398 · Thu Sep 2, 2027 · ~10 min · Notes: [[Spine - Degenerative spine#3. Bulges and herniations|Bulges and herniations]] · [[Spine - Degenerative spine#4. Annular fissure, Modic changes, and Schmorl nodes|Fissure, Modic, Schmorl]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Read the worn disc in two passes:
-
-- **The contour:** name the disc by **how much of the rim** it involves, then by **shape**, then say **which root** it hits.
-- **The signals around it:** fluid in the annulus, marrow change at the endplates, disc pushed into the bone. These are the **inflammatory pain generators** of the front of the spine, and each has a dangerous mimic (**infection or fracture**), so always check the disc and the soft tissues.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Bulges and herniations (about 4 min)
+## Bulges and herniations
 
-- **More than 180°** of the circumference = **bulge**. Between **90° and 180°** = **asymmetric bulge**.
-- **Less than 90°** (a quarter of the rim) = **herniation**, which you then call a **protrusion** or an **extrusion**.
-- **Central or subarticular** disc → the **traversing** root (the next one down). **Foraminal or far lateral** disc → the **exiting** root (named for the vertebra above).
+- **Bulge**: >180° of circumference; "diffuse/broad-based" unnecessary
+- **Asymmetric bulge**: 90–180°
+- **Herniation**: <90°
+  - **Protrusion**: base wider than dome
+  - **Extrusion**: dome wider than neck (saccular aneurysm); or craniocaudal extension behind body
+  - Report protrusion/extrusion, not bare "herniation"
+- **Sequestered fragment**: separated, can migrate
+- **Schmorl node**: through cartilaginous endplate into body
+- CTC: single 25% cutoff (herniation vs bulge); CR: 90° = 25%, bulge >180°
 
-> [!tip] Crack the Core
-> **More than 90% of lumbar herniations sit at L4–L5 or L5–S1.** The board version is one line: a **foraminal** disc pinches the **exiting** root; a **central or subarticular** disc pinches the **descending** root.
+**Location (axial)**: central (right/left central preferred), subarticular (lateral recess), foraminal, extraforaminal (far lateral); always name compressed root
 
-Reporting tip: since "protrusion" and "extrusion" are more exact, skip the bare word "herniation" in your report. "Diffuse" and "broad-based" add nothing to "bulge."
-
-### The pair people mix up, which root?
+| | Central/subarticular | Foraminal | Extraforaminal |
+| --- | --- | --- | --- |
+| Root | **Traversing** | **Exiting** | **Exiting** |
+| L4–L5 | L5 | L4 | L4 |
+| L5–S1 | S1 | L5 | L5 |
+| Note | Subarticular most common | DRG → painful | Missed if lateral not checked |
 
 ![[CTC2 p283 d1.jpg|520]]
 
-> **Crack the Core, p. 283:** Two discs at L5–S1. On the left, a disc out in the foramen hits **L5**, the root leaving at that level. On the right, a disc in the central or subarticular zone hits **S1**, the root passing by on its way down.
+- L5–S1: foraminal → exiting L5; central/subarticular → descending S1
+
+*CTC2 p283*
 
 > [!tip] Crack the Core
-> The **subarticular** zone is the **most common** home for a herniation. **Foraminal** discs hurt out of proportion because they press on the **dorsal root ganglion**. A **conjoined root** is the most common root anomaly, and mistaking it for a fragment can lead to a needless operation.
+> Over 90% of lumbar herniations at L4–L5, L5–S1. Foraminal → exiting; central/subarticular → descending. Cervical less common than lumbar
 
-### Naming roots by level
+> [!tip] Crack the Core
+> Subarticular = most common site; foraminal symptomatic (DRG)
 
-- **Lumbar and thoracic:** the root leaves **below** its own vertebra (L4 at L4–L5).
-- **Cervical:** the root leaves **above** its own vertebra (C7 at C6–C7). **C8** has no vertebra of its own and leaves at **C7–T1**.
+**Root naming**
+- Thoracic/lumbar: exits **below** its vertebra (L4 at L4–L5)
+- Cervical: exits **above** (C7 at C6–C7); C8 at C7–T1 → 8 nerves, 7 vertebrae
+
+> [!tip] Crack the Core
+> Conjoined root = most common root anomaly; asymmetric anterolateral dural sac corner; mistaken for fragment → wrong resection / failed back surgery
 
 ---
 
-## Annular fissure, Modic changes and Schmorl nodes (about 3 min)
+## Annular fissure, Modic, Schmorl
 
-Past the contour, look at the signal in and around the disc.
-
-- **Annular fissure:** a line of fluid signal in the annulus. Say **"fissure," not "tear,"** since it is usually wear rather than injury.
-- **Modic changes:** marrow signal next to the endplates. Read them as a timeline: **water, then fat, then scar.**
-- **Schmorl node:** disc pushed through the endplate into the vertebral body.
+- **Annular fissure**: linear T2-bright annulus; "fissure" not "tear" (degenerative)
 
 > [!tip] Crack the Core
-> The formal name for fluid signal in the annulus is the **high-intensity zone (HIZ)**. Fissures exist in nearly every worn disc, but only some light up. They may cause pain or mean nothing, and **discography** finds them better than MRI.
+> HIZ = official term; fissures in nearly all degenerated discs, not all visible; pain or incidental; discography more sensitive than MRI
+
+| | Modic 1 | Modic 2 | Modic 3 |
+| --- | --- | --- | --- |
+| Tissue | Edema/inflammation | Fat | Fibrosis/sclerosis |
+| T1 | Dark | Bright | Dark |
+| T2 | Bright | Bright | Dark |
+| STIR | Bright | Dark | Dark |
+| Clinical | Active back pain | Less symptomatic | Unclear |
 
 > [!tip] Crack the Core
-> **Modic 1 is the great discitis mimic.** In Modic 1 the disc is usually **not** bright on T2 and there is **no** paraspinal or epidural soft tissue. If either is present, think infection.
+> Edema → fat → scar. Modic 1 mimics discitis; disc usually not T2 bright, no paraspinal/epidural phlegmon
 
-### Two teenage endplate problems
+- **Schmorl node**: ~75% of people; inferior endplates lower T / upper L spine
+
+> [!tip] Crack the Core
+> Acute Schmorl: edema (T2 bright, T1 dark) → mimics osteomyelitis/fracture; chronic: sclerotic rim
 
 ![[CTC2 p281 d3 crop.jpg|520]]
 
-> **Crack the Core, p. 281:** Left, **Scheuermann disease**: at least three wedged thoracic vertebrae in a row, each with endplate herniations, producing kyphosis. Right, **limbus vertebra**: disc slips under an unfused ring apophysis and leaves a small triangular corner piece that looks like a fracture.
+- Left: Scheuermann (wedged thoracic vertebrae + Schmorl, kyphosis); right: limbus (anterior corner fragment)
 
-Scheuermann kyphosis is defined as more than 40° in the thoracic spine or more than 30° at the thoracolumbar junction; about a quarter also have scoliosis.
+*CTC2 p281*
+
+> [!tip] Crack the Core
+> Scheuermann: ≥3 consecutive wedged vertebrae with Schmorl nodes; teen; kyphosis >40° T or >30° TL; ~25% scoliosis. Limbus: disc under unfused ring apophysis → corner fragment mimics fracture
+
+| | Acute Schmorl | Modic 1 | Discitis-osteo | Limbus |
+| --- | --- | --- | --- | --- |
+| Site | One endplate pit | Both endplates | Both endplates + disc | Anterior corner |
+| Disc | Normal/degenerated | Dark, narrow | T2 bright, enhancing | Normal |
+| Cortex | Focal defect | Intact | Destroyed | Corner ossicle |
+| Soft tissue | None | None | Phlegmon | None |
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: disc contour
 
-### Disc contour
-
-Cover the right two columns and name the contour from the clue, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p882 fig1.jpg\|240]] | **Bulge vs protrusion vs extrusion** | Left: disc margin pushed out all the way around. Middle: a focal bump with a **base wider than its tip**. Right: a focal bump whose **tip is wider than its neck**, like a berry aneurysm. |
-| — | **Asymmetric bulge** | Broad displacement covering **90–180°**. Not a herniation. |
-| — | **Extrusion, craniocaudal** | Disc material **runs up or down behind the vertebral body**, beyond the disc level. |
-| — | **Sequestered fragment** | A piece that has **lost contact** with the parent disc and can wander. |
-| ![[CTC2 p283 d3 crop.jpg\|240]] | **Conjoined nerve root** | Two roots share one sleeve, making an **asymmetric front corner of the dural sac**. Not a fragment. |
+| ![[CR p882 fig1.jpg\|240]] | **Bulge / protrusion / extrusion** | >180° / base > dome / dome > neck |
+| — | **Asymmetric bulge** | 90–180°; not herniation |
+| — | **Craniocaudal extrusion** | Behind vertebral body beyond disc level |
+| — | **Sequestration** | Detached fragment |
+| ![[CTC2 p283 d3 crop.jpg\|240]] | **Conjoined root** | Two roots, one sleeve; asymmetric sac corner |
 
-*Images: Core Radiology 2e, p. 882; Crack the Core Vol 2, p. 283.*
+*CR 2e p882; CTC2 p283*
 
-### Endplate and annulus signals
+## Lookalikes: endplate and annulus
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p281 d1.jpg\|240]] | **High-intensity zone** | Small bright focus in the **back of the annulus** on sagittal T2 (arrows). |
-| — | **Modic 1** | **Edema:** T1 dark, T2 and STIR bright on both sides of a dark, narrowed disc. The type tied to active back pain. |
-| — | **Modic 2** | **Fat:** bright on T1 and T2, **dark on STIR**. Less often painful. |
-| — | **Modic 3** | **Sclerosis:** dark on every sequence. Old, of unclear meaning. |
-| ![[CTC2 p281 d4 crop.jpg\|240]] | **Schmorl node** | A focal pit in **one** endplate filled with disc. Acute ones have edema; old ones have a sclerotic rim. |
-| — | **Discitis-osteomyelitis** | Disc **bright on T2 and enhancing**, endplates **destroyed**, paraspinal or epidural phlegmon. |
+| ![[CTC2 p281 d1.jpg\|240]] | **HIZ** | Posterior annular T2-bright focus |
+| — | **Modic 1** | T1 dark, T2/STIR bright, dark narrow disc |
+| — | **Modic 2** | T1/T2 bright, STIR dark |
+| — | **Modic 3** | Dark all sequences |
+| ![[CTC2 p281 d4 crop.jpg\|240]] | **Schmorl node** | Single endplate pit with disc |
+| — | **Discitis-osteo** | Bright enhancing disc, destroyed endplates, phlegmon |
 
-*Images: Crack the Core Vol 2, p. 281.*
-
----
-
-## Check yourself (about 3 min)
-
-> [!question]- Axial T2 at L4–L5 shows a left subarticular disc covering about 45° of the rim, with a base wider than its dome. Name it and the root.
-> **Left subarticular protrusion compressing the traversing left L5 root.** Under 90° and a wide base make it a protrusion.
-
-> [!question]- At L5–S1, disc material sits in the right foramen with a narrow neck and a wider dome that reaches up behind L5. Name it and the root.
-> **Right foraminal extrusion with upward migration, hitting the exiting right L5 root.**
-
-> [!question]- A patient has C7 radiculopathy. At which disc level do you look first?
-> **C6–C7.** Cervical roots exit above their same-numbered vertebra.
-
-> [!question]- Both endplates around a narrowed, dark L4–L5 disc are T1 dark and T2/STIR bright. No soft tissue mass, disc not T2 bright. Diagnosis?
-> **Modic type 1 (edema).** Infection would give a bright, enhancing disc, destroyed endplates and phlegmon.
-
-> [!question]- The marrow next to an endplate is bright on T1 and T2 but drops out on STIR. Which Modic type?
-> **Modic type 2 (fatty replacement).** Fat suppression removes the signal.
-
-> [!question]- A teenager has thoracic kyphosis with wedging of T7–T10 and multiple endplate herniations. Diagnosis?
-> **Scheuermann disease**, defined by at least three consecutive wedged vertebrae with Schmorl nodes.
+*CTC2 p281*
 
 ---
 
-Want more? Read the full [[Spine - Degenerative spine#3. Bulges and herniations|bulges and herniations]] and [[Spine - Degenerative spine#4. Annular fissure, Modic changes, and Schmorl nodes|fissure, Modic and Schmorl]] sections, or go on to [[Spine - Degenerative spine#5. Posterior structures|posterior structures]].
+## Check yourself
+
+> [!question]- L4–L5 left subarticular, ~45°, base > dome. Name, root?
+> Left subarticular protrusion; traversing L5
+
+> [!question]- L5–S1 right foraminal, narrow neck, extends up behind L5. Name, root?
+> Right foraminal extrusion with cranial migration; exiting L5
+
+> [!question]- C7 radiculopathy. Level?
+> C6–C7
+
+> [!question]- Both L4–L5 endplates T1 dark, T2/STIR bright; disc dark; no soft tissue?
+> Modic 1
+
+> [!question]- Endplate marrow T1/T2 bright, STIR dark?
+> Modic 2
+
+> [!question]- Teen, T7–T10 wedging, multiple endplate herniations?
+> Scheuermann

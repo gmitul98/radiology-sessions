@@ -13,13 +13,13 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 8 of 11*
 
-← [[GI - Stomach|2.7 Stomach]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Large bowel|2.9 Large bowel]] →
+← [[GI - Stomach|2.7 Stomach]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Small bowel - Questions|Practice questions]] · [[GI - Large bowel|2.9 Large bowel]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Small bowel|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Small bowel|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Small bowel - Questions|Question bank (34)]]
 
 > [!summary] If you remember nothing else
 > - **SBO = small bowel >3 cm with a transition point to collapsed bowel.** Adhesions are the most common cause, hernias second. Adhesions are a diagnosis of exclusion: a transition point with nothing at it.
-> - **Closed-loop obstruction never gets missed:** two adjacent transition points, a **C- or U-shaped** fluid-filled loop, **radial vessels**, and the **whirl sign**. High risk of ischemia, so it goes to surgery.
+> - **Closed-loop obstruction:** two adjacent transition points, a **C- or U-shaped** fluid-filled loop, **radial vessels**, and the **whirl sign**. High risk of ischemia, so it goes to surgery.
 > - **Hernia anatomy:** indirect inguinal = **lateral** to the inferior epigastric vessels; direct = **medial** (Hesselbach triangle); femoral = below the inguinal ligament and **compresses the femoral vein**; obturator = between **pectineus and obturator externus** in an elderly woman.
 > - **Left paraduodenal hernia** (fossa of Landzert) = a sac of small bowel between the stomach and pancreas, behind the IMV. **Foramen of Winslow hernia** = bowel in the lesser sac, between IVC and portal vein.
 > - **Gallstone ileus = Rigler triad:** pneumobilia, SBO, ectopic gallstone. **Bouveret** = the stone stuck in the duodenum or pylorus.
@@ -53,7 +53,7 @@ cssclasses: [textbook, sys-gi]
 - The **ligament of Treitz** (suspensory muscle of the duodenum) marks the duodenojejunal junction. You can't see it, but it sits at the far end of D4. **Proximal to it = upper GI bleed; distal = lower GI bleed.**
 
 ### SMA syndrome
-Crack the Core adds a duodenal entity worth knowing here. **D3 is pinched between the SMA and the aorta**, so the stomach, D1 and D2 dilate. It happens after **rapid weight loss**, when the fat pad under the SMA disappears.
+**D3 is pinched between the SMA and the aorta**, so the stomach, D1 and D2 dilate. It happens after **rapid weight loss**, when the fat pad under the SMA disappears.
 
 > [!figure] Figure 18.1
 > ![[CTC1 p287 d4 crop.jpg|520]]
@@ -82,7 +82,7 @@ Dilated small bowel has a short differential on radiographs:
 - **Ascites:** fluid squeezes the ascending colon, descending colon, and rectum (which are not on a mesentery), but gas stays in the transverse and sigmoid colon. Small bowel floats to the middle.
 - **Pitfall:** after a total colectomy or a diversion there is no colonic gas, and the small bowel may be a bit bigger than normal by necessity.
 
-Crack the Core's cartoons are the easiest way to remember obstruction vs ileus:
+Obstruction vs ileus (CTC):
 
 > [!figure] Figure 18.2
 > ![[CTC1 p294 d2 crop.jpg|520]]
@@ -126,7 +126,7 @@ The **small bowel feces sign** is particulate, gas-mixed material in small bowel
 > Small bowel feces sign: axial CT in a patient with SBO. A right lower quadrant small bowel loop (arrow) is filled with gas locules and particulate material. <span class="fig-src">Core Radiology, p. 198</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Simple obstruction is treated with an NG tube**, because the distention comes from swallowed gas plus retained secretions above a single blockage. **Closed-loop obstruction is usually treated with surgery.** Know which one you are looking at.
+> **Simple obstruction is treated with an NG tube**, because the distention comes from swallowed gas plus retained secretions above a single blockage. **Closed-loop obstruction is usually treated with surgery.**
 
 ---
 
@@ -260,7 +260,7 @@ Bowel herniates through the obturator canal, almost always in **elderly women** 
 > Richter hernia: only one wall of the bowel herniates, so the lumen stays open. <span class="fig-src">Crack the Core, p. 292</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Spigelian = "S" for semilunar line.** The exam may call it a "lateral ventral hernia" to throw you. And remember the eponyms: **Amyand = appendix, Littre = Meckel, Richter = one wall.**
+> **Spigelian = "S" for semilunar line.** Also called a "lateral ventral hernia." Eponyms: **Amyand = appendix, Littre = Meckel, Richter = one wall.**
 
 ---
 
@@ -326,7 +326,7 @@ The foramen of Winslow (epiploic foramen) connects the **lesser sac** to the gre
 - **Primary tumors** that obstruct: adenocarcinoma, GIST, carcinoid. **Metastases** to bowel: **melanoma** (a known cause of intussusception), ovarian, and lung cancer.
 - **Lymphoma is a "soft" tumor and rarely obstructs.** Its classic look is **aneurysmal dilatation** of the bowel lumen, though it can look like almost anything.
 
-Crack the Core adds the main small bowel cancers:
+Main small bowel cancers (CTC):
 - **Adenocarcinoma:** most common in the **proximal** small bowel, usually the duodenum. Focal circumferential wall thickening. More common with celiac and Crohn disease. **More likely to obstruct than lymphoma.**
 - **Lymphoma:** usually non-Hodgkin, **favors the ileum**. Higher risk with celiac, Crohn, AIDS, SLE.
 - **Carcinoid:** the classic mesenteric "starburst" with calcification (covered with mesenteric masses in [[GI - Mesentery, peritoneum, and omentum]]).
@@ -379,7 +379,7 @@ Strictures or active inflammation that narrows the lumen are an important cause 
 > Bouveret syndrome then gallstone ileus. Top left: axial contrast-enhanced CT shows a cholecystoduodenal fistula (yellow arrows) and a distended stomach. Top right: oral-contrast-only CT shows contrast filling the fistula (yellow arrow) and a mass outlined by contrast in the duodenum (red arrow), a noncalcified gallstone. Bottom: coronal CT several days later shows new SBO with a subtle noncalcified gallstone in the terminal ileum at the transition point (red arrow), and the fistula (yellow arrow). <span class="fig-src">Core Radiology, p. 204</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic trick: free air (the "Rigler sign") is NOT part of Rigler triad.** The triad is pneumobilia, obstruction, and an ectopic stone. Patients are usually elderly women.
+> **Free air (the "Rigler sign") is NOT part of Rigler triad.** The triad is pneumobilia, obstruction, and an ectopic stone. Patients are usually elderly women.
 
 ---
 
@@ -388,7 +388,7 @@ Strictures or active inflammation that narrows the lumen are an important cause 
 
 Enteritis is inflammation of the small bowel. Its **most common CT sign is wall thickening**, sometimes with mesenteric stranding or free fluid.
 
-On fluoroscopy (fair game on the boards), Crack the Core's three-step approach is: (1) look at the **folds**, (2) look for **loop separation**, (3) look for a **trademark feature**.
+On fluoroscopy, Crack the Core's three-step approach is: (1) look at the **folds**, (2) look for **loop separation**, (3) look for a **trademark feature**.
 
 > [!figure] Figure 18.25
 > ![[CTC1 p284 d1.jpg|520]]
@@ -483,7 +483,7 @@ Complications:
 - **Cavitating mesenteric lymph node syndrome (CMLNS):** very rare. Nodes have low-density, necrotic centers. With villous atrophy and splenic atrophy it is highly specific for celiac.
 
 > [!nextstep] Next step · Crack the Core
-> **Fold reversal is the buzzword.** Other celiac trivia: **iron deficiency anemia**, association with **idiopathic pulmonary hemosiderosis (Lane-Hamilton syndrome)**, **IgA tissue transglutaminase** for screening, and **biopsy is the gold standard** (not barium).
+> **Fold reversal is the buzzword.** Also: **iron deficiency anemia**, association with **idiopathic pulmonary hemosiderosis (Lane-Hamilton syndrome)**, **IgA tissue transglutaminase** for screening, and **biopsy is the gold standard** (not barium).
 
 **Low-density mesenteric nodes** have a short differential:
 
@@ -559,10 +559,10 @@ Crack the Core covers this with bowel trauma. Severe hypotension (trauma, sepsis
 | Other findings | Free air, leaked contrast, mesenteric hematoma, active bleed | **Flat IVC, bright adrenals, dim liver and spleen, persistent nephrograms** |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Direct signs of bowel injury:** spilled oral contrast, active mesenteric bleeding. **Indirect signs:** fat stranding, fluid along the bowel. If a stem asks about oral contrast for suspected injury or leak, the answer is **water-soluble**, never barium.
+> **Direct signs of bowel injury:** spilled oral contrast, active mesenteric bleeding. **Indirect signs:** fat stranding, fluid along the bowel. Oral contrast for suspected injury or leak: **water-soluble**, never barium.
 
 ### Meckel diverticulum
-Not in this Core Radiology section, but common on exams. A **true diverticulum of the distal ileum**, a remnant of the omphalomesenteric duct. **Rule of 2s:** 2% of people, 2 feet from the ileocecal valve, about 2 inches long, 2 types of heterotopic mucosa (gastric and pancreatic), symptoms before age 2. Complications: **bleeding** (from gastric mucosa, seen on a Tc-99m pertechnetate Meckel scan), diverticulitis that mimics appendicitis, intussusception (inverted diverticulum as the lead point), and obstruction.
+Not in this Core Radiology section. A **true diverticulum of the distal ileum**, a remnant of the omphalomesenteric duct. **Rule of 2s:** 2% of people, 2 feet from the ileocecal valve, about 2 inches long, 2 types of heterotopic mucosa (gastric and pancreatic), symptoms before age 2. Complications: **bleeding** (from gastric mucosa, seen on a Tc-99m pertechnetate Meckel scan), diverticulitis that mimics appendicitis, intussusception (inverted diverticulum as the lead point), and obstruction.
 
 > [!pearl] Pearl · Crack the Core
 > **Jejunal diverticula sit on the mesenteric border** and cause **bacterial overgrowth and malabsorption**. A **Meckel diverticulum** sits on the antimesenteric border of the ileum and bleeds because of gastric mucosa.
@@ -670,4 +670,4 @@ Uncommon (0.5–1% of appendectomy specimens). About **half present as acute app
 
 ---
 
-← [[GI - Stomach|2.7 Stomach]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Large bowel|2.9 Large bowel]] →
+← [[GI - Stomach|2.7 Stomach]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Small bowel - Questions|Practice questions]] · [[GI - Large bowel|2.9 Large bowel]] →

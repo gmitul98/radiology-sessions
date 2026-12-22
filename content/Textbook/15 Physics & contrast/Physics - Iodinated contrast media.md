@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-physics]
 ---
 *Chapter 15 · Physics & contrast — section 2 of 4*
 
-← [[Physics - Acute reaction to contrast media|15.1 Acute reaction to contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] →
+← [[Physics - Acute reaction to contrast media|15.1 Acute reaction to contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Iodinated contrast media - Questions|Practice questions]] · [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · [[DXIT/DXIT - Statistics-QA-Safety]] · Index: [[Catalog/CR 15 - Imaging Physics#Iodinated contrast media|Core Rad]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · [[DXIT/DXIT - Statistics-QA-Safety]] · Index: [[Catalog/CR 15 - Imaging Physics#Iodinated contrast media|Core Rad]] · Questions: [[Physics - Iodinated contrast media - Questions|Question bank (22)]]
 
 > [!summary] If you remember nothing else
 > - **Nonionic** agents (iohexol/Omnipaque, iopamidol/Isovue) keep iodine covalently bound and don't dissociate, so they have **fewer side effects** than **ionic** agents (diatrizoate/Gastrografin).
@@ -37,14 +37,13 @@ cssclasses: [textbook, sys-physics]
 ## 1. Types of iodinated contrast
 *Core Rad p. 1199 · CTC pp. 108, 303*
 
-Iodinated contrast is a clear, water-soluble solution that is **excreted by the kidneys**. It can be given **intravascularly, intrathecally, orally, or into a body cavity** (bladder, joint, fistula). Iodine is dense because of its high atomic number, so **the higher the iodine concentration, the denser the contrast looks** on X-ray and CT. *(Standard background: the number in a brand name, e.g. Omnipaque **300**, is the iodine concentration in mg iodine per mL.)*
+Iodinated contrast is a clear, water-soluble solution that is **excreted by the kidneys**. It can be given **intravascularly, intrathecally, orally, or into a body cavity** (bladder, joint, fistula). Iodine is dense because of its high atomic number, so **the higher the iodine concentration, the denser the contrast looks** on X-ray and CT.
 
 <div class="tbl-cap"><b>Table 142.1</b></div>
 
 | | Ionic | Nonionic |
 | --- | --- | --- |
 | Chemistry | Dissociates into charged particles in solution | Iodine covalently bound; **does not dissociate** |
-| Osmolality *(standard background)* | Higher (high-osmolality agents) | Lower (low- or iso-osmolality agents) |
 | Side effects | More | **Fewer** |
 | History | Developed first | Current standard for IV use |
 | Examples | **Diatrizoate (Gastrografin)** | **Iohexol (Omnipaque 140–350)**, **iopamidol (Isovue 370)** |
@@ -63,7 +62,7 @@ Many side effects of contrast come from its **hyperosmolality**, which is why th
 *Core Rad p. 1199 · CTC p. 371*
 
 ### PC-AKI vs CIN
-These two terms are often used interchangeably, but they mean different things.
+Often used interchangeably, but different:
 
 <div class="tbl-cap"><b>Table 142.2</b></div>
 
@@ -87,26 +86,24 @@ These two terms are often used interchangeably, but they mean different things.
 | eGFR (mL/min/1.73 m²) | CIN risk from IV iodinated contrast | Practical approach |
 | --- | --- | --- |
 | **≥45** | Not an independent risk factor | Give contrast |
-| **30–44** | Exceptionally rare | Give contrast; consider hydration in high-risk patients* |
+| **30–44** | Exceptionally rare | Give contrast; consider hydration in high-risk patients |
 | **<30 (not on dialysis), or AKI** | Highest-risk group | Case-by-case risk-benefit decision, minimum dose, IV hydration |
 | **Dialysis (ESRD)** | No kidney left to protect | **Standard dose OK**; watch volume status |
 
-*\*Standard background (ACR–NKF 2020 consensus): prophylactic IV hydration is indicated for eGFR <30 not on dialysis and for AKI, and is optional (case by case) for eGFR 30–44. Core Radiology gives only the eGFR thresholds.*
-
 > [!pitfall] Pitfall · Crack the Core
-> **Contrast allergy is NOT a risk factor for CIN.** This is a favorite trivia trap: allergy and nephropathy are unrelated problems.
+> **Contrast allergy is NOT a risk factor for CIN.**
 
 > [!pearl] Pearl · Crack the Core
-> **CTC's list of "risk factors" for CIN:** pre-existing renal insufficiency, **diabetes** (especially with renal insufficiency), cardiovascular disease with **heart failure**, **dehydration**, and **multiple myeloma**. CTC is openly skeptical that CIN is common at all, which matches Core Rad's "much less common than previously thought."
+> **CTC's list of "risk factors" for CIN:** pre-existing renal insufficiency, **diabetes** (especially with renal insufficiency), cardiovascular disease with **heart failure**, **dehydration**, and **multiple myeloma**. CTC is skeptical that CIN is common.
 
 ### Prevention
 - **Use the smallest dose of contrast possible.**
 - **Hydrate, preferably IV.** IV hydration works better than oral.
 - **Sodium bicarbonate and N-acetylcysteine** were once recommended, but **their benefit has not been proven**.
-- **Patients on chronic dialysis** can generally receive the **standard dose**. The osmotic load increases intravascular volume, so pay attention to fluid status. Dialysis doesn't need to be rescheduled just because of the contrast *(standard background, ACR Manual)*.
+- **Patients on chronic dialysis** can generally receive the **standard dose**. The osmotic load increases intravascular volume, so pay attention to fluid status.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The hydration protocol to know:** IV **0.9% normal saline**, starting **6–12 hours before** and continuing **4–12 hours after** contrast. **Oral hydration does not work as well.**
+> **Hydration protocol:** IV **0.9% normal saline**, starting **6–12 hours before** and continuing **4–12 hours after** contrast. **Oral hydration does not work as well.**
 
 ---
 
@@ -114,7 +111,7 @@ These two terms are often used interchangeably, but they mean different things.
 *Core Rad pp. 1199–1200 · CTC pp. 514–515, 521, 549*
 
 ### Pheochromocytoma
-**Nonionic contrast is safe in patients with pheochromocytoma.** Older studies showed a rise in catecholamines after **high-osmolality** agents, which are no longer used. *(Standard background: no alpha-blockade is needed just to give IV contrast.)*
+**Nonionic contrast is safe in patients with pheochromocytoma.** Older studies showed a rise in catecholamines after **high-osmolality** agents, which are no longer used.
 
 ### Thyroid uptake and I-131
 Iodinated contrast floods the body with stable iodine, which **competes with radioiodine for uptake by the thyroid**.
@@ -122,9 +119,7 @@ Iodinated contrast floods the body with stable iodine, which **competes with rad
 - **If I-131 therapy is planned, avoid iodinated contrast for 1 month beforehand.**
 
 > [!pearl] Pearl · Crack the Core
-> **Iodinated contrast is the "sneaky" thyroid blocker.** Radioiodine uptake is reduced by recent IV contrast, amiodarone, nitrates, and antithyroid drugs. If a patient had a recent contrast CT and needs a thyroid scan, **Tc-99m pertechnetate** (trapped, not organified) is the agent to choose.
-
-*Standard background: pertechnetate enters the thyroid through the same iodide transporter, so a large iodine load can still lower its uptake; it is chosen mainly because it does not depend on organification and imaging is fast.*
+> Radioiodine uptake is reduced by recent IV contrast, amiodarone, nitrates, and antithyroid drugs. If a patient had a recent contrast CT and needs a thyroid scan, **Tc-99m pertechnetate** (trapped, not organified) is the agent to choose.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Parathyroid subtraction imaging is also spoiled by recent iodinated contrast**, because the thyroid tracer used for subtraction won't be taken up properly.
@@ -137,13 +132,11 @@ Metformin lowers hepatic glucose production and increases peripheral glucose upt
 | Patient | What to do with metformin |
 | --- | --- |
 | **Normal renal function**, no AKI | **Continue.** No need to stop |
-| **Multiple comorbidities** (current ACR wording: AKI or eGFR <30)* | **Stop at the time of contrast** and **hold for 48 hours** |
+| **Multiple comorbidities** | **Stop at the time of contrast** and **hold for 48 hours** |
 | Receiving **gadolinium** | **No need to stop** |
 
-*\*Standard background (ACR Manual): metformin is held for 48 hours, and renal function rechecked before restarting, in patients with AKI or eGFR <30; Core Radiology phrases this group as patients with multiple comorbidities.*
-
 > [!pitfall] Pitfall · Crack the Core
-> **Don't confuse the two metformin rules.** For PET, metformin causes **intense, diffuse bowel uptake on FDG (colon > small bowel)**, and most people suggest holding it for **48 hours** before the scan. That's an imaging issue, not a safety issue.
+> **Separate metformin rule for PET:** metformin causes **intense, diffuse bowel uptake on FDG (colon > small bowel)**, and most people suggest holding it for **48 hours** before the scan. That's an imaging issue, not a safety issue.
 
 ### Pregnancy
 - Iodinated contrast **crosses the placenta** and enters the fetal circulation.
@@ -193,8 +186,8 @@ Extravasation is the leak of contrast into the soft tissues at the injection sit
 > [!question]- An outpatient with eGFR 52 needs a contrast CT. He takes metformin. Any precautions?
 > **None needed.** At eGFR ≥45, IV contrast is not an independent risk factor for AKI, and metformin can be continued with normal renal function.
 
-> [!question]- A patient on hemodialysis needs a contrast CTA. Can you give a standard dose, and does dialysis need to be moved up?
-> **Yes, standard dose.** No need to schedule urgent dialysis; just watch the volume status because of the osmotic load.
+> [!question]- A patient on hemodialysis needs a contrast CTA. Can you give a standard dose?
+> **Yes, standard dose.** Watch the volume status because of the osmotic load.
 
 > [!question]- A patient with differentiated thyroid cancer had a contrast chest CT last week. She is scheduled for I-131 ablation tomorrow.
 > **Postpone the I-131.** Stable iodine from the contrast cuts thyroid uptake roughly in half at 1 week; wait about **1 month**.
@@ -213,4 +206,4 @@ Extravasation is the leak of contrast into the soft tissues at the injection sit
 
 ---
 
-← [[Physics - Acute reaction to contrast media|15.1 Acute reaction to contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] →
+← [[Physics - Acute reaction to contrast media|15.1 Acute reaction to contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Iodinated contrast media - Questions|Practice questions]] · [[Physics - Gadolinium-based contrast media|15.3 Gadolinium-based contrast media]] →

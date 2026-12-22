@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 3 of 20*
 
-← [[MSK - Arthritis|13.2 Arthritis]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] →
+← [[MSK - Arthritis|13.2 Arthritis]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone tumors - Questions|Practice questions]] · [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Bone tumors|Core Rad]] · [[Catalog/CTC2 - MSK#4 Aggressive Lesions|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Bone tumors|Core Rad]] · [[Catalog/CTC2 - MSK#4 Aggressive Lesions|CTC]] · Questions: [[MSK - Bone tumors - Questions|Question bank (14)]]
 
 > [!summary] If you remember nothing else
 > - **First question for any bone lesion: aggressive or not?** In real life that decides management; a specific name is often impossible.
@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-msk]
 ## 1. The global approach
 *Core Rad p. 934 · CTC pp. 80, 84*
 
-Bone tumors feel intimidating because there are so many of them with similar names. Core Radiology suggests sorting every bone lesion into **four boxes**, based on two questions: **Does it look aggressive?** and **Does it have features that let me name it?**
+Core Radiology suggests sorting every bone lesion into **four boxes**, based on two questions: **Does it look aggressive?** and **Does it have features that let me name it?**
 
 <div class="tbl-cap"><b>Table 118.1</b></div>
 
@@ -66,10 +66,10 @@ Bone tumors feel intimidating because there are so many of them with similar nam
 - Well circumscribed
 - No endosteal scalloping, no aggressive periosteal reaction, no soft-tissue component
 
-The lesions worth learning by name are the ones in the "I know what it is" column, both benign and malignant. In daily practice, though, most lesions have no specific features, and **management is driven by whether the lesion looks aggressive or not.**
+In daily practice most lesions have no specific features, and **management is driven by whether the lesion looks aggressive or not.**
 
 > [!nextstep] Next step · Crack the Core
-> **In real life bone lesions come in three flavors:** bad (cancer or infection), obviously benign, or hard to tell (follow up). On multiple choice you must pick **one** answer, so they will give you clues. Work through (1) **age** (growth plates open = child; closed without degeneration = young adult; closed with degeneration = over 40), (2) **location** (epiphysis, metaphysis, diaphysis, or an epiphyseal equivalent), and (3) **classic looks**, then ask "**why is it NOT this?**" for each distractor.
+> **Bone lesions fall into three groups:** bad (cancer or infection), obviously benign, or hard to tell (follow up). Work through (1) **age** (growth plates open = child; closed without degeneration = young adult; closed with degeneration = over 40), (2) **location** (epiphysis, metaphysis, diaphysis, or an epiphyseal equivalent), and (3) **classic looks**, then ask "**why is it NOT this?**" for each distractor.
 
 ---
 
@@ -93,7 +93,7 @@ A process that grows **in starts and stops** produces multiple parallel layers, 
 > **Ewing sarcoma** classically shows a **permeative/moth-eaten** diaphyseal lesion with **lamellated (onion-skin)** periosteal reaction and a **soft-tissue mass** (~80%) that rarely calcifies.
 
 ### Very aggressive: sunburst (hair-on-end)
-A **very fast** lesion pushes the periosteum outward as it expands, and each periosteal cell leaves a trail of bone behind it, like **hair on end or a sunburst**.
+A **very fast** lesion pushes the periosteum outward as it expands, and each periosteal cell leaves a trail of bone behind it (**hair-on-end or sunburst**).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **"Reverse zoning" = bad.** Osteosarcoma has denser, more mature matrix in the **center** and less at the periphery, the **opposite of myositis ossificans**, which matures from the outside in.
@@ -124,7 +124,7 @@ When a lesion grows so fast that the periosteum can't lay down visible bone exce
 The **zone of transition** is the boundary between normal and abnormal bone. A **sharp, narrow** zone means the bone had time to wall the lesion off, so it is growing slowly. A **wide** zone means fast growth and a more aggressive lesion.
 
 > [!pearl] Pearl · Crack the Core
-> **The wide zone of transition is the best single sign of an aggressive lesion** (Helms). Practical test: **can you trace the edge with a pencil?** If yes, it's probably benign. If the edge is blurry or fades gradually, think aggressive (tumor or infection). Bones only know two things: make bone and destroy bone, and a sclerotic margin is the bone having time to respond.
+> **The wide zone of transition is the best single sign of an aggressive lesion** (Helms). Practical test: **can you trace the edge with a pencil?** If yes, it's probably benign. If the edge is blurry or fades gradually, think aggressive (tumor or infection).
 
 ### Lodwick classification
 - **Type 1 – Geographic:** a thin zone of transition; the margin may be sclerotic or simply well defined.
@@ -169,7 +169,7 @@ Matrix is the new material the tumor makes. Its look tells you what kind of tiss
 | **Ground glass** | Hazy, blurred trabeculae | Fibrous dysplasia |
 
 > [!pearl] Pearl · Crack the Core
-> **"Long lesion in a long bone with ground-glass matrix" = fibrous dysplasia.** Watch for the trick wording "**lytic lesion with a hazy matrix**" — same answer. Helms' discriminator: **no periosteal reaction and no pain.**
+> **"Long lesion in a long bone with ground-glass matrix" = fibrous dysplasia.** "**Lytic lesion with a hazy matrix**" = same answer. Helms' discriminator: **no periosteal reaction and no pain.**
 
 > [!pearl] Pearl · Crack the Core
 > **If a cartilage tumor is shown on CT, expect chondroid matrix ("arcs and rings").** **Enchondroma vs low-grade chondrosarcoma** — favor chondrosarcoma with **pain, cortical destruction, endosteal scalloping >2/3 of the cortex, size >5 cm, or a changing matrix**.
@@ -179,7 +179,7 @@ Matrix is the new material the tumor makes. Its look tells you what kind of tiss
 ## 5. Unique features
 *Core Rad p. 936 · CTC pp. 82, 94*
 
-Some lesions have one feature that nearly gives the answer away:
+Some lesions have one near-diagnostic feature:
 - **Fallen-fragment sign:** a piece of cortex lying in the dependent part of a lesion = **simple (unicameral) bone cyst with a pathologic fracture**. It proves the lesion is fluid-filled.
 - **Aneurysmal, expansile appearance** → **aneurysmal bone cyst**.
 - **Distal clavicle resorption or tumoral calcinosis** elsewhere → **hyperparathyroidism**, which makes **brown tumors**.
@@ -252,8 +252,8 @@ Age is the most powerful filter for an aggressive lytic lesion:
 > **Fibrous dysplasia.**
 
 > [!question]- An older patient's vertebra looks permeative, but the coarse striations extend to the cortex and the lesion is otherwise unremarkable.
-> **Pseudopermeative pattern** — **osteoporosis or hemangioma**, both benign. A true permeative lesion does not behave this way.
+> **Pseudopermeative pattern** — **osteoporosis or hemangioma**, both benign.
 
 ---
 
-← [[MSK - Arthritis|13.2 Arthritis]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] →
+← [[MSK - Arthritis|13.2 Arthritis]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Bone tumors - Questions|Practice questions]] · [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] →

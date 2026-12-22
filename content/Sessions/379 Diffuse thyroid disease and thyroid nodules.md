@@ -7,154 +7,147 @@ id: M282
 system: Head & Neck
 topics: ["Diffuse thyroid disease", "Thyroid nodules"]
 parts: [B295, B296]
-minutes: 13
+minutes: 9
 knowledge: "[[Head & Neck - Thyroid and parathyroid]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Diffuse thyroid disease and thyroid nodules
+# Head & Neck: Diffuse thyroid disease, thyroid nodules
 
-⏱ about 13 minutes · Session 379 of 398 · Thu Jun 8, 2028 · Full notes: [[Head & Neck - Thyroid and parathyroid#1. Diffuse thyroid disease|Diffuse thyroid disease]] · [[Head & Neck - Thyroid and parathyroid#2. Thyroid nodules|Thyroid nodules]]
+Session 379 of 398 · Thu Jun 8, 2028 · ~9 min · Notes: [[Head & Neck - Thyroid and parathyroid#1. Diffuse thyroid disease|Diffuse thyroid disease]] · [[Head & Neck - Thyroid and parathyroid#2. Thyroid nodules|Thyroid nodules]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 30-year-old woman has palpitations, weight loss, and a diffusely enlarged thyroid. Color Doppler ultrasound of one lobe:
+**Case 1.** Color Doppler US, thyroid lobe.
 
 ![[CR p856 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the color flow.
-2. What is the diagnosis, and what is the sign called?
-3. Which labs and nuclear medicine result fit?
+Flow? Dx, sign name? Labs and uptake?
 
-> [!success]- Answer (tap to open)
-> **Graves disease.**
-> 1. Color fills **almost the entire lobe**: markedly increased flow.
-> 2. The **"thyroid inferno"**, from arteriovenous shunting and enlarged vessels. On grayscale the gland is big, coarse, and lobulated.
-> 3. **Low TSH**, TSH-receptor antibodies, and **high I-123 uptake** (about 50–80%). Grayscale overlaps with Hashimoto, so always check the labs.
+> [!success]- Answer
+> **Graves disease**
+> - Markedly increased flow filling the lobe
+> - **Thyroid inferno** (AV shunting, enlarged vessels); grayscale enlarged, coarse, lobulated
+> - Low TSH; I-123 uptake high (~50–80%), prominent pyramidal lobe
+> - Grayscale overlaps Hashimoto → check labs
 >
-> *Image: Core Radiology 2e, p. 856*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/thyroid-inferno-graves-disease-2)
+> *CR 2e p856* · [Radiopaedia](https://radiopaedia.org/cases/thyroid-inferno-graves-disease-2)
 
 ---
 
-## The one idea (about 1 min)
+## Diffuse thyroid disease
 
-Grayscale ultrasound alone rarely settles a thyroid question.
+| | Graves | Hashimoto | Subacute (de Quervain) | Riedel |
+| --- | --- | --- | --- | --- |
+| Clinical | Hyperthyroid | Hypothyroid (eventually) | Painful; hyper → hypo | Hard neck, compression |
+| Size | Enlarged | Enlarged → atrophic | Normal/enlarged | Enlarged, hard |
+| Echotexture | Coarse, lobulated | Micronodular, giraffe skin, thick isthmus | Patchy hypoechoic | Hypoechoic, fibrotic |
+| Doppler | Inferno | Normal–↑ | Normal–↓ | ↓ |
+| I-123 | High | Variable–low | Low | Low |
+| Risk | Orbitopathy | Lymphoma | Resolves | IgG4 disease |
 
-- For a **diffusely abnormal gland**, grayscale is **nonspecific**; **Doppler, symptoms, and labs** separate the diseases. **Lots of flow and hyperthyroid = Graves. Painful gland with low flow after a viral illness = de Quervain. Micronodular gland with a thick isthmus, drifting hypothyroid = Hashimoto.**
-- For a **nodule**, **no single feature proves it benign or malignant**. The ATA approach combines the **pattern** with the **size** to decide on FNA.
-
-> [!tip] Crack the Core
-> Hashimoto has two classic looks: **"giraffe skin"** (heterogeneous bands) and **"white knights"** (uniformly bright benign regenerative nodules). It raises the risk of **primary thyroid lymphoma**.
-
----
-
-## Diffuse thyroid disease (about 3 min)
+- **Hashimoto**: autoimmune (anti-Tg, anti-TPO); commonest hypothyroidism (iodine-sufficient); lab diagnosis
+- **Graves**: TSH-receptor stimulation; commonest hyperthyroidism; orbitopathy spares tendons, painless
+- **De Quervain**: granulomatous, likely viral; commonest painful thyroid; nodes; follicle rupture → transient hyper → hypo → recovery; steroids; painless postpartum variant
+- **Riedel**: IgG4 fibrosis, middle-aged women; compresses trachea, esophagus, RLN; dark on all MRI
+- **Acute suppurative**: bacterial ± abscess; child → left piriform sinus fistula (4th pouch)
+- **Multinodular gland**: mixed cystic/solid nodules; N. America goiter = multinodular or Graves; worldwide iodine deficiency
 
 ![[CTC1 p486 d1.jpg|520]]
 
-*Hashimoto: banded "giraffe skin" in the top panel, and a uniformly bright "white knight" regenerative nodule in the bottom panel.*
+- Hashimoto: giraffe skin (top), white knight regenerative nodule (bottom)
 
-### Course of de Quervain
-
-Follicles break and spill hormone (**transient hyperthyroidism**), then stores run out (**hypothyroidism**), then usually recovery. Treatment is **steroids**. A **painless postpartum** version also exists.
+*CTC1 p486*
 
 > [!tip] Crack the Core
-> **Level VI (Delphian) nodes** are often enlarged with Hashimoto. On a test, though, a suspicious Delphian node points to **laryngeal cancer**.
+> Hashimoto: giraffe skin + white knights; hyper → hypo as it burns out; ↑ primary thyroid lymphoma
 
-**Multinodular gland:** an enlarged thyroid full of mixed cystic and solid nodules. In North America, goiter is usually multinodular or Graves; worldwide, iodine deficiency.
+> [!tip] Crack the Core
+> Delphian (VI) nodes enlarged in Hashimoto; on exam suspicious Delphian node → laryngeal cancer
+
+> [!tip] Crack the Core
+> Painful thyroid after URI, low uptake in hyper phase = de Quervain (vs Graves)
+
+> [!tip] Crack the Core
+> Recurrent left thyroid abscess in child → piriform sinus fistula
 
 ---
 
-## Thyroid nodules (about 3 min)
+## Thyroid nodules
 
-A multinodular gland leads straight to the nodule question. Pattern first: **microcalcifications, a dark nodule with irregular edges, and taller-than-wide shape** are high suspicion. A dark nodule with smooth edges is intermediate. Bright or isoechoic solid nodules, **spongiform** nodules, and mostly cystic nodules with an off-center solid part are low or very low.
+- No single US feature definitive; **ATA**: pattern + size → FNA
+- **High**: microcalcifications; hypoechoic + irregular margins; taller than wide
+- **Intermediate**: hypoechoic, smooth
+- **Low/very low**: hyper/isoechoic solid smooth; spongiform; partially cystic with eccentric solid part
 
-> [!tip] Crack the Core
-> **Microcalcifications have the best specificity and PPV** for cancer and are the papillary hallmark. **Solid composition is the most sensitive** feature. **Comet-tail artifact means a colloid nodule.** Size doesn't predict cancer; pattern drives the decision.
-
-### More fine print
-
-| Clue | Leans |
-| --- | --- |
-| **Complete halo, peripheral flow** | Benign |
-| **Central flow** | Malignant |
-| Macrocalcification in a **single** nodule | Raises risk (commonest calcium in **medullary**) |
-| Macrocalcification in a **multinodular** gland | Lower risk |
-| **Solid → cystic** over time | Benign degeneration |
-| **More nodules** | Lower cancer risk **per nodule** |
-| **Cold on I-123** | Usually benign, but about 15% are cancer |
-| **Hot on I-123** (toxic adenoma) | Almost never cancer; rest of gland suppressed |
-
-> [!tip] Crack the Core
-> A **peripheral halo and peripheral flow lean benign; central flow leans malignant.** A cold nodule still needs workup because a meaningful minority are cancer.
-
-### The incidental nodule on CT or MRI
-
-If a nodule seen on CT or MRI has **no suspicious features** (no invasion, no abnormal nodes):
-- **Under 35:** ultrasound if **1 cm or larger**.
-- **35 or older:** ultrasound if **1.5 cm or larger**.
-- Smaller: no workup.
-
----
-
-## Lookalikes (about 3 min)
-
-### The diffuse gland
-
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
+| Feature | Malignant | Benign |
 | --- | --- | --- |
-| ![[CR p856 fig2.jpg\|240]] | **Graves (grayscale)** | Diffusely enlarged, **coarse** lobe. Grayscale alone can't separate it from Hashimoto. |
-| ![[CTC1 p486 d1.jpg\|240]] | **Hashimoto** | **Giraffe skin** (top) and a **white knight** nodule (bottom); thick isthmus; atrophic at the end. |
-| ![[CR p857 fig2.jpg\|240]] | **Subacute (de Quervain)** | Patchy, ill-defined dark areas with **no increase in flow**. **Painful** after a viral illness; **low uptake**. |
-| — | **Riedel thyroiditis** | IgG4-related fibrosis: a **hard gland that compresses** trachea, esophagus, or recurrent laryngeal nerve; low flow, low uptake, **dark on all MRI sequences**. |
-| — | **Acute suppurative thyroiditis** | True bacterial infection, can abscess. In a child, think **left piriform sinus fistula** (4th pouch). |
+| Composition | Solid | Cystic, spongiform |
+| Echogenicity | Hypoechoic | Iso/hyperechoic |
+| Margin/shape | Irregular, microlobulated, taller than wide | Smooth, complete halo |
+| Foci | Microcalcifications | Comet tail (colloid) |
+| Flow | Central | Peripheral |
 
-*Images: Core Radiology 2e, pp. 856–857; Crack the Core Vol 1, p. 486.*
+> [!tip] Crack the Core
+> Microcalcifications: highest specificity/PPV (papillary hallmark). Solid: most sensitive. Comet tail = colloid. Size does not predict malignancy
 
-### Nodules, worrying or reassuring
+> [!tip] Crack the Core
+> Macrocalcification: commonest Ca in medullary; ↑ risk in solitary nodule, not in multinodular gland. Cold on I-123: usually benign, ~15% cancer
 
-| Image | Pattern | What gives it away |
+**Incidental CT/MRI nodule** (no invasion, no abnormal nodes; ACR)
+- Under 35: US if ≥1 cm
+- ≥35: US if ≥1.5 cm
+- Smaller: no workup
+
+---
+
+## Lookalikes: diffuse gland
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p858 fig2.jpg\|240]] | **High suspicion (papillary cancer)** | Solid, **hypoechoic**, **irregular** border (calipers); the transverse view showed punctate calcifications. |
-| — | **White knight (Hashimoto)** | A **uniformly bright** regenerative nodule in a giraffe-skin gland (bottom panel of the Hashimoto image above); benign. |
-| — | **Colloid nodule** | **Comet-tail** artifact; very common, benign. Doubt the label if you see microcalcifications, internal flow, or solid tissue. |
-| — | **Spongiform nodule** | Many tiny cysts like a sponge; very low risk. |
-| — | **Pure cyst** | No solid part; likely benign. |
+| ![[CR p856 fig2.jpg\|240]] | **Graves (grayscale)** | Enlarged, coarse; overlaps Hashimoto |
+| ![[CTC1 p486 d1.jpg\|240]] | **Hashimoto** | Giraffe skin, white knight |
+| ![[CR p857 fig2.jpg\|240]] | **De Quervain** | Patchy hypoechoic, no ↑ flow; painful; low uptake |
+| — | **Riedel** | Hard, compressive; low flow, uptake; dark MRI |
+| — | **Acute suppurative** | Abscess; child → piriform sinus fistula |
 
-*Image: Core Radiology 2e, p. 858.*
+*CR 2e pp856–857 · CTC1 p486*
 
----
+## Lookalikes: nodules
 
-## Check yourself (about 2 min)
+| Image | Pattern | Discriminator |
+| --- | --- | --- |
+| ![[CR p858 fig2.jpg\|240]] | **High suspicion (papillary)** | Solid, hypoechoic, irregular; punctate Ca |
+| — | **White knight** | Uniform bright nodule in Hashimoto |
+| — | **Colloid** | Comet tail |
+| — | **Spongiform** | Microcystic; very low risk |
+| — | **Pure cyst** | No solid part |
 
-> [!question]- A woman has a tender thyroid three weeks after a cold. Ultrasound shows patchy hypoechoic areas with low flow. Diagnosis and uptake?
-> **Subacute (de Quervain) thyroiditis**, with **low** uptake in the hyperthyroid phase.
-
-> [!question]- A hypothyroid woman with a micronodular gland develops a fast-growing solid mass. What do you worry about?
-> **Primary thyroid lymphoma** on a background of Hashimoto.
-
-> [!question]- A child has a second left-sided thyroid abscess. What should imaging look for?
-> **A piriform sinus fistula** (4th branchial pouch anomaly).
-
-> [!question]- A 50-year-old has a 1.2 cm thyroid nodule on chest CT with no suspicious features. Next step?
-> **Nothing.** At 35 or older the threshold for ultrasound is 1.5 cm.
-
-> [!question]- Which ultrasound feature has the highest specificity for thyroid cancer?
-> **Microcalcifications.**
-
-> [!question]- A nodule shows bright echogenic foci with comet-tail artifact. What is it?
-> **A benign colloid nodule.**
+*CR 2e p858*
 
 ---
 
-Want more? Read the full [[Head & Neck - Thyroid and parathyroid#1. Diffuse thyroid disease|diffuse thyroid disease]] and [[Head & Neck - Thyroid and parathyroid#2. Thyroid nodules|thyroid nodules]] sections, or go on to [[Head & Neck - Thyroid and parathyroid#3. Thyroid cancer|thyroid cancer]].
+## Check yourself
+
+> [!question]- Tender thyroid after a cold; patchy hypoechoic, low flow. Dx; uptake?
+> De Quervain; low
+
+> [!question]- Hypothyroid micronodular gland, new fast-growing mass?
+> Primary thyroid lymphoma (Hashimoto)
+
+> [!question]- Child, second left thyroid abscess. Look for?
+> Piriform sinus fistula
+
+> [!question]- 50-year-old, 1.2 cm bland nodule on CT. Next?
+> Nothing (threshold 1.5 cm at ≥35)
+
+> [!question]- Most specific US feature for cancer?
+> Microcalcifications
+
+> [!question]- Echogenic foci with comet tail?
+> Colloid nodule

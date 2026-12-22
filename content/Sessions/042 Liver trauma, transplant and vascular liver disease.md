@@ -7,190 +7,160 @@ id: M034
 system: GI
 topics: ["Liver trauma", "Liver transplant", "Vascular liver disease"]
 parts: [B126, B127, B128]
-minutes: 18
+minutes: 12
 knowledge: "[[GI - Liver]]"
 done: false
 tags: [radiology/session, radiology/gi]
 ---
 
-# GI: Liver trauma, transplant and vascular liver disease
+# GI: Liver trauma, transplant, vascular liver disease
 
-⏱ about 18 minutes · Session 42 of 398 · Fri Feb 5, 2027 · Full notes: [[GI - Liver#9. Liver trauma|Liver trauma]] · [[GI - Liver#10. Liver transplant|Liver transplant]] · [[GI - Liver#11. Vascular liver disease|Vascular liver disease]]
+Session 42 of 398 · Fri Feb 5, 2027 · ~12 min · Notes: [[GI - Liver#9. Liver trauma|Liver trauma]] · [[GI - Liver#10. Liver transplant|Liver transplant]] · [[GI - Liver#11. Vascular liver disease|Vascular liver disease]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A driver in a high-speed collision arrives hemodynamically stable. CT angiogram (left) and portal venous phase CT (right):
+**Case 1.** Trauma; CTA (L), portal venous phase (R).
 
 ![[CR p120 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the crescent of fluid along the right lobe (left image, yellow arrows)?
-2. What are the dark branching areas in the right lobe (right image, yellow arrow)?
-3. What is the red arrow pointing to?
-4. Is there active bleeding on these images?
+Crescent along right lobe (yellow, L)? Dark branching areas (yellow, R)? Red arrow? Active bleeding?
 
-> [!success]- Answer (tap to open)
-> **Blunt liver injury: subcapsular hematoma plus lacerations.**
-> 1. A large **subcapsular hematoma**, a lens of blood flattening the liver surface.
-> 2. **Lacerations**: irregular, linear and geographic low-density bands in the right lobe.
-> 3. A big **right chest wall hematoma**.
-> 4. **No.** There is no contrast blush. Active bleeding contained in the liver would make it **at least grade III**; bleeding spilling into the peritoneum, **grade IV**.
+> [!success]- Answer
+> **Subcapsular hematoma + lacerations**
+> - Left: large subcapsular hematoma
+> - Right: geographic/linear hypodense lacerations
+> - Red arrow: right chest wall hematoma
+> - No extravasation; contained active bleeding → ≥ grade III; into peritoneum → grade IV
 >
-> *Image: Core Radiology 2e, p. 120*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/subcapsular-liver-hematoma)
+> *CR 2e p120* · [Radiopaedia](https://radiopaedia.org/cases/subcapsular-liver-hematoma)
 
-### Case 2
-
-A young adult has slowly worsening ascites and abnormal liver tests. Axial contrast-enhanced CT:
+**Case 2.** Contrast CT.
 
 ![[CR p121 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which part of the liver is enlarged (yellow arrows)?
-2. What is the patchy bright enhancement at the periphery (red arrows)?
-3. What is the diagnosis?
-4. Why does that part of the liver survive and grow?
+Enlarged part (yellow)? Peripheral enhancement (red)? Dx? Why does that part survive?
 
-> [!success]- Answer (tap to open)
-> **Chronic Budd-Chiari syndrome.**
-> 1. The **caudate lobe** is massive (the right posterior segment is large too), while the left lobe and right anterior segments are shrunken.
-> 2. **Collateral venous drainage** at the liver edge, seen as geographic peripheral enhancement.
-> 3. **Budd-Chiari**: hepatic venous outflow obstruction. This case was a rare **congenital** form.
-> 4. The **caudate drains straight into the IVC** through its own small veins, so it escapes the block and hypertrophies.
+> [!success]- Answer
+> **Chronic Budd-Chiari** (congenital form)
+> - **Caudate** massive + right posterior segment; left lobe + right anterior atrophic
+> - Geographic peripheral enhancement = collateral venous drainage
+> - Hepatic venous outflow obstruction
+> - Caudate drains **directly to IVC** → spared, hypertrophies
 >
-> *Image: Core Radiology 2e, p. 121*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/budd-chiari-syndrome-13)
+> *CR 2e p121* · [Radiopaedia](https://radiopaedia.org/cases/budd-chiari-syndrome-13)
 
 ---
 
-## The one idea (about 1 min)
+## Liver trauma
 
-**The liver's vessels decide how much trouble it is in.** In trauma, **vascular injury** pushes the grade up fastest. In a transplant, the **hepatic artery** is the vessel you protect, because it alone feeds the bile ducts. In congestion, you ask **where the outflowing blood is stuck**: hepatic veins, tiny venules, or the right heart.
+- **2nd** most injured solid organ in blunt trauma (after spleen); **AAST 2018**
 
----
-
-## Liver trauma (about 3 min)
-
-The liver is the **second most often injured solid organ** in blunt trauma, after the spleen. Grading uses the **2018 AAST scale**, and the CT rules mirror the spleen's: measure the **hematoma**, the **laceration depth**, and look hard for **vascular injury**.
-
-| Grade | What gives it away |
+| Grade | Findings |
 | --- | --- |
-| **I** | Subcapsular hematoma under **10%** of the surface; laceration **under 1 cm** deep. |
-| **II** | Subcapsular hematoma **10–50%**; parenchymal hematoma under 10 cm; laceration **1–3 cm**. |
-| **III** | Subcapsular hematoma **over 50%** or **ruptured**; laceration **over 3 cm**; **any vascular injury inside the liver** (pseudoaneurysm, AV fistula) or contained active bleeding. |
-| **IV** | **25–75% of a lobe** disrupted, or **active bleeding out into the peritoneum**. |
-| **V** | **Over 75% of a lobe** disrupted, or injury to the **retrohepatic IVC or central hepatic veins**. |
+| **I** | Subcapsular <10%; laceration <1 cm |
+| **II** | Subcapsular 10–50%; intraparenchymal <10 cm; laceration 1–3 cm |
+| **III** | Subcapsular >50% or ruptured; laceration >3 cm; **any intraparenchymal vascular injury** (PSA, AVF) or contained active bleed |
+| **IV** | 25–75% of a lobe disrupted; **active bleed into peritoneum** |
+| **V** | >75% of a lobe; **retrohepatic IVC / central hepatic vein** injury |
 
-Two practical rules:
-- **Several injuries: go up one grade, but only as far as grade III.**
-- AAST doesn't handle **bile duct injury** well; if you suspect a leak, get a **HIDA scan** or an **Eovist MRI**.
-
-**Contained vs free bleeding** is the pair people mix up. Both show contrast blush. **Inside the liver** (or a pseudoaneurysm) stops at **grade III**. Blush that **escapes into the peritoneal cavity** is **grade IV**.
+- Multiple injuries → **+1 grade, up to III**
+- Bile duct injury poorly graded → **HIDA** or **Eovist MRI**
 
 > [!tip] Crack the Core
-> **Bare area injuries can bleed into the retroperitoneum**, not the peritoneum. Trauma CT uses the **portal venous phase** so the normally striped arterial-phase spleen isn't mistaken for a laceration.
+> **Bare area** injury → retroperitoneal bleed. Trauma CT in **portal venous phase** (avoids striped arterial spleen mimicking laceration)
 
 ---
 
-## Liver transplant (about 3 min)
+## Liver transplant
 
-When a liver is replaced, the artery becomes even more important. **In a transplanted liver, the hepatic artery is the only blood supply to the bile ducts**, so an arterial problem shows up as a **biliary** problem.
-
-- **Most common vascular complication:** **hepatic artery thrombosis.**
-- **Most common biliary complication:** **stricture.**
-
-> [!tip] Crack the Core
-> **The hepatic artery is king.** Thrombosis leads to **bile duct necrosis**. It comes **early (under 15 days)** or **late** (years later, with chronic rejection and sepsis). A **tardus-parvus** trace is more often **stenosis** than thrombosis.
-
-Other complications: portal vein or IVC/hepatic vein stenosis or thrombosis, arterial pseudoaneurysm, abscess, splenic infarct, hepatitis, and recurrent tumor or PSC. **PTLD** risk is highest in **renal** transplant recipients, and it can appear far from the transplanted organ.
-
-### Who gets a transplant for HCC: the Milan criteria
-
-- **One tumor under 5 cm**, or **up to three, each under 3 cm**
-- **No spread outside the liver**
-- **No major vascular invasion**
+- **Hepatic artery = only bile duct supply** → arterial problem = biliary problem
+- Most common vascular complication: **HAT**; biliary: **stricture**
+- Others: HA stenosis/PSA, PV or IVC/HV stenosis/thrombosis, abscess, hematoma, hepatitis, splenic infarct, recurrent tumor/PSC, **PTLD**
+- Normal post-op: periportal edema, little ascites, right effusion, small perihepatic hematoma
 
 > [!tip] Crack the Core
-> Trivia set: **hepatitis C** is the top indication. Adults usually get a **right lobe (5–8)**, children a **left lateral segment (2–3)**. Four anastomoses: **IVC, hepatic artery, portal vein, bile duct**. **Portal hypertension is not a contraindication**; extrahepatic cancer, advanced heart or lung disease, and active substance abuse are. A graft can double in size in about 3 weeks.
+> **HA is king**: HAT → biliary necrosis; early (<15 d) or late (years; chronic rejection, sepsis). **Tardus-parvus** usually = **stenosis** > thrombosis
+
+- **PTLD**: EBV-driven lymphoma; **renal** recipients highest risk; anywhere; nonspecific → **reduce immunosuppression**
+
+**Milan criteria (HCC)**
+
+- 1 tumor <5 cm **or** ≤3 tumors each <3 cm
+- No extrahepatic spread, no major vascular invasion
+
+> [!tip] Crack the Core
+> **Hep C** = top indication. Adult: **right lobe (5–8)**; child: **left lateral (2–3)**. 4 anastomoses: IVC, HA, PV, CBD. Liver doubles in ~3 wk
+>
+> **Portal HTN not a contraindication**; extrahepatic cancer, advanced cardiopulmonary disease, active substance abuse are
 
 ---
 
-## Vascular liver disease (about 3 min)
+## Vascular liver disease
 
-Outflow problems come next. Budd-Chiari (hepatic veins or IVC), **veno-occlusive disease** (tiny venules) and **passive congestion** (right heart) can all give a swollen, mottled **nutmeg liver** with ascites, so the vessels and the caudate decide.
+| | Budd-Chiari | VOD (SOS) | Passive congestion |
+| --- | --- | --- | --- |
+| Block | Hepatic veins/IVC | Small venules | Right heart |
+| Hepatic veins | Thrombosed, no flow | **Patent, narrow** | **Dilated**, contrast reflux |
+| Caudate | **Spared, hypertrophied** | Not spared | Not spared |
+| Setting | **Pregnancy**, hypercoagulable | Stem cell transplant, chemo, RT | CHF, constriction, TR |
 
-**Acute Budd-Chiari:** the triad of **hepatomegaly, ascites and pain**; **no flow** or clot in the hepatic veins or IVC; **flip-flop** enhancement (center bright early and dark late, periphery the reverse); **caudate spared**. Classic history: **pregnancy** or another hypercoagulable state. Venography shows **spider web** collaterals.
+- **Acute BC**: hepatomegaly + ascites + pain; **flip-flop** enhancement (center bright early, periphery late); **spider web** collaterals on venography
+- **Chronic BC**: caudate hypertrophy, peripheral atrophy, large regenerative nodules
+- VOD: portal Doppler slow/reversed/to-and-fro
+- Post-SCT: **right HV <0.45 cm → VOD**; **small bowel wall thickening → GVHD**
 
 > [!tip] Crack the Core
-> **Regenerative nodules in Budd-Chiari can mimic multifocal HCC.** Many nodules that are **T1 bright and T2 dark or iso** favor benign regeneration; HCC is usually T2 bright.
-
-**VOD vs graft-versus-host disease:** both follow stem cell transplant. A **right hepatic vein under 0.45 cm** favors **VOD**; **small bowel wall thickening** favors **GVHD**.
+> BC regenerative nodules mimic multifocal HCC: many **T1 bright, T2 dark/iso** → benign; HCC usually T2 bright
 
 > [!tip] Crack the Core
-> **Nutmeg liver list:** Budd-Chiari, veno-occlusive disease, right heart failure, constrictive pericarditis.
+> **Nutmeg liver**: Budd-Chiari, VOD, right heart failure, constrictive pericarditis
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: congested liver / post-transplant
 
-### After the transplant
-
-| Image | Finding | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Expected post-op findings** | Periportal edema, a little ascites, a **right pleural effusion**, a small perihepatic hematoma. Leave them alone. |
-| — | **Hepatic artery thrombosis** | No arterial flow; often heralded by **loss of diastolic flow**, then damped peaks. Bile duct necrosis follows. |
-| — | **Hepatic artery stenosis** | **Tardus-parvus** waveform downstream of the narrowing. |
-| — | **Biliary stricture or leak** | The commonest biliary problem; think of the artery as a cause. |
-| — | **PTLD** | **EBV-driven lymphoma**, anywhere in the body, nonspecific look. Treated by **reducing immunosuppression**. |
+| ![[CR p121 fig1.jpg\|240]] | **Budd-Chiari** | HV/IVC occluded; caudate spared, big |
+| — | **VOD** | Main HVs patent but narrow; caudate not spared; post-SCT |
+| — | **Passive congestion** | Dilated IVC/HVs; arterial-phase reflux from RA |
+| — | **Peliosis** | Central → outward enhancement (reverse of hemangioma); steroids, OCP, HIV, transplant, Bartonella |
+| — | **HA stenosis (transplant)** | Tardus-parvus |
+| — | **PTLD** | EBV lymphoma anywhere; ↓ immunosuppression |
 
-### The congested liver
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p121 fig1.jpg\|240]] | **Budd-Chiari** | Hepatic veins or IVC **thrombosed or absent**; **caudate spared and enlarged**. |
-| — | **Veno-occlusive disease** | **Main hepatic veins patent but narrow**; **caudate not spared**; after **stem cell transplant**, chemo or radiation. Portal flow may be slow, reversed or to-and-fro. |
-| — | **Passive hepatic congestion** | **Dilated IVC and hepatic veins**; contrast **refluxes from the right atrium** into them on arterial phase; heart failure, constrictive pericarditis, TR. |
-| — | **Peliosis hepatis** | Blood-filled spaces with **central enhancement spreading outward** (the reverse of a hemangioma); anabolic steroids, OCPs, HIV, transplant, Bartonella. |
-
-*Image: Core Radiology 2e, p. 121.*
+*CR 2e p121*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- A liver pseudoaneurysm after blunt trauma, with no other injury. Minimum grade?
-> **Grade III** (any intraparenchymal vascular injury).
+> [!question]- Isolated post-traumatic liver pseudoaneurysm. Minimum grade?
+> III
 
-> [!question]- Active contrast extravasation from the liver into the peritoneal cavity. Grade?
-> **Grade IV.**
+> [!question]- Liver extravasation into peritoneal cavity. Grade?
+> IV
 
-> [!question]- After a liver laceration, the patient's bilirubin rises and fluid builds around the liver. Which test?
-> **HIDA scan** or **Eovist MRI** to look for a bile leak.
+> [!question]- Post-laceration rising bilirubin, perihepatic fluid. Test?
+> HIDA or Eovist MRI (bile leak)
 
-> [!question]- Five days after transplant, the hepatic artery has lost its diastolic flow. Why worry?
-> It is the first step toward **hepatic artery thrombosis**, and the artery is the bile ducts' **only** blood supply.
+> [!question]- Day 5 post-transplant hepatic artery thrombosis. Why worry?
+> HA = only biliary supply → bile duct necrosis
 
-> [!question]- A patient with cirrhosis has two HCCs, 2.5 cm and 2 cm, no vascular invasion or spread. Within Milan criteria?
-> **Yes.** Up to three tumors, each under 3 cm, qualify.
+> [!question]- Cirrhosis, HCCs 2.5 cm + 2 cm, no invasion/spread. Milan?
+> Yes (≤3, each <3 cm)
 
-> [!question]- A transplant recipient develops a new mass with nodes a year later. Which diagnosis must you raise, and how is it treated?
-> **PTLD**; first-line management is **lowering immunosuppression**.
+> [!question]- Transplant recipient, new mass + nodes at 1 year. Dx, treatment?
+> PTLD; reduce immunosuppression
 
-> [!question]- A pregnant woman has acute ascites and hepatomegaly. CT: mottled liver with a bright center and dark periphery, and an enlarged caudate. Diagnosis?
-> **Acute Budd-Chiari syndrome.** Look for hepatic vein or IVC thrombus.
+> [!question]- Pregnant, acute ascites, hepatomegaly; bright center/dark periphery; big caudate?
+> Acute Budd-Chiari
 
-> [!question]- On arterial-phase CT, contrast fills the IVC and hepatic veins backward from the right atrium. Diagnosis?
-> **Passive hepatic congestion** (cardiac hepatopathy).
+> [!question]- Arterial phase: contrast refluxes from RA into IVC/HVs?
+> Passive hepatic congestion
 
-> [!question]- A liver lesion enhances from the center outward. Which rare diagnosis, and how does it differ from a hemangioma?
-> **Peliosis hepatis.** Hemangiomas fill in from the **periphery inward**.
-
-Want more? Read the full [[GI - Liver#9. Liver trauma|liver trauma]], [[GI - Liver#10. Liver transplant|liver transplant]] and [[GI - Liver#11. Vascular liver disease|vascular liver]] sections, or the Doppler side in [[GI - Hepatic Doppler#2. Normal hepatic vessels|normal hepatic vessels]] and [[GI - Hepatic Doppler#6. Hepatic vein pathologies|hepatic vein pathologies]].
+> [!question]- Liver lesion enhancing center → outward?
+> Peliosis (hemangioma fills periphery → in)

@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 6 of 16*
 
-← [[Neuro - Vascular malformations|10.5 Vascular malformations]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] →
+← [[Neuro - Vascular malformations|10.5 Vascular malformations]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral venous disease - Questions|Practice questions]] · [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Cerebral venous disease|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Cerebral venous disease|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Cerebral venous disease - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Deep veins:** internal cerebral veins, basal veins of Rosenthal, vein of Galen. **Superficial anastomotic veins:** **Trolard (top, to the superior sagittal sinus)** and **Labbé (lower, to the transverse/sigmoid sinus)**.
@@ -39,7 +39,7 @@ cssclasses: [textbook, sys-neuro]
 ### Dural sinuses
 - The **superior sagittal sinus** runs in the attachment of the falx and drains the convexity, including the **motor and sensory strips**.
 - The **inferior sagittal sinus** runs in the free edge of the falx and joins the vein of Galen to form the **straight sinus**.
-- The **torcular Herophili** (confluence of sinuses) is where the **superior sagittal, straight, and transverse sinuses** meet. Strictly, the name refers to the groove the confluence makes on the inner table, but in practice it means the confluence itself.
+- The **torcular Herophili** (confluence of sinuses) is where the **superior sagittal, straight, and transverse sinuses** meet.
 - The paired **transverse sinuses are usually asymmetric**, and the **left is often hypoplastic**.
 - The **sigmoid sinus** continues from the transverse sinus to the **jugular bulb**.
 - The **cavernous sinuses** drain through the **superior and inferior petrosal sinuses**.
@@ -55,7 +55,7 @@ cssclasses: [textbook, sys-neuro]
 > The same sinuses seen from above on an axial-style drawing: superior sagittal sinus running back to the confluence, transverse sinuses curving laterally into the sigmoid sinuses, and the cavernous sinuses with the petrosal sinuses in front. <span class="fig-src">Crack the Core, p. 144</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"What is it?" questions on venous anatomy** are the classic format, usually on a lateral angiogram or MRV. Know where each sinus sits and what drains into it. Anything with a Latin or French eponym is fair game.
+> **Venous anatomy** is shown on a lateral angiogram or MRV: where each sinus sits and what drains into it.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Arachnoid granulation vs sinus clot.** Granulations are **round or oval**, CSF-density on CT and CSF-like on T2, and can scallop the inner table. A clot fills the sinus in a **linear** pattern.
@@ -94,7 +94,7 @@ cssclasses: [textbook, sys-neuro]
 | Superficial middle cerebral vein | Straight sinus (receives the deep veins) |
 
 > [!pearl] Pearl · Crack the Core
-> **Venous air gamesmanship:** small bubbles in the **cavernous sinus** (or orbital, superficial temporal, petrosal veins) on CT are usually **air from an IV line**. It is harmless and gone within about 48 hours.
+> **Venous air:** small bubbles in the **cavernous sinus** (or orbital, superficial temporal, petrosal veins) on CT are usually **air from an IV line**. It is harmless and gone within about 48 hours.
 
 > [!figure] Figure 89.5
 > ![[CTC2 p147 d1.jpg|520]]
@@ -129,7 +129,7 @@ cssclasses: [textbook, sys-neuro]
 > Venous thrombosis: Noncontrast axial CT (left panel) shows high attenuation in the vein of Galen (the cord sign; yellow arrow) and superior sagittal sinus near the torcular Herophili (red arrow). Sagittal T1-weighted MRI (right panel) shows hyperintense thrombus within the superior sagittal sinus (arrows). <span class="fig-src">Core Radiology, p. 692</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Dense sinus on noncontrast CT, empty delta on contrast CT.** Expect one of these two pictures on a test.
+> **Dense sinus on noncontrast CT, empty delta on contrast CT.**
 
 <div class="tbl-cap"><b>Table 89.2</b></div>
 
@@ -170,7 +170,7 @@ Venous thrombosis raises venous pressure. The result is edema, then **infarction
 > **Arterial stroke = cytotoxic edema. Venous stroke = vasogenic plus cytotoxic edema.** Venous infarcts have **heterogeneous** restricted diffusion and a **higher risk of hemorrhagic transformation**.
 
 > [!pearl] Pearl · Crack the Core
-> **Bilateral thalamic abnormality** has two classic answers: **deep venous (internal cerebral vein) thrombosis** and **artery of Percheron infarct**. Check the internal cerebral veins and straight sinus for clot.
+> **Bilateral thalamic abnormality:** **deep venous (internal cerebral vein) thrombosis** and **artery of Percheron infarct**. Check the internal cerebral veins and straight sinus for clot.
 
 <div class="tbl-cap"><b>Table 89.4</b></div>
 
@@ -209,4 +209,4 @@ Venous thrombosis raises venous pressure. The result is edema, then **infarction
 
 ---
 
-← [[Neuro - Vascular malformations|10.5 Vascular malformations]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] →
+← [[Neuro - Vascular malformations|10.5 Vascular malformations]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral venous disease - Questions|Practice questions]] · [[Neuro - Intraparenchymal hemorrhage|10.7 Intraparenchymal hemorrhage]] →

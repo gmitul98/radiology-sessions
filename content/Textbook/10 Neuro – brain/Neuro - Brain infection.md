@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 12 of 16*
 
-← [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] →
+← [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain infection - Questions|Practice questions]] · [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Brain infection|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Brain infection|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Brain infection - Questions|Question bank (8)]]
 
 > [!summary] If you remember nothing else
 > - **Pyogenic abscess = smooth, thin ring that is dark on T2, thinnest on the ventricular side, with a center that restricts diffusion.** A tumor's ring is thick and shaggy, and its center usually doesn't restrict.
@@ -62,7 +62,7 @@ cssclasses: [textbook, sys-neuro]
 > Abscess on each sequence: CT low density with edema; smooth ring enhancement, often multiple; T2 edema (nonspecific); DWI restriction (typical bacterial abscess; atypical organisms such as toxo may not restrict). A hypercellular tumor such as lymphoma is dense on CT instead. Smooth ring, thicker on the gray matter side and thinner toward the ventricle = abscess; shaggy, irregular inner margin = tumor. <span class="fig-src">Crack the Core, p. 219</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Abscess facts:** DWI **restricts**, MRS shows **high lactate** (plus amino acids and lipid), and FDG-PET is **hot** (so PET does not separate it from tumor). For a multiple-choice abscess, think about **right-to-left shunts and pulmonary AVMs**.
+> **Abscess facts:** DWI **restricts**, MRS shows **high lactate** (plus amino acids and lipid), and FDG-PET is **hot** (so PET does not separate it from tumor). Abscess: think about **right-to-left shunts and pulmonary AVMs**.
 
 > [!pearl] Pearl · Crack the Core
 > **How many rings?** A single ring is more often tumor (about half of mets and 3/4 of gliomas are solitary). Abscesses and MS lesions are usually **multiple** (75–85%). Abscesses also tend to be small (<10 mm), and a tumor usually starts solid before it necroses.
@@ -80,7 +80,7 @@ cssclasses: [textbook, sys-neuro]
 ### Cerebritis, ventriculitis, meningitis, and empyema (CTC)
 - **Cerebritis** is the earliest stage: vasogenic edema without a defined enhancing rim, sometimes spotty restriction.
 - **Ventriculitis** usually follows a shunt, intrathecal chemo, or abscess rupture. The ependyma enhances, and debris can form **fluid-fluid levels** in the ventricles. Intraventricular rupture of an abscess is an ominous, often pre-terminal event.
-- **Meningitis** comes in four flavors: bacterial (pyogenic), viral (lymphocytic), chronic (**TB or fungal**), and non-infectious (**sarcoid**, carcinomatosis). Imaging shows **leptomeningeal enhancement** extending into the sulci and cisterns, and is mainly for complications: **venous thrombosis, vasospasm and infarct, empyema, ventriculitis, hydrocephalus, abscess**. Enhancement patterns are covered in [[Neuro - Neuroimaging fundamentals]].
+- **Meningitis** has four types: bacterial (pyogenic), viral (lymphocytic), chronic (**TB or fungal**), and non-infectious (**sarcoid**, carcinomatosis). Imaging shows **leptomeningeal enhancement** extending into the sulci and cisterns, and is mainly for complications: **venous thrombosis, vasospasm and infarct, empyema, ventriculitis, hydrocephalus, abscess**. Enhancement patterns are covered in [[Neuro - Neuroimaging fundamentals]].
 - **Empyema** can be subdural (more common, more complications) or epidural, following the same crossing rules as blood. Most come from **frontal sinusitis**. Look for an **enhancing rim and restricted diffusion**.
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -92,7 +92,7 @@ cssclasses: [textbook, sys-neuro]
 A **tuberculoma** is a localized TB granuloma. It can't always be told from a pyogenic abscess, but a solid tuberculoma has a **dark center on T2**, while an abscess has a bright one. A **cystic** tuberculoma can mimic an abscess, and tuberculomas often restrict diffusion too.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Basilar meningeal enhancement + hydrocephalus = TB.** **Sarcoid** can look identical; if it looks like TB and TB isn't an option, pick sarcoid.
+> **Basilar meningeal enhancement + hydrocephalus = TB.** **Sarcoid** can look identical.
 
 ### Lyme disease
 *Borrelia burgdorferi* can cause non-specific **T2-bright white matter lesions**, mostly **frontal subcortical**. The clue is **enhancement of multiple cranial nerves** (especially the facial nerve) or of the meninges.
@@ -103,7 +103,7 @@ A **tuberculoma** is a localized TB granuloma. It can't always be told from a py
 *Core Rad pp. 746–747 · CTC pp. 132, 213–216, 220*
 
 ### Herpes encephalitis
-**Herpes simplex encephalitis** is a necrotizing encephalitis from **reactivation of latent HSV-1 in the trigeminal ganglion**. Untreated it is devastating.
+**Herpes simplex encephalitis** is a necrotizing encephalitis from **reactivation of latent HSV-1 in the trigeminal ganglion**.
 - **Clinical:** non-specific; **fever and headache** are prominent, often with altered mental status.
 - **HSV is the first thought in any patient with fever, medial temporal lobe signal, and acute altered mental status.**
 - LP should come first and **treatment must never wait for MRI**. Still, MRI matters: HSV can be present when no one suspects it, and **CSF PCR is not 100% sensitive**.
@@ -118,7 +118,7 @@ A **tuberculoma** is a localized TB granuloma. It can't always be told from a py
 > Herpes encephalitis: axial FLAIR (top image) and DWI (middle image) show FLAIR hyperintensity and restricted diffusion in the anterior right temporal lobe with mass effect; SWI (bottom image) shows foci of susceptibility from petechial hemorrhagic conversion (arrow). <span class="fig-src">Core Radiology, p. 746</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The earliest sign is restricted diffusion**, so "which sequence is most sensitive?" → **DWI**, more than T2. **Blooming on GRE = hemorrhage**, which is common in adults and rare in the neonatal form.
+> **The earliest sign is restricted diffusion**: most sensitive sequence = **DWI**, more than T2. **Blooming on GRE = hemorrhage**, which is common in adults and rare in the neonatal form.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **HSV vs MCA infarct: HSV spares the basal ganglia.** An MCA infarct takes the lentiform nucleus with it.
@@ -143,10 +143,10 @@ In an **immunocompromised** patient (especially after stem cell transplant), the
 | Clue | HSV PCR | Vessel occlusion | **Negative HSV PCR; screen for lung cancer** | Mass, no restriction |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Pitfall:** the **hippocampus is normally slightly FLAIR bright** (it has 3 cortical layers instead of 6). Don't call mild symmetric hippocampal signal HSV.
+> The **hippocampus is normally slightly FLAIR bright** (it has 3 cortical layers instead of 6). Don't call mild symmetric hippocampal signal HSV.
 
 ### West Nile and other basal ganglia encephalitides
-Several viruses favor the **basal ganglia and thalami** (Japanese encephalitis, Murray Valley, West Nile). The only one realistically tested is **West Nile virus**.
+Several viruses favor the **basal ganglia and thalami** (Japanese encephalitis, Murray Valley, **West Nile**).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **West Nile:** T2-bright **basal ganglia and thalami** with restricted diffusion, sometimes with hemorrhage. HSV spares the basal ganglia; West Nile targets them.
@@ -162,7 +162,7 @@ CMV affects the brain **only in the immunosuppressed**, usually with **CD4 <50**
 - **Neonates:** CMV is one of the most common **TORCH** infections, causing atrophy, encephalomalacia, ventriculomegaly, and **periventricular calcification**.
 
 > [!pearl] Pearl · Crack the Core
-> **TORCH trivia:** **CMV** is the most common (about 3× toxo), targets the germinal matrix, and gives **periventricular calcifications** and **polymicrogyria**. **Toxo** gives random **basal ganglia calcifications and hydrocephalus**. Congenital **HIV** gives **frontal-predominant atrophy** and basal ganglia calcification, and can cause fusiform aneurysms.
+> **TORCH:** **CMV** is the most common (about 3× toxo), targets the germinal matrix, and gives **periventricular calcifications** and **polymicrogyria**. **Toxo** gives random **basal ganglia calcifications and hydrocephalus**. Congenital **HIV** gives **frontal-predominant atrophy** and basal ganglia calcification, and can cause fusiform aneurysms.
 
 ### Infections in AIDS: putting it together
 
@@ -182,7 +182,7 @@ CMV affects the brain **only in the immunosuppressed**, usually with **CD4 <50**
 | Clue | Most common | JC virus PCR | Ventriculitis | No restriction, thallium **cold** | Gelatinous pseudocysts |
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship:** clues that the patient has AIDS are often hidden in the stem (for example, a history pointing to HIV risk or a high-prevalence country). **Toxo is the most common opportunistic infection in AIDS; cryptococcus is the most common fungal infection.**
+> **Toxo is the most common opportunistic infection in AIDS; cryptococcus is the most common fungal infection.**
 
 ---
 
@@ -222,7 +222,7 @@ Fungal CNS infection is often non-specific: abscesses, granulomas, cerebritis, m
 > Cryptococcosis: axial post-contrast T1-weighted MRI (left) and DWI (right) show abnormal enhancement of the choroid plexus (yellow arrows) with cystic parts that restrict diffusion (red arrows), suggesting cryptococcomas. Lumbar puncture confirmed cryptococcal meningitis. <span class="fig-src">Core Radiology, p. 748</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Most likely way cryptococcus is shown: dilated perivascular spaces in the basal ganglia filled with gelatinous material that don't enhance.** Second most likely: T1-dark, T2-bright basal ganglia **cryptococcomas** that can ring enhance.
+> **Cryptococcus: dilated perivascular spaces in the basal ganglia filled with gelatinous material that don't enhance.** Also: T1-dark, T2-bright basal ganglia **cryptococcomas** that can ring enhance.
 
 ### Aspergillosis
 *Aspergillus* is a ubiquitous, **angioinvasive** mold that disseminates in **immunocompromised** patients. It reaches the brain from the **lungs** (hematogenous), the **paranasal sinuses**, or by direct trauma.
@@ -289,7 +289,7 @@ The **most common parasitic CNS infection in immunocompetent patients**, caused 
 - **Treatment:** **albendazole**, with steroids for edema and antiseizure drugs as needed.
 
 > [!pearl] Pearl · Crack the Core
-> **Most common locations, in order:** subarachnoid space over the hemispheres, basal cisterns, brain parenchyma, ventricles. **Basal cistern involvement has the worst outcome.** **Cyst with a dot** is the Aunt Minnie.
+> **Most common locations, in order:** subarachnoid space over the hemispheres, basal cisterns, brain parenchyma, ventricles. **Basal cistern involvement has the worst outcome.** **Cyst with a dot.**
 
 ### Toxoplasmosis
 **Toxoplasmosis is the most common mass lesion in AIDS**, from *Toxoplasma gondii*, once **CD4 <100**. It is the second most common CNS infection in AIDS after HIV encephalitis.
@@ -316,10 +316,10 @@ The **most common parasitic CNS infection in immunocompetent patients**, caused 
 | Hemorrhage | More common after treatment | Less common |
 | Response to anti-toxo therapy | **Improves in 2–3 weeks** | No |
 
-*Core Radiology says toxoplasmosis "does not demonstrate reduced rCBV." Standard teaching (and Crack the Core) is the opposite: toxo has **decreased** rCBV because it is avascular, and lymphoma has relatively increased rCBV. Learn decreased rCBV for toxo.*
+*Core Radiology says toxoplasmosis "does not demonstrate reduced rCBV." Standard teaching (and Crack the Core) is the opposite: toxo has **decreased** rCBV because it is avascular, and lymphoma has relatively increased rCBV.*
 
 > [!pearl] Pearl · Crack the Core
-> **High-yield trivia: toxo is thallium COLD, lymphoma is thallium HOT.** Toxo is ring enhancing with lots of edema and **does not restrict**, the classic exception to "abscesses restrict." More on lymphoma in [[Neuro - Brain tumors]].
+> **Toxo is thallium COLD, lymphoma is thallium HOT.** Toxo is ring enhancing with lots of edema and **does not restrict**, the classic exception to "abscesses restrict." More on lymphoma in [[Neuro - Brain tumors]].
 
 ---
 
@@ -345,7 +345,7 @@ A rare, rapidly progressive, fatal **prion** disease causing dementia and myoclo
 > Hockey stick sign of CJD: close-up of the first FLAIR image (thalami outlined in yellow) shows hyperintensity of the dorsomedial thalami, shaped like a hockey stick. <span class="fig-src">Core Radiology, p. 752</span>
 
 > [!pearl] Pearl · Crack the Core
-> **DWI is the most sensitive sequence, and the cortex is the most common early site.** Three types: **sporadic** (80–90%), **familial** (~10%), and **variant ("mad cow")**, rare. The **pulvinar and hockey stick signs are classic for the variant type**. Clinical trivia: **periodic sharp waves** on EEG and the **14-3-3 protein** in CSF. A less likely way to show it: serial scans with rapidly progressive atrophy.
+> **DWI is the most sensitive sequence, and the cortex is the most common early site.** Three types: **sporadic** (80–90%), **familial** (~10%), and **variant ("mad cow")**, rare. The **pulvinar and hockey stick signs are classic for the variant type**. Clinical: **periodic sharp waves** on EEG and the **14-3-3 protein** in CSF. Serial scans show rapidly progressive atrophy.
 
 <div class="tbl-cap"><b>Table 96.8</b></div>
 
@@ -385,4 +385,4 @@ A rare, rapidly progressive, fatal **prion** disease causing dementia and myoclo
 
 ---
 
-← [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] →
+← [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Brain infection - Questions|Practice questions]] · [[Neuro - Toxic and metabolic disorders|10.13 Toxic and metabolic disorders]] →

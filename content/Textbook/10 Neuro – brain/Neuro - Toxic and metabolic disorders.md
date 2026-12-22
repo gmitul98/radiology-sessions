@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 13 of 16*
 
-← [[Neuro - Brain infection|10.12 Brain infection]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] →
+← [[Neuro - Brain infection|10.12 Brain infection]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Toxic and metabolic disorders - Questions|Practice questions]] · [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Toxic/metabolic disorders|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Toxic/metabolic disorders|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Toxic and metabolic disorders - Questions|Question bank (12)]]
 
 > [!summary] If you remember nothing else
 > - **Toxic and metabolic disease is bilateral and symmetric.** The structure involved points to the cause.
@@ -40,9 +40,9 @@ cssclasses: [textbook, sys-neuro]
 *Core Rad pp. 738, 741–742 · CTC pp. 174–175, 177, 220*
 
 ### Wernicke encephalopathy
-**Wernicke encephalopathy** is an acute syndrome of **ataxia, confusion, and ophthalmoplegia** caused by **thiamine (vitamin B1) deficiency**. Most patients are alcoholics, but think of it in any malnourished patient: **hyperemesis gravidarum, eating disorders, bariatric surgery**. Untreated, it can progress to **Korsakoff psychosis** (memory loss and confabulation) or death.
+**Wernicke encephalopathy** is an acute syndrome of **ataxia, confusion, and ophthalmoplegia** caused by **thiamine (vitamin B1) deficiency**. Most patients are alcoholics; also any malnourished patient: **hyperemesis gravidarum, eating disorders, bariatric surgery**. Untreated, it can progress to **Korsakoff psychosis** (memory loss and confabulation) or death.
 
-**Imaging:** symmetric FLAIR hyperintensity, often **restricted diffusion**, and **enhancement in up to 50%**. Favorite sites:
+**Imaging:** symmetric FLAIR hyperintensity, often **restricted diffusion**, and **enhancement in up to 50%**. Sites:
 - **Medial thalami** (around the 3rd ventricle)
 - **Mammillary bodies**
 - Hypothalamus
@@ -79,7 +79,7 @@ cssclasses: [textbook, sys-neuro]
 > Central pontine myelinolysis: T2-bright signal in the central pons with a spared rim of normal pons at the periphery. <span class="fig-src">Crack the Core, p. 174</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Classic story:** an alcoholic with low sodium is corrected too quickly, then becomes encephalopathic with spastic quadriparesis days later. **The earliest imaging change is restricted diffusion in the lower pons**, before the T2 signal shows up.
+> An alcoholic with low sodium is corrected too quickly, then becomes encephalopathic with spastic quadriparesis days later. **The earliest imaging change is restricted diffusion in the lower pons**, before the T2 signal shows up.
 
 ### Marchiafava-Bignami disease
 **Demyelination and then necrosis of the corpus callosum**, linked to **chronic alcohol use and vitamin B deficiency**. Patients can present acutely (seizures, coma, death within days) or with a milder subacute or chronic encephalopathy. It can occur alongside Wernicke encephalopathy.
@@ -95,14 +95,14 @@ cssclasses: [textbook, sys-neuro]
 > Marchiafava-Bignami: FLAIR-bright signal in the corpus callosum (arrows), here in the splenium. <span class="fig-src">Crack the Core, p. 175</span>
 
 > [!pearl] Pearl · Crack the Core
-> **It moves front to back in a set order: body first, then genu, then splenium.** On sagittal images the **"sandwich sign"** is involvement of the central callosal fibers with sparing of the dorsal and ventral layers. **Chronic phase:** a thin corpus callosum with cystic cavities in the genu and splenium.
+> **Order of involvement: body, then genu, then splenium.** On sagittal images the **"sandwich sign"** is involvement of the central callosal fibers with sparing of the dorsal and ventral layers. **Chronic phase:** a thin corpus callosum with cystic cavities in the genu and splenium.
 
 ### Other effects of alcohol
 - **Direct alcohol injury:** the most common finding is **atrophy, especially of the cerebellar vermis**.
-- **Methanol** (see section 4) is the alcohol you drink by mistake or in moonshine.
+- **Methanol**: see section 4.
 
 > [!pearl] Pearl · Crack the Core
-> **Corpus callosum lesions in a test question:** Marchiafava-Bignami (alcohol), metronidazole and other transient splenial lesions (drugs, seizure meds), plus the non-toxic causes: tumefactive MS, lymphoma, GBM, PML, diffuse axonal injury.
+> **Corpus callosum lesions:** Marchiafava-Bignami (alcohol), metronidazole and other transient splenial lesions (drugs, seizure meds), plus the non-toxic causes: tumefactive MS, lymphoma, GBM, PML, diffuse axonal injury.
 
 ---
 
@@ -163,7 +163,7 @@ Also called **hyperglycemia-induced hemichorea-hemiballismus**: involuntary, fli
 ## 3. Hypoxic ischemic encephalopathy
 *Core Rad p. 740 · CTC p. 172*
 
-**Hypoxic ischemic encephalopathy (HIE)** in adults follows cardiac arrest or respiratory failure that starves the whole brain of oxygen. **Severe HIE hits the gray matter**, which needs the most oxygen: **cerebral cortex, hippocampi, basal ganglia** (and thalami). This is the same distribution as severe hypoglycemia. **Basal ganglia involvement predicts a worse outcome.**
+**Hypoxic ischemic encephalopathy (HIE)** in adults follows cardiac arrest or respiratory failure that starves the whole brain of oxygen. **Severe HIE hits the gray matter**, **cerebral cortex, hippocampi, basal ganglia** (and thalami). This is the same distribution as severe hypoglycemia. **Basal ganglia involvement predicts a worse outcome.**
 - **MRI:** FLAIR and/or DWI brightness of the affected gray matter. DWI turns positive first.
 - **CT:** loss of gray-white differentiation, diffuse low density, sulcal effacement.
 - **White cerebellum sign:** the cerebellum (and brainstem) is relatively spared and looks bright compared with the swollen, dark supratentorial brain. It is an ominous sign.
@@ -174,7 +174,7 @@ Also called **hyperglycemia-induced hemichorea-hemiballismus**: involuntary, fli
 > Hypoxic ischemic encephalopathy: axial FLAIR (top image, labeled) shows symmetric T2 prolongation in both putamina and caudate heads and, to a lesser degree, the globi pallidi, with subtle FLAIR brightness of the whole cortical ribbon. DWI (bottom image) shows marked restricted diffusion in the globi pallidi (arrows). <span class="fig-src">Core Radiology, p. 740</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Global hypoxia restricts in the cortex and deep gray matter**; this is a cytotoxic edema pattern that involves gray matter, unlike PRES, which is vasogenic and favors white matter. Expect the CT version on a test: the **reversal sign / white cerebellum**.
+> **Global hypoxia restricts in the cortex and deep gray matter**; this is a cytotoxic edema pattern that involves gray matter, unlike PRES, which is vasogenic and favors white matter. CT: the **reversal sign / white cerebellum**.
 
 ---
 
@@ -182,7 +182,7 @@ Also called **hyperglycemia-induced hemichorea-hemiballismus**: involuntary, fli
 *Core Rad pp. 740–741 · CTC pp. 175–177*
 
 ### Carbon monoxide
-**Carbon monoxide** is an odorless, colorless gas that binds hemoglobin far more avidly than oxygen and starves tissue of oxygen.
+**Carbon monoxide** binds hemoglobin far more avidly than oxygen.
 - **Hallmark:** **bilateral symmetric necrosis of the globi pallidi**. On FLAIR the globi pallidi are bright with a dark rim; they restrict on DWI and can be dark on SWI. On CT they are low density.
 - **Less common sites:** hippocampi, caudate, putamina, thalami, cerebellum, corpus callosum, cortex, and white matter. **Delayed white matter injury** (delayed post-hypoxic leukoencephalopathy) can appear weeks later.
 
@@ -198,7 +198,7 @@ Methanol (windshield washer fluid, contaminated moonshine) causes **severe metab
 - **Acute restricted diffusion**; MRS shows **low NAA, high lactate**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **THIS vs THAT:** **Carbon monoxide = Globus pallidus.** **Methanol = Putamen**, often **hemorrhagic** so it can be dense on CT, plus **optic nerve atrophy**.
+> **Carbon monoxide = Globus pallidus.** **Methanol = Putamen**, often **hemorrhagic** so it can be dense on CT, plus **optic nerve atrophy**.
 
 <div class="tbl-cap"><b>Table 94.2</b></div>
 
@@ -210,7 +210,7 @@ Methanol (windshield washer fluid, contaminated moonshine) causes **severe metab
 | Story | Fire, faulty heater, suicide attempt | Visual loss, severe acidosis | Cardiac arrest | Cirrhosis, young patient with liver and movement disease |
 
 ### Heroin inhalation ("chasing the dragon")
-Most toxic leukoencephalopathies (chemo, immunosuppressants, antibiotics, solvent huffing) give a **non-specific diffuse T2-bright white matter** pattern. Inhaled heroin vapor has a recognizable version:
+Most toxic leukoencephalopathies (chemo, immunosuppressants, antibiotics, solvent huffing) give a **non-specific diffuse T2-bright white matter** pattern. Inhaled heroin vapor has a distinct pattern:
 
 > [!figure] Figure 94.10
 > ![[CTC2 p177 d2.jpg|520]]
@@ -218,7 +218,7 @@ Most toxic leukoencephalopathies (chemo, immunosuppressants, antibiotics, solven
 > "Chasing the dragon" heroin inhalation leukoencephalopathy (FLAIR drawings): a symmetric "butterfly" of signal in the centrum semiovale (left) and high signal in the posterior limbs of the internal capsules (right). <span class="fig-src">Crack the Core, p. 177</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Chasing the dragon:** symmetric cerebellar white matter disease that **spares the dentate nuclei**, plus the **posterior limbs of the internal capsules**. The catchy name makes it high yield.
+> **Chasing the dragon:** symmetric cerebellar white matter disease that **spares the dentate nuclei**, plus the **posterior limbs of the internal capsules**.
 
 ---
 
@@ -254,7 +254,7 @@ Methotrexate, especially **intrathecal or high-dose IV** (classically in childre
 > Methotrexate toxicity in a patient receiving intrathecal methotrexate for lymphoblastic lymphoma who presented with left arm weakness: DWI (top image) and ADC map (bottom image) show focal restricted diffusion in the left perirolandic white matter along the corticospinal tract. <span class="fig-src">Core Radiology, p. 743</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Methotrexate is the chemo agent everyone writes about**, especially in kids with ALL. Late treatment-induced leukoencephalopathy is **bilateral, symmetric, confluent periventricular** T2 signal; calcifications are called **mineralizing microangiopathy**; ring-enhancing severe disease in leukemia patients is **disseminated necrotizing leukoencephalopathy**. See [[Neuro - White matter disease]] for radiation and chemo injury.
+> **Methotrexate**, especially in kids with ALL. Late treatment-induced leukoencephalopathy is **bilateral, symmetric, confluent periventricular** T2 signal; calcifications are called **mineralizing microangiopathy**; ring-enhancing severe disease in leukemia patients is **disseminated necrotizing leukoencephalopathy**. See [[Neuro - White matter disease]] for radiation and chemo injury.
 
 ---
 
@@ -285,4 +285,4 @@ Methotrexate, especially **intrathecal or high-dose IV** (classically in childre
 
 ---
 
-← [[Neuro - Brain infection|10.12 Brain infection]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] →
+← [[Neuro - Brain infection|10.12 Brain infection]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Toxic and metabolic disorders - Questions|Practice questions]] · [[Neuro - Neurodegenerative and mitochondrial disorders|10.14 Neurodegenerative and mitochondrial disorders]] →

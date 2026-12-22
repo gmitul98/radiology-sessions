@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 5 of 18*
 
-← [[GU - Ureter|3.4 Ureter]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male genitourinary system|3.6 Male genitourinary system]] →
+← [[GU - Ureter|3.4 Ureter]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Bladder - Questions|Practice questions]] · [[GU - Male genitourinary system|3.6 Male genitourinary system]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Bladder|Core Rad]] · [[Catalog/CTC1 - GU#11 Bladder|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Bladder|Core Rad]] · [[Catalog/CTC1 - GU#11 Bladder|CTC]] · Questions: [[GU - Bladder - Questions|Question bank (15)]]
 
 > [!summary] If you remember nothing else
 > - **TCC (urothelial carcinoma)** is ~90% of bladder cancer. Painless gross hematuria in an older smoker: CT urography **and** cystoscopy.
@@ -49,7 +49,7 @@ The fetal urachus runs from the bladder dome to the umbilicus and should close a
 
 ### Bladder diverticula
 - **Most are acquired**, from chronic outlet obstruction (a big prostate), and they usually arise from the lateral walls near the ureteral orifices.
-- Congenital ones are more common in boys and occur in syndromes (**Ehlers-Danlos** is the testable one).
+- Congenital ones are more common in boys and occur in syndromes (**Ehlers-Danlos**).
 - A **Hutch diverticulum** sits at or just above the ureterovesical junction, is associated with reflux on the same side ("secondary reflux"), and is *not* associated with posterior urethral valves or neurogenic bladder.
 - A diverticulum at the anterior or superior bladder is more likely a urachal diverticulum.
 - Urine stasis inside a diverticulum raises the risk of **stones, infection, and cancer**.
@@ -58,7 +58,7 @@ The fetal urachus runs from the bladder dome to the umbilicus and should close a
 > **Cancer in a diverticulum invades the fat early**, because the diverticulum wall has little or no muscle to slow it down.
 
 ### Bladder ears
-Transient lateral bulging of the bladder into the inguinal canal in infants ("transitory extraperitoneal herniation"). Very common and usually meaningless, though some sources link them to inguinal hernias. **Smooth walls and a wide neck** separate them from diverticula.
+Transient lateral bulging of the bladder into the inguinal canal in infants ("transitory extraperitoneal herniation"). Very common; some sources link them to inguinal hernias. **Smooth walls and a wide neck** separate them from diverticula.
 
 ### Prune belly (Eagle-Barrett) syndrome
 A triad in boys: **absent abdominal wall muscles, hydroureteronephrosis, and cryptorchidism** (the huge bladder blocks testicular descent). The babygram shows a wide, pear-shaped belly.
@@ -93,7 +93,7 @@ An **off-midline bladder stone** is a clue that something is pushing it: a **bla
 - **Muscle-invasive** (~25%): radical cystectomy with lymph node dissection.
 - **Metastatic** (~5%): systemic therapy.
 
-**Imaging tips:**
+**Imaging:**
 - The bladder must be **well distended**. In a collapsed bladder, wall thickening means nothing.
 - **Focal wall thickening or a nodule** in a distended bladder is cancer until proven otherwise.
 - Tumors **enhance**, especially early, but **excretory (delayed) images** are the most useful because the soft-tissue mass stands out against bright contrast.
@@ -107,10 +107,10 @@ An **off-midline bladder stone** is a clue that something is pushing it: a **bla
 **Next step:** with **gross hematuria**, the patient needs **cystoscopy and urine cytology** even if the CT urogram is normal. CT can miss small flat tumors.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Gross" hematuria carries about 4× the cancer risk of microscopic hematuria.** If the stem says gross hematuria in a patient ≥50, the answer is **CT urography plus cystoscopy**.
+> **"Gross" hematuria carries about 4× the cancer risk of microscopic hematuria.** Gross hematuria in a patient ≥50 → **CT urography plus cystoscopy**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Diffuse circumferential wall thickening is usually not cancer** on the test: think cystitis or chronic outlet obstruction. Call cancer only with asymmetric nodular thickening on top of it.
+> **Diffuse circumferential wall thickening is usually not cancer**: think cystitis or chronic outlet obstruction. Call cancer only with asymmetric nodular thickening on top of it.
 
 **MRI** stages local disease by showing whether the tumor breaks through the dark muscle layer (muscularis propria) on T2.
 
@@ -126,7 +126,7 @@ An **off-midline bladder stone** is a clue that something is pushing it: a **bla
 The second most common type (~8%). Associated with **schistosomiasis** (heavily calcified bladder and distal ureters), **chronic suprapubic catheters**, recurrent infection, and stones. It favors the trigone and lateral walls.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Say "squamous cell of the bladder," think schistosomiasis and suprapubic catheter**: all start with "S." Classic picture: a calcified bladder wall on a radiograph.
+> **Squamous cell of the bladder: schistosomiasis and suprapubic catheter.** Classic picture: a calcified bladder wall on a radiograph.
 
 ### Adenocarcinoma
 Rare (~2%) and usually arises from a **urachal remnant**, so it's typically a **midline mass at the bladder dome** extending toward the umbilicus. Bladder exstrophy also raises the risk. About 70% calcify.
@@ -137,7 +137,7 @@ Rare (~2%) and usually arises from a **urachal remnant**, so it's typically a **
 > Urachal adenocarcinoma: sagittal T2-weighted (left image) and sagittal post-contrast fat-suppressed T1-weighted (right image) MRI show an irregular, T2-bright, avidly enhancing mass directly above the bladder (arrows). It connected to both the bladder and the umbilicus (not shown). <span class="fig-src">Core Radiology, p. 274</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Common trick: "adenocarcinoma of the bladder" = urachus.** About 90% of urachal cancers are midline at the dome.
+> **Adenocarcinoma of the bladder = urachus.** About 90% of urachal cancers are midline at the dome.
 
 > [!figure] Figure 25.5
 > ![[CTC1 p399 d1 crop.jpg|520]]
@@ -169,7 +169,7 @@ Rare (~2%) and usually arises from a **urachal remnant**, so it's typically a **
 - **Men with bladder injuries can also have urethral injuries.** With **blood at the meatus** or gross hematuria, do a **retrograde urethrogram before placing a Foley**.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Testable number: 300–400 mL of dilute water-soluble contrast (never barium).** Under-distending the bladder loses sensitivity.
+> **300–400 mL of dilute water-soluble contrast (never barium).** Under-distending the bladder loses sensitivity.
 
 Injuries are **extraperitoneal (most common), intraperitoneal, or combined**.
 
@@ -300,8 +300,8 @@ When a long segment of the distal ureter is lost (stricture, injury, tumor) and 
 > **Retrograde urethrogram** to exclude a urethral injury.
 
 > [!question]- A bladder stone sits well off midline.
-> Look for what's displacing it: a **bladder mass or big prostate**, or the stone is inside a **diverticulum or ureterocele**.
+> Look for a **bladder mass or big prostate**, or the stone is inside a **diverticulum or ureterocele**.
 
 ---
 
-← [[GU - Ureter|3.4 Ureter]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male genitourinary system|3.6 Male genitourinary system]] →
+← [[GU - Ureter|3.4 Ureter]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Bladder - Questions|Practice questions]] · [[GU - Male genitourinary system|3.6 Male genitourinary system]] →

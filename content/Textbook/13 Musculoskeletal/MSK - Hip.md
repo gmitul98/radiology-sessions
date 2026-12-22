@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 15 of 20*
 
-← [[MSK - Knee|13.14 Knee]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Shoulder|13.16 Shoulder]] →
+← [[MSK - Knee|13.14 Knee]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Hip - Questions|Practice questions]] · [[MSK - Shoulder|13.16 Shoulder]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Hip|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Hip|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Hip - Questions|Question bank (16)]]
 
 > [!summary] If you remember nothing else
 > - **Iliopectineal line = anterior column; ilioischial line = posterior column.** The **posterior wall** is the most commonly fractured part of the acetabulum.
@@ -76,7 +76,7 @@ The acetabulum is held up by two columns of bone that join above the joint like 
 > Frontal pelvis radiograph with the acetabular lines drawn: the iliopectineal line (yellow) marks the anterior column of the acetabulum and the ilioischial line (white) marks the posterior column. The anterior (blue) and posterior (green) acetabular walls are outlined over the femoral head. <span class="fig-src">Core Radiology, p. 1032</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Iliopectineal = anterior, ilioischial = posterior.** Memory aid: you sit on your **ischium**, which is at the back.
+> **Iliopectineal = anterior, ilioischial = posterior.**
 
 > [!nextstep] Next step · Crack the Core
 > **Corona mortis** is an anastomosis between the **inferior epigastric and obturator vessels** that runs over the superior pubic ramus. It can be torn during a lateral surgical approach to the pelvis and bleed badly.
@@ -103,7 +103,7 @@ On an axial image at the level of the femoral head, the **iliopsoas, sartorius, 
 > **Both-column fracture:** by definition the fracture separates the ilium above the hip joint, so **no part of the acetabular articular surface stays attached to the axial skeleton**.
 
 ### Unstable pelvic ring patterns (CTC)
-Crack the Core treats the pelvic ring force patterns as high yield:
+Pelvic ring force patterns (CTC):
 - **Anteroposterior compression:** the classic finding is **diastasis of the pubic symphysis** ("open book").
 - **Lateral compression:** the pelvis is squeezed from the side, with buckled or overlapping fractures.
 - **Vertical shear:** one hemipelvis is **shifted upward**.
@@ -154,7 +154,7 @@ Femoral head fractures are most often seen with **posterior hip dislocations** o
 *Core Rad pp. 1033–1038 · CTC p. 42*
 
 ### Anatomy and blood supply
-"Hip fracture" generally means a fracture of the proximal femur. To describe it usefully to the orthopedist you need two facts: where the joint capsule attaches, and where the blood supply runs.
+"Hip fracture" generally means a fracture of the proximal femur. Two key facts: where the joint capsule attaches, and where the blood supply runs.
 - The **femoral head and most of the femoral neck are intracapsular**. The **basicervical region**, the **intertrochanteric** region, and the **subtrochanteric** region are **extracapsular**.
 - The femoral head gets most of its blood from the **medial femoral circumflex artery**, a branch of the **profunda femoris**. Its branches run up along the femoral neck, so a fracture there can tear them.
 - **Intracapsular fractures (head and most neck fractures) have a much higher risk of AVN** than extracapsular fractures.
@@ -331,7 +331,7 @@ A proximal shaft fracture in the **subtrochanteric region**, from the level of t
 ### Avascular necrosis (AVN)
 **AVN is focal ischemia of the epiphysis or subchondral bone.** The dead trabeculae can collapse, and untreated AVN leads to secondary osteoarthritis. ("Osteonecrosis" is the broader term for death of bone and marrow.)
 
-**Why the femoral head?** Its blood supply is precarious: the medial femoral circumflex artery enters along the neck and sends posterosuperior epiphyseal branches up to the head.
+**Femoral head:** its blood supply is precarious: the medial femoral circumflex artery enters along the neck and sends posterosuperior epiphyseal branches up to the head.
 
 **Causes:**
 - **Traumatic:** intracapsular proximal femur fractures (femoral neck fractures in the elderly) and **transient hip subluxation in athletes**.
@@ -372,7 +372,7 @@ Also called **transient osteoporosis of the hip**. It is a controversial **diagn
 - Because it may be a wastebasket diagnosis, always look for a subtle cause: a **subchondral low-T1 line** (fracture) or a small focus of **AVN**.
 
 > [!pearl] Pearl · Crack the Core
-> **Test version of transient osteoporosis: a woman in the third trimester with left hip pain.** In real life it is more common in men (and then often bilateral). The joint space stays normal, the bone scan is focally hot, and it resolves in months. **Regional migratory osteoporosis** is the same process moving from joint to joint.
+> **Transient osteoporosis: classically a woman in the third trimester with left hip pain.** It is more common in men (and then often bilateral). The joint space stays normal, the bone scan is focally hot, and it resolves in months. **Regional migratory osteoporosis** is the same process moving from joint to joint.
 
 <div class="tbl-cap"><b>Table 129.3</b></div>
 
@@ -384,7 +384,7 @@ Also called **transient osteoporosis of the hip**. It is a controversial **diagn
 | Course | Self-limited | Progresses to collapse | Variable |
 
 > [!pearl] Pearl · Crack the Core
-> **On MRI, TBME and AVN can look alike** (both dark on T1, bright on STIR, both can have effusions). The tiebreaker is the **serpiginous line** of AVN. If they add an insufficiency fracture as a distractor, its line is **less serpiginous and runs parallel to the subchondral bone**.
+> **On MRI, TBME and AVN can look alike** (both dark on T1, bright on STIR, both can have effusions). The tiebreaker is the **serpiginous line** of AVN. An insufficiency fracture line is **less serpiginous and runs parallel to the subchondral bone**.
 
 ---
 
@@ -421,7 +421,7 @@ FAI is mainly a **clinical diagnosis**. Many people with "FAI morphology" have n
 > Alpha angle (same patient): post-arthrogram axial-oblique fat-suppressed T1-weighted MRI shows the bony convexity at the head–neck junction (red arrow). The angle between the femoral neck axis and the line to where the head loses its sphericity measures 58°, which is elevated. <span class="fig-src">Core Radiology, p. 1043</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Cam = femur = young men. Pincer = acetabulum = middle-aged women.** Multiple choice will probably keep them black and white, even though mixed is most common.
+> **Cam = femur = young men. Pincer = acetabulum = middle-aged women.** Mixed is most common.
 
 ### Pincer-type impingement
 - Caused by **acetabular overcoverage**. More common in **middle-aged women**.
@@ -453,7 +453,7 @@ FAI is mainly a **clinical diagnosis**. Many people with "FAI morphology" have n
 *Core Rad p. 1044 · CTC p. 45*
 
 - Most labral tears happen in the setting of **FAI**, and they are typically **anterosuperior**.
-- They are hard to see because the labrum is curved. Remember **there is no labrum inferiorly**; the transverse ligament is there instead.
+- They are hard to see because the labrum is curved. **There is no labrum inferiorly**; the transverse ligament is there instead.
 - **MR arthrography is the most sensitive** test. Conventional MRI and MR arthrography are both highly **specific**.
 - Two kinds of tear:
   - **Chondrolabral junction tear:** the labrum is lifted off the cartilage, with contrast running **across the full width** of the labral base.
@@ -496,7 +496,7 @@ FAI is mainly a **clinical diagnosis**. Many people with "FAI morphology" have n
 *CTC pp. 43–45*
 
 ### Pelvic avulsion injuries
-Avulsions are much more common in **children and adolescents**, because their apophyses are weaker than their tendons. Crack the Core calls "where did the avulsion come from?" one of the highest-yield MSK topics. The question is usually "which muscle attaches there?"
+Avulsions are much more common in **children and adolescents**, because their apophyses are weaker than their tendons. 
 
 <div class="tbl-cap"><b>Table 129.5</b></div>
 
@@ -516,10 +516,10 @@ Avulsions are much more common in **children and adolescents**, because their ap
 > Pelvic avulsion sites and their muscles (some labels are cut off at the edge): iliac crest (abdominal muscles), ASIS (sartorius, tensor fascia lata), AIIS (rectus femoris), greater trochanter (gluteal muscles), symphysis (adductors), ischial tuberosity (hamstrings), lesser trochanter (iliopsoas). <span class="fig-src">Crack the Core, p. 43</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **ASIS = sartorius, AIIS = rectus femoris, ischial tuberosity = hamstrings.** These are the three you will most likely be asked.
+> **ASIS = sartorius, AIIS = rectus femoris, ischial tuberosity = hamstrings.** 
 
 ### Snapping hip syndrome
-A **clinical** sensation of snapping or clicking with hip flexion and extension; the question has to tell you the patient snaps. Three types:
+A **clinical** sensation of snapping or clicking with hip flexion and extension. Three types:
 - **External (most common):** the **iliotibial band** snapping over the **greater trochanter**.
 - **Internal:** the **iliopsoas tendon** snapping over the **iliopectineal eminence** or femoral head.
 - **Intra-articular:** labral tears or loose bodies.
@@ -527,7 +527,7 @@ A **clinical** sensation of snapping or clicking with hip flexion and extension;
 Workup: radiograph first (look for degeneration or loose bodies). If negative, **dynamic ultrasound with cine clips** to catch the tendon moving. If that is negative, **MR arthrogram** for an intra-articular cause.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **If they show you a hip ultrasound for snapping hip, they want the dynamic (cine) iliopsoas or IT band snap.** The finding is movement, so it must be shown in real time.
+> **Snapping hip on ultrasound = dynamic (cine) iliopsoas or IT band snap.** The finding is movement, so it must be shown in real time.
 
 ### Iliopsoas bursitis
 - The iliopsoas bursa is the **largest bursa in the body**. It sits **anterior to the hip** and **communicates with the joint in about 15%** of people.
@@ -555,7 +555,7 @@ The metal stem carries the load, so the unloaded proximal bone resorbs (Wolff's 
 > Stress shielding around a femoral stem: bone resorption at the greater trochanter and calcar proximally (arrows), with distal cortical thickening and a pedestal around the stem tip. <span class="fig-src">Crack the Core, p. 47</span>
 
 ### Other complications
-- **Heterotopic ossification:** very common (15–50%) and usually asymptomatic. The trivia: the most common complaint is **hip stiffness**. Patients with **ankylosing spondylitis** may get low-dose prophylactic radiation before surgery.
+- **Heterotopic ossification:** very common (15–50%) and usually asymptomatic. The most common complaint is **hip stiffness**. Patients with **ankylosing spondylitis** may get low-dose prophylactic radiation before surgery.
 - **Aseptic loosening:** the **most common indication for revision**. A lucency **>2 mm** at the bone–cement or bone–prosthesis interface is suggestive. **Component migration** (including varus tilt of the stem) is diagnostic.
 - **Subsidence:** the stem sinks. **>1 cm**, or progression after 2 years, indicates loosening. It is measured from the tip of the greater trochanter to the shoulder of the stem, and is seen most with **collarless** stems.
 - **Wear vs creep:** slight thinning of the polyethylene in the weight-bearing zone is normal (**creep**). Eccentric thinning along the superolateral liner, with the head off center, is pathologic (**wear**).
@@ -599,7 +599,7 @@ A short orientation; these entities are covered fully with the pediatric MSK mat
 > DDH radiographic lines: Hilgenreiner's line (H), Perkin's line (P), Shenton's line (S), and the acetabular angle. The femoral epiphysis should sit in the lower inner quadrant (ideal location). <span class="fig-src">Crack the Core, p. 250</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **"The alpha angle is the alpha male," so it's the bigger number (>60° on ultrasound).** The acetabular angle on radiographs is its complement (<30°). Don't confuse the DDH alpha angle with the FAI alpha angle, where **bigger is abnormal**.
+> **The DDH alpha angle is the bigger number (>60° on ultrasound).** The acetabular angle on radiographs is its complement (<30°). Don't confuse the DDH alpha angle with the FAI alpha angle, where **bigger is abnormal**.
 
 <div class="tbl-cap"><b>Table 129.6</b></div>
 
@@ -636,7 +636,7 @@ A short orientation; these entities are covered fully with the pediatric MSK mat
 | Best view | Frog-leg (crescent sign) | **Frog-leg** (more sensitive for the slip) |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **For SCFE, the frog-leg view is always the next-step answer**, because it is more sensitive than the AP for the slip.
+> **For SCFE, the frog-leg view is the next step**, because it is more sensitive than the AP for the slip.
 
 ### Septic arthritis vs transient synovitis
 - **Septic hip** is the most urgent cause of a painful hip in a child; cartilage can be destroyed if it is missed for more than about 4 days. A widened joint space on radiographs → **ultrasound** for an effusion (fluid bulging the capsule along the anterior femoral neck) → **aspiration**.
@@ -691,4 +691,4 @@ A short orientation; these entities are covered fully with the pediatric MSK mat
 
 ---
 
-← [[MSK - Knee|13.14 Knee]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Shoulder|13.16 Shoulder]] →
+← [[MSK - Knee|13.14 Knee]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Hip - Questions|Practice questions]] · [[MSK - Shoulder|13.16 Shoulder]] →

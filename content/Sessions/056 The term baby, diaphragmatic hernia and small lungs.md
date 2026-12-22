@@ -7,177 +7,144 @@ id: M362
 system: Peds
 topics: ["The term baby (TTN, meconium, pneumonia)", "Diaphragmatic hernia and pulmonary hypoplasia"]
 parts: [B596, B597]
-minutes: 13
+minutes: 9
 knowledge: "[[Peds - Pediatric chest]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: The term baby, diaphragmatic hernia and small lungs
+# Peds: Term baby, diaphragmatic hernia, small lungs
 
-⏱ about 13 minutes · Session 56 of 398 · Fri Feb 26, 2027 · Full notes: [[Peds - Pediatric chest#3. The term baby (TTN, meconium, pneumonia)|The term baby]] · [[Peds - Pediatric chest#4. Diaphragmatic hernia and pulmonary hypoplasia|Diaphragmatic hernia]]
+Session 56 of 398 · Fri Feb 26, 2027 · ~9 min · Notes: [[Peds - Pediatric chest#3. The term baby (TTN, meconium, pneumonia)|The term baby]] · [[Peds - Pediatric chest#4. Diaphragmatic hernia and pulmonary hypoplasia|Diaphragmatic hernia]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A full-term baby delivered by Caesarean section is breathing fast within a few hours of birth. Frontal radiograph:
+**Case 1.** Term baby, C-section, tachypneic.
 
 ![[CR p1096 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the pattern, and what about the volumes?
-2. Are there effusions?
-3. What is the diagnosis?
-4. What do you expect on tomorrow's film?
+Pattern and volumes? Effusions? Dx? Tomorrow's film?
 
-> [!success]- Answer (tap to open)
-> **Transient tachypnea of the newborn (TTN).**
-> 1. **Streaky lines radiating from both hila**, with normal to large volumes. It looks like **pulmonary edema**, which is essentially what it is.
-> 2. **Yes, small ones** on both sides.
-> 3. Fetal lung fluid is cleared too slowly. A C-section skips the squeeze of a vaginal birth; male sex and maternal **asthma, diabetes or sedation** also raise the risk.
-> 4. **Much clearer.** Symptoms start in the first 6 hours, peak around 24 and are gone by **48–72 hours**. This baby's repeat film 20 hours later had cleared.
+> [!success]- Answer
+> **Transient tachypnea of the newborn (TTN)**
+> - Streaky perihilar lines, normal–high volumes; edema-like
+> - Small bilateral effusions
+> - Slow fetal lung fluid clearance; risks: C-section, male, maternal **asthma, diabetes, sedation**
+> - Onset <6 h, peak ~24 h, gone **48–72 h**; this baby clear at 20 h
 >
-> *Image: Core Radiology 2e, p. 1096*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/transient-tachypnoea-of-the-newborn-4)
+> *CR 2e p1096* · [Radiopaedia](https://radiopaedia.org/cases/transient-tachypnoea-of-the-newborn-4)
 
-### Case 2
-
-A newborn is in severe respiratory distress from birth. Frontal radiograph:
+**Case 2.** Newborn.
 
 ![[CR p1098 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What fills the left chest?
-2. Which way has the heart moved?
-3. What is the diagnosis, and through which defect?
-4. What actually decides whether this baby survives?
+Left chest contents? Heart shift? Dx and defect? What decides survival?
 
-> [!success]- Answer (tap to open)
-> **Congenital diaphragmatic hernia, left-sided.**
-> 1. **Many air-filled bowel loops** in the left hemithorax.
-> 2. **To the right**, pushed away by the herniated bowel.
-> 3. The usual defect is **posterior and on the left**, the **Bochdalek** hernia ("Bochdalek = back").
-> 4. The **degree of pulmonary hypoplasia**. Mortality follows how underdeveloped the lungs are, on the hernia side and, if the shift is large, on the other side too.
+> [!success]- Answer
+> **Congenital diaphragmatic hernia, left**
+> - Many air-filled bowel loops, left hemithorax
+> - Heart pushed **right**
+> - **Bochdalek** (posterior, left; "back")
+> - Survival tracks **degree of pulmonary hypoplasia** (ipsilateral ± contralateral)
 >
-> *Image: Core Radiology 2e, p. 1098*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/congenital-diaphragmatic-hernia)
+> *CR 2e p1098* · [Radiopaedia](https://radiopaedia.org/cases/congenital-diaphragmatic-hernia)
 
 ---
 
-## The one idea (about 1 min)
+## The term baby
 
-In a **term** baby in distress, the history and the **clock** decide the diagnosis. TTN is the **commonest** neonatal distress and **vanishes in 2–3 days**. Meconium aspiration comes with a **stressed post-term birth** and **meconium-stained fluid**. Pneumonia is the one that **arrives late**, hours to days after birth, after **prolonged rupture of membranes**.
+| | SDD | GBS pneumonia | TTN | Meconium | Non-GBS pneumonia |
+| --- | --- | --- | --- | --- | --- |
+| Baby | Premature | Any | Term, C-section | Term/post-term, stressed | Term |
+| Volumes | Low | Low | Normal–high | **High** | High |
+| Pattern | Granular | Granular | Streaky | **Ropy**, asymmetric | Patchy perihilar |
+| Effusion | **No** | ~25% | Small | Possible | ~75% |
+| Course | Surfactant | Sepsis | **Gone 2–3 d** | PTX 20–40% | Antibiotics |
 
-When the problem is present from birth and severe, think of **lungs that never grew**. The fetal lung needs **space** and **amniotic fluid** to grow, so anything that takes away either one (a diaphragmatic hernia most of all) leaves small lungs.
+- TTN = **commonest** neonatal distress
+- Pneumonia = **late** onset (hours–days); prolonged ROM; GBS most common; really sepsis
+
+> [!tip] Crack the Core
+> **TTN**: C-section, maternal diabetes/sedation; peaks day 1, gone day 3; "pneumonia" clearing overnight = TTN
+
+**Meconium**
+- Staining ~**15%** of births; aspiration syndrome ~**5%** of those
+- Cells + bile pigment + pancreatic enzymes → **chemical pneumonitis**
+- Plugs = **ball valves** → high volumes; **PTX 20–40%** (worse outcome); severe → **ECMO**
+
+> [!tip] Crack the Core
+> Stem mentions **green fluid / meconium staining** → take the hint
+
+**Persistent pulmonary hypertension**
+- Pulmonary pressure fails to fall → shunt around lungs
+- Film shows **cause** (meconium, pneumonia), not the hypertension
 
 ---
 
-## The term baby (about 3 min)
+## Diaphragmatic hernia and pulmonary hypoplasia
+
+- CDH = **lung problem**: herniated bowel blocks fetal lung growth
+- At birth loops may be **fluid-filled** → solid-looking mass; swallowed air → bubbly loops
+- Associations: **malrotation ~95%**, CHD, NTD, **Turner**, **trisomy 21**
+- **Right-sided** + liver in chest: rare, worse
 
 > [!tip] Crack the Core
-> **TTN means C-section, maternal diabetes or maternal sedation; it peaks on day 1 and is gone by day 3.** A "pneumonia" that clears overnight is TTN.
-
-### Meconium, the numbers
-
-- Staining happens in about **15% of births**, but true aspiration syndrome in only about **5% of those**.
-- Meconium is a mix of shed cells, bile pigment and pancreatic enzymes, so it causes a **chemical pneumonitis**.
-- Plugs act as **ball valves**, so volumes run high, and **pneumothorax** comes in **20–40%**.
-- A pneumothorax worsens the outlook; severe cases may go on **ECMO**.
+> **NG tube curling into chest** = stomach in thorax = CDH
 
 > [!tip] Crack the Core
-> If the question bothers to mention **green amniotic fluid** or meconium staining, take the hint, even though most stained babies never develop the syndrome.
+> Right CDH ↔ **GBS pneumonia** (reported link)
 
-### Neonatal pneumonia
-
-Really neonatal sepsis, most often **group B strep**, after prolonged rupture of membranes. **GBS** looks like surfactant deficiency (low volumes, granular) with an effusion in about 25%; **non-GBS** pneumonia has high volumes, patchy perihilar opacities and effusions in about 75%.
-
-### Persistent pulmonary hypertension
-
-If pulmonary pressure doesn't fall after the first breaths, blood keeps bypassing the lungs. The film shows the **cause** (meconium, pneumonia), not the hypertension itself.
+**Pulmonary hypoplasia causes**
+- Intrathoracic mass: **CDH** (commonest), neuroblastoma, cardiomegaly, sequestration
+- Small bony thorax: short-rib dysplasia (**Jeune**); large abdominal mass
+- **Oligohydramnios**: PROM, renal failure → **Potter sequence**
+- Prenatal: ↓ thoracic circumference; lung-to-head ratio **<1**
 
 ---
 
-## Diaphragmatic hernia and pulmonary hypoplasia (about 3 min)
+## Lookalikes: term newborn
 
-A diaphragmatic hernia is really a **lung problem**: bowel in the chest during fetal life stops the lung from growing.
-
-> [!tip] Crack the Core
-> **An NG tube that curls up into the chest** gives away a diaphragmatic hernia: the stomach is in the thorax.
-
-### When the hernia doesn't look like bowel yet
-
-At birth, the herniated loops may still be **full of fluid** and look like a **solid chest mass**. Once the baby swallows air, the familiar bubbly loops appear. A follow-up film or the NG tube position settles it.
-
-### Associations
-
-- **Malrotation** in essentially all (~95%).
-- Congenital heart disease, neural tube defects, **Turner syndrome**, **trisomy 21**.
-- **Right-sided** hernias with liver in the chest are rare and **do worse**.
-
-> [!tip] Crack the Core
-> A right-sided diaphragmatic hernia has a reported link with **group B strep pneumonia**, a pairing worth remembering for neonatal chest questions.
-
-### Prenatal clues to small lungs
-
-- A **reduced chest circumference**.
-- A fetal **lung-to-head ratio under 1**.
-
----
-
-## Lookalikes (about 3 min)
-
-### The term newborn
-
-Cover the right two columns and name the cause, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1096 fig2.jpg\|240]] | **TTN, the next day** | The same baby 20 hours later: the lungs have cleared. That speed is the diagnosis. |
-| ![[CR p1097 fig1.jpg\|240]] | **Meconium aspiration** | **Ropy, uneven** opacities with patchy over-inflation and collapse (left panel). **Pneumothorax in 20–40%** (right panel, a severe case on ECMO). |
-| — | **GBS pneumonia** | **Low volumes, granular** lungs, and an effusion in about 25%; can pass for surfactant deficiency. |
-| — | **Non-GBS pneumonia** | **High volumes**, patchy perihilar opacities, effusions in about 75%. |
-| ![[CR p1094 fig1.jpg\|240]] | **Surfactant deficiency** (for contrast) | **Premature**, low volumes, granular, **no effusion**. |
+| ![[CR p1096 fig2.jpg\|240]] | **TTN, next day** | Clear at 20 h; speed = Dx |
+| ![[CR p1097 fig1.jpg\|240]] | **Meconium aspiration** | Ropy, asymmetric, patchy hyperinflation/atelectasis; R panel: PTX on ECMO |
+| — | **GBS pneumonia** | Low volume, granular, effusion ~25%; mimics SDD |
+| — | **Non-GBS pneumonia** | High volume, patchy perihilar, effusion ~75% |
+| ![[CR p1094 fig1.jpg\|240]] | **Surfactant deficiency** | Premature, low volume, granular, no effusion |
 
-### Why the lungs are small
+## Lookalikes: small lungs
 
-Cover the right two columns and name the mechanism, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1098 fig1.jpg\|240]] | **Diaphragmatic hernia** | Bowel loops in the chest, mediastinum shoved away. The **commonest** cause of hypoplasia. |
-| — | **Other chest mass** | Neuroblastoma, a giant heart, or a sequestration crowding the lung from inside the chest. |
-| — | **Small bony thorax** | Short-rib dysplasias such as **Jeune asphyxiating thoracic dystrophy** squeeze the chest from outside. A big abdominal mass can do the same. |
-| — | **Too little amniotic fluid** | Early rupture of membranes, or kidney failure: **Potter sequence** (no kidneys, no urine, no fluid, small lungs). |
+| ![[CR p1098 fig1.jpg\|240]] | **CDH** | Bowel in chest, mediastinal shift; commonest cause |
+| — | **Other chest mass** | Neuroblastoma, giant heart, sequestration |
+| — | **Small bony thorax** | Jeune; large abdominal mass compresses from outside |
+| — | **Oligohydramnios** | PROM; Potter (no kidneys → no urine → no fluid) |
 
-*Images: Core Radiology 2e, pp. 1094, 1096–1098.*
+*CR 2e pp1094, 1096–1098*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A post-term baby born through meconium-stained fluid has hyperinflated lungs and asymmetric ropy opacities. What complication do you watch for?
-> **Pneumothorax**, in 20–40% of meconium aspiration syndrome.
+> [!question]- Post-term, meconium-stained fluid, hyperinflation, asymmetric ropy opacities. Complication to watch?
+> Pneumothorax (20–40%)
 
-> [!question]- After prolonged rupture of membranes, a baby becomes unwell on day 2 with patchy perihilar opacities and effusions. Diagnosis?
-> **Neonatal pneumonia** (really sepsis), most often **group B strep**.
+> [!question]- Prolonged ROM, unwell day 2, patchy perihilar opacities + effusions?
+> Neonatal pneumonia (sepsis), GBS most often
 
-> [!question]- Which right-sided anomaly has a reported link with GBS pneumonia?
-> **A right-sided diaphragmatic hernia.**
+> [!question]- Right-sided anomaly linked with GBS pneumonia?
+> Right CDH
 
-> [!question]- A newborn's first film shows an opaque left hemithorax pushing the heart right; hours later the area fills with bubbly lucencies. What happened?
-> **A diaphragmatic hernia** whose bowel was fluid-filled at birth and has now filled with swallowed air.
+> [!question]- Opaque left hemithorax, heart shifted right; hours later bubbly lucencies?
+> CDH; fluid-filled bowel now aerated
 
-> [!question]- A fetus has no visible kidneys and almost no amniotic fluid. What will the lungs look like at birth?
-> **Hypoplastic.** This is the Potter sequence: no urine means no fluid, and the lungs can't grow.
+> [!question]- Fetus: no kidneys, near-anhydramnios. Lungs at birth?
+> Hypoplastic (Potter sequence)
 
-> [!question]- What abdominal anomaly should you assume in every baby with a congenital diaphragmatic hernia?
-> **Malrotation**, present in about 95%.
-
-Want more? Read the full [[Peds - Pediatric chest#3. The term baby (TTN, meconium, pneumonia)|term baby]] and [[Peds - Pediatric chest#4. Diaphragmatic hernia and pulmonary hypoplasia|diaphragmatic hernia]] sections, or go on to [[Peds - Pediatric chest#5. Congenital lung malformations|congenital lung malformations]].
+> [!question]- Abdominal anomaly to assume in every CDH?
+> Malrotation (~95%)

@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 1 of 8*
 
-← [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls|11.12 Thyroid anatomy, nodules, and cancer pearls]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] →
+← [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls|11.12 Thyroid anatomy, nodules, and cancer pearls]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Intramedullary lesions - Questions|Practice questions]] · [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Intramedullary lesions|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#21 Cord Pathology|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Intramedullary lesions|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#21 Cord Pathology|CTC]] · Questions: [[Spine - Intramedullary lesions - Questions|Question bank (11)]]
 
 > [!summary] If you remember nothing else
 > - **Tumors expand the cord; most non-neoplastic lesions don't.** Astrocytoma + ependymoma = 90% of intramedullary tumors.
@@ -65,7 +65,7 @@ Two general rules:
 
 ### Ependymoma
 - **The most common intramedullary tumor in adults** and the second most common in children.
-- Associated with **NF2** (along with schwannomas and meningiomas). Remember "MISME": multiple inherited schwannomas, meningiomas, and ependymomas.
+- Associated with **NF2** (along with schwannomas and meningiomas). "MISME": multiple inherited schwannomas, meningiomas, and ependymomas.
 - Most are WHO grade II. The **myxopapillary** variant (WHO I) lives at the conus and filum and is usually intradural extramedullary; it is covered in the next note.
 - **Well-defined margins and intense, heterogeneous enhancement.** Cysts in up to half (more often polar, non-tumoral cysts at the ends than cysts inside the tumor). A syrinx may be present.
 - **Hemorrhage is common**, which gives the **hemosiderin cap sign**: dark rims at the top and bottom poles of the tumor on T2.
@@ -77,7 +77,7 @@ Two general rules:
 > Astrocytoma vs ependymoma table (child vs adult, eccentric vs central, heterogeneous vs more homogeneous enhancement, ependymoma more often hemorrhagic), with a sagittal MRI of a cervical cord ependymoma. <span class="fig-src">Crack the Core, p. 297</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Astrocytoma = child, eccentric. Ependymoma = adult, central, hemorrhagic (dark T2 cap).** CTC calls ependymoma enhancement "homogeneous"; Core Rad calls it intense and heterogeneous. The safe exam discriminators are age, central location, and hemorrhage.
+> **Astrocytoma = child, eccentric. Ependymoma = adult, central, hemorrhagic (dark T2 cap).** CTC calls ependymoma enhancement "homogeneous"; Core Rad calls it intense and heterogeneous. Reliable discriminators are age, central location, and hemorrhage.
 
 > [!pearl] Pearl · Crack the Core
 > Ependymoma is the most common primary tumor of the **lower cord, conus, and filum**. The **myxopapillary** type is essentially exclusive to the conus/filum (lumbar spine). Ependymomas average about **4 segments** in length.
@@ -201,7 +201,7 @@ A **polio-like** illness of children: a viral prodrome, then rapid lower motor n
 - **Thoracic (± cervical) cord atrophy** and T2 signal in the **dorsal columns and lateral corticospinal tracts**.
 
 > [!pearl] Pearl · Crack the Core
-> **HIV vacuolar myelopathy is the most common cause of cord dysfunction in untreated AIDS.** It looks just like B12 deficiency (symmetric dorsal column T2 signal), so the exam has to either tell you the patient has AIDS or leave B12 deficiency out of the answer choices. **Atrophy** is the most common finding.
+> **HIV vacuolar myelopathy is the most common cause of cord dysfunction in untreated AIDS.** It looks just like B12 deficiency (symmetric dorsal column T2 signal). **Atrophy** is the most common finding.
 
 ### Tabes dorsalis
 Tertiary **neurosyphilis**: demyelination of the **dorsal columns**, seen as longitudinal dorsal column T2 signal. Differential: subacute combined degeneration.
@@ -251,7 +251,7 @@ Tertiary **neurosyphilis**: demyelination of the **dorsal columns**, seen as lon
 > Spinal cord infarction after aortic surgery: Axial T2-weighted MRI (top image) shows symmetric hyperintense foci in the ventral horns of the gray matter ("owl eye appearance"). Corresponding axial DWI (bottom image) shows bright spots, suggesting restricted diffusion. Case courtesy Gregory Wrubel, MD, Brigham and Women's Hospital. <span class="fig-src">Core Radiology, p. 867</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Owl's eye" = anterior spinal artery infarct** (buzzword). The most common real-life cause is idiopathic, but the exam scenario is **an aortic stent graft or a bronchial artery embolization**. Infarcts are usually **long segment (more than 2 levels)**. DWI works in the cord with single-shot or line-scan techniques.
+> **"Owl's eye" = anterior spinal artery infarct** (buzzword). The most common real-life cause is idiopathic, but the classic scenario is **an aortic stent graft or a bronchial artery embolization**. Infarcts are usually **long segment (more than 2 levels)**. DWI works in the cord with single-shot or line-scan techniques.
 
 ### High-flow vascular malformations (spinal AVM and AVF)
 **Dural AV fistula (dAVF, type I)** is the most common spinal vascular malformation.
@@ -335,7 +335,7 @@ The axial pattern of T2 signal narrows the differential a lot.
 - Can regress with treatment; chronic cases leave gliosis and axonal loss.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Inverted V sign = B12 deficiency.** It usually starts in the **upper thoracic cord** and spreads up or down. B12 is also called **cobalamin**, a common name swap on tests.
+> **Inverted V sign = B12 deficiency.** It usually starts in the **upper thoracic cord** and spreads up or down. B12 is also called **cobalamin**.
 
 ### Radiation myelopathy
 White matter injury that appears some time after radiation therapy: **long-segment T2 signal confined to the radiation field**, often with **T1 bright (fatty) marrow** in the adjacent vertebrae marking the port.
@@ -430,4 +430,4 @@ MRI grades severity and predicts outcome:
 
 ---
 
-← [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls|11.12 Thyroid anatomy, nodules, and cancer pearls]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] →
+← [[Head & Neck - Thyroid anatomy, nodules, and cancer pearls|11.12 Thyroid anatomy, nodules, and cancer pearls]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Intramedullary lesions - Questions|Practice questions]] · [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] →

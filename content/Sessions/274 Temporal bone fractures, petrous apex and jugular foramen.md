@@ -7,234 +7,215 @@ id: M274
 system: Head & Neck
 topics: ["Temporal bone fractures", "Petrous apex", "Posterior skull base and jugular foramen"]
 parts: [B292, B293, B294]
-minutes: 18
+minutes: 13
 knowledge: "[[Head & Neck - Temporal bone and skull base]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Temporal bone fractures, petrous apex and jugular foramen
+# Head & Neck: Temporal bone fractures, petrous apex, jugular foramen
 
-⏱ about 18 minutes · Session 274 of 398 · Mon Jan 10, 2028 · Full notes: [[Head & Neck - Temporal bone and skull base#9. Temporal bone fractures|Temporal bone fractures]] · [[Head & Neck - Temporal bone and skull base#10. Petrous apex|Petrous apex]] · [[Head & Neck - Temporal bone and skull base#11. Posterior skull base and jugular foramen|Posterior skull base]]
+Session 274 of 398 · Mon Jan 10, 2028 · ~13 min · Notes: [[Head & Neck - Temporal bone and skull base#9. Temporal bone fractures|Temporal bone fractures]] · [[Head & Neck - Temporal bone and skull base#10. Petrous apex|Petrous apex]] · [[Head & Neck - Temporal bone and skull base#11. Posterior skull base and jugular foramen|Posterior skull base]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A cyclist hit the right side of his head and now has a muffled right ear with blood behind the eardrum. Axial CT through the skull base:
+**Case 1.** Axial CT, skull base.
 
 ![[CR p829 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which way does the fracture line (arrow) run relative to the petrous bone?
-2. Is the otic capsule involved?
-3. What kind of hearing loss do you expect, and why?
+Fracture orientation? Otic capsule? Expected hearing loss?
 
-> [!success]- Answer (tap to open)
-> **Otic capsule–sparing (longitudinal) right temporal bone fracture.**
-> 1. A **nondisplaced** line runs **along the long axis** of the petrous bone (arrow), and the right mastoid air cells are opacified.
-> 2. **No.** The cochlea, vestibule, and canals are intact.
-> 3. **Conductive**, usually from **blood in the middle ear or a torn eardrum**, which clears in about a month. If it persists, look for **ossicular injury**.
+> [!success]- Answer
+> **Otic capsule–sparing (longitudinal) temporal bone fracture**
+> - Nondisplaced line **along long axis** of petrous bone (arrow)
+> - Otic capsule spared
+> - **Conductive** loss: hemotympanum/TM rupture (clears ~1 mo); persistent → **ossicular injury**
 >
-> *Image: Core Radiology 2e, p. 829*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/longitudinal-temporal-bone-fracture-1)
+> *CR 2e p829* · [Radiopaedia](https://radiopaedia.org/cases/longitudinal-temporal-bone-fracture-1)
 
-### Case 2
-
-An adult with gradual left hearing loss has an MRI. Axial T1 (top) and T2 (bottom):
+**Case 2.** Axial T1 (top), T2 (bottom).
 
 ![[CR p818 fig1.jpg|520]]
+
 ![[CR p818 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the lesion, and what is its signal on T1 and T2?
-2. What would DWI and fat saturation show if this is what you think?
-3. Name the diagnosis.
+Location and signal? Expected DWI and fat-sat? Dx?
 
-> [!success]- Answer (tap to open)
-> **Cholesterol granuloma of the left petrous apex.**
-> 1. A **lobulated, expansile** lesion in the left petrous apex (arrows), **bright on T1** and heterogeneously **bright on T2**.
-> 2. **No restricted diffusion**, and it **stays bright** with fat saturation (so it isn't marrow fat). A dark hemosiderin rim on T2 is common.
-> 3. The most common primary apex lesion: an obstructed air cell bleeds repeatedly and provokes a giant cell reaction to cholesterol crystals. CT shows **sharp, expansile** margins. Slow growers can be watched.
+> [!success]- Answer
+> **Cholesterol granuloma, left petrous apex**
+> - Lobulated expansile lesion (arrows); **T1 bright**, heterogeneous **T2 bright**
+> - **No restriction**; **stays bright on fat sat**; dark hemosiderin rim
+> - Most common primary apex lesion; obstructed air cell, repeated hemorrhage, giant cell reaction
+> - CT: sharp expansile margins; slow growers watched, fast → surgery
 >
-> *Image: Core Radiology 2e, p. 818*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/cholesterol-granuloma-of-the-petrous-apex)
+> *CR 2e p818* · [Radiopaedia](https://radiopaedia.org/cases/cholesterol-granuloma-of-the-petrous-apex)
 
-### Case 3
-
-A 58-year-old woman has a whooshing sound in her right ear in time with her pulse and some hearing loss. Axial CT through the mastoids:
+**Case 3.** Axial CT through mastoids.
 
 ![[CR p833 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the abnormality, and what does the bone around it look like?
-2. Name the diagnosis.
-3. What would MRI show?
+Location and bone pattern? Dx? MRI?
 
-> [!success]- Answer (tap to open)
-> **Glomus jugulare (jugular paraganglioma).**
-> 1. A soft-tissue mass centered on the **right jugular foramen** with **permeative, moth-eaten** erosion of the surrounding bone (arrows).
-> 2. Glomus jugulare accounts for about **80% of primary jugular foramen tumors**. The classic patient is a **woman in later middle age with pulsatile tinnitus and conductive loss**. Hoarseness from vagal compression can be the first symptom.
-> 3. **Avid enhancement with flow voids** (salt and pepper). It tends to grow **up into the middle ear** through the jugular plate.
+> [!success]- Answer
+> **Glomus jugulare (jugular paraganglioma)**
+> - Right jugular foramen; **permeative, moth-eaten** bone destruction (arrows)
+> - 80% of primary jugular foramen tumors; classic: woman, late middle age, **pulsatile tinnitus**, conductive loss; hoarseness (vagus)
+> - MRI: **salt and pepper**, flow voids, avid enhancement; extends up into middle ear
 >
-> *Image: Core Radiology 2e, p. 833*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/jugular-paraganglioma-14)
+> *CR 2e p833* · [Radiopaedia](https://radiopaedia.org/cases/jugular-paraganglioma-14)
 
 ---
 
-## The one idea (about 1 min)
+## Temporal bone fractures
 
-Moving medially and back through the temporal bone, **one question per region** does most of the work. **Fracture:** does it cross the **otic capsule**? **Petrous apex:** what do **T1 and DWI** show? **Jugular foramen:** what does the **bone edge** look like on CT?
-
-> [!tip] Crack the Core
-> Exams still ask **longitudinal vs transverse**. **Longitudinal: more common, ossicular dislocation, conductive loss. Transverse: more facial nerve injury and sensorineural loss.** In practice, report **otic capsule violation**, which predicts outcome better.
-
----
-
-## Temporal bone fractures (about 3 min)
-
-Capsule-sparing fractures (**94–97%**) come from a **blow to the side** of the head and cause **conductive** loss. Capsule-violating fractures (**3–6%**) usually come from a **blow to the back** of the head and cross the cochlea, vestibule, canals or facial canal, bringing **sensorineural loss, facial palsy, and CSF leak** (2–4 times more often).
+| | Otic capsule–sparing | Otic capsule–violating |
+| --- | --- | --- |
+| Frequency | **94–97%** | 3–6% |
+| Mechanism | Temporoparietal blow | Occipital blow |
+| Hearing loss | **Conductive** | **Sensorineural** |
+| Facial palsy, CSF leak | Less | More (CSF 2–4×) |
 
 ![[CTC2 p238 d1 crop.jpg|520]]
 
-*The old system on one page: a **longitudinal** fracture runs along the pyramid (left), a **transverse** one runs across it (right). The transverse type carries more facial nerve and vascular injury. Image: Crack the Core Vol 2, p. 238.*
+- **Longitudinal:** along axis; more common; ossicular dislocation; facial nerve ~20%; conductive
+- **Transverse:** across axis; carotid/jugular injury; facial nerve over 30%; SNHL
 
-### Complications to hunt for
+*CTC2 p238*
 
-- **Ossicles:** the **incus** is injured most (weakest ligaments), and **dislocation beats fracture**.
-- **Facial nerve:** **immediate** palsy suggests **transection** and may need surgery; **delayed or partial** palsy is edema or hematoma, treated with steroids.
-- **CSF leak:** linked to **tegmen** fractures; otorrhea, or rhinorrhea through the Eustachian tube. Most stop on their own within a week or so.
-- **Vessels:** fracture through the **carotid canal → CTA**; through a **venous sinus → CT venogram**.
-- **Late:** post-traumatic **labyrinthitis ossificans**.
+> [!tip] Crack the Core
+> Exams: longitudinal vs transverse; practice: report **otic capsule violation** (better predictor)
+
+**Complications**
+- **Ossicles:** **incus** most (least ligament support); dislocation > fracture
+- **Facial nerve:** immediate palsy → **transection** (surgery); delayed/incomplete → edema, hematoma (steroids)
+- **CSF leak:** 11–45%; **tegmen**; otorrhea or rhinorrhea (Eustachian tube); most resolve conservatively
+- **Labyrinthitis ossificans:** SNHL, vestibular loss
+- Carotid canal → **CTA**; venous sinus → **CT venogram**
 
 ---
 
-## Petrous apex (about 4 min)
+## Petrous apex
 
-**T1 and DWI sort the petrous apex.** **T1 bright, no restriction = cholesterol granuloma. T1 dark, T2 bright, restricts = cholesteatoma (epidermoid).** Infection, tumors, and variants come next. Remember the neighbors: **CN VI in Dorello canal, CN V in Meckel cave**, and the **petrous ICA**. Only about 10% of apices are pneumatized, which is what allows granulomas and petrositis.
+- Neighbors: **CN VI (Dorello canal)**, **CN V (Meckel cave)**, petrous ICA
+- Pneumatized ~**10%** → granuloma, petrositis
+- **Asymmetric fatty marrow:** T1 bright; **suppresses on STIR/fat sat**
+- **Cephalocele:** Meckel cave herniation; smooth cystic, CSF signal, often bilateral
+
+| | Cholesterol granuloma | Congenital cholesteatoma |
+| --- | --- | --- |
+| T1 | **Bright** (stays on fat sat) | **Dark** |
+| T2 | Bright, dark rim | Bright |
+| DWI | No restriction | **Restricts** |
+| Bone | Smooth expansion | Smooth expansion |
+
+- **Apical petrositis:** otomastoiditis → pneumatized apex → erosion (skull base osteomyelitis); ICA arteritis, venous thrombosis, empyema, meningitis
+- **Gradenigo:** otomastoiditis + facial pain (V) + lateral rectus palsy (VI)
 
 > [!tip] Crack the Core
-> **Gradenigo syndrome: otomastoiditis + facial pain (V) + lateral rectus palsy (VI).** Expect a picture or story of an eye that can't look outward.
+> Gradenigo = otomastoiditis + face pain + CN VI palsy (eye can't abduct)
 
-### Work through the list
+**Apex lesion sorter (ACGME'S MC)**
 
-| Clue | Think |
+| Clue | Dx |
 | --- | --- |
-| Infection story, fluid in apex | Apical petrositis |
-| Restricted diffusion | Cholesteatoma |
+| Fluid + infection | Apical petrositis |
+| Restricts | Cholesteatoma |
 | T1 bright, no restriction | Cholesterol granuloma |
-| T1 bright, **suppresses** on fat-sat or STIR | Asymmetric fatty marrow |
 | Dural tail | Meningioma |
-| Child, punched-out lysis | Langerhans cell histiocytosis |
+| Child, well-defined lysis | LCH |
 | Smooth remodeling, cysts | Schwannoma |
-| Aggressive, very T2 bright | Chondrosarcoma (off midline, petro-occipital fissure) or chordoma (midline) |
-| Aggressive destruction | Metastasis or myeloma |
-| Destructive, behind the labyrinth, calcified | Endolymphatic sac tumor (**VHL**) |
+| Aggressive | Met, myeloma |
+| Aggressive, very T2 bright | Chondrosarcoma (petro-occipital fissure) / chordoma (midline) |
 
-**Petrous apex cephalocele:** Meckel cave herniating into the apex, a smooth CSF-like cystic expansion, often on both sides.
+- **Endolymphatic sac tumor:** vestibular aqueduct, retrolabyrinthine; moth-eaten bone + **internal calcification**; **intrinsic T1-bright** foci; vascular → **VHL**
 
 ---
 
-## Posterior skull base and jugular foramen (about 4 min)
-
-Just behind and below the apex sits the jugular foramen. **The bone tells you the tumor**: look at the bone edge on CT before the MRI.
-
-- **Glomus jugulare:** **permeative, moth-eaten** bone; salt and pepper on MRI; grows up into the middle ear.
-- **Schwannoma:** **smooth, enlarged** foramen; T2 bright, enhancing, may be cystic; often **dumbbell** along the nerve.
-- **Meningioma:** **hyperostosis**; dural tail; homogeneous enhancement; spreads **flat along the dura**.
-
-> [!tip] Crack the Core
-> **Permeative = paraganglioma. Smooth = schwannoma. Sclerotic = meningioma.**
-
-### The anatomy behind it
+## Posterior skull base and jugular foramen
 
 ![[CTC2 p136 d1 crop.jpg|520]]
 
-*Axial CT: the smaller **pars nervosa** in front and the larger **pars vascularis** behind, split by the **jugular spine**, with the carotid canal ahead. Image: Crack the Core Vol 2, p. 136.*
+- **Pars nervosa** (anteromedial, small): **CN IX** + Jacobson nerve, inferior petrosal sinus ("Nervosa Nine")
+- **Pars vascularis** (posterolateral, large): jugular bulb, **CN X** + Arnold nerve, **CN XI**, posterior meningeal artery
+- **Hypoglossal canal:** CN XII; jugular tubercle separates
+- **Foramen magnum:** medulla, vertebral and spinal arteries, CN XI
 
-- **Pars nervosa:** **CN IX** plus **Jacobson nerve** (the IX branch to the middle ear), and the **inferior petrosal sinus** ("Nervosa Nine").
-- **Pars vascularis:** **jugular bulb**, **CN X** with **Arnold nerve**, **CN XI**, posterior meningeal artery.
-- **Hypoglossal canal:** CN XII, separated from the jugular foramen by the **jugular tubercle**.
-- **Foramen magnum:** medulla, vertebral and spinal arteries, CN XI.
+*CTC2 p136*
 
-### Not specific to this region
-
-Fibrous dysplasia, Paget, chordoma, chondrosarcoma, plasmacytoma, myeloma, LCH, vascular malformations, and metastases all appear here as elsewhere in the skull.
+| | Glomus jugulare | Schwannoma | Meningioma |
+| --- | --- | --- | --- |
+| Bone | **Permeative, moth-eaten** | **Smooth enlargement** | **Hyperostosis** |
+| MRI | Salt and pepper, flow voids | T2 bright, ± cysts | Dural tail, homogeneous |
+| Spread | Up into middle ear | Along nerve, dumbbell | En plaque |
 
 > [!tip] Crack the Core
-> Fibrous dysplasia vs Paget: fibrous dysplasia is **young**, ground glass, outer table, and **spares the otic capsule**. Paget is **older**, inner table, and its commonest skull complication is **deafness**.
+> Permeative = paraganglioma; smooth = schwannoma; sclerotic = meningioma
+
+- Non-specific skull lesions: fibrous dysplasia, Paget, chordoma, chondrosarcoma, osteosarcoma, plasmacytoma, myeloma, LCH, vascular malformations, mets
+
+> [!tip] Crack the Core
+> Fibrous dysplasia: under 30, ground glass, outer table, **spares otic capsule**. Paget: older, inner table, **deafness**; osteolysis circumscripta
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: fractures
 
-### Two fracture types
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p829 fig1.jpg\|240]] | **Otic capsule–sparing** | 94–97%; temporoparietal blow; line spares the labyrinth; **conductive** loss. |
-| — | **Otic capsule–violating** | 3–6%; occipital blow; line crosses the labyrinth or facial canal; **sensorineural** loss, more **facial palsy and CSF leak**. |
+| ![[CR p829 fig1.jpg\|240]] | **Otic capsule–sparing** | Labyrinth spared; conductive |
+| — | **Otic capsule–violating** | Crosses labyrinth/facial canal; SNHL, palsy, CSF leak |
 
-### The apex lesion
+## Lookalikes: petrous apex
 
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p249 d1.jpg\|240]] | **Apical petrositis** | Enhancing apex on post-contrast T1 (left); opacified, **eroded** apex cells on CT (right). Infection story. |
-| ![[CR p831 fig1 crop.jpg\|240]] | **Endolymphatic sac tumor** | Destructive mass behind the labyrinth at the **vestibular aqueduct** with **internal calcification** on CT (left) and **intrinsic T1 bright** foci (right). **Think VHL.** |
-| — | **Congenital cholesteatoma** | Smooth expansion like a granuloma, but **T1 dark and restricts**. |
-| — | **Chondrosarcoma** | **Off midline at the petro-occipital fissure**; very **T2 bright**; rings-and-arcs matrix. Chordoma is usually midline. |
-| — | **Asymmetric fatty marrow** | T1 bright like a granuloma, but **suppresses** on fat-sat or STIR. |
+| ![[CTC2 p249 d1.jpg\|240]] | **Apical petrositis** | Enhancement (left); eroded opacified cells (right) |
+| ![[CR p831 fig1 crop.jpg\|240]] | **Endolymphatic sac tumor** | Calcified destructive retrolabyrinthine mass; T1 bright; VHL |
+| — | **Congenital cholesteatoma** | T1 dark, restricts |
+| — | **Chondrosarcoma** | Petro-occipital fissure; very T2 bright |
+| — | **Fatty marrow** | Suppresses on STIR |
 
-### The jugular foramen mass
+## Lookalikes: jugular foramen
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p833 fig1.jpg\|240]] | **Glomus jugulare** | **Moth-eaten** bone loss; salt and pepper on MRI; extends up into the middle ear. |
-| — | **Schwannoma** | **Smooth, enlarged** foramen; often **dumbbell** along the nerve. |
-| — | **Meningioma** | **Hyperostosis**; dural tail; spreads **flat along the dura**. |
+| ![[CR p833 fig1.jpg\|240]] | **Glomus jugulare** | Moth-eaten bone |
+| — | **Schwannoma** | Smooth enlargement |
+| — | **Meningioma** | Hyperostosis |
 
-*Images: Core Radiology 2e, pp. 829, 831, 833; Crack the Core Vol 2, p. 249.*
+*CR 2e pp829, 831, 833; CTC2 p249*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- Conductive loss persists two months after a temporal bone fracture. What should you look for, and which ossicle?
-> **Ossicular injury, most often incus dislocation.**
+> [!question]- Persistent conductive loss after fracture: look for? Which ossicle?
+> Ossicular injury; incus dislocation
 
-> [!question]- A fracture line crosses the carotid canal. Next test?
-> **CT angiography.**
+> [!question]- Fracture through carotid canal: next test?
+> CTA
 
-> [!question]- Facial palsy was present from the moment of injury. What does that suggest?
-> **Nerve transection**, which may need surgical exploration.
+> [!question]- Immediate facial palsy?
+> Transection; consider surgery
 
-> [!question]- An expansile apex lesion is dark on T1, bright on T2, and bright on DWI. Diagnosis?
-> **Congenital cholesteatoma (epidermoid).**
+> [!question]- Apex lesion T1 dark, T2 bright, DWI bright?
+> Congenital cholesteatoma
 
-> [!question]- What syndrome should you screen for with an endolymphatic sac tumor?
-> **Von Hippel-Lindau.**
+> [!question]- Endolymphatic sac tumor: screen for?
+> VHL
 
-> [!question]- A T1-bright apex lesion vanishes on STIR. What is it?
-> **Asymmetric fatty marrow**, a normal variant.
+> [!question]- T1-bright apex lesion vanishes on STIR?
+> Asymmetric fatty marrow
 
-> [!question]- A jugular foramen mass smoothly enlarges the foramen without bone destruction. Most likely?
-> **Schwannoma.**
+> [!question]- Jugular foramen mass, smooth enlargement?
+> Schwannoma
 
-> [!question]- Which part of the jugular foramen carries CN IX?
-> **Pars nervosa.**
+> [!question]- Part carrying CN IX?
+> Pars nervosa
 
-> [!question]- A jugular foramen mass comes with thickened, sclerotic adjacent bone. Most likely?
-> **Meningioma.**
-
----
-
-Want more? Read the full [[Head & Neck - Temporal bone and skull base#9. Temporal bone fractures|fractures]], [[Head & Neck - Temporal bone and skull base#10. Petrous apex|petrous apex]] and [[Head & Neck - Temporal bone and skull base#11. Posterior skull base and jugular foramen|posterior skull base]] sections, or try the [[Head & Neck - Temporal bone and skull base#12. Practice cases|practice cases]].
+> [!question]- Jugular foramen mass with sclerotic bone?
+> Meningioma

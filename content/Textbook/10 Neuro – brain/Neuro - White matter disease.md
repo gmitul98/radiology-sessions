@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 10 of 16*
 
-← [[Neuro - Brain tumors|10.9 Brain tumors]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] →
+← [[Neuro - Brain tumors|10.9 Brain tumors]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - White matter disease - Questions|Practice questions]] · [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#White matter disease|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#White matter disease|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - White matter disease - Questions|Question bank (13)]]
 
 > [!summary] If you remember nothing else
 > - **Demyelination has little mass effect for its size.** A big enhancing lesion with an **incomplete ("open") ring** and almost no mass effect = **tumefactive demyelination**, not tumor.
@@ -45,7 +45,7 @@ The most common pattern you will see is **scattered foci of T2 prolongation** in
 - **Older adults:** almost always **chronic microvascular ischemia**.
 - **Younger adults:** the same pattern can be seen with **chronic migraine**, after prior infection or inflammation, and with **demyelination**.
 
-Crack the Core sorts white matter lesions into two big patterns, which is a good way to think about any case:
+Two patterns (Crack the Core):
 
 <div class="tbl-cap"><b>Table 93.1</b></div>
 
@@ -58,7 +58,7 @@ Crack the Core sorts white matter lesions into two big patterns, which is a good
 | Basal ganglia | **Common** | Rare |
 
 > [!pearl] Pearl · Crack the Core
-> **A single lesion larger than 15 mm suggests the cause is not vascular.** When you think "not vascular," think demyelinating, and when you think demyelinating, think **MS first**, because it is by far the most common.
+> **A single lesion larger than 15 mm suggests the cause is not vascular.** Not vascular → demyelinating → **MS first** (by far the most common).
 
 The **subcortical U-fibers** (arcuate fibers) are the short myelinated tracts just under the cortex that connect one gyrus to the next. Whether a disease **involves or spares** them is one of the most common ways white matter diseases are told apart.
 
@@ -74,13 +74,11 @@ The **subcortical U-fibers** (arcuate fibers) are the short myelinated tracts ju
 - **Enlarged Virchow-Robin spaces plus a J-shaped sella** suggest a **mucopolysaccharidosis** (Hurler, Hunter).
 
 > [!pearl] Pearl · Crack the Core
-> **Dilated perivascular spaces show up in three classic settings:** mucopolysaccharidoses (Hurler and Hunter), **cryptococcal meningitis** ("gelatinous pseudocysts"), and atrophy with age. Trivia: they technically contain interstitial fluid rather than CSF.
+> **Dilated perivascular spaces show up in three classic settings:** mucopolysaccharidoses (Hurler and Hunter), **cryptococcal meningitis** ("gelatinous pseudocysts"), and atrophy with age. They technically contain interstitial fluid rather than CSF.
 
-**Ependymitis granularis** is a FLAIR-bright cap around the **frontal horns** caused by normal interstitial CSF backup. Despite the "-itis," there is **no inflammation**. Don't call it periventricular disease.
+**Ependymitis granularis** is a FLAIR-bright cap around the **frontal horns** caused by normal interstitial CSF backup. Despite the "-itis," there is **no inflammation**.
 
 ### Demyelinating vs dysmyelinating
-Crack the Core draws a vocabulary line that comes up on tests:
-
 <div class="tbl-cap"><b>Table 93.2</b></div>
 
 | | Demyelinating disease | Dysmyelinating disease |
@@ -89,7 +87,7 @@ Crack the Core draws a vocabulary line that comes up on tests:
 | Classic example | **MS** | **Leukodystrophies** (e.g. metachromatic leukodystrophy) |
 | Patient | Usually adult | Usually child |
 
-The leukodystrophies are genetic, mostly untreatable diseases of children's white matter, usually symmetric and extensive. The exam favors telling them apart by **pattern and head size**:
+The leukodystrophies are genetic, mostly untreatable diseases of children's white matter, usually symmetric and extensive. Told apart by **pattern and head size**:
 
 <div class="tbl-cap"><b>Table 93.3</b></div>
 
@@ -126,7 +124,7 @@ The diagnosis rests on **dissemination in space and time**, shown clinically and
 *Crack the Core still quotes the 2010 version of the criteria; the 2017 revision (cortical lesions count toward dissemination in space) is the current standard.*
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Dissemination in time on one scan** is the favorite question: one T2-bright lesion that **enhances** (active) plus one that **doesn't** (inactive) means lesions of different ages.
+> **Dissemination in time on one scan:** one T2-bright lesion that **enhances** (active) plus one that **doesn't** (inactive) means lesions of different ages.
 
 ### Where MS lesions live
 Lesions in these places favor MS over other causes: **periventricular** white matter, **corpus callosum**, subcortical (juxtacortical) white matter, **temporal lobe** white matter, **brainstem, cerebellum**, and the **cervical cord**.
@@ -151,7 +149,7 @@ Lesions in these places favor MS over other causes: **periventricular** white ma
 **Enhancement means active demyelination;** no enhancement means a chronic plaque. This is what lets one scan show dissemination in time.
 
 > [!pearl] Pearl · Crack the Core
-> **Acute plaques enhance and can restrict diffusion** on multiple choice. Other MS trivia: **FLAIR is more sensitive** for periventricular and juxtacortical lesions, but **T2 is more sensitive in the posterior fossa**; children more often have **posterior fossa** lesions; **≥2 oligoclonal bands** in CSF support MS.
+> **Acute plaques enhance and can restrict diffusion.** Also: **FLAIR is more sensitive** for periventricular and juxtacortical lesions, but **T2 is more sensitive in the posterior fossa**; children more often have **posterior fossa** lesions; **≥2 oligoclonal bands** in CSF support MS.
 
 ### Spinal cord MS
 Cord lesions are not required for the diagnosis, but they are common. The **cervical cord is the most common site** (~65%). Cord lesions are **short-segment, peripheral, and usually unilateral** (less than two vertebral bodies, less than half the cord's cross-section). Isolated cord disease happens in up to 20%, but most patients also have brain lesions.
@@ -345,7 +343,7 @@ Three phases, defined by how long after treatment they appear:
 > White matter radiation injury: axial FLAIR shows extensive confluent T2 prolongation through most of the visible white matter in a patient with remote whole brain radiation for a high-grade glioma. <span class="fig-src">Core Radiology, p. 736</span>
 
 > [!pearl] Pearl · Crack the Core
-> The quick version: after brain radiation expect **T2-bright white matter and atrophy matching the radiation portal**, after a **latent period of about 2 months**. The classic pattern **spares the U-fibers and the corpus callosum**.
+> After brain radiation expect **T2-bright white matter and atrophy matching the radiation portal**, after a **latent period of about 2 months**. The classic pattern **spares the U-fibers and the corpus callosum**.
 
 ### Radiation necrosis
 Usually appears months to years after treatment; **80% occur within 3 years**. It looks like a **peripherally enhancing, centrally necrotic** mass, so it mimics recurrent tumor. Treatment is usually **corticosteroids**. See [[Neuro - Brain tumors]] for how MRS and perfusion help (necrosis: lipid and lactate, low rCBV; recurrence: rising choline, high rCBV).
@@ -415,4 +413,4 @@ Chemotherapy can cause focal, multifocal, or diffuse white matter disease, espec
 
 ---
 
-← [[Neuro - Brain tumors|10.9 Brain tumors]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] →
+← [[Neuro - Brain tumors|10.9 Brain tumors]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - White matter disease - Questions|Practice questions]] · [[Neuro - Autoimmune disorders|10.11 Autoimmune disorders]] →

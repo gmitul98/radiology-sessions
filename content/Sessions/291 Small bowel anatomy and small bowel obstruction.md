@@ -7,132 +7,145 @@ id: M060
 system: GI
 topics: ["Anatomy", "Small bowel obstruction"]
 parts: [B143, S04]
-minutes: 13
+minutes: 9
 knowledge: "[[GI - Small bowel]]"
 done: false
 tags: [radiology/session, radiology/gi]
 ---
 
-# GI: Small bowel anatomy and small bowel obstruction
+# GI: Small bowel anatomy and obstruction
 
-⏱ about 13 minutes · Session 291 of 398 · Thu Feb 3, 2028 · Full notes: [[GI - Small bowel#1. Anatomy|Anatomy]] · [[GI - Small bowel#2. Small bowel obstruction basics|SBO basics]] · [[GI - Small bowel#3. Closed-loop obstruction and adhesions|Closed loop and adhesions]]
+Session 291 of 398 · Thu Feb 3, 2028 · ~9 min · Notes: [[GI - Small bowel#1. Anatomy|Anatomy]] · [[GI - Small bowel#2. Small bowel obstruction basics|SBO basics]] · [[GI - Small bowel#3. Closed-loop obstruction and adhesions|Closed loop and adhesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 60-year-old with a prior laparotomy has vomiting and distension. Coronal (left) and sagittal (right) contrast CT:
+**Case 1.** Coronal (left) and sagittal (right) CT.
 
 ![[CR p199 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. What's the main finding?
-2. What are the arrows marking, and what is at that spot?
-3. What's the most likely cause?
-4. Is this a case for an NG tube or for surgery?
+Main finding? Arrows? Cause? NG tube or surgery?
 
-> [!success]- Answer (tap to open)
-> **Small bowel obstruction from adhesions.**
-> 1. **Many dilated, fluid-filled small bowel loops** (over 3 cm).
-> 2. **The transition point** in the midline pelvis, where dilated bowel meets collapsed bowel. There is **no mass or hernia** there.
-> 3. **Adhesions.** You can't see them, so they're a diagnosis of exclusion: a transition point with nothing at it, in a patient with prior surgery.
-> 4. **NG decompression and bowel rest**, as long as it's a simple obstruction with no ischemia. Always check for a closed loop and ischemia before you say so.
+> [!success]- Answer
+> **Adhesive SBO**
+> - Many dilated fluid-filled small bowel loops
+> - Arrows: **transition point**, midline pelvis; **no mass or hernia**
+> - Adhesions = Dx of exclusion (invisible; prior surgery)
+> - No ischemia/closed loop → **NG decompression + bowel rest**
 >
-> *Image: Core Radiology 2e, p. 199*
+> *CR 2e p199*
 
 ---
 
-## The one idea (about 1 min)
+## Small bowel anatomy
 
-**Know the normal loops first, then read every obstruction the same way.** Small bowel folds (**valvulae conniventes**) cross the whole lumen; colonic haustra don't, which tells you which bowel is dilated. **SBO = small bowel ≥3 cm with a focal transition to collapsed bowel.** Then three steps: **find the transition point and its cause**, **decide simple vs closed-loop**, then **look for ischemia** (engorged vessels, mesenteric edema, interloop fluid, wall thickening, absent wall enhancement, pneumatosis).
+- **Valvulae conniventes** (plicae circulares) cross whole lumen; colonic **haustra** do not
+- **Jejunum**: LUQ, larger crowded folds, bigger villi, "feathery"
+- **Ileum**: RLQ, smoother
+- **Duodenum**: D1 superior, D2 descending, D3 horizontal, D4 ascending; **celiac** branches + SMA via pancreaticoduodenal arcades
+- **SMA** → jejunum, ileum; single mesentery to posterior wall
+- **Ligament of Treitz** (end of D4): proximal = **upper GI bleed**, distal = lower
 
-> [!tip] Crack the Core
-> **Simple obstruction gets an NG tube; closed-loop obstruction usually gets surgery.** Know which one you are looking at.
-
----
-
-## Small bowel anatomy (about 2 min)
-
-**Tell the loops apart by their folds and their position.** Small bowel folds (valvulae conniventes, or plicae circulares) run **all the way across** the lumen; colonic **haustra** do not. Within the small bowel, the **jejunum is feathery** with crowded folds (left upper quadrant), and the **ileum is smoother** (right lower quadrant).
-
-- **Duodenum:** four parts, superior (D1), descending (D2), horizontal (D3), ascending (D4). Supplied by **celiac branches**, plus the SMA through the pancreaticoduodenal arcades.
-- The **SMA** supplies jejunum and ileum. A single **small bowel mesentery** tethers both to the back wall.
-- The **ligament of Treitz** at the end of D4 marks the duodenojejunal junction. Bleeding **above** it is an **upper GI bleed**; **below** it, a lower GI bleed.
-
-### SMA syndrome
+**SMA syndrome**
+- D3 pinched between **SMA and aorta** → dilated stomach, D1, D2
+- Rapid weight loss → loss of fat pad under SMA
 
 ![[CTC1 p287 d4 crop.jpg|520]]
 
-> Bottom sketch: axial view with D3 caught between the SMA and the aorta (arrows), and a distended stomach and D2 above the pinch. The small top inset is a different entity, the featureless "ribbon" bowel of graft versus host disease. *Crack the Core Vol 1, p. 287*
+- Bottom: D3 squeezed between SMA and aorta (arrows); dilated stomach + D2
+- Top inset: GVHD ribbon bowel
 
-**Why it happens:** the **fat pad beneath the SMA** normally props it away from the aorta. When it melts away after **rapid weight loss**, the angle narrows and D3 is squeezed.
+*CTC1 p287*
 
 > [!tip] Crack the Core
-> **SMA syndrome**: the stomach and proximal duodenum are dilated with an **abrupt cutoff where D3 passes between the SMA and aorta**, in a patient who has **lost a lot of weight fast** (burns, body cast, cancer, bariatric surgery).
+> SMA syndrome: abrupt D3 cutoff between SMA and aorta after **rapid weight loss** (burns, body cast, cancer, bariatric surgery)
 
 ---
 
-## Small bowel obstruction (about 3 min)
+## Small bowel obstruction
 
-SMA syndrome is one kind of mechanical block; the commonest kind in adults is the **adhesive SBO** of the unknown case. **Adhesions** can't be seen, so they're a **diagnosis of exclusion**: a transition point with no mass or hernia at it, in a patient with prior surgery. When you hunt for the transition, the **small bowel feces sign** (particulate, gas-mixed material in a small bowel loop) usually sits **just upstream** of it.
+- Causes: **adhesions** most common, then **hernias**; neoplasm, stricture, intussusception
+- Radiograph: SB **over 3 cm**, air-fluid levels at different heights, **little/no colon gas**
+- CT: SB **≥3 cm** + focal transition to collapsed bowel = highly specific
 
-### Simple vs closed loop
+| | Mechanical SBO | Generalized ileus | Focal ileus |
+| --- | --- | --- | --- |
+| SB | Dilated, stepladder | Gas-filled, mild | 1–2 sentinel loops |
+| Colon gas | Little/none | **Present** | Present |
+| Air-fluid levels | Many, varied heights | Fewer, smaller | Few |
+| Setting | Prior surgery, hernia | Post-op | Appendicitis, pancreatitis, diverticulitis |
+
+- Ascites mimic: SB floats central; gas in transverse + sigmoid only
+- Pitfall: post-colectomy → no colon gas, SB slightly big
+
+**CT read**
+1. Transition point + cause
+2. Simple vs closed loop
+3. Ischemia: engorged vessels → mesenteric edema → interloop fluid → wall thickening → **absent enhancement** → **pneumatosis**
+
+- **Small bowel feces sign**: particulate, gas-mixed content just **upstream** of transition; also partial/subacute SBO
+
+> [!tip] Crack the Core
+> **Simple → NG tube; closed loop → surgery**
+
+> [!tip] Crack the Core
+> Ileus: small and large bowel alike; obstruction asymmetric; gasless abdomen nonspecific
+
+**Closed loop**
+- Blocked at **two adjacent points**; surgical emergency; usually SB volvulus (adhesions, internal hernia)
+- **Whirl**, **C/U-shaped** fluid-filled loops, radial vessels, edema, poor enhancement
+
+| | Simple | Closed loop |
+| --- | --- | --- |
+| Blockage | One | Two adjacent |
+| Cause | Adhesion, hernia, tumor | Volvulus (adhesion, internal hernia) |
+| Contents | Gas + fluid | Mostly fluid |
+| Ischemia risk | Lower | **High** |
+| Treatment | NG, bowel rest | **Surgery** |
 
 ![[CTC1 p280 d1.jpg|520]]
 
-> **Crack the Core, p. 280:** A closed loop is blocked at **two adjacent points**. Look for the **3 beak sign** (two beaks where the loop enters and leaves the twist, one more downstream), radially arranged loops and vessels, and **C- or U-shaped** fluid-filled loops on coronal images.
+- **3 beak sign**: two adjacent beaks at twist + distal beak; radial loops/vessels; C/U loops on coronal
+
+*CTC1 p280*
 
 > [!tip] Crack the Core
-> **Use the coronal images.** The closed segment fills with **fluid, not gas**. A very tight twist may show no upstream dilation yet, and those become ischemic faster.
+> Use **coronals**; closed segment = **fluid, not gas**; tight twist may lack upstream dilation → faster ischemia
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: dilated bowel
 
-### Which segment is it?
-
-| Image | Segment | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Duodenum** | Four parts (D1–D4); celiac branches plus SMA via the pancreaticoduodenal arcades. |
-| — | **Jejunum** | **Left upper quadrant**; bigger, **closer-set folds** and larger villi; "feathery." |
-| — | **Ileum** | **Right lower quadrant**; fewer folds, smoother look. |
-| — | **Colon** | **Haustra** that only partly cross the lumen. |
+| ![[CTC1 p294 d2 crop.jpg\|240]] | **Simple SBO** | Stepladder ("bag of sausages"), varied air-fluid levels, little colon gas |
+| ![[CR p199 fig1.jpg\|240]] | **Closed loop** | C-shaped fluid loop, whirl, edema, interloop fluid (yellow); poor enhancement (red) |
+| ![[CTC1 p294 d1 crop.jpg\|240]] | **Adynamic ileus** | Disorderly gas in small + large bowel ("bag of popcorn"); fewer levels |
+| ![[CR p198 fig1.jpg\|240]] | **Small bowel feces** | RLQ loop with gas locules + particulate (arrow) |
 
-### Dilated bowel
-
-Cover the right two columns and name the pattern, then check.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CTC1 p294 d2 crop.jpg\|240]] | **Simple SBO** | Dilated loops stacked like a **stepladder** ("bag of sausages"), many air-fluid levels at different heights, **little or no colon gas**. One transition point. |
-| ![[CR p199 fig1.jpg\|240]] | **Closed-loop obstruction** | **C-shaped, fluid-filled** loop with vessels converging on a **whirl**, mesenteric edema, interloop fluid (yellow arrow). Poorly enhancing walls (red arrows) mean ischemia. |
-| ![[CTC1 p294 d1 crop.jpg\|240]] | **Adynamic ileus** | Gas scattered through **small and large bowel alike** ("bag of popcorn"), fewer and smaller air-fluid levels. Classic setting: after surgery. |
-| — | **Colonic pseudo-obstruction (Ogilvie)** | The **colon** is diffusely dilated with **no transition point**, in a very sick or nursing home patient. Can progress to perforation. (See [[GI - Large bowel#7. Colonic volvulus and pseudo-obstruction (CTC)]].) |
-
-*Images: Crack the Core Vol 1, p. 294; Core Radiology 2e, p. 199.*
+*CTC1 p294; CR 2e pp198–199*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A burn patient who has lost a lot of weight has a dilated stomach and D2, with D3 collapsed beyond the SMA. Diagnosis?
-> **SMA syndrome**, from loss of the fat pad under the SMA.
+> [!question]- Burn patient, big weight loss, dilated stomach + D2, D3 collapsed beyond SMA?
+> SMA syndrome
 
-> [!question]- Bleeding from a source just proximal to the ligament of Treitz is classified as upper or lower GI bleeding?
-> **Upper GI bleed.** The ligament at the end of D4 is the dividing line.
+> [!question]- Bleed just proximal to ligament of Treitz: upper or lower?
+> Upper
 
-> [!question]- Which segment has the larger, more closely spaced folds, and where does it usually lie?
-> **Jejunum**, in the **left upper quadrant**.
+> [!question]- Segment with larger crowded folds, and location?
+> Jejunum, LUQ
 
-> [!question]- SBO on CT: where should you look for the transition point if you see small bowel full of particulate, gas-mixed material?
-> **Just downstream of it.** The **small bowel feces sign** usually sits just upstream of the transition.
+> [!question]- Small bowel feces sign seen. Where is the transition?
+> Just downstream of it
 
-> [!question]- Radiograph: gas-filled small bowel and plenty of colon gas, the day after surgery. Obstruction or ileus?
-> **Postoperative ileus.** Small and large bowel look alike; obstruction is asymmetric with little colon gas.
+> [!question]- Day after surgery: gas-filled SB + plenty of colon gas?
+> Postoperative ileus
 
-> [!question]- Coronal CT: a U-shaped cluster of fluid-filled loops, swirling mesentery, two adjacent beaks, one loop enhancing poorly.
-> **Closed-loop obstruction with ischemia.** Surgical emergency, not NG decompression.
-
-Want more? Read the full [[GI - Small bowel#1. Anatomy|anatomy]], [[GI - Small bowel#2. Small bowel obstruction basics|SBO basics]] and [[GI - Small bowel#3. Closed-loop obstruction and adhesions|closed-loop and adhesions]] sections, or go on to [[GI - Small bowel#4. External hernias|external hernias]], the second most common cause.
+> [!question]- Coronal: U-shaped fluid-filled loops, swirl, two adjacent beaks, poor enhancement?
+> Closed loop with ischemia → surgery

@@ -47,7 +47,7 @@ The **secondary pulmonary lobule (SPL)** is the basic functional unit you can se
 - **Acinus:** the unit of gas exchange (respiratory bronchioles, alveolar ducts, alveoli). About **12 or fewer acini** per lobule; not visible on CT.
 - **Periphery:** **pulmonary veins and lymphatics** run in the interlobular septa.
 
-Because each disease prefers one compartment, knowing this layout is what lets you sort patterns. **Visible septal thickening** means the veins or lymphatics in the septa are enlarged (edema, or tumor in the lymphatics).
+Each disease prefers one compartment. **Visible septal thickening** means the veins or lymphatics in the septa are enlarged (edema, or tumor in the lymphatics).
 
 > [!figure] Figure 2.1
 > ![[CTC1 p81 d1.jpg|520]]
@@ -55,7 +55,7 @@ Because each disease prefers one compartment, knowing this layout is what lets y
 > Secondary pulmonary lobule: airway and artery run down the middle; veins and lymphatics run around the periphery, outlining the septa. <span class="fig-src">Crack the Core, p. 81</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Lobule anatomy questions are easy to write**: "What runs through the middle?" (bronchiole and artery). "What runs around the periphery?" (veins and lymphatics).
+> Middle of the lobule: bronchiole and artery. Periphery: veins and lymphatics.
 
 ---
 
@@ -202,10 +202,10 @@ Differential for crazy paving:
 > Crazy paving: interlobular septal thickening superimposed on ground glass (CT example and schematic). <span class="fig-src">Crack the Core, p. 89</span>
 
 > [!pearl] Pearl · Crack the Core
-> **On multiple choice, crazy paving = PAP** (an Aunt Minnie), even though in real life it is usually something else. Mnemonic **C-R-A-Z-Y Paving:** COP/Cancer/COVID, **R**espiratory distress (ARDS), **A**lveolar proteinosis, **Z**ipper (lipoid pneumonia), **Y** are you bleeding (hemorrhage), **P**CP.
+> **Classic answer: crazy paving = PAP** (an Aunt Minnie), even though in real life it is usually something else. Mnemonic **C-R-A-Z-Y Paving:** COP/Cancer/COVID, **R**espiratory distress (ARDS), **A**lveolar proteinosis, **Z**ipper (lipoid pneumonia), **Y** are you bleeding (hemorrhage), **P**CP.
 
 > [!nextstep] Next step · Crack the Core
-> PAP trivia: patients are at risk for **Nocardia** infection (including brain abscesses); it is strongly linked to **smoking**; it is central and symmetric, sparing the apices and costophrenic angles; treatment is **whole-lung lavage**.
+> PAP: patients are at risk for **Nocardia** infection (including brain abscesses); it is strongly linked to **smoking**; it is central and symmetric, sparing the apices and costophrenic angles; treatment is **whole-lung lavage**.
 
 ---
 
@@ -314,10 +314,10 @@ A **miliary** pattern is innumerable tiny random nodules the size of millet seed
 > Miliary nodules: Axial CT shows innumerable tiny nodules distributed randomly throughout both lungs in a miliary pattern. This was a case of miliary tuberculosis. <span class="fig-src">Core Radiology, p. 16</span>
 
 > [!pearl] Pearl · Crack the Core
-> Hematogenous mets favor the **lower lobes** (more blood flow). The **feeding vessel sign** (a vessel running into a nodule) means hematogenous origin: on the exam, think **mets or septic emboli**. "Cannonball" mets are classically **renal cell** or **choriocarcinoma**.
+> Hematogenous mets favor the **lower lobes** (more blood flow). The **feeding vessel sign** (a vessel running into a nodule) means hematogenous origin: think **mets or septic emboli**. "Cannonball" mets are classically **renal cell** or **choriocarcinoma**.
 
 ### Tree-in-bud
-Small nodules on the ends of linear branching lines, like a budding branch in spring. The branches are **mucus-, pus-, or fluid-impacted bronchioles** (normally invisible), and the buds are impacted terminal bronchioles. Because centrilobular airways sit 5–10 mm from the pleura, that is where the pattern appears.
+Small nodules on the ends of linear branching lines. The branches are **mucus-, pus-, or fluid-impacted bronchioles** (normally invisible), and the buds are impacted terminal bronchioles. Because centrilobular airways sit 5–10 mm from the pleura, that is where the pattern appears.
 
 > [!figure] Figure 2.21
 > ![[CR p17 fig1.jpg|520]]
@@ -331,7 +331,7 @@ Tree-in-bud almost always means **small airways infection or inflammation**:
 - Rarely: lymphangitic carcinomatosis or vascular causes (endovascular metastases, pulmonary artery aneurysms).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Tree-in-bud = infectious bronchiolitis** on the exam. It is usually seen together with centrilobular nodules.
+> **Tree-in-bud = infectious bronchiolitis**. It is usually seen together with centrilobular nodules.
 
 ---
 
@@ -371,7 +371,7 @@ A single cavity is most likely **cancer or infection**:
 > Mnemonic **CAVITY**: **C**ancer (squamous), **A**utoimmune (GPA, rheumatoid/Caplan), **V**ascular (septic or bland emboli), **I**nfection (TB), **T**rauma (pneumatocele), **Y**oung (congenital: CPAM, sequestration).
 
 > [!pearl] Pearl · Crack the Core
-> **Septic emboli** are **lower lobe and peripheral**, can be wedge-shaped (infarcts), and on a test CT they will be **cavitating**. Look for the feeding vessel sign. Sources: tricuspid endocarditis (IV drug use), infected lines. **Lemierre syndrome** = jugular vein thrombosis with septic emboli after a throat infection, usually **Fusobacterium necrophorum**.
+> **Septic emboli** are **lower lobe and peripheral**, can be wedge-shaped (infarcts), and often **cavitating**. Look for the feeding vessel sign. Sources: tricuspid endocarditis (IV drug use), infected lines. **Lemierre syndrome** = jugular vein thrombosis with septic emboli after a throat infection, usually **Fusobacterium necrophorum**.
 
 ---
 
@@ -404,7 +404,7 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 > Birt-Hogg-Dubé: thin-walled oval cysts in the lower, paramediastinal lungs, with bilateral renal masses. <span class="fig-src">Crack the Core, p. 75</span>
 
 > [!pearl] Pearl · Crack the Core
-> **LCH:** smoker, 20s–30s, upper/mid zones, nodules → bizarre thick-walled cysts, **spares the costophrenic angles**, about half resolve if they stop smoking. **LAM:** women of childbearing age or tuberous sclerosis, round thin cysts everywhere, **chylothorax (high-yield)**. **BHD:** lower-lobe, paramediastinal, oval cysts + **renal tumors**.
+> **LCH:** smoker, 20s–30s, upper/mid zones, nodules → bizarre thick-walled cysts, **spares the costophrenic angles**, about half resolve if they stop smoking. **LAM:** women of childbearing age or tuberous sclerosis, round thin cysts everywhere, **chylothorax**. **BHD:** lower-lobe, paramediastinal, oval cysts + **renal tumors**.
 
 > [!figure] Figure 2.27
 > ![[CTC1 p76 d1.jpg|520]]
@@ -465,7 +465,7 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 > Panlobular emphysema: diffuse, lower-lobe predominant destruction across the whole lobule. <span class="fig-src">Crack the Core, p. 78</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Central dot sign = centrilobular emphysema** (smokers, upper lobes). **Panlobular = lower lobes = alpha-1 antitrypsin deficiency** (or IV Ritalin); they will show it on a coronal image.
+> **Central dot sign = centrilobular emphysema** (smokers, upper lobes). **Panlobular = lower lobes = alpha-1 antitrypsin deficiency** (or IV Ritalin).
 
 ---
 

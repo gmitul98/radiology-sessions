@@ -7,191 +7,157 @@ id: M367
 system: Peds
 topics: ["Cyanotic lesions with decreased pulmonary flow", "Cyanotic admixture lesions (the Ts)"]
 parts: [B585, B586]
-minutes: 15
+minutes: 11
 knowledge: "[[Peds - Pediatric cardiac]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: Cyanotic heart disease, low-flow lesions and the admixture Ts
+# Peds: Cyanotic heart disease, low-flow lesions, admixture Ts
 
-⏱ about 15 minutes · Session 120 of 398 · Thu May 27, 2027 · Full notes: [[Peds - Pediatric cardiac#3. Cyanotic lesions with decreased pulmonary flow|Decreased-flow lesions]] · [[Peds - Pediatric cardiac#4. Cyanotic admixture lesions (the Ts)|Admixture lesions]]
+Session 120 of 398 · Thu May 27, 2027 · ~11 min · Notes: [[Peds - Pediatric cardiac#3. Cyanotic lesions with decreased pulmonary flow|Decreased-flow lesions]] · [[Peds - Pediatric cardiac#4. Cyanotic admixture lesions (the Ts)|Admixture lesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A cyanotic newborn. Portable chest radiograph:
+**Case 1.** Cyanotic newborn. Portable CXR.
 
 ![[CR p1114 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Is the heart enlarged?
-2. Describe the shape of the cardiac apex.
-3. What is the diagnosis, and what are its four parts?
-4. What is the commonest long-term problem after repair?
+Heart size? Apex? Dx and four parts? Main late complication?
 
-> [!success]- Answer (tap to open)
-> **Tetralogy of Fallot.**
-> 1. **No.** The heart is normal in size, which in a cyanotic baby with low flow points away from Ebstein.
-> 2. The apex is **lifted up** off the diaphragm, giving the **boot shape**; right ventricular hypertrophy does the lifting. The lungs here are also hyperinflated with coarse markings.
-> 3. **Right ventricular outflow obstruction, right ventricular hypertrophy, a VSD, and an aorta overriding the VSD.** It is the **commonest cyanotic heart disease** in children and adults. How blue the child is depends on how tight the outflow is.
-> 4. **Pulmonary regurgitation**, because opening the outflow tract damages the pulmonary valve. Cardiac MRI tracks RV size to time valve replacement.
+> [!success]- Answer
+> **Tetralogy of Fallot**
+> - Normal-size heart (argues against Ebstein)
+> - Upturned apex = **boot** (RVH); lungs hyperinflated, coarse
+> - RVOT obstruction + RVH + VSD + overriding aorta; most common cyanotic CHD
+> - After repair: **pulmonary regurgitation** → cardiac MRI RV size to time valve replacement
 >
-> *Image: Core Radiology 2e, p. 1114*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/tetralogy-of-fallot-8)
+> *CR 2e p1114* · [Radiopaedia](https://radiopaedia.org/cases/tetralogy-of-fallot-8)
 
-### Case 2
-
-Fetal ultrasound. The four-chamber view looked normal, so the sonographer angled through the outflow tracts:
+**Case 2.** Fetal US; normal four-chamber view; outflow tract sweep.
 
 ![[CR p1115 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. How do the two great arteries relate to each other?
-2. Which vessel is in front?
-3. What is the diagnosis?
-4. Why can the four-chamber view be normal?
+Great artery relationship? Anterior vessel? Dx? Why normal four-chamber?
 
-> [!success]- Answer (tap to open)
-> **Transposition of the great arteries.**
-> 1. They leave the heart **side by side, in parallel**, instead of crossing over each other.
-> 2. The **aorta** (Ao) is in front, because it comes off the right ventricle, the most anterior chamber.
-> 3. In D-transposition the ventricles connect to the wrong arteries: the **RV pumps into the aorta** and the **LV into the pulmonary artery**. It is the commonest cause of cyanosis in the **first day of life**, and more frequent in **infants of diabetic mothers**.
-> 4. The four chambers themselves are normal; the error is at the **outflow**, so you need the outflow views.
+> [!success]- Answer
+> **Transposition of the great arteries**
+> - Great arteries **parallel**, not crossing
+> - **Aorta anterior** (from RV, most anterior chamber)
+> - D-TGA: RV → aorta, LV → PA; most common cyanosis in first 24 h; infants of diabetic mothers
+> - Defect at outflow → four-chamber normal
 >
-> *Image: Core Radiology 2e, p. 1115*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/transposition-of-the-great-arteries-tga-fetal-echocardiogram-2)
+> *CR 2e p1115* · [Radiopaedia](https://radiopaedia.org/cases/transposition-of-the-great-arteries-tga-fetal-echocardiogram-2)
 
 ---
 
-## The one idea (about 1 min)
+## Cyanotic, decreased pulmonary flow
 
-In a blue baby, the first question is **pulmonary flow**. **Low flow** means blood can't reach the lungs, and **heart size** splits those lesions. **High flow** in a cyanotic child means the circulations are **mixing**: the **T lesions**.
+- Always cyanotic; split by **heart size**
+- Massive heart → **Ebstein** or **PA with intact septum** (identical on film)
+- Normal heart → **TOF** (or tricuspid atresia, small VSD)
 
-- **Low flow, massive heart** → **Ebstein** or **pulmonary atresia with intact septum** (identical on film).
-- **Low flow, normal-sized heart** → **tetralogy** (or tricuspid atresia with a small VSD).
-- **High flow, cyanotic** → transposition, truncus, tricuspid atresia, TAPVR, single ventricle.
+| | Ebstein | PA, intact septum | TOF | Tricuspid atresia |
+| --- | --- | --- | --- | --- |
+| Heart | **Massive (box)** | **Massive** | **Normal (boot)** | Depends on VSD |
+| Flow | ↓ | ↓ | ↓ | Usually ↓ |
+| Anatomy | Apically displaced TV leaflets; atrialized RV | Atretic PV, small RV, no VSD | VSD, overriding Ao, RVOTO, RVH | No RA→RV flow; ASD + VSD needed |
+| Clue | Maternal lithium; secundum ASD | PDA-dependent | Right arch 25%, DiGeorge | Asplenia |
+
+- PA **with VSD** = severe end of TOF; normal heart size
+- TOF: + ASD = pentalogy; mild RVOTO → "pink tet" into adulthood; DiGeorge, VACTERL, T21
+- TOF repair in infancy: VSD closure + RVOT relief; BT shunt only as bridge
 
 > [!tip] Crack the Core
-> **Survival depends on mixing**: TAPVR needs a PFO; transposition, tetralogy and tricuspid atresia need a VSD; hypoplastic left heart needs its own connections. "Which defect must be present for survival?" is a favorite question.
-
----
-
-## Cyanotic lesions with decreased pulmonary flow (about 4 min)
-
-Every lesion here limits blood reaching the lungs, so **every one is cyanotic**.
+> Box heart + cyanotic = **Ebstein** (Aunt Minnie); maternal lithium; secundum ASD
 
 > [!tip] Crack the Core
-> **A box-shaped heart in a cyanotic baby is Ebstein**, an Aunt Minnie. The trivia is **maternal lithium**, though most cases are sporadic, and its ASD is the **secundum** type.
-
-### The pair people mix up, two kinds of pulmonary atresia
-
-| | With intact septum | With a VSD |
-| --- | --- | --- |
-| What it is | Its own lesion | The **severe end of tetralogy** |
-| Heart size | **Massive** (big RA) | Usually **normal** |
-| Right ventricle | Small; the lungs rely on a **PDA** | Part of the tetralogy picture |
-
-### Tetralogy extras
-
-- Add an **ASD** and it becomes a **pentalogy**.
-- A mild outflow block can leave the child pink (a **"pink tet"**) until young adulthood.
-- Associations: **DiGeorge**, **VACTERL**, **trisomy 21**.
-- Repair in infancy: **close the VSD and open the outflow tract**. A Blalock-Taussig shunt is only a bridge for babies who can't have full repair yet.
+> Tricuspid atresia usually has PS → ↓ flow; no PS → ↑ flow; asplenia link
 
 > [!tip] Crack the Core
-> Tricuspid atresia **usually comes with pulmonary stenosis, so flow is usually low**; without stenosis the flow goes up. It has a known tie to **asplenia**.
+> Post-TOF repair: pulmonary regurgitation; MRI RV volume to time PVR
 
 ---
 
-## Cyanotic admixture lesions, the Ts (about 4 min)
+## Cyanotic admixture lesions (the Ts)
 
-A child who is **cyanotic but has increased pulmonary flow** survives only by **mixing** the two circulations. Core Radiology's memory hook is the **T lesions** (leaving out tetralogy):
+- Cyanotic + **↑ flow** = mixing
+- **T**ransposition, **T**runcus, **T**ricuspid atresia, **T**APVR, "**T**ingle" (single) ventricle
+- Heart usually not very large
 
-- **T**ransposition
-- **T**runcus arteriosus
-- **T**ricuspid atresia (flow varies with the VSD)
-- **T**APVR
-- **"T**ingle" (single) ventricle
-
-The heart is usually **not very large**, but it varies.
-
-### D vs L transposition in one line each
-
-- **D = death** without a mixing hole. Fixed with the **arterial switch**.
-- **L = life**: the circulation is corrected by the double swap, and often no surgery is needed.
-
-The classic "egg on a string" is **uncommon** in D-transposition; more often there is just a slightly narrow mediastinum and increased vascularity. A right arch occurs in only about 5%.
-
-### TAPVR types
-
-| Type | Share | Where the veins drain |
+| | D-TGA | L-TGA |
 | --- | --- | --- |
-| Supracardiac (1) | ~40%, most common | Vertical vein → left innominate vein → SVC |
-| Cardiac (2) | ~20% | Coronary sinus or right atrium |
-| Infracardiac (3) | ~35% | Below the diaphragm: IVC, hepatic or portal vein |
+| Pairing | Ventriculoarterial discordance only | **Double discordance** |
+| Circulation | Parallel; needs ASD/VSD/PDA | Corrected |
+| Aorta | Anterior, **right** | Anterior, **left** |
+| Survival | "D = death" | "L = life" |
+| Surgery | Arterial switch | Often none |
+
+- TGA film: egg on a string uncommon; usually narrowish mediastinum, no PA bulge, ↑ flow; right arch ~5%
+- **Truncus**: one trunk over VSD; big heart, narrow mediastinum, edema; right arch ~1/3; DiGeorge
+- **TAPVR**: needs PFO/ASD
+
+| TAPVR | Share | Drains to |
+| --- | --- | --- |
+| Supracardiac (1) | ~40% | Vertical vein → left innominate → SVC (snowman) |
+| Cardiac (2) | ~20% | Coronary sinus / RA |
+| Infracardiac (3) | ~35% | IVC, hepatic, portal; obstructed → newborn edema, normal heart |
+
+- Single ventricle: shared ventricle; DORV/DOLV variants; Fontan pathway
 
 > [!tip] Crack the Core
-> **Right arch: tetralogy is more common overall, but truncus is more closely associated.** About a third of truncus patients have a right arch, versus about a quarter with tetralogy. Read the question's wording carefully.
+> Survival needs mixing: TAPVR → PFO; TGA, TOF, tricuspid atresia → VSD; HLHS too
+
+> [!tip] Crack the Core
+> Right arch: TOF more common overall; truncus more closely associated (~1/3 vs ~1/4)
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: low flow by heart size
 
-### Low flow, sorted by heart size
-
-Cover the right two columns and name the lesion, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1113 fig1.jpg\|240]] | **Ebstein anomaly** | **Enormous** heart from a giant right atrium, with hardly any vessels at the edges. Tricuspid leaflets slip toward the apex, **atrializing** part of the RV. |
-| — | **Pulmonary atresia, intact septum** | **Looks exactly like Ebstein.** No VSD, a tiny RV, and the lungs depend on a **PDA**. |
-| ![[CR p1114 fig1.jpg\|240]] | **Tetralogy of Fallot** | **Normal size**, upturned apex, low flow. Right arch in about **25%**. |
-| — | **Tricuspid atresia** | No flow from RA to RV. Needs an ASD and a VSD. **Small VSD:** normal heart, low flow. **Large VSD:** big heart, high flow. |
+| ![[CR p1113 fig1.jpg\|240]] | **Ebstein** | Enormous heart, giant RA, few peripheral vessels |
+| — | **PA, intact septum** | Same film; no VSD; PDA-dependent |
+| ![[CR p1114 fig1.jpg\|240]] | **TOF** | Normal size, upturned apex |
+| — | **Tricuspid atresia** | Small VSD: normal heart, ↓ flow; large VSD: big heart, ↑ flow |
 
-*Images: Core Radiology 2e, pp. 1113–1114.*
+*CR 2e pp1113–1114*
 
-### The Ts side by side
+## Lookalikes: the Ts
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1115 fig1.jpg\|240]] | **D-transposition** | Parallel great arteries with the aorta **in front and to the right**. Film: narrowish mediastinum, no main PA bulge, more flow. Needs an ASD, VSD or PDA to live. |
-| ![[CTC1 p135 d1.jpg\|240]] | **L-transposition ("congenitally corrected")** | **Two wrong turns cancel out**: atria to the wrong ventricles and ventricles to the wrong arteries, so blood flows the right way. Aorta in front and to the **left**. |
-| — | **Truncus arteriosus** | **One trunk** feeds body, lungs and coronaries, sitting over a VSD. Big heart, narrow mediastinum, edema. **Right arch in about a third**; DiGeorge. |
-| ![[CTC1 p134 d2.jpg\|240]] | **Supracardiac TAPVR** | **Snowman**: the vertical vein, innominate vein and SVC form the head. Needs a **PFO or ASD**. |
-| — | **Infracardiac TAPVR** | The common vein dives through the diaphragm and is often **squeezed there**: **newborn edema with a normal-sized heart**. |
+| ![[CR p1115 fig1.jpg\|240]] | **D-TGA** | Parallel arteries, aorta anterior-right |
+| ![[CTC1 p135 d1.jpg\|240]] | **L-TGA** | Double discordance; aorta anterior-left |
+| — | **Truncus** | Single trunk; right arch ~1/3; DiGeorge |
+| ![[CTC1 p134 d2.jpg\|240]] | **Supracardiac TAPVR** | Snowman |
+| — | **Infracardiac TAPVR** | Newborn edema, normal heart |
 
-*Images: Core Radiology 2e, p. 1115; Crack the Core Vol 1, pp. 134–135.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A cyanotic newborn has a massive box-shaped heart and almost no peripheral lung vessels. What two lesions?
-> **Ebstein anomaly or pulmonary atresia with intact ventricular septum**; the film can't separate them.
-
-> [!question]- A cyanotic infant has a normal-sized heart, upturned apex, low flow and a right-sided arch. Diagnosis?
-> **Tetralogy of Fallot**, which has a right arch in about a quarter of cases.
-
-> [!question]- In tricuspid atresia, what two openings must be present for blood to reach the lungs?
-> **An ASD or PFO** to leave the right atrium, and **a VSD** to reach the pulmonary circulation.
-
-> [!question]- A cyanotic newborn has pulmonary edema and a normal-sized heart. Which lesion, and what connection keeps the baby alive?
-> **Obstructed infracardiac TAPVR.** A **PFO or ASD** must be open. Think of **asplenia** if the spleen is missing.
-
-> [!question]- Which congenital lesion is most closely associated with a right-sided aortic arch?
-> **Truncus arteriosus**, about a third of cases (though tetralogy is the more common lesion overall).
-
-> [!question]- Is the classic "egg on a string" common in transposition?
-> **No.** It's uncommon; more often there is just a slightly narrow mediastinum and increased vascularity. A right arch occurs in only about 5%.
+*CR 2e p1115 · CTC1 pp134–135*
 
 ---
 
-Want more? Read the full [[Peds - Pediatric cardiac#3. Cyanotic lesions with decreased pulmonary flow|decreased-flow]] and [[Peds - Pediatric cardiac#4. Cyanotic admixture lesions (the Ts)|admixture]] sections, or see the transposition repairs in [[Peds - Pediatric cardiac#11. Surgical repairs|surgical repairs]].
+## Check yourself
+
+> [!question]- Cyanotic newborn, massive box heart, few peripheral vessels?
+> Ebstein or PA with intact septum
+
+> [!question]- Cyanotic infant, normal heart, upturned apex, ↓ flow, right arch?
+> TOF
+
+> [!question]- Tricuspid atresia: two openings needed?
+> ASD/PFO (leave RA) + VSD (reach lungs)
+
+> [!question]- Cyanotic newborn, edema, normal heart. Lesion and needed connection?
+> Obstructed infracardiac TAPVR; PFO/ASD; think asplenia
+
+> [!question]- Lesion most associated with right arch?
+> Truncus (~1/3); TOF more common overall
+
+> [!question]- Is egg on a string common in TGA?
+> No; usually narrowish mediastinum + ↑ flow; right arch ~5%

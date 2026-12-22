@@ -7,7 +7,7 @@ id: M333
 system: MSK
 topics: ["Knee trauma", "Meniscal anatomy"]
 parts: [B406, B407]
-minutes: 13
+minutes: 10
 knowledge: "[[MSK - Knee]]"
 done: false
 tags: [radiology/session, radiology/msk]
@@ -15,157 +15,126 @@ tags: [radiology/session, radiology/msk]
 
 # MSK: Knee trauma and meniscal anatomy
 
-⏱ about 13 minutes · Session 230 of 398 · Wed Nov 3, 2027 · Full notes: [[MSK - Knee#1. Knee trauma|Knee trauma]] · [[MSK - Knee#2. Meniscal anatomy|Meniscal anatomy]]
+Session 230 of 398 · Wed Nov 3, 2027 · ~10 min · Notes: [[MSK - Knee#1. Knee trauma|Knee trauma]] · [[MSK - Knee#2. Meniscal anatomy|Meniscal anatomy]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A motorcyclist was thrown from his bike. The knee is swollen and unstable, but the foot pulses are palpable. Frontal radiograph of the knee:
+**Case 1.** Frontal knee radiograph.
 
 ![[CR p1013 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is abnormal about the joint?
-2. What's the diagnosis?
-3. Why don't the normal pulses reassure you?
-4. What's the next step?
+Joint? Dx? Do intact pulses reassure? Next step?
 
-> [!success]- Answer (tap to open)
-> **Knee dislocation (posterior), with popliteal artery injury.**
-> 1. **The joint space is markedly widened** and the tibia sits slightly lateral, with a bone fragment over the joint (red arrow). The knee may already have partly reduced by the time of the film.
-> 2. **Knee dislocation.**
-> 3. **The popliteal artery can be injured even with intact distal pulses.**
-> 4. **CT angiography** (run-off). In this patient the angiogram showed the popliteal artery cut off just above the knee (arrow):
+> [!success]- Answer
+> **Posterior knee dislocation with popliteal artery injury**
+> - Markedly widened joint space, tibia slightly lateral, ossific fragment (red arrow)
+> - May be partly reduced at imaging
+> - Popliteal injury possible despite intact distal pulses
+> - Next: **CTA** (run-off); here DSA showed popliteal occlusion above knee
 >
 > ![[CR p1013 fig2.jpg|420]]
 >
-> *Images: Core Radiology 2e, p. 1013*
+> *CR 2e p1013*
 
-### Case 2
-
-A 50-year-old has an MRI for vague knee ache. Sagittal fluid-sensitive image through the meniscus:
+**Case 2.** Sagittal fluid-sensitive MRI through the meniscus.
 
 ![[CR p1015 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the bright signal (arrow)?
-2. Does it reach an articular surface?
-3. Is this a tear? What do you call it?
+Signal location? Reaches surface? Tear?
 
-> [!success]- Answer (tap to open)
-> **Myxoid (intrasubstance) degeneration, not a tear.**
-> 1. **A globular bright area inside the peripheral meniscus** (arrow).
-> 2. **No.** It stays inside the meniscus and doesn't touch the upper or lower surface.
-> 3. **Not a tear.** A tear must reach an articular surface. Myxoid degeneration is asymptomatic and isn't treated.
+> [!success]- Answer
+> **Myxoid (intrasubstance) degeneration**
+> - Globular signal in peripheral meniscus (arrow)
+> - Does not reach articular surface → not a tear
+> - Asymptomatic, no treatment
 >
-> *Image: Core Radiology 2e, p. 1015*
+> *CR 2e p1015*
 
 ---
 
-## The one idea (about 1 min)
+## Knee trauma
 
-Two habits for the knee. **In trauma, protect the leg before you grade the bone**: a dislocated knee can hide a popliteal artery injury. **On MRI, know the normal shape first, then ask whether signal reaches the surface**: only a surface-reaching line is a tear, and several normal structures pretend to be one.
-
-> [!tip] Crack the Core
-> **Any story suggesting a posterior knee dislocation** (landing hard on the feet, a hyperextension tackle) **or a PCL tear on MRI**: check the popliteal flow void, and the next step is **CTA run-off** or angiography.
-
----
-
-## Knee trauma (about 3 min)
-
-Every knee dislocation gets **CT angiography**, pulses or not. Anterior dislocation is the most common direction, but any direction can do it.
-
-Then the bones:
-
-- **Patella:** a **direct blow** shatters it into pieces (comminuted). A violent **pull of the extensor mechanism** snaps it **transversely**, and the pieces separate.
-- **Tibial plateau:** usually an **axial load with valgus**. Graded by **Schatzker**; **Schatzker II** (lateral split plus depression) is the most common. A **medial** plateau fracture is less common, less stable, usually comes with a lateral one and means more energy. A fat-fluid level on a cross-table lateral (lipohemarthrosis) means the fracture enters the joint.
-
-### The pair people mix up, bipartite patella vs fracture
-
-- **Bipartite:** **superolateral** corner, smooth **corticated** edges, usually painless. Don't diagnose it before about age 12, while the patella is still ossifying.
-- **Fracture:** anywhere (transverse is typical), sharp **uncorticated** edges, acute pain and an effusion.
+- Dislocation: any direction, **anterior** most common; CTA for **every** dislocation (popliteal injury even with pulses)
+- Clue to reduced dislocation: widened joint, major ligament injury pattern
+- Patella: direct blow → **comminuted**; extensor overload → **transverse, distracted**
+- Dorsal defect of patella = normal variant (round lucency, superior articular surface)
+- Tibial plateau: axial load + valgus; **Schatzker**
+  - Lateral far more common, more stable
+  - Medial: usually with lateral, higher energy
+  - **Lipohemarthrosis** on cross-table lateral → intra-articular fracture
 
 > [!tip] Crack the Core
-> **On multiple choice, a fragment in the upper outer corner of the patella is a bipartite patella.** A **transverse** patellar stress fracture is high risk; a **longitudinal** one is low risk.
-
----
-
-## Meniscal anatomy (about 3 min)
-
-From the bones to the cartilage pads between them. Each meniscus has an anterior horn, a body and a posterior horn, each horn tied down by a **root**. A torn root lets the meniscus slide out of the joint (**extrusion**).
-
-- **Medial:** C-shaped; **posterior horn bigger** than the anterior.
-- **Lateral:** rounder; **both horns the same size**.
-- **Sagittal through the body:** a **bow tie**. Through the horns: two dark triangles.
-- **Outer third (red zone):** has a blood supply from the geniculate arteries, so tears can heal. **Inner part (white zone):** avascular, no healing.
-
-MRI is **over 90% sensitive and specific** for meniscal tears, so trust a clear surface-reaching line.
+> Posterior dislocation history (hard landing, hyperextension tackle) or PCL tear → check popliteal flow void → CTA run-off/angiography
 
 > [!tip] Crack the Core
-> **Humphry runs in front of the PCL, Wrisberg behind it** (H before W in the alphabet). Other tear mimics: a **meniscal flounce** (a wavy meniscus with no extra tear risk) and the **magic angle** effect.
+> Most common plateau fracture = Schatzker II (lateral split-depression); tibial shaft = most common long-bone fracture, slow to heal (~10 wk)
 
-### Magic angle in one paragraph
-
-Fibers lying at about **55° to the main magnetic field** look falsely gray on **short-TE** sequences (T1, PD, gradient echo). In the knee the usual victims are the **PCL** and the **patellar tendon** on sagittals. The fix is to check a **long-TE (T2)** image: real pathology stays bright, magic angle goes away.
-
-> [!tip] Crack the Core
-> **Magic angle shows on short-TE sequences and vanishes on T2.** If the "abnormal" signal disappears on T2, it isn't a tear.
-
----
-
-## Lookalikes (about 4 min)
-
-### The patella and plateau
-
-| Image | Diagnosis | What gives it away |
+| | Bipartite patella | Fracture |
 | --- | --- | --- |
-| ![[CR p1013 fig3.jpg\|240]] | **Transverse patellar fracture** | Lateral view: the patella is split across, with the pieces **pulled apart** (arrow). Extensor mechanism overload. |
-| ![[CTC2 p56 d2.jpg\|240]] | **Bipartite patella** (top); **alta and baja** (bottom) | Top: a separate piece in the **upper outer corner** (arrows). Bottom: a high-riding patella (alta, after a patellar tendon tear) and a low-riding one (baja, after a quadriceps tear). |
-| — | **Dorsal defect of the patella** | A round lucency on the upper articular surface. A normal variant. |
-| — | **Schatzker II plateau fracture** | The most common pattern: **lateral plateau split plus depression**. |
-| — | **Medial plateau fracture** | Less common and less stable; usually comes with a lateral one and means more energy. |
+| Site | Superolateral | Anywhere; transverse typical |
+| Margins | Smooth, corticated | Sharp, uncorticated |
+| Age | Don't call before ~12 | Any |
+| Symptoms | Usually none | Pain, effusion |
 
-*Images: Core Radiology 2e, p. 1013; Crack the Core Vol 2, p. 56.*
+> [!tip] Crack the Core
+> Upper outer fragment on MCQ = bipartite. Transverse patellar stress fx = high risk; longitudinal = low risk
 
-### Normal things that fool you on knee MRI
+---
 
-| Image | Diagnosis | What gives it away |
+## Meniscal anatomy
+
+- Anterior horn, body, posterior horn; horns anchored by **roots**; root tear → **extrusion**
+- Medial: C-shaped, **posterior horn larger**
+- Lateral: rounder, horns **equal**
+- Sagittal through body = **bow tie**; through horns = 2 dark triangles
+- Outer third = **red zone** (geniculate supply) → can heal; inner **white zone** avascular → no healing
+- Myxoid degeneration: T2 signal inside, **not reaching surface**; tear: linear signal **reaching surface**
+- MRI over 90% sensitive and specific for tears
+- **Meniscofemoral ligaments**: lateral meniscus posterior horn → medial femoral condyle; Humphry anterior to PCL, Wrisberg posterior; mimic posterior horn tear
+- **Magic angle**: ~55° to B0, false signal on short TE (T1, PD, GRE); PCL, patellar tendon; gone on T2
+
+> [!tip] Crack the Core
+> Humphry front, Wrisberg back (H before W). Other tear mimics: meniscal flounce (no tear risk), magic angle
+
+---
+
+## Lookalikes: patella, plateau and knee MRI mimics
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1014 fig1 crop.jpg\|240]] | **Normal meniscus** | Top: the vessels reach only the outer rim. Bottom: sagittal MRIs through the body show the dark **bow tie**. |
-| ![[CTC2 p52 d1.jpg\|240]] | **Axial anatomy** (diagram) | Medial meniscus C-shaped and wider at the back; lateral rounder and even. The **transverse ligament** joins the anterior horns. Below: red and white zones. |
-| ![[CTC2 p55 d2 crop.jpg\|240]] | **Meniscofemoral ligaments** (diagram) | They link the back of the **lateral meniscus** (posterior horn) to the medial femoral condyle, wrapping the PCL: Humphry in front (white arrow), Wrisberg behind (black arrow). Their attachment can look like a tear. |
-| ![[CTC2 p50 d1.jpg\|240]] | **Magic angle** | Intermediate signal in the patellar tendon (arrows) on GRE and T1 that **disappears on T2 fat-sat**. |
-| — | **True tear** | Linear bright signal that **reaches an articular surface**, often with a misshapen meniscus. |
+| ![[CR p1013 fig3.jpg\|240]] | **Transverse patellar fx** | Split across, fragments distracted (arrow) |
+| ![[CTC2 p56 d2.jpg\|240]] | **Bipartite; alta/baja** | Top: superolateral ossicle; bottom: alta (patellar tendon tear), baja (quadriceps tear) |
+| — | **Dorsal defect** | Round lucency, superior articular surface; variant |
+| ![[CR p1014 fig1 crop.jpg\|240]] | **Normal meniscus** | Vessels in outer rim only; sagittal bow tie |
+| ![[CTC2 p52 d1.jpg\|240]] | **Axial anatomy** | Medial C, wider posteriorly; lateral round, even; transverse ligament joins anterior horns |
+| ![[CTC2 p55 d2 crop.jpg\|240]] | **Meniscofemoral ligaments** | Humphry anterior (white), Wrisberg posterior (black) to PCL |
+| ![[CTC2 p50 d1.jpg\|240]] | **Magic angle** | Patellar tendon signal on GRE/T1, gone on T2 FS |
+| — | **True tear** | Linear signal to articular surface, abnormal shape |
 
-*Images: Core Radiology 2e, p. 1014; Crack the Core Vol 2, pp. 50–55.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- An MRI after a hyperextension injury shows a torn PCL. What else must you check?
-> **The popliteal artery.** Look at its flow void and recommend CTA run-off or angiography if posterior dislocation is possible.
-
-> [!question]- What's the most common tibial plateau fracture?
-> **Schatzker II**, a split-depression of the lateral plateau.
-
-> [!question]- A cross-table lateral knee film shows a fat-fluid level. What does it imply?
-> **An intra-articular fracture** (lipohemarthrosis), even if you can't yet see the fracture line.
-
-> [!question]- Which meniscus has a posterior horn clearly larger than its anterior horn?
-> **The medial meniscus.** The lateral horns are about equal.
-
-> [!question]- A tear in the outer third of the meniscus: can it heal?
-> **Yes, potentially.** It's in the vascular **red zone**; the inner white zone can't heal.
-
-> [!question]- The PCL looks gray on a sagittal PD image but normal on T2. Explanation?
-> **Magic angle effect**, from the PCL lying near 55° to the magnetic field.
+*CR 2e pp1013–1014 · CTC2 pp50–56*
 
 ---
 
-Want more? Read the full [[MSK - Knee#1. Knee trauma|knee trauma]] and [[MSK - Knee#2. Meniscal anatomy|meniscal anatomy]] sections, or go on to [[MSK - Knee#3. Meniscal tears|meniscal tears]].
+## Check yourself
+
+> [!question]- Torn PCL after hyperextension. What else to check?
+> Popliteal artery (flow void) → CTA run-off/angiography
+
+> [!question]- Most common tibial plateau fracture?
+> Schatzker II, lateral split-depression
+
+> [!question]- Fat-fluid level on cross-table lateral knee?
+> Intra-articular fracture (lipohemarthrosis)
+
+> [!question]- Meniscus with posterior horn larger than anterior?
+> Medial
+
+> [!question]- Outer-third meniscal tear: can it heal?
+> Potentially (red zone)
+
+> [!question]- PCL gray on sagittal PD, normal on T2?
+> Magic angle

@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 6 of 12*
 
-← [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] →
+← [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Temporal bone and skull base - Questions|Practice questions]] · [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Temporal bone/lateral skull base � posterior skull base|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#12 Temporal Bone|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Temporal bone/lateral skull base � posterior skull base|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#12 Temporal Bone|CTC]] · Questions: [[Head & Neck - Temporal bone and skull base - Questions|Question bank (20)]]
 
 > [!summary] If you remember nothing else
 > - **Acquired (pars flaccida) cholesteatoma lives in Prussak space, erodes the scutum first, and the long process of the incus is the ossicle most often eroded.** It restricts diffusion and doesn't enhance (non-EPI DWI is best).
@@ -46,7 +46,6 @@ cssclasses: [textbook, sys-head-neck]
 *Core Rad pp. 809, 812–813 · CTC pp. 137, 239*
 
 ### Three compartments that follow the path of sound
-The temporal bone is easiest to learn as three parts, and each part has its own set of diseases.
 
 - **External ear:** auricle, external auditory canal (EAC), and the tympanic membrane. Sound comes in here.
 - **Middle ear:** the ossicles (malleus, incus, stapes), the stapedius and tensor tympani muscles, and part of the facial nerve. The ossicles **amplify** sound.
@@ -74,7 +73,7 @@ The middle ear (tympanic) cavity is split by the upper and lower edges of the ty
 - **Mesotympanum:** directly behind the eardrum.
 - **Hypotympanum:** below the eardrum; the Eustachian tube opens from the front of it.
 
-The walls are worth knowing because cholesteatoma and other lesions are described by which wall they erode:
+Walls (lesions are described by which wall they erode):
 
 - **Lateral:** the tympanic membrane, attached to the **manubrium (handle) of the malleus**. Its small upper part is the **pars flaccida** and the larger lower part the **pars tensa**.
 - **Medial:** the **cochlear promontory** (bulge of the basal turn), the **oval window** (where the stapes footplate pushes like a piston and sound enters), and the **round window** (which lets that pressure out after it travels through the cochlea).
@@ -101,7 +100,6 @@ Sound passes from the eardrum along the ossicles across two joints, the **incudo
 > The scutum (arrows): a shield-shaped bony spur of the lateral wall of the tympanic cavity at the top of the eardrum. It matters because pars flaccida cholesteatoma erodes it first. <span class="fig-src">Crack the Core, p. 239</span>
 
 ### Normal CT landmarks
-These three images are the "normal" to compare against for every lesion in this note.
 
 > [!figure] Figure 102.5
 > ![[CR p813 fig1.jpg|520]]
@@ -127,7 +125,7 @@ On a sagittal heavily T2-weighted image through the IAC, the **facial nerve (CN 
 > Sagittal T2 through the IAC: CN VII on top and the cochlear branch of CN VIII below it in front ("7 Up, Coke Down"), with the superior and inferior vestibular nerves behind. <span class="fig-src">Crack the Core, p. 137</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"7 Up, Coke Down."** The facial nerve is superior, the cochlear nerve inferior, in the anterior IAC. If it is shown, it is almost always shown in this sagittal orientation on thin heavily T2-weighted images.
+> **"7 Up, Coke Down."** The facial nerve is superior, the cochlear nerve inferior, in the anterior IAC. Shown in this sagittal orientation on thin heavily T2-weighted images.
 
 ---
 
@@ -182,7 +180,7 @@ The external and middle ear come from the **first branchial cleft, first and sec
 Chronic otitis externa can leave **medial canal fibrosis**: a crescent of soft tissue over the outer surface of the eardrum.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Necrotizing otitis externa: ~95% are diabetic and ~98% are Pseudomonas.** "Malignant" is a misnomer meant to trick you; it is an infection, not a cancer.
+> **Necrotizing otitis externa: ~95% are diabetic and ~98% are Pseudomonas.** "Malignant" is a misnomer; it is an infection, not a cancer.
 
 ### Keratin lesions, keratosis obturans vs EAC cholesteatoma
 <div class="tbl-cap"><b>Table 102.3</b></div>
@@ -287,7 +285,7 @@ Before surgery, report erosion of the bone over structures the surgeon must prot
 | DWI | No restricted diffusion | **Restricts** |
 
 > [!pitfall] Pitfall · Crack the Core
-> On a multiple-choice question, **erosion** (scutum or ossicles) and **ossicular displacement** point to cholesteatoma. Chronic otitis media alone essentially never displaces the ossicles.
+> **Erosion** (scutum or ossicles) and **ossicular displacement** point to cholesteatoma. Chronic otitis media alone essentially never displaces the ossicles.
 
 ### Cholesterol granuloma
 Granulation tissue with fragile blood vessels: a **giant cell reaction to cholesterol crystals** in an **obstructed air space**. Most common in a **pneumatized petrous apex**, but it can occur in the mastoid or middle ear. In the middle ear it can look like a **blue retrotympanic mass** or hemotympanum. It expands and thins bone.
@@ -329,7 +327,7 @@ The otoscopic color of a mass behind the eardrum narrows the differential:
 > Aberrant ICA on coronal CT: a tubular soft-tissue structure crossing the middle ear (arrow) that connects to the horizontal carotid canal. <span class="fig-src">Crack the Core, p. 248</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Aberrant ICA: DO NOT BIOPSY.** The oldest trick is to make you call it a paraganglioma. Look for the **connection to the horizontal carotid canal**.
+> **Aberrant ICA: DO NOT BIOPSY.** Mimics a paraganglioma. Look for the **connection to the horizontal carotid canal**.
 
 **Lateralized ICA.** The petrous ICA bulges laterally into the anterior mesotympanum through a thin or dehiscent carotid plate. The **inferior tympanic canaliculus is normal** (unlike aberrant ICA).
 
@@ -369,7 +367,7 @@ They are **hypervascular and enhance avidly**. Larger ones show the **salt-and-p
 > Paraganglioma locations along the carotid and jugular axis: glomus (tympanicum) in the middle ear, glomus jugulare at the jugular foramen, glomus vagale between the jugular foramen and the bifurcation, and carotid body tumor at the bifurcation. <span class="fig-src">Crack the Core, p. 264</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Middle ear floor intact = glomus tympanicum. Middle ear floor destroyed = glomus jugulare.** The tympanicum buzzword is "**overlying the cochlear promontory**."
+> **Middle ear floor intact = glomus tympanicum. Middle ear floor destroyed = glomus jugulare.** Tympanicum: "**overlying the cochlear promontory**."
 
 > [!pearl] Pearl · Crack the Core
 > CTC adds: paragangliomas can be **multiple and bilateral in familial cases** (it quotes ~40% hereditary for jugular tumors and the old "10% bilateral, 10% malignant" rule), they take up **In-111 octreotide** (somatostatin receptors), and they are FDG avid. *Core Rad gives malignancy as under 5%.*
@@ -528,7 +526,7 @@ When CT for unexplained sensorineural hearing loss is positive, **EVA is the mos
 > Left: normal vestibular aqueduct (VA), smaller than the posterior semicircular canal (PSCC). Right: enlarged vestibular aqueduct, larger than the PSCC (grey arrow). <span class="fig-src">Crack the Core, p. 245</span>
 
 > [!pearl] Pearl · Crack the Core
-> **EVA trivia:** the **most common cause of congenital sensorineural hearing loss**, **usually bilateral**, almost always comes with a **cochlear deformity** (absent bony modiolus in >90%), and the hearing loss is **progressive** (they are not born deaf). CTC uses **>1.5 mm** as its cutoff; Core Rad uses the Cincinnati criteria above.
+> **EVA:** the **most common cause of congenital sensorineural hearing loss**, **usually bilateral**, almost always comes with a **cochlear deformity** (absent bony modiolus in >90%), and the hearing loss is **progressive** (they are not born deaf). CTC uses **>1.5 mm** as its cutoff; Core Rad uses the Cincinnati criteria above.
 
 ---
 
@@ -575,7 +573,7 @@ A defect in the bone over the superior canal creates a **"third window"** that l
 > Left: normal anatomy with an intact bony roof over the superior semicircular canal (arrow). Right: superior semicircular canal dehiscence, no bony covering (arrow). <span class="fig-src">Crack the Core, p. 245</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **SSCD is an Aunt Minnie.** It will be asked as "what is it?" with a picture, or as **"noise-induced vertigo" / Tullio phenomenon**. CTC links it to long-standing elevated intracranial pressure.
+> **SSCD is an Aunt Minnie.** Presents as **"noise-induced vertigo" / Tullio phenomenon**. CTC links it to long-standing elevated intracranial pressure.
 
 ### Labyrinthitis
 Inflammation of the inner ear, infectious or autoimmune. CTC: most often viral (after a respiratory infection); spread from otomastoiditis is usually **one-sided**, while **bacterial meningitis causes bilateral** labyrinthitis. It has three stages:
@@ -688,7 +686,7 @@ The most common extra-axial mass overall in adults, but only **second in the CPA
 | Location | Off midline, CPA | Anywhere | Usually midline |
 
 > [!pearl] Pearl · Crack the Core
-> **How to tell an epidermoid from an arachnoid cyst: the epidermoid restricts, the arachnoid cyst does not.** The epidermoid also stays somewhat bright on FLAIR. A **dermoid behaves like fat**, and rupture gives **chemical meningitis** with fat droplets in the subarachnoid space.
+> **Epidermoid vs arachnoid cyst: the epidermoid restricts, the arachnoid cyst does not.** The epidermoid also stays somewhat bright on FLAIR. A **dermoid behaves like fat**, and rupture gives **chemical meningitis** with fat droplets in the subarachnoid space.
 
 ### Aneurysm
 A vertebrobasilar aneurysm (PICA, AICA, vertebral, basilar) can look like an avidly enhancing CPA mass on contrast CT and be mistaken for a schwannoma or meningioma. On MRI look for **flow voids and pulsation artifact**; CTA or MRA confirms it.
@@ -740,7 +738,7 @@ Much less common, usually from an **occipital blow**. It crosses the vestibule, 
 | Facial palsy, CSF leak | Less | **More** (CSF leak 2–4×) |
 
 > [!pearl] Pearl · Crack the Core
-> Questions are **almost certainly written with longitudinal vs transverse**: **longitudinal = more common, ossicular dislocation, conductive loss; transverse = more facial nerve injury and sensorineural loss.** In real life, report **otic capsule violation**, the better predictor.
+> **Longitudinal = more common, ossicular dislocation, conductive loss; transverse = more facial nerve injury and sensorineural loss.** Report **otic capsule violation**, the better predictor.
 
 ### Complications
 **Facial nerve injury.** **Immediate** paralysis suggests **transection** (surgery is considered). **Delayed or incomplete** paralysis is from contusion, edema, or hematoma and is usually treated with steroids and observation. On CT, look for bone fragments, the fracture line, displaced ossicles, or hematoma at the facial canal.
@@ -759,7 +757,7 @@ Much less common, usually from an **occipital blow**. It crosses the vestibule, 
 *Core Rad pp. 830–832 · CTC pp. 247–250*
 
 ### Anatomy and variants
-The petrous apex is the **most medial part of the temporal bone**, between the skull base below and the intracranial compartment above. Its neighbors explain its symptoms:
+The petrous apex is the **most medial part of the temporal bone**, between the skull base below and the intracranial compartment above. Neighbors:
 - **Dorello canal:** CN VI
 - **Meckel cave:** trigeminal ganglion (CN V)
 - **Petrous ICA**
@@ -812,7 +810,7 @@ A rare complication of otomastoiditis: infection spreads into a **pneumatized** 
 > Apical petrositis: post-contrast T1 (left) shows enhancement at the petrous apex (arrow), and CT (right) shows opacification and erosion of the petrous apex air cells (arrow). <span class="fig-src">Crack the Core, p. 249</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Gradenigo syndrome = otomastoiditis + face pain + lateral rectus (CN VI) palsy.** They will show or tell you about the eye that can't abduct. Dorello canal is at the medial petrous ridge, between the prepontine cistern and the cavernous sinus.
+> **Gradenigo syndrome = otomastoiditis + face pain + lateral rectus (CN VI) palsy.** Dorello canal is at the medial petrous ridge, between the prepontine cistern and the cavernous sinus.
 
 ### Tumors of the petrous apex
 - **Schwannoma (CN V, VII, or VIII):** circumscribed, smoothly expansile, enhancing, with bone remodeling; large ones get cysts and fluid levels.
@@ -845,7 +843,7 @@ A locally invasive **papillary cystadenomatous** tumor of the endolymphatic sac 
 > **Endolymphatic sac tumor → think VHL.** It almost always has **internal amorphous calcification on CT** and enhances intensely (CTC). *Core Rad notes enhancement is usually heterogeneous.*
 
 ### Putting it together, petrous apex lesions
-Core Rad's mnemonic is **ACGME'S MC** (Apical petrositis, Cholesteatoma, Granuloma [cholesterol], Meningioma, Eosinophilic granuloma, Schwannoma, Metastasis/Myeloma, Chondrosarcoma/Chordoma). Work through it by asking:
+Core Rad's mnemonic is **ACGME'S MC** (Apical petrositis, Cholesteatoma, Granuloma [cholesterol], Meningioma, Eosinophilic granuloma, Schwannoma, Metastasis/Myeloma, Chondrosarcoma/Chordoma). Questions:
 
 <div class="tbl-cap"><b>Table 102.15</b></div>
 
@@ -952,4 +950,4 @@ The three to know are **glomus jugulare, schwannoma, and meningioma**.
 
 ---
 
-← [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] →
+← [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Temporal bone and skull base - Questions|Practice questions]] · [[Head & Neck - Mucosal spaces|11.7 Mucosal spaces]] →

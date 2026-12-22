@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 10 of 18*
 
-← [[GU - Female genitourinary system|3.9 Female genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Uterus|3.11 Uterus]] →
+← [[GU - Female genitourinary system|3.9 Female genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female pelvis - Questions|Practice questions]] · [[GU - Uterus|3.11 Uterus]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Female pelvis|Core Rad]] · [[Catalog/CTC1 - Reproductive#2 Acquired|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Female pelvis|Core Rad]] · [[Catalog/CTC1 - Reproductive#2 Acquired|CTC]] · Questions: [[GU - Female pelvis - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **The linea terminalis** (arcuate line + iliopectineal line + pubic crest) separates the **true pelvis** below from the **false pelvis** above. Uterus and ovaries live in the true pelvis.
@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-gu]
 ### True and false pelvis
 The **linea terminalis** is the bony ring that divides the **true (lesser) pelvis below** from the **false (greater) pelvis above**. It is made of three parts: the **arcuate line of the ilium**, the **iliopectineal line**, and the **pubic crest**.
 - The **uterus and ovaries normally sit in the true pelvis.**
-- A **full bladder** rises out of the true pelvis into the false pelvis and pushes small bowel out of the way. That is why a full bladder works as the **acoustic window** for transabdominal pelvic ultrasound.
+- A **full bladder** rises out of the true pelvis into the false pelvis and pushes small bowel out of the way. A full bladder is the **acoustic window** for transabdominal pelvic ultrasound.
 
 ### Spaces around the uterus and bladder
 Going from front to back in the midline: pubic bone → **space of Retzius** → bladder → **uterovesical pouch** → uterus → **pouch of Douglas** → rectum.
@@ -61,7 +61,7 @@ Going from front to back in the midline: pubic bone → **space of Retzius** →
 | **Uterovesical pouch** | Intraperitoneal | Bladder ↔ anterior uterus | Bladder-flap hematoma after low transverse C-section |
 | **Pouch of Douglas** | Intraperitoneal | Posterior uterus ↔ rectum | Most dependent spot: free fluid, blood, peritoneal implants |
 
-Crack the Core teaches the space of Retzius through bladder trauma:
+Space of Retzius in bladder trauma (CTC):
 
 > [!figure] Figure 30.1
 > ![[CTC1 p393 d1 crop.jpg|520]]
@@ -69,7 +69,7 @@ Crack the Core teaches the space of Retzius through bladder trauma:
 > Space of Retzius on axial drawings: the normal prevesical space in front of the bladder (left); trauma with extraperitoneal bladder rupture (middle); contrast filling the space of Retzius around the bladder in a "molar tooth" shape (right). <span class="fig-src">Crack the Core, p. 393</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Molar tooth sign = contrast in the space of Retzius = extraperitoneal bladder rupture.** Because Retzius is extraperitoneal, contrast there means the tear is extraperitoneal, not intraperitoneal.
+> **Molar tooth sign = contrast in the space of Retzius = extraperitoneal bladder rupture.**
 
 ---
 
@@ -78,7 +78,7 @@ Crack the Core teaches the space of Retzius through bladder trauma:
 
 ### Ultrasound
 Both **transabdominal** and **transvaginal (endovaginal)** ultrasound are used, usually one after the other.
-- **Transabdominal first.** It is less invasive, gives a big-picture view, and is sometimes all that's needed. It **requires a full bladder** as an acoustic window to see deep pelvic structures.
+- **Transabdominal first.** It is less invasive, gives a big-picture view, and is sometimes sufficient. It **requires a full bladder** as an acoustic window to see deep pelvic structures.
 - **Transvaginal next.** Because the probe is closer to the organs, it gives **better resolution**. The patient **empties her bladder first**, for comfort and a better view.
 - **Orientation flips between the two.** The sagittal scan plane is rotated 90° between transabdominal and endovaginal imaging. Transabdominally the probe is on the belly and the bladder is at the top of the image; endovaginally the probe is at the top of the image and the uterus is seen from below.
 
@@ -140,7 +140,7 @@ HSG is mostly part of an **infertility workup** (it can also confirm that a tuba
 - **PID is the most common cause of tubal occlusion.** The two classic looks: (A) an abrupt **proximal cutoff** with no tube beyond, or (B) a **dilated distal tube (hydrosalpinx)** with no spill.
 
 > [!nextstep] Next step · Crack the Core
-> **Proximal tubal obstruction can be treated with tubal catheterization; distal obstruction (hydrosalpinx) can't.** So "where is the block" matters for the next step.
+> **Proximal tubal obstruction can be treated with tubal catheterization; distal obstruction (hydrosalpinx) can't.**
 
 ### Salpingitis isthmica nodosa (SIN)
 Nodular scarring of the tube that makes many **tiny diverticula** of contrast along the **proximal two-thirds (isthmus)** of the fallopian tube. The cause is unclear but is probably post-inflammatory.
@@ -151,7 +151,7 @@ Nodular scarring of the tube that makes many **tiny diverticula** of contrast al
 > Salpingitis isthmica nodosa: small nodular outpouchings of contrast along the proximal (isthmic) portions of both fallopian tubes (arrows). <span class="fig-src">Crack the Core, p. 407</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **SIN is an Aunt Minnie on HSG**, and the likely question is its association with **infertility and ectopic pregnancy**.
+> **SIN is an Aunt Minnie on HSG**, associated with **infertility and ectopic pregnancy**.
 
 ### Filling defects in the uterine cavity
 - **Irregular, linear filling defects** off a uterine wall → **synechiae (intrauterine adhesions)**, most often from prior **curettage (D&C)**, sometimes infection (or TB, with a travel history). When they cause infertility it's called **Asherman syndrome**. HSG can also show a cavity that won't fill or distend.
@@ -187,7 +187,7 @@ Nodular scarring of the tube that makes many **tiny diverticula** of contrast al
 ## 4. Pelvic floor (CTC)
 *CTC p. 408*
 
-Pelvic floor weakness (from aging and childbirth) causes **prolapse** (organs sagging out) and **relaxation** (incontinence). Think of the pelvic floor as three compartments:
+Pelvic floor weakness (from aging and childbirth) causes **prolapse** (organs sagging out) and **relaxation** (incontinence). Three compartments:
 - **Anterior:** bladder and urethra.
 - **Middle:** vagina, cervix, uterus, and adnexa.
 - **Posterior:** anus and rectum.
@@ -214,7 +214,7 @@ The supports are the **endopelvic fascia** (pubocervical fascia, rectovaginal fa
 | Posterior | **Rectocele** | Anterior bulge of the rectal wall (weak rectovaginal fascia) |
 
 > [!pearl] Pearl · Crack the Core
-> **The urogenital diaphragm** is the anatomic landmark that shows up on exams for **classifying male urethral injury**. For the pelvic floor itself, remember the cutoffs: **H line <6 cm, M line <2 cm, organ >1 cm below the PCL = prolapse.**
+> **The urogenital diaphragm** is the landmark for **classifying male urethral injury**. Pelvic floor cutoffs: **H line <6 cm, M line <2 cm, organ >1 cm below the PCL = prolapse.**
 
 ---
 
@@ -239,4 +239,4 @@ The supports are the **endopelvic fascia** (pubocervical fascia, rectovaginal fa
 
 ---
 
-← [[GU - Female genitourinary system|3.9 Female genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Uterus|3.11 Uterus]] →
+← [[GU - Female genitourinary system|3.9 Female genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female pelvis - Questions|Practice questions]] · [[GU - Uterus|3.11 Uterus]] →

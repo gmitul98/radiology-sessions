@@ -7,7 +7,7 @@ id: M342
 system: MSK
 topics: ["Hip arthroplasty (CTC)", "Pediatric hip (CTC)"]
 parts: [B404, B405]
-minutes: 15
+minutes: 10
 knowledge: "[[MSK - Hip]]"
 done: false
 tags: [radiology/session, radiology/msk]
@@ -15,151 +15,142 @@ tags: [radiology/session, radiology/msk]
 
 # MSK: Hip arthroplasty and the pediatric hip
 
-⏱ about 15 minutes · Session 294 of 398 · Tue Feb 8, 2028 · Full notes: [[MSK - Hip#10. Hip arthroplasty (CTC)|Hip arthroplasty]] · [[MSK - Hip#11. Pediatric hip (CTC)|Pediatric hip]]
+Session 294 of 398 · Tue Feb 8, 2028 · ~10 min · Notes: [[MSK - Hip#10. Hip arthroplasty (CTC)|Hip arthroplasty]] · [[MSK - Hip#11. Pediatric hip (CTC)|Pediatric hip]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A patient with an uncemented hip replacement comes for a routine follow-up several years later and feels fine. This diagram shows the femoral stem on the frontal film:
+**Case 1.** Diagram: femoral stem, frontal view.
 
 ![[CTC2 p47 d1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. What has happened to the bone near the top of the stem?
-2. What has happened near the tip?
-3. What's the name for this, and why does it happen?
-4. Is it a problem?
+Proximal bone? Distal bone? Name and mechanism? Significance?
 
-> [!success]- Answer (tap to open)
-> **Stress shielding.**
-> 1. **Bone has thinned and resorbed** at the greater trochanter and the calcar (upper arrows).
-> 2. **The cortex has thickened** and a **pedestal** of bone has formed around the stem tip (lower arrows).
-> 3. **Stress shielding**: the stiff metal stem carries the load past the upper femur, so the unloaded bone resorbs (Wolff's law). It is more common with **uncemented** stems.
-> 4. **Mild shielding is expected.** Severe resorption can lead to a fracture.
+> [!success]- Answer
+> **Stress shielding**
+> - Proximal: resorption of **greater trochanter + calcar** (upper arrows)
+> - Distal: **cortical thickening + pedestal** at stem tip
+> - Stem carries load → unloaded bone resorbs (Wolff); more with **uncemented** stems
+> - Mild = expected; severe → fracture risk
 >
-> *Image: Crack the Core Vol 2, p. 47*
+> *CTC2 p47*
 
-### Case 2
-
-A toddler has an obviously short right leg; the parents were told at birth it might be hip dysplasia. Diagram of the frontal pelvis film:
+**Case 2.** Diagram: frontal pelvis.
 
 ![[CTC1 p251 d1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is wrong with the right femur (arrow)?
-2. What's the diagnosis?
-3. Which condition does it mimic, and how do you tell them apart?
+Right femur (arrow)? Dx? Mimic and discriminator?
 
-> [!success]- Answer (tap to open)
-> **Proximal focal femoral deficiency (PFFD).**
-> 1. **The proximal right femur is short and underdeveloped**, with a varus shape, compared with the normal left.
-> 2. **PFFD**: a congenital absence or hypoplasia of the proximal femur.
-> 3. **DDH.** In DDH the femur itself is a **normal length**; in PFFD the bone is short.
+> [!success]- Answer
+> **Proximal focal femoral deficiency (PFFD)**
+> - Short hypoplastic right proximal femur, varus
+> - Congenital absent/hypoplastic proximal femur
+> - Mimics **DDH**; DDH femur length **normal**
 >
-> *Image: Crack the Core Vol 1, p. 251*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/proximal-focal-femoral-deficiency-3)
+> *CTC1 p251* · [Radiopaedia](https://radiopaedia.org/cases/proximal-focal-femoral-deficiency-3)
 
 ---
 
-## The one idea (about 1 min)
+## Hip arthroplasty
 
-**At both ends of life, the hip question is answered by a few measured lines and one deciding question.** After a replacement, ask **"is the implant moving, or is the bone reacting?"**: expected bone reactions are common, but **movement of the component** means failure. In a child, **age points to the diagnosis**, and lines on the film or ultrasound (alpha angle, Hilgenreiner, Perkin, Shenton, Klein) confirm it.
+- **Stress shielding**: proximal resorption, distal pedestal; uncemented
+- **Heterotopic ossification**: 15–50%, usually silent
+- **Aseptic loosening**: **most common revision indication**; interface lucency **over 2 mm** suggestive; **component migration** (incl. varus stem tilt) diagnostic
+- **Subsidence**: **over 1 cm** or progressing after 2 yr = loosening; greater trochanter tip → stem shoulder; **collarless** stems
+- **Creep**: slight even poly thinning, weight-bearing zone (normal)
+- **Wear**: eccentric superolateral thinning, head off center (pathologic)
+
+**Particle disease (aggressive granulomatosis)**
+- Shed particles → macrophages → periprosthetic **lysis** + effusions; wear = driver
+- **Non-cemented**, **1–5 yr**
+- **Smooth endosteal scalloping**, no sclerosis, **normal ESR/CRP**
+- Around **screw holes** (particles track)
 
 > [!tip] Crack the Core
-> **Particle disease vs infection:** particle disease shows up **late (1–5 years)**, is **smooth and well-defined**, and comes with **normal inflammatory markers**. Aseptic loosening is the most common reason for revision.
+> Particle disease vs infection: late, smooth, normal markers; aseptic loosening = most common revision reason
+
+> [!tip] Crack the Core
+> HO: most common complaint = **stiffness**; **ankylosing spondylitis** → prophylactic low-dose radiation
 
 ---
 
-## Hip arthroplasty (about 3 min)
+## Pediatric hip
 
-Expected changes (mild stress shielding, a little polyethylene creep, heterotopic bone) are common.
-
-- **Aseptic loosening** is the **most common reason for revision**. A lucency **over 2 mm** at the bone–cement or bone–implant interface suggests it; **migration** of a component, including a stem tilting into varus, proves it.
-- **Subsidence** of the stem **over 1 cm**, or still progressing after 2 years, also means loosening. Measure the gap from the tip of the greater trochanter to the shoulder of the stem; it happens most with **collarless** stems.
-
-**How particle disease happens:** wear sheds tiny particles from the implant. Macrophages swallow them and release signals that eat away bone, making **lytic zones** and **effusions** around the prosthesis. Because the particles travel, lysis can appear **around screws** away from the joint.
-
-**Polyethylene:** slight, even thinning in the weight-bearing zone is normal (**creep**); **eccentric** thinning of the superolateral liner with the head off center is **wear**, which drives particle disease.
-
-> [!tip] Crack the Core
-> **Heterotopic ossification trivia:** its most common symptom is **hip stiffness**, and patients with **ankylosing spondylitis** may get a low dose of radiation before surgery to prevent it.
-
----
-
-## Pediatric hip (about 4 min)
-
-Turning to the child's hip, start with age:
-
-- **Newborn to infant:** DDH (ultrasound until the head ossifies).
-- **About 5:** transient synovitis (most common painful hip) or **septic arthritis** (most urgent).
-- **5–8, small boy:** Perthes (AVN of the epiphysis).
-- **12–15, overweight teen:** SCFE (Salter-Harris I slip).
-
-**DDH risk and timing.** Risk factors: **female, breech, oligohydramnios**. Bilateral in about a third. Clues on exam: asymmetric skin folds, unequal leg length, a clunk. **Don't over-read the first week of life**, when maternal estrogen makes the joint lax.
-
-**Septic hip vs transient synovitis**
-- **Septic arthritis** can destroy cartilage if missed for more than about 4 days. Path: wide joint on film → **ultrasound** for effusion → **aspiration**.
-- **Transient synovitis** is a sterile effusion after a viral illness that settles in days.
-- **Kocher criteria:** fever, can't bear weight, high ESR (or CRP), WBC over 12,000. **Three of four means septic.** CRP is the strongest single predictor.
-
-> [!tip] Crack the Core
-> **For SCFE, the next step is always the frog-leg view**, which shows the slip better than the AP.
-
-> [!tip] Crack the Core
-> **"The alpha angle is the alpha male"**: on DDH ultrasound it's the bigger number, **over 60°**. Don't mix it up with the FAI alpha angle, where **over 55°** is abnormal because bigger means a bigger bump.
-
----
-
-## Lookalikes (about 4 min)
-
-### Around the prosthesis
-
-| Image | Diagnosis | What gives it away |
+| Entity | Age | Key |
 | --- | --- | --- |
-| ![[CTC2 p47 d2 crop.jpg\|240]] | **Subsidence** | The gap from the **tip of the greater trochanter** to the **shoulder of the stem** grows between the baseline (left) and follow-up (right) films. Most often with **collarless** stems. |
-| — | **Particle disease** | **Lytic areas** around the implant, **smooth endosteal scalloping**, no sclerotic reaction, normal ESR and CRP. Can track along **screw holes**. Mostly non-cemented hips. |
-| — | **Infection** | The key alternative to particle disease: think of it when markers are raised or the lysis is less well defined. |
-| — | **Polyethylene creep vs wear** | Even thinning in the weight-bearing zone is **creep** (normal); **eccentric** superolateral thinning with the head off center is **wear**. |
-| — | **Heterotopic ossification** | Very common (15–50%), usually silent. When it does cause a complaint, it is **stiffness**. |
+| DDH | Newborn/infant | US until head ossifies |
+| Transient synovitis | ~5 | Most common painful hip; sterile post-viral |
+| Septic arthritis | Any | Most urgent |
+| Perthes | 5–8, small boy | Epiphyseal AVN; bilateral ~10% |
+| SCFE | 12–15, overweight | SH I slip; bilateral ~30% |
 
-### Pediatric lines and angles
+**DDH**
+- Risks: **female, breech, oligohydramnios**; bilateral ~1/3
+- Clues: asymmetric folds, leg length difference, clunk
+- Don't over-read **first week** (maternal estrogen laxity)
+- US **alpha angle over 60°**; acetabular angle **under 30°** at birth (~22° by 1 yr)
+- Head below **Hilgenreiner**, medial to **Perkin**, **Shenton** continuous
 
-| Image | Diagnosis | What gives it away |
+| | DDH alpha | FAI (cam) alpha |
 | --- | --- | --- |
-| ![[CTC1 p250 d1.jpg\|240]] | **DDH on ultrasound** | Coronal view: the **alpha angle** between the iliac line and the bony roof should be **over 60°**. The labrum and cartilage should cap the head. |
-| ![[CTC1 p250 d2.jpg\|240]] | **DDH on radiograph** | The head (or where it will ossify) belongs **below Hilgenreiner's line (H)**, **medial to Perkin's line (P)**, with **Shenton's line (S)** unbroken. Acetabular angle **under 30°** at birth. |
-| ![[CTC1 p251 d2 crop.jpg\|240]] | **SCFE** | **Klein's line** along the lateral neck cuts through the epiphysis normally (left) but **misses it** when the epiphysis has slipped (right). |
-| ![[CTC1 p252 d1.jpg\|240]] | **Hip effusion on ultrasound** | Fluid makes the anterior capsule over the femoral neck **bulge outward** (arrow). Can't say septic vs transient synovitis. |
-| — | **Perthes** | Small boy, **small dense epiphysis**, subchondral **crescent** on frog-leg, then a flattened head. Bilateral in about 10%. |
+| Modality | Infant US | MRI/CT |
+| Measures | Roof depth | Head–neck bump |
+| Abnormal | Under 60° | Over 55° |
 
-*Images: Crack the Core Vol 1, pp. 250–252; Vol 2, p. 47.*
+**SCFE / Perthes**
+- **Klein's line** along lateral neck should cut epiphysis; miss = SCFE
+- Perthes: small dense epiphysis, subchondral **crescent** (frog-leg), later flattening
+
+**Septic vs transient synovitis**
+- Septic: cartilage loss if missed over ~4 d; wide joint → **US** effusion → **aspirate**
+- **Kocher**: fever, non-weight-bearing, ↑ ESR/CRP, WBC over 12,000 → **3 of 4 = septic**; CRP strongest predictor
+- US can't distinguish; MRI only if aspiration not possible
+
+> [!tip] Crack the Core
+> SCFE next step = **frog-leg** view
+
+> [!tip] Crack the Core
+> "Alpha angle is the alpha male" → bigger number (over 60°); don't confuse with FAI alpha (bigger = abnormal)
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes
 
-> [!question]- Three years after an uncemented hip replacement, there's smooth, scalloped lysis around the stem and screws. ESR and CRP are normal. Diagnosis?
-> **Particle disease (aggressive granulomatosis).** The timing, smooth margins and normal markers favor it over infection.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CTC2 p47 d2 crop.jpg\|240]] | **Subsidence** | Trochanter-tip to stem-shoulder distance grows |
+| — | **Particle disease** | Smooth lysis, screw holes, normal markers |
+| — | **Infection** | Alternative; raised markers |
+| — | **Creep vs wear** | Even vs eccentric superolateral thinning |
+| ![[CTC1 p250 d1.jpg\|240]] | **DDH US** | Alpha angle (iliac line to bony roof) over 60° normal |
+| ![[CTC1 p250 d2.jpg\|240]] | **DDH radiograph** | H, P, S lines; acetabular angle |
+| ![[CTC1 p251 d2 crop.jpg\|240]] | **SCFE** | Klein's line misses epiphysis (right) |
+| ![[CTC1 p252 d1.jpg\|240]] | **Hip effusion** | Convex anterior capsule over neck (arrow) |
+| — | **Perthes** | Small dense epiphysis, crescent |
 
-> [!question]- What is the most common reason for revising a hip replacement?
-> **Aseptic loosening.**
+*CTC1 pp250–252; CTC2 p47*
 
-> [!question]- How much stem subsidence suggests loosening?
-> **More than 1 cm**, or progression after 2 years.
+---
 
-> [!question]- An overweight 13-year-old has a painful hip. On the AP film Klein's line barely touches the epiphysis. Next step?
-> **Frog-leg lateral view** to look for SCFE.
+## Check yourself
 
-> [!question]- A 6-year-old boy's femoral epiphysis is small and dense with a subchondral lucent crescent. Diagnosis?
-> **Legg-Calvé-Perthes disease** (AVN of the femoral epiphysis).
+> [!question]- 3 yr post uncemented THA: smooth scalloped lysis around stem and screws, normal ESR/CRP?
+> Particle disease
 
-> [!question]- Ultrasound shows a hip effusion in a febrile child who won't bear weight. Can ultrasound tell you if it is septic?
-> **No.** Use the Kocher criteria and **aspirate** if in doubt.
+> [!question]- Most common reason for revision?
+> Aseptic loosening
 
-Want more? Read the full [[MSK - Hip#10. Hip arthroplasty (CTC)|arthroplasty]] and [[MSK - Hip#11. Pediatric hip (CTC)|pediatric hip]] sections, go back to [[MSK - Hip#6. Avascular necrosis and transient bone marrow edema|AVN]], or try the [[MSK - Hip#12. Practice cases|practice cases]].
+> [!question]- Subsidence threshold for loosening?
+> Over 1 cm, or progressing after 2 yr
+
+> [!question]- Overweight 13-year-old, Klein's line barely touches epiphysis on AP. Next?
+> Frog-leg lateral
+
+> [!question]- 6-year-old boy, small dense epiphysis, subchondral crescent?
+> Perthes
+
+> [!question]- US hip effusion, febrile child. Septic?
+> US can't tell; Kocher criteria → aspirate

@@ -7,154 +7,135 @@ id: M257
 system: Head & Neck
 topics: ["Benign sinonasal tumors", "Congenital nasal masses"]
 parts: [B276, B277]
-minutes: 14
+minutes: 10
 knowledge: "[[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Benign sinonasal tumors and congenital nasal masses
+# Head & Neck: Benign sinonasal tumors, congenital nasal masses
 
-⏱ about 14 minutes · Session 46 of 398 · Thu Feb 11, 2027 · Full notes: [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#7. Benign sinonasal tumors|Benign sinonasal tumors]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#8. Congenital nasal masses|Congenital nasal masses]]
+Session 46 of 398 · Thu Feb 11, 2027 · ~10 min · Notes: [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#7. Benign sinonasal tumors|Benign sinonasal tumors]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#8. Congenital nasal masses|Congenital nasal masses]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 15-year-old boy keeps having nosebleeds. Contrast CT, soft-tissue window (left) and bone window (right):
+**Case 1.** Adolescent boy, epistaxis; contrast CT soft tissue (L), bone (R).
 
 ![[CR p762 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the mass centered, and how does it enhance?
-2. What is the dotted blue line showing on the bone window?
-3. Name the diagnosis and what should happen before surgery.
+Center and enhancement? Dotted blue line? Dx and pre-op step?
 
-> [!success]- Answer (tap to open)
-> **Juvenile nasopharyngeal angiofibroma (JNA).**
-> 1. An **avidly enhancing** mass fills the left nasopharynx and reaches the pterygopalatine fossa and sphenoid sinus. It arises at the **sphenopalatine foramen**.
-> 2. The left **pterygopalatine fossa is widened** (arrows), so the **back wall of the left maxillary sinus is pushed forward** compared with the right: the **Holman-Miller (antral) sign**.
-> 3. **Preoperative embolization** (it is fed mainly by distal internal maxillary branches). **Don't biopsy**; it can bleed massively.
+> [!success]- Answer
+> **Juvenile nasopharyngeal angiofibroma**
+> - Avidly enhancing; left nasopharynx → PPF → sphenoid; origin **sphenopalatine foramen**
+> - Widened left PPF → posterior maxillary wall bowed forward = **Holman-Miller (antral) sign**
+> - **Pre-op embolization** (distal internal maxillary branches); **no biopsy** (massive bleed)
 >
-> *Image: Core Radiology 2e, p. 762*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/juvenile-nasopharyngeal-angiofibroma)
+> *CR 2e p762* · [Radiopaedia](https://radiopaedia.org/cases/juvenile-nasopharyngeal-angiofibroma)
 
-### Case 2
-
-A young child has a small lump on the bridge of the nose that has been there since infancy. Axial CT:
+**Case 2.** Child; axial CT.
 
 ![[CR p763 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the lesion, and what is its density compared with the soft tissue around it?
-2. Name the diagnosis.
-3. What two findings would suggest it connects to the brain?
+Location/density? Dx? Signs of intracranial connection?
 
-> [!success]- Answer (tap to open)
-> **Nasal dermoid cyst.**
-> 1. A small round **midline** lesion on the **nasal dorsum** (arrow) that is **darker than the soft tissue around it: fat**.
-> 2. Dermoids are skin inclusions left behind when the embryonic dural tract through the **foramen cecum** fails to close. **Fat** points to a dermoid; an epidermoid would instead **restrict diffusion**.
-> 3. A **widened foramen cecum** or a **bifid crista galli** suggests the tract reaches the skull. Always look for a **dermal sinus tract**.
+> [!success]- Answer
+> **Nasal dermoid**
+> - Small round **midline** nasal dorsum lesion, **fat** density
+> - Failed regression of dural tract through **foramen cecum**
+> - Dermoid = fat; epidermoid = restricts
+> - Intracranial extension: **widened foramen cecum**, **bifid crista galli**; look for **dermal sinus tract**
 >
-> *Image: Core Radiology 2e, p. 763*
+> *CR 2e p763*
 
 ---
 
-## The one idea (about 1 min)
+## Benign sinonasal tumors
 
-**For a nasal mass, ask where it came from.** Benign tumors are sorted by **origin**: the maxillary sinus, the lateral nasal wall, or the sphenopalatine foramen. A midline mass in a child is a leftover of the **frontonasal tract through the foramen cecum**, and the question that matters there is **"does it connect to the brain?"** Two of these, JNA and encephalocele, share a rule: **don't put a needle in them.**
+| | Antrochoanal polyp | Inverted papilloma | JNA |
+| --- | --- | --- | --- |
+| Patient | Child/young adult | Adult | **Adolescent male** |
+| Origin | Maxillary sinus | **Lateral nasal wall** | **Sphenopalatine foramen** |
+| Enhancement | Mucosa only | **Cerebriform** | **Avid**, flow voids (salt-and-pepper) |
+| Bone | **Widened maxillary ostium** | **Focal hyperostosis** at origin | Widened PPF, bowed posterior maxillary wall |
+| Malignancy | No | **Yes (SCC ~10%)** | No; bleeds |
+
+- Papilloma types: inverted (most common) + oncocytic → lateral wall, malignant potential; **exophytic** → septum, none
+
+> [!tip] Crack the Core
+> **Teenage boy + nosebleeds = JNA**; remodels (not destroys) bone; sphenopalatine foramen; embolize pre-op (internal maxillary, ascending pharyngeal); **don't biopsy**
+
+> [!tip] Crack the Core
+> Inverted papilloma: lateral wall near middle turbinate; **hyperostosis** at origin, **~10% SCC**, **cerebriform** MRI
+
+> [!tip] Crack the Core
+> Antrochoanal polyp: **widened maxillary ostium**; giant inflammatory polyp on thin stalk → nasopharynx
 
 ---
 
-## Benign sinonasal tumors (about 3 min)
+## Congenital nasal masses
 
-- **Antrochoanal polyp:** starts in the **maxillary sinus** and exits through a **widened ostium** toward the choana.
-- **Inverted papilloma:** starts on the **lateral nasal wall**; has a **cerebriform** MRI pattern and can hide **SCC**.
-- **JNA:** starts at the **sphenopalatine foramen** in an **adolescent boy**; enhances avidly and widens the pterygopalatine fossa.
+- Persistent dural tract via **foramen cecum** → (by frequency) dermoid/epidermoid > encephalocele > nasal glioma
+- MRI before any needle
 
-> [!tip] Crack the Core
-> **Teenage boy + nosebleeds = JNA.** It **remodels** bone rather than destroying it, is centered on the **sphenopalatine foramen**, and is embolized before surgery. Don't biopsy it.
-
-### Inverted papilloma, the three facts
-
-1. **Focal hyperostosis** marks where it attaches, so the surgeon knows where to resect.
-2. About **10% harbor SCC** (inverted and oncocytic types can turn malignant).
-3. **Cerebriform** alternating bright and dark bands on T2 and post-contrast T1.
+| | Dermoid/epidermoid | Encephalocele | Nasal glioma |
+| --- | --- | --- | --- |
+| What | Inclusion cyst | Herniated brain/meninges | Isolated glial tissue |
+| Intracranial link | Possible tract | **Yes** | **No** |
+| Changes with crying | No | **Yes** | No |
+| Clue | Fat / restricted diffusion; sinus tract | Contiguous with brain | Non-enhancing |
+| Biopsy | No (excise) | **Never** | Excise |
 
 > [!tip] Crack the Core
-> The antrochoanal polyp buzzword is **"widening of the maxillary ostium."** Think of it as a giant inflammatory polyp on a thin stalk from the maxillary sinus that reaches the nasopharynx.
+> Encephalocele: changes with crying/jugular compression; pushes nasal catheter **laterally** (dacryocystocele: medially). **Never biopsy** child's nasal mass before excluding it (CSF leak, meningitis)
+
+**Other neonatal obstruction**
+
+- **Pyriform aperture stenosis** (front): <~11 mm term newborn (CTC: <8 mm); + **central mega-incisor** (75%) → holoprosencephaly, pituitary dysfunction → **image brain**
+- **Choanal atresia** (back): usually unilateral; thick vomer; CTC bony 90%/membranous 10%; newer series mostly mixed; **CHARGE**
+
+> [!tip] Crack the Core
+> Bilateral choanal atresia: **cyanosis relieved by crying**; unilateral: **NG tube won't pass**
 
 ---
 
-## Congenital nasal masses (about 3 min)
+## Lookalikes: nasal masses
 
-In order of frequency, the midline mass is a **dermoid or epidermoid**, an **encephalocele**, or **nasal glial heterotopia** ("nasal glioma"). Because of the brain question, **MRI** comes before any needle.
-
-> [!tip] Crack the Core
-> An encephalocele **can change size with crying or jugular compression**; dermoids and nasal gliomas do not. An intranasal encephalocele pushes a nasal catheter **laterally** (a dacryocystocele pushes it medially). **Never biopsy** a child's nasal mass until encephalocele is excluded: CSF leak and meningitis.
-
-### Front vs back of the nose
-
-Not every newborn nasal obstruction is a mass; the passage itself can be narrow.
-
-- **Pyriform aperture stenosis:** usually called when the aperture is **under about 11 mm** in a term newborn. With a **mega-incisor**, it signals a midline brain problem (holoprosencephaly, **pituitary** trouble), so **image the brain** next.
-- **Choanal atresia:** usually one-sided. CT shows the **bony narrowing** at the back of the nose; many are mixed bone and membrane. Name **CHARGE** as the syndrome.
-
-> [!tip] Crack the Core
-> **Bilateral choanal atresia: a baby who turns blue and then pinks up when crying** (newborns breathe through the nose and only mouth-breathe when they cry). **Unilateral: the NG tube won't pass.**
-
----
-
-## Lookalikes (about 4 min)
-
-### Benign nasal masses
-
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p761 fig2.jpg\|240]] | **Antrochoanal polyp** | One polyp running from the left maxillary sinus back through the nose to the **nasopharynx** (arrows); child or young adult; only its mucosa enhances. |
-| ![[CR p761 fig3.jpg\|240]] | **Inverted papilloma (CT)** | A polypoid mass eroding the medial maxillary wall and turbinates **without expanding** the sinus; reactive **sclerosis** of the bone (arrow). |
-| ![[CR p761 fig4.jpg\|240]] | **Inverted papilloma (MRI)** | A lobulated mass from the frontal sinus with **cerebriform**, folded bands of enhancement (arrows). |
-| — | **Exophytic papilloma** | Arises from the **septum**; **no** malignant potential. |
+| ![[CR p761 fig2.jpg\|240]] | **Antrochoanal polyp** | Maxillary sinus → nasopharynx |
+| ![[CR p761 fig3.jpg\|240]] | **Inverted papilloma (CT)** | Erodes medial wall/turbinates, sinus not expanded; reactive sclerosis |
+| ![[CR p761 fig4.jpg\|240]] | **Inverted papilloma (MRI)** | Cerebriform enhancement |
+| ![[CR p763 fig2.jpg\|240]] | **Nasal dermoid (MRI)** | Midline lesion + widened foramen cecum |
+| ![[CR p763 fig3.jpg\|240]] | **Encephalocele** | Brain herniating through skull defect |
+| ![[CR p763 fig4.jpg\|240]] | **Nasal glioma** | Non-enhancing, no intracranial link |
+| ![[CTC1 p167 d2.jpg\|240]] | **Pyriform aperture stenosis** | Pinched front opening; mega-incisor |
+| ![[CTC1 p168 d1.jpg\|240]] | **Choanal atresia** | Back of one passage closed |
 
-### The child's nose
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p763 fig2.jpg\|240]] | **Nasal dermoid (MRI)** | A well-defined midline lesion on the nose (arrow) with a **widened foramen cecum** on sagittal T2. |
-| ![[CR p763 fig3.jpg\|240]] | **Encephalocele** | **Brain tissue herniating** through a small skull defect (arrow), continuous with the intracranial contents. |
-| ![[CR p763 fig4.jpg\|240]] | **Nasal glioma** | A **non-enhancing**, lobulated lump on the nasal dorsum (arrows) with **no connection** to the brain. |
-| ![[CTC1 p167 d2.jpg\|240]] | **Pyriform aperture stenosis** | The **front** opening of the nose is pinched (arrows); look for a **single central mega-incisor** (bottom). |
-| ![[CTC1 p168 d1.jpg\|240]] | **Choanal atresia** | The **back** of one nasal passage is closed (dashed circle), so an NG tube won't pass; the vomer is thick. |
-
-*Images: Core Radiology 2e, pp. 761, 763; Crack the Core Vol 1, pp. 167–168.*
+*CR 2e pp761, 763; CTC1 pp167–168*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A lateral nasal wall mass has a cerebriform pattern on post-contrast MRI and a spot of hyperostosis at its base. Diagnosis?
-> **Inverted papilloma**; the hyperostosis marks the attachment site.
+> [!question]- Lateral nasal wall mass, cerebriform enhancement, hyperostosis at base?
+> Inverted papilloma
 
-> [!question]- Which artery is the main feeder of JNA?
-> **The distal internal maxillary artery** branches.
+> [!question]- Main JNA feeder?
+> Distal internal maxillary artery branches
 
-> [!question]- A young patient has a polyp that widens the maxillary ostium and drops into the nasopharynx. Diagnosis?
-> **Antrochoanal polyp.**
+> [!question]- Polyp widening maxillary ostium into nasopharynx?
+> Antrochoanal polyp
 
-> [!question]- A newborn has a soft midline nasal mass that gets bigger when he cries. Next step?
-> **MRI, and no biopsy**; this behaves like an encephalocele.
+> [!question]- Newborn midline nasal mass enlarging with crying. Next?
+> MRI; no biopsy (encephalocele)
 
-> [!question]- A midline nasal lesion shows restricted diffusion and no fat. Dermoid or epidermoid?
-> **Epidermoid**; dermoids may contain fat.
+> [!question]- Midline nasal lesion, restricted diffusion, no fat?
+> Epidermoid
 
-> [!question]- A newborn with nasal obstruction has a narrow front nasal opening and one large central incisor. What should you image next?
-> **The brain**, for holoprosencephaly and pituitary problems.
-
-Want more? Read the full [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#7. Benign sinonasal tumors|benign tumors]] and [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#8. Congenital nasal masses|congenital nasal masses]] sections, or go on to [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base#9. Fibro-osseous lesions|fibro-osseous lesions]].
+> [!question]- Narrow anterior nasal opening + single central incisor. Image next?
+> Brain (holoprosencephaly, pituitary)

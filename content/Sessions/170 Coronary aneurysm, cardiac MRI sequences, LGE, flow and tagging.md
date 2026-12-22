@@ -7,180 +7,155 @@ id: M170
 system: Cardiac
 topics: ["Coronary artery aneurysm and pulse sequences", "Perfusion, delayed enhancement, flow, and tagging"]
 parts: [B054, B055]
-minutes: 14
+minutes: 10
 knowledge: "[[Cardiac - Cardiac MRI]]"
 done: false
 tags: [radiology/session, radiology/cardiac]
 ---
 
-# Cardiac: Coronary aneurysm, cardiac MRI sequences, LGE, flow and tagging
+# Cardiac: Coronary aneurysm, CMR sequences, LGE, flow, tagging
 
-⏱ about 14 minutes · Session 170 of 398 · Tue Aug 10, 2027 · Full notes: [[Cardiac - Cardiac MRI#1. Coronary artery aneurysm|Coronary artery aneurysm]] · [[Cardiac - Cardiac MRI#2. Pulse sequences|Pulse sequences]] · [[Cardiac - Cardiac MRI#3. Perfusion, delayed enhancement, flow, and tagging|Perfusion, LGE, flow, tagging]]
+Session 170 of 398 · Tue Aug 10, 2027 · ~10 min · Notes: [[Cardiac - Cardiac MRI#1. Coronary artery aneurysm|Coronary artery aneurysm]] · [[Cardiac - Cardiac MRI#2. Pulse sequences|Pulse sequences]] · [[Cardiac - Cardiac MRI#3. Perfusion, delayed enhancement, flow, and tagging|Perfusion, LGE, flow, tagging]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A young adult who was very sick with fever and a rash as a toddler has a coronary CTA. 3D reformat:
+**Case 1.** Oblique 3D coronary CTA reformat.
 
 ![[CR p514 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the finding at the arrow, and where is it?
-2. What size threshold defines it?
-3. What is the most likely cause in this patient?
-4. What is the most common cause in a US adult?
+Finding and site? Size threshold? Causes in child vs US adult?
 
-> [!success]- Answer (tap to open)
-> **Coronary artery aneurysm from Kawasaki disease.**
-> 1. A focal round dilation at the **split of the LAD and its first diagonal branch** (arrow).
-> 2. A coronary segment **more than 1.5 times** the normal lumen.
-> 3. **Kawasaki disease**, the leading cause in children and worldwide.
-> 4. **Atherosclerosis.** Vasculitis and catheter injury are rarer causes.
+> [!success]- Answer
+> **Coronary artery aneurysm** (this pt: Kawasaki history)
+> - At **LAD / first diagonal bifurcation** (arrow)
+> - Definition: **>1.5×** normal lumen
+> - Children/worldwide: **Kawasaki**; US adults: **atherosclerosis**; also vasculitis, catheter injury
 >
-> *Image: Core Radiology 2e, p. 514*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/kawasaki-disease-with-thrombosed-right-and-left-coronary-artery-aneurysms)
+> *CR 2e p514* · [Radiopaedia](https://radiopaedia.org/cases/kawasaki-disease-with-thrombosed-right-and-left-coronary-artery-aneurysms)
 
-### Case 2
-
-A patient with suspected pulmonary valve disease has flow imaging through the main pulmonary artery:
+**Case 2.** Phase contrast image through main pulmonary artery.
 
 ![[CR p516 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What kind of image is this?
-2. What is wrong inside the pulmonary artery (arrow)?
-3. Why did it happen?
-4. How do you fix it?
+Sequence? Problem at arrow? Cause? Fix?
 
-> [!success]- Answer (tap to open)
-> **Aliasing on a phase contrast (VENC) image.**
-> 1. **Phase contrast / velocity-encoded GRE.** Forward flow is white, reverse flow black, still tissue gray; the lungs are pure noise.
-> 2. The center of the pulmonary artery, where flow is fastest, shows up **black** inside a white rim, as if it were flowing backward.
-> 3. The **VENC was set below the peak velocity**, so the fastest spins wrap around to the wrong sign.
-> 4. **Raise the VENC** to about **20 to 25% above the expected peak**. On the corrected scan the whole lumen is white.
+> [!success]- Answer
+> **Aliasing on VENC**
+> - Phase contrast: forward = white, reverse = black, stationary = gray
+> - Fast central flow shown as **black** pixels (arrow)
+> - **VENC below peak velocity**
+> - Fix: raise VENC to **20–25% above expected peak**
 >
-> *Image: Core Radiology 2e, p. 516*
+> *CR 2e p516*
 
 ---
 
-## The one idea (about 1 min)
+## Coronary artery aneurysm
 
-**Every cardiac MRI sequence answers one question.** Cine and anatomy sequences ask *what does it look like and how does it move?* The contrast part asks three more: *is blood getting in* (first pass), *is the muscle dead or scarred* (delayed), and, with flow and tagging, *how fast is blood moving and does this tissue contract?* Match the sequence to the job.
+- >1.5× normal lumen; rare
+- Kawasaki (children, worldwide); atherosclerosis (US, adults); vasculitis; iatrogenic
+- Incidental, angina, or ACS
 
 > [!tip] Crack the Core
-> Crack the Core's quick rule: **diastolic dysfunction goes to echo; systolic dysfunction goes to cardiac MRI.**
+> Kawasaki aneurysms regress in ~**50%**. Massive coronary dilation → look for **coronary fistula** (usually RCA → right heart chamber)
 
 ---
 
-## Coronary artery aneurysm (about 1 min)
+## Pulse sequences
 
-A coronary segment **more than 1.5 times** the normal lumen. **Kawasaki disease** is the leading cause in children and worldwide; **atherosclerosis** leads in US adults; vasculitis and catheter injury are rarer.
+| Sequence | Look | Use |
+| --- | --- | --- |
+| **Spin echo** | Slow, sharp, **little metal artifact** | Anatomy |
+| **Spoiled GRE** | Fast, **more metal artifact** | Measurements, perfusion, angiography |
+| **SSFP** | **Bright blood** | **Cine**: wall motion, valves, volumes |
+| **Double IR** | **Dark blood** | Anatomy |
+| **Triple IR** | Dark blood + **fat suppression** | Fat characterization |
+| **IR** | Nulls normal myocardium (**TI ~300–400 ms**) | Disease stands out |
+| **PSIR** | Phase reference keeps signal sign | Wide range of usable TI |
+
+- PSIR: pericardial effusion **black**; magnitude IR: bright
 
 > [!tip] Crack the Core
-> About **half of Kawasaki aneurysms regress** on their own. Hugely dilated coronaries should also make you look for a **coronary fistula**, usually the RCA draining into a right heart chamber.
-
----
-
-## Pulse sequences (about 3 min)
-
-- **Is the blood bright or dark?** **SSFP** = bright blood, for **cine** (wall motion, valves, volumes). **Double inversion recovery** = dark blood, for **anatomy**.
-- **Do I need fat gone?** **Triple IR** adds a third pulse to **suppress fat**.
-- **Is the muscle normal?** An **inversion pulse nulls normal myocardium** (TI around **300 to 400 ms**), so scar or disease stands out bright.
-- **Spin echo:** slow, one slice per breath hold, sharp detail, **little metal artifact**. Anatomy.
-- **Spoiled GRE:** fast but **more metal artifact**. Measurements, perfusion, angiography.
-
-### Why PSIR forgives a bad TI
-
-Picking the wrong inversion time on a magnitude image leaves normal muscle gray and hides disease. **PSIR** uses a reference phase image to keep the true sign of the signal, so it separates normal from abnormal myocardium across a **much wider range of TIs**. One giveaway: a **pericardial effusion is black on PSIR** but bright on the magnitude image.
+> Probable contraindications: **ICDs/pacemakers, cochlear implants, intracranial shrapnel**. Usually safe: **coronary stents**, aortic valve replacements, mitral annuloplasty rings
 
 > [!tip] Crack the Core
-> **Usually not MRI-safe:** ICDs and pacemakers, cochlear implants, metal fragments in the head. **Usually fine:** coronary stents, aortic valve replacements, mitral annuloplasty rings.
+> **Diastolic dysfunction → echo; systolic → cardiac MRI**
 
 ---
 
-## Perfusion, delayed enhancement, flow and tagging (about 4 min)
-
-After the cine and anatomy, contrast goes in.
+## Perfusion, delayed enhancement, flow, tagging
 
 ![[CTC1 p138 d1 crop.jpg|520]]
 
-*The exam timeline: cine, morphology, contrast with **stress perfusion**, extras (VENC, coronary MRA), **rest perfusion**, a wait, then **delayed enhancement**, about 40 minutes in all. (Crack the Core Vol 1, p. 138)*
+- ~40 min: cine → morphology → contrast + stress perfusion → extras (VENC, coronary MRA) → rest perfusion → delay → delayed enhancement
 
-### First pass (seconds)
+*CTC1 p138*
 
-Is blood getting in? Underperfused muscle stays **dark**; do it **at rest and with vasodilator stress**. For a **cardiac mass**, first pass helps too: **malignant lesions tend to perfuse avidly**, benign ones less so.
-
-> [!tip] Crack the Core
-> **Why stress?** Coronary flow autoregulates, so even a tight stenosis can look normal at rest; stress unmasks a much milder one. **Dobutamine** (an inotrope) is used for **wall motion**; **adenosine** (a vasodilator) for **perfusion**.
-
-### Delayed enhancement (about 10 minutes later)
-
-Normal muscle is nulled, so **any late gadolinium enhancement (LGE) is abnormal**. Gadolinium lingers wherever the **extracellular space is enlarged**, because there are fewer myocytes per unit volume. Usually that's **fibrosis after cell death**, but many non-ischemic diseases do the same; **the pattern of LGE points to the cause**. The sequence is a **T1-weighted inversion recovery GRE** (SSFP if signal is low).
+**First-pass perfusion**
+- Rest + vasodilator stress; underperfused = dark
+- Masses: malignant → more avid first pass; benign → milder
 
 > [!tip] Crack the Core
-> **"Bright is dead."** Normal muscle takes up gadolinium early and clears it within minutes. Acute infarcts and inflammation have a **bigger space** for the contrast to spread into, and scar **washes out slowly**, so both stay bright on delayed images.
+> Autoregulation: 85% stenosis can be silent at rest; stress unmasks ~45%. **Dobutamine** (inotrope) → wall motion; **adenosine** (vasodilator) → perfusion
 
-### Flow and tagging
+**Delayed enhancement**
+- T1 IR GRE (SSFP if low signal)
+- **Any LGE = abnormal**; expanded extracellular space, slow washout
+- Usually fibrosis post cell death; non-ischemic causes too → **pattern gives cause**
 
-- **Phase contrast (VENC):** set the VENC about 20 to 25% above the expected peak. **Too low causes aliasing** (Case 2); **too high makes the image too noisy** to measure the peak accurately.
-- **Tagging:** a grid laid over the heart that bends with contracting muscle; tissue that doesn't contract keeps a square grid.
+> [!tip] Crack the Core
+> **"Bright is dead."** Normal uptake 1–3 min, washout 5–20 min; acute infarct/inflammation = larger distribution volume; scar = slow washout
+
+**Flow and tagging**
+- **VENC**: through-plane flow; set 20–25% above peak; too low → **aliasing**; too high → noisy, peak inaccurate
+- **Grid tags** deform with contraction (strain, mass involvement); **line tags** test adherence/invasion
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: which sequence?
 
-### Which sequence is this?
-
-Cover the right two columns and name the sequence, then check.
-
-| Image | Sequence | What gives it away |
+| Image | Sequence | Discriminator |
 | --- | --- | --- |
-| ![[CR p514 fig3.jpg\|240]] | **SSFP cine** | Four-chamber view with **white blood pool** and gray muscle. Fast enough to play as a movie. |
-| ![[CR p515 fig1.jpg\|240]] | **Double IR T1, double IR T2, triple IR T2** | **Black blood.** Septal fat (yellow arrows) and chest wall fat (red arrow) go dark only on the **triple IR** panel at right. |
-| ![[CR p515 fig3.jpg\|240]] | **Magnitude IR vs PSIR** | Short axis; the PSIR panel (right) nulls normal muscle more evenly. |
-| — | **Spin echo** | Slow, sharp, **little metal artifact**. |
-| — | **Spoiled GRE** | Fast but **more metal artifact**. |
+| ![[CR p514 fig3.jpg\|240]] | **SSFP cine** | 4-chamber; bright blood, dark gray muscle |
+| ![[CR p515 fig1.jpg\|240]] | **Double IR T1/T2, triple IR T2** | Dark blood; septal (yellow) + chest wall (red) fat suppressed only on triple IR |
+| ![[CR p515 fig3.jpg\|240]] | **Magnitude IR vs PSIR** | PSIR (R) more uniform myocardial nulling |
+| — | **Spin echo** | Slow, little metal artifact |
+| — | **Spoiled GRE** | Fast, more metal artifact |
 
-*Images: Core Radiology 2e, pp. 514–515.*
+*CR 2e pp514–515*
 
-### Flow and tagging images
+## Lookalikes: flow and tagging
 
-| Image | Technique | What it shows |
+| Image | Technique | Shows |
 | --- | --- | --- |
-| ![[CR p516 fig1.jpg\|240]] | **VENC, corrected** | Pulmonary artery flow uniformly white once the velocity setting is high enough. |
-| ![[CR p516 fig3.jpg\|240]] | **Grid tagging, diastole** | A neat grid laid over the heart before it contracts. |
-| ![[CR p516 fig4.jpg\|240]] | **Grid tagging, systole** | Grid bends over contracting muscle (yellow arrows) but stays square over the septal mass (red arrow): **the mass doesn't contract**. |
+| ![[CR p516 fig1.jpg\|240]] | **VENC, corrected** | PA flow uniformly white |
+| ![[CR p516 fig3.jpg\|240]] | **Grid tags, diastole** | Undeformed grid |
+| ![[CR p516 fig4.jpg\|240]] | **Grid tags, systole** | Grid bends over muscle (yellow); stays square over septal mass (red) = non-contractile |
 
-*Images: Core Radiology 2e, p. 516.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- You want to watch the valves and measure ejection fraction. Which sequence?
-> **SSFP cine**: bright blood, high temporal resolution, good blood-muscle contrast.
-
-> [!question]- Fat in the interatrial septum stays bright on double IR. What sequence proves it is fat?
-> **Triple IR**, whose extra inversion pulse suppresses fat.
-
-> [!question]- A coronary segment measures twice the normal lumen in a 6-year-old. Most likely cause?
-> **Kawasaki disease**; atherosclerosis is the usual cause only in US adults.
-
-> [!question]- The VENC is set far above the true peak velocity. What happens?
-> The image is **too noisy** to measure the peak accurately; too low causes aliasing instead.
-
-> [!question]- On tagged cine, the grid over a septal lump stays rigid while the rest deforms. What does that tell you?
-> The lump is **non-contractile tissue**, such as a tumor, rather than focal hypertrophy of real myocardium.
-
-> [!question]- Which stress agent goes with perfusion imaging, and which with wall motion?
-> **Adenosine (vasodilator) for perfusion; dobutamine (inotrope) for wall motion.**
+*CR 2e p516*
 
 ---
 
-Want more? Read the full [[Cardiac - Cardiac MRI#1. Coronary artery aneurysm|coronary aneurysm]], [[Cardiac - Cardiac MRI#2. Pulse sequences|pulse sequences]] and [[Cardiac - Cardiac MRI#3. Perfusion, delayed enhancement, flow, and tagging|perfusion, LGE, flow and tagging]] sections, or go on to [[Cardiac - Cardiac MRI#4. Reconstruction axes|reconstruction axes]].
+## Check yourself
+
+> [!question]- Valve motion + EF. Sequence?
+> SSFP cine
+
+> [!question]- Septal fat bright on double IR. Prove fat?
+> Triple IR
+
+> [!question]- 6-year-old, coronary segment 2× normal?
+> Kawasaki
+
+> [!question]- VENC far above peak velocity?
+> Noisy; peak inaccurate (too low → aliasing)
+
+> [!question]- Tagged grid rigid over septal lump?
+> Non-contractile mass, not myocardium
+
+> [!question]- Stress agent for perfusion vs wall motion?
+> Adenosine; dobutamine

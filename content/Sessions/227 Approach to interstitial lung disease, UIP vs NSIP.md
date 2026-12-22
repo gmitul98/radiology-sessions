@@ -7,109 +7,102 @@ id: M017
 system: Thoracic
 topics: ["Approach to interstitial lung disease", "UIP vs NSIP"]
 parts: [B699, S71]
-minutes: 13
+minutes: 10
 knowledge: "[[Thoracic - Diffuse lung disease]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Approach to interstitial lung disease, UIP vs NSIP
+# Chest: Approach to ILD, UIP vs NSIP
 
-⏱ about 13 minutes · Session 227 of 398 · Fri Oct 29, 2027 · Full notes: [[Thoracic - Diffuse lung disease#1. Approach to interstitial lung disease|Approach to ILD]] · [[Thoracic - Diffuse lung disease#2. Fibrotic idiopathic interstitial pneumonias, UIP and NSIP|UIP and NSIP]]
+Session 227 of 398 · Fri Oct 29, 2027 · ~10 min · Notes: [[Thoracic - Diffuse lung disease#1. Approach to interstitial lung disease|Approach to ILD]] · [[Thoracic - Diffuse lung disease#2. Fibrotic idiopathic interstitial pneumonias, UIP and NSIP|UIP and NSIP]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-This topic is a framework and a pattern pair rather than a single diagnosis, so there is no unknown today. The lookalike table below works as the image drill.
-
-## The one idea (about 1 min)
-
-The lung has only a handful of ways to react to injury: bring in lymphocytes or macrophages, fill the airspaces with debris, or scar. So a **histologic pattern** (UIP, NSIP, OP and so on) is not a diagnosis; each pattern has **several possible causes**. In practice the first split is **UIP or not UIP**, and for the two basal fibroses the answer comes from **the dominant finding and where it sits against the pleura**.
-
-> [!tip] Crack the Core
-> In practice the big split is **UIP or not UIP**. UIP ignores steroids and carries a grim prognosis; most of the other patterns get better with steroids.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Approach to interstitial lung disease (about 2 min)
+## Approach to ILD
 
-An interstitial pneumonia is called *idiopathic* only when drugs, connective tissue disease and exposures have all been excluded.
+- Idiopathic only after drugs, CVD, exposures excluded
+- Lung has few injury responses → each histologic pattern has **several causes**
+- Symptoms nonspecific → CT pattern + age, sex, exposures, time course
+- Two questions: **acute vs chronic?** **Dominant finding** + location?
 
-Because symptoms are vague, the **CT pattern** plus age, sex, exposures and time course carry the diagnosis. Ask two things:
-
-1. **Acute or chronic?**
-2. **What is the dominant finding**, and where is it?
-
-Three patterns to know by their one-line clue (no image here):
-
-| Pattern | Usual causes | CT clue |
+| Pattern | Causes | CT clue |
 | --- | --- | --- |
-| **DIP** | Smoking | **Lower-lung ground glass** |
-| **LIP** | Sjögren or immune deficiency (HIV, CVID) | **Nodules and cysts** |
-| **Diffuse alveolar damage** | AIP, ARDS or TRALI | **Diffuse airspace disease** |
+| **DIP** | Smoking | **Lower-lung GG** |
+| **LIP** | Sjögren, immunodeficiency (HIV, CVID) | **Nodules + cysts** |
+| **DAD** | AIP, ARDS, TRALI | **Diffuse airspace disease** |
+
+> [!tip] Crack the Core
+> Practical split = **UIP vs not UIP**; UIP: no steroid response, dismal prognosis; most others improve on steroids
 
 ---
 
-## UIP vs NSIP (about 3 min)
+## UIP vs NSIP
 
-Both are **basal fibrosing patterns**. **UIP = honeycombing**, subpleural, with an apical-to-basal gradient. **NSIP = ground glass** and fine reticulation, peribronchovascular, often with a thin **spared rim right under the pleura**. Ground glass is to NSIP what honeycombing is to UIP.
+- Both **basal fibrosing**
+- **UIP** = honeycombing, subpleural, apical→basal gradient
+- **NSIP** = GG + fine reticulation, peribronchovascular, **immediate subpleural sparing** (very specific; UIP never spares)
+- GG in NSIP ≈ honeycombing in UIP
 
-> [!tip] Crack the Core
-> **Definite UIP on CT (no biopsy needed):** subpleural, basal honeycombing (± traction bronchiectasis) **without** inconsistent features: upper lobe predominance, more ground glass than reticulation, or air trapping in 3 or more lobes. When the pathologist writes "heterogeneous," think UIP.
-
-### The sign that clinches NSIP
+| | UIP | NSIP |
+| --- | --- | --- |
+| Patient | Man over 50, smoker | 40–50, CVD |
+| Dominant | Honeycombing | GG, fine reticulation |
+| Distribution | Basal subpleural, gradient | Basal peribronchovascular, subpleural sparing |
+| Histology | Heterogeneous | Homogeneous |
+| Steroids | No | Yes |
 
 ![[CTC1 p85 d1.jpg|520]]
 
-> **Crack the Core, p. 85:** NSIP: lower lobe ground glass and fine reticulation, with a thin rim of spared lung directly under the pleura (arrow on the magnified view). **UIP never does this.**
+- NSIP: lower lobe GG + fine reticulation; thin spared subpleural rim (arrow)
+
+*CTC1 p85*
 
 > [!tip] Crack the Core
-> **Honeycombing vs paraseptal emphysema:** count the rows. **One row of subpleural bubbles = paraseptal emphysema. Stacked rows = honeycombing.**
+> Definite UIP on CT (skip biopsy): subpleural basal honeycombing ± traction bronchiectasis, **no** upper lobe predominance, GG not exceeding reticulation, air trapping in fewer than 3 lobes. Path "heterogeneous" = UIP
+
+> [!tip] Crack the Core
+> Honeycombing vs paraseptal emphysema: 1 row of subpleural bubbles = emphysema; stacked rows = honeycombing
 
 ---
 
-## Lookalikes, one pattern per row (about 5 min)
+## Lookalikes: ILD patterns
 
-Some images come from later sections of the same note. Cover the right two columns and name the pattern, then check.
-
-| Image | Pattern | Usual causes and CT clue |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p55 fig1.jpg\|240]] | **UIP** | IPF, RA, asbestosis, drugs. **Stacked rows of subpleural cysts** (honeycombing, arrow) with basal reticulation. Older man, smoker; IPF is the usual cause. |
-| ![[CR p56 fig1.jpg\|240]] | **NSIP** | Scleroderma, myositis, mixed connective tissue disease, drugs. Basal **peribronchial** reticulation and mild ground glass, little honeycombing. A **dilated esophagus** (arrow) points to scleroderma. |
-| ![[CR p57 fig1.jpg\|240]] | **Organizing pneumonia** | Cryptogenic, drugs, SLE or myositis. **Peripheral and peribronchial** consolidation or ground glass; reverse halo (arrow). |
-| ![[CR p57 fig2.jpg\|240]] | **Respiratory bronchiolitis** | Smoking. **Upper-lobe centrilobular** ground glass nodules that stop short of the pleura. |
-| ![[CR p59 fig1.jpg\|240]] | **Hypersensitivity pneumonitis** | Inhaled organic antigens or drugs. Ground glass, centrilobular nodules and **mosaic attenuation from air trapping**. |
-| ![[CTC1 p92 d3.jpg\|240]] | **Chronic HP** | **Headcheese:** ground glass, normal lung and dark air-trapped lobules side by side. Fibrosis is **mid and upper zone**. |
-| ![[CTC1 p79 d1.jpg\|240]] | **Asbestosis** | The lung looks like UIP at the bases; the clue is the pleura. **Calcified "holly leaf" plaques** that spare the apices and costophrenic angles. |
+| ![[CR p55 fig1.jpg\|240]] | **UIP** | IPF, RA, asbestosis, drugs; basal reticulation + stacked subpleural cysts (arrow) |
+| ![[CR p56 fig1.jpg\|240]] | **NSIP** | Scleroderma, myositis, MCTD, drugs; basal peribronchial reticulation, mild GG; dilated esophagus (arrow) → scleroderma |
+| ![[CR p57 fig1.jpg\|240]] | **Organizing pneumonia** | Cryptogenic, drugs, SLE, myositis; peripheral/peribronchovascular consolidation or GG; reverse halo (arrow) |
+| ![[CR p57 fig2.jpg\|240]] | **Respiratory bronchiolitis** | Smoking; upper lobe centrilobular GG nodules, none reach pleura |
+| ![[CR p59 fig1.jpg\|240]] | **HP (subacute)** | Organic antigen, drugs; GG, centrilobular nodules, mosaic attenuation |
+| ![[CTC1 p92 d3.jpg\|240]] | **Chronic HP** | Headcheese (GG + normal + air-trapped lobules); mid/upper fibrosis |
+| ![[CTC1 p79 d1.jpg\|240]] | **Asbestos plaques** | Calcified "holly leaf" plaques, spare apices/CP angles; prove exposure; basal UIP-like fibrosis + plaques = asbestosis |
 
-*Images: Core Radiology 2e, pp. 55–59; Crack the Core Vol 1, pp. 79, 92.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Why does a single CT pattern like NSIP not give you the final diagnosis?
-> **Each histologic pattern has several clinical causes**; you still need the history (drugs, connective tissue disease, exposures).
-
-> [!question]- A smoker has upper-lobe centrilobular ground glass nodules. Which pattern?
-> **Respiratory bronchiolitis** (RB-ILD if symptomatic), one of the smoking-related patterns.
-
-> [!question]- Which ILD pattern is the one that usually doesn't respond to steroids?
-> **UIP**; that is why "UIP or not UIP" is the practical first question.
-
-> [!question]- A 68-year-old man has basal subpleural honeycombing and traction bronchiectasis with an apical-to-basal gradient, no ground glass, no air trapping.
-> **UIP pattern, most likely IPF.** No biopsy needed; check for pleural plaques (asbestosis) and rheumatoid arthritis.
-
-> [!question]- A 45-year-old woman has lower lobe ground glass with a spared subpleural rim and a fluid-filled, dilated esophagus.
-> **NSIP from scleroderma.** It responds to steroids, unlike IPF.
-
-> [!question]- Fibrosis is worst in the upper lobes and expiration shows air trapping in four lobes. UIP?
-> **No, favor chronic HP.** Upper zone fibrosis and air trapping in 3 or more lobes are features that argue against UIP.
-
-> [!question]- Basal reticulation with a thin spared rim under the pleura. Which pattern, and what disease should you look for?
-> **NSIP.** Look for collagen vascular disease, especially **scleroderma** (dilated esophagus).
+*CR 2e pp55–59 · CTC1 pp79, 92*
 
 ---
 
-Want more? Read the full [[Thoracic - Diffuse lung disease#1. Approach to interstitial lung disease|approach]] and [[Thoracic - Diffuse lung disease#2. Fibrotic idiopathic interstitial pneumonias, UIP and NSIP|UIP and NSIP]] sections, then [[Thoracic - Diffuse lung disease#5. Hypersensitivity pneumonitis|hypersensitivity pneumonitis]] and [[Thoracic - Diffuse lung disease#6. Pneumoconioses|pneumoconioses]] for asbestosis.
+## Check yourself
+
+> [!question]- Why isn't a CT pattern like NSIP a final diagnosis?
+> Each pattern has several causes → need history (drugs, CVD, exposures)
+
+> [!question]- Smoker, upper lobe centrilobular GG nodules?
+> Respiratory bronchiolitis (RB-ILD if symptomatic)
+
+> [!question]- Pattern that doesn't respond to steroids?
+> UIP
+
+> [!question]- Older man: basal subpleural honeycombing, traction bronchiectasis, apical-basal gradient, no GG, no air trapping?
+> UIP, likely IPF; no biopsy; look for plaques (asbestosis), RA
+
+> [!question]- Lower lobe GG, spared subpleural rim, dilated fluid-filled esophagus?
+> NSIP from scleroderma; steroid-responsive
+
+> [!question]- Upper lobe-predominant fibrosis, air trapping in 4 lobes. UIP?
+> No → favor chronic HP
+
+> [!question]- Basal reticulation with thin spared subpleural rim: pattern and disease to seek?
+> NSIP; CVD, esp. scleroderma

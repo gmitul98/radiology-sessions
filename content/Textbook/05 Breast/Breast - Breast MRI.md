@@ -44,7 +44,7 @@ cssclasses: [textbook, sys-breast]
 ### What MRI adds
 Breast MRI is a **complement to mammography**, not a replacement. Plain T1 and T2 images don't separate benign from malignant tissue well; it is the **dynamic contrast enhancement** that makes MRI accurate. In clinical use, breast MRI has a **very high negative predictive value** and a relatively low false positive rate.
 
-The big problem is **overlap**: benign lesions enhance too, and they can look morphologically similar to cancer. Two tools tackle this: a strict **BI-RADS lexicon for morphology** and **kinetic curves**. Every enhancing lesion is judged on both, separately.
+The big problem is **overlap**: benign lesions enhance too, and they can look morphologically similar to cancer. Two tools address this: a strict **BI-RADS lexicon for morphology** and **kinetic curves**. Every enhancing lesion is judged on both, separately.
 
 Its main weakness: **MRI is not sensitive to microcalcifications.** Larger calcifications can show up as susceptibility artifact, but **mammography is better for small calcifications.**
 
@@ -54,8 +54,8 @@ Its main weakness: **MRI is not sensitive to microcalcifications.** Larger calci
 - Sequences: T1 and T2 with and without fat saturation, and, most important, **fat-saturated T1 before and dynamically after gadolinium**. The breast is mostly fat, so good fat suppression is essential.
 - **Post-processing:**
   - **Subtraction:** post-contrast minus pre-contrast. Needed because intraductal fluid or blood can be **bright on T1 before contrast** and mimic enhancement.
-  - **MIP (maximum-intensity projection)** of the subtracted images: a 3D overview, used like a MIP for lung nodules.
-  - **CAD color angiomap:** assigns colors to kinetic patterns so suspicious washout areas pop out.
+  - **MIP (maximum-intensity projection)** of the subtracted images: a 3D overview.
+  - **CAD color angiomap:** assigns colors to kinetic patterns to highlight suspicious washout areas.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Fat saturation is everything in breast MRI.** If the fat sat failed, that is the one situation where a technical recall (BI-RADS 0) on MRI is reasonable.
@@ -134,7 +134,7 @@ Normal fibroglandular tissue enhances, and how much it enhances depends on hormo
 - Interpret against priors with that in mind, ideally scanned with the same contrast agent and at the same point in the cycle.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **BPE is described on the first post-contrast sequence.** Expect a "when should the MRI be scheduled?" question: **days 7–14 (follicular phase).**
+> **BPE is described on the first post-contrast sequence.** Schedule the MRI in **days 7–14 (follicular phase).**
 
 ### Focus
 A **focus** is a **dot of enhancement <5 mm** with no mass effect and no correlate on the pre-contrast images. It is too small to describe shape, margin, or internal enhancement, and usually too small for CAD kinetics.
@@ -203,14 +203,14 @@ These terms exist only on MRI:
 > **Invasive lobular carcinoma doesn't always enhance**, so a negative MRI doesn't fully exclude ILC.
 
 > [!nextstep] Next step · Crack the Core
-> **The "bad words" commit you to biopsy:** irregular shape, spiculated margin, heterogeneous enhancement, rim enhancement. Once you say them, kinetics can't save the lesion.
+> **The "bad words" commit you to biopsy:** irregular shape, spiculated margin, heterogeneous enhancement, rim enhancement.
 
 ---
 
 ## 5. Non-mass enhancement (NME)
 *Core Rad pp. 408–409 · CTC pp. 471, 502, 504*
 
-**NME** is enhancement that is **neither a focus nor a mass**: more like a cloud of enhancing tissue with fat or glandular tissue mixed through it. Like calcifications on mammography, it is described by **distribution** and **internal pattern**. The goal is to separate DCIS (and other cancer) from BPE and fibrocystic change.
+**NME** is enhancement that is **neither a focus nor a mass**: enhancing tissue with fat or glandular tissue mixed through it. Like calcifications on mammography, it is described by **distribution** and **internal pattern**. The goal is to separate DCIS (and other cancer) from BPE and fibrocystic change.
 
 ### Distribution
 - **Focal:** less than 25% of a quadrant.
@@ -240,7 +240,7 @@ These terms exist only on MRI:
 > **Clustered ring enhancement is a buzzword for DCIS** (or IDC). "Reticular" and "dendritic" are retired NME terms and show up only as distractors.
 
 > [!pitfall] Pitfall · Crack the Core
-> **DCIS on MRI = clumped, linear, or segmental NME, and kinetics are usually not helpful.** Don't let a persistent curve talk you out of biopsying clumped segmental enhancement.
+> **DCIS on MRI = clumped, linear, or segmental NME, and kinetics are usually not helpful.** A persistent curve does not exclude DCIS in clumped segmental enhancement.
 
 <div class="tbl-cap"><b>Table 39.2</b></div>
 
@@ -298,7 +298,7 @@ Tumors make leaky new vessels, so in theory they **enhance fast and wash out fas
 **Most T2 bright lesions are benign:** cysts, lymph nodes, fibroadenomas, fat necrosis. But T2 brightness alone is not proof of benignity.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **T2 bright = benign, EXCEPT mucinous (colloid) carcinoma**, which is classically T2 bright. Any time you see "except," think high yield.
+> **T2 bright = benign, EXCEPT mucinous (colloid) carcinoma**, which is classically T2 bright.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Nipple enhancement is normal.** Don't call Paget disease just because the nipple enhances.
@@ -332,7 +332,7 @@ Combine **morphology and kinetics**; malignant morphology is suspicious whatever
 > **Segmental clumped NME = DCIS until proven otherwise. BI-RADS 4, MRI-guided biopsy.** Kinetics are often unhelpful in DCIS.
 
 > [!question]- A circumscribed oval T2 bright mass with dark, non-enhancing internal lines in a 30-year-old.
-> **Fibroadenoma.** Dark internal septations have >95% PPV. The exception to "T2 bright = benign" to keep in mind is mucinous carcinoma.
+> **Fibroadenoma.** Dark internal septations have >95% PPV. Exception to "T2 bright = benign": mucinous carcinoma.
 
 > [!question]- A woman with a palpable axillary metastasis of adenocarcinoma has a normal mammogram and breast ultrasound. Next step?
 > **Contrast-enhanced breast MRI** to look for an occult breast primary.

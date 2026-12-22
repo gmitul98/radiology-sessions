@@ -11,7 +11,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 15 of 18*
 
-← [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male pelvic cysts and prostate pearls|3.16 Male pelvic cysts and prostate pearls]] →
+← [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal vascular disease and renal odds and ends - Questions|Practice questions]] · [[GU - Male pelvic cysts and prostate pearls|3.16 Male pelvic cysts and prostate pearls]] →
+
+Questions: [[GU - Renal vascular disease and renal odds and ends - Questions|Question bank (9)]]
 
 > [!summary] If you remember nothing else
 > - **Renal infarct:** wedge-shaped defect, best seen in the cortical phase. The **cortical rim sign takes ~8 hours to days to appear**, so it is absent in a brand-new infarct.
@@ -121,7 +123,7 @@ The **kidney is the most commonly involved abdominal (visceral) organ in leukemi
 ## 6. Renal trauma: who gets scanned and the vocabulary
 *CTC pp. 382–383*
 
-The AAST grades, the CT findings, and Page kidney are in [[GU - Kidneys]]. Add these points.
+The AAST grades, the CT findings, and Page kidney are in [[GU - Kidneys]].
 
 ### Indications for CT
 - Any patient meeting the standard trauma-protocol criteria.
@@ -164,4 +166,4 @@ Arterial phase through the chest, portal venous phase (~70 s) through the abdome
 
 ---
 
-← [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male pelvic cysts and prostate pearls|3.16 Male pelvic cysts and prostate pearls]] →
+← [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal vascular disease and renal odds and ends - Questions|Practice questions]] · [[GU - Male pelvic cysts and prostate pearls|3.16 Male pelvic cysts and prostate pearls]] →

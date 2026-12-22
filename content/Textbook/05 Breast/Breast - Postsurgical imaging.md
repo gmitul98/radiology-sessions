@@ -46,14 +46,14 @@ Implants are used for **cosmetic augmentation** or for **reconstruction after ma
 - **Saline:** an empty shell filled through a **valve** during surgery.
 - Other types exist, such as **double-lumen** implants (inner silicone, outer saline).
 
-Whatever the type, the body walls the implant off with a **fibrous capsule**. The capsule can **calcify** (about 25% of silicone implants). The implant can also partly **herniate through the capsule without rupturing**, causing a palpable contour bulge.
+The body walls the implant off with a **fibrous capsule**. The capsule can **calcify** (about 25% of silicone implants). The implant can also partly **herniate through the capsule without rupturing**, causing a palpable contour bulge.
 
 **Location:**
 - **Retroglandular (prepectoral, subglandular):** behind the breast tissue, in front of the pectoralis.
 - **Retropectoral (subpectoral):** behind the pectoralis major.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Implants don't raise cancer risk and are not a contraindication to core biopsy.** But be careful: **even a fine needle can pop a saline implant.**
+> **Implants don't raise cancer risk and are not a contraindication to core biopsy.** **Even a fine needle can pop a saline implant.**
 
 ---
 
@@ -82,13 +82,13 @@ Dedicated implant protocols use **silicone-only and silicone-suppressed** sequen
 ### Intracapsular vs extracapsular
 - **Intracapsular rupture:** the implant **shell** breaks but the silicone stays inside the **fibrous capsule**.
 - **Extracapsular rupture:** silicone also gets **through the fibrous capsule** into the breast.
-- The distinction only matters for **silicone**; saline just leaks out and is absorbed regardless.
+- Applies only to **silicone**; saline leaks out and is absorbed.
 
 > [!pitfall] Pitfall · Crack the Core
 > **You can have isolated intracapsular rupture, but never isolated extracapsular rupture**: silicone has to get through the implant shell first. The **capsule** is the body's fibrous coat, not part of the implant.
 
 ### Intracapsular rupture
-Clinically subtle: maybe a slight contour change, with little change in breast size or shape. **Mammography is usually normal**; ultrasound or MRI is needed.
+Clinically subtle: slight contour change, little change in breast size or shape. **Mammography is usually normal**; ultrasound or MRI is needed.
 
 MRI signs:
 - **Linguine sign (most classic):** many wavy dark lines, the **collapsed shell floating in silicone**.
@@ -211,7 +211,7 @@ A **breast lift** for ptotic breasts: mainly **skin removal**, with the nipple m
 > Keyhole incisions for mammoplasty and mastopexy: a circumareolar incision with lines extending down to the inframammary fold. <span class="fig-src">Crack the Core, p. 497</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Bilateral, symmetric swirled distortion in the lower breasts with high nipples = reduction mammoplasty.** Fat necrosis and oil cysts are expected afterward. Distortion that is unilateral or growing is a different story.
+> **Bilateral, symmetric swirled distortion in the lower breasts with high nipples = reduction mammoplasty.** Fat necrosis and oil cysts are expected afterward. Unilateral or growing distortion is not expected.
 
 ---
 
@@ -253,7 +253,7 @@ After a localized excision, the specimen is radiographed to check two things: **
 - **Secondary angiosarcoma** appears about **6 years** after radiation as **red skin plaques or nodules**, T2 bright (see [[Breast - Breast masses]]).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A scar that gets denser, a calcification that appears around year 4, or a mass in a linear scar on ultrasound = recurrence until proven otherwise.** Benign postoperative change only gets better.
+> **A scar that gets denser, a calcification that appears around year 4, or a mass in a linear scar on ultrasound = recurrence until proven otherwise.**
 
 <div class="tbl-cap"><b>Table 43.4</b></div>
 

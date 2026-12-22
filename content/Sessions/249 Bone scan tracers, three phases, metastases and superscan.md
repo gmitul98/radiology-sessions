@@ -7,169 +7,155 @@ id: M154
 system: Nucs
 topics: ["Radiotracers and the three-phase bone scan", "Bone scan: metastases and superscan"]
 parts: [B531, S54]
-minutes: 14
+minutes: 10
 knowledge: "[[Nucs - Musculoskeletal]]"
 done: false
 tags: [radiology/session, radiology/nucs]
 ---
 
-# Nuc Med: Bone scan tracers, three phases, metastases and superscan
+# Nuc Med: Bone scan tracers, three phases, metastases, superscan
 
-⏱ about 14 minutes · Session 249 of 398 · Thu Dec 2, 2027 · Full notes: [[Nucs - Musculoskeletal#1. Radiotracers and the three-phase bone scan|Tracers and three phases]] · [[Nucs - Musculoskeletal#2. Metastases and abnormal distribution|Metastases]] · [[Nucs - Musculoskeletal#3. Superscan|Superscan]]
+Session 249 of 398 · Thu Dec 2, 2027 · ~10 min · Notes: [[Nucs - Musculoskeletal#1. Radiotracers and the three-phase bone scan|Tracers and three phases]] · [[Nucs - Musculoskeletal#2. Metastases and abnormal distribution|Metastases]] · [[Nucs - Musculoskeletal#3. Superscan|Superscan]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-An older man with back pain has a whole-body Tc-99m MDP bone scan, anterior and posterior views at two window levels:
+**Case 1.** Whole-body Tc-99m MDP bone scan, anterior/posterior, two window levels.
 
 ![[CR p472 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. At first glance it looks crisp and "normal." What's missing?
-2. What is this pattern called?
-3. Metastatic or metabolic, and why?
-4. What should you check before calling it?
+What's missing? Pattern? Metastatic or metabolic? What to check?
 
-> [!success]- Answer (tap to open)
-> **Superscan from diffuse metastases (prostate cancer).**
-> 1. **The kidneys.** All the tracer has gone to bone, so the kidneys and soft tissues are faint or invisible.
-> 2. **Superscan:** diffusely increased skeletal uptake.
-> 3. **Metastatic.** Uptake is in the **axial skeleton and proximal femurs**, with scattered foci in the skull, and the long bones further out are relatively spared. A metabolic superscan would be uniform all the way down the limbs with a very hot skull.
-> 4. **That the kidneys really are absent**, not hiding as a horseshoe or pelvic kidney. Check prior CT.
->
-> CT in the same patient showed sclerosis of the whole skeleton:
+> [!success]- Answer
+> **Metastatic superscan (prostate cancer)**
+> - No renal uptake
+> - Diffusely increased skeletal uptake = superscan
+> - Axial skeleton + proximal femurs, scattered calvarial foci → metastatic (metabolic = uniform to distal limbs, hot skull)
+> - Exclude horseshoe/pelvic kidney on prior CT
+> - CT: diffuse sclerosis
 >
 > ![[CR p472 fig2.jpg|420]]
 >
-> *Images: Core Radiology 2e, p. 472*
+> *CR 2e p472*
 
 ---
 
-## The one idea (about 1 min)
+## Tracers and three-phase scan
 
-**Tc-99m MDP (or HDP) sticks to new bone mineral**, where osteoblasts are laying it down. So a bone scan shows **bone turnover, not cancer**: a purely **lytic** lesion can be **cold**, and the **pattern** of uptake carries the meaning. Scattered hot spots of different sizes in the axial skeleton mean metastases; things that line up, sit on both sides of a joint, or form a horizontal band usually don't. When **everything** is hot, look for the **kidneys**; when they're gone, it's a superscan.
-
-> [!tip] Crack the Core
-> **MDP and HDP are both bone agents.** Don't be thrown if a question names HDP.
-
----
-
-## Tracers and the three-phase scan (about 4 min)
-
-### How the tracer works
+- **Tc-99m MDP/HDP**: diphosphonates; chemisorption to hydroxyapatite; uptake ∝ osteoblastic activity > flow → lytic lesions can be cold
+- ~20 mCi (CTC 15–25); image 2–4 h; good renal function clears soft tissue
+- Kidneys/bladder normal; void before pelvis; CR: bladder critical organ; CTC: bone highest dose
+- Children: growth plates hot; mild breast uptake normal
+- Phases: flow (hyperemia) → blood pool (extracellular) → delayed ~3 h (turnover); optional 24 h (renal failure, diabetic feet; noisy)
+- Diffusely ↓ skeletal uptake: free Tc or bisphosphonates
 
 ![[CTC1 p496 d1 crop.jpg|520]]
 
-> **Crack the Core, p. 496:** the tracer gathers on the fresh osteoid beside the osteoblasts (arrow), not in the pits the osteoclasts are digging.
+- MDP at mineralization front beside osteoblasts (arrow), not osteoclast pits
 
-The binding is by chemisorption, and uptake tracks **bone-building activity** first and blood flow second. Give about **20 mCi**, wait **2–4 hours** for the soft tissues to clear (good kidneys help), and have the patient **void** before imaging the pelvis.
-
-### The three phases
-
-1. **Flow:** rapid frames during injection. Is there hyperemia?
-2. **Blood pool:** right after flow. Is the soft tissue swollen with blood?
-3. **Delayed:** about 3 hours later. Is the **bone** turning over?
-
-An optional **24-hour image** helps when soft tissue clears slowly (renal failure, diabetic feet), at the cost of noisy images.
-
-### Normal and artifact
-
-- **Normal adult:** symmetric skeleton; **kidneys and bladder are seen**.
-- **Child:** **growth plates** are normally bright.
-- **Bisphosphonate therapy:** skeleton **diffusely faint**.
-- **Free pertechnetate:** **stomach**, thyroid and salivary glands light up.
+*CTC1 p496*
 
 > [!tip] Crack the Core
-> **Three ways a bone scan goes wrong:** bad kidneys (too much background), **poor labeling** (too little stannous ion, or air in the vial) giving free pertechnetate, and the **flare** after chemotherapy.
-
-### Other bone-related tracers
-
-- **F-18 NaF (PET):** sharper, more sensitive bone scan; costs more.
-- **Sulfur colloid:** maps marrow, paired with a **WBC scan** for infection.
-- **Tc-99m HMPAO WBC:** for **children** and **hands and feet**.
-- **Gallium-67:** infection, especially the **spine**.
+> MDP and HDP both bone agents
 
 > [!tip] Crack the Core
-> NaF PET and FDG with marrow stimulation can both look like a crisp PET MIP with bright bones. **Brain uptake means FDG**; no brain means NaF.
+> Failure modes: poor renal function (background); poor labeling (low stannous, air) → free pertechnetate; flare after chemo
+
+> [!tip] Crack the Core
+> Stomach, thyroid, salivary uptake = free pertechnetate
+
+| Tracer | Energy | T½ | Use |
+| --- | --- | --- | --- |
+| Tc-99m MDP/HDP | 140 keV | 6 h | Bone scan |
+| F-18 NaF | 511 keV | 110 min | High-resolution bone PET; costly |
+| Tc-99m sulfur colloid | 140 keV | 6 h | Marrow map (with WBC) |
+| In-111 WBC | 171, 245 keV | 67 h | Infection, hardware |
+| Tc-99m HMPAO WBC | 140 keV | 6 h | Children, small parts |
+| Ga-67 | 93–393 keV | 78 h | Infection, spine |
+
+> [!tip] Crack the Core
+> NaF vs FDG with marrow stimulation: brain uptake = FDG (+ hot spleen, G-CSF/EPO); no brain = NaF
 
 ---
 
-## Metastases and superscan (about 4 min)
+## Metastases and abnormal distribution
 
-With the normal scan in mind, here is what abnormal patterns mean.
-
-### Metastases
-
-> [!tip] Crack the Core
-> **Only 15–20% of patients with bone metastases have a single lesion.** A single hot spot is usually benign, with one classic exception: a **solitary sternal lesion in breast cancer** is metastasis about 80% of the time.
-
-**Patterns that lower your worry:**
-- Hot spots in the **same place on adjacent ribs**, lined up vertically: **fractures**.
-- **Both sides of a joint**: arthritis.
-- A **horizontal band** in a vertebral body: osteoporotic compression fracture.
-
-**Cold or missed:** **lytic and marrow tumors** (myeloma, RCC, thyroid, neuroblastoma, lymphoma); a single cold lesion in these patients is a metastasis about 80% of the time. Myeloma is staged with a **skeletal survey** (or FDG PET-CT), not a bone scan.
-
-**Flare:** lesions get **hotter, bigger, even more numerous** in the first ~3 months of chemotherapy while markers fall. They're healing; on radiographs they turn more sclerotic.
-
-### Superscan
-
-Both kinds have faint or absent kidneys. **Metastatic** (prostate, breast, lymphoma) stops at the axial skeleton and proximal long bones and is often a bit patchy; **metabolic** (hyperparathyroidism, renal osteodystrophy) runs uniformly out to the hands and feet with a very hot skull.
+- **Low probability**: single rib (~10% malignant); vertical adjacent ribs (trauma); adjacent photopenic (infarct, AVN, radiation); both sides of joint (arthritis); horizontal vertebral band (osteoporotic fracture)
+- **High probability**: solitary sternal lesion in breast cancer (~80%); nonadjacent ribs; single photopenic lesion in NB/RCC/thyroid (~80%); pedicle/posterior element extension; random hot lesions of varied size
+- **False negatives**: myeloma, RCC, thyroid, anaplastic tumors, neuroblastoma, lymphoma → FDG PET-CT
+- Bone island: cold/faint vs sclerotic prostate met: very hot
+- **Flare**: within ~3 mo of chemo (CTC 2 wk–3 mo, up to 6); hotter, larger, more lesions; more sclerotic on films; regress by 6 mo
+- Soft-tissue uptake: renal failure; infarct (brain, heart, spleen); malignant effusion; osteosarcoma lung mets; myositis ossificans, rhabdomyolysis; diffuse renal (obstruction, HPT, chemo)
+- HO: hot = active; cold = mature → resectable
 
 > [!tip] Crack the Core
-> If they show you a metabolic superscan, the answer is usually **hyperparathyroidism**, not Paget. And re-image about **3 months after starting treatment** to avoid being fooled by flare.
+> Only 15–20% with bone mets have single lesion (spine); exception: solitary sternal lesion in breast cancer (~80%)
+
+> [!tip] Crack the Core
+> Vertical contiguous rib foci = fractures; ≥3 scattered/bilateral/ribs + other bones = mets
+
+> [!tip] Crack the Core
+> Re-image ~3 mo after Rx; radiation port warm early, cold late; cold then hot = recurrence
+
+> [!tip] Crack the Core
+> Bone scan for blastic; skeletal survey for lytic, preferred in myeloma; equivocal → radiograph → normal → MRI
+
+> [!tip] Crack the Core
+> PSA under 10 nearly excludes prostate bone mets; over 100 highly predictive; NB → MIBG better
 
 ---
 
-## Lookalikes (about 3 min)
+## Superscan
 
-### Normal, artifact, and drugs
+- Diffuse skeletal uptake; looks normal at first; clue = faint/absent kidneys
 
-| Image | What it is | What gives it away |
+| | Metastatic | Metabolic |
 | --- | --- | --- |
-| ![[CR p471 fig1.jpg\|240]] | **Normal adult bone scan** | Symmetric skeleton; **kidneys and bladder are seen**, which is normal. |
-| ![[CTC1 p497 d1.jpg\|240]] | **Free pertechnetate** | **Stomach** lights up (also look for thyroid and salivary glands): poor labeling. The arrow marks an incidental sternal metastasis. |
-| — | **Bisphosphonate therapy** | Skeleton **diffusely faint**. |
-| — | **Child** | **Growth plates** are normally bright. |
+| Causes | Prostate, breast, lymphoma | HPT, renal osteodystrophy (CTC: Paget, thyrotoxicosis) |
+| Distribution | Axial + proximal long bones | To distal long bones |
+| Texture | Patchy | Uniform |
+| Skull | Variable | Hot |
 
-### When "more uptake" isn't simply "more cancer"
+> [!tip] Crack the Core
+> "No kidneys" may be horseshoe/pelvic kidney → check prior CT; metabolic superscan → usually HPT, not Paget
 
-Cover the right two columns and name the pattern, then check.
+---
 
-| Image | Diagnosis | What gives it away |
+## Lookalikes: normal, artifact, diffuse uptake
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p472 fig1.jpg\|240]] | **Metastatic superscan** | Faint or absent kidneys; uptake in the **axial skeleton and proximal femurs and humeri**, often a bit patchy. Prostate, breast, lymphoma. |
-| ![[CTC1 p502 d1.jpg\|240]] | **Metabolic superscan** | **Uniform** uptake **out to the distal long bones**, **hot skull**, no kidneys. Hyperparathyroidism, renal osteodystrophy. |
-| — | **Flare phenomenon** | Lesions get **hotter, bigger, even more numerous** in the first ~3 months of chemotherapy while markers fall. |
-| ![[CR p476 fig1 crop.jpg\|240]] | **Paget disease** | **Intense uptake through a whole, expanded bone** (here the right humerus and left hemipelvis, arrows). Thick cortex and coarse trabeculae on the radiograph and CT. |
+| ![[CR p471 fig1.jpg\|240]] | **Normal** | Symmetric; kidneys + bladder seen |
+| ![[CTC1 p497 d1.jpg\|240]] | **Free pertechnetate** | Gastric uptake; incidental sternal met (arrow) |
+| — | **Bisphosphonates** | Diffusely faint skeleton |
+| ![[CR p472 fig1.jpg\|240]] | **Metastatic superscan** | Axial + proximal, no kidneys |
+| ![[CTC1 p502 d1.jpg\|240]] | **Metabolic superscan** | Uniform to distal limbs, hot skull, no kidneys |
+| — | **Flare** | Hotter/more lesions early in chemo |
+| ![[CR p476 fig1 crop.jpg\|240]] | **Paget** | Whole expanded bone (R humerus, L hemipelvis) |
 
-*Images: Core Radiology 2e, pp. 471–472, 476; Crack the Core Vol 1, pp. 497, 502.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A bone scan shows the stomach, thyroid and salivary glands. Cause?
-> **Free Tc-99m pertechnetate** from a labeling problem (not enough stannous ion, or air in the vial).
-
-> [!question]- Why can a myeloma deposit be invisible on MDP?
-> **It's purely lytic.** MDP needs osteoblastic bone formation to stick.
-
-> [!question]- What do the flow, blood pool and delayed phases each show?
-> **Flow** = hyperemia, **blood pool** = soft-tissue blood content, **delayed** = bone turnover.
-
-> [!question]- A woman with breast cancer has more and hotter bone lesions 6 weeks into chemotherapy, but her tumor markers are falling. Progression?
-> **No: flare phenomenon.** Re-image at about 3–6 months, when activity should fall.
-
-> [!question]- Patient with myeloma: should you stage the bones with a bone scan?
-> **No. Use a skeletal survey** (or FDG PET-CT). Myeloma is lytic and often cold on bone scan.
-
-> [!question]- A bone scan shows a uniformly hot skeleton, very hot skull, uptake down to the hands and feet, and no kidneys. Most likely cause?
-> **Hyperparathyroidism** (metabolic superscan), often with renal osteodystrophy.
+*CR 2e pp471–476 · CTC1 pp497, 502*
 
 ---
 
-Want more? Read the full [[Nucs - Musculoskeletal#1. Radiotracers and the three-phase bone scan|tracers]], [[Nucs - Musculoskeletal#2. Metastases and abnormal distribution|metastases]] and [[Nucs - Musculoskeletal#3. Superscan|superscan]] sections, [[Nucs - Musculoskeletal#Paget disease|Paget disease on bone scan]], or go on to [[Nucs - Musculoskeletal#4. Primary bone tumors|primary bone tumors]].
+## Check yourself
+
+> [!question]- Stomach, thyroid, salivary uptake?
+> Free pertechnetate (labeling)
+
+> [!question]- Why can myeloma be invisible on MDP?
+> Purely lytic; no osteoblastic activity
+
+> [!question]- What each phase shows?
+> Flow = hyperemia; blood pool = soft-tissue blood; delayed = bone turnover
+
+> [!question]- Breast cancer, more/hotter lesions 6 wk into chemo?
+> Flare; re-image ~3–6 mo
+
+> [!question]- Myeloma bone staging?
+> Skeletal survey (or FDG PET-CT), not bone scan
+
+> [!question]- Uniform hot skeleton to hands/feet, hot skull, no kidneys?
+> Metabolic superscan (HPT)

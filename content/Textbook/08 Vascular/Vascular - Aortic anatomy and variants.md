@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 1 of 9*
 
-← [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] →
+← [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Aortic anatomy and variants - Questions|Practice questions]] · [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Aortic anatomy and variants|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Aortic anatomy and variants|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Aortic anatomy and variants - Questions|Question bank (3)]]
 
 > [!summary] If you remember nothing else
 > - **Aortic root** = annulus to sinotubular junction. **Isthmus** = between the left subclavian origin and the ligamentum arteriosum. The **ductus bump** just beyond it is normal, not a pseudoaneurysm.
@@ -62,7 +62,7 @@ The aorta is widest at the root and tapers distally. Crack the Core gives averag
 > Thoracic aorta segments: ascending aorta starting at the sinotubular (ST) junction, the arch, the isthmus just past the left subclavian, and the ductus bump on the lesser curve of the proximal descending aorta. <span class="fig-src">Crack the Core, p. 302</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The ductus bump is normal, not a pseudoaneurysm.** It is a smooth, gently sloping bulge on the lesser curve right at the isthmus. A traumatic pseudoaneurysm sits in the same spot but has sharp margins and an abrupt step-off, so know the normal variant before you call an injury.
+> **The ductus bump is normal, not a pseudoaneurysm.** It is a smooth, gently sloping bulge on the lesser curve right at the isthmus. A traumatic pseudoaneurysm sits in the same spot but has sharp margins and an abrupt step-off.
 
 ---
 
@@ -84,10 +84,10 @@ The brachiocephalic artery and left common carotid share a single origin. This i
 A **four-vessel arch**: the **left vertebral artery arises directly from the aorta**, as the third branch, between the left common carotid and the left subclavian. Seen in about **6%** of people.
 
 - In about **one-third** of these patients the left vertebral **ends as the PICA** instead of joining the basilar artery and circle of Willis.
-- Why it matters: arch variants change aortic aneurysm repair, because covering or occluding a branch can cause end-organ ischemia.
+- Arch variants change aortic aneurysm repair, because covering or occluding a branch can cause end-organ ischemia.
 
 > [!pearl] Pearl · Crack the Core
-> **Crack the Core's numbers differ slightly from Core Radiology's.** CTC lists normal 75%, bovine (common origin) 15%, left common carotid off the brachiocephalic 10%, and separate left vertebral origin 5%. Whichever numbers you remember, the order is the same: **normal > common origin > separate left vertebral.**
+> **Crack the Core's numbers differ slightly from Core Radiology's.** CTC lists normal 75%, bovine (common origin) 15%, left common carotid off the brachiocephalic 10%, and separate left vertebral origin 5%. Order is the same: **normal > common origin > separate left vertebral.**
 
 ---
 
@@ -112,10 +112,10 @@ Normally the right subclavian comes off the brachiocephalic trunk. Here there is
 > Diverticulum of Kommerell on axial CT: the dilated origin of an aberrant subclavian artery bulging behind the esophagus (arrow). <span class="fig-src">Crack the Core, p. 128</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Aberrant right subclavian = most common arch anomaly**, usually asymptomatic. If the question mentions **dysphagia** with a **posterior esophageal impression**, the answer is **dysphagia lusoria**.
+> **Aberrant right subclavian = most common arch anomaly**, usually asymptomatic. With **dysphagia** with a **posterior esophageal impression**= **dysphagia lusoria**.
 
 ### Right arch
-"Right" and "left" arch are defined by which side of the **trachea** the arch passes. Of the five types of right arch, only two matter, and you tell them apart by **where the left subclavian comes from**.
+"Right" and "left" arch are defined by which side of the **trachea** the arch passes. Of the five types of right arch, two are common, told apart by **where the left subclavian comes from**.
 
 > [!figure] Figure 65.6
 > ![[CTC1 p127 d1.jpg|520]]
@@ -135,7 +135,7 @@ Normally the right subclavian comes off the brachiocephalic trunk. Here there is
 **Right arch with aberrant left subclavian.** The **left subclavian is the last branch** and passes behind the esophagus, often from a Kommerell diverticulum. Because the **ligamentum arteriosum on the left completes the loop**, this forms a **vascular ring** around the trachea and esophagus. It is usually *not* associated with congenital heart disease.
 
 > [!pearl] Pearl · Crack the Core
-> **"Right arch with mirror branching" → say "congenital heart."** The classic trick: mirror-image right arch is *most commonly* seen with TOF, but truncus has the *highest rate* of right arch. Read the wording carefully.
+> **Right arch with mirror branching → congenital heart.** Mirror-image right arch is *most commonly* seen with TOF, but truncus has the *highest rate* of right arch.
 
 <div class="tbl-cap"><b>Table 65.1</b></div>
 
@@ -172,7 +172,7 @@ The **left pulmonary artery arises from the right pulmonary artery** and passes 
 > Pulmonary sling: the aberrant left pulmonary artery arises from the right pulmonary artery and swings behind the trachea, in front of the esophagus, on its way to the left lung. <span class="fig-src">Crack the Core, p. 302</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pulmonary sling is unique twice over:** it is the only anomaly that indents the **posterior trachea and anterior esophagus**, and the only one that causes **stridor with a normal left arch**.
+> **Pulmonary sling:** the only anomaly that indents the **posterior trachea and anterior esophagus**, and the only one that causes **stridor with a normal left arch**.
 
 <div class="tbl-cap"><b>Table 65.2</b></div>
 
@@ -187,7 +187,7 @@ The **left pulmonary artery arises from the right pulmonary artery** and passes 
 ## 5. Artery of Adamkiewicz (CTC)
 *CTC Vol 2 p. 303*
 
-The thoracic aorta sends feeders to the spinal cord. The most important is the **great anterior radiculomedullary artery (artery of Adamkiewicz)**, the dominant supply to the lower cord. It usually arises on the **left (about 70%) between T9 and T12**. On spinal angiography it has a classic **"hairpin turn"** where it joins the anterior spinal artery. Knowing where it comes from matters when aortic surgery or endografting covers the intercostal arteries, because losing it can cause cord ischemia.
+The thoracic aorta sends feeders to the spinal cord. The most important is the **great anterior radiculomedullary artery (artery of Adamkiewicz)**, the dominant supply to the lower cord. It usually arises on the **left (about 70%) between T9 and T12**. On spinal angiography it has a classic **"hairpin turn"** where it joins the anterior spinal artery. Relevant when aortic surgery or endografting covers the intercostal arteries, because losing it can cause cord ischemia.
 
 > [!figure] Figure 65.10
 > ![[CTC2 p303 d1 crop.jpg|520]]
@@ -195,7 +195,7 @@ The thoracic aorta sends feeders to the spinal cord. The most important is the *
 > Artery of Adamkiewicz: a radiculomedullary feeder from the aorta climbs to the cord and makes a characteristic hairpin turn (arrow) as it joins the anterior spinal artery. <span class="fig-src">Crack the Core, p. 303</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Adamkiewicz: left side, T9–T12, "hairpin turn" on angiography.** Expect it as a written trivia question.
+> **Adamkiewicz: left side, T9–T12, "hairpin turn" on angiography.**
 
 ---
 
@@ -221,4 +221,4 @@ The thoracic aorta sends feeders to the spinal cord. The most important is the *
 
 ---
 
-← [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] →
+← [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Aortic anatomy and variants - Questions|Practice questions]] · [[Vascular - Acute aortic syndrome|8.2 Acute aortic syndrome]] →

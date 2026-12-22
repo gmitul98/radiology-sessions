@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 2 of 16*
 
-← [[Neuro - Neuroimaging fundamentals|10.1 Neuroimaging fundamentals]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Stroke|10.3 Stroke]] →
+← [[Neuro - Neuroimaging fundamentals|10.1 Neuroimaging fundamentals]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurovascular anatomy - Questions|Practice questions]] · [[Neuro - Stroke|10.3 Stroke]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Neurovascular anatomy|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Neurovascular anatomy|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Neurovascular anatomy - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **ICA segments (Gibo):** cervical (no branches) → petrous → cavernous → supraclinoid. **The ophthalmic artery marks the distal dural ring:** aneurysms at or above it are intradural and can cause SAH.
@@ -41,7 +41,7 @@ cssclasses: [textbook, sys-neuro]
 ## 1. Internal carotid artery
 *Core Rad p. 666 · CTC pp. 139–141*
 
-There is no single agreed naming system for ICA segments. Core Radiology uses the simple **Gibo classification** (four segments); Crack the Core uses the older **C1–C7 (Bouthillier)** numbering. Know both well enough to translate.
+There is no single agreed naming system for ICA segments. Core Radiology uses the simple **Gibo classification** (four segments); Crack the Core uses the older **C1–C7 (Bouthillier)** numbering.
 
 > [!figure] Figure 85.1
 > ![[CR p666 fig1.jpg|520]]
@@ -89,7 +89,7 @@ The **ICA terminus** then divides into the **ACA and MCA**.
 
 <div class="tbl-cap"><b>Table 85.1</b></div>
 
-| Gibo segment | Bouthillier (CTC) | Branches | Testable point |
+| Gibo segment | Bouthillier (CTC) | Branches | Key point |
 | --- | --- | --- | --- |
 | Cervical | C1 | None | Branches = you are on the ECA |
 | Petrous | C2–C3 | Caroticotympanic, Vidian | Ends just past foramen lacerum |
@@ -184,7 +184,7 @@ Most often arises from **A1**, proximal to the A-comm, and supplies the **caudat
 > Fetal P-comm stroke pattern: a single carotid embolus infarcts both the MCA and PCA territories of the same hemisphere, because the occipital lobe is fed by the ICA. <span class="fig-src">Crack the Core, p. 227</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Fetal PCA is probably the most common variant** (up to ~30%). Two testable consequences: an **ICA occlusion can infarct anterior and posterior territories on the same side**, and with a fetal PCA the P-comm runs **superolateral** to CN III instead of superomedial.
+> **Fetal PCA is probably the most common variant** (up to ~30%). Two consequences: an **ICA occlusion can infarct anterior and posterior territories on the same side**, and with a fetal PCA the P-comm runs **superolateral** to CN III instead of superomedial.
 
 <div class="tbl-cap"><b>Table 85.3</b></div>
 
@@ -385,4 +385,4 @@ Knowing the territories lets you say "this is a stroke" (it fits a territory) in
 
 ---
 
-← [[Neuro - Neuroimaging fundamentals|10.1 Neuroimaging fundamentals]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Stroke|10.3 Stroke]] →
+← [[Neuro - Neuroimaging fundamentals|10.1 Neuroimaging fundamentals]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurovascular anatomy - Questions|Practice questions]] · [[Neuro - Stroke|10.3 Stroke]] →

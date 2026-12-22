@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 7 of 9*
 
-← [[Cardiac - Valvular disease|7.6 Valvular disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] →
+← [[Cardiac - Valvular disease|7.6 Valvular disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Pericardial disease - Questions|Practice questions]] · [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Pericardial disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Pericardial disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Pericardial disease - Questions|Question bank (25)]]
 
 > [!summary] If you remember nothing else
 > - **Normal pericardium <2 mm on CT/MRI; ≥4 mm is abnormal** (thickened).
@@ -60,7 +60,7 @@ On the radiograph the heart may just look big. The classic plain film sign is th
 > Pericardial effusion: oreo cookie sign on the lateral radiograph (left) and a circumferential effusion on short-axis MRI (right). <span class="fig-src">Crack the Core, p. 145</span>
 
 > [!pearl] Pearl · Crack the Core
-> Uremia is probably the most common real-world cause, but on tests think **lupus** (young woman with a facial rash) and **Dressler syndrome** (recent MI). They may show it as **a normal heart on a prior film that is now huge**, a **"water bottle" heart**, or the **oreo cookie sign**.
+> Uremia is probably the most common cause; classic causes are **lupus** (young woman with a facial rash) and **Dressler syndrome** (recent MI). Shown as **a normal heart on a prior film that is now huge**, a **"water bottle" heart**, or the **oreo cookie sign**.
 
 ### Cardiac tamponade
 The main clinical worry with an effusion. **As little as 100–200 mL can impair diastolic filling if it accumulates quickly**; slow effusions let the pericardium stretch. The atria are compressed first, then the ventricles.
@@ -71,7 +71,7 @@ The main clinical worry with an effusion. **As little as 100–200 mL can impair
 > Tamponade: 4-chamber SSFP image in diastole (top image) shows the LV caved in (yellow arrows) by a loculated pericardial effusion (blue arrow) after recent mitral valve repair. A short-axis image from a different patient (bottom image) shows a concave rather than round LV contour (red arrow) from tamponade. <span class="fig-src">Core Radiology, p. 531</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Rate of accumulation is the key factor, not volume.** The likely question: short-axis imaging in **deep inspiration** shows the **septum flattening or inverting toward the LV** (augmented RV filling). On CT, an indirect sign is **reflux of contrast into the IVC and azygos**.
+> **Rate of accumulation is the key factor, not volume.** Short-axis imaging in **deep inspiration** shows the **septum flattening or inverting toward the LV** (augmented RV filling). On CT, an indirect sign is **reflux of contrast into the IVC and azygos**.
 
 ---
 
@@ -150,7 +150,7 @@ Imaging clues:
 > Pericardial cyst at the right cardiophrenic angle (top); absent left pericardium with leftward shift of the heart against the left chest wall (middle) and a tongue of lung between the aorta and PA (bottom, arrow). <span class="fig-src">Crack the Core, p. 145</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Trivia: the left atrial appendage is most at risk for strangulation.** Cardiac herniation and volvulus can also happen after **pneumonectomy with resection of part of the pericardium** (for example, extrapleural pneumonectomy).
+> **The left atrial appendage is most at risk for strangulation.** Cardiac herniation and volvulus can also happen after **pneumonectomy with resection of part of the pericardium** (for example, extrapleural pneumonectomy).
 
 ---
 
@@ -163,7 +163,7 @@ Imaging clues:
 - **Most common pericardial metastases: lung and breast cancer.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> A pericardial cyst is a **totally benign incidental finding**. Expect an ROI showing **water density in the right cardiophrenic sulcus**.
+> A pericardial cyst is a **totally benign incidental finding**. Shows **water density in the right cardiophrenic sulcus**.
 
 > [!pearl] Pearl · Crack the Core
 > **The pericardium is by far the most common site of cardiac metastasis**, and the most common manifestation is an **effusion** (second: a pericardial lymph node). Pericardial thickening with nodularity in a cancer patient = invasion.
@@ -201,4 +201,4 @@ Imaging clues:
 
 ---
 
-← [[Cardiac - Valvular disease|7.6 Valvular disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] →
+← [[Cardiac - Valvular disease|7.6 Valvular disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Pericardial disease - Questions|Practice questions]] · [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] →

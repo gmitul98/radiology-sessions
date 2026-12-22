@@ -7,165 +7,170 @@ id: M220
 system: IR
 topics: ["HCC and liver metastases", "Renal neoplasms and angiomyolipoma"]
 parts: [B334, B335]
-minutes: 15
+minutes: 11
 knowledge: "[[IR - Oncologic interventions]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Liver and kidney tumor embolization, HCC, metastases, RCC and AML
+# IR: Liver and kidney tumor embolization, HCC, metastases, RCC, AML
 
-⏱ about 15 minutes · Session 323 of 398 · Tue Mar 21, 2028 · Full notes: [[IR - Oncologic interventions#3. HCC and liver metastases|HCC and liver metastases]] · [[IR - Oncologic interventions#4. Renal neoplasms and angiomyolipoma|Renal neoplasms and AML]]
+Session 323 of 398 · Tue Mar 21, 2028 · ~11 min · Notes: [[IR - Oncologic interventions#3. HCC and liver metastases|HCC and liver metastases]] · [[IR - Oncologic interventions#4. Renal neoplasms and angiomyolipoma|Renal neoplasms and AML]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A cirrhotic with previously treated liver cancer and a rising AFP. A microcatheter is placed in a branch of the hepatic artery and contrast injected:
+**Case 1.** Superselective middle hepatic artery DSA.
 
 ![[CR p640 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the round spots?
-2. What's the diagnosis?
-3. Why can you treat this through the artery and spare the normal liver?
-4. Name three findings that would rule out chemoembolization.
+Round spots? Dx? Why arterial treatment spares liver? TACE contraindications?
 
-> [!success]- Answer (tap to open)
-> **Multifocal recurrent hepatocellular carcinoma.**
-> 1. Many **round hypervascular tumor blushes** (red arrows) scattered through the territory of the middle hepatic artery.
-> 2. Recurrent, multifocal **HCC**. This patient was treated with **drug-eluting bead TACE** loaded with doxorubicin.
-> 3. **HCC is fed mostly by the hepatic artery, while normal liver lives mainly on the portal vein.** Treatment through the artery hits tumor and largely spares the liver.
-> 4. **Portal vein thrombosis**, **decompensated cirrhosis** (Child-Pugh C, encephalopathy, tense ascites), **bilirubin above 3**, tumor in **more than half** the liver, and disease **outside the liver**.
+> [!success]- Answer
+> **Multifocal recurrent HCC**
+> - Multiple hypervascular tumor blushes (red arrows)
+> - Treated with DEB-TACE (doxorubicin beads)
+> - HCC fed by **hepatic artery**; normal liver mainly **portal vein**
+> - TACE no: PV thrombosis, tumor over 50% of liver, extrahepatic mets, decompensated cirrhosis (Child-Pugh C), bilirubin over 3
 >
-> *Image: Core Radiology 2e, p. 640*
+> *CR 2e p640*
 
-### Case 2
-
-A young adult with a right renal mass found on imaging for back pain. Axial T1 MRI (left) and coronal contrast-enhanced fat-saturated T1 MRI (right):
+**Case 2.** Axial T1 MRI (left); coronal contrast-enhanced fat-saturated T1 (right).
 
 ![[CR p642 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What does the mass contain?
-2. What's the diagnosis?
-3. What would the angiogram show?
-4. At what size do you treat it, and how?
+Contents? Dx? Angiogram? Treatment threshold and method?
 
-> [!success]- Answer (tap to open)
-> **Renal angiomyolipoma (AML).**
-> 1. **Macroscopic fat.** On the plain T1 image the lower-pole mass (yellow arrow) is as bright as fat; on the fat-saturated image its upper part **goes dark** (yellow arrow), and an enhancing soft-tissue part sits below it (red arrow).
-> 2. AML, a benign hamartoma of vessels, smooth muscle and fat.
-> 3. **Tortuous feeding arteries** with a **sunburst** blush, sometimes **small aneurysms**, and **no early vein** (no AV shunting).
-> 4. **Above 4 cm**, because of bleeding risk. **Superselective embolization** (or ablation).
+> [!success]- Answer
+> **Renal angiomyolipoma**
+> - Lower-pole mass isointense to fat on T1; saturates on fat-sat (yellow) = **macroscopic fat**; enhancing inferior part (red)
+> - Hamartoma: vessels, smooth muscle, fat
+> - Angio: tortuous feeders, **sunburst**, small aneurysms, **no AV shunting**
+> - Treat **over 4 cm** (bleeding): superselective embolization or ablation
 >
-> *Image: Core Radiology 2e, p. 642*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/renal-angiomyolipoma-8)
+> *CR 2e p642* · [Radiopaedia](https://radiopaedia.org/cases/renal-angiomyolipoma-8)
 
 ---
 
-## The one idea (about 1 min)
+## HCC and liver metastases
 
-**Tumors drink from arteries, so IR treats them through arteries, and the angiogram tells you what you're treating.** In the liver, tumor lives on the **hepatic artery** while normal liver lives on the **portal vein**, so arterial chemo, beads or radiation hit tumor and spare liver. In the kidney, the angiogram question is **does a vein fill early?** RCC shunts; AML doesn't.
+- Normal liver: portal vein; HCC: hepatic artery → TACE/TARE spare liver
+- Uses: HCC palliation, bridge to transplant, cholangiocarcinoma, liver mets
 
 > [!tip] Crack the Core
-> **Y-90 work-up has two parts.** (1) A **Tc-99m MAA** scan for the **lung shunt**: if it predicts **30 Gy or more to the lungs**, no Y-90. (2) **Coil the GDA and right gastric artery** so spheres can't reach the stomach and cause an ulcer that won't heal.
+> Transplant: under 65, one tumor under 5 cm or up to 3 under 3 cm; TACE = first-line palliation (beats systemic chemo); TACE + RFA for over 3 cm improves survival
 
----
+### TACE
 
-## HCC and liver metastases (about 5 min)
-
-- **TACE** delivers chemo and then **chokes off** the artery: chemo plus **ischemia**.
-- **TARE (Y-90)** delivers **radiation** on tiny spheres with little ischemic effect, so it's **allowed with portal vein thrombosis**.
-- **Portal vein embolization**: for a liver that's too small to survive a big resection, steer portal blood to the part that will stay, so it grows first. Usually the **right** portal vein, so the **left** lobe grows before an extended right hepatectomy. Not with portal hypertension or extensive same-side tumor thrombus.
-
-### TACE vs TARE, the pair people mix up
-
-| | TACE | TARE (Y-90) |
-| --- | --- | --- |
-| Kills by | Chemo + **ischemia** | **Beta radiation** |
-| Portal vein thrombosis | **No** | **Yes, allowed** |
-| Extra prep | Arterial map | Map **+ MAA scan**, coil GDA and right gastric |
-| Absolute no | Decompensated cirrhosis, bilirubin above 3 | Pregnancy, breastfeeding, uncorrectable shunt to gut or lung |
-| Post-embolization syndrome | **Very common** | **Minimal** |
-
-### After TACE
-
-Pain in the right upper quadrant, fever, nausea and rising liver enzymes are **expected** (post-embolization syndrome). Watch for abscess, liver failure and **bile duct injury** (the ducts depend on the hepatic artery). **Skip an immediate CT**: normal changes can mimic an abscess.
+- cTACE: chemo (in Lipiodol) → embolization; DEB-TACE: drug-eluting beads
+- Kills by high local chemo dose + ischemia
+- Planning CT/MRI: variant anatomy, extrahepatic collaterals (right inferior phrenic)
+- Celiac map → superselective microcatheter (lobar if many lesions) → inject to stasis
+- **No immediate CT** (normal changes mimic abscess)
+- **Post-embolization syndrome:** RUQ pain, fever, nausea, rising transaminases = expected
+- Complications: abscess, liver failure, **bile duct injury** (ducts arterial)
 
 > [!tip] Crack the Core
-> **"Chemical" cholecystitis after TACE** means the drug went in **before the cystic artery** came off the right hepatic. A **biliary stent, prior sphincterotomy or Whipple** sharply raises the risk of **liver abscess**.
+> Post-embolization syndrome ≠ infection ("rule of 3 days"); no cultures unless other signs
 
-### The TACE and Y-90 sequence
+> [!tip] Crack the Core
+> Chemical cholecystitis = drug before cystic artery takeoff; biliary stent, sphincterotomy, Whipple → abscess risk; CTC absolute contraindication = decompensated liver failure
 
-| Image | Step | What gives it away |
+> [!tip] Crack the Core
+> Follow-up CT: dense Lipiodol good; enhancement/washout = viable → retreat; repeat TACE → left back skin burns (RAO)
+
+### TARE (Y-90)
+
+- Radiation, little ischemia → **allowed with PV thrombosis**; minimal post-embolization syndrome
+- Absolute no: pregnancy, breastfeeding, uncorrectable GI reflux or hepatopulmonary shunt
+- **Tc-99m MAA** scan: dose calculation, shunts to lung/GI/skin; any GI shunt → no Y-90; coil offending vessels
+
+> [!tip] Crack the Core
+> Y-90 work-up: lung shunt giving 30 Gy or more → no Y-90; coil GDA + right gastric (variable origin) → avoid non-healing gastric ulcer
+
+> [!tip] Crack the Core
+> Y-90: pure beta (mean 0.93 MeV), T½ 64 h, 94% dose in 11 days, max range ~1.1 cm
+
+| | TACE | TARE |
 | --- | --- | --- |
-| ![[CR p640 fig2.jpg\|240]] | **Mapping angiogram** | Celiac DSA shows the middle (green arrow) and left (yellow arrow) hepatic arteries, so you know which branch feeds the tumor. |
-| ![[CR p640 fig3.jpg\|240]] | **After TACE** | The distal branches look **pruned** and the tumor blushes are gone. |
-| ![[CTC2 p404 d1 crop.jpg\|240]] | **Before Y-90** | Diagram: the **GDA** and **right gastric** artery are coiled (circles) so spheres given too far upstream can't reflux to the stomach. |
+| Kills by | Chemo + ischemia | Beta radiation |
+| PV thrombosis | Contraindicated | Allowed |
+| Prep | Arterial map | Map + MAA; coil GDA/right gastric |
+| Absolute no | Decompensated cirrhosis, bilirubin over 3 | Pregnancy, breastfeeding, uncorrectable GI/lung shunt |
+| Post-embolization syndrome | Very common | Minimal |
 
-*Images: Core Radiology 2e, p. 640; Crack the Core Vol 2, p. 404.*
+### Portal vein embolization
+
+- Small future liver remnant → embolize resected side's portal vein → FLR hypertrophies
+- Usually **right** PV (before extended right hepatectomy)
+- Contraindications: portal HTN, extensive ipsilateral tumor thrombus
+
+| Image | Step | Discriminator |
+| --- | --- | --- |
+| ![[CR p640 fig2.jpg\|240]] | **Mapping** | Celiac DSA: middle (green), left (yellow) hepatic arteries |
+| ![[CR p640 fig3.jpg\|240]] | **Post-TACE** | Pruned distal branches, no residual blush |
+| ![[CTC2 p404 d1 crop.jpg\|240]] | **Pre-Y-90** | GDA + right gastric coiled (circles) |
+
+*CR 2e p640; CTC2 p404*
 
 ---
 
-## Renal neoplasms and angiomyolipoma (about 3 min)
+## Renal neoplasms and AML
 
-- **RCC** is usually hypervascular with **bizarre tumor vessels**, **venous lakes**, and often **AV shunting**. IR role: ablation in poor surgical candidates; ethanol embolization before surgery.
-- **AML** is hypervascular too, but **does not shunt**. Treat **above 4 cm** (bleeding risk) with superselective embolization or ablation.
-- **Oncocytoma** has an orderly **spoke-wheel** pattern and no bizarre vessels.
-
-Angiography can't always tell AML from RCC, so the **fat on CT or MRI** is what makes the AML diagnosis.
+- **RCC:** hypervascular, **bizarre neovascularity**, venous lakes, AV shunting; RFA/cryo in poor surgical candidates; preop ethanol embolization
+- **Oncocytoma:** benign; spoke-wheel + peritumoral halo; no bizarre vessels; not reliably separable from RCC on CT/MRI
+- **AML:** macroscopic fat; tortuous feeders, sunburst, small aneurysms; **no shunting**; over 4 cm → embolize/ablate
+- Angiography can't always separate AML from RCC → cross-sectional fat
 
 ![[CR p642 fig2.jpg|520]]
 
-The AML from Case 2 after superselective particle embolization: the blush is largely gone, with tortuous feeders left at the edge. *Image: Core Radiology 2e, p. 642.*
+- After superselective particle embolization: flow markedly reduced; peripheral feeders remain
+
+*CR 2e p642*
 
 > [!tip] Crack the Core
-> **Choosing an agent for the kidney:** take out the **whole kidney with absolute ethanol**; treat **part of it with glue**. For any renal angiogram, start with a **flush aortogram** to count renal arteries; the **LAO** view separates the ostia best.
+> Total renal embolization = absolute ethanol; partial = glue; start with flush aortogram; LAO best for renal ostia
 
 > [!tip] Crack the Core
-> **Oncocytoma, three ways:** a solid mass with a **central scar** on CT or MRI, a **spoke-wheel** pattern on ultrasound or angiography, and **hotter than cortex on PET**.
+> Oncocytoma: central scar (CT/MRI), spoke-wheel (US/angio), hotter than cortex on PET
+
+> [!tip] Crack the Core
+> AML treated at 4 cm (bleeding); ablation also for AML, renal AVM
 
 ---
 
-## Lookalikes, four renal lesions on the angiogram (about 2 min)
+## Lookalikes: renal lesions on angiography
 
-| Image | Lesion | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p642 fig3.jpg\|240]] | **AML** | Intense lower-pole blush (red arrow) from a superselective branch injection; **no vein fills early**. |
-| — | **RCC** | **Bizarre neovascularity**, venous lakes, **early draining veins**. |
-| — | **Oncocytoma** | **Spoke-wheel** vessels with a **halo** around the tumor. Benign, but can't be reliably separated from RCC on CT or MRI. |
-| — | **Renal AV fistula** | A direct artery-to-vein connection: **the vein fills right away**, without a mass. |
+| ![[CR p642 fig3.jpg\|240]] | **AML** | Intense lower-pole blush (red), no AV shunting |
+| — | **RCC** | Bizarre neovascularity, venous lakes, early veins |
+| — | **Oncocytoma** | Spoke-wheel, halo |
+| — | **Renal AV fistula** | Direct artery → vein; immediate venous filling, no mass |
 
-*Image: Core Radiology 2e, p. 642*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Multifocal HCC with tumor thrombus in the right portal vein. TACE or Y-90?
-> **Y-90.** Portal vein thrombosis rules out TACE but not TARE.
-
-> [!question]- The pre-Y-90 MAA scan shows tracer in the stomach. Next step?
-> **Find and coil the culprit vessel** (GDA, right gastric or another gastric branch) and repeat the mapping. Never treat with an uncorrected gut shunt.
-
-> [!question]- Two days after TACE: RUQ pain, a temperature of 38.2°C, nausea and rising transaminases. Diagnosis?
-> **Post-embolization syndrome.** Supportive care; look for abscess only if fever drags on for weeks.
-
-> [!question]- Tuberous sclerosis, 6 cm fat-containing renal mass, tortuous feeders with small aneurysms and no early venous filling. Management?
-> **Superselective particle embolization.** It's an AML over 4 cm, so it is at risk of bleeding.
-
-> [!question]- A hypervascular renal mass shows a vein filling in the arterial phase. RCC or AML?
-> **RCC.** AV shunting points to RCC (or an AV fistula); AML doesn't shunt.
-
-> [!question]- Which embolic agent for complete renal ablation before nephrectomy, and which for a partial embolization?
-> **Absolute ethanol** for the whole kidney; **glue** for a selective, partial job.
+*CR 2e p642*
 
 ---
 
-Want more? Read the full [[IR - Oncologic interventions#3. HCC and liver metastases|HCC and liver metastases]] and [[IR - Oncologic interventions#4. Renal neoplasms and angiomyolipoma|renal neoplasms]] sections, or the [[IR - Oncologic interventions#5. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Multifocal HCC + right PV tumor thrombus. TACE or Y-90?
+> Y-90
+
+> [!question]- Pre-Y-90 MAA shows gastric tracer. Next?
+> Coil culprit vessel, repeat mapping; never treat with GI shunt
+
+> [!question]- Day 2 post-TACE: RUQ pain, 38.2°C, nausea, rising transaminases?
+> Post-embolization syndrome; supportive
+
+> [!question]- 6 cm fat-containing renal mass, tortuous feeders, small aneurysms, no early vein. Management?
+> AML over 4 cm → superselective embolization
+
+> [!question]- Hypervascular renal mass with arterial-phase vein filling. RCC or AML?
+> RCC (or AV fistula); AML doesn't shunt
+
+> [!question]- Agent for total vs partial renal embolization?
+> Absolute ethanol; glue

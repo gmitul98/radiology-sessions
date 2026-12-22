@@ -96,7 +96,7 @@ Percutaneous ablation is a safe alternative to surgery in carefully chosen patie
 - **Heat sink:** in every **thermal** technique, blood flowing in adjacent vessels carries heat away, so tissue next to the vessel stays cooler and **tumor can survive** there.
 
 > [!pearl] Pearl · Crack the Core
-> **Cure vs debulk:** CTC's cutoff is **<4 cm to "cure"**; bigger tumors are "**debulking**." Burn a **0.5–1 cm margin** of normal tissue around the tumor. A **critical structure within 1 cm** (bowel, gallbladder, hilum) is a relative contraindication; if a question asks whether a superficial lesion can be ablated, **look for adjacent bowel**.
+> **Cure vs debulk:** CTC's cutoff is **<4 cm to "cure"**; bigger tumors are "**debulking**." Burn a **0.5–1 cm margin** of normal tissue around the tumor. A **critical structure within 1 cm** (bowel, gallbladder, hilum) is a relative contraindication; with a superficial lesion, **look for adjacent bowel**.
 
 ### Radiofrequency ablation (RFA)
 **Mechanism.** The RF electrode completes an electrical circuit through the body. The alternating current agitates molecules near the probe and heats the tissue by friction. **Coagulation necrosis occurs above ~55°C.** Temperature **drops off exponentially** away from the probe. **Grounding pads** act as the dispersive electrode.
@@ -113,7 +113,7 @@ Percutaneous ablation is a safe alternative to surgery in carefully chosen patie
 > Radiofrequency ablation of renal cell carcinoma in a 51-year-old man. (A, top) Pre-procedure noncontrast CT shows a hyperdense lesion in the right kidney (arrow). (B, middle) Intraprocedural CT with three ablation probes in place; the ablation zone itself isn't visible during the procedure. (C, bottom) Contrast-enhanced CT at three years shows the expected ablation zone (arrow) with peripheral calcification. <span class="fig-src">Core Radiology, p. 637</span>
 
 > [!pearl] Pearl · Crack the Core
-> **RFA trivia:** target is about **60°C**; **≥100°C carbonizes tissue** and lowers conductance (undertreatment). A **grounding pad** on the leg is required, with blankets between arms/body and between the legs to prevent arcing burns. "**Hot withdrawal**" burns the tract to reduce tumor seeding. Vessels **≥3 mm** cause heat sink.
+> **RFA:** target is about **60°C**; **≥100°C carbonizes tissue** and lowers conductance (undertreatment). A **grounding pad** on the leg is required, with blankets between arms/body and between the legs to prevent arcing burns. "**Hot withdrawal**" burns the tract to reduce tumor seeding. Vessels **≥3 mm** cause heat sink.
 
 ### Microwave ablation (MWA)
 **Mechanism.** An oscillating electromagnetic field makes **polar molecules (mostly water) keep flipping** to realign, which raises their kinetic energy and heats the tissue. The energy goes straight into the tissue around the antenna. Cell death above 55°C; tissue can exceed 100°C. The antenna is cooled with water or gas.
@@ -157,7 +157,7 @@ Percutaneous ablation is a safe alternative to surgery in carefully chosen patie
 > One month after ablation: contrast-enhanced MRI (left image) shows complete coverage of the tumor. The subtraction image (right image) shows thin linear peripheral enhancement (red arrow), which is expected but should not become nodular or extend beyond the ablation margin over time. Case courtesy of Sharath Bhagavatula, MD, Brigham and Women's Hospital. <span class="fig-src">Core Radiology, p. 639</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Cryo trivia:** the **thaw is what kills** the cells. It **hurts less than RFA** (less sedation) but **bleeds more**. If biopsy and treatment happen in the same session, **place the probes first, then biopsy, then freeze**, so bleeding doesn't throw off probe placement.
+> **Cryo:** the **thaw is what kills** the cells. It **hurts less than RFA** (less sedation) but **bleeds more**. If biopsy and treatment happen in the same session, **place the probes first, then biopsy, then freeze**, so bleeding doesn't throw off probe placement.
 
 > [!pearl] Pearl · Crack the Core
 > **Kidney: superficial tumors can be burned; tumors near the collecting system are better frozen** so the collecting system doesn't scar into a stricture (or protect it with cold D5W pyeloperfusion during RFA). **RFA doesn't lower GFR.**
@@ -305,7 +305,7 @@ Done **before a major partial hepatectomy** when the liver that will be left beh
 A **benign** renal mass that **can't be reliably told from RCC on cross-sectional imaging**. On angiography it classically has a **spoke-wheel** pattern with a **peritumoral halo**, and it **lacks the bizarre tumor vessels** of RCC.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Oncocytoma can be shown three ways: a solid mass with a **central scar** (CT/MRI), a **spoke-wheel** vascular pattern (ultrasound or angiography), or **hotter than renal cortex on PET**.
+> Oncocytoma has three signs: a solid mass with a **central scar** (CT/MRI), a **spoke-wheel** vascular pattern (ultrasound or angiography), or **hotter than renal cortex on PET**.
 
 ### Angiomyolipoma (AML)
 A **hypervascular hamartoma** of blood vessels (angio), smooth muscle (myo), and fat (lipoma). It is diagnosed on cross-sectional imaging as a renal mass with **macroscopic fat**.

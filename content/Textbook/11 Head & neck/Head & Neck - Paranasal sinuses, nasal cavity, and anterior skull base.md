@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 1 of 12*
 
-← [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Orbits|11.2 Orbits]] →
+← [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions|Practice questions]] · [[Head & Neck - Orbits|11.2 Orbits]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Paranasal sinuses, nasal cavity, � anterior skull base|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#13 Skull Base & Sinuses|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Paranasal sinuses, nasal cavity, � anterior skull base|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#13 Skull Base & Sinuses|CTC]] · Questions: [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions|Question bank (19)]]
 
 > [!summary] If you remember nothing else
 > - **The ostiomeatal complex (OMC)** drains the maxillary, frontal, and anterior ethmoid sinuses into the **middle meatus**. The sphenoid and posterior ethmoids drain via the **sphenoethmoidal recess** into the superior meatus. The nasolacrimal duct drains into the **inferior meatus**.
@@ -57,7 +57,6 @@ Three paired bony turbinates (conchae), the superior, middle, and inferior, proj
 - **Middle meatus:** receives the **ostiomeatal complex (OMC)**, the shared pathway for the **maxillary, frontal, and anterior ethmoid** sinuses. The OMC is a functional unit made of the maxillary sinus ostium, ethmoid infundibulum, uncinate process, ethmoid bulla, hiatus semilunaris, and middle meatus.
 - **Superior meatus:** receives the **sphenoethmoidal recess**, the shared pathway for the **sphenoid sinus and posterior ethmoid** air cells.
 
-A few more details:
 - The **frontal sinus** drains through the **frontal recess**, either into the ethmoid infundibulum or straight into the middle meatus. Some authors count the frontal recess as part of the OMC.
 - The **maxillary sinus** is the largest. It drains through its ostium and the infundibulum, so a block there can cause isolated maxillary disease.
 - The **basal lamella** of the middle turbinate, where it attaches to the lamina papyracea, divides the ethmoid air cells into **anterior and posterior** groups.
@@ -66,8 +65,6 @@ A few more details:
 > ![[CR p754 fig1.jpg|520]]
 >
 > Sinonasal and anterior skull base anatomy. Top image: coronal CT through the ostiomeatal complex, with leader lines to the cribriform plate, fovea ethmoidalis, lamina papyracea, uncinate process, ethmoid infundibulum, hiatus semilunaris, maxillary sinus ostium, middle turbinate and middle meatus, and the maxillary sinus. Bottom image: sagittal CT showing the frontal sinus and frontal recess, agger nasi cell, ethmoid air cells, sphenoid sinus, and clivus. <span class="fig-src">Core Radiology, p. 754</span>
-
-Crack the Core draws the same drainage pathway as a cartoon:
 
 > [!figure] Figure 97.2
 > ![[CTC2 p253 d1.jpg|520]]
@@ -113,7 +110,7 @@ The anterior skull base separates the anterior cranial fossa from the nose and o
 | Concha bullosa, paradoxical turbinate, septal deviation | Nasal cavity | Can narrow the middle meatus |
 
 > [!pearl] Pearl · Crack the Core
-> **Concha bullosa, paradoxical middle turbinate, septal deviation, and big turbinates** are the "usual suspects" behind the ostiomeatal unit pattern of chronic sinus disease. Expect them as answer choices for "what predisposes this patient to recurrent sinusitis."
+> **Concha bullosa, paradoxical middle turbinate, septal deviation, and big turbinates** are the "usual suspects" behind the ostiomeatal unit pattern of chronic sinus disease. They predispose to recurrent sinusitis.
 
 ---
 
@@ -138,7 +135,7 @@ Its job is to (1) find the anatomic variants above so the surgeon isn't surprise
 - the **sphenoid sinus walls** (carotid canal and optic nerve).
 
 > [!pearl] Pearl · Crack the Core
-> **CT vs MRI gamesmanship.** CT is the test for sinus and orbital infection and shows spread into the anterior two-thirds of the orbit. If the question is about the **orbital apex or cavernous sinus**, or tumor spread (perineural, marrow), **MRI** is the answer.
+> CT is the test for sinus and orbital infection and shows spread into the anterior two-thirds of the orbit. If the question is about the **orbital apex or cavernous sinus**, or tumor spread (perineural, marrow), **MRI** is the answer.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A hyperdense opacified sinus is nearly always benign:** blood, inspissated secretions, or fungus. Tumors are not hyperdense.
@@ -180,7 +177,7 @@ Crack the Core sorts chronic disease by which drainage pathway is blocked:
 - **Sinonasal polyposis pattern:** polyps throughout the nasal cavity with variable sinus opacification (air-fluid levels in about half). The key feature is bony **remodeling and erosion, classically widening of the infundibula**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Know the **infundibular pattern is the most common** and the OMU pattern is second. If one maxillary, frontal, and anterior ethmoid sinus are opacified on the same side, look at the middle meatus.
+> The **infundibular pattern is the most common** and the OMU pattern is second. If one maxillary, frontal, and anterior ethmoid sinus are opacified on the same side, look at the middle meatus.
 
 ---
 
@@ -335,7 +332,7 @@ A **solitary**, pedunculated polyp that runs back through the nasal cavity to th
 > Antrochoanal polyp: coronal (top image) and axial (bottom image) noncontrast CT shows a polypoid lesion (arrows) filling the left maxillary sinus and extending through the nasal cavity into the nasopharynx, with erosion of the middle turbinate and the medial maxillary wall. <span class="fig-src">Core Radiology, p. 761</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Buzzword: "widening of the maxillary ostium."** It's basically a giant inflammatory polyp on a thin stalk from the maxillary sinus that reaches the nasopharynx. Crack the Core places it in young adults (30s–40s) and stresses smooth enlargement rather than bone destruction; Core Rad says mostly children and young adults, and its example shows some erosion.
+> **Buzzword: "widening of the maxillary ostium."** A giant inflammatory polyp on a thin stalk from the maxillary sinus that reaches the nasopharynx. Crack the Core places it in young adults (30s–40s) and stresses smooth enlargement rather than bone destruction; Core Rad says mostly children and young adults, and its example shows some erosion.
 
 ### Sinonasal (Schneiderian) papilloma
 Benign polypoid tumors of the Schneiderian epithelium. There are three types:
@@ -358,7 +355,7 @@ Imaging of inverted papilloma:
 > Inverted papilloma in a different patient: axial contrast-enhanced fat-suppressed T1-weighted MRI shows a lobulated extra-axial mass (arrows) arising from the frontal sinus with characteristic cerebriform enhancement. <span class="fig-src">Core Radiology, p. 761</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Classic location: lateral nasal wall near the middle turbinate.** Three testable pearls: **focal hyperostosis at the origin**, **~10% harbor squamous cell carcinoma**, and the **cerebriform pattern** on MRI.
+> **Classic location: lateral nasal wall near the middle turbinate.** **Focal hyperostosis at the origin**, **~10% harbor squamous cell carcinoma**, and the **cerebriform pattern** on MRI.
 
 ### Juvenile nasopharyngeal angiofibroma (JNA)
 The **most common benign tumor of the nasopharynx**. It arises from the back of the nasal cavity at the **sphenopalatine foramen**. It is benign but locally aggressive and can bleed massively.
@@ -374,13 +371,11 @@ The **most common benign tumor of the nasopharynx**. It arises from the back of 
 > Juvenile nasopharyngeal angiofibroma: axial contrast-enhanced CT in soft-tissue (left image) and bone (right image) windows shows an avidly enhancing mass in the left nasopharynx, pterygopalatine fossa, and sphenoid sinus. The pterygopalatine fossa is widened (arrows), pushing the posterior wall of the left maxillary sinus forward relative to the right (dotted blue line). <span class="fig-src">Core Radiology, p. 762</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Teenage boy + nosebleeds = JNA.** (Obstruction is actually more common in real life, but nosebleeds are what the question will say.) It **remodels** bone rather than destroying it, is centered on the **sphenopalatine foramen**, and is embolized before surgery via the internal maxillary and ascending pharyngeal arteries. Don't biopsy it.
+> **Teenage boy + nosebleeds = JNA.** (Obstruction is actually more common.) It **remodels** bone rather than destroying it, is centered on the **sphenopalatine foramen**, and is embolized before surgery via the internal maxillary and ascending pharyngeal arteries. Don't biopsy it.
 
 ### Epistaxis
-Not a Core Rad topic, but Crack the Core covers it here.
-
 > [!pitfall] Pitfall · Crack the Core
-> **Most nosebleeds are anterior (Kiesselbach plexus)** and are easy to compress. **Posterior bleeds** (~5%) are the dangerous ones that end up in angiography. The first-line embolization target is the **sphenopalatine artery** (the end of the internal maxillary). Watch for **ECA–ophthalmic anastomoses** so you don't embolize the eye. HHT is the sneaky underlying cause.
+> **Most nosebleeds are anterior (Kiesselbach plexus)** and are easy to compress. **Posterior bleeds** (~5%) are the dangerous ones that end up in angiography. The first-line embolization target is the **sphenopalatine artery** (the end of the internal maxillary). Watch for **ECA–ophthalmic anastomoses** so you don't embolize the eye. HHT can be the underlying cause.
 
 <div class="tbl-cap"><b>Table 97.4</b></div>
 
@@ -456,8 +451,6 @@ Not a tumor: a nest of dysplastic glial tissue on the nasal dorsum or in the nas
 | Biopsy? | No (surgical excision) | **Never** | Excision |
 
 ### Other congenital causes of nasal obstruction
-Crack the Core adds two more neonatal causes that are not in this Core Rad section but come up on tests.
-
 > [!figure] Figure 97.21
 > ![[CTC1 p167 d1 crop.jpg|520]]
 >
@@ -506,7 +499,7 @@ The skull and face are among the most common sites of fibrous dysplasia (with th
 > Fibrous dysplasia: axial CT through the face shows a well-circumscribed, expansile osseous lesion with ground-glass matrix in the right maxilla. <span class="fig-src">Core Radiology, p. 764</span>
 
 > [!pearl] Pearl · Crack the Core
-> **If you're about to call ground glass in the skull Paget, check the age.** Fibrous dysplasia is usually under 30; Paget is old. Fibrous dysplasia favors the **outer table** and classically **spares the otic capsule**; Paget favors the inner table.
+> **Ground glass in the skull: check the age.** Fibrous dysplasia is usually under 30; Paget is old. Fibrous dysplasia favors the **outer table** and classically **spares the otic capsule**; Paget favors the inner table.
 
 > [!figure] Figure 97.25
 > ![[CTC2 p252 d1 crop.jpg|520]]
@@ -558,7 +551,7 @@ Three things to report:
 The most common sinonasal malignancy, most often in the **maxillary sinus**. Risk factors: **smoking and HPV**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Sinonasal SCC is **highly cellular, so it's low on T2**, and it **enhances less** than other sinus masses. **SNUC** is the huge, aggressive cousin, more often in the **ethmoids**.
+> Sinonasal SCC is **highly cellular, so it's low on T2**, and it **enhances less** than other sinus masses. **SNUC** is huge and aggressive, more often in the **ethmoids**.
 
 ### Adenoid cystic carcinoma
 The most common sinonasal tumor of **minor salivary gland** origin, usually in the **maxillary sinus**. It has the **highest risk of perineural spread**, usually along **V2** (maxillary nerve).
@@ -626,4 +619,4 @@ The **most common soft-tissue malignancy of the head and neck in children** and 
 
 ---
 
-← [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Orbits|11.2 Orbits]] →
+← [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification|10.16 Cervical artery dissection, carotid stenosis and intracranial calcification]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions|Practice questions]] · [[Head & Neck - Orbits|11.2 Orbits]] →

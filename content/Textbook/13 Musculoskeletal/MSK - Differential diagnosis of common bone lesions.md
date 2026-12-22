@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 9 of 20*
 
-← [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of trauma|13.10 Basics of trauma]] →
+← [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Differential diagnosis of common bone lesions - Questions|Practice questions]] · [[MSK - Basics of trauma|13.10 Basics of trauma]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Differential diagnosis of common bone lesions|Core Rad]] · [[Catalog/CTC2 - MSK#5 Lucent Lesions|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Differential diagnosis of common bone lesions|Core Rad]] · [[Catalog/CTC2 - MSK#5 Lucent Lesions|CTC]] · Questions: [[MSK - Differential diagnosis of common bone lesions - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Diffusely dense bones:** renal osteodystrophy (hyperPTH signs), sickle cell (small calcified spleen), myelofibrosis (splenomegaly), diffuse blastic metastases (axial), osteopetrosis (fractures); also pyknodysostosis, mastocytosis, fluorosis, athletes.
@@ -25,7 +25,7 @@ cssclasses: [textbook, sys-msk]
 > - **Expansile or lytic rib lesion = FAMEB:** Fibrous dysplasia, ABC, Metastasis/myeloma, Enchondroma, Brown tumor (add eosinophilic granuloma in a child).
 > - **Malignant epiphyseal lesion in an adult = clear cell chondrosarcoma.**
 
-This one-page Core Radiology section is four decision trees. Each one turns a pattern into a short differential and then uses one or two clues to pick the answer. The individual entities are covered in depth in [[MSK - Bone tumors]], [[MSK - Bone lesions organized by cell of origin]], and [[MSK - Metabolic bone disease]].
+The individual entities are covered in depth in [[MSK - Bone tumors]], [[MSK - Bone lesions organized by cell of origin]], and [[MSK - Metabolic bone disease]].
 
 > [!contents] In this chapter
 > - [[#1. Diffusely dense bones|1. Diffusely dense bones]]
@@ -40,7 +40,6 @@ This one-page Core Radiology section is four decision trees. Each one turns a pa
 *Core Rad p. 990 · CTC pp. 97, 101 · CTC Vol 1 p. 500*
 
 ### Working through the list
-When the whole skeleton looks too white, ask these questions in order:
 
 <div class="tbl-cap"><b>Table 123.1</b></div>
 
@@ -60,7 +59,7 @@ When the whole skeleton looks too white, ask these questions in order:
 > **Diffuse metastases on bone scan = superscan:** tracer goes to the bones so avidly that the **kidneys and soft tissues are barely seen**. A metabolic superscan from hyperparathyroidism is the other classic cause.
 
 > [!pearl] Pearl · Crack the Core
-> **Lots of small dense spots rather than diffuse density?** **Osteopoikilosis** (bone islands) clusters **around joints and in the epiphyses**; sclerotic metastases are scattered randomly. Osteopoikilosis patients tend to form keloids.
+> **Multiple small dense spots rather than diffuse density:** **Osteopoikilosis** (bone islands) clusters **around joints and in the epiphyses**; sclerotic metastases are scattered randomly. Osteopoikilosis patients tend to form keloids.
 
 ---
 
@@ -68,10 +67,10 @@ When the whole skeleton looks too white, ask these questions in order:
 *Core Rad p. 990 · CTC pp. 84–85*
 
 ### Epiphyseal equivalents
-Only a few lesions start in the epiphysis, and they behave the same in **epiphyseal equivalents**: the **apophyses** (for example the greater trochanter), the **patella**, the **carpal bones**, and the **calcaneus**.
+Epiphyseal lesions also occur in **epiphyseal equivalents**: the **apophyses** (for example the greater trochanter), the **patella**, the **carpal bones**, and the **calcaneus**.
 
 ### GEIChA
-Core Radiology's mnemonic is **GEIChA**, each with its own clue:
+Core Radiology's mnemonic is **GEIChA**:
 
 <div class="tbl-cap"><b>Table 123.2</b></div>
 
@@ -97,7 +96,7 @@ Core Radiology's mnemonic is **GEIChA**, each with its own clue:
 ## 3. Ivory vertebral body
 *Core Rad p. 990 · CTC pp. 99, 101*
 
-An ivory vertebra is a single, uniformly dense vertebral body. Three causes cover almost every case:
+An ivory vertebra is a single, uniformly dense vertebral body. Three causes:
 
 <div class="tbl-cap"><b>Table 123.3</b></div>
 
@@ -158,4 +157,4 @@ Core Radiology's mnemonic is **FAMEB**:
 
 ---
 
-← [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of trauma|13.10 Basics of trauma]] →
+← [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Differential diagnosis of common bone lesions - Questions|Practice questions]] · [[MSK - Basics of trauma|13.10 Basics of trauma]] →

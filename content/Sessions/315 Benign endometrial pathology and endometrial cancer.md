@@ -7,178 +7,154 @@ id: M099
 system: GU
 topics: ["Benign endometrial pathology", "Endometrial cancer"]
 parts: [B230, B231]
-minutes: 15
+minutes: 10
 knowledge: "[[GU - Uterus]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Benign endometrial pathology and endometrial cancer
+# GU: Benign endometrial pathology, endometrial cancer
 
-⏱ about 15 minutes · Session 315 of 398 · Thu Mar 9, 2028 · Full notes: [[GU - Uterus#3. Benign endometrial pathology|Benign endometrial pathology]] · [[GU - Uterus#4. Endometrial cancer|Endometrial cancer]]
+Session 315 of 398 · Thu Mar 9, 2028 · ~10 min · Notes: [[GU - Uterus#3. Benign endometrial pathology|Benign endometrial pathology]] · [[GU - Uterus#4. Endometrial cancer|Endometrial cancer]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 44-year-old has spotting between periods. Transvaginal ultrasound, sagittal (drawing):
+**Case 1.** Transvaginal US, sagittal (drawing).
 
 ![[CTC1 p413 d3 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. What's the finding?
-2. What's the most likely diagnosis?
-3. What Doppler sign supports it?
-4. What's the next test, and when in the cycle?
+Finding? Dx? Doppler sign? Next test and timing?
 
-> [!success]- Answer (tap to open)
-> **Endometrial polyp.**
-> 1. A **focal, echogenic nodule** sitting inside the endometrial stripe, rather than diffuse thickening.
-> 2. A **polyp**. They typically cause bleeding between periods or a mucous discharge.
-> 3. A **single feeding vessel** running into the nodule.
-> 4. **Sonohysterography**: saline is run into the cavity and the polyp stands out as a bright mass inside the fluid. Book it **early in the proliferative phase (about days 4–6)**, when the lining is thinnest.
+> [!success]- Answer
+> **Endometrial polyp**
+> - Focal echogenic nodule within stripe
+> - Single feeding vessel on Doppler
+> - **Sonohysterography**, early proliferative phase (days 4–6, thinnest lining)
 >
-> *Image: Crack the Core Vol 1, p. 413*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/89523)
+> *CTC1 p413* · [Radiopaedia](https://radiopaedia.org/cases/89523)
 
-### Case 2
-
-A 66-year-old, obese and never pregnant, has postmenopausal bleeding. Pelvic ultrasound of the uterus:
+**Case 2.** Pelvic ultrasound of the uterus.
 
 ![[CR p304 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the arrows pointing at?
-2. Why is there fluid in the canal?
-3. What's the next step?
-4. Once it's proven, what imaging stages it locally, and what two questions must that study answer?
+Arrows? Canal fluid? Next step? Local staging and its two questions?
 
-> [!success]- Answer (tap to open)
-> **Endometrial carcinoma.**
-> 1. An **irregular, mildly echogenic endometrial mass** (arrows) where a thin stripe should be. On color Doppler (not shown here) it had internal flow.
-> 2. Fluid has backed up behind a **narrowed cervix** (cervical stenosis).
-> 3. **Biopsy** (or hysteroscopy).
-> 4. **MRI.** It must say whether the tumor invades **less or more than half** of the myometrium, and whether it reaches the **cervical stroma**.
+> [!success]- Answer
+> **Endometrial carcinoma**
+> - Irregular mildly echogenic endometrial mass (arrows); internal flow on color Doppler
+> - Fluid from cervical stenosis
+> - Biopsy/hysteroscopy
+> - MRI: myometrial invasion under vs over 50%; cervical stromal invasion
 >
-> *Image: Core Radiology 2e, p. 304*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/endometrial-carcinoma-12)
+> *CR 2e p304* · [Radiopaedia](https://radiopaedia.org/cases/endometrial-carcinoma-12)
 
 ---
 
-## The one idea (about 1 min)
+## Benign endometrial pathology
 
-**Focal or diffuse?** A **focal** bright lump in the stripe is a **polyp** until proven otherwise; prove it with saline. **Diffuse** smooth thickening, with or without little cysts, is **hyperplasia, tamoxifen effect or cancer**, and imaging **can't sort those out**: you need tissue. Once biopsy proves cancer, **MRI stages it** by two depths: **into the myometrium** and **into the cervix**.
+### Polyp
 
-> [!tip] Crack the Core
-> A **single bright lesion with one feeding vessel** is a polyp, and the test they want next is **sonohysterography**, done on **days 4–6** when the endometrium is thinnest.
-
----
-
-## Benign endometrial pathology (about 4 min)
-
-### Polyps
-
-Focal, echogenic, one feeding vessel; best shown by sonohysterography.
+- Mucous discharge, intermenstrual bleeding
+- Focal echogenic nodule, single feeding vessel
+- Sonohysterography: saline outlines intracavitary mass
+- Postmenopausal polyp **over 1.5 cm** → may harbor malignancy
 
 ![[CTC1 p413 d4 crop.jpg|520]]
 
-*Sonohysterogram: saline fills the cavity and outlines the bright polyp inside it. Image: Crack the Core Vol 1, p. 413.*
+*CTC1 p413*
 
-**Polyp red flag:** most polyps are benign, but a **postmenopausal polyp over 1.5 cm** can hide cancer.
+> [!tip] Crack the Core
+> Solitary bright lesion + one feeding vessel = polyp → sonohysterography days 4–6
 
-### Hyperplasia
+### Hyperplasia/metaplasia
 
-Smooth diffuse thickening, sometimes cystic, in someone with **unopposed estrogen** (obesity, PCOS, estrogen-making ovarian tumor, tamoxifen). It looks like metaplasia or cancer, so it needs biopsy.
+- Gland + stroma overgrowth; abnormal bleeding
+- **Unopposed estrogen:** obesity, PCOS, pregnancy, estrogen-secreting ovarian tumor, tamoxifen
+- Smooth ± cystic thickening; **imaging can't separate** hyperplasia, metaplasia, cancer → tissue
 
 ### Tamoxifen
 
-Tamoxifen blocks estrogen in the breast but **behaves like estrogen in the uterus**. Expect subendometrial cysts, a thick lining and **polyps in about a third** of patients. It also nudges up the risk of **endometrial cancer and leiomyosarcoma**. Women on tamoxifen **without symptoms are not screened** by ultrasound; if they bleed, they get a biopsy.
+- SERM: anti-estrogen in breast, **estrogenic in uterus**
+- Subendometrial cysts, polyps (~30%), thick endometrium
+- Slightly higher endometrial cancer, leiomyosarcoma risk
+- Asymptomatic → no US screening; bleeding → biopsy
 
 > [!tip] Crack the Core
-> The classic trick: a thick endometrium with tiny subendometrial cysts, and the question asks for the history. The answer is **breast cancer treated with tamoxifen**.
+> Thick endometrium with tiny subendometrial cysts → history = breast cancer on tamoxifen
 
 ---
 
-## Endometrial cancer (about 5 min)
+## Endometrial cancer
 
-The **most common gynecologic cancer**. It comes from **too much estrogen for too long** (no pregnancies, obesity, HRT, tamoxifen, Lynch), and it almost always **announces itself with postmenopausal bleeding** (over 95%). Older patients tend to have more aggressive tumors.
-
-The counterintuitive sign: on post-contrast T1 the tumor **enhances less than the myometrium around it**. That's the sequence where it stands out best.
-
-> [!tip] Crack the Core
-> The two MRI questions you'll be asked: is myometrial invasion **under or over 50%**, and is there **cervical stromal invasion**?
+- **Most common gynecologic malignancy**; over 90% adenocarcinoma
+- Prolonged estrogen: nulliparity, HRT, tamoxifen, obesity, Lynch
+- **Over 95%** present with postmenopausal bleeding; older → more aggressive
+- MRI after biopsy diagnosis (FIGO)
+- **T2:** intermediate, brighter than dark JZ
+- **Post-contrast T1** (most conspicuous): tumor enhances **less** than myometrium
+- **DWI:** restricts; nodes, vaginal drop mets
+- Premenopausal: intact JZ excludes myometrial invasion (often invisible postmenopause)
+- Cervix: **delayed (2–3 min)** images; enhancing mucosa + intact dark stroma = no invasion (early patchy enhancement misleads)
+- Stage II → radical hysterectomy ± preop radiation
 
 | Stage | Meaning |
 | --- | --- |
-| **IA** | In the uterus, invading **under half** the myometrium |
-| **IB** | In the uterus, invading **half or more** |
-| **II** | Into the **cervical stroma** |
-| III | Serosa, adnexa, vagina, parametrium, or pelvic/para-aortic nodes |
-| IV | Bladder or bowel mucosa, or distant disease (inguinal nodes count) |
-
-**Practical points:**
-- Before menopause, an **intact junctional zone rules out myometrial invasion**. After menopause it's often invisible.
-- For the cervix, look at **delayed images (2–3 minutes)**; the normal cervix enhances patchily early on and can fool you.
-- **DWI:** tumor restricts, which helps find nodes and vaginal drop metastases.
-- Stage II usually means a **radical hysterectomy**, sometimes with radiation first.
+| IA | Uterus, under 50% myometrium |
+| IB | Uterus, 50% or more |
+| II | Cervical stroma |
+| III | Serosa, adnexa, vagina, parametrium, pelvic/para-aortic nodes |
+| IV | Bladder/bowel mucosa, distant (incl. inguinal nodes) |
 
 > [!tip] Crack the Core
-> **Deeper and bigger tumors get nodal mets.** Superficial invasion carries about a 5% nodal risk versus about 45% for deep; under 2 cm about 5% versus about 35% over 4 cm.
+> MRI questions: myometrial invasion under/over half; cervical stromal invasion
+
+> [!tip] Crack the Core
+> Nodal risk: superficial ~5% vs deep ~45%; under 2 cm ~5% vs over 4 cm ~35%
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: thick lining
 
-### What's thickening the lining?
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Polyp** | One focal bright nodule in the stripe; one feeding vessel on Doppler (Case 1). |
-| ![[CTC1 p413 d2 crop.jpg\|240]] | **Tamoxifen effect** | Thick, uneven lining with **tiny cysts just under the endometrium**. |
-| — | **Hyperplasia** | Smooth diffuse thickening with **unopposed estrogen**. Needs biopsy. |
-| — | **Endometrial cancer** | Irregular mass, internal flow, postmenopausal bleeding (Case 2). |
+| — | **Polyp** | Focal bright nodule, one vessel |
+| ![[CTC1 p413 d2 crop.jpg\|240]] | **Tamoxifen** | Thick heterogeneous lining, small subendometrial cysts |
+| — | **Hyperplasia** | Smooth diffuse; unopposed estrogen; biopsy |
+| — | **Cancer** | Irregular mass, flow, postmenopausal bleeding |
 
-### IA, IB or II?
+## Lookalikes: IA, IB or II
 
-Cover the right two columns and stage it.
-
-| Image | Stage | What gives it away |
+| Image | Stage | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p412 d3.jpg\|240]] | **The signal pattern** | On T2 (left) the tumor is intermediate, brighter than the dark junctional zone. After contrast (right) it is **darker than the brightly enhancing myometrium**. |
-| ![[CR p305 fig1.jpg\|240]] | **IB** | Post-contrast T1: a dark, poorly enhancing mass fills the cavity, and at the red arrow it eats through **more than half** of the wall. |
-| ![[CR p305 fig2.jpg\|240]] | **Same case, T2** | Big intermediate-signal mass stretching the cavity and pushing down into the cervical canal (arrows), but the cervical stroma itself isn't clearly invaded, so still stage I. |
-| ![[CTC1 p413 d1 crop.jpg\|240]] | **I vs II** | Left: the dark cervical stroma (stars) is intact and the cervical lining enhances (arrows), so no stromal invasion. Right: tumor has grown into the cervix, **stage II**. |
+| ![[CTC1 p412 d3.jpg\|240]] | **Signal pattern** | T2 intermediate; post-contrast darker than myometrium |
+| ![[CR p305 fig1.jpg\|240]] | **IB** | Hypoenhancing mass, invasion over 50% (red arrow) |
+| ![[CR p305 fig2.jpg\|240]] | **IB (T2)** | Mass protrudes into cervix; no definite stromal invasion |
+| ![[CTC1 p413 d1 crop.jpg\|240]] | **I vs II** | Intact dark stroma (star), enhancing mucosa → I; tumor into cervix → II |
 
-*Images: Core Radiology 2e, p. 305; Crack the Core Vol 1, pp. 412–413.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A woman with breast cancer has a thick endometrium full of tiny subendometrial cysts. She isn't bleeding. Biopsy?
-> **No.** This is tamoxifen effect; asymptomatic women on tamoxifen aren't screened, and biopsy is for bleeding.
-
-> [!question]- Ultrasound shows smooth diffuse endometrial thickening in an obese woman with PCOS. Can imaging call it hyperplasia?
-> **No.** Hyperplasia, metaplasia and cancer look alike on imaging; she needs tissue.
-
-> [!question]- A 68-year-old has a 2 cm polyp on sonohysterography. Can you call it benign?
-> **No.** Most polyps are benign, but a large one (over 1.5 cm) after menopause may contain cancer.
-
-> [!question]- Biopsy-proven endometrial cancer. Post-contrast T1 shows a dark mass reaching more than halfway through the myometrium; the cervical stroma enhances normally. Stage?
-> **IB.** Deep myometrial invasion, no cervical stromal invasion. Deep invasion raises nodal risk.
-
-> [!question]- Which post-contrast pattern fits endometrial cancer: brighter or darker than the myometrium?
-> **Darker.** The tumor enhances less than the surrounding myometrium.
-
-> [!question]- On early post-contrast images the cervix looks patchy. Can you call stage II?
-> **Not yet.** Check the 2–3 minute delayed images; if the mucosa enhances and the dark stroma is intact, the cervix is clear.
+*CR 2e p305; CTC1 pp412–413*
 
 ---
 
-Want more? Read the full [[GU - Uterus#3. Benign endometrial pathology|benign endometrial]] and [[GU - Uterus#4. Endometrial cancer|endometrial cancer]] sections, or go on to [[GU - Uterus#11. Cervix and cervical cancer|cervical cancer]].
+## Check yourself
+
+> [!question]- Breast cancer patient, thick endometrium with tiny cysts, no bleeding. Biopsy?
+> No; tamoxifen effect, not screened
+
+> [!question]- Smooth diffuse thickening, obese, PCOS. Imaging can call hyperplasia?
+> No; needs tissue
+
+> [!question]- 68-yr-old, 2 cm polyp. Benign?
+> Can't assume; postmenopausal over 1.5 cm may harbor cancer
+
+> [!question]- Dark mass invading over half myometrium, cervical stroma normal. Stage?
+> IB
+
+> [!question]- Tumor vs myometrium on post-contrast T1?
+> Darker (hypoenhancing)
+
+> [!question]- Early post-contrast cervix patchy. Stage II?
+> Not yet; check 2–3 min delayed

@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 2 of 12*
 
-← [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Face|11.3 Face]] →
+← [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Orbits - Questions|Practice questions]] · [[Head & Neck - Face|11.3 Face]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Orbits|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#17 Orbits|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Orbits|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#17 Orbits|CTC]] · Questions: [[Head & Neck - Orbits - Questions|Question bank (17)]]
 
 > [!summary] If you remember nothing else
 > - **The orbital septum is the dividing line.** Preseptal cellulitis is mild and treated medically; postseptal (orbital) cellulitis can form abscesses and spread to the cavernous sinus. Orbital infection usually comes from **ethmoid sinusitis**, and the subperiosteal abscess sits on the **medial wall**.
@@ -84,7 +84,7 @@ Classic teaching divides the orbit into four compartments (the first three toget
 - **Intraconal:** inside the cone. Contains the **optic nerve-sheath complex** (nerve, CSF, meninges), vessels, nerves, and fat.
 - **Ocular:** the globe.
 
-In reality the fascia is more complex and lesions cross these boundaries, but the compartment is still the best way to build a differential.
+Lesions can cross these boundaries, but the compartment guides the differential.
 
 > [!figure] Figure 98.2
 > ![[CR p768 fig1.jpg|520]]
@@ -137,7 +137,7 @@ Infection of the fat and muscles **behind the septum**. It is serious because it
 > Orbital cellulitis with epidural abscess: axial contrast-enhanced CT through the orbits (top image) shows left proptosis and both pre- and postseptal inflammatory change (red arrows), without a discrete collection. The left ethmoid and the sphenoid sinuses are opacified. CT through the brain (bottom image) shows two locules of gas in the extra-axial space (yellow arrows) just behind the left frontal sinus, representing an epidural abscess. <span class="fig-src">Core Radiology, p. 770</span>
 
 > [!nextstep] Next step · Crack the Core
-> Testable septum trivia: the septum **starts at the orbital periosteum and inserts on the tarsal plate**. **Preseptal** infection usually comes from the face or teeth and is **treated medically**; **postseptal** infection usually comes from the **sinuses** and may need **surgery**.
+> The septum **starts at the orbital periosteum and inserts on the tarsal plate**. **Preseptal** infection usually comes from the face or teeth and is **treated medically**; **postseptal** infection usually comes from the **sinuses** and may need **surgery**.
 
 <div class="tbl-cap"><b>Table 98.2</b></div>
 
@@ -158,7 +158,7 @@ Pus collecting **under the periosteum** of the orbital wall. It can come with or
 > Orbital subperiosteal abscess: coronal CT images showing a lentiform collection hugging the superomedial orbital wall (arrows), displacing the orbital contents, next to opacified ethmoid cells. <span class="fig-src">Crack the Core, p. 277</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Subperiosteal abscess = ethmoid sinusitis.** It has a classic lens-shaped look along the medial wall.
+> **Subperiosteal abscess = ethmoid sinusitis.** Lens-shaped along the medial wall.
 
 ### Orbital abscess
 A rim-enhancing collection **within the orbital soft tissues**, from a consolidating orbital cellulitis or a ruptured subperiosteal abscess.
@@ -189,7 +189,7 @@ Inflammation of the **lacrimal sac**, usually from **nasolacrimal duct obstructi
 > Dacryocystitis on axial and coronal CT: a well-circumscribed, round, rim-enhancing lesion centered in the lacrimal fossa at the medial canthus (arrows). <span class="fig-src">Crack the Core, p. 277</span>
 
 > [!nextstep] Next step · Crack the Core
-> Dacryocystitis is an **Aunt Minnie**: round rim-enhancing cyst in the lacrimal fossa. It is usually a clinical diagnosis; CT is ordered when there is periorbital cellulitis, to make sure there is no **postseptal** infection (surgical) rather than simple dacryocystitis (medical).
+> Dacryocystitis: round rim-enhancing cyst in the lacrimal fossa. It is usually a clinical diagnosis; CT is ordered when there is periorbital cellulitis, to make sure there is no **postseptal** infection (surgical) rather than simple dacryocystitis (medical).
 
 In newborns, the same obstruction makes a **dacryocystocele**:
 
@@ -248,7 +248,7 @@ An autoimmune disease of the orbital soft tissues in thyroid disease, usually **
 - Early: **proptosis with expanded orbital fat** and mild stranding. Later: **fusiform enlargement of the muscle bellies**.
 - **Bilateral**, and the **tendons are spared**: a fat belly with a thin anterior tendon is the **Coca-Cola bottle sign**.
 - Order of involvement, **I'M SLOw**: **I**nferior rectus → **M**edial rectus → **S**uperior rectus → **L**ateral rectus → **O**bliques.
-- **Atypical features** (isolated lateral rectus, tendon enlargement, one side only) should make you think of idiopathic inflammation or tumor.
+- **Atypical features** (isolated lateral rectus, tendon enlargement, one side only) suggest idiopathic inflammation or tumor.
 - Big muscles can crowd the **orbital apex** and compress the optic nerve (**dysthyroid optic neuropathy**), which may need surgical decompression if steroids fail.
 
 > [!figure|panels] Figure 98.11
@@ -269,7 +269,7 @@ A smaller group has mostly fat expansion with normal-sized muscles:
 > Thyroid orbit on sagittal CT: the extraocular muscle belly is enlarged while its tendon insertion on the globe stays thin (arrow). <span class="fig-src">Crack the Core, p. 276</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Thyroid orbitopathy is in about a quarter of Graves patients and is the most common cause of exophthalmos.** Know: **muscle belly only (spares tendon), NOT painful**, risk of compressive optic neuropathy, and the order **IR > MR > SR > LR > obliques**.
+> **Thyroid orbitopathy is in about a quarter of Graves patients and is the most common cause of exophthalmos.** **Muscle belly only (spares tendon), NOT painful**, risk of compressive optic neuropathy, and the order **IR > MR > SR > LR > obliques**.
 
 <div class="tbl-cap"><b>Table 98.3</b></div>
 
@@ -292,7 +292,7 @@ Inflammation of the optic nerve. Causes:
 
 Typical patient: a **young adult with acute, painful loss of central vision**. In older patients, **ischemic optic neuropathy** is more likely.
 
-Imaging: acutely the nerve is **swollen, T2 bright, and enhancing**; chronically it **atrophies**. Brain white matter lesions support MS. Note that the **optic nerve doesn't count** toward McDonald dissemination in space.
+Imaging: acutely the nerve is **swollen, T2 bright, and enhancing**; chronically it **atrophies**. Brain white matter lesions support MS. The **optic nerve doesn't count** toward McDonald dissemination in space.
 
 > [!figure|panels] Figure 98.14
 > ![[CR p774 fig2.jpg|520]] ![[CR p774 fig1.jpg|520]]
@@ -308,7 +308,7 @@ Imaging: acutely the nerve is **swollen, T2 bright, and enhancing**; chronically
 > **Optic neuritis: enhancement, usually unilateral (70%), painful.** About **50% go on to develop MS**. Look for brain or cord demyelination (also think NMO/Devic). **If the nerve is enlarged, think glioma, then think NF1.** *Crack the Core says the nerve isn't enlarged; Core Rad notes it can swell acutely, but marked fusiform enlargement should still make you think tumor.*
 
 ### Papilledema and drusen
-Not Core Rad topics, but Crack the Core covers them here.
+Crack the Core only.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Papilledema** is mainly a fundoscopy diagnosis, but you may see a **distended optic nerve sheath**. **Optic disc drusen** are calcifications at the optic disc (a mimic of papilledema clinically, and of a calcified mass on CT).
@@ -346,7 +346,7 @@ Combined venous-lymphatic malformations (old name **lymphangioma**) are congenit
 - Imaging: a **multilocular cystic mass** with **fluid-fluid levels** from prior bleeding, and peripheral or septal enhancement.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Fluid-fluid levels** are the classic multiple-choice finding for a venolymphatic malformation (they tend to bleed). They do **NOT distend with Valsalva**, which separates them from a varix.
+> **Fluid-fluid levels** are the classic finding for a venolymphatic malformation (they tend to bleed). They do **NOT distend with Valsalva**, which separates them from a varix.
 
 ### Metastasis
 Orbital metastases arrive through the blood and can be a mass or diffuse infiltration in any compartment: choroid, bone, fat, or muscle.
@@ -365,7 +365,7 @@ Orbital metastases arrive through the blood and can be a mass or diffuse infiltr
 > Infiltrative retrobulbar mass + enophthalmos = scirrhous breast cancer metastasis. The affected globe sits behind the dashed line connecting the normal corneas (arrow). <span class="fig-src">Crack the Core, p. 275</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Classic gamesmanship:** primary orbital tumors cause proptosis, but a **scirrhous breast metastasis causes enophthalmos**. Trivia: metastases go to the **eye (choroid) about 8 times more often** than to the orbit.
+> Primary orbital tumors cause proptosis, but a **scirrhous breast metastasis causes enophthalmos**. Metastases go to the **eye (choroid) about 8 times more often** than to the orbit.
 
 > [!figure] Figure 98.19
 > ![[CTC2 p275 d1.jpg|520]]
@@ -392,7 +392,7 @@ A congenital ectodermal inclusion cyst of keratin and sebaceous debris. The orbi
 > Orbital dermoid, classic location: coronal CT with a low-density cyst at the superolateral orbital rim by the frontozygomatic suture (arrow). <span class="fig-src">Crack the Core, p. 274</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Dermoid: superolateral, frontozygomatic suture, contains fat, first decade of life.** The location alone gives it away.
+> **Dermoid: superolateral, frontozygomatic suture, contains fat, first decade of life.**
 
 ### Rhabdomyosarcoma
 - **The most common extraocular orbital malignancy in children.**
@@ -418,9 +418,9 @@ A congenital ectodermal inclusion cyst of keratin and sebaceous debris. The orbi
 **Schwannoma** (more common) and **localized neurofibroma** look the same in the orbit. They most often arise from **extraconal sensory branches of V1**, but can be intraconal. They are solitary, well-defined, ovoid masses: **T1 dark, T2 bright** (sometimes with a dark center, the **target sign**), and enhancing.
 
 ### Lacrimal gland tumors
-- **The most common lacrimal gland tumor is lymphoma.** Like inflammation, it enlarges the gland diffusely and **molds to structures like putty**.
+- **The most common lacrimal gland tumor is lymphoma.** Like inflammation, it enlarges the gland diffusely and **molds to structures**.
 - **The most common epithelial tumor is pleomorphic adenoma** (benign mixed tumor); the most common epithelial **malignancy is adenoid cystic carcinoma**.
-- Epithelial tumors are **focal masses from the orbital lobe** that **displace structures like a marble**: they indent the globe, distort muscles, and remodel or destroy bone.
+- Epithelial tumors are **focal masses from the orbital lobe** that **displace structures**: they indent the globe, distort muscles, and remodel or destroy bone.
 - Epithelial tumors are **unilateral**. Bilateral gland enlargement points to inflammatory or lymphoproliferative disease.
 
 <div class="tbl-cap"><b>Table 98.4</b></div>
@@ -500,7 +500,7 @@ A distended vein freely connected to the normal circulation, usually congenital 
 > Orbital varices: delayed-phase axial CT angiogram shows tubular, enhancing dilated veins in both orbits. <span class="fig-src">Core Radiology, p. 779</span>
 
 > [!pearl] Pearl · Crack the Core
-> The most likely varix question: it **distends with provocative maneuvers** (Valsalva, hanging head). It is also the **most common cause of spontaneous orbital hemorrhage**, and it can thrombose and present with pain.
+> Varix **distends with provocative maneuvers** (Valsalva, hanging head). It is also the **most common cause of spontaneous orbital hemorrhage**, and it can thrombose and present with pain.
 
 <div class="tbl-cap"><b>Table 98.6</b></div>
 
@@ -529,7 +529,7 @@ A distended vein freely connected to the normal circulation, usually congenital 
 - It metastasizes most often to the **liver**.
 
 > [!nextstep] Next step · Crack the Core
-> Four ways to ask about uveal melanoma: show the picture (enhancing mass at the back of an adult's eye); ask the most common primary intraocular tumor in adults; the buzzword **"collar button" (mushroom) shape** from breaking through **Bruch's membrane**; or the next step, **liver MRI** for metastases. *Crack the Core calls it the most common intraocular lesion in adults; strictly, metastases are more common, and melanoma is the most common primary.*
+> Uveal melanoma: enhancing mass at the back of an adult's eye; most common primary intraocular tumor in adults; **"collar button" (mushroom) shape** from breaking through **Bruch's membrane**; next step **liver MRI** for metastases. *Crack the Core calls it the most common intraocular lesion in adults; strictly, metastases are more common, and melanoma is the most common primary.*
 
 ### Retinoblastoma
 - **The most common primary intraocular malignancy in children.** Usually presents in the first few years with **leukocoria** (white pupil).
@@ -583,7 +583,7 @@ The embryonic blood supply of the vitreous fails to regress, leading to hemorrha
 > Retinal detachment in the setting of PHPV: axial image of a globe with dense vitreous and a V-shaped detached retina (arrow). <span class="fig-src">Crack the Core, p. 273</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Globe size eliminates distractors.** Retinoblastoma: normal size. Toxocariasis: normal size. Coats: smaller. PHPV: small (term baby). ROP: **bilateral** small (preterm baby). Only retinoblastoma calcifies early.
+> **Globe size:** Retinoblastoma: normal size. Toxocariasis: normal size. Coats: smaller. PHPV: small (term baby). ROP: **bilateral** small (preterm baby). Only retinoblastoma calcifies early.
 
 <div class="tbl-cap"><b>Table 98.7</b></div>
 
@@ -613,7 +613,7 @@ A focal congenital defect, usually from **incomplete closure of the embryonic ch
 Part of the **holoprosencephaly spectrum**: **optic nerve hypoplasia**, **absent septum pellucidum**, and often hypothalamic-pituitary dysfunction. Imaging shows small optic nerves and chiasm, no septum pellucidum, and sometimes an **ectopic posterior pituitary**. **Septo-optic dysplasia plus** adds polymicrogyria and/or **schizencephaly** (a full-thickness cleft connecting the ventricle to the subarachnoid space).
 
 > [!pearl|margin] Pearl · Crack the Core
-> Also called **de Morsier syndrome**. Trivia: associated with **schizencephaly**, and the test can show an **azygos anterior cerebral artery**.
+> Also called **de Morsier syndrome**. Associated with **schizencephaly** and an **azygos anterior cerebral artery**.
 
 ---
 
@@ -661,7 +661,7 @@ Chronic mimics: colobomas and staphylomas (outpouchings), **phthisis bulbi** (a 
 | Common cause | Retinal tear, myopia | **Hypotony after surgery**, trauma |
 
 > [!pearl|margin] Pearl · Crack the Core
-> Retinal detachment looks like a **"V" or "Y"** of lifted retinal leaves with fluid underneath. Causes to know: PHPV, Coats, trauma, sickle cell, and age.
+> Retinal detachment looks like a **"V" or "Y"** of lifted retinal leaves with fluid underneath. Causes: PHPV, Coats, trauma, sickle cell, and age.
 
 ### Vitreous hemorrhage
 Dense posterior segment on CT. Causes: trauma (including **abusive head trauma** in small children), spontaneous vitreous detachment or retinal tear, and retinal neovascularization. **Terson syndrome** is vitreous or retinal hemorrhage from **subarachnoid hemorrhage** (likely from raised intracranial pressure). Mimic: **silicone oil** placed to treat detachment.
@@ -727,4 +727,4 @@ An arteriovenous connection between the carotid circulation and the cavernous si
 
 ---
 
-← [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Face|11.3 Face]] →
+← [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Orbits - Questions|Practice questions]] · [[Head & Neck - Face|11.3 Face]] →

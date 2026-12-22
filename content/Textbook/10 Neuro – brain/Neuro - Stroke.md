@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 3 of 16*
 
-← [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] →
+← [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Stroke - Questions|Practice questions]] · [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Stroke|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Stroke|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Stroke - Questions|Question bank (3)]]
 
 > [!summary] If you remember nothing else
 > - **First job of stroke imaging: exclude hemorrhage before tPA.** Noncontrast CT (or MRI with GRE) does this.
@@ -87,7 +87,7 @@ Two randomized trials, **DAWN** and **DEFUSE 3**, showed benefit from thrombecto
 - **Tmax or TTP:** time from scan start to peak contrast in a voxel. **Delay time (DT)** and **time to drain (TTD)** are similar measures.
 - They are linked by the **central volume principle: CBF = CBV / MTT.**
 
-The physiology: when an artery closes, living but threatened tissue (penumbra) dilates its arterioles and recruits capillaries, so **CBV holds steady or rises** even though flow falls. Dead tissue (core) can't autoregulate, so **CBV falls along with CBF**.
+When an artery closes, living but threatened tissue (penumbra) dilates its arterioles and recruits capillaries, so **CBV holds steady or rises** even though flow falls. Dead tissue (core) can't autoregulate, so **CBV falls along with CBF**.
 
 > [!figure] Figure 86.1
 > ![[CTC2 p229 d1.jpg|520]]
@@ -112,7 +112,7 @@ Thresholds differ between vendors, are still evolving, and apply to the **anteri
 > CT perfusion in an acute left frontal infarct. Top image: CBF map; a focal region in the left frontal lobe (yellow arrow) has markedly decreased CBF, and the larger boxed area in the left ACA and MCA territories has mildly reduced CBF. Middle image: CBV map; the same focal region has matched, markedly reduced CBV (yellow arrow), the infarct core, while CBV in the boxed area is preserved to increased. Bottom image: time-to-drain map (TTD, similar to Tmax), prolonged (red/yellow) throughout the boxed area. The boxed region with reduced CBF, increased CBV, and prolonged TTD is the penumbra. <span class="fig-src">Core Radiology, p. 674</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **TTP is "the opposite of CBF":** less flow means a longer time to reach peak contrast. **MTT = CBV ÷ CBF.** The whole point of perfusion is to separate salvageable penumbra from dead core.
+> **TTP is "the opposite of CBF":** less flow means a longer time to reach peak contrast. **MTT = CBV ÷ CBF.** Perfusion separates salvageable penumbra from dead core.
 
 ---
 
@@ -141,7 +141,7 @@ The border between the **lentiform nucleus** (putamen and globus pallidus) and t
 > Hyperdense artery sign (same patient as above): axial noncontrast CT shows hyperattenuating thrombus in the right proximal middle cerebral artery (arrows). <span class="fig-src">Core Radiology, p. 675</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Early CT stroke signs to name:** **dense MCA** (thrombus in M1 and/or M2), **insular ribbon** (cytotoxic edema in the insula), and **loss of gray-white differentiation** in the basal ganglia/internal capsule and subcortical regions.
+> **Early CT stroke signs:** **dense MCA** (thrombus in M1 and/or M2), **insular ribbon** (cytotoxic edema in the insula), and **loss of gray-white differentiation** in the basal ganglia/internal capsule and subcortical regions.
 
 <div class="tbl-cap"><b>Table 86.3</b></div>
 
@@ -219,7 +219,7 @@ The border between the **lentiform nucleus** (putamen and globus pallidus) and t
 - DWI may stay bright (**T2 shine-through**), while **ADC is normal or bright**.
 
 > [!pearl] Pearl · Crack the Core
-> **Subacute infarct is unique in that it enhances but has no mass effect.** CTC's version of the timing is the **rule of 3s**: enhancement starts at **3 days**, peaks at **3 weeks**, gone by **3 months** (Core Rad's "2-2-2" rule says the same thing with different numbers; either way, think weeks).
+> **Subacute infarct is unique in that it enhances but has no mass effect.** CTC's version of the timing is the **rule of 3s**: enhancement starts at **3 days**, peaks at **3 weeks**, gone by **3 months** (Core Rad: "2-2-2" rule).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Fogging:** around **2–3 weeks** (about day 10 on T2 MRI), edema resolves and the infarct can look **almost normal** on CT or T2. Contrast brings it back into view.
@@ -251,7 +251,7 @@ The border between the **lentiform nucleus** (putamen and globus pallidus) and t
 ## 6. Stroke patterns worth recognizing (CTC)
 *CTC pp. 226–228*
 
-These come from Crack the Core and help you name the mechanism once you've found an infarct (territories are covered in the Neurovascular anatomy note).
+From Crack the Core (territories are covered in the Neurovascular anatomy note).
 
 ### Watershed infarcts
 Infarcts at the **border zones** between territories (ACA–MCA, MCA–PCA, and the deep white matter between superficial and deep MCA branches). Classic causes: **severe hypotension** (shock, cardiac arrest) or **severe carotid stenosis**.
@@ -310,4 +310,4 @@ Infarcts from **dural venous sinus or deep cerebral vein thrombosis**. They **do
 
 ---
 
-← [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] →
+← [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Stroke - Questions|Practice questions]] · [[Neuro - Subarachnoid hemorrhage and aneurysms|10.4 Subarachnoid hemorrhage and aneurysms]] →

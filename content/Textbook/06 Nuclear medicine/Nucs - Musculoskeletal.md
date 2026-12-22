@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-nucs]
 ---
 *Chapter 6 · Nuclear medicine — section 6 of 11*
 
-← [[Nucs - Pulmonary|6.5 Pulmonary]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Kidneys|6.7 Kidneys]] →
+← [[Nucs - Pulmonary|6.5 Pulmonary]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Musculoskeletal - Questions|Practice questions]] · [[Nucs - Kidneys|6.7 Kidneys]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Nuclear Medicine]] · Index: [[Catalog/CR 06 - Nuclear and Molecular Imaging#Musculoskeletal|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Nuclear Medicine]] · Index: [[Catalog/CR 06 - Nuclear and Molecular Imaging#Musculoskeletal|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine|CTC]] · Questions: [[Nucs - Musculoskeletal - Questions|Question bank (5)]]
 
 > [!summary] If you remember nothing else
 > - **Tc-99m MDP binds hydroxyapatite by chemisorption**, in proportion to **osteoblastic activity** (and blood flow). About 20 mCi, image at 2–4 hours. **Pure lytic and marrow-based tumors (myeloma, RCC, thyroid, neuroblastoma, lymphoma) can be cold or missed.**
@@ -43,7 +43,7 @@ cssclasses: [textbook, sys-nucs]
 *Core Rad p. 471 · CTC pp. 496–497, 504–505*
 
 ### Tc-99m MDP and HDP
-**MDP (methylene diphosphonate)** and **HDP** are technetium-labeled **diphosphonates** (phosphate analogs). They deposit by **chemisorption** onto the mineral (hydroxyapatite) phase of bone. CTC points out that the exam may call this "physicochemical adsorption."
+**MDP (methylene diphosphonate)** and **HDP** are technetium-labeled **diphosphonates** (phosphate analogs). They deposit by **chemisorption** onto the mineral (hydroxyapatite) phase of bone. CTC: also called "physicochemical adsorption."
 
 - Uptake depends mainly on **osteoblastic activity**, and to a lesser degree on **blood flow**. That is why a purely lytic lesion can be cold.
 - About **20 mCi** (CTC: 15–25 mCi) is injected and imaging is done **2–4 hours later**, after tracer clears from the soft tissues. **Good renal function** is what clears the soft tissues.
@@ -56,7 +56,7 @@ cssclasses: [textbook, sys-nucs]
 > MDP localizes at the mineralization front of bone (osteoid) next to the osteoblasts (arrow), not where the osteoclasts are resorbing bone. <span class="fig-src">Crack the Core, p. 496</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **MDP and HDP are both bone agents.** Don't be thrown if the question says HDP.
+> **MDP and HDP are both bone agents.**
 
 > [!figure] Figure 53.2
 > ![[CR p471 fig1.jpg|520]]
@@ -116,7 +116,7 @@ F-18 sodium fluoride is also a bone agent. It looks far cleaner and more sensiti
 ## 2. Metastases and abnormal distribution
 *Core Rad pp. 471–472 · CTC pp. 498, 500–501, 504*
 
-Increased uptake just means bone turnover, so it is nonspecific: metastases, arthritis (classically the shoulder) and healing fractures (classically ribs) all light up. The pattern is what tells you how worried to be.
+Increased uptake means bone turnover, so it is nonspecific: metastases, arthritis (classically the shoulder) and healing fractures (classically ribs) all light up. The pattern determines the level of concern.
 
 ### Patterns with a LOW probability of metastasis (in a patient with known cancer)
 - A **single rib focus** is malignant only about **10%** of the time.
@@ -130,7 +130,7 @@ Increased uptake just means bone turnover, so it is nonspecific: metastases, art
 - **Multifocal uptake in nonadjacent ribs**, especially with lesions elsewhere.
 - A **single photopenic lesion** in a patient with cancer (especially **neuroblastoma, RCC, thyroid cancer**) is metastasis about **80%** of the time.
 - Vertebral uptake that extends into the **pedicle or posterior elements**.
-- The classic picture: **multiple, randomly scattered hot lesions of different sizes and shapes**.
+- **Multiple, randomly scattered hot lesions of different sizes and shapes**.
 
 > [!pearl] Pearl · Crack the Core
 > **Only 15–20% of patients with bone metastases have a single lesion**, most often in the **spine**. So a single hot spot is usually benign (about 80%). The classic exception is the **solitary sternal lesion in breast cancer** (about 80% metastasis).
@@ -198,7 +198,7 @@ Bone forming in soft tissue after muscle injury. The bone scan is used to see wh
 ## 3. Superscan
 *Core Rad pp. 472–473 · CTC p. 502*
 
-A **superscan** is diffusely increased skeletal uptake. Because all the tracer goes to bone, it can look deceptively *normal* at first glance. **The clue is faint or absent kidneys** (and little soft-tissue activity).
+A **superscan** is diffusely increased skeletal uptake. Because all the tracer goes to bone, it can look *normal* at first glance. **The clue is faint or absent kidneys** (and little soft-tissue activity).
 
 > [!figure] Figure 53.4
 > ![[CR p472 fig1.jpg|520]]
@@ -230,14 +230,14 @@ A **superscan** is diffusely increased skeletal uptake. Because all the tracer g
 | Kidneys | Faint or absent | Faint or absent |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Don't get tricked:** a bone scan with "no kidneys" may just be a **horseshoe or pelvic kidney** hidden in the pelvis. Next step: **check prior CT** for the anatomy. And if they show you a metabolic superscan, the answer is usually **hyperparathyroidism**, not Paget.
+> A bone scan with "no kidneys" may just be a **horseshoe or pelvic kidney** hidden in the pelvis. Next step: **check prior CT** for the anatomy. A metabolic superscan is usually **hyperparathyroidism**, not Paget.
 
 ---
 
 ## 4. Primary bone tumors
 *Core Rad p. 473 · CTC pp. 500, 503*
 
-Bone only knows one response to injury: make bone. So **benign and malignant** tumors can both be hot.
+**Benign and malignant** tumors can both be hot.
 
 - **Osteosarcoma:** markedly increased uptake, often with increased uptake in the **whole affected limb** (hyperemia). Can have hot **lung metastases**.
 - **Ewing sarcoma:** intense, homogeneous activity. It can be **positive on all three phases**, mimicking osteomyelitis.
@@ -423,7 +423,7 @@ The bone scan shows **intense uptake through the whole involved bone**, usually 
 - **Malignant degeneration** to **osteosarcoma** is a complication. A **focal cold area** inside pagetic bone suggests necrosis in a sarcoma; this is easiest to see on serial studies.
 
 > [!pearl] Pearl · Crack the Core
-> **Paget is shown five classic ways:** a hot enlarged **femur**, hot enlarged **pelvis**, hot **skull**, a hot expanded **whole vertebra** (body **and** posterior elements), or a metabolic superscan. Paget mostly affects older patients (about 8% at age 80).
+> **Paget, five classic appearances:** a hot enlarged **femur**, hot enlarged **pelvis**, hot **skull**, a hot expanded **whole vertebra** (body **and** posterior elements), or a metabolic superscan. Paget mostly affects older patients (about 8% at age 80).
 
 <div class="tbl-cap"><b>Table 53.8</b></div>
 
@@ -471,4 +471,4 @@ Persistent pain, tenderness, and swelling, often after **minor trauma** (CTC add
 
 ---
 
-← [[Nucs - Pulmonary|6.5 Pulmonary]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Kidneys|6.7 Kidneys]] →
+← [[Nucs - Pulmonary|6.5 Pulmonary]] · [[Textbook/index|Contents]] · [[Textbook/06 Nuclear medicine/index|Chapter 6]] · [[Nucs - Musculoskeletal - Questions|Practice questions]] · [[Nucs - Kidneys|6.7 Kidneys]] →

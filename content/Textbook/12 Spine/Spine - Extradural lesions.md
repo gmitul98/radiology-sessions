@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 3 of 8*
 
-← [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Degenerative spine|12.4 Degenerative spine]] →
+← [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Extradural lesions - Questions|Practice questions]] · [[Spine - Degenerative spine|12.4 Degenerative spine]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Extradural lesions|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#21 Cord Pathology|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Extradural lesions|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#21 Cord Pathology|CTC]] · Questions: [[Spine - Extradural lesions - Questions|Question bank (10)]]
 
 > [!summary] If you remember nothing else
 > - **The most common extradural lesion is degenerative** (disc, osteophyte). An odd-looking extradural mass in the canal is most likely a **sequestered disc fragment**; it doesn't enhance centrally, tumors do.
@@ -52,7 +52,7 @@ cssclasses: [textbook, sys-spine]
 > The three compartments on axial drawings. The extradural lesion (right) sits outside the dura and indents the whole thecal sac; its differential is disc disease (most common), bone tumors, mets, and lymphoma. <span class="fig-src">Crack the Core, p. 297</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Epidural lipomatosis** is overgrowth of the epidural fat that squeezes the thecal sac (a "Y-shaped" sac in the lumbar spine). The giveaway in the question stem is a patient **on corticosteroids**. Normally the cervical epidural space is mostly venous plexus, while the lumbar space has fat in front of and behind the sac.
+> **Epidural lipomatosis** is overgrowth of the epidural fat that squeezes the thecal sac (a "Y-shaped" sac in the lumbar spine). Classic patient: **on corticosteroids**. Normally the cervical epidural space is mostly venous plexus, while the lumbar space has fat in front of and behind the sac.
 
 ---
 
@@ -71,7 +71,7 @@ cssclasses: [textbook, sys-spine]
 - **Diffuse T1 darkening** is abnormal but nonspecific: **leukemia, lymphoma, myelofibrosis, HIV**, or idiopathic. (Marrow reconversion in anemia, smokers, and athletes can also do this.)
 
 > [!pearl] Pearl · Crack the Core
-> **Mets: think multiple T1-dark lesions.** Cortical breakthrough and a paravertebral soft tissue component help. Classic offenders: **prostate, breast, lung, lymphoma, and myeloma.** **Leukemia** is a favorite: diffusely, homogeneously dark marrow on T1 from loss of the normal fatty marrow.
+> **Mets: think multiple T1-dark lesions.** Cortical breakthrough and a paravertebral soft tissue component help. Classic offenders: **prostate, breast, lung, lymphoma, and myeloma.** **Leukemia**: diffusely, homogeneously dark marrow on T1 from loss of the normal fatty marrow.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Vertebra plana** (a pancake-flat vertebral body): in a child say **eosinophilic granuloma** (neuroblastoma met is the alternative); in an adult say **mets or myeloma**.
@@ -151,13 +151,13 @@ A benign but aggressive tumor that **rarely** occurs in the spine (body or poste
 > In the spine, **75% are in the posterior elements** and they are rare after 30. The nidus is T2 bright and enhances, and there's **a lot of edema for the size of the lesion**. A spinal osteoid osteoma classically causes a **painful scoliosis concave toward the lesion** (convexity pointing away). Radiofrequency ablation is an option, but it's avoided within about 1 cm of a nerve.
 
 ### Osteoblastoma
-The bigger sibling of osteoid osteoma (over **1.5–2 cm**), very often in the **posterior elements**, especially the **cervical** spine, in patients under 30.
+Larger version of osteoid osteoma (over **1.5–2 cm**), very often in the **posterior elements**, especially the **cervical** spine, in patients under 30.
 
 ### Osteosarcoma
 A malignant tumor that typically makes **osteoid matrix**.
 
 ### Giant cell tumor (CTC)
-Common in the **sacrum** but rare elsewhere in the spine, and not seen in young children. The exam picture is a **lytic, expansile sacral lesion without a sclerotic rim**.
+Common in the **sacrum** but rare elsewhere in the spine, and not seen in young children. Classic: a **lytic, expansile sacral lesion without a sclerotic rim**.
 
 <div class="tbl-cap"><b>Table 110.3</b></div>
 
@@ -199,7 +199,7 @@ Common in the **sacrum** but rare elsewhere in the spine, and not seen in young 
 *Core Rad p. 880 · CTC p. 285*
 
 ### Disc degeneration and the sequestered fragment
-- Bulges and protrusions are rarely a diagnostic dilemma, though describing them correctly takes care (see the degenerative spine note).
+- Bulges and protrusions are rarely a diagnostic dilemma (see the degenerative spine note).
 - Sometimes a **sequestered disc fragment** looks like an extradural mass. Because odd-looking disc fragments are **far more common than extradural tumors**, an extradural mass in the canal is **most likely a sequestered disc fragment**.
 - **Give contrast if unsure:** a disc fragment generally **doesn't enhance** (maybe a thin rim), while a tumor typically does.
 
@@ -241,4 +241,4 @@ Infection (discitis/osteomyelitis, epidural abscess) and epidural hematoma also 
 
 ---
 
-← [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Degenerative spine|12.4 Degenerative spine]] →
+← [[Spine - Intradural extramedullary lesions|12.2 Intradural extramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Extradural lesions - Questions|Practice questions]] · [[Spine - Degenerative spine|12.4 Degenerative spine]] →

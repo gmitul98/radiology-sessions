@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 1 of 9*
 
-← [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric chest|14.2 Pediatric chest]] →
+← [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric airway - Questions|Practice questions]] · [[Peds - Pediatric chest|14.2 Pediatric chest]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Airway|Core Rad]] · [[Catalog/CTC1 - Pediatrics#4 Airway|CTC airway]] · [[Catalog/CTC1 - Pediatrics#3 Head & Neck - Select Topics|CTC head and neck]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Airway|Core Rad]] · [[Catalog/CTC1 - Pediatrics#4 Airway|CTC airway]] · [[Catalog/CTC1 - Pediatrics#3 Head & Neck - Select Topics|CTC head and neck]] · Questions: [[Peds - Pediatric airway - Questions|Question bank (15)]]
 
 > [!summary] If you remember nothing else
 > - **Croup = steeple sign** (symmetric loss of subglottic shouldering on the frontal view), viral (parainfluenza), 6 months–3/4 years. **Subglottic hemangioma = asymmetric** subglottic narrowing.
@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-peds]
 *Core Rad p. 1085 · CTC p. 178*
 
 ### Anatomy and where each disease lives
-The lateral neck radiograph is the workhorse for a child with noisy breathing. Learn the landmarks from top to bottom: nasopharynx and **adenoids**, uvula, oropharynx, **prevertebral soft tissues**, vallecula, **epiglottis**, **aryepiglottic folds**, pyriform sinuses, and the **subglottic trachea**. Each landmark has its own classic disease:
+Lateral neck landmarks from top to bottom: nasopharynx and **adenoids**, uvula, oropharynx, **prevertebral soft tissues**, vallecula, **epiglottis**, **aryepiglottic folds**, pyriform sinuses, and the **subglottic trachea**. Each landmark has its own classic disease:
 
 - Adenoids → adenoidal hypertrophy
 - Prevertebral soft tissues → retropharyngeal abscess
@@ -53,7 +53,7 @@ The lateral neck radiograph is the workhorse for a child with noisy breathing. L
 >
 > Normal lateral neck radiograph (left image) and the same image labeled (right image), with normal anatomy in blue and the disease associated with each structure in red: adenoidal hypertrophy, retropharyngeal abscess, epiglottitis (thumbprint sign), membranous croup, and croup (steeple sign on the frontal view). <span class="fig-src">Core Radiology, p. 1085</span>
 
-Crack the Core boils the lateral view down to four "too big" things:
+Crack the Core's four "too big" things on the lateral view:
 
 > [!figure] Figure 134.2
 > ![[CTC1 p178 d2 crop.jpg|520]]
@@ -70,7 +70,7 @@ Crack the Core boils the lateral view down to four "too big" things:
 
 Upper airway obstruction above the trachea can be congenital, neoplastic, or infectious. It is also sorted by level: **nasopharyngeal** (choanal atresia, rhabdomyosarcoma, adenoidal hypertrophy) or **oropharyngeal** (peritonsillar abscess, thyroglossal duct cyst).
 
-Two congenital nasal problems are easy to mix up, so first get the anatomy straight. The **pyriform aperture** is the bony opening at the *front* of the nose, between the maxillary nasal processes. The **posterior choanae** are the openings at the *back* of the nasal cavity, into the nasopharynx.
+The **pyriform aperture** is the bony opening at the *front* of the nose, between the maxillary nasal processes. The **posterior choanae** are the openings at the *back* of the nasal cavity, into the nasopharynx.
 
 > [!figure] Figure 134.3
 > ![[CTC1 p167 d1 crop.jpg|520]]
@@ -96,7 +96,7 @@ Congenital closure of the posterior choanae. Neonates are obligate nose breather
 > Choanal atresia: the back of the nasal cavity is blocked (circled), so an NG tube (arrow) can't pass into the nasopharynx. <span class="fig-src">Crack the Core, p. 168</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Can't pass an NG tube" or "cyanosis that gets better when the baby cries" = choanal atresia.** The syndrome they want is **CHARGE**.
+> **"Can't pass an NG tube" or "cyanosis that gets better when the baby cries" = choanal atresia.** Association: **CHARGE**.
 
 ### Pyriform aperture stenosis (PAS)
 Rare but potentially lethal, and it **mimics choanal atresia** clinically. The medial nasal processes of the maxilla fuse early and overgrow, so the *front* of the nose is narrowed.
@@ -115,7 +115,7 @@ Rare but potentially lethal, and it **mimics choanal atresia** clinically. The m
 > Pyriform aperture stenosis: the nasal processes bow inward at the front of the nose (arrows, top), with a single central mega-incisor (bottom). <span class="fig-src">Crack the Core, p. 167</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pyriform aperture stenosis + mega-incisor → image the brain.** The testable link is to holoprosencephaly and hypothalamic-pituitary axis problems ("face predicts brain").
+> **Pyriform aperture stenosis + mega-incisor → image the brain.** Linked to holoprosencephaly and hypothalamic-pituitary axis problems ("face predicts brain").
 
 <div class="tbl-cap"><b>Table 134.1</b></div>
 
@@ -170,7 +170,7 @@ Croup is a **clinical diagnosis**. Neck films are done to look for *something el
 > Steeple sign in croup: frontal radiograph shows symmetric narrowing of the subglottic trachea and loss of the normal shouldering (arrows), simulating a steeple. <span class="fig-src">Core Radiology, p. 1087</span>
 
 > [!pearl] Pearl · Crack the Core
-> If they show it, the **steeple sign** is the finding, but questions more often ask **facts: age (~1 year) and cause (parainfluenza)**. Remember the film is taken to exclude other causes, not to diagnose croup.
+> **Steeple sign**; key facts: **age (~1 year) and cause (parainfluenza)**. The film is taken to exclude other causes, not to diagnose croup.
 
 ### Epiglottitis
 Infectious swelling of the epiglottis, classically from ***Haemophilus influenzae***. It is now rare thanks to Hib vaccination, but it is a **true emergency** because the airway can close without warning.
@@ -244,7 +244,7 @@ A benign vascular tumor that causes stridor in **infancy**. It is the **most com
 > Frontal neck gamesmanship: croup narrows both subglottic shoulders symmetrically (1, steeple), while subglottic hemangioma takes out just one side (2). <span class="fig-src">Crack the Core, p. 178</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **On the frontal neck film there are only two things to think about: croup and subglottic hemangioma.** Tell them apart by the shoulders. If you can't, let the history decide: cough and fever → croup.
+> **Frontal neck film: croup vs subglottic hemangioma.** Tell them apart by the shoulders; otherwise by history: cough and fever → croup.
 
 <div class="tbl-cap"><b>Table 134.4</b></div>
 
@@ -255,10 +255,10 @@ A benign vascular tumor that causes stridor in **infancy**. It is the **most com
 | Clues | Barky cough, fever, viral prodrome | Skin hemangiomas, PHACES |
 
 ### Laryngeal papillomatosis
-**HPV** infection (usually perinatal, from the birth canal) causes many nodules in the larynx and thick, nodular vocal cords. It raises the risk of **laryngeal squamous cell carcinoma**, much like HPV and cervical cancer. Papillomas often **seed the lungs**, making **multiple nodules that cavitate**, and those nodules can also turn into SCC.
+**HPV** infection (usually perinatal, from the birth canal) causes many nodules in the larynx and thick, nodular vocal cords. It raises the risk of **laryngeal squamous cell carcinoma**. Papillomas often **seed the lungs**, making **multiple nodules that cavitate**, and those nodules can also turn into SCC.
 
 > [!pearl] Pearl · Crack the Core
-> **Grape-like lobulated mass in the airway + lungs full of solid and cavitary nodules = papillomatosis (HPV).** Because the lesions are multiple, expect **multiple areas of air trapping or atelectasis**, more than a single foreign body or carcinoid would cause. Testable trivia: **~2% risk of SCC**, and instrumentation can spread them.
+> **Grape-like lobulated mass in the airway + lungs full of solid and cavitary nodules = papillomatosis (HPV).** Because the lesions are multiple, expect **multiple areas of air trapping or atelectasis**, more than a single foreign body or carcinoid would cause. **~2% risk of SCC**, and instrumentation can spread them.
 
 ### Tracheobronchomalacia
 Weak tracheal or bronchial cartilage lets the airway **collapse too much on expiration**. It can be congenital or acquired (after intubation, infection, chronic inflammation).
@@ -272,7 +272,7 @@ Weak tracheal or bronchial cartilage lets the airway **collapse too much on expi
 >
 > Tracheomalacia: inspiratory CT (top image) shows the normal, slightly ovoid trachea. Expiratory CT (bottom image) in the same patient shows excessive tracheal collapse (arrow). This example is from an adult with mild emphysema. <span class="fig-src">Core Radiology, p. 1089</span>
 
-The TEF connection is worth seeing once. Crack the Core's drawings of the main types:
+Crack the Core's drawings of the main TEF types:
 
 > [!figure] Figure 134.16
 > ![[CTC1 p196 d1 crop.jpg|520]]
@@ -297,7 +297,7 @@ A rare defect between the posterior larynx and the esophagus. The classic swallo
 ## 5. Aspirated foreign body
 *Core Rad p. 1090 · CTC pp. 190, 197*
 
-Most aspirated foreign bodies (crayons, green beans, peanuts) are **radiolucent**, so you have to find them by their effect: **air trapping**. The obstructed lung is lucent and hyperinflated, and there may be atelectasis beyond the object.
+Most aspirated foreign bodies (crayons, green beans, peanuts) are **radiolucent**, so they are found by their effect: **air trapping**. The obstructed lung is lucent and hyperinflated, and there may be atelectasis beyond the object.
 
 - **Decubitus films:** the dependent lung should get smaller and denser. If the **dependent lung stays expanded and lucent**, it is trapping air.
 - **Expiratory films or fluoroscopy:** the obstructed lung stays big and lucent, and the **mediastinum shifts away from the affected side** on expiration.
@@ -310,7 +310,7 @@ Most aspirated foreign bodies (crayons, green beans, peanuts) are **radiolucent*
 > [!pearl] Pearl · Crack the Core
 > **A normal inspiratory chest film means nothing** for a suspected aspirated foreign body. Get expiratory or decubitus views: normally the down lung turns white; if it stays black, there's air trapping.
 
-Swallowed objects stuck in the esophagus can also compress the trachea. Crack the Core's trick for "where is the coin":
+Swallowed objects stuck in the esophagus can also compress the trachea. Crack the Core on where the coin is:
 
 > [!figure] Figure 134.18
 > ![[CTC1 p197 d1 crop.jpg|520]]
@@ -366,7 +366,7 @@ The **most common aortic arch anomaly**, and it is **not a ring** because the li
 > Kommerell diverticulum (K) on axial CT: the dilated origin of the aberrant subclavian artery sits behind the esophagus (E) and trachea (T). <span class="fig-src">Crack the Core, p. 199</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Most common SYMPTOMATIC ring = double aortic arch. Most common arch ANOMALY = left arch with aberrant right subclavian** (usually asymptomatic). Fancy Latin for its symptom, **dysphagia lusoria**, makes it high yield.
+> **Most common SYMPTOMATIC ring = double aortic arch. Most common arch ANOMALY = left arch with aberrant right subclavian** (usually asymptomatic). Symptom: **dysphagia lusoria**.
 
 ### Pulmonary sling
 The **left pulmonary artery arises from the right pulmonary artery** and crosses back to the left **between the trachea and esophagus**. It usually traps just the trachea, sometimes the bronchus intermedius too.
@@ -381,7 +381,7 @@ The **left pulmonary artery arises from the right pulmonary artery** and crosses
 > Pulmonary sling on the same lateral drawing: the anomalous artery runs between the trachea (black, in front) and the barium-filled esophagus (white, behind), indenting the back of the trachea and the front of the esophagus. <span class="fig-src">Crack the Core, p. 199</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The only variant that runs between the esophagus and trachea = pulmonary sling.** The classic question is its link with **tracheal stenosis** from complete rings, which is primary and not just from compression. Also associated: hypoplastic right lung, horseshoe lung, TE fistula, imperforate anus.
+> **The only variant that runs between the esophagus and trachea = pulmonary sling.** Linked with **tracheal stenosis** from complete rings, which is primary and not just from compression. Also associated: hypoplastic right lung, horseshoe lung, TE fistula, imperforate anus.
 
 ### Innominate artery syndrome
 In infants, a large thymus can push the normal innominate artery against the **front of the trachea**. This is **not a vascular ring**, and whether it causes real breathing trouble is controversial. On the lateral view there is an anterior tracheal indentation with a normal esophagus.
@@ -429,4 +429,4 @@ The first two look **identical** on the lateral esophagram, so CT or MRI is need
 
 ---
 
-← [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric chest|14.2 Pediatric chest]] →
+← [[MSK - Rare bone, marrow and calcification entities|13.20 Rare bone, marrow and calcification entities]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric airway - Questions|Practice questions]] · [[Peds - Pediatric chest|14.2 Pediatric chest]] →

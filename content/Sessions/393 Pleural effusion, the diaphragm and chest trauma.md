@@ -7,158 +7,163 @@ id: M029
 system: Thoracic
 topics: ["Pleural effusion", "Diaphragm (CTC)", "Pneumothorax and chest trauma"]
 parts: [B734, B735, S32]
-minutes: 16
+minutes: 11
 knowledge: "[[Thoracic - Pleura]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Pleural effusion, the diaphragm and chest trauma
+# Chest: Pleural effusion, diaphragm, chest trauma
 
-⏱ about 16 minutes · Session 393 of 398 · Thu Jun 29, 2028 · Full notes: [[Thoracic - Pleura#3. Pleural effusion|Pleural effusion]] · [[Thoracic - Pleura#4. Diaphragm (CTC)|Diaphragm]] · [[Thoracic - Pleura#5. Chest trauma (CTC)|Chest trauma]]
+Session 393 of 398 · Thu Jun 29, 2028 · ~11 min · Notes: [[Thoracic - Pleura#3. Pleural effusion|Pleural effusion]] · [[Thoracic - Pleura#4. Diaphragm (CTC)|Diaphragm]] · [[Thoracic - Pleura#5. Chest trauma (CTC)|Chest trauma]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Everything at the lung base and pleura is a question of **where fluid, air or organs go, and what that position tells you**.
-
-- **Fluid** sinks, hides under the lung or in a fissure, and on imaging alone **can't be called a transudate or an exudate**.
-- **Diaphragm** problems come down to **which side and which direction**: Bochdalek back and left, Morgagni front and right, trauma tears on the left, and a paralyzed dome that moves the wrong way.
-- **Air** rises in the patient's position, so where you look for a pneumothorax depends on **how the film was taken**; air in the mediastinum is told apart from the pericardium by its **upper edge**.
-
-> [!tip] Crack the Core
-> Roughly **175 mL** is needed before the lateral costophrenic angle blunts on a frontal film, but about **75 mL** already shows in the posterior sulcus on the lateral view. The lung next to an effusion collapses passively (relaxation atelectasis).
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Pleural effusion (about 3 min)
+## Pleural effusion
 
-Fluid in the pleural space is either a **transudate**, where the pleura is healthy and the pressures are off (heart failure, low protein, nephrotic syndrome), or an **exudate**, where the pleura itself is sick and its capillaries leak (pneumonia, empyema, TB, tumor, rheumatoid arthritis). **Imaging cannot separate the two.** That answer comes from a tap and the Light criteria.
-
-What imaging *can* do is find small or hidden fluid and spot the special types: subpulmonic, fissural, chylous and infected (these are compared in the lookalike table below).
-
-### The duct you should be able to trace
-
-The **thoracic duct** begins at the **cisterna chyli** in the upper abdomen and empties at the **left venous angle**, where the left subclavian and internal jugular veins join to form the left brachiocephalic vein. An injury anywhere along that course during chest or esophageal surgery can leak chyle into the pleura. Surgery is the most common cause of chylothorax; tumor blocking the duct and **LAM** are others.
+- **Transudate**: hydrostatic/oncotic imbalance (CHF, low protein, nephrotic)
+- **Exudate**: leaky pleura (parapneumonic, empyema, TB, mesothelioma, mets, RA/CVD)
+- Imaging cannot separate → thoracentesis (Light criteria)
+- **Subpulmonic**: right → peak shifted laterally; left → ↑ gastric bubble–lung gap; confirm with decubitus
+- **Encysted (fissural)**: oval pseudotumor, resolves with diuresis
+- **Chylothorax**: mostly iatrogenic duct injury; tumor; LAM. Duct: cisterna chyli → left venous angle
+- **Empyema**: lentiform, split enhancing pleura, septations/gas → chest tube
 
 > [!tip] Crack the Core
-> **Young woman, thin-walled lung cysts, chylous effusion: LAM.** A new milky effusion after esophagectomy is a thoracic duct injury.
+> ~175 mL blunts frontal CP angle; ~75 mL on lateral; relaxation atelectasis
+
+> [!tip] Crack the Core
+> Young woman + thin-walled cysts + chylothorax = LAM; post-esophagectomy chylothorax = duct injury
 
 ---
 
-## The diaphragm (about 3 min)
+## Diaphragm
 
-Below the effusion sits the diaphragm. Remember that the **right hemidiaphragm is normally the higher one**, so a high left side deserves a second look.
+| | Bochdalek | Morgagni | Traumatic rupture |
+| --- | --- | --- | --- |
+| Position | Posterior | Anterior | Posterolateral, radial |
+| Side | Left | Right | Left (3:1) |
+| Patient | Newborn | Adult, incidental | Blunt trauma |
 
-- **Congenital hernias:** **Bochdalek** is **posterior**, usually **left**, the common congenital type, classically a newborn. **Morgagni** is **anterior**, usually **right**, small, and an incidental finding in an adult.
-- **Traumatic rupture** favors the **left about 3 times as often**, because the liver cushions the right; the tear is long and radial, posterolateral.
-- **Paralysis:** about **70% of cases are idiopathic** in practice. On a test, though, the expected answer is a tumor pressing on the **phrenic nerve**, usually lung cancer, sometimes a thymoma or other mediastinal mass. So with an unexplained raised hemidiaphragm, trace the phrenic nerve down the mediastinum.
+- **Paralysis**: ~70% idiopathic; exam answer = phrenic nerve compression (lung cancer, thymoma, mediastinal mass)
+- Right normally higher → high left deserves a look
+- Sniff test: paradoxical upward motion
 
 > [!tip] Crack the Core
-> On a **sniff test**, a paralyzed hemidiaphragm moves **upward** when the patient sniffs, the opposite of normal. If the patient is also newly hoarse, check the **aortopulmonary window** for a mass catching both the left recurrent laryngeal and the phrenic nerve.
+> Sniff test paradox + new hoarseness → AP window mass (left RLN + phrenic)
 
 ---
 
-## Pneumothorax and chest trauma (about 4 min)
+## Chest trauma
 
-### Finding the air
-
-- **Upright:** a pneumothorax sits at the **apex**. The hard rule is a **thin visceral pleural line**; absent lung markings beyond it is only a soft rule. Don't mistake the scapular edge.
-- **Supine** (most trauma films): air collects **in front and at the base**, giving an abnormally **deep, lucent costophrenic angle**.
+**Diaphragmatic injury**: left 3×; radial, over 10 cm, posterolateral; **collar sign**; **dependent viscera sign**
 
 > [!tip] Crack the Core
-> **Supine trauma film + deep, lucent costophrenic angle = deep sulcus sign = pneumothorax.** Tension is a clinical diagnosis; on the film look for **mediastinal shift** away and a **flattened or inverted hemidiaphragm**.
+> Post-trauma "high hemidiaphragm" may be stomach/bowel in chest
 
-**Pneumomediastinum** comes from the **Macklin effect** (alveolar rupture tracking along bronchovascular sheaths), or from a torn trachea or esophagus. Vomiting plus chest pain plus mediastinal air means **Boerhaave** until proven otherwise.
-
-> [!tip] Crack the Core
-> **An airway tear near the carina causes pneumomediastinum, not pneumothorax.** A **pneumothorax that persists despite a working chest tube**, with a "fallen lung" sinking away from the hilum, suggests a bronchial tear.
-
-### Diaphragmatic rupture on CT
-
-Two signs: the **collar sign** (organ pinched where it passes through the tear) and the **dependent viscera sign** (organ lying against the posterior ribs with no lung behind it).
+**Tracheobronchial**: penetrating → cervical trachea; blunt → within 2–2.5 cm of carina; cartilage–membrane junction
 
 > [!tip] Crack the Core
-> After trauma, a "high left hemidiaphragm" may really be **stomach or bowel in the chest**. Look for the collar and dependent viscera signs.
+> Near-carina tear → pneumomediastinum, not PTX; persistent PTX despite working tube + fallen lung → bronchial tear
 
-### Contusion or laceration?
+- **Pneumomediastinum**: Macklin (commonest in trauma), trachea, esophagus
+- **Boerhaave**: vomiting → distal, usually left esophageal tear; Hamman crunch
+
+> [!tip] Crack the Core
+> Vomiting + chest pain + pneumomediastinum → water-soluble esophagram
+
+| | Pneumomediastinum | Pneumopericardium |
+| --- | --- | --- |
+| Upper extent | Above great vessels into neck | Stops at pericardial reflection |
+| Shifts with position | Little | Yes |
+| Causes | Macklin, airway/esophageal tear, barotrauma | PEEP, surgery, penetrating trauma |
+
+- **Flail chest**: ≥3 ribs each broken in 2 places, or over 5 adjacent; paradoxical motion
+- **Hemothorax**: ~35–70 HU
+- **PTX upright**: apex; visceral pleural line (hard rule); scapula mimic
+- **PTX supine**: anterior/basal; **deep sulcus sign**
+- **Tension**: mediastinal shift away; flat/inverted hemidiaphragm; needle 2nd ICS MCL → tube
+
+> [!tip] Crack the Core
+> Supine deep lucent CP angle = deep sulcus = PTX; tension clinical; shift + flattened/inverted diaphragm
+
+- **Extrapleural hematoma**: parietal pleura intact; extrapleural fat displaced inward; persists despite tube; biconvex → arterial, may expand
+
+> [!tip] Crack the Core
+> Collection persisting despite tube + displaced extrapleural fat = extrapleural hematoma
 
 ![[CTC1 p110 d1.jpg|520]]
 
-> **Crack the Core, p. 110:** Top: contusion, patchy peripheral consolidation with subpleural sparing. Bottom: laceration, air-filled cavities and air–fluid levels (traumatic pneumatoceles).
+- Top: contusion (subpleural sparing); bottom: laceration (pneumatoceles, air–fluid levels)
 
-A **contusion** appears within 6 hours and clears in about 72 hours. A **laceration** lasts weeks to months.
+*CTC1 p110*
 
-**Fat embolism syndrome** is the other trauma pattern to know: a day or two after a long-bone fracture, confusion, hypoxia, petechiae and diffuse ground glass, with no clot on CTA.
-
----
-
-## Lookalikes (about 4 min)
-
-### Fluid and air: where is it?
-
-Cover the right two columns and name the pattern, then check.
-
-| Image | Diagnosis | What gives it away |
+| | Contusion | Laceration |
 | --- | --- | --- |
-| ![[CTC1 p101 d1.jpg\|240]] | **Subpulmonic effusion** | Fluid under the lung base mimics a high diaphragm. Right: the apparent dome peaks too far **laterally**. Left: the **gap between the gastric bubble and the lung** widens. |
-| ![[CTC1 p101 d1.jpg\|240]] | **Encysted (fissural) effusion** | Far-right panel: an oval density lying in a fissure, the "pseudotumor" that vanishes after diuresis. |
-| — | **Chylothorax** | Milky fluid from a damaged **thoracic duct**, usually after surgery; also tumor blocking the duct, or **LAM**. |
-| — | **Empyema** | Lens-shaped, asymmetric collection with **split, enhancing pleura**, septations or gas. Needs a chest tube. |
-| — | **Transudate from heart failure** | Usually bilateral with other signs of failure, but on imaging alone it cannot be proven a transudate. |
-| — | **Pneumothorax (upright)** | **Thin visceral pleural line curving at the apex.** |
-| — | **Deep sulcus sign (supine)** | **Deep, lucent costophrenic angle** from air collecting anteriorly and at the base. |
-| ![[CTC1 p108 d1.jpg\|240]] | **Pneumomediastinum** | Air **outlining the mediastinum and heart border**. |
-| ![[CTC1 p108 d2.jpg\|240]] | **Pneumomediastinum vs pneumopericardium** | Pneumomediastinum (left) **runs above the great vessels into the neck**. Pneumopericardium (right) **stops at the pericardial reflection** and shifts with position. |
-| ![[CTC1 p109 d1.jpg\|240]] | **Extrapleural hematoma** | Chest wall collection with the **extrapleural fat pushed inward** (arrows). Persists despite a chest tube, because the blood is outside the pleura. |
+| Path | Alveolar hemorrhage | Torn parenchyma |
+| Look | Ill-defined, non-segmental, subpleural sparing | Cavity, air–fluid level |
+| Time | Under 6 h → gone ~72 h | Weeks–months |
 
-*Images: Crack the Core Vol 1, pp. 101 (one diagram, two different panels) and 108–109.*
+- **Fat embolism**: long-bone fracture/rod; 1–2 d; dyspnea, confusion, petechiae; GGO, clean CTA; resolves 1–3 wk
+- **Hemopericardium** after trauma → suggest blunt cardiac injury
 
-### Things at the diaphragm
+> [!tip] Crack the Core
+> Femur fracture + confusion + petechiae + GGO + clean CTA = fat embolism
 
-No images in the note for these, so cover the right column and name the cause.
+---
 
-| Image | Diagnosis | What gives it away |
+## Lookalikes: fluid and air
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Bochdalek hernia** | **Posterior**, usually **left**; classically a newborn. |
-| — | **Morgagni hernia** | **Anterior**, usually **right**, small; incidental in an adult. |
-| — | **Traumatic rupture** | Blunt trauma; **left about 3 times as often**; collar and dependent viscera signs. |
-| — | **Diaphragmatic paralysis** | Elevated hemidiaphragm with **paradoxical** motion on sniffing; on tests, a phrenic nerve caught by **lung cancer** or a mediastinal mass. |
+| ![[CTC1 p101 d1.jpg\|240]] | **Subpulmonic effusion** | Lateral peak (R); wide bubble–lung gap (L) |
+| ![[CTC1 p101 d1.jpg\|240]] | **Fissural effusion** | Far-right panel: oval pseudotumor |
+| — | **Chylothorax** | Milky; duct injury, LAM |
+| — | **Empyema** | Lentiform, split pleura |
+| ![[CTC1 p108 d1.jpg\|240]] | **Pneumomediastinum** | Air outlining mediastinum, heart |
+| ![[CTC1 p108 d2.jpg\|240]] | **PM vs pneumopericardium** | PM into neck; PP stops at reflection |
+| ![[CTC1 p109 d1.jpg\|240]] | **Extrapleural hematoma** | Fat pushed inward (arrows) |
+
+*CTC1 pp101, 108–109*
+
+## Lookalikes: diaphragm
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Bochdalek** | Posterior left; newborn |
+| — | **Morgagni** | Anterior right; adult incidental |
+| — | **Traumatic rupture** | Left; collar, dependent viscera |
+| — | **Paralysis** | Paradoxical sniff motion |
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- On an upright frontal film the right hemidiaphragm looks high, and its peak sits farther lateral than usual. What should you suspect, and how do you confirm it?
-> **Subpulmonic effusion.** A lateral decubitus view shows the fluid layering out.
+> [!question]- High right "diaphragm" with laterally shifted peak?
+> Subpulmonic effusion; decubitus view
 
-> [!question]- Can CT tell you whether a pleural effusion is a transudate or an exudate?
-> **No.** There are no dependable imaging features; thoracentesis with Light criteria decides.
+> [!question]- CT: transudate vs exudate?
+> Cannot; thoracentesis
 
-> [!question]- After esophagectomy a new right effusion is milky on tapping. What happened?
-> **Chylothorax from thoracic duct injury.** Surgery is the most common cause.
+> [!question]- Milky effusion after esophagectomy?
+> Chylothorax (duct injury)
 
-> [!question]- A newborn has bowel loops in the posterior left chest. Which hernia?
-> **Bochdalek hernia.** Posterior and left-sided is the classic congenital pattern.
+> [!question]- Newborn, bowel in posterior left chest?
+> Bochdalek
 
-> [!question]- On fluoroscopy, the left hemidiaphragm rises as the patient sniffs. What does that mean?
-> **Left hemidiaphragm paralysis.** Paradoxical upward motion on sniffing is the sign.
+> [!question]- Left hemidiaphragm rises on sniff?
+> Left paralysis
 
-> [!question]- An adult has a small incidental hernia at the front of the right hemidiaphragm. Which hernia fits best?
-> **Morgagni hernia.** It is anterior and right-sided, typically found by chance in adults.
+> [!question]- Adult, small anterior right hernia?
+> Morgagni
 
-> [!question]- Vomiting, chest pain and pneumomediastinum. Next step?
-> **Esophagram with water-soluble contrast** for Boerhaave syndrome.
+> [!question]- Vomiting, chest pain, pneumomediastinum. Next?
+> Water-soluble esophagram
 
-> [!question]- After a car crash, supine CT shows the stomach against the posterior left ribs, with a waist where it passes through the diaphragm.
-> **Left diaphragmatic rupture:** dependent viscera sign and collar sign. Left is 3 times more common than right.
+> [!question]- Supine CT: stomach on posterior left ribs, waist at diaphragm?
+> Left rupture (dependent viscera, collar)
 
-> [!question]- Two days after a femur fracture, a patient is confused and hypoxic with petechiae and diffuse ground glass; CTA shows no clot.
-> **Fat embolism syndrome.**
-
----
-
-Want more? Read the full [[Thoracic - Pleura#5. Chest trauma (CTC)|chest trauma section]], or the [[Thoracic - Pleura#6. Practice cases|practice cases]].
+> [!question]- 2 d after femur fracture: confusion, hypoxia, petechiae, GGO, clean CTA?
+> Fat embolism syndrome

@@ -65,7 +65,7 @@ Bone lesions (ribs, spine) can have **extrapleural soft-tissue components** that
 A **highly aggressive** tumor of the pleura. **Most cases follow asbestos exposure, with a latency of more than 20 years** (CTC: about 30–40 years; about 80% have asbestos exposure, and risk is **not dose-dependent**).
 - **Epithelioid subtype** is more common with a slightly better prognosis; **sarcomatoid and mixed** subtypes are more aggressive.
 - CT: **nodular, concentric (circumferential) pleural thickening**, often with an effusion; it can invade the chest wall, diaphragm, and pericardium.
-- Treatment is evolving. The goal of surgery is removal of all visible tumor; **trimodality therapy** (surgery, intraoperative heated chemotherapy, radiation) helps a subset of patients.
+- The goal of surgery is removal of all visible tumor; **trimodality therapy** (surgery, intraoperative heated chemotherapy, radiation) helps a subset of patients.
 
 > [!figure] Figure 10.2
 > ![[CR p93 fig1.jpg|520]]
@@ -77,18 +77,16 @@ A **highly aggressive** tumor of the pleura. **Most cases follow asbestos exposu
 >
 > Mesothelioma in a different patient: axial (left image) and coronal (right image) post-contrast fat-suppressed T1-weighted MRI show circumferential nodular thickening of the left pleura. <span class="fig-src">Core Radiology, p. 93</span>
 
-Crack the Core's picture of the key features:
-
 > [!figure] Figure 10.4
 > ![[CTC1 p100 d1.jpg|520]]
 >
 > Mesothelioma "pleural rind": circumferential pleural thickening (grey arrows) wrapping around the lung, including the medial pleura next to the heart, with extension into the fissure (white arrow). <span class="fig-src">Crack the Core, p. 100</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword: pleural rind.** Circumferential thickening that reaches the **medial (mediastinal) pleura**, **thickness >1 cm**, and **extension into a fissure** are the features to name.
+> **Buzzword: pleural rind.** Circumferential thickening that reaches the **medial (mediastinal) pleura**, **thickness >1 cm**, and **extension into a fissure** are the key features.
 
 > [!nextstep] Next step · Crack the Core
-> **Gamesmanship: thick lateral pleura alone is usually old trauma** (look for healed rib fractures). **Thick medial pleura is uncommon and should make you think mesothelioma** (look for plaques). For staging, **MRI with contrast** shows chest wall, diaphragm, and pericardial invasion; **PET-CT** finds metastases and tracks treatment response.
+> **Thick lateral pleura alone is usually old trauma** (look for healed rib fractures). **Thick medial pleura is uncommon and should make you think mesothelioma** (look for plaques). For staging, **MRI with contrast** shows chest wall, diaphragm, and pericardial invasion; **PET-CT** finds metastases and tracks treatment response.
 
 <div class="tbl-cap"><b>Table 10.1</b></div>
 
@@ -116,10 +114,10 @@ A **focal pleural mass not related to asbestos or mesothelioma**, and **not meso
 > Fibrous tumor of the pleura: CT topogram (top image) shows a round opacity (arrow) with a sharp medial margin and an indistinct lateral margin, suggesting a pleural-based mass (incomplete border sign). CT (bottom image) confirms a pleural-based mass (arrow) with a broad pleural attachment. <span class="fig-src">Core Radiology, p. 94</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Big pleural mass + episodic hypoglycemia = solitary fibrous tumor (Doege-Potter).** And remember: **not** asbestos-related.
+> **Big pleural mass + episodic hypoglycemia = solitary fibrous tumor (Doege-Potter).** **Not** asbestos-related.
 
 ### Pleural plaques (CTC)
-**If they show you a pleural plaque, they want asbestos-related disease.** Plaques appear **20–30 years after exposure** and typically **spare the costophrenic angles**. Other causes of pleural calcification: **old hemothorax, old infection (empyema), TB**, and rarely extraskeletal osteosarcoma. (Asbestosis of the lung is covered in the diffuse lung disease note.)
+**Pleural plaque = asbestos-related disease.** Plaques appear **20–30 years after exposure** and typically **spare the costophrenic angles**. Other causes of pleural calcification: **old hemothorax, old infection (empyema), TB**, and rarely extraskeletal osteosarcoma. (Asbestosis of the lung is covered in the diffuse lung disease note.)
 
 ### Pleural lipoma (CTC)
 **The most common benign soft-tissue tumor of the pleura.** Pure fat, **no rib erosion**, and it essentially never becomes a sarcoma. The main mimic is **extrapleural fat**, which is usually **bilateral and symmetric**.
@@ -188,7 +186,7 @@ An infected effusion: asymmetric, **lentiform**, with **enhancing split pleura**
 | Typical patient | Newborn | Adult, incidental | Blunt trauma |
 
 ### Diaphragmatic paralysis
-**About 70% are idiopathic**, but on tests the answer is usually **phrenic nerve compression by lung cancer** (or a mediastinal mass, e.g. thymoma). The right hemidiaphragm is normally higher, so an **elevated left hemidiaphragm** should prompt the thought. **Fluoroscopic sniff test:** a paralyzed hemidiaphragm shows **paradoxical motion** (moves up on sniffing/inspiration).
+**About 70% are idiopathic**, but the classic answer is **phrenic nerve compression by lung cancer** (or a mediastinal mass, e.g. thymoma). The right hemidiaphragm is normally higher, so an **elevated left hemidiaphragm** should prompt the thought. **Fluoroscopic sniff test:** a paralyzed hemidiaphragm shows **paradoxical motion** (moves up on sniffing/inspiration).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Sniff test = paradoxical upward motion of the paralyzed hemidiaphragm.** With a new hoarse voice too, look at the AP window for a mass catching the left recurrent laryngeal and phrenic nerves.
@@ -201,7 +199,6 @@ An infected effusion: asymmetric, **lentiform**, with **enhancing split pleura**
 Core Radiology's thoracic chapter has no separate trauma section, so this comes from Crack the Core section 17. (Lines and tubes, including chest tube position, and ventilator barotrauma are in the ICU imaging note.)
 
 ### Diaphragmatic injury
-Probably the most testable chest trauma topic.
 - **Left side 3× more often than right** (the liver protects the right).
 - Most tears are **radial, longer than 10 cm, and posterolateral**.
 - **Collar (hourglass) sign:** a waist on the herniated organ where it squeezes through the torn diaphragm.

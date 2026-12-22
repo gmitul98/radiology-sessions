@@ -7,124 +7,107 @@ id: M306
 system: MSK
 topics: ["Matrix and unique features", "Patient age and location within the bone"]
 parts: [B379, B380]
-minutes: 11
+minutes: 8
 knowledge: "[[MSK - Bone tumors]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Bone tumors, matrix, features, age and location
+# MSK: Bone tumors, matrix, features, age, location
 
-⏱ about 11 minutes · Session 45 of 398 · Wed Feb 10, 2027 · Full notes: [[MSK - Bone tumors#4. Matrix|Matrix]] · [[MSK - Bone tumors#5. Unique features|Unique features]] · [[MSK - Bone tumors#6. Patient age|Patient age]] · [[MSK - Bone tumors#7. Location within the bone|Location within the bone]]
+Session 45 of 398 · Wed Feb 10, 2027 · ~8 min · Notes: [[MSK - Bone tumors#4. Matrix|Matrix]] · [[MSK - Bone tumors#5. Unique features|Unique features]] · [[MSK - Bone tumors#6. Patient age|Patient age]] · [[MSK - Bone tumors#7. Location within the bone|Location within the bone]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-**A bone lesion is narrowed down by four questions: what does it build, does it have a giveaway, how old is the patient, and where in the bone does it sit?** Matrix tells you the tissue the tumor is made of. A unique feature can clinch the answer when there is no matrix. Age is the strongest filter for an aggressive lytic lesion, and position in the bone trims the list further.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Matrix (about 2 min)
+## Matrix
 
-**Matrix is whatever the tumor builds**, and its texture tells you which tissue the tumor is made of. Three looks cover nearly everything:
-
-- **Osteoid:** fluffy, **cloud-like** bone. Think osteosarcoma.
-- **Chondroid:** **rings and arcs**, or **popcorn**. Think enchondroma or chondrosarcoma.
-- **Ground glass:** trabeculae smudged into a haze. Think fibrous dysplasia.
+| Matrix | Look | Lesions |
+| --- | --- | --- |
+| **Osteoid** | Fluffy, cloud-like | Osteosarcoma |
+| **Chondroid** | Rings and arcs, popcorn | Enchondroma, chondrosarcoma |
+| **Ground glass** | Hazy, blurred trabeculae | Fibrous dysplasia |
 
 > [!tip] Crack the Core
-> **If a cartilage tumor is shown on CT, expect rings and arcs.** To favor chondrosarcoma over enchondroma, look for **pain**, **cortical destruction**, **endosteal scalloping of more than two-thirds** of the cortex, size **over 5 cm**, or **matrix that changes** over time.
-
-The fibrous dysplasia trick: an exam may describe it as a **"lytic lesion with a hazy matrix."** Same answer. Helms adds that it has **no periosteal reaction and no pain**.
-
----
-
-## Unique features (about 1 min)
-
-When there is no matrix, look for a feature that gives the lesion away: a **fallen fragment** (simple bone cyst), **balloon-like expansion** (ABC), or signs of **hyperparathyroidism** (brown tumor). On MRI, three lesions classically fill with **fluid–fluid levels**: **telangiectatic osteosarcoma**, **aneurysmal bone cyst** and **giant cell tumor**.
+> Cartilage tumor on CT → rings and arcs. Chondrosarcoma over enchondroma: **pain**, cortical destruction, **endosteal scalloping >2/3**, **>5 cm**, **changing matrix**
 
 > [!tip] Crack the Core
-> **Fluid levels plus solid nodules and enhancement** favor telangiectatic osteosarcoma over an ABC.
+> Long lesion in long bone + ground glass = **fibrous dysplasia**; alt. wording "lytic lesion with hazy matrix". Helms: **no periosteal reaction, no pain**
 
 ---
 
-## Patient age (about 2 min)
+## Unique features
 
-For an **aggressive lytic lesion**, age is the strongest filter you have:
-
-- **Under 20:** eosinophilic granuloma, infection, Ewing sarcoma.
-- **Over 40:** metastasis or myeloma.
-- **Any age:** infection.
+- **Fallen fragment** (cortex in dependent lesion) = **simple bone cyst** + pathologic fracture → proves fluid
+- **Aneurysmal, expansile** → **ABC**
+- Distal clavicle resorption / tumoral calcinosis → hyperparathyroidism → **brown tumor**
 
 > [!tip] Crack the Core
-> **Under 30:** EG, ABC, NOF, chondroblastoma, simple bone cyst. **Over 40:** metastases and myeloma, with one exception: **neuroblastoma metastases** occur in young children.
+> Lucent humeral lesion + fallen fragment = **solitary bone cyst**
+
+> [!tip] Crack the Core
+> **Fluid-fluid levels**: telangiectatic osteosarcoma, ABC, GCT; nodularity + enhancement → telangiectatic OS
 
 ---
 
-## Location within the bone (about 2 min)
+## Patient age (aggressive lytic lesion)
 
-Then narrow the list by **where the lesion sits**: off-center or central, and epiphysis, metaphysis or diaphysis. Cover the right column and recall.
+| Age | Lesions |
+| --- | --- |
+| **<20** | EG, infection, Ewing |
+| **>40** | Mets, myeloma |
+| **Any** | Infection |
+
+> [!tip] Crack the Core
+> **<30**: EG, ABC, NOF, chondroblastoma, simple bone cyst. **>40**: mets/myeloma, except **neuroblastoma mets** in young children
+
+---
+
+## Location within the bone
 
 | Position | Lesions |
 | --- | --- |
-| **Eccentric** (off-center) | Giant cell tumor, chondroblastoma, ABC, NOF, and the rare chondromyxoid fibroma |
+| **Eccentric** | GCT, chondroblastoma, ABC, NOF, chondromyxoid fibroma |
 | **Central** | Simple bone cyst, enchondroma, fibrous dysplasia |
-| **Epiphysis** or equivalent | ABC (once the physis has closed), infection, giant cell tumor, chondroblastoma |
-| **Metaphysis** | Favorite site for metastases and infection; where most cystic lesions start |
-| **Diaphysis** | Can host most of the same lesions, less often; **Ewing** is the classic diaphyseal tumor of a child |
-
-Why the metaphysis? It is the part of the bone that grows fastest and has the richest blood supply.
+| **Epiphysis** ("AIG") | ABC (closed physis only), infection, GCT + chondroblastoma |
+| **Metaphysis** | Mets, infection; most cystic lesions (fastest growth, best supply) |
+| **Diaphysis** | Same entities, less often; **Ewing** classic in child |
 
 > [!tip] Crack the Core
-> **Epiphyseal equivalents** (carpals, patella, greater trochanter, calcaneus) get the same list as a true epiphysis. A **malignant** epiphyseal lesion is **clear cell chondrosarcoma**.
+> **Epiphyseal equivalents** (carpals, patella, greater trochanter, calcaneus) = same list. Malignant epiphyseal lesion = **clear cell chondrosarcoma**
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: matrix and giveaways
 
-### Matrix and giveaway features
-
-The sections have no images, so this is a recall table. Cover the right column.
-
-| Clue | Answer and why |
-| --- | --- |
-| Fluffy cloud-like mineral in a teen's metaphysis | **Osteosarcoma**: tumor osteoid. |
-| Rings-and-arcs calcification in the medulla | **Enchondroma** or **chondrosarcoma**: chondroid. |
-| Hazy, blurred trabeculae along a long lesion | **Fibrous dysplasia**: ground glass. |
-| A piece of cortex lying at the bottom of a lucent lesion | **Simple bone cyst** with a fracture: the **fallen fragment** proves the lesion is full of fluid. |
-| A balloon-like, expansile lytic lesion | **Aneurysmal bone cyst.** |
-| Lytic lesion plus distal clavicle resorption or tumoral calcinosis | **Brown tumor** of hyperparathyroidism. |
-
-### Central vs eccentric lucent lesions in a child
-
-| | Simple bone cyst | Aneurysmal bone cyst |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| Position | **Always central** | Central **or eccentric** |
-| Look | Mildly expansile; fallen fragment after fracture | **Marked** expansion |
+| — | **Osteosarcoma** | Fluffy cloud-like osteoid |
+| — | **Enchondroma / chondrosarcoma** | Rings and arcs in medulla |
+| — | **Fibrous dysplasia** | Ground glass, long lesion |
+| — | **Simple bone cyst** | Central; fallen fragment after fracture |
+| — | **ABC** | Eccentric; aneurysmal expansion |
+| — | **Brown tumor** | Lytic + clavicle resorption / tumoral calcinosis |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A CT shows a medullary femoral lesion with popcorn-like calcification. What kind of tumor?
-> **A cartilage tumor** (enchondroma or chondrosarcoma). Popcorn and rings-and-arcs mean chondroid matrix.
+> [!question]- Medullary femoral lesion, popcorn calcification on CT?
+> Cartilage tumor (enchondroma/chondrosarcoma)
 
-> [!question]- A 50-year-old's known enchondroma is now painful, 6 cm, and scalloping most of the cortex. What do you worry about?
-> **Low-grade chondrosarcoma.** Pain, size over 5 cm and deep scalloping all point that way.
+> [!question]- 50-year-old, known enchondroma now painful, 6 cm, scalloping most of cortex?
+> Low-grade chondrosarcoma
 
-> [!question]- An MRI shows a lytic lesion filled with fluid levels. Name the three classic causes.
-> **Telangiectatic osteosarcoma, ABC and giant cell tumor.** Look for enhancing nodules to catch the sarcoma.
+> [!question]- Lytic lesion full of fluid levels on MRI: 3 causes?
+> Telangiectatic OS, ABC, GCT (enhancing nodules → OS)
 
-> [!question]- A 70-year-old has a single aggressive lytic lesion of the femur. What are the two leading diagnoses?
-> **Metastasis and myeloma.**
+> [!question]- 70-year-old, single aggressive lytic femoral lesion?
+> Mets, myeloma
 
-> [!question]- A lucent lesion sits in the patella of a 14-year-old. Which list do you use?
-> **The epiphyseal list**, because the patella is an epiphyseal equivalent. At 14, **chondroblastoma** and **infection** lead; GCT and ABC wait for a closed physis.
+> [!question]- Lucent lesion in a 14-year-old's patella. Which list?
+> Epiphyseal (equivalent): chondroblastoma, infection; ABC needs closed physis
 
-> [!question]- A 3-year-old has several aggressive lytic bone lesions. Which "over 40" diagnosis must you still consider?
-> **Metastases, from neuroblastoma**, the exception to the age rule.
-
-Want more? Read the full [[MSK - Bone tumors#4. Matrix|matrix]], [[MSK - Bone tumors#5. Unique features|unique features]], [[MSK - Bone tumors#6. Patient age|patient age]] and [[MSK - Bone tumors#7. Location within the bone|location]] sections.
+> [!question]- 3-year-old, multiple aggressive lytic lesions. "Over 40" Dx to keep?
+> Neuroblastoma metastases

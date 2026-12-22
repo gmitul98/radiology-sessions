@@ -7,132 +7,134 @@ id: M030
 system: GI
 topics: ["Liver anatomy", "How the liver is imaged"]
 parts: [B120, B121]
-minutes: 13
+minutes: 10
 knowledge: "[[GI - Liver]]"
 done: false
 tags: [radiology/session, radiology/gi]
 ---
 
-# GI: Liver anatomy and how the liver is imaged
+# GI: Liver anatomy and liver imaging
 
-⏱ about 13 minutes · Session 2 of 398 · Tue Dec 8, 2026 · Full notes: [[GI - Liver#1. Liver anatomy|Liver anatomy]] · [[GI - Liver#2. How the liver is imaged|How the liver is imaged]]
+Session 2 of 398 · Tue Dec 8, 2026 · ~10 min · Notes: [[GI - Liver#1. Liver anatomy|Liver anatomy]] · [[GI - Liver#2. How the liver is imaged|How the liver is imaged]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Two maps you'll use on every liver study:
-
-- **Where:** hepatic veins draw the vertical lines and the portal vein draws the horizontal one. That grid makes the eight Couinaud segments, each with its own portal triad in the middle and hepatic venous drainage at its edges, so a surgeon can take one out without hurting the rest.
-- **When:** metastases are mostly dark on the portal venous phase; primary liver masses mostly light up in the late arterial phase. So the phase you scan in depends on what you're looking for.
-
-> [!tip] Crack the Core
-> **Know which line divides which segments.** Right hepatic vein: 7/8 and 6/5. Middle hepatic vein: 4a/8 and 4b/5. Left hepatic vein and falciform: 4a/2 and 4b/3. Portal vein: top row vs bottom row.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Couinaud segments (about 2 min)
+## Couinaud segments
 
 ![[CTC1 p304 d1.jpg|520]]
 
-*Right (R), middle (M) and left (L) hepatic veins run top to bottom; the portal vein runs side to side. The insets show the axial slices above the portal vein (7, 8, 4a, 2) and below it (6, 5, 4b, 3).*
+- 8 functional segments; each = central portal triad, hepatic venous drainage at margins → resectable alone
+- Hepatic veins = vertical borders; portal vein = horizontal (superior vs inferior)
+- Numbered clockwise (frontal view)
+- Superior row: **2, 4, 8, 7** (+1 caudate); ×2, ×2, −1
+- Inferior row: **3, 4, 5, 6**
 
-Memory trick for the upper row: **2, 4, 8, 7** (double, double, minus one), plus the caudate, **1**. The lower row simply counts **3, 4, 5, 6**. Numbering runs clockwise on a frontal view.
+*CTC1 p304*
 
-### Small facts that show up on tests
+> [!tip] Crack the Core
+> RHV: 7/8, 6/5 · MHV: 4a/8, 4b/5 · LHV/falciform: 4a/2, 4b/3 · Portal vein: upper vs lower
 
-- The **right portal vein** travels farther inside the liver, so fibrosis pinches it first (right lobe shrinks in cirrhosis) and blood-borne infection lands on the right.
-- **Bare area, porta hepatis and gallbladder fossa** lack peritoneum; a bare area injury can bleed into the **retroperitoneum**.
-- The **papillary process** of the caudate can look separate on one axial slice and pass for a **node or mass**.
-- Commonest variants: a **replaced right hepatic artery from the SMA**; the **right posterior duct draining into the left hepatic duct**.
+**Anatomy facts**
 
-### At the porta hepatis
+- Right portal vein: longer intrahepatic course → compressed first by fibrosis (right lobe shrinks in cirrhosis); hematogenous infection → right lobe
+- No peritoneum: bare area, porta hepatis, GB fossa; bare area injury → retroperitoneal bleed
+- Caudate **papillary process** → mimics node/mass on one axial slice
+- Commonest arterial variant: replaced RHA from **SMA**
+- Commonest biliary variant: right posterior duct → **left** hepatic duct
+
+**Porta hepatis**
 
 ![[CTC1 p306 d3.jpg|520]]
 
-*Left: the "Mickey Mouse" view on transverse ultrasound, with the bile duct (1) and hepatic artery (2) as ears over the portal vein (3). Right: bright fat in the falciform ligament (arrow), a normal finding that can pass for a lesion.*
+- Transverse US: **Mickey Mouse** = CBD (1) + hepatic artery (2) over portal vein (3)
+- Echogenic fat in falciform (arrow) = normal; mimics lesion
+- Longitudinal: CBD anterior to PV, RHA between
+
+*CTC1 p306*
 
 ---
 
-## How the liver is imaged: CT phases (about 2 min)
+## CT phases
 
-Once you know the anatomy, the next question is which phase shows the lesion. A routine abdomen CT (portal venous, about 70 s) is fine for metastases, but a suspected primary mass (hemangioma, FNH, HCC) needs **multiphase CT or MRI**: non-contrast, arterial, portal venous and delayed.
+- Routine = portal venous (~70 s) → mets (mostly hypovascular, dark)
+- Suspected primary mass (hemangioma, FNH, HCC) → **multiphase CT/MRI**: noncon, arterial, PV, delayed
+- Primary masses mostly hypervascular → **late arterial**
+- Late arterial timing: CR ~45 s; CTC 25–30 s
+- Some breast cancer mets isodense on PV → better on noncon
 
 ![[CTC1 p310 d1.jpg|520]]
 
-*Left: arterial phase, with the hepatic artery and portal vein filled but the hepatic veins still dark. Middle: portal venous phase, the liver evenly bright. Right: the same image in a narrow liver window (center about 100, width about 200) to pull out subtle lesions.*
+- Left: arterial (HA + PV filled, hepatic veins dark)
+- Middle: PV phase, homogeneous liver
+- Right: liver window (C ~100, W ~200) → subtle lesions
+
+*CTC1 p310*
 
 > [!tip] Crack the Core
-> **For HCC, the late arterial phase matters most.** You are in it when the **hepatic artery and portal vein are bright but the hepatic veins are not yet filled.**
-
-Timing differs by book: about **45 s** in Core Radiology, **25–30 s** in Crack the Core.
-
-## MRI and its contrast agents (about 2 min)
-
-### How Eovist works
-
-Normal hepatocytes pull gadoxetate in through the **OATP transporter** and turn bright at 20 minutes. Anything without working hepatocytes (**metastases, most HCC, cysts**) stays dark, a **black hole on a white liver**. **FNH**, made of hepatocytes, stays bright.
-
-Three good reasons to order it: **prove an FNH**, find a **bile leak**, and hunt for **metastases**.
-
-> [!tip] Crack the Core
-> **Testable exception:** a **well-differentiated HCC can keep its OATP function** and stay bright on the 20-minute Eovist image.
-
-### The other tools
-
-- **MRI** beats CT for lesion-to-liver contrast with no radiation. **In- and out-of-phase** images find intracellular fat (steatosis, HCC, adenoma); **DWI** helps find metastases.
-- **Ultrasound** is the first test for abnormal LFTs and the usual **HCC screening tool** in high-risk patients, but a mass it finds still needs CT or MRI. Doppler follows transplants and TIPS.
-- Some **breast cancer metastases** blend in on the portal venous phase and show better without contrast.
+> Late arterial = most important for HCC; HA + PV opacified, hepatic veins not
 
 ---
 
-## Lookalikes (about 3 min)
+## MRI and contrast agents
 
-### The dividing lines
+- MRI > CT for lesion-to-liver contrast; no radiation
+- In/out-of-phase → intracellular fat (steatosis, HCC, adenoma)
+- DWI → mets
+- **Eovist**: OATP uptake by hepatocytes → liver bright at 20 min
+- No functioning hepatocytes (mets, most HCC, cysts) → dark on white liver
+- FNH (hepatocytes) → stays bright
+- Eovist uses: prove FNH, bile leak, mets
 
-| Image | Landmark | What it separates |
-| --- | --- | --- |
-| — | **Right hepatic vein** | Right anterior (8 above, 5 below) from right posterior (7 above, 6 below). |
-| ![[CTC1 p304 d2.jpg\|240]] | **Middle hepatic vein / Cantlie's line** | **Functional right lobe (5–8) from left lobe (2–4).** Cantlie's line runs from the IVC to the middle of the gallbladder fossa. |
-| — | **Left hepatic vein / falciform / ligamentum teres** | Segment 4 (medial) from 2 and 3 (lateral). |
-| ![[CR p96 fig1.jpg\|240]] | **Portal vein level** | Superior segments (here 4a and 2) from inferior ones (4b and 3), dashed line. |
-| — | **Caudate (segment 1)** | Drains **straight into the IVC** and gets portal blood from **both** sides, so it is spared and enlarges in **cirrhosis** and **Budd-Chiari**. |
+> [!tip] Crack the Core
+> Well-differentiated HCC can keep OATP → bright on 20-min Eovist
 
-*Images: Crack the Core Vol 1, p. 304; Core Radiology 2e, p. 96.*
-
-### The MRI contrast agents
-
-| Agent | What sets it apart |
+| Agent | Key points |
 | --- | --- |
-| **Gadobutrol (Gadavist), Gd-DTPA (Magnevist)** | **Extracellular**, behaves like iodinated CT contrast, about 90% renal. Routine multiphase liver MRI. |
-| **Gadoxetate (Eovist)** | Extracellular **plus hepatocyte uptake**; roughly half biliary, half renal. **Hepatobiliary phase at about 20 minutes.** |
-| **Gadobenate (MultiHance)** | Mostly extracellular; only **about 5% biliary**, so biliary images need an hour or more. |
-| **Iron oxide particles** | Taken up by **Kupffer cells**; liver and spleen go **dark on T2**. An adjunct for HCC detection. |
+| **Gadobutrol (Gadavist), Gd-DTPA (Magnevist)** | Extracellular; like CT iodine; ~90% renal; routine multiphase |
+| **Gadoxetate (Eovist)** | Extracellular + hepatocyte; ~50% biliary/50% renal; HBP ~20 min |
+| **Gadobenate (MultiHance)** | Mostly extracellular; ~5% biliary → biliary images need ≥1 h delay |
+| **Iron oxide** | Kupffer cell uptake → liver/spleen dark on T2; HCC adjunct |
+
+**Ultrasound**
+
+- First test for abnormal LFTs; HCC screening in high risk
+- US-detected mass → CT/MRI to characterize
+- Doppler: transplant, TIPS follow-up
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: dividing lines
 
-> [!question]- Which vessel marks the boundary between the functional right and left lobes?
-> **The middle hepatic vein** (Cantlie's line, IVC to gallbladder fossa).
+| Image | Landmark | Separates |
+| --- | --- | --- |
+| — | **RHV** | Right anterior (8/5) vs right posterior (7/6) |
+| ![[CTC1 p304 d2.jpg\|240]] | **MHV / Cantlie's line** | Functional right (5–8) vs left (2–4); IVC → mid GB fossa |
+| — | **LHV / falciform / lig. teres** | Seg 4 vs 2/3 |
+| ![[CR p96 fig1.jpg\|240]] | **Portal vein level** | Superior (4a, 2) vs inferior (4b, 3) |
+| — | **Caudate (1)** | Direct IVC drainage + bilateral portal supply → spared/enlarged in cirrhosis, Budd-Chiari |
 
-> [!question]- Why does the caudate enlarge in Budd-Chiari?
-> It **drains directly into the IVC** through its own veins, so it escapes the outflow block and hypertrophies.
-
-> [!question]- On longitudinal ultrasound at the porta hepatis, which structure lies in front of the portal vein?
-> **The common bile duct**, with the right hepatic artery crossing between them.
-
-> [!question]- On a CT, the hepatic artery and portal vein are opacified, but the hepatic veins are not. Which phase?
-> **Late arterial phase**, the key phase for HCC.
-
-> [!question]- A liver lesion stays bright on the 20-minute Eovist image. Most likely diagnosis, and the testable exception?
-> **FNH.** The exception is a **well-differentiated HCC** that keeps OATP uptake.
-
-> [!question]- You want to look for a bile leak with MRI, but only MultiHance is available. What do you need to do?
-> **Wait much longer** (an hour or more) because only about 5% is excreted in bile.
+*CTC1 p304 · CR 2e p96*
 
 ---
 
-Want more? Read the full [[GI - Liver#1. Liver anatomy|liver anatomy]] and [[GI - Liver#2. How the liver is imaged|imaging]] sections, or go on to [[GI - Liver#3. Diffuse parenchymal disease|diffuse parenchymal disease]].
+## Check yourself
+
+> [!question]- Boundary between functional right and left lobes?
+> MHV (Cantlie's line, IVC → GB fossa)
+
+> [!question]- Why does caudate enlarge in Budd-Chiari?
+> Drains directly into IVC → escapes outflow block, hypertrophies
+
+> [!question]- Longitudinal US at porta: structure anterior to portal vein?
+> CBD (RHA crosses between)
+
+> [!question]- HA + PV opacified, hepatic veins not. Phase?
+> Late arterial (key for HCC)
+
+> [!question]- Lesion bright on 20-min Eovist. Dx and exception?
+> FNH; exception = well-differentiated HCC with OATP uptake
+
+> [!question]- Bile leak MRI with only MultiHance?
+> Much longer delay (≥1 h); ~5% biliary

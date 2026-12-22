@@ -16,11 +16,9 @@ cssclasses: [textbook, sys-physics]
 [[Core Curriculum Home|Curriculum home]]
 
 > [!summary] If you remember nothing else
-> - **This is the "numbers and firsts" list for the final weeks.** Read it once a day in the last month, strike out what you know, and copy the rest onto your 1–2 page exam-morning sheet.
 > - **Numbers that keep appearing:** pyloric muscle 3 mm or more and channel 15–17 mm; nuchal translucency 3 mm or more at 11–14 weeks; ICA PSV 125 and 230 cm/s; post-TIPS gradient under 12 mm Hg; RBC scan 0.1 vs angiography 1 mL/min; BI-RADS 3 at 2% or less and 5 at 95% or more; T-score -2.5.
 > - **Safety numbers:** major spill over 100 mCi (Tc-99m, Tl-201), over 10 mCi (In-111, Ga-67), over 1 mCi (I-131); public 100 mrem/yr; worker 5 rem/yr whole body, 50 rem/yr to any organ, skin or extremity; pregnancy 0.5 rem; Mo-99 under 0.15 microCi per mCi Tc-99m.
 > - **Several book "facts" are wrong or dated and are corrected here:** BPH arises in the transition zone, not the central zone; Senning and Mustard are atrial switches; McMurray tests the meniscus; meningioma is the commonest primary intracranial tumor; Takayasu type V is the commonest; PTU is a first-trimester drug.
-> - **Twelve facts were missing from the vault** and are taught in Section 11 (for example the coronary vein, BRTO hemoglobinuria, piriform aperture stenosis, lacrimal gland tumors and the fat-centered bone infarct).
 
 > [!contents] In this chapter
 > - [[#1. Pediatrics|1. Pediatrics]]
@@ -37,7 +35,7 @@ cssclasses: [textbook, sys-physics]
 > - [[#12. Practice cases|12. Practice cases]]
 
 > [!pitfall] Pitfall · Crack the Core
-> "Most common" facts change as practice changes (paraduodenal vs post-bypass hernias, In-111 octreotide vs Ga-68 DOTATATE). When the book's answer and current practice differ, both are given; on the exam, read the stem for which era it is asking about.
+> "Most common" facts change as practice changes (paraduodenal vs post-bypass hernias, In-111 octreotide vs Ga-68 DOTATATE). When the book's answer and current practice differ, both are given.
 
 ---
 

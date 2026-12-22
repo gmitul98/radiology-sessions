@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 5 of 8*
 
-← [[Spine - Degenerative spine|12.4 Degenerative spine]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] →
+← [[Spine - Degenerative spine|12.4 Degenerative spine]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine infection - Questions|Practice questions]] · [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Spine infection|Core Rad]] · [[Catalog/CTC2 - MSK#3 Infection|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Spine infection|Core Rad]] · [[Catalog/CTC2 - MSK#3 Infection|CTC]] · Questions: [[Spine - Spine infection - Questions|Question bank (8)]]
 
 > [!summary] If you remember nothing else
 > - **Think in compartments:** psoas/retroperitoneum, disc and vertebral bodies, epidural space, and facet joints. Infection starts in one and spreads to its neighbors.
@@ -37,9 +37,9 @@ cssclasses: [textbook, sys-spine]
 ## 1. Overview and compartments
 *Core Rad p. 890 · CTC p. 75*
 
-Spine infection is confusing because there are several sources, many looks, and plenty of mimics. Patients with **diabetes, drug use, or prior spine surgery** are at higher risk.
+Patients with **diabetes, drug use, or prior spine surgery** are at higher risk.
 
-It helps to think of four **compartments**, each of which can be the starting point and can spread to the others:
+Four **compartments**, each of which can be the starting point and can spread to the others:
 - **Retroperitoneum / psoas** (psoas abscess)
 - **Disc and vertebral bodies** (discitis-osteomyelitis)
 - **Epidural space** (epidural phlegmon or abscess)
@@ -51,7 +51,7 @@ It helps to think of four **compartments**, each of which can be the starting po
 > The compartments of spine infection on an axial drawing: psoas abscess, discitis/osteomyelitis in the disc and vertebral body, epidural abscess around the thecal sac, and facet septic arthritis. <span class="fig-src">Core Radiology, p. 890</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"I say this, you say that":** spine osteomyelitis → **IV drug user**; spine osteomyelitis with a focal kyphosis (**gibbus**) → **TB**; **psoas abscess → TB**; unilateral septic SI joint → IV drug user.
+> Spine osteomyelitis → **IV drug user**; spine osteomyelitis with a focal kyphosis (**gibbus**) → **TB**; **psoas abscess → TB**; unilateral septic SI joint → IV drug user.
 
 ---
 
@@ -96,7 +96,7 @@ It helps to think of four **compartments**, each of which can be the starting po
 > **Early:** radiographs look normal (bone changes take 7–10 days or more); MRI shows paraspinal/epidural inflammation, a **T2-bright disc**, and disc enhancement. **Later:** irregular endplate destruction and disc space narrowing on radiographs; T1-dark, T2-bright, enhancing marrow on MRI.
 
 > [!pearl] Pearl · Crack the Core
-> Trivia: **Staph aureus** is the most common organism; always think of an **IV drug user**. **ESR and CRP are elevated about 80% of the time.** In nuclear medicine, **gallium beats a labeled WBC scan in the spine** (WBC scans can be falsely cold in the spine).
+> **Staph aureus** is the most common organism; think of an **IV drug user**. **ESR and CRP are elevated about 80% of the time.** In nuclear medicine, **gallium beats a labeled WBC scan in the spine** (WBC scans can be falsely cold in the spine).
 
 <div class="tbl-cap"><b>Table 112.1</b></div>
 
@@ -114,7 +114,7 @@ It helps to think of four **compartments**, each of which can be the starting po
 *Core Rad p. 892 · CTC p. 77*
 
 - Epidural infection is either a **phlegmon** (solidly enhancing inflamed tissue) or an **abscess** (a **centrally necrotic**, rim-enhancing collection). **Either one can compress the roots or cord.**
-- Normal epidural fat is **bright on T1**, so **fat suppression on post-contrast T1** is extremely helpful for spotting early epidural infection.
+- Normal epidural fat is **bright on T1**, so **fat suppression on post-contrast T1** helps show early epidural infection.
 - It often comes with discitis-osteomyelitis (anterior epidural space) but can be isolated or postoperative.
 
 > [!figure] Figure 112.5
@@ -145,7 +145,7 @@ It helps to think of four **compartments**, each of which can be the starting po
 *CTC p. 78*
 
 ### Pott disease (tuberculous spondylitis)
-Less than 5% of TB patients have musculoskeletal involvement, but it shows up on tests far more often than that.
+Less than 5% of TB patients have musculoskeletal involvement.
 - **Involves the vertebral body and spares the disc until late**, unlike pyogenic infection.
 - **Multilevel thoracic "skip" lesions.**
 - **Large paraspinal abscess**, buzzword **calcified psoas abscess**.
@@ -194,4 +194,4 @@ Less than 5% of TB patients have musculoskeletal involvement, but it shows up on
 
 ---
 
-← [[Spine - Degenerative spine|12.4 Degenerative spine]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] →
+← [[Spine - Degenerative spine|12.4 Degenerative spine]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine infection - Questions|Practice questions]] · [[Spine - Miscellaneous spinal disorders|12.6 Miscellaneous spinal disorders]] →

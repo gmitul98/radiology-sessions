@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 18 of 20*
 
-← [[MSK - Elbow and forearm|13.17 Elbow and forearm]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] →
+← [[MSK - Elbow and forearm|13.17 Elbow and forearm]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Wrist and hand - Questions|Practice questions]] · [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Wrist and hand|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Wrist and hand|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Wrist and hand - Questions|Question bank (13)]]
 
 > [!summary] If you remember nothing else
 > - **The three arcs of Gilula must be smooth.** A break means a carpal fracture or ligament injury.
@@ -47,7 +47,7 @@ cssclasses: [textbook, sys-msk]
 ## 1. Overview of hand and wrist injuries
 *Core Rad p. 1070*
 
-This map shows where each named injury happens. Use it as a checklist when you look at a hand or wrist film.
+This map shows where each named injury happens.
 
 > [!figure] Figure 132.1
 > ![[CR p1070 fig1 crop.jpg|520]]
@@ -70,7 +70,7 @@ Proximal row: **scaphoid, lunate, triquetrum, pisiform**. Distal row: **trapeziu
 > Carpal anatomy on a PA radiograph (left panel: hamate with hook, pisiform, triquetrum, lunate, scaphoid and lunate fossae of the radius, ulnar styloid) and the three arcs of Gilula (right panel, orange dotted lines), which should be smooth and continuous. <span class="fig-src">Core Radiology, p. 1071</span>
 
 ### DISI and VISI
-On a normal lateral, the **radius, lunate, and capitate line up**. "Intercalated" means something inserted between two others: here the radius and capitate stay aligned and the **lunate**, between them, tilts.
+On a normal lateral, the **radius, lunate, and capitate line up**. In intercalated instability the radius and capitate stay aligned and the **lunate**, between them, tilts.
 - **DISI (dorsal intercalated segmental instability):** the lunate tilts **dorsally**. Usually from a **scapholunate ligament tear** or a scaphoid problem.
 - **VISI (volar intercalated segmental instability):** the lunate tilts **volarly**. Usually from a **lunotriquetral ligament tear**.
 
@@ -139,7 +139,7 @@ Use the **lateral view** and follow the radius, lunate, and capitate.
 
 The scapholunate ligament is injured by a **fall on an outstretched hand**. It is **U-shaped**, with dorsal, central (membranous), and volar parts; the **dorsal part is the strongest** and matters most for stability.
 
-- **Terry Thomas sign:** a **widened scapholunate gap** (more than ~3 mm), named for the gap-toothed British actor.
+- **Terry Thomas sign:** a **widened scapholunate gap** (more than ~3 mm).
 - With the ligament gone, the lunate is pulled into **DISI**.
 - A **clenched-fist view** can widen the gap and bring it out.
 
@@ -172,7 +172,7 @@ The scapholunate ligament is injured by a **fall on an outstretched hand**. It i
 ## 5. Scaphoid fracture
 *Core Rad p. 1073 · CTC p. 14*
 
-**The scaphoid is the most frequently fractured carpal bone**, usually from a **FOOSH** in an adolescent or young adult (an older person with the same fall usually breaks the distal radius). Getting the diagnosis right decides cast vs screw, but **scaphoid fractures are often invisible on the first radiographs.**
+**The scaphoid is the most frequently fractured carpal bone**, usually from a **FOOSH** in an adolescent or young adult (an older person with the same fall usually breaks the distal radius). **Scaphoid fractures are often invisible on the first radiographs.**
 
 > [!figure] Figure 132.11
 > ![[CR p1073 fig1.jpg|520]]
@@ -251,7 +251,7 @@ With **positive ulnar variance**, the ulnar head grinds against the **lunate**, 
 | TFC | Usually normal | Central degenerative tear |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Kienböck ↔ negative ulnar variance** is the trivia they want. Positive variance goes with ulnar impaction and degenerative TFC tears.
+> **Kienböck ↔ negative ulnar variance.** Positive variance goes with ulnar impaction and degenerative TFC tears.
 
 ---
 
@@ -435,7 +435,7 @@ The **central band (slip)** of the extensor tendon inserts on the base of the **
 > Mallet vs jersey finger in two patients: mallet finger (top image) with a small dorsal avulsion fragment at the base of the distal phalanx (arrow), an extensor injury; jersey finger (bottom image) with a volar avulsion fragment pulled proximally beside the middle phalanx head (arrow), a flexor (FDP) injury. Memory aid: jersey = flexor. <span class="fig-src">Core Radiology, p. 1077</span>
 
 ### Boutonnière deformity
-Injury to the **central slip** at the middle phalanx. The PIP pushes up through the gap between the lateral bands (like a button through a buttonhole) and gets stuck, giving **fixed PIP flexion with DIP hyperextension**. **Most often from rheumatoid arthritis**, but it can follow trauma.
+Injury to the **central slip** at the middle phalanx. The PIP pushes up through the gap between the lateral bands and gets stuck, giving **fixed PIP flexion with DIP hyperextension**. **Most often from rheumatoid arthritis**, but it can follow trauma.
 
 > [!figure] Figure 132.32
 > ![[CR p1077 fig3.jpg|520]]
@@ -472,7 +472,7 @@ A tear of the **ulnar collateral ligament at the thumb MCP joint**, from **force
 > Gamekeeper's thumb with a nondisplaced avulsion fragment at the ulnar base of the thumb proximal phalanx (arrow). <span class="fig-src">Core Radiology, p. 1078</span>
 
 ### Stener lesion
-A **complete UCL tear in which the adductor aponeurosis gets caught between the torn ligament and its insertion.** The ligament can't heal back down, so it **needs surgery**. On MRI, the balled-up retracted UCL sits on top of the aponeurosis: the **"yo-yo on a string"** (UCL = yo-yo, aponeurosis = string).
+A **complete UCL tear in which the adductor aponeurosis gets caught between the torn ligament and its insertion.** The ligament can't heal back down, so it **needs surgery**. On MRI, the balled-up retracted UCL sits on top of the aponeurosis: the **"yo-yo on a string"**.
 
 > [!figure] Figure 132.35
 > ![[CR p1078 fig2.jpg|520]]
@@ -557,4 +557,4 @@ An **avulsion from the volar base of the middle phalanx** at the PIP, from **hyp
 
 ---
 
-← [[MSK - Elbow and forearm|13.17 Elbow and forearm]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] →
+← [[MSK - Elbow and forearm|13.17 Elbow and forearm]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Wrist and hand - Questions|Practice questions]] · [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] →

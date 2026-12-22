@@ -58,7 +58,7 @@ At the distal border of the popliteus muscle the popliteal artery gives off:
   - **Peroneal (fibular) artery**, in the middle.
   - **Posterior tibial artery**, the **most medial**, which gives off the **plantar arteries** (pulse felt behind the medial malleolus).
 
-Memory trick from Core Radiology: the only muscle bulk in the front of the leg is the anterior compartment on the lateral side (tibialis anterior), so the anterior tibial artery is the lateral one.
+Core Radiology: the only muscle bulk in the front of the leg is the anterior compartment on the lateral side (tibialis anterior), so the anterior tibial artery is the lateral one.
 
 > [!figure|panels] Figure 72.1
 > ![[CR p579 fig1 crop.jpg|520]] ![[CR p579 fig2.jpg|520]]
@@ -76,10 +76,10 @@ Memory trick from Core Radiology: the only muscle bulk in the front of the leg i
 > Axial cross-section of the calf: the anterior tibial artery lies in front of the interosseous membrane (laterally); the posterior tibial and peroneal arteries lie behind it, with the posterior tibial most medial. <span class="fig-src">Crack the Core, p. 310</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Common quiz: "What is the most medial artery in the leg?" → the posterior tibial** (felt at the medial malleolus). Also know the **anterior tibial is the first branch** of the popliteal and crosses the interosseous membrane.
+> **Most medial artery in the leg: the posterior tibial** (felt at the medial malleolus). The **anterior tibial is the first branch** of the popliteal and crosses the interosseous membrane.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Naming pearl:** the external iliac becomes the **common femoral once it gives off the inferior epigastric** (at the inguinal ligament).
+> The external iliac becomes the **common femoral once it gives off the inferior epigastric** (at the inguinal ligament).
 
 ---
 
@@ -132,7 +132,7 @@ A **very rare** anomaly in which the **fetal sciatic artery persists** and provi
 > Persistent sciatic artery on axial CT: a large vessel runs in the buttock behind the hip (arrows), continuing from the internal iliac artery. <span class="fig-src">Crack the Core, p. 305</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Classic vascular boards question:** "The external iliac is acutely occluded, but there is still a strong pulse in the foot." **Answer: persistent sciatic artery.** Complications to know: **aneurysm** and early atherosclerosis.
+> **External iliac acutely occluded, but still a strong pulse in the foot = persistent sciatic artery.** Complications: **aneurysm** and early atherosclerosis.
 
 ---
 
@@ -181,7 +181,7 @@ Pulse-volume recordings look at the Doppler waveform at several levels. The leve
 > Arterial waveforms with worsening disease: normal triphasic (sharp systolic peak, brief reversal, small forward wave), then biphasic, then a dampened monophasic waveform. <span class="fig-src">Crack the Core, p. 378</span>
 
 > [!pearl] Pearl · Crack the Core
-> The normal **triphasic** wave has a brief reversal from the rebound off the high-resistance tibial bed, which shows the artery is compliant. **Stiff, diseased arteries lose it.** Ulcer location trivia: **medial ankle = venous stasis; dorsum of foot = ischemic or infected; sole = neurotrophic.**
+> The normal **triphasic** wave has a brief reversal from the rebound off the high-resistance tibial bed, which shows the artery is compliant. **Stiff, diseased arteries lose it.** Ulcer location: **medial ankle = venous stasis; dorsum of foot = ischemic or infected; sole = neurotrophic.**
 
 ### Cross-sectional imaging
 - **CTA** shows narrowing, irregularity, and occlusion from calcified and non-calcified plaque, but **blooming from calcified plaque limits evaluation below the knee**.
@@ -266,7 +266,7 @@ Thromboangiitis obliterans, a chronic inflammatory thrombotic arteritis of **mal
 > Popliteal entrapment syndrome: MRA at rest (top image) shows normal popliteal arteries. During foot plantar flexion (bottom image), there is cutoff (arrow) of the right popliteal artery at the popliteal fossa. <span class="fig-src">Core Radiology, p. 583</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Young man (<30) with calf claudication and normal pulses that drop with plantar flexion or dorsiflexion.** **Medial deviation of the popliteal artery is said to be diagnostic.** Expect an MRA or angiogram at rest vs stress.
+> **Young man (<30) with calf claudication and normal pulses that drop with plantar flexion or dorsiflexion.** **Medial deviation of the popliteal artery is said to be diagnostic.** MRA or angiogram at rest vs stress.
 
 ### Cystic adventitial disease
 A **rare** cause of claudication in which **mucoid cysts in the adventitia** of the **popliteal artery** squeeze the lumen.
@@ -308,11 +308,11 @@ A **rare** cause of claudication in which **mucoid cysts in the adventitia** of 
 > May-Thurner syndrome: axial CT of the thighs shows a markedly swollen left thigh compared with the right. <span class="fig-src">Crack the Core, p. 332</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **If they show you a swollen left leg, May-Thurner is probably the answer.**
+> **Swollen left leg: think May-Thurner.**
 
 ### Venous thromboembolism trivia
 - **VTE** is the umbrella term for DVT and PE.
-- **Paraplegics are at higher risk of VTE than tetraplegics** (counterintuitive, so testable). Motor-complete injuries (AIS A) are at higher risk than incomplete ones.
+- **Paraplegics are at higher risk of VTE than tetraplegics**. Motor-complete injuries (AIS A) are at higher risk than incomplete ones.
 - **Phlegmasia alba dolens** ("painful white leg"): massive DVT with preserved collateral veins and no ischemia.
 - **Phlegmasia cerulea dolens** ("painful blue leg"): massive DVT occluding the deep veins **and the collaterals**, causing limb ischemia.
 - **Post-thrombotic syndrome:** chronic pain, swelling, and venous ulcers 6 months to 2 years after DVT. Risk factors are age >65, proximal DVT, recurrent DVT, and obesity. Catheter-directed lysis of **iliofemoral** DVT is done to prevent it.
@@ -332,7 +332,7 @@ A **rare** cause of claudication in which **mucoid cysts in the adventitia** of 
 - About **40% of vascular malformations are in the extremities** (40% head and neck, 20% trunk). Unlike hemangiomas, malformations **grow in proportion with the child**.
 - **Low flow:** venous, lymphatic, capillary, and mixed. **High flow:** has an arterial component (AVM). Treatment depends on flow type.
 
-**Klippel-Trénaunay syndrome (KTS)** is a triad of **port-wine stain**, **bone and soft tissue overgrowth** of the limb, and a **low-flow (venous) malformation**. A **persistent sciatic vein** is often present, and the **lateral marginal vein of Servelle** is pathognomonic. About 20% have GI involvement and can bleed; large lesions can consume platelets (Kasabach-Merritt phenomenon). Think of it when MRV of the leg shows lots of superficial veins and poor deep drainage.
+**Klippel-Trénaunay syndrome (KTS)** is a triad of **port-wine stain**, **bone and soft tissue overgrowth** of the limb, and a **low-flow (venous) malformation**. A **persistent sciatic vein** is often present, and the **lateral marginal vein of Servelle** is pathognomonic. About 20% have GI involvement and can bleed; large lesions can consume platelets (Kasabach-Merritt phenomenon). MRV of the leg: many superficial veins and poor deep drainage.
 
 <div class="tbl-cap"><b>Table 72.6</b></div>
 

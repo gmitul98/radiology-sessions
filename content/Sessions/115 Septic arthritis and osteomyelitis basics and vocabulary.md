@@ -7,140 +7,117 @@ id: M316
 system: MSK
 topics: ["Septic arthritis", "Osteomyelitis basics and vocabulary"]
 parts: [B422, B423]
-minutes: 11
+minutes: 8
 knowledge: "[[MSK - Musculoskeletal infection]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Septic arthritis and osteomyelitis basics and vocabulary
+# MSK: Septic arthritis, osteomyelitis basics and vocabulary
 
-⏱ about 11 minutes · Session 115 of 398 · Thu May 20, 2027 · Full notes: [[MSK - Musculoskeletal infection#1. Septic arthritis|Septic arthritis]] · [[MSK - Musculoskeletal infection#2. Osteomyelitis basics and vocabulary|Osteomyelitis basics]]
+Session 115 of 398 · Thu May 20, 2027 · ~8 min · Notes: [[MSK - Musculoskeletal infection#1. Septic arthritis|Septic arthritis]] · [[MSK - Musculoskeletal infection#2. Osteomyelitis basics and vocabulary|Osteomyelitis basics]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Infection reaches a joint or a bone, and the age of the patient predicts which: **septic joints are more common in adults, osteomyelitis is more common in children.** A septic joint is **diagnosed with a needle, not a picture**. Osteomyelitis is sorted two ways: **how it got there, and how long it has been there**.
-
-> [!tip] Crack the Core
-> **As a rule, septic joints are more common in adults and osteomyelitis is more common in children.** An infected SI or sternoclavicular joint should make you think of an **IV drug user**.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Septic arthritis (about 4 min)
+## Septic arthritis
 
-Septic arthritis is an emergency: cartilage damage can begin within about three days (Crack the Core says a joint can be ruined in under 48 hours). **Any acute single swollen joint is infected until proven otherwise**, even without fever.
+- Emergency: cartilage damage within ~3 d (CTC: < 48 h)
+- **Acute monoarticular arthritis = septic until proven otherwise**, even afebrile
+- Large joints with rich metaphyseal supply: shoulder, hip, knee
+- IVDU → **SI**, **sternoclavicular**
+- Other risks: elderly, AIDS, RA, prosthesis
+- Not an imaging diagnosis; XR often normal
+- XR purpose: advanced infection (effusion, swelling, erosions) or alternative cause (fracture, calcific tendinitis, severe OA)
+- MRI: effusion + synovial enhancement
+- **Aspiration** = diagnosis
 
-Who gets it:
-- Mostly **large joints with a rich metaphyseal blood supply**: shoulder, hip, knee.
-- **IV drug users:** unusual joints, the **sacroiliac** and **sternoclavicular** joints.
-- Also the elderly, AIDS, rheumatoid arthritis, and prosthetic joints.
-
-### What imaging is for
-
-Radiographs are **often normal** in septic arthritis. Get them anyway, for two jobs:
-1. Look for **advanced infection**: effusion, soft-tissue swelling, erosions.
-2. Look for **something else** causing the pain: a fracture, calcific tendinitis, or severe osteoarthritis.
-
-If MRI is done, it shows an effusion with **synovial enhancement**.
-
-### Reading the aspirate
-
-| Joint fluid | Sensitivity | Specificity |
+| Joint fluid | Sens | Spec |
 | --- | --- | --- |
-| WBC over 100,000/µL | 29% | 99% |
-| **WBC over 50,000/µL** | 62% | **92%** |
-| WBC over 25,000/µL | 77% | 73% |
-| Neutrophils 90% or more | 73% | 79% |
+| WBC > 100,000 | 29% | 99% |
+| **WBC > 50,000** | 62% | **92%** |
+| WBC > 25,000 | 77% | 73% |
+| PMN ≥ 90% | 73% | 79% |
 
-Culture takes days, but the cell count is immediate. A count above 50,000 is quite specific, yet only about 60% of infected joints reach it. **Starting antibiotics empirically once the WBC passes 50,000 is reasonable.**
+- WBC > 50,000 → empiric treatment reasonable
+- Other cause of very high WBC: **crystal arthropathy** (gout, CPPD)
 
 > [!tip] Crack the Core
-> **Pneumoarthrogram sign:** if you can get air into the joint (for example with traction or a stress view), there is no effusion, and a septic joint is essentially ruled out.
+> Septic joints more common in adults; osteomyelitis more common in kids. SI/SC joint infection → IV drug user.
+
+> [!tip] Crack the Core
+> **Pneumoarthrogram sign**: air shown in joint (traction/stress view) → no effusion → septic joint essentially excluded
 
 ---
 
-## Osteomyelitis basics and vocabulary (about 3 min)
+## Osteomyelitis basics
 
-When the infection is in bone rather than the joint, sort it:
-
-- **Route:** **hematogenous** (through the blood), **contiguous** (from neighboring soft-tissue infection), or **direct inoculation** (surgery, open fracture, puncture).
-- **Time:** **acute** (under about 2 weeks), **subacute** (up to about 3 months, without acute symptoms), **chronic** (over **6 weeks** clinically; the pathologic hallmark is **dead bone**).
-
-Any route can become acute or chronic. Untreated, it destroys bone slowly and progressively.
-
-> [!tip] Crack the Core
-> **The classic radiographic look of osteomyelitis is bone destruction plus periosteal new bone.** Expect the vocabulary itself to be asked: sequestrum, involucrum, cloaca, sinus tract.
-
-### Children vs adults
+- Route: **hematogenous**, **contiguous**, **direct inoculation** (surgery, open fracture, puncture)
+- Time: acute < ~2 wk; subacute ≤ ~3 mo, no acute symptoms; chronic > **6 wk** clinically, hallmark **bone necrosis**
+- Any route → acute or chronic; untreated → progressive destruction
 
 | | Children | Adults |
 | --- | --- | --- |
-| Route | **Hematogenous** | **Contiguous** or direct inoculation |
-| Organisms | Usually one: **Staph aureus** | Usually **several** |
-| Typical site | **Metaphysis** of a long bone | Diabetic foot, open fracture, after surgery; blood-borne cases favor the **spine** |
-| Biopsy | Often unnecessary if blood cultures grow the organism | Often needed to choose antibiotics |
-
-### How one focus evolves
+| Route | Hematogenous | Contiguous / direct |
+| Organisms | One: **Staph aureus** | Polymicrobial |
+| Site | **Metaphysis** | Diabetic foot, open fracture, post-op; hematogenous → **spine** |
+| Biopsy | Often unnecessary if blood cultures + | Often needed |
 
 ![[CR p974 fig1.jpg|520]]
 
-Left: infection usually starts as a small focus in the **metaphysis**, near the vessels. Middle: if the body walls it off, it becomes a **Brodie abscess**, a subacute pocket with a reactive rim. Right: in chronic disease, a fragment of dead bone sits inside the cavity, a shell of new bone forms around it, and pus tracks out under the periosteum and toward the skin.
+- Left: metaphyseal nidus
+- Middle: walled-off **Brodie abscess** (subacute)
+- Right: chronic: sequestrum, involucrum, sinus tract, subperiosteal pus
+
+*CR 2e p974*
 
 > [!tip] Crack the Core
-> **A draining sinus tract from chronic osteomyelitis is a risk factor for squamous cell carcinoma.** That is a favorite trivia question.
+> Classic XR: bone destruction + periosteal new bone. Vocabulary is tested.
+
+> [!tip] Crack the Core
+> Draining sinus tract → **squamous cell carcinoma** risk
 
 ---
 
-## Lookalikes (about 2 min)
+## Lookalikes: hot swollen joint
 
-### A hot swollen joint
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Septic arthritis** | Single joint, effusion, maybe nothing on film. **Aspirate.** |
-| — | **Crystal arthropathy** (gout, CPPD) | The other big cause of a very high joint fluid WBC. Crystals on aspiration. |
-| — | **Fracture or calcific tendinitis** | A cause of pain you can see on the radiograph. |
-| — | **Joint with air in it** | If air can be shown inside the joint, there is no effusion, and infection is very unlikely. |
+| — | **Septic arthritis** | Monoarticular, effusion, film may be normal → aspirate |
+| — | **Crystal arthropathy** | Very high WBC; crystals |
+| — | **Fracture / calcific tendinitis** | Visible on XR |
+| — | **Air in joint** | No effusion → infection unlikely |
 
-### Words people mix up
+## Lookalikes: vocabulary
 
-| Image | Term | What it means |
+| Image | Term | Meaning |
 | --- | --- | --- |
-| — | **Sequestrum** | A piece of **dead** bone cut off from living bone by granulation tissue. It can hide live organisms and reseed infection, so **surgeons must remove it**. |
-| — | **Involucrum** | A sheath of **living** periosteal bone wrapped around the dead bone. |
-| — | **Cloaca** | A **hole in the involucrum** through which pus escapes. |
-| — | **Sinus tract** | A channel lined with granulation tissue running from the infection **to the skin**. |
-| — | **Osteitis / periostitis** | Infection of the **cortex** / of the **periosteum**. |
-| — | **Brodie abscess** | **Subacute** infection: a central lucency with a sclerotic rim. |
-
-Memory hook: **se-QUEST-rum** is the piece the surgeon goes looking for; **in-VOLU-crum** is the **envelope** around it; the **cloaca** is the drain in the envelope.
+| — | **Sequestrum** | Dead bone isolated by granulation tissue; harbors organisms → surgical removal |
+| — | **Involucrum** | Living periosteal bone sheath around dead bone |
+| — | **Cloaca** | Opening in involucrum |
+| — | **Sinus tract** | Granulation-lined channel to skin |
+| — | **Osteitis / periostitis** | Cortex / periosteum infection |
+| — | **Brodie abscess** | Subacute; central lucency, sclerotic rim |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- An IV drug user has fever and pain over one sacroiliac joint. What is the leading diagnosis?
-> **Septic sacroiliitis.** Unusual joints like the SI and sternoclavicular joints are classic in IV drug users.
+> [!question]- IVDU, fever, unilateral SI joint pain?
+> Septic sacroiliitis
 
-> [!question]- A 70-year-old has an acutely swollen knee and normal radiographs. Does the normal film lower your concern for infection?
-> **No.** Radiographs are often normal early; the next step is **aspiration**.
+> [!question]- 70-year-old, acute swollen knee, normal XR. Less worried?
+> No; aspirate
 
-> [!question]- Joint fluid from a hot knee has 110,000 WBC/µL. Name the main noninfectious cause of a count this high.
-> **Crystal arthropathy** (gout or CPPD). Even so, a count over 100,000 is about 99% specific for infection.
+> [!question]- Knee fluid WBC 110,000. Main noninfectious cause?
+> Crystal arthropathy (still ~99% specific for infection)
 
-> [!question]- What is the name for the shell of living new bone surrounding dead bone in chronic osteomyelitis?
-> **Involucrum.** The dead bone inside is the sequestrum.
+> [!question]- Living new-bone shell around dead bone?
+> Involucrum (dead bone = sequestrum)
 
-> [!question]- A 6-year-old has osteomyelitis and Staph aureus grows from blood cultures. Is bone biopsy usually needed?
-> **Usually not.** Hematogenous infection is typically one organism, so treat what the blood grew.
+> [!question]- 6-year-old, osteomyelitis, blood cultures grow S. aureus. Biopsy?
+> Usually not
 
-> [!question]- How long must an infection last to be called chronic clinically, and what is its pathologic hallmark?
-> **More than 6 weeks; bone necrosis** (a sequestrum).
-
----
-
-Want more? Read the full [[MSK - Musculoskeletal infection#1. Septic arthritis|septic arthritis]] and [[MSK - Musculoskeletal infection#2. Osteomyelitis basics and vocabulary|osteomyelitis basics]] sections, or go on to [[MSK - Musculoskeletal infection#3. Hematogenous osteomyelitis|hematogenous osteomyelitis]].
+> [!question]- Chronic osteomyelitis: duration and hallmark?
+> More than 6 wk; bone necrosis (sequestrum)

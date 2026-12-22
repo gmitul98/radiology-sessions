@@ -7,144 +7,123 @@ id: M088
 system: GU
 topics: ["Prostate anatomy", "Seminal vesicles and midline cysts"]
 parts: [B195, B196]
-minutes: 12
+minutes: 8
 knowledge: "[[GU - MRI of the prostate]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Prostate zones, seminal vesicles and midline cysts
+# GU: Prostate zones, seminal vesicles, midline cysts
 
-⏱ about 12 minutes · Session 188 of 398 · Fri Sep 3, 2027 · Full notes: [[GU - MRI of the prostate#1. Prostate anatomy|Prostate anatomy]] · [[GU - MRI of the prostate#2. Seminal vesicles and midline cysts|Seminal vesicles and midline cysts]]
+Session 188 of 398 · Fri Sep 3, 2027 · ~8 min · Notes: [[GU - MRI of the prostate#1. Prostate anatomy|Prostate anatomy]] · [[GU - MRI of the prostate#2. Seminal vesicles and midline cysts|Seminal vesicles and midline cysts]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 16-year-old with repaired hypospadias complains of dribbling after he urinates. Coronal T2 MRI of the pelvis:
+**Case 1.** Coronal T2 MRI.
 
 ![[CR p280 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where exactly is the bright lesion (arrow)?
-2. What is it, and what embryologic structure does it come from?
-3. What explains the dribbling?
-4. What is the main midline alternative, and how does it differ?
+Location? Dx and origin? Cause of dribbling? Main alternative?
 
-> [!success]- Answer (tap to open)
-> **Prostatic utricle cyst.**
-> 1. **In the midline, inside the prostate**, just behind the urethra; a small, sharply defined T2-bright cyst.
-> 2. A dilated **prostatic utricle**, the **Müllerian remnant** that opens onto the verumontanum.
-> 3. It **connects to the urethra**, so urine collects in it and leaks out after voiding.
-> 4. **Müllerian duct cyst:** also midline, but it **doesn't connect** to the urethra, shows up in men in their **30s–40s**, and has no particular associations.
->
-> The sagittal T2 from the same patient puts the cyst behind the prostatic urethra:
+> [!success]- Answer
+> **Prostatic utricle cyst**
+> - Midline, intraprostatic, behind urethra; T2 bright
+> - Dilated utricle = **Müllerian remnant**
+> - **Communicates with urethra** → post-void dribbling
+> - Assoc. **hypospadias**; age 10–20
+> - Alternative: **Müllerian duct cyst** (no urethral communication, 30–40 yr)
 >
 > ![[CR p280 fig1.jpg|420]]
 >
-> *Images: Core Radiology 2e, p. 280*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/prostatic-utricle-cyst-6)
+> *CR 2e p280* · [Radiopaedia](https://radiopaedia.org/cases/prostatic-utricle-cyst-6)
 
 ---
 
-## The one idea (about 1 min)
+## Prostate anatomy
 
-Location is everything around the prostate:
-
-- **Inside the gland**, on T2 the prostate is a **bright rim around a darker middle**. The bright rim is the **peripheral zone**, where most cancer starts; the darker, nodular middle is the **central gland**, where BPH grows. Almost every prostate MRI question comes back to which zone a lesion sits in.
-- **For a cyst near the prostate**, decide **midline or lateral** first, then use the **plumbing**: does it connect to the urethra, and what else is abnormal on that side?
-
----
-
-## Prostate anatomy (about 3 min)
+- **PZ**: posterior/lateral, wraps gland; **brightest T2**; most cancers
+- **TZ**: periurethral above verumontanum; **BPH**
+- **CZ**: base, around ejaculatory ducts
+- **AFMS**: anterior; **dark T1 and T2**
+- Central gland = TZ + CZ; young → mostly CZ; older (BPH) → mostly TZ
 
 ![[CTC1 p431 d1 crop.jpg|520]]
 
-A sagittal sketch with three axial cuts. At the **base**, the transition and central zones sit inside a thin rim of peripheral zone. At the **midgland**, the central gland is wrapped by peripheral zone. At the **apex**, nearly everything is peripheral zone. The thick black band in front (arrow) is the anterior fibromuscular stroma.
-*Image: Crack the Core Vol 1, p. 431*
+- Base: TZ, CZ, thin PZ rim; midgland: central gland + PZ; apex: nearly all PZ; AFMS anterior (arrow)
+
+*CTC1 p431*
 
 > [!tip] Crack the Core
-> Prostate cancer arises in the **peripheral zone about 70%** of the time, the **transition zone about 20%**, and the **central zone about 10%**. Watch for questions that swap the words **"zone"** and **"gland"**.
+> Cancer origin: PZ ~70%, TZ ~20%, CZ ~10%. Don't confuse "zone" with "gland"
 
-### Central gland, a moving target
-
-"Central gland" just means **transition zone plus central zone** together.
-- In a **young man**, most of the central gland is **central zone**.
-- As **BPH** grows with age, the **transition zone** expands, so in an **older man** the central gland is mostly transition zone.
-
-*The two books give different peripheral zone percentages (Core Radiology's text says 90%); about 70% is the standard figure.*
+- CR text: PZ 90%; CR diagram + CTC: 70% (standard)
 
 ---
 
-## Seminal vesicles and midline cysts (about 2 min)
+## Seminal vesicles and midline cysts
 
-Above and behind the gland sit the seminal vesicles.
-
-- They make **most of the ejaculate** (50–80% of the volume), sit **behind the bladder and above the prostate**, and join the vas to form the **ejaculatory duct**, which opens at the verumontanum.
-- On MRI they are fluid-filled with thin walls: **bright on T2, dark on T1**.
-
-Cysts here sort by position:
-- **Midline:** utricle cyst, Müllerian duct cyst, ejaculatory duct cyst.
-- **Lateral:** seminal vesicle cyst (or a diverticulum of the vas ampulla).
-
-> [!tip] Crack the Core
-> A sneaky way to show a utricle cyst is a **retrograde urethrogram**: contrast fills a little pouch off the back of the prostatic urethra. A Müllerian duct cyst would not fill.
+- SVs: 50–80% of ejaculate; behind bladder/distal ureters, above prostate
+- SV + vas → ejaculatory duct → prostatic urethra at verumontanum
+- MRI: T2 bright, T1 dark, thin septa
+- **CF**: bilateral SV agenesis ~60–70%; kidneys normal
+- **SV cyst/hypoplasia**: other GU anomalies, esp. **ipsilateral renal agenesis**, ADPKD
+- **Utricle cyst**: midline, intraprostatic, behind urethra; communicates; hypospadias; 10–20 yr
+  - US: midline anechoic; MRI T2 bright (varies with hemorrhage/infection)
 
 > [!tip] Crack the Core
-> **Seminal vesicle cyst on MRI, then look at the kidney on the same side.** An empty renal fossa makes the cyst congenital.
+> SV cyst → check ipsilateral kidney for agenesis
 
----
-
-## Lookalikes (about 3 min)
-
-### The four parts of the gland
-
-Cover the right two columns and name each part from its description.
-
-| Image | Zone | What gives it away |
+| | Utricle cyst | Müllerian duct cyst |
 | --- | --- | --- |
-| ![[CTC1 p431 d2 crop.jpg\|240]] | **Peripheral zone** | Back and sides of the gland, wrapping the rest. The **brightest** part on T2 (the bright crescent behind the dark nodular center here). Home of most cancers. |
-| — | **Transition zone** | Around the urethra **above the verumontanum**. Home of **BPH**; it takes over the central gland with age. |
-| — | **Central zone** | At the **base**, around the **ejaculatory ducts**. Few cancers start here, and they are hard to see on T2. |
-| — | **Anterior fibromuscular stroma** | The front of the gland. **Dark on both T1 and T2**; normal, not a tumor. |
+| Location | Midline, within prostate | Midline, anywhere scrotum → utricle |
+| Age | 10–20 | 30–40 |
+| Urethra | Communicates | No |
+| Association | Hypospadias | None |
 
-*Image: Crack the Core Vol 1, p. 431.*
+---
 
-### Cysts around the prostate
+## Lookalikes: zones
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Utricle cyst** | Midline, small, **pear-shaped**, stays **below the prostate base**. Teens (10–20). **Connects** to the urethra. **Hypospadias.** |
-| — | **Müllerian duct cyst** | Midline, **teardrop**, can **rise above the base**. Age 30–40. **No** connection. |
-| — | **Seminal vesicle cyst** | **Lateral**, where a seminal vesicle should be. Congenital ones travel with **ipsilateral renal agenesis** (Zinner); also seen in ADPKD. |
-| — | **Ejaculatory duct cyst** | Along an ejaculatory duct inside the gland; can hold sperm. **Infertility**, low ejaculate volume, blood in semen. |
-| — | **Absent seminal vesicles** | Both missing in a man with **cystic fibrosis** (about 60–70%), with normal kidneys. |
+| ![[CTC1 p431 d2 crop.jpg\|240]] | **PZ** | Bright crescent behind dark nodular central gland |
+| — | **TZ** | Periurethral above verumontanum; BPH |
+| — | **CZ** | Base, ejaculatory ducts; ~10% of cancers |
+| — | **AFMS** | Anterior, dark T1/T2; normal |
+
+*CTC1 p431*
+
+## Lookalikes: cysts
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Utricle cyst** | Midline, communicates, teens, hypospadias |
+| — | **Müllerian duct cyst** | Midline, no communication, 30–40 |
+| — | **SV cyst** | Lateral; ipsilateral renal agenesis, ADPKD |
+| — | **Absent SVs** | CF, bilateral, normal kidneys |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- On an axial T2 image, which part of the normal prostate is brightest?
-> **The peripheral zone.** The central gland and the anterior stroma are darker.
+> [!question]- Brightest normal prostate zone on T2?
+> PZ
 
-> [!question]- Which zone gives rise to BPH, and where does it sit?
-> **The transition zone**, around the urethra above the verumontanum.
+> [!question]- BPH zone and location?
+> TZ, periurethral above verumontanum
 
-> [!question]- A dark band runs across the front of the gland on both T1 and T2. Tumor?
-> **No. That is the anterior fibromuscular stroma**, which is normally dark on both.
+> [!question]- Dark anterior band on T1 and T2. Tumor?
+> No; AFMS
 
-> [!question]- A 35-year-old has a large teardrop-shaped midline cyst that extends above the prostate base and doesn't fill on RUG. Diagnosis?
-> **Müllerian duct cyst.** No urethral connection, older patient, rises above the base.
+> [!question]- 35-yo, midline cyst, no urethral communication?
+> Müllerian duct cyst
 
-> [!question]- A cyst sits in the position of the left seminal vesicle. What do you check next?
-> **The left kidney.** Ipsilateral renal agenesis makes it a congenital (Zinner) cyst.
+> [!question]- Cyst at left SV. Next check?
+> Left kidney (ipsilateral agenesis)
 
-> [!question]- An infertile man with cystic fibrosis has no seminal vesicles on MRI. Are the kidneys likely to be abnormal?
-> **No.** In CF the seminal vesicles are absent bilaterally but the kidneys are normal.
-
----
-
-Want more? Read the full [[GU - MRI of the prostate#1. Prostate anatomy|prostate anatomy]] and [[GU - MRI of the prostate#2. Seminal vesicles and midline cysts|seminal vesicles and midline cysts]] sections, or go on to [[GU - MRI of the prostate#3. Prostatitis and BPH|prostatitis and BPH]].
+> [!question]- CF, absent SVs. Kidneys?
+> Normal

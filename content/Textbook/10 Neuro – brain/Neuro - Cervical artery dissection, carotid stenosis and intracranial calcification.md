@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 16 of 16*
 
-← [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] →
+← [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification - Questions|Practice questions]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification - Questions|Question bank (3)]]
 
 > [!summary] If you remember nothing else
 > - **Dissection on MRI = a T1-bright crescent in the vessel wall on fat-saturated axial T1** (intramural methemoglobin) around a narrowed, eccentric lumen. On CTA: tapered "flame" narrowing or occlusion, a crescent of wall thickening, or a pseudoaneurysm.
@@ -62,7 +62,7 @@ A dissection is a tear in the inner wall that lets blood into the media. The blo
 > Axial fat-suppressed T1 MRI of the upper neck. The right internal carotid (arrow) has a small dark flow void surrounded by a bright crescent in its wall, the intramural hematoma. The left internal carotid is a normal dark flow void. <span class="fig-src">Crack the Core, p. 234</span>
 
 > [!pearl] Pearl · Crack the Core
-> A flap on CTA is too easy, so the board image is usually the **T1-bright crescent on fat-sat T1**. Fat saturation matters because the T1-bright fat around the artery would otherwise hide the crescent.
+> The classic image is the **T1-bright crescent on fat-sat T1**. Fat saturation matters because the T1-bright fat around the artery would otherwise hide the crescent.
 
 ### Grading blunt carotid and vertebral injury
 The Denver (Biffl) scale is the common way to grade blunt cerebrovascular injury, and it guides treatment.
@@ -99,7 +99,7 @@ The North American Symptomatic Carotid Endarterectomy Trial (NASCET) set the met
 > Diagram of the carotid bifurcation with plaque in the proximal ICA. A marks the narrowest lumen through the plaque, and B marks the normal ICA further up the neck where the walls run parallel; the formula on the left turns these into a percent stenosis. <span class="fig-src">Crack the Core, p. 234</span>
 
 ### Points that get tested
-- **The bulb is not the denominator.** The European trial (ECST) compared the residual lumen with the estimated original **bulb** diameter, which gives larger percentages for the same plaque. Know which method a report uses.
+- **The bulb is not the denominator.** The European trial (ECST) compared the residual lumen with the estimated original **bulb** diameter, which gives larger percentages for the same plaque.
 - **Near-occlusion breaks the formula.** When the stenosis is so tight that the ICA beyond it collapses and becomes small, B shrinks and the calculation underestimates the stenosis. Report it as **near-occlusion** instead of a percentage.
 - **Measure on a cross-section perpendicular to the vessel** on CTA, not on a single oblique MIP.
 - Ultrasound grades stenosis by velocity rather than diameter; those criteria are in [[Vascular - Vascular ultrasound]].
@@ -119,11 +119,11 @@ The North American Symptomatic Carotid Endarterectomy Trial (NASCET) set the met
 ## 3. Intracranial calcification review
 *CTC p. 233*
 
-Calcification is easy to see on CT and on SWI phase images, and its location narrows the differential quickly. Start by deciding whether it is **physiologic** or **pathologic**.
+Calcification is seen on CT and on SWI phase images. Decide whether it is **physiologic** or **pathologic**.
 
 ### Physiologic calcification
 - **Pineal gland:** common in adults, uncommon in young children. **Pineal calcification in a child under about 7** should make you look for a pineal tumor. If there is a mass, the pattern helps: a **germinoma engulfs** the calcification and keeps it central, while **pineoblastoma and pineocytoma push it outward** ("exploded"). See [[Neuro - Brain tumors]].
-- **Habenula:** a thin **curved line a few millimeters in front of the pineal gland**, calcified in about one in five adults. The trivia link is a higher rate in **schizophrenia**.
+- **Habenula:** a thin **curved line a few millimeters in front of the pineal gland**, calcified in about one in five adults. Higher rate in **schizophrenia**.
 - **Choroid plexus:** very common, especially in the glomus at the atria. Choroid plexus lives in the bodies, atria and temporal horns of the lateral ventricles, the roof of the third ventricle and the fourth ventricle. **There is none in the frontal horns, the occipital horns or the aqueduct.**
 - **Dura and falx:** common with age. **Bulky dural or falcine calcification in a young patient with jaw cysts (odontogenic keratocysts) suggests Gorlin (basal cell nevus) syndrome**, which also predisposes to medulloblastoma.
 - **Basal ganglia:** small globus pallidus calcifications are common with age. **Extensive symmetric calcification** of the basal ganglia, thalami and dentate nuclei suggests **Fahr disease** or a parathyroid disorder ([[Neuro - Toxic and metabolic disorders]]).
@@ -148,7 +148,7 @@ Calcification is easy to see on CT and on SWI phase images, and its location nar
 | Intra-axial mass with ribbon-like cortical calcification | **Oligodendroglioma** |
 
 ### Calcified tumors
-CTC's memory hook for calcified intra-axial gliomas is **"Old Elephants Age Gracefully": Oligodendroglioma, Ependymoma, Astrocytoma, Glioblastoma**.
+Calcified intra-axial gliomas: **"Old Elephants Age Gracefully": Oligodendroglioma, Ependymoma, Astrocytoma, Glioblastoma**.
 - **Oligodendroglioma** calcifies most often (about 90% on CT), classically in a ribbon or gyriform pattern.
 - **Ependymoma** calcifies in about half; medulloblastoma calcifies less often (about 20%).
 - **Astrocytoma** calcifies in only about 20%, but because astrocytomas are so much more common, **a calcified glioma is still most often an astrocytoma** in real life.
@@ -195,4 +195,4 @@ CTC's memory hook for calcified intra-axial gliomas is **"Old Elephants Age Grac
 
 ---
 
-← [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] →
+← [[Neuro - Epilepsy imaging, normal variants and CSF odds and ends|10.15 Epilepsy imaging, normal variants and CSF odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification - Questions|Practice questions]] · [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base|11.1 Paranasal sinuses, nasal cavity, and anterior skull base]] →

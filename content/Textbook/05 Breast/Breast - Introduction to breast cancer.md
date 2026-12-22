@@ -93,7 +93,7 @@ Some steps may be reversible, although that is controversial.
 **Upstaging (upgrading)** means the surgical specimen shows a worse lesion (DCIS or invasive cancer) than the core biopsy did. Management of a high-risk lesion depends on its upgrade rate. **ADH is upgraded up to ~20% of the time, so it is surgically excised.** For the other high-risk lesions the data are still evolving, so institutions differ between excision and imaging surveillance.
 
 > [!pearl] Pearl · Crack the Core
-> **The five classic high-risk lesions that "must come out" for the exam:** radial scar, ADH, ALH, LCIS, and papilloma. CTC quotes ADH being upgraded to DCIS about **30%** of the time (Core Rad says up to 20%); either way, **ADH = excision**.
+> **The five high-risk lesions that "must come out":** radial scar, ADH, ALH, LCIS, and papilloma. CTC quotes ADH being upgraded to DCIS about **30%** of the time (Core Rad says up to 20%); either way, **ADH = excision**.
 
 ### The other high-risk lesions (CTC)
 - **Radial scar:** not a true scar, but fibrosis around ducts that makes **architectural distortion**. Associated with DCIS or IDC in **10–30%**, and classically with **tubular carcinoma**.
@@ -139,7 +139,7 @@ Some steps may be reversible, although that is controversial.
 > [!pearl] Pearl · Crack the Core
 > **Risk models:** **Gail** is the oldest, uses personal factors only (no genetics). **Claus, BOADICEA, BRCAPRO** focus on family/genetics. **Tyrer-Cuzick is the most comprehensive** but **does not include breast density**. All of them underestimate lifetime risk.
 >
-> *CTC says Tyrer-Cuzick leaves out density; the current version (IBIS v8) can include mammographic density. For the exam, Tyrer-Cuzick is the most comprehensive model.*
+> *CTC says Tyrer-Cuzick leaves out density; the current version (IBIS v8) can include mammographic density.*
 
 ---
 
@@ -155,7 +155,7 @@ DCIS is cancer that stays **inside the duct with an intact basement membrane**. 
 - It is graded **low, intermediate, or high**. **High-grade DCIS** is more likely to progress to invasion. (CTC adds the older terms **comedo** vs non-comedo; comedo is more aggressive.)
 
 > [!pearl] Pearl · Crack the Core
-> **Three classic ways DCIS is shown on a test:** (1) **fine linear branching or fine pleomorphic calcifications**, (2) **non-mass enhancement on MRI**, (3) **multiple intraductal filling defects on galactography**.
+> **Three classic presentations of DCIS:** (1) **fine linear branching or fine pleomorphic calcifications**, (2) **non-mass enhancement on MRI**, (3) **multiple intraductal filling defects on galactography**.
 
 > [!nextstep] Next step · Crack the Core
 > **DCIS numbers:** about **25%** of DCIS on core biopsy is upgraded to invasive cancer at surgery; about 8% present as a mass without calcifications. On ultrasound the usual look is a mildly hypoechoic, microlobulated mass with ductal extension.
@@ -212,7 +212,7 @@ The less common subtypes together make up **<10%** of breast cancers. Several ha
 
 ILC is about **5–10%** of breast cancers, the second most common type. It is **much harder to find** on mammography and on exam than IDC, because it **spreads through the tissue without forming a discrete mass**. Its appearance ranges from a **one-view asymmetry** to **architectural distortion** to a spiculated mass.
 
-The mechanism is a favorite question: the cells **lose E-cadherin**, stop sticking to each other, and infiltrate in single file "like a spider web." There is little desmoplastic reaction, so the cancer can be missed on several mammograms in a row.
+The cells **lose E-cadherin**, stop sticking to each other, and infiltrate in single file "like a spider web." There is little desmoplastic reaction, so the cancer can be missed on several mammograms in a row.
 
 > [!figure] Figure 35.2
 > ![[CTC2 p483 d1.jpg|520]]
@@ -226,7 +226,7 @@ On ultrasound the typical look is an ill-defined area of shadowing with no mass 
 >
 > ILC on ultrasound: ill-defined posterior acoustic shadowing without a discrete mass. <span class="fig-src">Crack the Core, p. 482</span>
 
-The "shrinking breast" is another ILC buzzword. The breast isn't really smaller; the infiltrated tissue just doesn't compress or spread out as well, so on the mammogram it looks smaller than the other side:
+"Shrinking breast" (ILC buzzword):
 
 > [!figure] Figure 35.4
 > ![[CTC2 p482 d2.jpg|520]]
@@ -261,7 +261,7 @@ Inflammatory carcinoma is a very aggressive cancer in which **tumor invades the 
 - **Main differential: mastitis**, which the clinical setting usually sorts out.
 
 > [!nextstep] Next step · Crack the Core
-> **The exam will try to make you say mastitis.** Mastitis is a disease of **breastfeeding** women. A non-lactating woman with a hot, swollen breast has **inflammatory cancer until proven otherwise**, even if she has a history of infections. The redness can improve on antibiotics but **does not resolve**; incomplete response after 1–2 weeks means **biopsy**.
+> Mastitis is a disease of **breastfeeding** women. A non-lactating woman with a hot, swollen breast has **inflammatory cancer until proven otherwise**, even if she has a history of infections. The redness can improve on antibiotics but **does not resolve**; incomplete response after 1–2 weeks means **biopsy**.
 
 > [!nextstep] Next step · Crack the Core
 > **IBC numbers:** about 30% have metastases at presentation; it is staged **T4d**, so at least stage III; IDC is the most common underlying type. Diagnosis needs **both tissue (skin punch biopsy) and the clinical picture**. Treatment is **neoadjuvant chemo, then mastectomy**.

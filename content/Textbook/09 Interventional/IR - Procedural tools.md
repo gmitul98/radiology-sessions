@@ -47,7 +47,7 @@ Needles are sized in **gauge (G), which runs backward: the bigger the number, th
 - **Small needles (21–22 G):** initial access into a target, fine-needle aspiration, small abscesses, and small vessels.
 - **Large needles (18 G):** big abscesses, large and easily reached vessels, and core biopsies.
 
-Crack the Core gives two conversions worth knowing: a **16 G needle ≈ 5 Fr** (1.65 mm) and a **20 G needle ≈ 3 Fr** (0.97 mm).
+Crack the Core gives two conversions: a **16 G needle ≈ 5 Fr** (1.65 mm) and a **20 G needle ≈ 3 Fr** (0.97 mm).
 
 ### Which wire fits which needle
 <div class="tbl-cap"><b>Table 75.1</b></div>
@@ -95,7 +95,7 @@ The J matters: a J-tip doesn't dig up plaque and tends to skip past branches. Th
 Hydrophilic wires are slick when wet and are used to **cross a stenosis**, or to get into a tight spot such as a small, tortuous vessel or the initial cannulation of an existing drain during a routine check and change. Examples: **Glidewire** (Terumo) and **Roadrunner** (Cook).
 
 > [!nextstep] Next step · Crack the Core
-> "Next step" for a hydrophilic wire: **wipe it with a wet sponge every time it is used** (it gets sticky when it dries). Hydrophilic is the answer for nearly any "can't get into the tight spot" scenario, including a stenotic vessel or an abscess cavity.
+> "Next step" for a hydrophilic wire: **wipe it with a wet sponge every time it is used** (it gets sticky when it dries). Hydrophilic is used for nearly any "can't get into the tight spot" scenario, including a stenotic vessel or an abscess cavity.
 
 ### Stiff wires
 Stiff wires give **structural support**. Anything that **dilates the subcutaneous tissues** (a sheath, a biliary drain, a nephrostomy tube) should go in over a stiff wire. Examples: **Amplatz** (Boston Scientific) and **Lunderquist** (Cook).
@@ -238,7 +238,7 @@ A sheath **stabilizes access** so that wires and catheters can be swapped withou
 | Direction | **Bigger number = smaller** | Bigger = bigger | Bigger = bigger | Bigger = bigger |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **3 Fr = 1 mm.** For "how big is the hole?" questions, **add 2 Fr to the sheath size and divide by 3.**
+> **3 Fr = 1 mm.** Hole size: **add 2 Fr to the sheath size and divide by 3.**
 
 ---
 
@@ -266,7 +266,7 @@ Crack the Core's indication: **>50% stenosis with symptoms** (symptoms are requi
 > Rough balloon sizes if forced to guess: aorta 10–15 mm, common iliac 8 mm, external iliac 7 mm, CFA and proximal SFA 6 mm, distal SFA 5 mm. <span class="fig-src">Crack the Core, p. 367</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Sneaky measurement trap:** size the balloon to the adjacent **normal** vessel, not to a **post-stenotic dilation**.
+> **Measurement trap:** size the balloon to the adjacent **normal** vessel, not to a **post-stenotic dilation**.
 
 ### When the angioplasty doesn't go as planned (CTC)
 <div class="tbl-cap"><b>Table 75.7</b></div>
@@ -361,7 +361,7 @@ Coils occlude a vessel by **creating stasis and thrombosis**.
 Vascular plugs (e.g., **Amplatzer**) are self-expanding nitinol mesh cylinders that act like coils but suit **larger, high-flow vessels**. Classic uses: **proximal splenic artery embolization in trauma** and **plug-assisted retrograde transvenous obliteration (PARTO)** of gastric varices.
 
 > [!pearl|margin] Pearl · Crack the Core
-> If you think "I'd need a whole pile of coils to take down that big vessel," the answer is probably an **Amplatzer plug** (single large, high-flow vessel).
+> A large vessel that would need many coils → **Amplatzer plug** (single large, high-flow vessel).
 
 ### Particles
 Particles are **microscopic (sized in microns)** and flow distally to plug small vessels. They are made of **trisacryl gelatin (microspheres) or polyvinyl alcohol (PVA)**. Common uses: **tumors** and organ embolization such as **fibroids**. Because they are flow-directed, **nontarget embolization** is the main concern.

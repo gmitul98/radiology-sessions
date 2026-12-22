@@ -37,7 +37,7 @@ cssclasses: [textbook, sys-ob]
 *CTC pp. 407, 412*
 
 ### The axial-oblique plane for endometrial cancer
-Staging endometrial cancer comes down to two questions: does tumor reach more or less than halfway through the myometrium, and has it entered the cervical stroma? To judge depth fairly, the slices must cut the uterine wall straight across. So after a sagittal T2, the technologist prescribes an **axial-oblique** stack angled **perpendicular to the long axis of the endometrial cavity**. In that plane the cavity looks like a target: bright endometrium in the middle, a dark junctional-zone ring, then outer myometrium. Tumor breaking into that dark ring is easy to measure. A true axial slice through a tilted uterus cuts the wall obliquely and can make shallow invasion look deep, or the reverse.
+Staging endometrial cancer comes down to two questions: does tumor reach more or less than halfway through the myometrium, and has it entered the cervical stroma? To judge depth fairly, the slices must cut the uterine wall straight across. So after a sagittal T2, the technologist prescribes an **axial-oblique** stack angled **perpendicular to the long axis of the endometrial cavity**. In that plane the cavity looks like a target: bright endometrium in the middle, a dark junctional-zone ring, then outer myometrium. A true axial slice through a tilted uterus cuts the wall obliquely and can make shallow invasion look deep, or the reverse.
 
 T2 and post-contrast T1 are both shown in sagittal and axial-oblique planes. DWI adds node and vaginal drop-metastasis detection.
 
@@ -47,7 +47,7 @@ T2 and post-contrast T1 are both shown in sagittal and axial-oblique planes. DWI
 > Left: a sagittal drawing of the uterus with the dotted long axis of the cavity and the solid slice lines crossing it at right angles. Right: what one such axial-oblique slice looks like, a bright center ringed by the dark junctional zone. <span class="fig-src">Crack the Core, p. 412</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> If a question asks how the "short axis" or "axial oblique" images are planned, the answer is **perpendicular to the endometrial cavity**, not to the table.
+> The "short axis" or "axial oblique" images are planned **perpendicular to the endometrial cavity**, not to the table.
 
 ### Asherman syndrome on HSG
 Intrauterine adhesions follow injury to the basal endometrium: **D&C is the most common cause**, then other uterine surgery or pregnancy-related trauma. Infection can do it too, and with a history of travel from an endemic area, genital **tuberculosis** is the classic cause. When the scarring causes infertility, the name is Asherman syndrome.
@@ -66,12 +66,12 @@ On MRI the adhesions are **T2-dark bands** crossing the bright endometrial strip
 ## 2. Who gets a molar pregnancy
 *CTC p. 429*
 
-The ultrasound and karyotype facts are in [[OB - First trimester pregnancy#6. Gestational trophoblastic disease|Chapter 33]]. The extras worth knowing:
+The ultrasound and karyotype facts are in [[OB - First trimester pregnancy#6. Gestational trophoblastic disease|Chapter 33]].
 
-- **Risk factors:** maternal age **over 40** (very young mothers, under about 20, are also at higher risk), and a **prior molar pregnancy**, which makes another one more likely.
+- **Risk factors:** maternal age **over 40**, and a **prior molar pregnancy**, which makes another one more likely.
 - **Clinical clues in the stem:** **hyperemesis** (from the very high hCG) and a uterus too big for dates. hCG is also the marker followed after treatment.
 - **Proportions:** **complete moles ≈ 70%**, partial ≈ 30% of hydatidiform moles.
-- **Zebra:** a **complete mole coexisting with a normal twin**. One sac holds a normal fetus and placenta, and the other is a vesicular mass with no fetus. It's rare enough that it's worth a case report.
+- **Zebra:** a **complete mole coexisting with a normal twin**. One sac holds a normal fetus and placenta, and the other is a vesicular mass with no fetus.
 - **Theca lutein cysts** go with moles; they are usually **bilateral** and appear in the **second trimester**.
 
 <div class="tbl-cap"><b>Table 160.1</b> Molar pregnancy at a glance</div>
@@ -83,14 +83,10 @@ The ultrasound and karyotype facts are in [[OB - First trimester pregnancy#6. Ge
 | Karyotype | Diploid, paternal only | Triploid |
 | Early ultrasound | Echogenic, vascular "snowstorm" filling the cavity | Large placenta with scattered cystic spaces, fetal parts |
 
-*Crack the Core lists only age over 40; both ends of the reproductive age range carry higher risk, so the under-20 group is added here.*
-
 ---
 
 ## 3. Normal numbers for the fetus and placenta
 *CTC pp. 453–456*
-
-These are the "is this normal?" numbers from the second-trimester survey that aren't covered elsewhere.
 
 <div class="tbl-cap"><b>Table 160.2</b> Normal fetal and placental benchmarks</div>
 
@@ -105,7 +101,7 @@ These are the "is this normal?" numbers from the second-trimester survey that ar
 | **Amniotic fluid** | Clear, but **fine floating particles are normal**, especially late in pregnancy (vernix) | Particles alone are not meconium or blood |
 | **Placenta** | First seen at **~8 weeks** as a focal thickening at the edge of the sac; **discoid by ~12 weeks**; granular texture | — |
 
-*Crack the Core gives 2–11 mm for the cisterna magna and 6 mm for bowel. Most references call a cisterna magna over 10 mm enlarged and use about 7 mm as the upper limit for fetal small bowel; the difference rarely changes an answer.*
+*Crack the Core gives 2–11 mm for the cisterna magna and 6 mm for bowel. Most references call a cisterna magna over 10 mm enlarged and use about 7 mm as the upper limit for fetal small bowel.*
 
 > [!pearl] Pearl · Crack the Core
 > **The posterior fossa tells you about the spine.** An effaced cisterna magna with a "banana" cerebellum means look for the open neural tube defect. A big cisterna magna means look at the vermis.

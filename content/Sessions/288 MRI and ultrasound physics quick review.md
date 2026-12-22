@@ -7,136 +7,141 @@ id: M396
 system: Physics
 topics: ["MRI", "Ultrasound"]
 parts: [B654, B655]
-minutes: 14
+minutes: 10
 knowledge: "[[Physics - Physics quick review]]"
 done: false
 tags: [radiology/session, radiology/physics]
 ---
 
-# Physics: MRI and ultrasound physics quick review
+# Physics: MRI and ultrasound quick review
 
-⏱ about 14 minutes · Session 288 of 398 · Mon Jan 31, 2028 · Full notes: [[Physics - Physics quick review#7. MRI|MRI physics]] · [[Physics - Physics quick review#8. Ultrasound|Ultrasound physics]]
+Session 288 of 398 · Mon Jan 31, 2028 · ~10 min · Notes: [[Physics - Physics quick review#7. MRI|MRI physics]] · [[Physics - Physics quick review#8. Ultrasound|Ultrasound physics]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-**Neither modality uses ionizing radiation, so the exam questions are about trade-offs and hazards, and each has one master variable.** In MRI, match every hazard to **the field that causes it** (static, RF, gradient, cryogen), and every image-quality question to the **SNR formula**. In ultrasound, almost every trade-off comes back to **frequency**: sharper images or deeper reach, never both.
-
-> [!tip] Crack the Core
-> A **prosthetic aortic valve** or a **mitral annuloplasty ring** on the scout film isn't a reason to cancel. These devices are MR safe (by today's labels, nearly all are MR conditional at 1.5 and 3 T).
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## MRI: safety (about 2 min)
+## MRI safety
 
-The scanner has three fields plus the cryogen, and each one hurts in its own way.
-
-| Field | Hazard | Prevention |
+| Hazard | Source | Prevention |
 | --- | --- | --- |
-| **Static field (B₀)** | **Projectiles** | Screening, zones, the **5 gauss line** (public stays outside) |
-| **RF field** | **Heating and burns** (SAR), worst with **conductive loops** like crossed limbs or looped leads | Pads, no skin-to-skin loops, check cables |
-| **Gradients (dB/dt)** | **Nerve stimulation**, and **loud noise** from the coils vibrating | Gradient limits, ear protection |
-| **Helium (quench)** | Boil-off **displaces oxygen** | Vent pipe, O₂ monitor, **evacuate** |
+| **Projectile** | Static field (B₀) | Screening, zones, **5 gauss line** (public outside) |
+| **Burns/heating** | **RF (SAR)**; conductive loops (crossed limbs, leads, cables) | Pads, no skin loops, check leads |
+| **Nerve stimulation** | Gradient switching (dB/dt) | Gradient limits |
+| **Acoustic injury** | Gradient coil vibration | Ear protection |
+| **Asphyxia** | **Quench**: helium boil-off displaces O₂ | Vent, O₂ monitor, **evacuate** |
 
-**SAR** (RF watts per kg) climbs with more RF pulses per unit time, larger flip angles, higher field and bigger patients; fast spin echo is SAR-heavy. MRI is allowed in **any trimester**; gadolinium is avoided throughout pregnancy.
-
----
-
-## MRI: SNR and weighting (about 2 min)
-
-**SNR ∝ voxel volume × √NEX / √bandwidth**, and more with higher field.
-- **Double NEX:** scan time doubles, SNR up only **√2 (~41%)**.
-- **Halve slice thickness:** SNR halves.
-- **Widen bandwidth:** faster, **less chemical shift**, but **lower SNR**.
-
-**T1 = short TR, short TE**: fat, subacute blood, gadolinium bright. **T2 = long TR, long TE**: water bright. **Proton density = long TR, short TE**: highest SNR, least contrast.
+- **SAR** = RF W/kg; ↑ with RF pulses per time, flip angle, field, patient size; FSE is SAR-heavy
+- Metal objects absorb RF and heat
+- Pregnancy: MRI **any trimester**; **avoid gadolinium** throughout
+- CR significant-risk thresholds: static over 4 T; core temp ↑ 1 °C; noise over 140 dB; painful nerve stimulation
+- Current FDA: over 8 T adults/children over 1 mo; over 4 T neonates
 
 > [!tip] Crack the Core
-> **Don't inject air into a joint before MRI.** The bubbles bloom and can hide pathology, so MR arthrogram needle position is checked with a little contrast instead.
+> Prosthetic aortic valve, mitral annuloplasty ring on scout → MR safe (nearly all MR conditional at 1.5/3 T); not a reason to cancel
 
 ---
 
-## Ultrasound: frequency, attenuation and the beam (about 3 min)
+## MRI: SNR and weighting
 
-Switching to sound waves, the master variable is frequency.
+- **SNR ∝ voxel volume × √NEX / √bandwidth**, ↑ with field
 
-- Tissue attenuates about **0.5 dB per cm per MHz**. A **4 MHz** beam crossing **10 cm** loses **20 dB**. So **higher frequency means sharper images but shallower reach**.
-- Sound speed in soft tissue is about **1,540 m/s**, and **v = f × λ**. Higher frequency, shorter wavelength.
-- **−3 dB is half the intensity**; −10 dB is a tenth.
-- Lower frequency needs a **thicker crystal** (thickness is λ/2).
+| Change | SNR | Time | Other |
+| --- | --- | --- | --- |
+| Double NEX | ↑ √2 (~41%) | ×2 | — |
+| Halve slice | ↓ half | — | Better through-plane |
+| ↑ Matrix (same FOV) | ↓ | ↑ | Better resolution |
+| ↑ FOV | ↑ | — | Worse resolution |
+| Widen bandwidth | ↓ | ↓ | **Less chemical shift** |
+| ↑ Field | ↑ | — | More SAR, susceptibility, chemical shift |
 
-**Near field and far field**
-- **Near field length = r² / λ.** Double the transducer radius and the near field is **4 times longer**; halve the frequency and it's **half as long**.
-- The beam narrows in the near field (Fresnel) and **spreads in the far field** (Fraunhofer), where lateral resolution gets worse.
+| Weighting | TR | TE | Bright |
+| --- | --- | --- | --- |
+| T1 | Short | Short | Fat, subacute blood, Gd, melanin, protein |
+| T2 | Long | Long | Water |
+| PD | Long | Short | Highest SNR, least contrast |
 
-**Pulse rate and depth:** more pulses per second leave **less listening time**, which **caps the depth**. About 4 kHz gives 250 µs per pulse, enough for roughly **19 cm**. **PRF = frame rate × lines per frame.**
+- T1 contrast ← TR; T2 contrast ← TE
 
 > [!tip] Crack the Core
-> **Doppler aliasing** shows up in the **fast jet through a tight stenosis**, when flow outruns what the pulse rate can sample (the Nyquist limit). Raise the scale (PRF) or drop the transducer frequency to fix it.
-
----
-
-## Ultrasound: safety indices and processing (about 1 min)
-
-- **Thermal index (TI):** predicted peak temperature rise. **Above 1.0, weigh risk and benefit.**
-- **Mechanical index (MI):** chance of **cavitation**, which goes up with **higher peak negative pressure and lower frequency**.
-- **TGC and grayscale mapping don't change acoustic output**; transmit power, frequency and frame rate do.
+> No air in joint before MRI → susceptibility blooming hides pathology; confirm needle with contrast
 
 > [!tip] Crack the Core
-> **Harmonic imaging cuts superficial reverberation** and can make a borderline cyst look simple. **Spatial compounding** can backfire, smoothing away subtle shadowing behind something like an invasive lobular carcinoma.
+> Phase-contrast VENC too low → velocity aliasing; raise VENC
 
 ---
 
-## Lookalikes (about 4 min)
+## Ultrasound: acoustics and beam
 
-These sections of the notes have no images.
+- v = f × λ; soft tissue ~**1,540 m/s**
+- −3 dB = half intensity; −10 dB = one-tenth
+- Attenuation ~**0.5 dB/cm/MHz** → 4 MHz × 10 cm = **20 dB**; ↑ frequency = better resolution, less depth
+- Crystal thickness = λ/2 → lower frequency = thicker crystal
+- Refraction (Snell) misplaces structures sideways
+- **Near field = r²/λ**: 2× radius → 4× near field; ½ frequency → ½ near field
+- Near field (Fresnel) narrow; far field (Fraunhofer) diverges → lateral resolution worse
+- **PRF** ↑ → less listening time → less depth; PRF = frame rate × lines/frame
+- ~4 kHz → 250 µs → ~19 cm
 
-### MRI artifacts
+> [!tip] Crack the Core
+> **Doppler aliasing** = high-velocity stenotic jet above Nyquist; ↑ scale (PRF) or ↓ transducer frequency
 
-Cover the right two columns and name the artifact.
+---
 
-| Image | Artifact | What gives it away |
+## Ultrasound: safety and processing
+
+- **TI** = predicted max temperature rise; over 1.0 → risk-benefit
+- **MI** = cavitation likelihood; ↑ with peak negative pressure, ↓ frequency; over 0.5 → risk-benefit
+- Cavitation: stable (pulsating) vs transient/inertial (collapse, worse)
+- No bioeffects below SPTA 1 W/cm²
+- Output changed by: **transmit power, frequency, frame rate**
+- Not changed: **TGC, grayscale mapping**, receiver gain
+
+> [!tip] Crack the Core
+> **Harmonics** ↓ superficial reverberation (cyst can look simple); **spatial compounding** can erase subtle shadowing (e.g., ILC)
+
+> [!tip] Crack the Core
+> Gallbladder wall comet tail → **adenomyomatosis**
+
+---
+
+## Lookalikes: MRI artifacts
+
+| Image | Artifact | Discriminator |
 | --- | --- | --- |
-| — | **Chemical shift, type 1** | Bright and dark bands at fat–water edges along the **frequency** direction. **Widen the bandwidth** to shrink it. |
-| — | **Chemical shift, type 2 (India ink)** | A **black outline** at every fat–water edge on **opposed-phase** GRE. Used on purpose for adrenal adenoma and fatty liver. |
-| — | **Susceptibility** | **Blooming** signal void with distortion near metal, air or blood, worst on **GRE**. |
-| — | **Aliasing (wraparound)** | Anatomy outside the field folds onto the other side in the **phase** direction. |
-| — | **Truncation (Gibbs)** | Parallel lines next to sharp edges; in the cord it can **mimic a syrinx**. Bigger matrix fixes it. |
-| — | **Magic angle** | A tendon at about **55° to B₀** looks bright on short-TE images; check a long-TE sequence. |
+| — | **Chemical shift type 1** | Bright/dark bands at fat–water edges, **frequency** direction; widen bandwidth |
+| — | **Chemical shift type 2 (India ink)** | Black outline on **opposed-phase** GRE; adrenal adenoma, fatty liver |
+| — | **Susceptibility** | Blooming void near metal/air/blood; worst on GRE |
+| — | **Aliasing** | Wraparound in **phase** direction |
+| — | **Gibbs** | Parallel lines at sharp edges; mimics syrinx; bigger matrix |
+| — | **Magic angle** | Tendon at ~55° bright on short TE; check long TE |
 
-### Three kinds of ultrasound resolution
+## Lookalikes: US resolution
 
-Cover the right column and name what controls each.
-
-| Image | Resolution | What gives it away |
+| Image | Resolution | Discriminator |
 | --- | --- | --- |
-| — | **Axial** (along the beam) | Equals **half the spatial pulse length**. Better with **higher frequency** and more **damping**. **Same at every depth**, and the best of the three. |
-| — | **Lateral** (side to side) | Set by **beam width**: focusing and lines per frame. **Worsens with depth**; about 4 times worse than axial. |
-| — | **Elevational** (slice thickness) | Set by **beam thickness**. Worsens with depth; improved by 1.5D or 2D arrays. |
+| — | **Axial** | SPL/2; ↑ frequency, damping; **constant with depth**; best |
+| — | **Lateral** | Beam width; focusing, lines/frame; worse with depth; ~4× axial |
+| — | **Elevational** | Beam thickness; 1.5D/2D arrays; worse with depth |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A pelvic mass is bright on T1 and turns dark with fat suppression. What's in it?
-> **Fat.** If it stayed bright, think subacute blood or protein.
+> [!question]- Pelvic mass bright on T1, dark with fat sat?
+> Fat (stays bright → subacute blood or protein)
 
-> [!question]- You widen the receiver bandwidth. Effect on SNR and chemical shift?
-> **Both go down**, and the scan gets shorter.
+> [!question]- Wider receiver bandwidth: SNR and chemical shift?
+> Both ↓; scan shorter
 
-> [!question]- During a scan the magnet quenches. What's the immediate danger and action?
-> **Helium venting into the room displaces oxygen. Evacuate immediately.**
+> [!question]- Magnet quench: danger and action?
+> Helium displaces O₂; evacuate
 
-> [!question]- A 4 MHz beam travels 10 cm to an organ. How much attenuation along that path?
-> **About 20 dB** (0.5 × 4 × 10).
+> [!question]- 4 MHz beam, 10 cm. Attenuation?
+> ~20 dB
 
-> [!question]- Which resolution doesn't change with depth?
-> **Axial resolution.** It depends on pulse length, not beam width.
+> [!question]- Resolution unchanged with depth?
+> Axial
 
-> [!question]- You turn up the TGC to brighten the far field. Does the patient get more acoustic energy?
-> **No.** TGC is receive-side processing; only transmit power, frequency and frame rate change the output.
-
-Want more? Read the full [[Physics - Physics quick review#7. MRI|MRI]] and [[Physics - Physics quick review#8. Ultrasound|ultrasound]] sections, then go on to [[Physics - Physics quick review#9. Nuclear medicine|nuclear medicine]].
+> [!question]- ↑ TGC: more acoustic energy to patient?
+> No; receive-side only

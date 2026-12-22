@@ -61,7 +61,7 @@ The skin entry is about 1–2 cm below the arterial entry because the needle goe
 >
 > Femoral triangle from lateral to medial (NAVL): femoral nerve (yellow), artery (red), vein (blue), and lymphatics (green). <span class="fig-src">Core Radiology, p. 596</span>
 
-Crack the Core turns the same anatomy into a "too high / good / too low" picture:
+Crack the Core: "too high / good / too low":
 
 > [!figure] Figure 76.3
 > ![[CTC2 p359 d1 crop.jpg|520]]
@@ -77,7 +77,7 @@ Crack the Core turns the same anatomy into a "too high / good / too low" picture
 | **Too low** (SFA/profunda) | **AV fistula**, pseudoaneurysm, poor compression |
 
 > [!pearl] Pearl · Crack the Core
-> Wire "next steps" during the stick: **resistance while advancing the wire → STOP**, pull the wire, confirm pulsatile flow, and reposition. Wire won't pass the needle tip despite good flow → **flatten the needle** against the skin (you're hung up on plaque). Wire stops a short way in → **look under fluoroscopy**, inject through a small sheath, then try a hydrophilic wire.
+> During the stick: **resistance while advancing the wire → STOP**, pull the wire, confirm pulsatile flow, and reposition. Wire won't pass the needle tip despite good flow → **flatten the needle** against the skin (you're hung up on plaque). Wire stops a short way in → **look under fluoroscopy**, inject through a small sheath, then try a hydrophilic wire.
 
 ### Transradial access
 Radial access is standard in coronary work and is growing in IR, limited mostly by operator experience.
@@ -118,14 +118,14 @@ An old technique still used occasionally, classically to reach a **type II endol
 - **Retroperitoneal hematoma:** can be fatal. Risk is higher with a **high puncture above the pelvic brim/inguinal ligament**, where the artery can't be compressed against bone.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Hypotension" in a vignette after arterial access = high stick → retroperitoneal bleed.** A balloon inflated across the bleeding site (or in its inflow) can temporize.
+> **Hypotension after arterial access = high stick → retroperitoneal bleed.** A balloon inflated across the bleeding site (or in its inflow) can temporize.
 
 ### Pseudoaneurysm
 - Occurs in about **1% of arterial punctures.**
 - **Color Doppler:** a swirling **"yin-yang"** sac with **high-velocity, to-and-fro flow in the neck** where it connects to the femoral artery.
 - **Treatment (Core Radiology):** **watchful waiting if <1 cm**; **ultrasound-guided thrombin injection is the treatment of choice if >1 cm.** Less often, ultrasound-guided compression of the neck.
 
-Crack the Core gives a fuller algorithm. Small ones (<2 cm) often thrombose on their own; the ones that respond best to treatment have a **long, narrow neck**.
+Crack the Core algorithm: small ones (<2 cm) often thrombose on their own; the ones that respond best to treatment have a **long, narrow neck**.
 
 <div class="tbl-cap"><b>Table 76.2</b></div>
 
@@ -152,7 +152,7 @@ Crack the Core gives a fuller algorithm. Small ones (<2 cm) often thrombose on t
 > Ultrasound-guided compression: pressure is applied across the pseudoaneurysm neck (A = artery), in a plane orthogonal to it, to stop flow in the neck and sac. <span class="fig-src">Crack the Core, p. 365</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Watch the wording:** anticoagulation **does not** reduce the primary success of thrombin injection but **does** raise recurrence; anticoagulation is **not** a contraindication to compression but lowers its success. **Pain out of proportion after a groin stick → ultrasound for pseudoaneurysm.** Treat early: ones older than ~30 days resist compression and thrombin.
+> Anticoagulation **does not** reduce the primary success of thrombin injection but **does** raise recurrence; anticoagulation is **not** a contraindication to compression but lowers its success. **Pain out of proportion after a groin stick → ultrasound for pseudoaneurysm.** Treat early: ones older than ~30 days resist compression and thrombin.
 
 ### Arteriovenous fistula (AVF)
 - An abnormal connection between an artery and a vein. Usually asymptomatic, but it can **enlarge and eventually cause high-output heart failure.**
@@ -202,7 +202,7 @@ A rare but potentially fatal complication of vascular (especially venous) proced
 - **Suspect it** if the patient suddenly becomes **hypoxic** (or hypotensive) as the catheter goes into the sheath.
 - **Management:** immediately place the patient **left side down (left lateral decubitus)** so the air stays trapped in the non-dependent right heart instead of blocking the pulmonary outflow; give **100% oxygen**. Fluoroscopy may show the bubble; **aspirate through a catheter** if it is large.
 
-**Exam pattern:** sudden hypoxia while threading a catheter through a peel-away sheath = **air embolism → left lateral decubitus + 100% O2.**
+Sudden hypoxia while threading a catheter through a peel-away sheath = **air embolism → left lateral decubitus + 100% O2.**
 
 ---
 
@@ -301,7 +301,7 @@ With a replaced right hepatic, SMA stenosis could in theory make the right lobe 
 > Vessel in the fissure for the ligamentum venosum (arrow) on CT: a replaced or accessory left hepatic artery arising from the left gastric artery. <span class="fig-src">Crack the Core, p. 304</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A vessel in the fissure for the ligamentum venosum = replaced (or accessory) left hepatic artery from the left gastric.** And remember: "common" hepatic becomes "proper" hepatic after the **GDA**.
+> **A vessel in the fissure for the ligamentum venosum = replaced (or accessory) left hepatic artery from the left gastric.** "Common" hepatic becomes "proper" hepatic after the **GDA**.
 
 ### Superior mesenteric artery (SMA)
 The SMA arises from the front of the aorta at about **T12–L1** and supplies the **distal duodenum, all of the small bowel, and the colon from the cecum to the mid-transverse colon.**
@@ -331,7 +331,7 @@ These SMA–IMA connections open up when one vessel is occluded:
 | Present? | Not always | "Always" present |
 
 > [!pearl] Pearl · Crack the Core
-> Highest-yield mesenteric anatomy: **the inferior pancreaticoduodenal is the first branch of the SMA**, and **the middle colic (SMA) to left colic (IMA) is the arc of Riolan.** SMA–IMA collaterals matter in chronic mesenteric ischemia and as the feeding route of type II endoleaks.
+> **The inferior pancreaticoduodenal is the first branch of the SMA**, and **the middle colic (SMA) to left colic (IMA) is the arc of Riolan.** SMA–IMA collaterals matter in chronic mesenteric ischemia and as the feeding route of type II endoleaks.
 
 ### Inferior mesenteric artery (IMA)
 The IMA comes off the **left anterior aorta at about L3** and gives:
@@ -381,7 +381,7 @@ The visceral branches (prostatic or uterine/vaginal, superior/inferior vesical, 
 ### Important pelvic collaterals and variants
 - **Pathway of Winslow:** subclavian → internal mammary → superior epigastric → inferior epigastric → external iliac. A route around **aortoiliac occlusion**, and one that can be cut in transverse abdominal surgery.
 - **Internal iliac arcades** link the superior rectal (IMA) with the middle rectal arteries.
-- **Corona mortis ("crown of death"):** a normal variant in which the **obturator artery arises from the external iliac** (or an anastomosis runs between them over the superior pubic ramus). It matters in **pelvic trauma** and **pelvic surgery planning** because it bleeds heavily and is hard to ligate.
+- **Corona mortis ("crown of death"):** a normal variant in which the **obturator artery arises from the external iliac** (or an anastomosis runs between them over the superior pubic ramus). Relevant in **pelvic trauma** and **pelvic surgery planning**: it bleeds heavily and is hard to ligate.
 
 > [!figure|panels] Figure 76.21
 > ![[CR p603 fig3.jpg|520]] ![[CR p603 fig2.jpg|520]]
@@ -394,7 +394,7 @@ The visceral branches (prostatic or uterine/vaginal, superior/inferior vesical, 
 > Corona mortis: a vessel crossing over the superior pubic ramus connecting the obturator artery (internal iliac) with the external iliac/inferior epigastric system. <span class="fig-src">Crack the Core, p. 307</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Corona mortis = any vessel crossing the superior pubic rim** linking the obturator and external iliac systems. It can be torn in **anterior pelvic ring fractures** (some report 6–8% of pelvic trauma deaths) and is notoriously hard to ligate.
+> **Corona mortis = any vessel crossing the superior pubic rim** linking the obturator and external iliac systems. It can be torn in **anterior pelvic ring fractures** (some report 6–8% of pelvic trauma deaths) and is hard to ligate.
 
 ---
 

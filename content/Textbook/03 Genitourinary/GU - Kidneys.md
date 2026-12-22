@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 3 of 18*
 
-← [[GU - Adrenal glands|3.2 Adrenal glands]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ureter|3.4 Ureter]] →
+← [[GU - Adrenal glands|3.2 Adrenal glands]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Kidneys - Questions|Practice questions]] · [[GU - Ureter|3.4 Ureter]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Kidneys|Core Rad]] · [[Catalog/CTC1 - GU|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Kidneys|Core Rad]] · [[Catalog/CTC1 - GU|CTC]] · Questions: [[GU - Kidneys - Questions|Question bank (26)]]
 
 > [!summary] If you remember nothing else
 > - **Macroscopic fat in a non-calcified renal mass = AML.** Fat *plus* calcification → think RCC.
@@ -54,7 +54,7 @@ On ultrasound the renal cortex is about as bright as the liver. The medullary py
 > Sagittal grayscale ultrasound of a normal right kidney. The renal cortex is normally isoechoic to the hepatic parenchyma. Medullary pyramids are seen as hypoechoic triangles bordering to the renal sinus. The renal sinus is surrounded by hyperechoic fat. The major and minor calyces are usually not apparent unless hydronephrosis is present. <span class="fig-src">Core Radiology, p. 241</span>
 
 ### Contrast phases on CT
-A dedicated renal CT is built from several phases, and each one answers a different question.
+A dedicated renal CT has several phases:
 
 - **Non-contrast:** look for fat, stones, calcification, hemorrhage, and get a baseline HU for any mass.
 - **Corticomedullary (arterial), 20–40 s:** the cortex is bright and the medulla dark. Good for vessels and surgical planning, but small central tumors can hide in the dark medulla.
@@ -76,7 +76,7 @@ A dedicated renal CT is built from several phases, and each one answers a differ
 >
 > CT excretory phase. <span class="fig-src">Core Radiology, p. 242</span>
 
-Crack the Core draws the same sequence as a cartoon, which is the version most likely to show up on a test:
+Crack the Core's cartoon of the same sequence:
 
 > [!figure] Figure 23.5
 > ![[CTC1 p358 fig1.jpg|520]]
@@ -93,7 +93,7 @@ Crack the Core draws the same sequence as a cartoon, which is the version most l
 - **A focal echogenic spot:** AML (fat; about a third shadow), a stone, milk of calcium, a sloughed papilla, gas, or occasionally an atypical RCC.
 
 ### Nephrogram patterns
-The "nephrogram" is how the parenchyma enhances. The abnormal patterns each come with a short differential.
+The "nephrogram" is how the parenchyma enhances.
 
 <div class="tbl-cap"><b>Table 23.1</b></div>
 
@@ -119,7 +119,7 @@ And a striated nephrogram from pyelonephritis:
 >
 > Axial contrast-enhanced CT shows bilateral striated nephrogram due to pyelonephritis. <span class="fig-src">Core Radiology, p. 244</span>
 
-The test-taking distinction between "delayed" and "persistent" comes down to one kidney vs both:
+"Delayed" vs "persistent" comes down to one kidney vs both:
 
 > [!figure] Figure 23.9
 > ![[CTC1 p374 fig4.jpg|520]]
@@ -136,7 +136,7 @@ The test-taking distinction between "delayed" and "persistent" comes down to one
 *Core Rad pp. 245–246 · CTC pp. 353–358*
 
 ### The retroperitoneal spaces
-The kidney sits in the **perirenal space**, wrapped by the anterior renal fascia (**Gerota**) and posterior renal fascia (**Zuckerkandl**). In front is the anterior pararenal space and behind is the posterior pararenal space. "What space is this?" is an easy exam question.
+The kidney sits in the **perirenal space**, wrapped by the anterior renal fascia (**Gerota**) and posterior renal fascia (**Zuckerkandl**). In front is the anterior pararenal space and behind is the posterior pararenal space.
 
 > [!figure] Figure 23.10
 > ![[CTC1 p354 fig3.jpg|520]]
@@ -177,7 +177,7 @@ The kidney sits in the **perirenal space**, wrapped by the anterior renal fascia
 - Mnemonic: **upper obstructs, lower refluxes.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> Expect the upper-pole ureterocele to be shown as a "cobra head" or a filling defect in the bladder on a fluoroscopy question.
+> The upper-pole ureterocele appears as a "cobra head" or a filling defect in the bladder on fluoroscopy.
 
 ### Pseudotumors: normal tissue that looks like a mass
 All of these enhance exactly like normal cortex, which is the key to calling them benign.
@@ -204,7 +204,7 @@ All of these enhance exactly like normal cortex, which is the key to calling the
 >
 > Dromedary hump: splenic impression causing a lateral bulge on the left kidney (top); two pseudotumor drawings below. <span class="fig-src">Crack the Core, p. 356</span>
 
-**Fetal lobulation vs reflux scarring.** These are easy to confuse. In fetal lobulation the notches fall *between* the calyces and the calyces are normal. In reflux scarring the scars sit *directly over* calyces, which are clubbed.
+**Fetal lobulation vs reflux scarring.** In fetal lobulation the notches fall *between* the calyces and the calyces are normal. In reflux scarring the scars sit *directly over* calyces, which are clubbed.
 
 > [!figure] Figure 23.18
 > ![[CTC1 p356 fig3.jpg|520]]
@@ -297,7 +297,7 @@ On excretory imaging, contrast pools where the papilla used to be, and calyces l
 > Papillary necrosis on excretory imaging: filling defect in a calyx (sloughed papilla) and linear contrast streak into the papilla. <span class="fig-src">Crack the Core, p. 369</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **About 50% of sickle cell patients get papillary necrosis.** The "lobster claw" (contrast streaking into a necrotic papilla) is the classic picture to expect.
+> **About 50% of sickle cell patients get papillary necrosis.** The "lobster claw" (contrast streaking into a necrotic papilla) is the classic picture.
 
 ---
 
@@ -321,7 +321,7 @@ Renal injuries are graded with the **AAST scale (2018)**. The higher the grade, 
 
 **Grade V: shattered kidney, avulsion of the hilum, or a devascularized kidney** with active bleeding. Usually surgery.
 
-Crack the Core's drawings make the grades much easier to picture:
+Crack the Core's drawings of the grades:
 
 > [!figure] Figure 23.29
 > ![[CTC1 p382 fig3.jpg|520]]
@@ -392,7 +392,7 @@ A subcapsular hematoma (or urinoma) squeezes the kidney, the kidney releases ren
 - **Dual-energy CT** separates uric acid from everything else. Uric acid barely changes in HU between low and high kVp (ratio ~1.1), while calcium stones change the most (>1.25). Uric acid is also usually <500 HU. This matters because uric acid stones can be dissolved medically.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Two facts to know cold: **uric acid stones are usually <500 HU**, and they **barely change between 80 and 140 kVp** on dual-energy CT. Calcium stones change the most.
+> **Uric acid stones are usually <500 HU**, and they **barely change between 80 and 140 kVp** on dual-energy CT. Calcium stones change the most.
 
 ### Finding the stone on CT
 The **soft-tissue rim sign**, a thin halo of swollen ureteral wall around a calcification, says it's a ureteral stone and not a phlebolith. Secondary signs are hydronephrosis and perinephric stranding on the same side.
@@ -425,7 +425,7 @@ The **soft-tissue rim sign**, a thin halo of swollen ureteral wall around a calc
 ### Pitfalls
 - **Obstruction without hydronephrosis:** very early obstruction, dehydration, or a ruptured fornix that decompresses the system.
 - **Hydronephrosis without obstruction:** a stone that just passed, reflux, pregnancy.
-- **Milk of calcium:** calcium crystals layering in a cyst or calyceal diverticulum. They move when the patient moves, which is the giveaway.
+- **Milk of calcium:** calcium crystals layering in a cyst or calyceal diverticulum. They move when the patient moves.
 
 > [!figure] Figure 23.41
 > ![[CTC1 p373 fig1.jpg|520]]
@@ -485,7 +485,7 @@ Both make a wedge of low enhancement. Look at the outer edge:
 > Cortical rim sign (infarct): thin enhancing subcapsular rim around a nonenhancing wedge. <span class="fig-src">Crack the Core, p. 375</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Infection reaches the capsule; infarct spares it.** On multiple choice the cortical rim sign is always there, even though in real life it shows up in only ~50% of infarcts.
+> **Infection reaches the capsule; infarct spares it.** The cortical rim sign is seen in only ~50% of infarcts.
 
 <div class="tbl-cap"><b>Table 23.4</b></div>
 
@@ -500,7 +500,7 @@ Both make a wedge of low enhancement. Look at the outer edge:
 - **Pyonephrosis** is an infected, obstructed collecting system ("pus under pressure"). Ultrasound shows debris or a fluid–fluid level in a dilated system. **Next step: urgent decompression with a nephrostomy or stent.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> "Pyonephrosis" is the vocab word for an infected, obstructed system, and the expected answer is **percutaneous nephrostomy**.
+> Pyonephrosis (infected, obstructed system) → **percutaneous nephrostomy**.
 
 > [!figure] Figure 23.48
 > ![[CR p253 fig2.jpg|520]]
@@ -561,13 +561,13 @@ The urinary tract is the **most common site of TB outside the lungs**. Disease s
 > Renal TB progression: normal → calyceal distortion/papillary necrosis → infundibular stenosis (phantom calyx) → generalized hydronephrosis / ureteral stenosis. <span class="fig-src">Crack the Core, p. 370</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> The **earliest** sign of renal TB (calyceal irregularity) is the likely trivia question. The **putty kidney** (calcified autonephrectomy) is the likely picture question.
+> **Earliest** sign of renal TB: calyceal irregularity. End stage: **putty kidney** (calcified autonephrectomy).
 
 ### HIV nephropathy
 The most common cause of renal failure in AIDS. Kidneys are **echogenic** and are classically enlarged.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Some sources say **normal echogenicity essentially excludes** HIV nephropathy. To prove the kidney is big they'll put a ruler on it (>12 cm).
+> Some sources say **normal echogenicity essentially excludes** HIV nephropathy. Enlarged = >12 cm.
 
 ---
 
@@ -649,7 +649,7 @@ Core Radiology's examples, from class I to IV:
 > Multilocular cystic nephroma (MLCN): multiloculated cystic mass with septa, classically herniating into the renal pelvis. <span class="fig-src">Crack the Core, p. 361</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword: "protrudes into the renal pelvis."** The question is usually the bimodal age: **4-year-old boys and 40-year-old women**.
+> **Buzzword: "protrudes into the renal pelvis."** Bimodal age: **4-year-old boys and 40-year-old women**.
 
 - **Mixed epithelial and stromal tumor (MEST):** benign, middle-aged women, cystic or solid.
 
@@ -691,7 +691,7 @@ Cysts should be bright on T2. A dark one has a short differential:
 **Acquired cystic kidney disease.** Small, shrunken kidneys with small cysts in dialysis patients. **Cancer risk rises 3–6×**, so these patients are screened. The cysts regress after transplant.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Does ADPKD raise RCC risk?** Say **no**, unless the question says the patient is on dialysis. Dialysis raises the risk (3–6×), and about 90% of patients have cysts after 5 years of dialysis.
+> **ADPKD does not clearly raise RCC risk** unless the patient is on dialysis. Dialysis raises the risk (3–6×), and about 90% of patients have cysts after 5 years of dialysis.
 
 **Localized cystic disease.** A one-sided cluster of cysts in an otherwise normal kidney. No follow-up needed.
 
@@ -785,7 +785,7 @@ The second most common benign renal tumor. Suggestive features are a **central s
 > Oncocytoma: well-defined solid mass with a central stellate scar (arrow). <span class="fig-src">Crack the Core, p. 361</span>
 
 > [!pearl] Pearl · Crack the Core
-> Oncocytoma has a central scar in about a third of real cases and **100% of the time on multiple choice**. Three ways they show it: central scar (CT/MRI), spoke-wheel vessels (US), or hotter than cortex on PET. **Birt-Hogg-Dubé = bilateral oncocytomas + chromophobe RCC.**
+> Oncocytoma has a central scar in about a third of cases. Three appearances: central scar (CT/MRI), spoke-wheel vessels (US), or hotter than cortex on PET. **Birt-Hogg-Dubé = bilateral oncocytomas + chromophobe RCC.**
 
 ### Things that mimic a solid mass
 - **Focal pyelonephritis or abscess:** re-image after antibiotics.
@@ -868,7 +868,7 @@ An EBV-driven lymphoma from immunosuppression. **Any new mass in a transplant pa
 Risk factors: chronic kidney disease, diabetes (especially with CKD), heart failure, dehydration, myeloma. **Contrast allergy is not a risk factor.** IV normal saline before and after is the prevention; oral hydration works less well.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Trivia favorite: **contrast allergy is NOT a risk factor** for contrast-induced nephropathy.
+> **Contrast allergy is NOT a risk factor** for contrast-induced nephropathy.
 
 ---
 
@@ -893,4 +893,4 @@ Risk factors: chronic kidney disease, diabetes (especially with CKD), heart fail
 
 ---
 
-← [[GU - Adrenal glands|3.2 Adrenal glands]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ureter|3.4 Ureter]] →
+← [[GU - Adrenal glands|3.2 Adrenal glands]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Kidneys - Questions|Practice questions]] · [[GU - Ureter|3.4 Ureter]] →

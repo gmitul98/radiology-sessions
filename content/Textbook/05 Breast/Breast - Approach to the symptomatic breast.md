@@ -36,7 +36,7 @@ cssclasses: [textbook, sys-breast]
 ## 1. Breast pain
 *Core Rad p. 438 · CTC pp. 487, 511*
 
-Breast pain is extremely common: up to **80% of women** have it at some point. Most of it is **cyclical** (worse in the luteal phase) and bilateral, and it is almost never cancer.
+Up to **80% of women** have breast pain at some point. Most of it is **cyclical** (worse in the luteal phase) and bilateral, and it is almost never cancer.
 
 **Clinically significant pain** is **focal and non-cyclical**. For that:
 - **Under 30:** **ultrasound** first.
@@ -50,7 +50,7 @@ Breast pain is extremely common: up to **80% of women** have it at some point. M
 > **Combined mammography and ultrasound for focal pain has a negative predictive value near 100%.** When cancer is found in a woman with pain, it is usually somewhere else in the breast, unrelated to the pain.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The symptoms that actually worry you for cancer** are skin dimpling, focal skin thickening, and new nipple retraction, not pain.
+> **Symptoms concerning for cancer:** skin dimpling, focal skin thickening, and new nipple retraction, not pain.
 
 ---
 
@@ -141,7 +141,7 @@ Breast pain is extremely common: up to **80% of women** have it at some point. M
 ## 4. The red or swollen breast (CTC)
 *CTC p. 487*
 
-- **Bilateral non-red breast edema** (skin and trabecular thickening, worst dependently) is usually **systemic**: **congestive heart failure, renal failure**. On the exam it will be bilateral.
+- **Bilateral non-red breast edema** (skin and trabecular thickening, worst dependently) is usually **systemic**: **congestive heart failure, renal failure**.
 - **A unilateral red, swollen breast** has two possibilities: **mastitis/abscess** (lactating, painful, sick) or **inflammatory breast cancer** (non-lactating, often painless, peau d'orange). Ultrasound looks for a drainable collection; **no response to antibiotics → skin punch biopsy**. Details in [[Breast - Benign breast disease]].
 
 > [!nextstep] Next step · Crack the Core
@@ -154,7 +154,7 @@ Breast pain is extremely common: up to **80% of women** have it at some point. M
 > **Ultrasound.** Under 30, ultrasound is first; add mammography only if ultrasound is suspicious or the exam is striking.
 
 > [!question]- A 45-year-old with a palpable lump has a negative diagnostic mammogram. Next step?
-> **Targeted ultrasound of the palpable area.** A negative mammogram doesn't end the workup of a lump.
+> **Targeted ultrasound of the palpable area.**
 
 > [!question]- A 35-year-old has bilateral, diffuse breast pain that is worse before her periods.
 > **No imaging.** Cyclical, non-focal pain isn't clinically significant.

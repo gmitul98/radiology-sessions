@@ -7,147 +7,145 @@ id: M199
 system: Vascular
 topics: ["General Doppler principles", "Carotid artery"]
 parts: [B784, B785]
-minutes: 12
+minutes: 9
 knowledge: "[[Vascular - Vascular ultrasound]]"
 done: false
 tags: [radiology/session, radiology/vascular]
 ---
 
-# Vascular: Doppler principles and the carotid artery
+# Vascular: Doppler principles, carotid artery
 
-⏱ about 12 minutes · Session 366 of 398 · Fri May 19, 2028 · Full notes: [[Vascular - Vascular ultrasound#1. General Doppler principles|Doppler principles]] · [[Vascular - Vascular ultrasound#2. Carotid artery|Carotid artery]]
+Session 366 of 398 · Fri May 19, 2028 · ~9 min · Notes: [[Vascular - Vascular ultrasound#1. General Doppler principles|Doppler principles]] · [[Vascular - Vascular ultrasound#2. Carotid artery|Carotid artery]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 72-year-old had a brief episode of right hand weakness last week. Left ICA duplex, at the plaque (left) and further up the neck (right):
+**Case 1.** Proximal ICA duplex (left) and distal to the plaque (right).
 
 ![[CR p586 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the peak systolic velocity at the plaque?
-2. What grade of stenosis is that by SRU criteria?
-3. Why does the waveform on the right look the way it does?
-4. Name two other numbers that support the grade.
+PSV at plaque? SRU grade? Distal waveform? Supporting criteria?
 
-> [!success]- Answer (tap to open)
-> **Severe (≥70%) left ICA stenosis.**
-> 1. About **634 cm/s**, with a **filled-in spectral window** (broadening) and dark, low-echo plaque.
-> 2. **≥70%**: anything over **230 cm/s**.
-> 3. Beyond the narrowing the trace is **tardus parvus**: slow rise, small peak, much lower velocity.
-> 4. An **ICA/CCA ratio over 4** and an **ICA end-diastolic velocity over 100 cm/s**.
+> [!success]- Answer
+> **Severe ICA stenosis (≥70%)**
+> - PSV ~634 cm/s; spectral broadening; hypoechoic plaque
+> - Over 230 cm/s → ≥70%
+> - Distal: **tardus parvus**, low PSV
+> - Supporting: ICA/CCA over 4, EDV over 100 cm/s
 >
-> *Image: Core Radiology 2e, p. 586*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/31740)
+> *CR 2e p586* · [Radiopaedia](https://radiopaedia.org/cases/31740)
 
 ---
 
-## The one idea (about 1 min)
+## General Doppler principles
 
-A stenosis leaves a fingerprint **before, at and after** itself, and the carotid exam simply applies that rule with **a few memorized numbers**: measure the jet with a correct angle, check the ratio and diastolic speed, and read the waveform shape on either side.
+- Doppler shift ∝ **cos θ**; 90° → no shift
+- Consistent angle (usually 60°); **never over 60°** (small angle error → big velocity error)
+- **PSV** = usually best stenosis grader; ↑ before/within stenosis, may ↓ beyond
 
-> [!tip] Crack the Core
-> **Word trap:** tardus parvus is found **downstream** of a stenosis, and it is equally right to say it is caused by an **upstream** stenosis. Read the wording twice.
-
----
-
-## General Doppler principles (about 3 min)
-
-### Three places to read a stenosis
-
-- **Before it (upstream):** may be normal, or **lower peak and lost diastolic flow**, a high-resistance look that worsens with severity.
-- **At it:** a **fast jet**, with spectral broadening and **aliasing**. Fast flow means low pressure (Bernoulli).
-- **After it (downstream):** **tardus parvus**, a slow rise to a small, rounded peak.
+| Site | Waveform |
+| --- | --- |
+| Upstream | Normal, or ↓PSV + lost diastolic flow (high resistance) ∝ severity |
+| At stenosis | High-velocity jet, broadening, aliasing (Bernoulli) |
+| Downstream | Tardus parvus: slow upstroke, small rounded peak |
 
 ![[CTC2 p340 d1 crop.jpg|520]]
 
-> **Crack the Core, p. 340:** three waveform panels laid over a narrowed tube: a damped, monophasic trace before the narrowing, a tall spike inside it, and a low, slow hump beyond it.
+- Monophasic damped before → jet within → tardus parvus beyond
 
-### Angle correction
+*CTC2 p340*
 
-- The Doppler shift depends on **cos θ**, the angle between beam and flow. **At 90° there is no shift at all.**
-- Keep the angle **at 60° or less**, and use the **same angle** each time (usually 60°). Above 60°, a small error in angle becomes a big error in velocity.
+> [!tip] Crack the Core
+> Tardus parvus: found downstream of, and caused by an upstream, stenosis; read wording carefully
 
-**Peak systolic velocity (PSV)** is usually the best single number for grading an arterial stenosis, but a high or low PSV has more than one cause (see the lookalikes).
+| High PSV | Low PSV |
+| --- | --- |
+| Stenosis at/just downstream of sample | Stenosis upstream of sample |
+| Compensatory flow (contralateral occlusion) | Poor cardiac function |
+| Hyperdynamic young patient | Near-total occlusion (trickle) |
 
 ---
 
-## The carotid artery (about 4 min)
+## Carotid artery
 
-The exam has three parts: **plaque on grayscale, velocities, waveform shape**. Memorize **125 / 230 / 2 / 4 / 100** (SRU 2003):
+- Sagittal: head on screen left; settings so arteries red, arterial flow above baseline
+- Exam: (1) plaque (grayscale), (2) velocities, (3) waveform
+- Plaque under 50% not hemodynamically significant; over 50% ↑PSV
+- Normal large-artery PSV ~60–100 cm/s
 
-| ICA stenosis | PSV | ICA/CCA ratio | EDV |
+| ICA stenosis (SRU 2003) | PSV | ICA/CCA | EDV |
 | --- | --- | --- | --- |
-| **Under 50%** | under 125 | under 2 | under 40 |
-| **50–69%** | 125–230 | 2–4 | 40–100 |
-| **70% or more** | over 230 | over 4 | over 100 |
+| Under 50% | Under 125 | Under 2 | Under 40 |
+| 50–69% | 125–230 | 2–4 | 40–100 |
+| ≥70% | Over 230 | Over 4 | Over 100 |
+| Near occlusion | Variable | Variable | Variable |
+| Occlusion | No flow | — | — |
 
-- The **ratio** is the better tool when overall flow is abnormal (weak heart, or compensatory flow).
-- A **near-occluded or occluded** ICA can have little or no measurable flow, so a low number can be falsely reassuring.
-
-> [!tip] Crack the Core
-> **ICA occlusion makes the CCA "externalize":** the common carotid turns high-resistance with little or no diastolic flow, because its only remaining outlet is the external carotid.
-
-### The pair people mix up, ICA vs ECA
-
-The **brain never switches off**, so the ICA keeps flowing all through diastole (low resistance, continuous color). The **face muscles** only need blood when you chew or talk, so the ECA is **high resistance**, with a sharper peak, near-zero diastolic flow, **branches**, and ripples with the **temporal tap**.
+- Ratio better in high/low-flow states (poor output, compensatory flow)
+- Near/total occlusion may show no flow → falsely reassuring
 
 > [!tip] Crack the Core
-> To tell ICA from ECA: **low resistance with steady diastolic flow = ICA**; **high resistance, branches, and tap ripples = ECA**.
+> Memorize 125 / 230 / 2 / 4 / 100
 
----
-
-## Lookalikes (about 3 min)
-
-### What a peak velocity means
-
-Cover the right two columns and name the cause, then check.
-
-| Image | Cause | What gives it away |
+| | Outflow lesion (downstream) | Inflow lesion (upstream) |
 | --- | --- | --- |
-| — | **Stenosis at or just past the sample** | **High PSV**, broadening, aliasing. |
-| — | **Compensatory flow** | **High PSV** without a lesion, because the opposite vessel is blocked or severely narrowed. |
-| — | **Hyperdynamic young patient** | **High PSV** everywhere, no focal jet. |
-| — | **Stenosis upstream of the sample** | **Low PSV** with tardus parvus. |
-| — | **Near-total occlusion or poor pump** | **Low PSV**: a trickle through the vessel, or a weak heart. |
+| Resistance | High | Low |
+| Velocity | High | Low |
+| Diastolic flow | ↓ | Relatively ↑ |
+| Upstroke | Rapid | Tardus parvus |
 
-### Which vessel is this?
+- **Spectral broadening**: disturbed flow fills the systolic window
+- **Aliasing**: fastest velocities wrap to reversed
 
-| Image | Vessel or finding | What gives it away |
+| | ICA | ECA |
 | --- | --- | --- |
-| ![[CR p585 fig1.jpg\|240]] | **Normal common carotid** | Angle set to 60°, PSV 124 cm/s, red color and waveform above the baseline, no plaque. |
-| ![[CTC2 p342 d2.jpg\|240]] | **External carotid** | **Ripples** in diastole ("TT") when the temporal artery is tapped. |
-| — | **Internal carotid** | **Low resistance**, diastolic flow stays well above zero, **no neck branches**. |
-| — | **CCA with ICA occlusion** | ECA-like, high-resistance waveform; no flow in the ICA. |
+| Resistance | Low | High |
+| Peak | Lower | Higher, sharper |
+| Diastole | Well above baseline | Near zero |
+| Color | Continuous | Intermittent |
+| Neck branches | None | Yes |
+| Temporal tap | No change | Ripples ("TT") |
 
-*Images: Core Radiology 2e, p. 585; Crack the Core Vol 2, p. 342.*
+> [!tip] Crack the Core
+> Low resistance + continuous diastole = ICA; high resistance, branches, tap ripples = ECA
 
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Why must the Doppler angle stay at or below 60°?
-> Above 60°, **small angle errors produce large velocity errors**; at 90° there is no Doppler shift.
-
-> [!question]- You sample beyond a tight narrowing. What waveform do you expect?
-> **Tardus parvus**: slow upstroke and a small, rounded peak.
-
-> [!question]- The left carotid is occluded and the right ICA has a high PSV with no plaque. Explanation?
-> **Compensatory flow** through the right side, not a stenosis.
-
-> [!question]- ICA PSV 280 cm/s, ICA/CCA ratio 4.5, EDV 120 cm/s. Grade?
-> **70% or more** (all three past the severe cutoffs).
-
-> [!question]- ICA PSV 160 cm/s with a ratio of 3. Grade?
-> **50–69%.**
-
-> [!question]- The right CCA has a high-resistance waveform with almost no diastolic flow; the left is normal. What do you look for?
-> **Right ICA occlusion** (the CCA has externalized).
+> [!tip] Crack the Core
+> ICA occlusion → ipsilateral CCA "externalizes" (high resistance, little diastolic flow)
 
 ---
 
-Want more? Read the full [[Vascular - Vascular ultrasound#2. Carotid artery|carotid section]], or go on to [[Vascular - Vascular ultrasound#3. Special carotid waveforms|special carotid waveforms]].
+## Lookalikes: which vessel
+
+| Image | Vessel | Discriminator |
+| --- | --- | --- |
+| ![[CR p585 fig1.jpg\|240]] | **Normal CCA** | 60° angle, PSV 124 cm/s, no plaque (CR caption says ICA; label/waveform = CCA) |
+| ![[CTC2 p342 d2.jpg\|240]] | **ECA** | Diastolic ripples with temporal tap ("TT") |
+| — | **ICA** | Low resistance, diastole well above zero, no branches |
+| — | **CCA with ICA occlusion** | ECA-like high resistance |
+
+*CR 2e p585 · CTC2 p342*
+
+---
+
+## Check yourself
+
+> [!question]- Why keep angle ≤60°?
+> Above 60°, small angle errors → large velocity errors; 90° = no shift
+
+> [!question]- Waveform beyond a tight stenosis?
+> Tardus parvus
+
+> [!question]- Left carotid occluded; right ICA high PSV, no plaque?
+> Compensatory flow
+
+> [!question]- ICA PSV 280, ratio 4.5, EDV 120?
+> ≥70%
+
+> [!question]- ICA PSV 160, ratio 3?
+> 50–69%
+
+> [!question]- Right CCA high resistance, almost no diastolic flow?
+> Look for right ICA occlusion

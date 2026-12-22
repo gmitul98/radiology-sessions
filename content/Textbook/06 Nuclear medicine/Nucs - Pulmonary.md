@@ -49,7 +49,7 @@ The V/Q scan gives two tracers: one for **ventilation** and one for **perfusion*
 - **Clumping:** MAA mixed with blood drawn back into the syringe clots and makes **hot spots in the lungs**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Particle size: bigger than a capillary (~10 µm) so they stick, smaller than an arteriole (~150 µm); CTC quotes 10–100 µm.** You want to block no more than about **0.1%** of capillaries.
+> **Particle size: bigger than a capillary (~10 µm) so they stick, smaller than an arteriole (~150 µm); CTC quotes 10–100 µm.** Block no more than about **0.1%** of capillaries.
 
 > [!pearl] Pearl · Crack the Core
 > **Reducing particles is NOT reducing the dose.** Keep the usual Tc-99m activity on fewer particles (~100K), otherwise the study is non-diagnostic. **Neonates: 10,000–50,000 particles**, because an adult load could block most of their capillaries.
@@ -77,7 +77,7 @@ The V/Q scan gives two tracers: one for **ventilation** and one for **perfusion*
 > **Do the Xe-133 ventilation first.** Its 81 keV photons would be swamped by downscatter from the 140 keV Tc-99m MAA if perfusion were done first.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Xenon trivia:** persistent lung activity on washout = **air trapping (COPD)**; RUQ activity = **fatty liver** (xenon is fat soluble).
+> **Xenon:** persistent lung activity on washout = **air trapping (COPD)**; RUQ activity = **fatty liver** (xenon is fat soluble).
 
 ### Tc-99m DTPA aerosol (ventilation)
 - A **Tc-labeled aerosol**. **No wash-in/washout dynamics.** Particles stay ~**45–60 min** (only ~**20 min in smokers**, whose alveolar membranes are leakier). About **30 mCi** in the nebulizer (only a small fraction is delivered).
@@ -105,7 +105,7 @@ The V/Q scan gives two tracers: one for **ventilation** and one for **perfusion*
 ## 2. V-Q scanning in pregnancy
 *Core Rad p. 469*
 
-PE is the **leading cause of maternal death in the developed world**, so the diagnosis must be balanced against radiation to mother and fetus.
+PE is the **leading cause of maternal death in the developed world**; the diagnosis is balanced against radiation to mother and fetus.
 
 <div class="tbl-cap"><b>Table 52.3</b></div>
 

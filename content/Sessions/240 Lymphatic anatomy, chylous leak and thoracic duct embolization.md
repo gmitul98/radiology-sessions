@@ -7,139 +7,119 @@ id: M215
 system: IR
 topics: ["Anatomy of the lymphatic system", "Chylous leak and thoracic duct embolization"]
 parts: [B330, B331]
-minutes: 12
+minutes: 9
 knowledge: "[[IR - Lymphatic interventions]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Lymphatic anatomy, chylous leak and thoracic duct embolization
+# IR: Lymphatic anatomy, chylous leak, thoracic duct embolization
 
-⏱ about 12 minutes · Session 240 of 398 · Wed Nov 17, 2027 · Full notes: [[IR - Lymphatic interventions#1. Anatomy of the lymphatic system|Lymphatic anatomy]] · [[IR - Lymphatic interventions#2. Chylous leak and thoracic duct embolization|Chylous leak and TDE]]
+Session 240 of 398 · Wed Nov 17, 2027 · ~9 min · Notes: [[IR - Lymphatic interventions#1. Anatomy of the lymphatic system|Lymphatic anatomy]] · [[IR - Lymphatic interventions#2. Chylous leak and thoracic duct embolization|Chylous leak and TDE]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A patient had thoracic duct embolization for a chylothorax after esophagectomy. A few hours later they are suddenly short of breath. CT angiogram of the chest:
+**Case 1.** CTA chest after thoracic duct embolization.
 
 ![[CR p628 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. What's the finding?
-2. What's the diagnosis?
-3. How did it get there?
-4. Name three other risks you would have consented for.
+Finding? Dx? Mechanism? Other consent risks?
 
-> [!success]- Answer (tap to open)
-> **Non-target glue embolization to the pulmonary artery.**
-> 1. A **very dense cast** sitting in a **right lower lobe segmental pulmonary artery** (red arrow), much brighter than the contrast around it.
-> 2. Glue (n-BCA mixed with lipiodol) that escaped into the venous system and lodged in the lung, acting like a pulmonary embolus. It may or may not cause symptoms.
-> 3. The access needle most likely **passed through the IVC** on its way to the cisterna chyli, so glue reached the venous return to the heart.
-> 4. **Pancreatitis**, puncture of an abdominal organ (peritonitis or bleeding), and the rare late trio of **chronic leg edema, chronic diarrhea and ascites**.
+> [!success]- Answer
+> **Non-target glue embolization to pulmonary artery**
+> - Dense glue in RLL segmental PA (red arrow)
+> - n-BCA/lipiodol acting as PE; ± symptoms
+> - Needle likely traversed **IVC** en route to cisterna
+> - Other risks: pancreatitis, visceral puncture (peritonitis, bleeding); late leg edema, chronic diarrhea, ascites
 >
-> *Image: Core Radiology 2e, p. 628*
+> *CR 2e p628*
 
 ---
 
-## The one idea (about 1 min)
+## Lymphatic anatomy
 
-Almost all lymph below the diaphragm funnels into **one sac and one duct**, and the duct carries more when the patient eats fat. That gives you the whole treatment plan for a chyle leak:
-1. **Starve the duct first:** a **fat-free diet for 2–3 days**. Some leaks close on their own.
-2. If it keeps leaking, **close the duct**: fill the cisterna chyli with oily contrast, stick it from the front, wire up the duct, **coils then glue**.
-
-> [!tip] Crack the Core
-> The **upper thoracic duct** is in the superior mediastinum and the **lower duct** in the posterior mediastinum, right beside the **esophagus and descending aorta**. That's why **esophagectomy** is the classic operation that injures it.
-
----
-
-## Lymphatic anatomy (about 3 min)
-
-- The **lumbar trunks** (legs and pelvis) and the **intestinal trunks** (gut) meet at the **cisterna chyli**, in front of the upper lumbar spine at about **L1–L3**. That sac is the **target** for the TDE needle.
-- From there the **thoracic duct** climbs through the posterior, then superior, mediastinum and empties at the **left venous angle**, where the left internal jugular meets the left subclavian vein.
-- The **right lymphatic duct** handles only the right arm, right chest and right side of the head and neck.
+- Lumbar trunks (legs, pelvis) + intestinal trunks → **cisterna chyli** (L1–L3, anterior to spine)
+- **Thoracic duct**: posterior → superior mediastinum → **left venous angle** (L IJ + subclavian)
+- **Right lymphatic duct**: right arm, chest, head/neck
+- Flow 1–2 L/d, mostly intestinal + hepatic
+- Flow ↑ with dietary fat, ↑↑ with hepatic sinusoidal pressure (cirrhosis, right HF)
 
 ![[CR p627 fig1 crop.jpg|520]]
 
-Follow the yellow-green vessels up from both legs. They join at the oval sac in the upper abdomen (the cisterna chyli), then a single channel rises through the chest beside the heart and bends over to join the veins at the root of the left neck. A shorter trunk serves the right shoulder and arm. The parotid and spleen are drawn in red as lymphoid organs.
+- Legs/abdomen → cisterna chyli → thoracic duct → left jugulosubclavian junction; right trunk = right upper body
 
-*Image: Core Radiology 2e, p. 627*
-
-### Flow facts
-
-- The thoracic duct moves **1–2 L of lymph a day**, mostly from the **bowel and liver**.
-- **Fatty meals** raise the flow; that's why a chyle leak gets worse when normal eating or tube feeds start.
-- **Higher pressure in the liver sinusoids** (cirrhosis, right heart failure) sharply increases flow.
+*CR 2e p627*
 
 > [!tip] Crack the Core
-> **Intestinal lymphangiectasia** can come from a blocked thoracic duct, or a block anywhere downstream of the bowel: lymph backs up and swells the lymphatics of the bowel wall.
+> Upper duct superior mediastinum, lower duct posterior mediastinum beside esophagus + descending aorta → esophagectomy classic injury
+
+> [!tip] Crack the Core
+> Intestinal lymphangiectasia can be secondary to thoracic duct (or downstream) obstruction
 
 ---
 
-## Chylous leak and thoracic duct embolization (about 4 min)
+## Chylous leak and TDE
 
-With the anatomy in hand, the procedure follows the lymph upstream to downstream.
-
-### Causes
-
-Most leaks are **surgical**, classically after **esophagectomy**. Nontraumatic causes: **lymphoma** and other cancers, or idiopathic.
-
-> [!tip] Crack the Core
-> **LAM** is the cystic lung disease that goes with **chylothorax**. Its cysts are spread evenly and reach the costophrenic angles, unlike LCH.
-
-### The procedure
-
-**Lymphangiogram.** About **5 mL of lipiodol per leg**, followed by a **20 mL saline push**. Today it's usually injected straight into an **inguinal node** under ultrasound. When the oil reaches the abdomen, the cisterna lights up at **L1–L3** and is punctured **through the abdomen** with a long trocar needle. A wire goes up the duct, **coils** go in first as a **scaffold**, then **glue** (n-BCA and lipiodol mixed 1:1).
+- Causes: surgical most common (esophagectomy, abdominal surgery); malignancy (lymphoma); idiopathic
+- First: **non-fat diet 2–3 d**
+- Consent: pancreatitis, non-target embolization (+ usual)
+- Lymphangiogram: ~5 mL lipiodol per leg + 20 mL saline; usually intranodal (inguinal, US-guided) → cisterna at L1–L3
+- Transabdominal puncture of cisterna (long trocar/spinal needle) → wire up duct
+- **Coils** along duct = scaffold → **glue** (n-BCA:lipiodol 1:1); watch glue closely
+- Indication: persistent postoperative chylous effusion
 
 > [!tip] Crack the Core
-> **Don't exceed about 20 mL of lipiodol** if there's no leak, or the oil can embolize to the lungs and cause **oil pneumonitis**.
+> LAM = cystic lung disease with chylothorax; diffuse cysts, CP angles not spared (vs LCH)
 
-### Early vs late complications
+> [!tip] Crack the Core
+> Lipiodol limit ~20 mL without leak → else oil pneumonitis
+
+> [!tip] Crack the Core
+> Pedal lymphangiogram: ~0.5 mL methylene blue between toes, wait ~30 min, cut down, 27–30 G cannula, lipiodol with spot films
 
 | | Early | Late |
 | --- | --- | --- |
-| What | Glue to the pulmonary arteries; organ puncture; pancreatitis | Leg edema, chronic diarrhea, ascites |
-| Why | Needle path and glue injection | The main lymph outflow is gone |
+| What | Glue to PA (IVC transgression); visceral puncture; pancreatitis | Leg edema, chronic diarrhea, ascites |
+| Why | Needle path, glue | Lost main lymph outflow |
+| Prevent | Fluoro glue monitoring, careful path | Consent |
 
 ---
 
-## Lookalikes: the path and the steps of a TDE (about 2 min)
+## Lookalikes: path and steps of TDE
 
-| Image | Structure or step | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Cisterna chyli** | Collecting sac at **L1–L3**; the **target** for the TDE needle. |
-| — | **Thoracic duct** | Posterior mediastinum, then superior mediastinum; empties at the **left** IJ–subclavian junction. |
-| — | **Right lymphatic duct** | Only the right upper quarter of the body. |
-| ![[CR p628 fig1.jpg\|240]] | **Lymphangiogram, cisterna puncture, leak** | A: oily contrast fills beaded pelvic lymphatics. B: a long thin needle (arrow) comes in from the front toward the cisterna. C: contrast **pools in the chest** at T8–9 (arrow), marking the leak. |
-| ![[CR p628 fig2.jpg\|240]] | **Glue cast in the duct** | The duct is filled along its length with dense glue (n-BCA and lipiodol mixed 1:1), seen as a beaded white column. |
-| ![[CTC1 p75 d1.jpg\|240]] | **LAM with chylothorax** | Diagram: round thin-walled cysts in both lungs, with fluid at the right base (arrow). |
+| — | **Cisterna chyli** | Sac at L1–L3; needle target |
+| — | **Thoracic duct** | Posterior → superior mediastinum; left venous angle |
+| — | **Right lymphatic duct** | Right upper body only |
+| ![[CR p628 fig1.jpg\|240]] | **Lymphangiogram, puncture, leak** | Pelvic lymphatics; trocar needle (arrow); pooling at T8–9 = leak |
+| ![[CR p628 fig2.jpg\|240]] | **Glue embolization** | n-BCA/ethiodol 1:1 in duct |
+| ![[CTC1 p75 d1.jpg\|240]] | **LAM + chylothorax** | Diffuse thin-walled cysts; right basal fluid (arrow) |
 
-*Images: Core Radiology 2e, p. 628; Crack the Core Vol 1, p. 75.*
+*CR 2e p628 · CTC1 p75*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
 > [!question]- Where does the thoracic duct empty?
-> Into the **left venous angle**, the junction of the left internal jugular and subclavian veins.
+> Left venous angle (L IJ + subclavian)
 
-> [!question]- At what level do you look for the cisterna chyli on a lymphangiogram?
-> About **L1–L3**, in front of the upper lumbar spine.
+> [!question]- Cisterna chyli level?
+> L1–L3
 
-> [!question]- A patient's chest tube output rises once tube feeds begin after an esophagectomy. Why?
-> **Dietary fat raises thoracic duct flow**, so an injured duct leaks more. It's a chylothorax.
+> [!question]- Chest tube output rises when tube feeds start after esophagectomy. Why?
+> Dietary fat ↑ duct flow → chylothorax
 
-> [!question]- Three days after esophagectomy, the chest tube drains milky fluid that increases with tube feeds. First step?
-> **Fat-free diet (stop enteral fat) for 2–3 days.** If it persists, **thoracic duct embolization**.
+> [!question]- Post-esophagectomy chylothorax: first step?
+> Non-fat diet 2–3 d; persistent → TDE
 
-> [!question]- A young woman with diffuse thin-walled lung cysts has a right chylothorax. Diagnosis?
-> **Lymphangioleiomyomatosis (LAM).**
+> [!question]- Diffuse thin-walled lung cysts + chylothorax?
+> LAM
 
-> [!question]- During TDE, what holds the glue in place in the duct?
-> **Coils** placed along the duct first act as a **scaffold** for the glue.
-
----
-
-Want more? Read the full [[IR - Lymphatic interventions#1. Anatomy of the lymphatic system|lymphatic anatomy]] and [[IR - Lymphatic interventions#2. Chylous leak and thoracic duct embolization|chylous leak]] sections, or try the [[IR - Lymphatic interventions#3. Practice cases|practice cases]].
+> [!question]- What holds glue in the duct during TDE?
+> Coils (scaffold)

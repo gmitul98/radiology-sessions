@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 10 of 11*
 
-← [[GI - Large bowel|2.9 Large bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] →
+← [[GI - Large bowel|2.9 Large bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Mesentery, peritoneum, and omentum - Questions|Practice questions]] · [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Mesentery, peritoneum, and omentum|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Mesentery, peritoneum, and omentum|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Mesentery, peritoneum, and omentum - Questions|Question bank (16)]]
 
 > [!summary] If you remember nothing else
 > - **Most dependent spot in the peritoneal cavity: pouch of Douglas (women) and the retrovesical space (men).** Fluid flows up from the pelvis mostly via the **right paracolic gutter**, so implants collect in the pelvis, at the sigmoid mesocolon, at the ileocecal mesentery root, in the right gutter, and in Morison pouch.
@@ -66,7 +66,7 @@ The **greater and lesser omentum** are specialized mesenteries that attach to th
 - **Lesser omentum:** from the stomach to the liver (the gastrohepatic and hepatoduodenal ligaments).
 
 ### Ligaments as routes of spread
-Disease spreads through the abdomen by blood, by lymphatics, by **direct extension along ligaments and mesenteries**, and by **intraperitoneal seeding**. Crack the Core's testable ligament routes:
+Disease spreads through the abdomen by blood, by lymphatics, by **direct extension along ligaments and mesenteries**, and by **intraperitoneal seeding**. Ligament routes (Crack the Core):
 
 <div class="tbl-cap"><b>Table 20.1</b></div>
 
@@ -108,7 +108,7 @@ These are exactly where **peritoneal and serosal metastases** land. The **falcif
 ## 3. Misty mesentery
 *Core Rad pp. 223–224 · CTC p. 303*
 
-Mesenteric fat normally blends with the rest of the abdominal fat, so you see only its vessels. When the fat fills with **fluid, inflammatory cells, tumor, or fibrosis**, it becomes hazy and the vessels look blurred. This "misty mesentery" is often the first clue.
+Mesenteric fat normally blends with the rest of the abdominal fat, so you see only its vessels. When the fat fills with **fluid, inflammatory cells, tumor, or fibrosis**, it becomes hazy and the vessels look blurred. This is "misty mesentery."
 
 ### Causes
 - **Edema.** **Diffuse** from systemic disease: heart failure, low protein, third spacing. **Focal** from a vascular problem: mesenteric vessel thrombosis, Budd-Chiari, IVC obstruction. A vascular insult may also cause bowel ischemia (wall thickening, pneumatosis, mesenteric venous gas).
@@ -194,7 +194,7 @@ An idiopathic spectrum of inflammation and fibrosis, usually of the **small bowe
 | Vessels | Tethered, can be narrowed (ischemia) | Encased | Fat halo around vessels early | **Sandwiched, not narrowed** |
 | Clue | Distal ileal primary, liver mets | **Gardner/FAP, prior surgery** | Misty mesentery, fat ring | Big retroperitoneal nodes |
 
-Crack the Core's algorithm for a mesenteric mass turns into a quick table:
+Crack the Core's algorithm for a mesenteric mass:
 
 <div class="tbl-cap"><b>Table 20.4</b></div>
 
@@ -253,7 +253,7 @@ A rare cause of acute abdominal pain from compromised blood supply to the greate
 *Core Rad pp. 227–228 · CTC p. 303*
 
 ### Peritoneal carcinomatosis
-Metastases spread over the peritoneal surfaces, often with **omental caking** and **serosal implants** on the liver, spleen, and bowel. Findings: nodular peritoneal thickening (especially along the pelvic reflections), nodular mesenteric stranding, ascites. **Mucinous adenocarcinoma** is the most common tumor type, but don't confuse it with pseudomyxoma peritonei.
+Metastases spread over the peritoneal surfaces, often with **omental caking** and **serosal implants** on the liver, spleen, and bowel. Findings: nodular peritoneal thickening (especially along the pelvic reflections), nodular mesenteric stranding, ascites. **Mucinous adenocarcinoma** is the most common tumor type; distinct from pseudomyxoma peritonei.
 
 > [!figure|panels] Figure 20.9
 > ![[CR p227 fig1.jpg|520]] ![[CR p227 fig2.jpg|520]]
@@ -261,7 +261,7 @@ Metastases spread over the peritoneal surfaces, often with **omental caking** an
 > Peritoneal carcinomatosis: axial contrast-enhanced CT (top image) shows nodular mesenteric stranding (yellow arrow) and omental carcinomatosis (red arrow). Coronal CT of the pelvis (bottom image) shows nodular peritoneal thickening along the pelvic peritoneal reflection (blue arrows). <span class="fig-src">Core Radiology, p. 227</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Where the ascites pools, the implants grow.** Check the pouch of Douglas, sigmoid mesocolon, ileocecal region, right gutter, and Morison pouch on every cancer staging scan.
+> **Implants grow where ascites pools:** the pouch of Douglas, sigmoid mesocolon, ileocecal region, right gutter, and Morison pouch.
 
 ### Pseudomyxoma peritonei
 A **low-grade malignancy**: the peritoneal cavity fills with **mucin**.
@@ -335,4 +335,4 @@ A **low-grade malignancy**: the peritoneal cavity fills with **mucin**.
 
 ---
 
-← [[GI - Large bowel|2.9 Large bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] →
+← [[GI - Large bowel|2.9 Large bowel]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Mesentery, peritoneum, and omentum - Questions|Practice questions]] · [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] →

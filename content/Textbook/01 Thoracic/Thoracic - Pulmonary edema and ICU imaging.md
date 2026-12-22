@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-thoracic]
 ---
 *Chapter 1 · Thoracic — section 4 of 11*
 
-← [[Thoracic - Pulmonary infection|1.3 Pulmonary infection]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Lung cancer|1.5 Lung cancer]] →
+← [[Thoracic - Pulmonary infection|1.3 Pulmonary infection]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Pulmonary edema and ICU imaging - Questions|Practice questions]] · [[Thoracic - Lung cancer|1.5 Lung cancer]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Thoracic]] · Index: [[Catalog/CR 01 - Thoracic Imaging#Pulmonary edema and ICU imaging|Core Rad]] · [[Catalog/CTC1 - Thoracic|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Thoracic]] · Index: [[Catalog/CR 01 - Thoracic Imaging#Pulmonary edema and ICU imaging|Core Rad]] · [[Catalog/CTC1 - Thoracic|CTC]] · Questions: [[Thoracic - Pulmonary edema and ICU imaging - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **Edema progresses in three stages:** redistribution (wedge 13–18) → interstitial edema with Kerley B lines and peribronchial cuffing (18–25) → alveolar edema with effusions (>25).
@@ -39,7 +39,7 @@ cssclasses: [textbook, sys-thoracic]
 *Core Rad p. 32 · CTC p. 112*
 
 ### The three radiographic stages
-Hydrostatic (cardiogenic) edema gets worse in a predictable order as pulmonary venous pressure rises.
+Hydrostatic (cardiogenic) edema progresses in order as pulmonary venous pressure rises.
 
 1. **Vascular redistribution (cephalization).** The first sign. The **upper lobe vessels become as large as or larger than the lower lobe vessels**. The heart and vascular pedicle are often enlarged.
 2. **Interstitial edema.** Fluid builds up in the veins and interstitium around each secondary pulmonary lobule. On the radiograph: increased interstitial markings, **indistinct vessels**, **peribronchial cuffing**, and **Kerley B lines**, short horizontal lines at the lung periphery that are **thickened interlobular septa**.
@@ -59,13 +59,13 @@ Hydrostatic (cardiogenic) edema gets worse in a predictable order as pulmonary v
 | **3. Alveolar edema** | **>25** | Fluffy perihilar airspace opacity, **pleural effusions** |
 
 > [!pearl] Pearl · Crack the Core
-> The **stages and their wedge pressures** are testable trivia. The Swan-Ganz wedge pressure is an indirect measure of **left atrial pressure**, which is how it helps prove that edema is cardiogenic rather than ARDS.
+> **Know the stages and their wedge pressures.** The Swan-Ganz wedge pressure is an indirect measure of **left atrial pressure**, which is how it helps prove that edema is cardiogenic rather than ARDS.
 
 ### Edema on CT
 **Dependent or central ground glass** plus **smooth interlobular septal thickening**. Smooth septal thickening is the CT counterpart of Kerley B lines, and edema is by far its most common cause (see [[Thoracic - Patterns of lung disease#3. Interlobular septal thickening and crazy paving|Patterns of lung disease]]). Edema is also the most common real-life cause of crazy paving.
 
 ### Distribution
-Edema is usually **symmetric and dependent**. Asymmetric edema should make you look for a reason.
+Edema is usually **symmetric and dependent**.
 
 - **Isolated right upper lobe edema** is the classic asymmetric pattern: **acute mitral regurgitation from papillary muscle rupture after a myocardial infarction**. The regurgitant jet is aimed into the right upper lobe pulmonary vein.
 - **Re-expansion pulmonary edema** is a complication of aggressive thoracentesis (or chest tube drainage): edema in a lung that is **rapidly re-expanded after being collapsed for more than about 3 days**.
@@ -123,7 +123,7 @@ Less common than left heart failure, and **left heart failure is its most common
 > [!pearl|margin] Pearl · Crack the Core
 > **An abrupt bend at the tip near the cavoatrial junction = azygos.** A catheter that runs down the **left** side of the mediastinum/heart is either **arterial** or in a **duplicated (left) SVC**.
 
-Central lines are also a risk factor for **SVC occlusion**. Crack the Core describes a sneaky pairing: a contrast CT showing the **hot quadrate lobe sign** of SVC syndrome, with a radiograph showing a central line as the clue to the cause.
+Central lines are also a risk factor for **SVC occlusion**. Crack the Core pairs a contrast CT showing the **hot quadrate lobe sign** of SVC syndrome, with a radiograph showing a central line as the clue to the cause.
 
 > [!figure] Figure 4.4
 > ![[CTC1 p111 d1.jpg|520]]
@@ -160,10 +160,10 @@ Used in **cardiogenic shock**. It inflates in diastole ("diastolic augmentation"
 > Intra-aortic balloon pump: ideal tip position in the proximal descending aorta at about the level of the left main bronchus, below the left subclavian origin. <span class="fig-src">Crack the Core, p. 112</span>
 
 > [!pearl] Pearl · Crack the Core
-> Three IABP questions: **function** (lower afterload, better coronary perfusion), **position** (just below the left subclavian, near the left main bronchus), **complications** (dissection, left subclavian obstruction).
+> IABP: **function** (lower afterload, better coronary perfusion), **position** (just below the left subclavian, near the left main bronchus), **complications** (dissection, left subclavian obstruction).
 
 ### Chest tubes
-Chest tubes have an **end hole and side holes**. The most common malposition on the exam is a **side hole outside the pleural space** (lying in the chest wall soft tissues), which causes air leaks and poor drainage. A tube in a fissure is of debatable significance. A tube driven **into the lung parenchyma** shows hemorrhage around it and can cause a **bronchopleural fistula**; this is more likely with underlying lung disease or pleural adhesions.
+Chest tubes have an **end hole and side holes**. The most common malposition is a **side hole outside the pleural space** (lying in the chest wall soft tissues), which causes air leaks and poor drainage. A tube in a fissure is of debatable significance. A tube driven **into the lung parenchyma** shows hemorrhage around it and can cause a **bronchopleural fistula**; this is more likely with underlying lung disease or pleural adhesions.
 
 > [!figure] Figure 4.7
 > ![[CTC1 p110 d2.jpg|520]]
@@ -194,7 +194,7 @@ Positive pressure ventilation can rupture alveoli, letting air dissect along the
 
 **Complications:**
 - **Acute:** the same as for any central line: pneumothorax, hemothorax.
-- **Lead fracture:** most often where the lead is **crushed between the clavicle and the first rib**. Look there first.
+- **Lead fracture:** most often where the lead is **crushed between the clavicle and the first rib**.
 - **Generator-related:** displaced terminal connector pin (relatively common).
 - **Myocardial perforation:** suspect it if the lead tip is **within 3 mm of the epicardial fat** or appears to poke through the heart wall on the lateral.
 - **Twiddler syndrome:** the patient rotates the generator in its pocket, winding up and retracting the leads.
@@ -244,4 +244,4 @@ Positive pressure ventilation can rupture alveoli, letting air dissect along the
 
 ---
 
-← [[Thoracic - Pulmonary infection|1.3 Pulmonary infection]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Lung cancer|1.5 Lung cancer]] →
+← [[Thoracic - Pulmonary infection|1.3 Pulmonary infection]] · [[Textbook/index|Contents]] · [[Textbook/01 Thoracic/index|Chapter 1]] · [[Thoracic - Pulmonary edema and ICU imaging - Questions|Practice questions]] · [[Thoracic - Lung cancer|1.5 Lung cancer]] →

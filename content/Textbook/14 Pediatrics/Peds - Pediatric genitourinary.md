@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 5 of 9*
 
-← [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] →
+← [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric genitourinary - Questions|Practice questions]] · [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Genitourinary|Core Rad]] · [[Catalog/CTC1 - Pediatrics#9 Congenital GU|CTC congenital GU]] · [[Catalog/CTC1 - Pediatrics#10 Solid Organ GU|CTC solid organ GU]] · [[Catalog/CTC1 - Pediatrics#11 Adrenal|CTC adrenal]] · [[Catalog/CTC1 - Pediatrics#12 Reproductive|CTC reproductive]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Genitourinary|Core Rad]] · [[Catalog/CTC1 - Pediatrics#9 Congenital GU|CTC congenital GU]] · [[Catalog/CTC1 - Pediatrics#10 Solid Organ GU|CTC solid organ GU]] · [[Catalog/CTC1 - Pediatrics#11 Adrenal|CTC adrenal]] · [[Catalog/CTC1 - Pediatrics#12 Reproductive|CTC reproductive]] · Questions: [[Peds - Pediatric genitourinary - Questions|Question bank (59)]]
 
 > [!summary] If you remember nothing else
 > - **UPJ obstruction** is the most common congenital GU anomaly and the most common cause of unilateral hydronephrosis in a child: dilated pelvis, **normal ureter**.
@@ -46,7 +46,7 @@ For the adult versions of these organs see [[GU - Kidneys]], [[GU - Ureter]], [[
 ## 1. Hydronephrosis and levels of obstruction
 *Core Rad pp. 1147–1149 · CTC pp. 221–224*
 
-**Hydronephrosis is the most common cystic abdominal mass in a neonate**, and in CTC's words the most common cause of a palpable renal "mass" in childhood. The useful question is always *where* the problem is, because each level has its own short list of causes.
+**Hydronephrosis is the most common cystic abdominal mass in a neonate**, and in CTC's words the most common cause of a palpable renal "mass" in childhood. Each level of obstruction has its own short list of causes.
 
 <div class="tbl-cap"><b>Table 138.1</b></div>
 
@@ -63,10 +63,10 @@ UPJ obstruction is the **most common congenital anomaly of the GU tract in neona
 Imaging shows **hydronephrosis with a dilated renal pelvis and a normal-caliber ureter** below it. Treatment is pyeloplasty.
 
 > [!nextstep] Next step · Crack the Core
-> **No hydroureter in UPJ obstruction** is the classic trivia. The classic history in an older child is a **teenager with flank pain after drinking a lot of fluid**. Mention any **crossing vessel** at the UPJ before pyeloplasty, because it changes the surgery.
+> **No hydroureter in UPJ obstruction.** The classic history in an older child is a **teenager with flank pain after drinking a lot of fluid**. Mention any **crossing vessel** at the UPJ before pyeloplasty, because it changes the surgery.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Old-school question: a prominent extrarenal pelvis vs true UPJ obstruction is sorted out with the **Whitaker test** (antegrade pyelogram plus pressure measurements).
+> A prominent extrarenal pelvis vs true UPJ obstruction is sorted out with the **Whitaker test** (antegrade pyelogram plus pressure measurements).
 
 ### UVJ obstruction and primary megaureter
 UVJ obstruction is rarer. The most common causes are **megaureter in a single-system kidney** and a **ureterocele with ectopic ureteral insertion** (Section 3).
@@ -132,7 +132,7 @@ Really an IVC developmental anomaly: the IVC forms in front of the right ureter 
 The goal is to prevent pyelonephritis and scarring. **Grades I–III are usually treated medically** with prophylactic antibiotics; higher grades are often treated surgically. **About 90% of grade I and II reflux resolves on its own** within a few years (CTC: most VUR resolves by age 5–6).
 
 > [!pitfall] Pitfall · Crack the Core
-> **Sneaky picture: an echogenic mound at the UVJ** on bladder ultrasound is **Deflux**, a bulking agent injected by urology to create a valve. Don't call it a stone or tumor.
+> **An echogenic mound at the UVJ** on bladder ultrasound is **Deflux**, a bulking agent injected by urology to create a valve. Don't call it a stone or tumor.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Chronic reflux scars the kidney**, and the scarring leads to **hypertension and chronic renal failure**. (Reflux scars sit over the calyces; see [[GU - Kidneys]].)
@@ -221,7 +221,7 @@ The ureter inserts **distal to the external sphincter** (vestibule or vagina in 
 *Core Rad p. 1147 · CTC pp. 221, 223*
 
 ### Posterior urethral valves (PUV)
-**PUV is the most common cause of congenital bladder outlet obstruction**, and occurs **only in boys**. An obstructing membrane sits in the **posterior (prostatic) urethra at the base of the verumontanum** (CTC trivia: it is a Wolffian duct remnant). Untreated, it leads to renal failure.
+**PUV is the most common cause of congenital bladder outlet obstruction**, and occurs **only in boys**. An obstructing membrane sits in the **posterior (prostatic) urethra at the base of the verumontanum** (CTC: a Wolffian duct remnant). Untreated, it leads to renal failure.
 
 - **Ultrasound:** a **dilated posterior urethra**, a **thick-walled, trabeculated, dilated bladder**, and **bilateral hydronephrosis**. The dilated posterior urethra plus bladder make the **keyhole** shape.
 - **VCUG:** the key finding is an **abrupt caliber change** between the dilated posterior urethra and a normal anterior urethra.
@@ -333,7 +333,7 @@ On imaging it is a multiloculated cystic mass with **enhancing septa** and no so
 > Multilocular cystic nephroma: coronal contrast CT shows a well-defined, multiseptated cystic mass in the kidney bulging medially toward the renal pelvis. <span class="fig-src">Crack the Core, p. 229</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Buzzword: "protrudes into the renal pelvis."** Ages: **young boys and 40-year-old women**. The newer terminology splits them into "pediatric cystic nephroma" and "adult cystic nephroma," but if a question asks for the age distribution, the bimodal answer is still the safe pick.
+> **Buzzword: "protrudes into the renal pelvis."** Ages: **young boys and 40-year-old women**. The newer terminology splits them into "pediatric cystic nephroma" and "adult cystic nephroma."
 
 ### Simple renal cyst in a child
 An isolated simple renal cyst is **rare in children**. A child with renal cysts more likely has a **syndrome**:
@@ -376,7 +376,7 @@ Tiny cysts from **diffuse dilation of the collecting tubules**, too small to res
 ## 7. Renal tumors by age
 *Core Rad pp. 1151–1154 · CTC pp. 226–229*
 
-The single best trick for pediatric renal masses is **age**. If the question gives you the age, you can usually throw out most of the choices before you look at the picture.
+**Age** is the main discriminator for pediatric renal masses.
 
 <div class="tbl-cap"><b>Table 138.10</b></div>
 
@@ -423,7 +423,7 @@ The single best trick for pediatric renal masses is **age**. If the question giv
 > **Wilms "nevers":** never biopsy a suspected Wilms (you can seed the tract and upstage it), and **Wilms never occurs before 2 months of age** (neuroblastoma can be congenital). Wilms grows like a ball and **invades** rather than encasing. **Lung is the most common metastatic site.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Wilms in a 1-year-old?** Look for the associated features: **hemihypertrophy, hypospadias, cryptorchidism**. "I say Beckwith-Wiedemann, you say Wilms, omphalocele, hepatoblastoma."
+> **Wilms in a 1-year-old:** look for the associated features: **hemihypertrophy, hypospadias, cryptorchidism**. Beckwith-Wiedemann → Wilms, omphalocele, hepatoblastoma.
 
 ### RCC in children
 RCC is far more common in adults, but it occurs in **older children and teens (usually 10–12 years in CR; most common renal malignancy at 15–19 per CTC)**. Under 1% of all RCCs are in children, often with **von Hippel-Lindau**. **Renal medullary carcinoma** is a very aggressive RCC in patients with **sickle cell trait**.
@@ -440,7 +440,7 @@ An uncommon renal sarcoma known for going to **bone** (lytic metastases).
 > [!pearl|margin] Pearl · Crack the Core
 > CTC calls these two the "Wilms variants" that look just like Wilms: **clear cell sarcoma → bone mets**, **rhabdoid → terrible prognosis plus aggressive rhabdoid brain tumors**.
 
-*Both are separate tumors from Wilms (historically grouped as "unfavorable histology"), but the exam associations are what matter.*
+*Both are separate tumors from Wilms (historically grouped as "unfavorable histology").*
 
 ### Metastases, leukemia, and lymphoma
 The commonest tumors to reach the kidney in children are **neuroblastoma, leukemia, and lymphoma**. **Leukemia** is diffuse, infiltrative, and bilateral. **Lymphoma** (never primary in the kidney; non-Hodgkin) shows up as **multiple bilateral masses** or diffuse infiltration.
@@ -480,7 +480,7 @@ The **most common solid renal tumor of the neonate** ("solid renal tumor of infa
 > Nephroblastomatosis: coronal image and drawing show a low-attenuation rind of tissue along the periphery of the kidney. <span class="fig-src">Crack the Core, p. 227</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Hypodense rind** is how nephroblastomatosis is always shown. It should **not have necrosis** (necrosis means Wilms). Screening ultrasound **every 3 months until about age 7–8**.
+> **Hypodense rind** is the typical look of nephroblastomatosis. It should **not have necrosis** (necrosis means Wilms). Screening ultrasound **every 3 months until about age 7–8**.
 
 ### Angiomyolipoma
 A benign tumor of vessels, smooth muscle, and fat. **Multiple AMLs mean tuberous sclerosis.** Macroscopic fat on CT or MRI makes the diagnosis; **>4 cm** carries a bleeding risk. Details in [[GU - Kidneys]].
@@ -518,7 +518,7 @@ A malignancy of primitive **neural crest cells** of the sympathetic chain. It is
 - **I-123 MIBG positive** (catecholamine-secreting). Other catecholamine tumors (pheochromocytoma, carcinoid, medullary thyroid cancer) are rare in kids.
 - **Metastases in ~75%**, usually to **bone marrow** (permeative, lytic). A classic picture is a **subdural / skull mass arising from the calvarial marrow**, or "raccoon eyes" from orbital metastases.
 
-*Calcification: Core Rad gives ~50%, while CTC (and most references) give ~90% on CT. Either way, for the exam neuroblastoma calcifies and Wilms usually doesn't.*
+*Calcification: Core Rad gives ~50%, while CTC (and most references) give ~90% on CT. Either way, neuroblastoma calcifies and Wilms usually doesn't.*
 
 > [!figure] Figure 138.19
 > ![[CR p1155 fig2.jpg|520]]
@@ -636,7 +636,7 @@ Unresected remnants carry a risk of **adenocarcinoma**.
 > Urachal cancer: sagittal CT shows a soft-tissue mass (arrow) at the anterosuperior bladder dome in the midline, along the course of the urachus. <span class="fig-src">Crack the Core, p. 225</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Urachal cancer is adenocarcinoma (~90%).** Test writers hint at it with "**midline** bladder dome mass." The most common complication of a urachal remnant is **infection**; urachal anomalies are twice as common in boys.
+> **Urachal cancer is adenocarcinoma (~90%).** Clue: "**midline** bladder dome mass." The most common complication of a urachal remnant is **infection**; urachal anomalies are twice as common in boys.
 
 **Rectal duplication cyst.** A rare GI duplication cyst, usually in the **retrorectal space**; resected because of malignant potential.
 
@@ -647,7 +647,7 @@ Outflow obstruction plus hormonal stimulation distends the vagina and/or uterus,
 - **Hematometrocolpos:** vagina and uterus full of blood, at menarche, most often from an **imperforate hymen**. Other causes are vaginal stenosis or atresia and cervical stenosis.
 
 > [!pearl] Pearl · Crack the Core
-> Think of hydrometrocolpos as a **midline pelvic mass behind the bladder** that can cause **hydronephrosis** from mass effect. It presents as an infant mass or a **teenager with primary amenorrhea and cyclic pain**. Associated with **uterus didelphys** (often with a transverse vaginal septum).
+> Hydrometrocolpos: a **midline pelvic mass behind the bladder** that can cause **hydronephrosis** from mass effect. It presents as an infant mass or a **teenager with primary amenorrhea and cyclic pain**. Associated with **uterus didelphys** (often with a transverse vaginal septum).
 
 - **Ovarian dermoid** (mature cystic teratoma); see Section 10.
 
@@ -758,4 +758,4 @@ This section is from Crack the Core only; adult details are in [[GU - Scrotum an
 
 ---
 
-← [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] →
+← [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric genitourinary - Questions|Practice questions]] · [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] →

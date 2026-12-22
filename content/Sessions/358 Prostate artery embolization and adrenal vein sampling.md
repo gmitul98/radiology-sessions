@@ -7,117 +7,100 @@ id: M222
 system: IR
 topics: ["Prostate artery embolization", "Adrenal vein sampling"]
 parts: [B313, B314]
-minutes: 10
+minutes: 8
 knowledge: "[[IR - Genitourinary interventions]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Prostate artery embolization and adrenal vein sampling
+# IR: Prostate artery embolization, adrenal vein sampling
 
-⏱ about 10 minutes · Session 358 of 398 · Tue May 9, 2028 · Full notes: [[IR - Genitourinary interventions#3. Prostate artery embolization|Prostate artery embolization]] · [[IR - Genitourinary interventions#4. Adrenal vein sampling|Adrenal vein sampling]]
+Session 358 of 398 · Tue May 9, 2028 · ~8 min · Notes: [[IR - Genitourinary interventions#3. Prostate artery embolization|Prostate artery embolization]] · [[IR - Genitourinary interventions#4. Adrenal vein sampling|Adrenal vein sampling]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-**Both procedures succeed or fail on one variable vessel.** **PAE** treats benign prostatic hyperplasia by starving the gland: embolizing both prostate arteries causes ischemic necrosis, the prostate shrinks, and urinary symptoms improve. It is offered for **moderate to severe** obstructive symptoms, and the hard part is **finding the artery**, whose origin varies a lot and whose neighbors (bladder, rectum, penis) must not be hit. **Adrenal vein sampling** answers the question that decides treatment in **primary hyperaldosteronism**, **one side or both?**, and the hard part is the **small right adrenal vein**.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Prostate artery embolization (about 3 min)
+## Prostate artery embolization
 
-> [!tip] Crack the Core
-> The internal iliac's **posterior division** gives only three branches, "**I Love Sex**": iliolumbar, lateral sacral, superior gluteal. The **visceral** branches, including the prostatic and vesical arteries, come from the **anterior division**.
+- BPH with **moderate–severe** obstructive symptoms
+- Mechanism: ischemic necrosis → gland shrinks → symptoms improve
+- Pre-procedure **CTA/MRA**: prostate artery origin highly variable
 
-Because the origin varies, map it on **CT or MR angiography before the case**.
+**Steps**
+1. Antibiotics + anti-inflammatories (procedure and recovery)
+2. Access: common femoral or radial
+3. Femoral: **contralateral** internal iliac first → angiogram → microcatheter into prostate artery
+4. Prostate angiogram: confirm gland blush, look for **collaterals**; superselect or **coil anastomoses** to spare bladder, rectum, penis
+5. Embolize to **near-stasis** → repeat angiogram → **ipsilateral** side
 
-**The procedure in five steps:**
-1. **Antibiotics and anti-inflammatories** around the procedure and recovery.
-2. Access through the **common femoral or radial** artery.
-3. From the groin, go to the **opposite internal iliac first**, run an angiogram, then pick out the prostate artery with a **microcatheter**.
-4. Inject the prostate artery to confirm the gland blushes and to look for **collaterals**. Go **superselective** or **coil the connections** so nothing reaches the bladder, rectum or penis.
-5. Embolize to **near-stasis**, check again, then repeat on the **same side** as the access.
-
-**PAE vs TURP:**
+- Complications (mostly minor): hematuria, hematospermia, dysuria
 
 | | PAE | TURP |
 | --- | --- | --- |
-| Approach | Through the arteries, both sides | Through the urethra |
-| Symptom score (IPSS) at 12 weeks | Similar | Similar |
-| Adverse events and blood loss | **Fewer, less** | More |
-
-Expected minor effects after PAE: **blood in the urine or semen**, and painful urination.
+| Approach | Transarterial, bilateral | Transurethral |
+| IPSS at 12 wk (RCT) | Similar | Similar |
+| Adverse events, blood loss | Lower | Higher |
 
 ---
 
-## Adrenal vein sampling (about 2 min)
+## Adrenal vein sampling
 
-From the arteries of the pelvis to the veins of the adrenals.
+- Primary hyperaldosteronism: unilateral adenoma vs bilateral hyperplasia
+- Unilateral → **adrenalectomy**; bilateral → **medical**
+- Sampling simultaneous or sequential
+- **RDC (renal double curve)** catheter helps select adrenal vein
 
-- **One adrenal** making the aldosterone (an adenoma) → **adrenalectomy**.
-- **Both** (bilateral hyperplasia) → **medical treatment**.
+| | Right adrenal vein | Left adrenal vein |
+| --- | --- | --- |
+| Drains to | IVC directly | Left renal vein (with inferior phrenic) |
+| Size | Short, small | — |
+| Difficulty | Harder | Easier |
 
-Imaging can't reliably answer that, so IR **samples blood from each adrenal vein** and compares them. Samples can be drawn from both sides **at the same time** or **one after the other**. A **renal double curve (RDC)** catheter helps hook the adrenal vein.
+| AVS result | Plan |
+| --- | --- |
+| Aldosterone higher one side | Adenoma → ipsilateral adrenalectomy |
+| Similar both sides | Bilateral hyperplasia → medical |
 
 > [!tip] Crack the Core
-> The **left adrenal vein drains into the left renal vein**; the **right adrenal vein empties straight into the IVC**. That's why a **left** adrenal hemorrhage in a newborn should make you look for **left renal vein thrombosis**.
-
-**Why the anatomy matters on the day:**
-- On the **right**, you are hunting for a tiny vein coming straight off the back of the IVC, so it is the usual reason a study fails.
-- On the **left**, you go into the **left renal vein** first, then up into the adrenal vein with the inferior phrenic.
-
-**Two patients, two answers:**
-
-| Result | Plan |
-| --- | --- |
-| **Aldosterone clearly higher on one side** | Unilateral source (adenoma) → **adrenalectomy** on that side. |
-| **Aldosterone similar on both sides** | Bilateral hyperplasia → **medical therapy**, no surgery. |
+> Left adrenal vein → left renal vein; right → IVC. Neonatal left adrenal hemorrhage → look for left renal vein thrombosis
 
 ---
 
-## Lookalikes (about 2 min)
+## Lookalikes: prostate artery origin
 
-### Where the prostate artery can come from
-
-Cover the right column and recall, then check.
-
-| Image | Possible origin | Note |
+| Image | Origin | Note |
 | --- | --- | --- |
-| — | **Superior vesical artery** | A bladder branch, so watch for spill into the bladder. |
-| — | **Internal pudendal artery** | Check for connections before you embolize. |
-| — | **Obturator artery** | Less expected; easy to miss if you only look at the usual spots. |
-| — | **Internal iliac directly** | Its own origin off the main trunk. |
+| — | **Superior vesical** | Bladder branch; risk of bladder spill |
+| — | **Internal pudendal** | Check anastomoses before embolizing |
+| — | **Obturator** | Easy to miss |
+| — | **Internal iliac directly** | Own trunk origin |
 
-### Right vs left adrenal vein
+## Lookalikes: adrenal veins
 
-| Image | Vein | What gives it away |
+| Image | Vein | Discriminator |
 | --- | --- | --- |
-| — | **Right adrenal vein** | **Short and small**, enters the **IVC** directly. The **harder** one to catheterize. |
-| — | **Left adrenal vein** | Joins the **inferior phrenic** vein and drains into the **left renal vein**. The **easier** side. |
+| — | **Right** | Short, small, into IVC; harder |
+| — | **Left** | With inferior phrenic into left renal vein; easier |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- Why get a CTA or MRA before PAE?
-> The prostate artery's origin is **highly variable** (superior vesical, internal pudendal, obturator, or internal iliac), so the anatomy must be mapped first.
+> [!question]- Why CTA/MRA before PAE?
+> Variable prostate artery origin (superior vesical, internal pudendal, obturator, internal iliac)
 
-> [!question]- You see a collateral from the prostate artery heading toward the rectum. What do you do before embolizing?
-> **Go further out (superselective) or coil the collateral**, to avoid non-target embolization.
+> [!question]- Collateral from prostate artery toward rectum. Before embolizing?
+> Superselect or coil the collateral
 
-> [!question]- How did PAE compare with TURP in a randomized trial?
-> **No significant difference in symptom score at 12 weeks**, with fewer adverse events and less blood loss after PAE.
+> [!question]- PAE vs TURP in RCT?
+> Similar IPSS at 12 wk; fewer adverse events, less blood loss with PAE
 
-> [!question]- A man has hypertension, low potassium and a 1 cm left adrenal nodule. Which procedure decides between surgery and medicine?
-> **Adrenal vein sampling**, to show whether the aldosterone comes from one side or both.
+> [!question]- Hypertension, low K, 1 cm left adrenal nodule. Procedure deciding surgery vs medicine?
+> Adrenal vein sampling
 
-> [!question]- Which adrenal vein drains directly into the IVC, and why does that matter for AVS?
-> **The right.** It is short and small, so it is the **harder** one to catheterize.
+> [!question]- Which adrenal vein drains into IVC; AVS relevance?
+> Right; short, small → harder to catheterize
 
-> [!question]- Where does the left adrenal vein drain?
-> Into the **left renal vein**, together with the inferior phrenic vein.
-
-Want more? Read the full [[IR - Genitourinary interventions#3. Prostate artery embolization|PAE]] and [[IR - Genitourinary interventions#4. Adrenal vein sampling|adrenal vein sampling]] sections, or review [[IR - Genitourinary interventions#1. Percutaneous nephrostomy and urinary diversion|nephrostomy]].
+> [!question]- Left adrenal vein drainage?
+> Left renal vein (with inferior phrenic)

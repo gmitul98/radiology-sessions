@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 20 of 20*
 
-← [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[Peds - Pediatric airway|14.1 Pediatric airway]] →
+← [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Rare bone, marrow and calcification entities - Questions|Practice questions]] · [[Peds - Pediatric airway|14.1 Pediatric airway]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CTC2 - MSK#6 Random Trivia|CTC trivia]] · [[Catalog/CTC2 - MSK#9 Marrow|CTC marrow]] · [[Catalog/CTC2 - MSK#7 Soft Tissue Masses|CTC soft tissue]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CTC2 - MSK#6 Random Trivia|CTC trivia]] · [[Catalog/CTC2 - MSK#9 Marrow|CTC marrow]] · [[Catalog/CTC2 - MSK#7 Soft Tissue Masses|CTC soft tissue]] · Questions: [[MSK - Rare bone, marrow and calcification entities - Questions|Question bank (6)]]
 
 > [!summary] If you remember nothing else
 > - **Camurati-Engelmann disease (progressive diaphyseal dysplasia):** a child with **bilateral, symmetric, spindle-shaped thickening and sclerosis of the long-bone shafts** (tibia classic), **hot on bone scan**, and possible **skull base sclerosis compressing cranial nerves** (vision, hearing).
@@ -42,7 +42,7 @@ Also called **progressive diaphyseal dysplasia (PDD)**. It is a rare, usually **
 
 **Imaging:**
 - **Bilateral and symmetric.** One-sided disease argues against it.
-- **Fusiform (spindle-shaped) widening and sclerosis of the shafts** of long bones. The **tibia** is the classic exam bone; the femur and humerus are also common.
+- **Fusiform (spindle-shaped) widening and sclerosis of the shafts** of long bones. The **tibia** is the classic bone; the femur and humerus are also common.
 - The cortex thickens inward as well as outward, so the **medullary canal narrows**.
 - The **epiphyses are spared**; the metaphyses are spared early.
 - **Bone scan: hot**, in the same symmetric diaphyseal pattern.
@@ -68,9 +68,9 @@ Also called **progressive diaphyseal dysplasia (PDD)**. It is a rare, usually **
 
 Also called **juxtacortical chondroma**. A benign hyaline cartilage tumor that grows **under the periosteum on the surface of the bone**, not in the marrow. It is rare, and it occurs mostly in **children and young adults**.
 
-**The look:** a small soft-tissue mass sitting against the cortex that **erodes a shallow, smooth scoop into the outer cortex (saucerization)**. The bone answers with a **sclerotic rim at the base and a buttress of periosteal new bone at each edge**. About half show chondroid (ring-and-arc) calcification. The marrow is not involved.
+**The look:** a small soft-tissue mass sitting against the cortex that **erodes a shallow, smooth scoop into the outer cortex (saucerization)**. The bone forms a **sclerotic rim at the base and a buttress of periosteal new bone at each edge**. About half show chondroid (ring-and-arc) calcification. The marrow is not involved.
 
-**Where:** CTC teaches "a lesion in the finger of a kid". *Correction: the hands and feet are a common site, but the **proximal humerus** is the single most common location overall.*
+**Where:** CTC: "a lesion in the finger of a kid". *Correction: the hands and feet are a common site, but the **proximal humerus** is the single most common location overall.*
 
 **What else to consider:**
 - **Periosteal osteosarcoma:** larger, on the tibial or femoral shaft, with spiculated new bone perpendicular to the cortex.
@@ -100,7 +100,7 @@ A **chloroma** is a solid collection of **leukemic myeloid blasts outside the bo
 ## 4. Patterns of marrow infiltration
 *CTC p. 123*
 
-Marrow conversion, reconversion and the "darker than disc on T1" rule are in [[MSK - Metabolic bone disease#6. Hematologic bone disease and marrow|hematologic bone disease and marrow]]. The extra point is the **shape** of the abnormality.
+Marrow conversion, reconversion and the "darker than disc on T1" rule are in [[MSK - Metabolic bone disease#6. Hematologic bone disease and marrow|hematologic bone disease and marrow]]. This section covers the **shape** of the abnormality.
 
 > [!figure] Figure 171.1
 > ![[CTC2 p123 d1.jpg|520]]
@@ -119,7 +119,7 @@ Marrow conversion, reconversion and the "darker than disc on T1" rule are in [[M
 ## 5. Calcium around a joint: three look-alikes
 *CTC p. 109*
 
-Three conditions put calcium next to a joint and are tested together. Tumoral calcinosis and synovial chondromatosis are taught separately in [[MSK - Soft tissue tumors#7. Other CTC soft-tissue favorites|other soft-tissue favorites]] and [[MSK - Knee#9. Synovium|synovium]]; here they are side by side, with the third member, metastatic calcification.
+Three conditions put calcium next to a joint. Tumoral calcinosis and synovial chondromatosis are taught separately in [[MSK - Soft tissue tumors#7. Other CTC soft-tissue favorites|other soft-tissue favorites]] and [[MSK - Knee#9. Synovium|synovium]]; here they are compared with metastatic calcification.
 
 <div class="tbl-cap"><b>Table 171.2</b> Periarticular calcification</div>
 
@@ -135,7 +135,7 @@ Three conditions put calcium next to a joint and are tested together. Tumoral ca
 
 *Clarification: CTC words metastatic calcification as a disease of "people with hypercalcemia". In renal failure the serum calcium is often normal or low; it is the **raised calcium-phosphate product** (mostly from high phosphate) that drives the calcium into normal tissue. A dialysis patient can also grow big lobulated periarticular masses that look exactly like tumoral calcinosis ("secondary tumoral calcinosis"); the history and labs decide.*
 
-A fourth word to keep separate: **dystrophic calcification** settles in **damaged tissue** (old trauma, necrosis, tumors, collagen vascular disease) while the blood calcium and phosphate are normal.
+**Dystrophic calcification** settles in **damaged tissue** (old trauma, necrosis, tumors, collagen vascular disease) while the blood calcium and phosphate are normal.
 
 > [!pearl] Pearl · Crack the Core
 > **Fluid-calcium levels = tumoral calcinosis. Small identical nodules in the knee joint = synovial chondromatosis. Soft-tissue calcium plus calcified lungs or kidneys in a dialysis patient = metastatic calcification.**
@@ -181,4 +181,4 @@ Pigmented villonodular synovitis (tenosynovial giant cell tumor) is a disease of
 
 ---
 
-← [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[Peds - Pediatric airway|14.1 Pediatric airway]] →
+← [[MSK - Osteochondral lesions, capitellum and wrist pearls|13.19 Osteochondral lesions, capitellum and wrist pearls]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Rare bone, marrow and calcification entities - Questions|Practice questions]] · [[Peds - Pediatric airway|14.1 Pediatric airway]] →

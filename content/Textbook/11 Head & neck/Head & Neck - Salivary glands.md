@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 4 of 12*
 
-← [[Head & Neck - Face|11.3 Face]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] →
+← [[Head & Neck - Face|11.3 Face]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Salivary glands - Questions|Practice questions]] · [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Salivary glands|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#15 Suprahyoid Neck|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Salivary glands|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#15 Suprahyoid Neck|CTC]] · Questions: [[Head & Neck - Salivary glands - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **The smaller the gland, the more likely a tumor is malignant**: sublingual and minor > submandibular > parotid.
@@ -82,7 +82,7 @@ The major salivary glands, from largest to smallest, are the **parotid, submandi
 | Sublingual | **Rivinus** (± Bartholin into Wharton) | Floor of mouth | Highest malignancy rate of major glands |
 
 > [!pearl|margin] Pearl · Crack the Core
-> Know the duct names: **parotid = Stensen, submandibular = Wharton, sublingual = Rivinus.**
+> **Parotid = Stensen, submandibular = Wharton, sublingual = Rivinus.**
 
 ---
 
@@ -141,7 +141,7 @@ Although benign, it carries a **risk of malignant transformation** (carcinoma ex
 
 ### Adenoid cystic carcinoma
 - **Adenoid cystic carcinoma** is the **most common malignancy of the submandibular, sublingual, and minor salivary glands**, and the **second most common parotid malignancy**.
-- Among head and neck cancers it has the **highest propensity for perineural spread**, which worsens prognosis. Note the distinction: **squamous cell carcinoma is the most common histology to show perineural spread**, simply because it is so much more common.
+- Among head and neck cancers it has the **highest propensity for perineural spread**, which worsens prognosis. **Squamous cell carcinoma is the most common histology to show perineural spread** because it is far more common.
 - It has a high risk of **local recurrence and distant metastasis**.
 
 Perineural spread looks like an **enlarged, enhancing nerve** and a **widened foramen**. For the parotid, follow the **facial nerve** to the stylomastoid foramen and the **auriculotemporal nerve to V3** at foramen ovale.
@@ -152,10 +152,10 @@ Perineural spread looks like an **enlarged, enhancing nerve** and a **widened fo
 > Adenoid cystic carcinoma with perineural spread: axial post-contrast T1-weighted MRI (first image, top) shows a heterogeneously enhancing right parotid mass involving the superficial and deep lobes (yellow arrows). Coronal (first image, bottom) and axial (second image) post-contrast T1-weighted MRI through the skull base show asymmetric enlargement and enhancement of the right V3 division of the trigeminal nerve with enlargement of the right foramen ovale (red arrows), consistent with perineural tumor spread. <span class="fig-src">Core Radiology, p. 791</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"When I say adenoid cystic, you say perineural spread."** But for multiple choice, a **widened neural foramen alone favors a schwannoma**, unless there is clear evidence of a primary tumor spreading along the nerve.
+> **Adenoid cystic = perineural spread.** A **widened neural foramen alone favors a schwannoma**, unless there is clear evidence of a primary tumor spreading along the nerve.
 
 ### Carcinoma ex pleomorphic adenoma
-A pleomorphic adenoma can turn malignant, and the risk builds over years. The typical story is an **elderly patient with a long-standing parotid mass** that suddenly **grows, becomes painful, or causes facial nerve palsy**.
+A pleomorphic adenoma can turn malignant; risk builds over years. Typical history: an **elderly patient with a long-standing parotid mass** that suddenly **grows, becomes painful, or causes facial nerve palsy**.
 
 Unlike pleomorphic adenoma, carcinoma ex pleomorphic adenoma is **T2 hypointense with low ADC**, and it is **infiltrative**, with ill-defined margins and possible extension beyond the gland.
 
@@ -197,7 +197,7 @@ Unlike pleomorphic adenoma, carcinoma ex pleomorphic adenoma is **T2 hypointense
 > Sialolithiasis: axial drawing of the floor of the mouth with a calcified stone (big arrow) in a dilated submandibular (Wharton) duct (small arrows). <span class="fig-src">Crack the Core, p. 257</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Sialolithiasis trivia: **most common in the submandibular (Wharton) duct**, stones can cause an infected gland (**sialadenitis**), and **chronic obstruction leads to fatty atrophy of the gland**.
+> Sialolithiasis: **most common in the submandibular (Wharton) duct**, stones can cause an infected gland (**sialadenitis**), and **chronic obstruction leads to fatty atrophy of the gland**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Acute parotitis** is most often caused by obstruction; expect a stone in a dilated **Stensen duct**. Mumps is the most common viral cause. **Sialography is contraindicated in acute sialadenitis.**
@@ -222,7 +222,7 @@ HIV is frequently associated with **benign lymphoepithelial lesions**: reactive 
 ### Sarcoidosis
 - Sarcoid occasionally infiltrates the parotids with granulomas, usually as **bilateral painless swelling**.
 - **Heerfordt syndrome (uveoparotid fever)** is the rare but **pathognomonic** combination of **bilateral uveitis, parotitis, and facial nerve palsy**.
-- **Panda sign:** on the (now obsolete) **gallium-67** scan, uptake in both **lacrimal and parotid glands** plus normal nasopharyngeal uptake makes a panda face.
+- **Panda sign:** on **gallium-67** scan, uptake in both **lacrimal and parotid glands** plus normal nasopharyngeal uptake makes a panda face.
 
 > [!figure] Figure 100.6
 > ![[CTC1 p512 d2 crop.jpg|520]]
@@ -329,4 +329,4 @@ MRI shows **bilateral parotids with a salt-and-pepper or honeycomb pattern**: ma
 
 ---
 
-← [[Head & Neck - Face|11.3 Face]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] →
+← [[Head & Neck - Face|11.3 Face]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Salivary glands - Questions|Practice questions]] · [[Head & Neck - Central skull base and sella|11.5 Central skull base and sella]] →

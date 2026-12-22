@@ -16,7 +16,6 @@ cssclasses: [textbook, sys-physics]
 [[Core Curriculum Home|Curriculum home]]
 
 > [!summary] If you remember nothing else
-> - **These tables are a last-pass review layer.** Each block points to the chapter that teaches the topic properly; go there when a row does not feel obvious.
 > - **Pediatric liver mass by age and AFP:** under 3 with high AFP = hepatoblastoma; under 3 with high output failure = infantile hemangioma; cystic and AFP negative = mesenchymal hamartoma; over 5 = HCC (cirrhosis) or fibrolamellar (no cirrhosis) or undifferentiated embryonal sarcoma.
 > - **Pancreatic cyst "family":** grandmother = serous (microcystic, central scar or calcification, head); mother = mucinous cystic (body/tail, peripheral calcification); daughter = solid pseudopapillary (young woman, tail, capsule). Duct communication = IPMN.
 > - **Neuroblastoma vs Wilms:** younger, calcified, encases vessels, bone metastases vs about age 4, rarely calcified, invades vessels, lung metastases.
@@ -107,7 +106,7 @@ Review in [[GI - Liver]], [[Peds - Pediatric gastrointestinal]] and [[Nucs - Gas
 | Metastases | Most likely, especially colon, unless another primary is known |
 | Multifocal HCC or regenerative nodules | Does the liver look cirrhotic? |
 | Infection | Low-density nodes suggest mycobacteria; hyperenhancing lesions and nodes in an immunocompromised patient suggest Bartonella (bacillary angiomatosis) |
-| Sarcoid | Spleen usually involved too; the stem will hint (hilar nodes on CXR, high ACE) |
+| Sarcoid | Spleen usually involved too; hilar nodes on CXR, high ACE |
 
 <div class="tbl-cap"><b>Table 192.7</b> Many cystic liver lesions</div>
 

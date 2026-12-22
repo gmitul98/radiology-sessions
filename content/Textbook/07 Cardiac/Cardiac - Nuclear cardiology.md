@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 1 of 9*
 
-← [[Nucs - Tracer chemistry and protocol details|6.11 Tracer chemistry and protocol details]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] →
+← [[Nucs - Tracer chemistry and protocol details|6.11 Tracer chemistry and protocol details]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Nuclear cardiology - Questions|Practice questions]] · [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Nuclear cardiology|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Nuclear cardiology|Core Rad]] · [[Catalog/CTC1 - Nuclear Medicine|CTC]] · Questions: [[Cardiac - Nuclear cardiology - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Reversible defect (stress only) = ischemia. Fixed defect (stress and rest) = scar, hibernating myocardium, or attenuation artifact.**
@@ -52,10 +52,8 @@ Every perfusion test has two parts:
 
 Cardiologists can also stress patients without radionuclides (ECG stress tests, stress echo, stress MRI). Those detect ischemic ECG changes or new wall motion abnormalities instead of perfusion defects.
 
-The general principle: you see less perfusion distal to a narrowed artery than in normal myocardium. Stress exaggerates the difference.
-
 > [!pearl|margin] Pearl · Crack the Core
-> **Under stress, a ~50% stenosis is enough to cause a defect; at rest it takes ~90%.** That is the whole reason we stress the heart.
+> **Under stress, a ~50% stenosis is enough to cause a defect; at rest it takes ~90%.**
 
 ### Viability imaging
 Before revascularization (CABG or stenting) you need to know whether the hypoperfused muscle is **alive**, because revascularizing scar doesn't help. Viability is shown with **rest-redistribution thallium-201** or **F-18 FDG PET**. **FDG PET is the gold standard for viability**, although unlike thallium it does not show perfusion.
@@ -106,7 +104,7 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 | Main use now | Viability when PET unavailable | Routine perfusion SPECT |
 
 > [!pearl] Pearl · Crack the Core
-> **Thallium = Na/K pump, redistributes, image right away. Sestamibi/tetrofosmin = passive diffusion into mitochondria, no redistribution, image 30–90 min later.** Tetrofosmin's trivia point is **faster liver clearance** (fewer hepatic artifacts).
+> **Thallium = Na/K pump, redistributes, image right away. Sestamibi/tetrofosmin = passive diffusion into mitochondria, no redistribution, image 30–90 min later.** Tetrofosmin: **faster liver clearance** (fewer hepatic artifacts).
 
 ### Rubidium-82 (PET)
 - Positron emitter **generated from strontium-82**. Half-life about **76 seconds**, so high doses are possible, but the half-life is too short for exercise; **pharmacologic stress only**.
@@ -137,7 +135,7 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 - **Use pharmacologic stress instead** if the patient can't exercise or has **left bundle branch block**, which causes **false-positive reversible septal defects** with exercise.
 
 > [!pearl] Pearl · Crack the Core
-> CTC's version of the prep: **fast for 4 hours** (less GI blood flow), and ideally stop **beta-blockers, calcium channel blockers, and long-acting nitrates for 24 hours**, because they reduce the sensitivity of the stress. *(Core Rad says 6 hours NPO; either way, know that those three drug classes hurt sensitivity.)*
+> CTC's version of the prep: **fast for 4 hours** (less GI blood flow), and ideally stop **beta-blockers, calcium channel blockers, and long-acting nitrates for 24 hours**, because they reduce the sensitivity of the stress. *(Core Rad says 6 hours NPO.)*
 
 ### Dipyridamole (vasodilator)
 - Blocks **cellular reuptake of adenosine**, so **endogenous adenosine builds up**. *Core Radiology calls it an adenosine deaminase inhibitor; the standard teaching is that it blocks adenosine reuptake.* Adenosine increases coronary flow **3–5 times**.
@@ -193,7 +191,7 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 - If you do **stress first and it's normal, you can skip the rest study.** This is now the preferred approach (shorter, less radiation).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The advantage of doing stress first is that you can stop if it's normal.** In any protocol the rest dose is low and the stress dose is high.
+> In any protocol the rest dose is low and the stress dose is high.
 
 ### Thallium stress–redistribution SPECT
 - Image **immediately (within 10–15 min)** after exercise, then again at **3–4 hours** after redistribution. Either one 3 mCi injection, or 2 mCi at stress plus 1 mCi before the second set.
@@ -263,7 +261,7 @@ The key question: **is there a defect on the stress images?** If yes, characteri
 A sample report: *"There is a medium-sized, severe perfusion defect of the mid and basal inferior walls and basal inferoseptal wall that is fixed, suggesting myocardial scar in the typical RCA distribution."*
 
 > [!pearl] Pearl · Crack the Core
-> Pattern list worth memorizing:
+> Patterns:
 > - **Fixed defect** = scar (prior infarct).
 > - **Reversible defect** = ischemia.
 > - **Fixed defect with a reversible rim** = infarct with peri-infarct ischemia.
@@ -290,7 +288,7 @@ ECG gating of the perfusion acquisition gives **LV wall motion, wall thickening,
 | **Normal apical thinning** | Mild apical defect on stress and rest | Matching stress/rest pattern with normal wall motion |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Check the wall motion" is the answer for any fixed defect that might be artifact.** Normal motion and thickening → call it attenuation. Unsure about breast attenuation → repeat prone.
+> **Check the wall motion for any fixed defect that might be artifact.** Normal motion and thickening → call it attenuation. Unsure about breast attenuation → repeat prone.
 
 ### Reconstruction planes and coronary territories
 The LV is reconstructed in three planes:
@@ -317,7 +315,7 @@ Supply varies between patients (dominance).
 > Vascular perfusion territories on cardiac long- and short-axis views: LAD anterior wall and septum, LCx lateral wall, RCA inferior wall. <span class="fig-src">Crack the Core, p. 121</span>
 
 > [!pearl] Pearl · Crack the Core
-> CTC admits the short-axis orientation is confusing. Anchor it: **anterior on top, inferior on the bottom, septum on the viewer's left, lateral wall on the viewer's right.** Then **top = LAD, right side = LCx, bottom = RCA.**
+> **Anterior on top, inferior on the bottom, septum on the viewer's left, lateral wall on the viewer's right.** Then **top = LAD, right side = LCx, bottom = RCA.**
 
 ---
 
@@ -421,7 +419,7 @@ Also called **gated blood pool ventriculography** or **multigated acquisition**.
 
 MUGA is comparable to first-pass for LVEF, but it has largely been replaced by echo and GSPECT.
 
-The calculation errors are favorite test questions:
+Calculation errors:
 - **Falsely high EF:** the **background ROI** picks up the **left atrium** (when enlarged) or extracardiac activity such as the **spleen**. Too much background is subtracted, the denominator shrinks, and the EF goes up.
 - **Falsely low EF:** a poorly chosen LAO view lets the **LV ROI overlap the LA, RV, or great vessels**, adding counts that don't empty in systole.
 
@@ -446,7 +444,7 @@ The calculation errors are favorite test questions:
 ### Cardiac sarcoidosis
 Systemic noncaseating granulomas. In the heart it causes **arrhythmias, LV dysfunction, and restrictive cardiomyopathy**, usually alongside lung disease and lymphadenopathy. **FDG PET** diagnoses it and monitors treatment.
 
-- **Preparation is everything:** a **high-fat, low-carbohydrate diet for 24 hours**, then a **fast of at least 12 hours**, to suppress normal myocardial glucose use so that only inflamed myocardium is hot.
+- **Preparation:** a **high-fat, low-carbohydrate diet for 24 hours**, then a **fast of at least 12 hours**, to suppress normal myocardial glucose use so that only inflamed myocardium is hot.
 - **Typical finding: focal or patchy myocardial FDG uptake.**
 - **Pitfalls:** diffuse uptake from **incomplete suppression**, and lateral LV wall uptake, which can be a normal variant.
 - A **perfusion defect with focal FDG uptake** can also be **hibernating myocardium from CAD**, so CAD must be excluded (CT or catheter angiography, or stress perfusion) before calling it inflammation.
@@ -488,7 +486,7 @@ Extracellular deposits of insoluble protein. Cardiac involvement means a **poor 
 > Transthyretin cardiac amyloidosis: patient with heart failure with preserved EF and increasing LV wall thickness despite controlled hypertension. Planar images 3 hours after 20 mCi Tc-99m pyrophosphate show grade 3 myocardial uptake (myocardium > rib), confirmed on SPECT (not shown). With negative serum/urine immunofixation and free light chain assay, this is consistent with ATTR cardiac amyloid. <span class="fig-src">Core Radiology, p. 499</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Amyloid is the most common cause of restrictive cardiomyopathy.** On MRI the buzzwords are **"difficult to suppress myocardium"** (myocardium nulls with or before the blood pool, so the blood pool can look darker than the myocardium) and diffuse subendocardial late enhancement.
+> **Amyloid is the most common cause of restrictive cardiomyopathy.** On MRI: **"difficult to suppress myocardium"** (myocardium nulls with or before the blood pool, so the blood pool can look darker than the myocardium) and diffuse subendocardial late enhancement.
 
 ### Endocarditis
 - **FDG PET/CT is accurate for prosthetic valve endocarditis** and its systemic complications (emboli, abscesses). It is **less reliable for native valves**.
@@ -531,4 +529,4 @@ Extracellular deposits of insoluble protein. Cardiac involvement means a **poor 
 
 ---
 
-← [[Nucs - Tracer chemistry and protocol details|6.11 Tracer chemistry and protocol details]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] →
+← [[Nucs - Tracer chemistry and protocol details|6.11 Tracer chemistry and protocol details]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Nuclear cardiology - Questions|Practice questions]] · [[Cardiac - Plain film imaging of heart disease|7.2 Plain film imaging of heart disease]] →

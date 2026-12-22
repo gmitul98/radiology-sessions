@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 8 of 8*
 
-← [[Spine - Spine trauma|12.7 Spine trauma]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] →
+← [[Spine - Spine trauma|12.7 Spine trauma]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Postoperative spine imaging - Questions|Practice questions]] · [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Postoperative spine imaging|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#18 Spine Anatomy & Degenerative|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Postoperative spine imaging|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#18 Spine Anatomy & Degenerative|CTC]] · Questions: [[Spine - Postoperative spine imaging - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - Spine surgery does one or more of three things: **stabilize/fuse, decompress, or excise a lesion.** What you look for depends on which.
@@ -120,7 +120,7 @@ When pain comes back after a discectomy, the question is usually **recurrent (or
 | Treatment | May be re-operated | Not surgical |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **THIS vs THAT: scar vs residual disc.** On pre-contrast T1 they look the same. After contrast, **scar enhances and disc does not.** That one fact is the whole question.
+> **Scar vs residual disc.** On pre-contrast T1 they look the same. After contrast, **scar enhances and disc does not.**
 
 ---
 
@@ -162,7 +162,7 @@ When pain comes back after a discectomy, the question is usually **recurrent (or
 - In a myelogram, contrast should **flow freely away from the needle tip and outline the cauda equina.** Contrast that pools at the tip or tracks along the back or side of the sac means a **subdural or epidural injection.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Trick question: a low-lying conus.** Before puncturing, check where the cord ends and move down if needed.
+> **Low-lying conus.** Before puncturing, check where the cord ends and move down if needed.
 
 ### Post-dural puncture headache (PDPH)
 A tiny dural hole leaks CSF and causes **intracranial hypotension**. The headache is **bilateral, worse sitting up, better lying down**, and worse with coughing or straining. It usually starts **24–48 hours** after the puncture.
@@ -176,7 +176,7 @@ To reduce the risk:
 **Epidural blood patch:** about **3–20 mL of the patient's own blood** injected into the epidural space near the puncture site. Most wait about **72 hours** of conservative treatment first and try at least twice before surgical repair. **Severe or atypical symptoms call for a head CT** to exclude a subdural hematoma from severe hypotension.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Bevel parallel to the fibers, small non-cutting needle, stylet back in before withdrawing** are the three testable ways to prevent PDPH.
+> **Bevel parallel to the fibers, small non-cutting needle, stylet back in before withdrawing** are the three ways to prevent PDPH.
 
 ---
 
@@ -201,4 +201,4 @@ To reduce the risk:
 
 ---
 
-← [[Spine - Spine trauma|12.7 Spine trauma]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] →
+← [[Spine - Spine trauma|12.7 Spine trauma]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Postoperative spine imaging - Questions|Practice questions]] · [[MSK - Basics of bones and joints|13.1 Basics of bones and joints]] →

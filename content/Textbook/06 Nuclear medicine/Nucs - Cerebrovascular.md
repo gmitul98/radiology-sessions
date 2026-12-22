@@ -58,7 +58,7 @@ Brain nuclear medicine images **function** more than anatomy. Planar imaging is 
 - **ECD is generally preferred**: faster blood-pool clearance, better shelf life, more accurate perfusion, living cells only.
 
 > [!pearl] Pearl · Crack the Core
-> **HMPAO vs ECD is a favorite compare-and-contrast question.** ECD has **better blood clearance (better brain-to-background)**, is **preferred in stroke**, shows **no intracerebral redistribution**, and is best imaged **15–30 min** after injection. HMPAO is best imaged **15 min–2 h** after injection.
+> **HMPAO vs ECD:** ECD has **better blood clearance (better brain-to-background)**, is **preferred in stroke**, shows **no intracerebral redistribution**, and is best imaged **15–30 min** after injection. HMPAO is best imaged **15 min–2 h** after injection.
 
 <div class="tbl-cap"><b>Table 48.1</b></div>
 
@@ -115,10 +115,10 @@ Brain nuclear medicine images **function** more than anatomy. Planar imaging is 
 > Diamox challenge: the pre-Diamox perfusion SPECT (top) has only a small defect; post-Diamox (bottom) the defect is much larger. Worsening uptake after vasodilation = ischemic territory with no reserve, which may benefit from revascularization (next step angiography). <span class="fig-src">Crack the Core, p. 526</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Ischemic tissue looks worse (relatively) after Diamox.** Normal brain increases perfusion about 3–4×. Know both names: **Diamox = acetazolamide**.
+> **Ischemic tissue looks worse (relatively) after Diamox.** Normal brain increases perfusion about 3–4×. **Diamox = acetazolamide**.
 
 ### Stroke on SPECT
-SPECT isn't used to diagnose stroke, but you can be asked about it:
+SPECT isn't used to diagnose stroke:
 - **Acute stroke is cold.**
 - **Subacute stroke can be warm** from **luxury perfusion** (more flow than the dead tissue needs), typically **48–72 hours** after the stroke. This shows on **HMPAO**, not ECD.
 - **Chronic stroke is cold.**
@@ -134,7 +134,7 @@ SPECT isn't used to diagnose stroke, but you can be asked about it:
 > Brain death: frontal (top image) and lateral (bottom image) planar images after Tc-99m HMPAO show absent intracranial uptake (empty light bulb sign) with increased perfusion of the face (especially the nose) and scalp. Absent cerebral perfusion is consistent with brain death in the proper clinical setting. <span class="fig-src">Core Radiology, p. 453</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Technical must-haves:** tracer must be seen in the **common carotids** (otherwise repeat the study); a **scalp tourniquet** reduces scalp flow that could be mistaken for brain. **The hot nose sign is a secondary sign and cannot be used on its own to call brain death.** Some sites also image the kidneys (systemic perfusion) and the injection site (no extravasation).
+> **Technique:** tracer must be seen in the **common carotids** (otherwise repeat the study); a **scalp tourniquet** reduces scalp flow that could be mistaken for brain. **The hot nose sign is a secondary sign and cannot be used on its own to call brain death.** Some sites also image the kidneys (systemic perfusion) and the injection site (no extravasation).
 
 ---
 
@@ -297,7 +297,7 @@ Images at **1 hour and 4 hours** after injection. Tumor keeps accumulating FDG o
 > Normal cisternogram: planar images (anterior, posterior, right and left lateral) 4 hours after intrathecal 0.54 mCi In-111 DTPA show the normal trident of activity in the sylvian and anterior interhemispheric cisterns, with activity in the basilar cisterns and spinal canal. No ventricular activity. <span class="fig-src">Core Radiology, p. 456</span>
 
 > [!pearl] Pearl · Crack the Core
-> CTC's normal timeline: **2–4 h basal cisterns; 4–24 h sylvian and interhemispheric fissures; by 24 h it clears the basal cisterns and lies over the convexities.** Tracer in the lateral ventricles is always abnormal.
+> **2–4 h basal cisterns; 4–24 h sylvian and interhemispheric fissures; by 24 h it clears the basal cisterns and lies over the convexities.** Tracer in the lateral ventricles is always abnormal.
 
 ### Tc-99m DTPA
 With its **6-hour half-life**, Tc-99m DTPA is used for CSF studies that don't need long imaging: **CSF leak** and **shunt patency**.

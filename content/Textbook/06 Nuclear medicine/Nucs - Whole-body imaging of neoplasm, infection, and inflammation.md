@@ -54,7 +54,7 @@ cssclasses: [textbook, sys-nucs]
 > Two MIBG scans: patient A took Lugol's iodine and the thyroid is not seen; patient B did not take it, and the thyroid is intensely hot from trapped free radioiodine. <span class="fig-src">Crack the Core, p. 553</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Kidneys are NOT seen on MIBG**, which is why it works for neuroblastoma right next to the kidney. *(Core Radiology lists the kidney in the normal distribution; CTC's teaching is that renal uptake is absent and is a "what scan is it" clue.)* **A visible skeleton on MIBG = diffuse bone metastases**, and **MIBG beats the MDP bone scan for neuroblastoma bone metastases.**
+> **Kidneys are NOT seen on MIBG**, which is why it works for neuroblastoma right next to the kidney. *(Core Radiology lists the kidney in the normal distribution; CTC teaches that renal uptake is absent.)* **A visible skeleton on MIBG = diffuse bone metastases**, and **MIBG beats the MDP bone scan for neuroblastoma bone metastases.**
 
 > [!pearl] Pearl · Crack the Core
 > **Medications to hold before MIBG:** **calcium-channel blockers, labetalol** (other beta-blockers are fine), **reserpine, tricyclic antidepressants, and sympathomimetics.** **Brown fat** is the most common normal variant on I-123 MIBG (it has sympathetic innervation).

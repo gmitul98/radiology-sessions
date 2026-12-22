@@ -7,163 +7,149 @@ id: M371
 system: Peds
 topics: ["Neonatal bowel obstruction, the approach", "High obstruction and proximal atresias"]
 parts: [B604, B605]
-minutes: 14
+minutes: 10
 knowledge: "[[Peds - Pediatric gastrointestinal]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: Neonatal bowel obstruction and proximal atresias
+# Peds: Neonatal bowel obstruction, proximal atresias
 
-⏱ about 14 minutes · Session 168 of 398 · Fri Aug 6, 2027 · Full notes: [[Peds - Pediatric gastrointestinal#1. Neonatal bowel obstruction, the approach|Neonatal obstruction]] · [[Peds - Pediatric gastrointestinal#2. High obstruction and proximal atresias|Proximal atresias]]
+Session 168 of 398 · Fri Aug 6, 2027 · ~10 min · Notes: [[Peds - Pediatric gastrointestinal#1. Neonatal bowel obstruction, the approach|Neonatal obstruction]] · [[Peds - Pediatric gastrointestinal#2. High obstruction and proximal atresias|Proximal atresias]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A one-day-old has a swollen belly and hasn't passed meconium. Supine abdominal radiograph:
+**Case 1.** Neonatal abdominal radiograph.
 
 ![[CR p1130 fig1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. Is this a high or a low obstruction, and how do you know?
-2. Can you say whether the dilated loops are small bowel or colon?
-3. What's the next test?
+High or low? Small bowel vs colon? Next test?
 
-> [!success]- Answer (tap to open)
-> **Low (distal) neonatal bowel obstruction.**
-> 1. **Low.** There are **many dilated loops** filling the whole abdomen, not just one to three bubbles up top. A tube sits in the stomach.
-> 2. **No.** In a newborn, small bowel and colon can't be told apart by size or position, so you only count loops.
-> 3. **Contrast enema.** It sorts surgical causes (ileal or colonic atresia, Hirschsprung) from medical ones (meconium ileus, small left colon), and it can treat some. If the enema is normal, an upper GI looks for an atypical volvulus.
+> [!success]- Answer
+> **Low (distal) neonatal bowel obstruction**
+> - Numerous dilated loops throughout abdomen; NG tube in stomach
+> - Newborn: SB vs colon **indistinguishable** → count loops only
+> - Next: **contrast enema** (surgical vs medical causes; may treat)
+> - Normal enema → **upper GI** (atypical volvulus)
 >
-> *Image: Core Radiology 2e, p. 1130*
+> *CR 2e p1130*
 
-### Case 2
-
-A newborn drools and chokes at the first feed. The nurse couldn't pass the feeding tube far. Babygram:
+**Case 2.** Frontal babygram.
 
 ![[CR p1129 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where does the enteric tube stop?
-2. What does the gas in the bowel tell you?
-3. What's the diagnosis, and which type?
-4. What else on this film should make you search for more anomalies?
+Tube tip? Bowel gas meaning? Dx/type? Other clues?
 
-> [!success]- Answer (tap to open)
-> **Esophageal atresia with a distal tracheoesophageal fistula (type 1/C), part of VACTERL.**
-> 1. The tube ends **high, in the upper esophageal pouch** (arrow).
-> 2. Gas reached the stomach and bowel, so air must enter through a **fistula from the airway to the lower esophagus**.
-> 3. The commonest type by far (about 87%): blind upper pouch plus a distal fistula. Pure atresia without a fistula gives a **gasless belly**.
-> 4. The **vertebral segmentation anomalies** and **dextrocardia**. This baby also had anal atresia, one missing kidney and an absent thumb.
+> [!success]- Answer
+> **EA with distal TEF (type 1/C), VACTERL**
+> - Tube stops high, upper pouch (arrow)
+> - Bowel gas → distal fistula
+> - Type C = **87%**; pure EA → gasless abdomen
+> - Also visible: **vertebral segmentation anomalies**, **dextrocardia**; (not shown: anal atresia, renal agenesis, absent thumb)
 >
-> *Image: Core Radiology 2e, p. 1129*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/vacterl-1)
+> *CR 2e p1129* · [Radiopaedia](https://radiopaedia.org/cases/vacterl-1)
 
 ---
 
-## The one idea (about 1 min)
+## The approach
 
-**Count the loops, not the location.** In the first day or two of life, a few bubbles high in the belly means a **high** obstruction and leads to an **upper GI**; lots of dilated loops means a **low** one and leads to a **contrast enema**. CT has no role here. **Every congenital high obstruction needs surgery, but only one needs it tonight**: the upper GI's first job is to separate **midgut volvulus** (emergency) from **atresia, web or annular pancreas** (planned repair).
+- First 24–48 h; **no role for CT**; radiograph → fluoroscopy
+- SB vs colon not separable → **count dilated loops**
 
-> [!tip] Crack the Core
-> **A newborn with bilious vomiting gets an upper GI now** to exclude midgut volvulus. **A 2- to 12-week-old with non-bilious vomiting gets an ultrasound** for pyloric stenosis. Expect that exact pairing.
-
----
-
-## The approach: bubble patterns (about 3 min)
-
-In a newborn, small bowel and colon can't be told apart by size or position, so you count.
+| | High | Low |
+| --- | --- | --- |
+| Film | 1–3 bubbles, little/no distal gas | Many dilated loops |
+| Causes | Gastric/duodenal atresia, stenosis, web, annular pancreas, jejunal atresia, **midgut volvulus** | Ileal atresia, meconium ileus, small left colon, Hirschsprung, colonic atresia, ARM |
+| Next | **Upper GI** | **Contrast enema** |
+| Tx | All surgical; exclude volvulus first | Separate surgical vs medical |
 
 ![[CTC1 p200 d1 crop.jpg|520]]
 
-> **Crack the Core, p. 200:** Eight drawings of a baby's gas pattern. Top row, left to right: normal, one bubble, two bubbles, three bubbles. Bottom row: one bubble with a little distal gas, two bubbles with distal gas, many big loops, and scattered mildly dilated loops.
+- Top: normal, single, double, triple bubble; bottom: single + distal gas, double + distal gas, diffuse dilated loops, scattered mildly dilated loops
 
-| Pattern | What it means |
+*CTC1 p200*
+
+| Pattern | Meaning |
 | --- | --- |
-| **Single bubble** | Big stomach alone: **gastric (antral or pyloric) atresia**. |
-| **Single bubble with distal gas** | May just be swallowed air, but with bilious vomiting it can be volvulus, so it still gets an urgent upper GI. |
-| **Double bubble, no distal gas** | **Duodenal atresia**. With known Down syndrome, the film is enough. |
-| **Double bubble with distal gas** | Distal gas **rules out atresia**. Think web, stenosis, annular pancreas or **volvulus**, so do an upper GI. |
-| **Triple bubble** | Stomach, duodenum and first jejunal loop: **jejunal atresia**. |
-| **Many dilated loops** | **Low obstruction**: enema first; if normal, an upper GI. |
-| **Scattered mildly dilated loops** | The "sick belly"; could be high or low, so it may need both studies. |
+| Single bubble | Gastric (antral/pyloric) atresia |
+| Single + distal gas | Swallowed air; with bilious vomiting → urgent UGI (volvulus) |
+| Double, no distal gas | **Duodenal atresia**; + Down → film sufficient |
+| Double + distal gas | Not atresia; web, stenosis, annular pancreas, **volvulus** → UGI |
+| Triple bubble | Jejunal atresia |
+| Many dilated loops | Low → enema; normal → UGI |
+| Scattered mild dilation | "Sick belly"; may need both |
 
 > [!tip] Crack the Core
-> **Before the upper GI for bilious vomiting, check the film for a low obstruction.** Distended distal bowel can push a loose duodenum out of place and fake malrotation on the upper GI.
+> Newborn **bilious** vomiting → **UGI now**; 2–12 wk **non-bilious** → **US** (pyloric stenosis)
+
+> [!tip] Crack the Core
+> Check film for distal obstruction before UGI: distended distal bowel can displace lax duodenum → false malrotation
 
 ---
 
-## High obstruction and proximal atresias (about 4 min)
+## High obstruction and proximal atresias
 
-Now the causes behind the high patterns. Remember the mechanism: the **duodenum fails to recanalize**, so its atresia is usually single; **jejunal and ileal atresias come from a vascular insult in utero**, so they're often multiple.
-
-- **Duodenal atresia:** about **80% sit just past the ampulla**, so the vomiting is bilious. About 30% have Down syndrome; annular pancreas in 20%.
-- **Duodenal web:** liquids pass, so the child may be fine until solids; then it bulges into a **windsock**.
-- **Annular pancreas:** in kids it blocks the duodenum; in adults, think pancreatitis.
-- **Gastric atresia:** non-bilious vomiting that **doesn't steadily worsen** (unlike pyloric stenosis).
-- **Jejunal atresia:** no microcolon, because enough fluid still reaches the colon. Look for more atresias downstream.
-
-> [!tip] Crack the Core
-> **Fluoroscopy can't tell an outside cause (Ladd band, annular pancreas) from an inside one (web, stenosis) of partial duodenal blockage.** A **preduodenal portal vein** turns up in about half of these, but it comes along with the cause rather than causing anything.
-
-### Esophageal atresia types in one glance
-
-- **Type C (about 87%):** upper pouch plus distal fistula; **air in the stomach**.
-- **Type A (about 8%):** pure atresia; **no gas in the belly**.
-- **H-type (about 4%):** fistula only; shows up **later with repeated aspiration**.
-- Before birth: **polyhydramnios and no visible stomach**.
+- **Duodenal**: failure to recanalize → usually single; **jejunal/ileal**: in-utero vascular insult → often multiple
+- **Duodenal atresia**: ~**80% post-ampullary** → bilious; Down 30%; annular pancreas 20%; duodenum more dilated than in volvulus (long-standing)
+- **Duodenal web**: liquids pass; solids → **windsock**
+- **Annular pancreas**: ventral bud rings D2; child → obstruction, adult → pancreatitis
+- **Gastric atresia**: single bubble; non-bilious vomiting, **not progressive** (vs pyloric stenosis)
+- **Jejunal atresia**: triple bubble; **no microcolon**; look for more atresias
 
 > [!tip] Crack the Core
-> **VACTERL needs three or more of the anomalies**, so when you find one, hunt for the rest. The heart (77%) and kidneys (72%) are involved most often. About 30% of repaired esophageal atresias develop a stricture at the join.
+> Partial duodenal obstruction: extrinsic (Ladd band, annular pancreas) vs intrinsic (web, stenosis) not separable on fluoro. **Preduodenal portal vein** in ~½; associated, not causal
+
+**EA/TEF**
+
+| Type | Anatomy | % | Clue |
+| --- | --- | --- | --- |
+| 1 / C | EA + distal TEF | **87** | Air in stomach |
+| 2 / A | Isolated EA | 8 | **Gasless abdomen** |
+| 3 / H | TEF only | 4 | Later, recurrent aspiration |
+
+- Prenatal: **polyhydramnios + absent stomach**
+
+> [!tip] Crack the Core
+> **VACTERL ≥3** anomalies; heart 77%, kidneys 72%. ~30% of repaired EA → anastomotic stricture
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: blocked upper gut
 
-### The blocked upper gut
-
-Cover the right two columns and name the lesion, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1131 fig2.jpg\|240]] | **Duodenal atresia** | **Double bubble**: big stomach (yellow) and big duodenal bulb (red) with **no gas beyond**. |
-| ![[CR p1131 fig1.jpg\|240]] | **Duodenal atresia on upper GI** | The duodenum is hugely dilated (red arrows) and **no contrast** enters the jejunum. Long-standing, so it's wider than in volvulus. |
-| ![[CTC1 p205 d1 crop.jpg\|240]] | **Duodenal web** | A thin membrane across the duodenum (arrow); later a **windsock**. |
-| ![[CTC1 p205 d2.jpg\|240]] | **Annular pancreas** | Pancreatic tissue that enhances like the rest of the gland **rings the second part of the duodenum**. |
-| — | **Gastric atresia** | **Single bubble**; non-bilious vomiting that doesn't steadily worsen. |
-| — | **Jejunal atresia** | **Triple bubble**; no microcolon. |
-| — | **Midgut volvulus** | Bilious vomiting, often **some distal gas**; the one high obstruction that is an emergency. |
+| ![[CR p1131 fig2.jpg\|240]] | **Duodenal atresia** | Double bubble: stomach (yellow) + bulb (red), no distal gas |
+| ![[CR p1131 fig1.jpg\|240]] | **Duodenal atresia, UGI** | Markedly dilated duodenum, no contrast to jejunum |
+| ![[CTC1 p205 d1 crop.jpg\|240]] | **Duodenal web** | Thin membrane (arrow); later windsock |
+| ![[CTC1 p205 d2.jpg\|240]] | **Annular pancreas** | Enhancing pancreas encircling D2 |
+| — | **Gastric atresia** | Single bubble; non-progressive non-bilious vomiting |
+| — | **Jejunal atresia** | Triple bubble; no microcolon |
+| — | **Midgut volvulus** | Bilious vomiting, ± distal gas; emergency |
 
-*Images: Core Radiology 2e, p. 1131; Crack the Core Vol 1, p. 205.*
+*CR 2e p1131 · CTC1 p205*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A newborn with Down syndrome has a double bubble and no gas beyond it. What further imaging is needed?
-> **None.** That is duodenal atresia; the radiograph is diagnostic.
+> [!question]- Down syndrome newborn, double bubble, no distal gas. More imaging?
+> None; duodenal atresia
 
-> [!question]- A newborn has bilious vomiting and a double bubble with some gas downstream. Next step?
-> **Emergent upper GI.** Distal gas excludes atresia, so midgut volvulus is the concern.
+> [!question]- Bilious vomiting, double bubble + distal gas?
+> Emergent UGI (volvulus)
 
-> [!question]- A low obstruction pattern leads to a normal contrast enema. What's next?
-> **An upper GI**, to exclude an atypical midgut volvulus.
+> [!question]- Low obstruction, normal enema. Next?
+> UGI (atypical volvulus)
 
-> [!question]- A newborn with suspected esophageal atresia has a completely gasless abdomen. Which type?
-> **Isolated atresia without a fistula (type A)**: no route for air into the stomach.
+> [!question]- Suspected EA, gasless abdomen. Type?
+> Isolated EA, no TEF (type A)
 
 > [!question]- Why is duodenal atresia usually bilious?
-> **About 80% sit just past the ampulla**, so bile enters above the block.
+> ~80% post-ampullary
 
-> [!question]- A toddler who started solids has vomiting, and the upper GI shows a finger of contrast bulging into the duodenum. Diagnosis?
-> **Duodenal web with a windsock deformity.**
-
----
-
-Want more? Read the full [[Peds - Pediatric gastrointestinal#1. Neonatal bowel obstruction, the approach|approach section]] and [[Peds - Pediatric gastrointestinal#2. High obstruction and proximal atresias|proximal atresias section]], then [[Peds - Pediatric gastrointestinal#3. Malrotation and midgut volvulus|malrotation and midgut volvulus]], or [[Peds - Pediatric airway]] for the TEF drawings.
+> [!question]- Toddler starting solids, vomiting; contrast finger bulging into duodenum?
+> Duodenal web, windsock

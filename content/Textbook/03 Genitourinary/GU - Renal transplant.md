@@ -11,7 +11,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 13 of 18*
 
-← [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] →
+← [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal transplant - Questions|Practice questions]] · [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] →
+
+Questions: [[GU - Renal transplant - Questions|Question bank (5)]]
 
 > [!summary] If you remember nothing else
 > - **Mild hydronephrosis in a transplant is expected** (the graft is denervated). Real obstruction usually sits at the ureter–bladder anastomosis.
@@ -53,7 +55,7 @@ A normal graft behaves like any healthy kidney: it is always "on," so the arteri
 ## 2. Resistive index in the transplant
 *CTC p. 376*
 
-Recall that RI = (peak systolic velocity − end-diastolic velocity) ÷ peak systolic velocity. Two facts explain why it rises in a sick graft:
+RI = (peak systolic velocity − end-diastolic velocity) ÷ peak systolic velocity. Two facts explain why it rises in a sick graft:
 
 1. **The kidney is wrapped in a tight capsule** that does not stretch.
 2. **A sick kidney swells.** Rejection, ATN, infection, obstruction, and drug toxicity all cause edema.
@@ -63,7 +65,7 @@ A swollen kidney inside a rigid capsule squeezes its own small vessels. Diastoli
 > [!pitfall] Pitfall · Crack the Core
 > **An elevated RI tells you the graft is unhappy, not why.** It rises with nearly every complication. Use a rising trend as a reason to look harder, and never use a high RI to choose between specific diagnoses (only to rule out "normal").
 
-The same capsule logic explains two other facts in the vault: a **Page kidney** happens because a subcapsular collection can't decompress, and **RIs are useless in a pancreas transplant**, which has no capsule.
+Same capsule logic: a **Page kidney** happens because a subcapsular collection can't decompress, and **RIs are useless in a pancreas transplant**, which has no capsule.
 
 ---
 
@@ -91,7 +93,7 @@ Urologic problems are **more common than vascular ones**.
 | **Aspirate** | Blood | **Creatinine and K⁺ higher than serum** | Pus | **Creatinine and K⁺ about equal to serum** |
 | **Clue** | Recent surgery or biopsy | Usually from the ureterovesical anastomosis (ureteral ischemia or obstruction) | Fever, high WBC | Sits **medial to the graft**, between it and the bladder |
 
-Notes on the two that get tested:
+Notes:
 
 - **Urinoma:** most leaks come from the ureter–bladder anastomosis, usually because the distal ureter lost its blood supply. Ultrasound or a MAG3 scan can show it.
 - **Lymphocele:** lymph leaks from lymphatics cut at surgery (or inflamed ones). It is the **collection most likely to cause graft hydronephrosis**, and a large one can press on the iliac/femoral vein and cause **swelling of the leg on the transplant side**. Simple drainage tends to recur, so symptomatic lymphoceles are treated with **sclerotherapy** or surgical marsupialization (a window into the peritoneum).
@@ -104,7 +106,7 @@ Notes on the two that get tested:
 ## 4. Graft dysfunction and rejection
 *CTC p. 378*
 
-Radiologists don't need the immunology of rejection. What matters is **timing**, and that **biopsy** is the reference standard for telling these apart. The MAG3 patterns are in [[Nucs - Kidneys]].
+Key points: **timing**, and that **biopsy** is the reference standard for telling these apart. The MAG3 patterns are in [[Nucs - Kidneys]].
 
 <div class="tbl-cap"><b>Table 155.2</b> Causes of graft dysfunction by timing</div>
 
@@ -116,7 +118,7 @@ Radiologists don't need the immunology of rejection. What matters is **timing**,
 | **Calcineurin inhibitor (cyclosporine, tacrolimus) toxicity** | Around 1 month and later | Drug nephrotoxicity | Mimics ATN on MAG3 but **too late to be ATN** |
 | **Chronic rejection** | Months to years | Slow immune injury and fibrosis | Loss of corticomedullary differentiation, high RI |
 
-Two terms to know:
+Two terms:
 
 - **Delayed graft function (DGF):** the recipient needs **dialysis in the first week** after transplant.
 - **Cold ischemia time:** how long the kidney sat on ice between donor and recipient. It is the **best predictor of DGF** (and therefore of ATN).
@@ -129,7 +131,7 @@ Two terms to know:
 ## 5. Vascular complications
 *CTC pp. 379–380*
 
-Think of them by when they happen.
+
 
 <div class="tbl-cap"><b>Table 155.3</b> Vascular complications by timing</div>
 
@@ -142,7 +144,7 @@ Think of them by when they happen.
 | **Clinical clue** | Immediate graft dysfunction | Anuria | Pain, swelling, falling urine output | **Hypertension that won't respond to drugs** |
 
 ### Renal artery stenosis
-The commonest vascular complication. Criteria vary by source; know the range:
+The commonest vascular complication. Criteria vary by source:
 
 - **Peak systolic velocity >200–300 cm/s** (many use **250 cm/s**; some push to **340–400 cm/s** for higher specificity).
 - **Velocity ratio of 1.8–2.5 or more** between the stenosis and the artery upstream (or the iliac artery).
@@ -182,7 +184,7 @@ Long-term immunosuppression raises the overall cancer risk dramatically (Crack t
 
 - **Skin cancer (non-melanoma)** is the commonest, which is why **yearly skin exams** are recommended for every renal transplant patient. Lymphoma and colon cancer are also more frequent.
 - **RCC:** risk is up, but about **90% arise in the native kidneys** (immunosuppression plus the effect of prior dialysis). A cancer in the graft itself is rarer (about 6× the general population) and is **usually papillary**.
-- **PTLD:** a B-cell proliferation driven by **EBV**, most common in the **first year**. It often involves several organs; in the graft, the typical look is a **soft-tissue mass at or encasing the hilum**. Treatment starts with **reducing immunosuppression**; rituximab is used too (so a stem that mentions rituximab is hinting at EBV-positive PTLD). More in [[GU - Kidneys]].
+- **PTLD:** a B-cell proliferation driven by **EBV**, most common in the **first year**. It often involves several organs; in the graft, the typical look is a **soft-tissue mass at or encasing the hilum**. Treatment starts with **reducing immunosuppression**; rituximab is used too (for EBV-positive PTLD). More in [[GU - Kidneys]].
 - **BK virus:** a polyomavirus most people carry silently, often brought in with the donor kidney, which reactivates under immunosuppression. It can mimic rejection, and it is linked to **urothelial carcinoma**.
 - **Cyclophosphamide** exposure (used less now) also raises the risk of urothelial cancer.
 
@@ -190,7 +192,7 @@ Long-term immunosuppression raises the overall cancer risk dramatically (Crack t
 > **Transplant + BK virus = urothelial cancer.** Transplant + EBV = PTLD.
 
 ### Femoral head osteonecrosis
-Steroids after transplant used to cause **avascular necrosis of the femoral heads** in about 20% of recipients. With steroid-sparing drugs such as cyclosporine, it is now about 4–5%. It is still a favorite MSK crossover question.
+Steroids after transplant used to cause **avascular necrosis of the femoral heads** in about 20% of recipients. With steroid-sparing drugs such as cyclosporine, it is now about 4–5%.
 
 ---
 
@@ -224,4 +226,4 @@ Steroids after transplant used to cause **avascular necrosis of the femoral head
 
 ---
 
-← [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] →
+← [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Renal transplant - Questions|Practice questions]] · [[GU - Stone composition and medullary sponge kidney|3.14 Stone composition and medullary sponge kidney]] →

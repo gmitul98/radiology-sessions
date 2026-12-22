@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 2 of 9*
 
-← [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] →
+← [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Acute aortic syndrome - Questions|Practice questions]] · [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Acute aortic syndrome|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Acute aortic syndrome|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Acute aortic syndrome - Questions|Question bank (8)]]
 
 > [!summary] If you remember nothing else
 > - **Three acute aortic syndromes:** **dissection** (intimal tear, two lumens), **intramural hematoma** (blood in the media, intima intact), **penetrating atherosclerotic ulcer** (plaque ulcer that breaks through the intima).
@@ -37,7 +37,7 @@ cssclasses: [textbook, sys-vascular]
 ## 1. Overview and imaging
 *Core Rad p. 543 · CTC p. 314*
 
-**Acute aortic syndrome** is a group of related conditions that damage at least one layer of the aortic wall and present with **severe chest (or back) pain**. Remember the three layers of the wall: **intima, media, adventitia**.
+**Acute aortic syndrome** is a group of related conditions that damage at least one layer of the aortic wall and present with **severe chest (or back) pain**. Wall layers: **intima, media, adventitia**.
 
 - **Aortic dissection:** a defect in the **intima** lets blood enter and split the **media**.
 - **Intramural hematoma (IMH):** bleeding from the **vasa vasorum** into the media, with **no intimal tear**.
@@ -81,7 +81,7 @@ Dissection is the **most common acute aortic syndrome (about 70%)**.
 - Dissection related to atherosclerosis is more often **type B**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic test stems:** a hypertensive patient with **substernal "tearing" pain**; a **young, healthy cocaine user**; or a **pregnant** patient. All point to dissection.
+> A hypertensive patient with **substernal "tearing" pain**; a **young, healthy cocaine user**; or a **pregnant** patient. All point to dissection.
 
 ### True lumen vs false lumen
 
@@ -109,10 +109,10 @@ The **floating viscera sign** is the classic angiographic picture of an abdomina
 ### Branch vessel involvement
 When a dissection reaches a branch artery it can cause ischemia in two ways:
 - **Static obstruction:** the flap extends **into the branch** itself. Usually treated with a **stent**.
-- **Dynamic obstruction:** the flap **dangles in front of the branch ostium** like a curtain. Usually treated with **fenestration**.
+- **Dynamic obstruction:** the flap **dangles in front of the branch ostium**. Usually treated with **fenestration**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Static vs dynamic can be hard to tell apart on images. If tested, expect the **vocabulary**: static = flap in the branch (stent); dynamic = flap over the ostium (fenestration).
+> Static vs dynamic can be hard to tell apart on images. Static = flap in the branch (stent); dynamic = flap over the ostium (fenestration).
 
 ### Stanford classification
 Dissection is classified by **time** (acute is **<2 weeks**, otherwise chronic) and by **location**:
@@ -154,9 +154,9 @@ A false lumen that has completely clotted can look like an aneurysm lined with t
 ## 3. Intramural hematoma
 *Core Rad p. 545 · CTC p. 317*
 
-**IMH** is a variant of dissection: blood collects in the **media**, but there is **no intimal flap** connecting it to the lumen. It is thought to come from rupture of the **vasa vasorum** (the small vessels that supply the aortic wall). Think of it as a **non-communicating dissection**. The intima is always intact, and an aneurysm may be associated.
+**IMH** is a variant of dissection: blood collects in the **media**, but there is **no intimal flap** connecting it to the lumen. It is thought to come from rupture of the **vasa vasorum** (the small vessels that supply the aortic wall). A **non-communicating dissection**. The intima is always intact, and an aneurysm may be associated.
 
-- Causes are the same as dissection, **hypertension** and trauma. (CTC: for multiple choice, the cause is hypertension.)
+- Causes are the same as dissection, **hypertension** and trauma. (CTC: the cause is hypertension.)
 - Clinically it can look **identical to dissection**, with acute tearing back pain.
 - **Treatment follows the same A vs B rule** as dissection (ascending = surgery, descending = medical). CTC notes this is somewhat controversial.
 
@@ -188,7 +188,7 @@ A false lumen that has completely clotted can look like an aneurysm lined with t
 > Three ways IMH is shown: hyperdense crescent on non-contrast CT; a smooth crescent on contrast CT that can be hard to distinguish from plaque; and a T1-bright crescent on MRI. <span class="fig-src">Crack the Core, p. 317</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The non-contrast scan is where IMH lives.** A hyperdense crescent in the wall on non-con CT is the classic picture.
+> A hyperdense crescent in the wall on non-con CT is the classic picture.
 
 ### Ulcer-like projection and intramural blood pool
 These are focal spots of contrast inside an IMH:
@@ -276,4 +276,4 @@ Usually **medical**, like a type B dissection. Repair is for **hemodynamic insta
 
 ---
 
-← [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] →
+← [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Acute aortic syndrome - Questions|Practice questions]] · [[Vascular - Traumatic aortic injury|8.3 Traumatic aortic injury]] →

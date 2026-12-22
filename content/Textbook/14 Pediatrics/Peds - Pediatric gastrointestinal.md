@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 4 of 9*
 
-← [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] →
+← [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric gastrointestinal - Questions|Practice questions]] · [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric gastrointestinal|Core Rad]] · [[Catalog/CTC1 - Pediatrics#7 Luminal GI|CTC luminal GI]] · [[Catalog/CTC1 - Pediatrics#8 Solid Organ GI|CTC solid organ GI]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric gastrointestinal|Core Rad]] · [[Catalog/CTC1 - Pediatrics#7 Luminal GI|CTC luminal GI]] · [[Catalog/CTC1 - Pediatrics#8 Solid Organ GI|CTC solid organ GI]] · Questions: [[Peds - Pediatric gastrointestinal - Questions|Question bank (53)]]
 
 > [!summary] If you remember nothing else
 > - **Neonatal obstruction: count the loops.** Few dilated loops = **high** → upper GI. Many dilated loops = **low** → contrast enema. **Bilious vomiting = midgut volvulus until proven otherwise** (emergent upper GI); non-bilious projectile vomiting at 2–12 weeks = **pyloric stenosis** (ultrasound).
@@ -47,7 +47,7 @@ cssclasses: [textbook, sys-peds]
 ## 1. Neonatal bowel obstruction, the approach
 *Core Rad p. 1130 · CTC pp. 200–201*
 
-Neonatal bowel obstruction (first 24–48 hours of life) is its own world, with its own causes and its own work-up. Two rules make it different from adults:
+Neonatal bowel obstruction (first 24–48 hours of life). Two rules make it different from adults:
 
 - **CT plays no role.** The work-up is radiograph, then fluoroscopy.
 - **You can't tell small bowel from colon** on a newborn radiograph by position or size. So you don't try. Instead you sort the obstruction into **high (proximal)** or **low (distal)** relative to the distal jejunum, **based purely on how many dilated loops you see.**
@@ -85,7 +85,7 @@ Crack the Core teaches a pattern approach to the newborn radiograph with eight l
 - **Mildly dilated scattered loops** ("sick belly") can be proximal or distal → may need both studies.
 
 > [!nextstep] Next step · Crack the Core
-> **Bilious vomiting in a newborn = upper GI now** (rule out midgut volvulus). **Non-bilious vomiting in a 2–12 week old = ultrasound** (pyloric stenosis). Expect this exact "next step" pairing on the exam.
+> **Bilious vomiting in a newborn = upper GI now** (rule out midgut volvulus). **Non-bilious vomiting in a 2–12 week old = ultrasound** (pyloric stenosis).
 
 > [!pearl] Pearl · Crack the Core
 > Before an upper GI for bilious vomiting, **look at the radiograph for a distal obstruction first.** A distal obstruction can displace a lax duodenum and make the upper GI falsely look like malrotation.
@@ -145,7 +145,7 @@ The duodenum starts as a solid tube and has to recanalize. **No recanalization =
 > Duodenal atresia: abdominal radiograph (top image) shows the classic double bubble sign, with a distended stomach (yellow arrows) and a distended duodenal bulb (red arrows). Upper GI (bottom image) shows a markedly distended duodenum (red arrows) and no contrast passage into the jejunum. <span class="fig-src">Core Radiology, p. 1131</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Duodenal atresia trivia:** 30% Down syndrome, 40% polyhydramnios and prematurity. The double bubble can be shown on third-trimester OB ultrasound, a radiograph, or fetal MRI. The duodenum is more dilated than in volvulus, because atresia is a long-standing, in-utero process.
+> **Duodenal atresia:** 30% Down syndrome, 40% polyhydramnios and prematurity. The double bubble can be shown on third-trimester OB ultrasound, a radiograph, or fetal MRI. The duodenum is more dilated than in volvulus, because atresia is a long-standing, in-utero process.
 
 **Duodenal web.** Liquids pass, so the baby may do fine until solids start. Food then stretches the web distally into a **windsock deformity**. Like atresia, it is distal to the ampulla (bilious emesis) and goes with malrotation and Down syndrome.
 
@@ -233,7 +233,7 @@ Clues to malrotation:
 ### Ladd bands and the Ladd procedure
 A **Ladd band** is a fibrous peritoneal stalk that tethers the malpositioned cecum to the abdominal wall and can cross and **kink the duodenum**, causing intermittent duodenal obstruction even without volvulus.
 
-**Ladd procedure:** untwist the volvulus, resect dead bowel, divide the Ladd bands, widen the mesentery, put the **small bowel on the right and the colon on the left**, and usually take out the appendix (it will no longer be where anyone expects it).
+**Ladd procedure:** untwist the volvulus, resect dead bowel, divide the Ladd bands, widen the mesentery, put the **small bowel on the right and the colon on the left**, and usually take out the appendix (it will no longer be in its usual position).
 
 > [!figure] Figure 137.13
 > ![[CTC1 p203 d1.jpg|520]]
@@ -319,7 +319,7 @@ The **most common diagnosis in a newborn who fails to pass meconium.** The gangl
 > Small left colon: babygram (top image) shows numerous loops of dilated bowel, suggestive of a distal obstructive pattern. Contrast enema (bottom image) shows a moderately reduced caliber of the left colon, with an abrupt transition (arrow) at the splenic flexure. The rectum is normal in caliber. <span class="fig-src">Core Radiology, p. 1134</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Most testable fact about small left colon: NOT associated with CF.** Second most testable: **infant of a diabetic mother, or mother got magnesium sulfate for eclampsia.**
+> **Small left colon: NOT associated with CF.** Associations: **infant of a diabetic mother, or mother got magnesium sulfate for eclampsia.**
 
 ### Hirschsprung disease
 **Aganglionosis of the distal bowel.** Vagal neural crest cells migrate from top to bottom; when they stop early, the bowel below never relaxes. That means the **anus is always involved** and the affected segment is **continuous** from the anus upward.
@@ -358,7 +358,7 @@ The **most common diagnosis in a newborn who fails to pass meconium.** The gangl
 A rare congenital loss of smooth-muscle function in bowel and bladder: **no peristalsis, a microcolon, and a huge non-obstructed bladder.** Usually fatal.
 
 ### The meconium family
-Five similar names, five different problems:
+
 
 <div class="tbl-cap"><b>Table 137.5</b></div>
 
@@ -384,7 +384,7 @@ An **in-utero bowel perforation** (from atresia or meconium ileus) spills meconi
 > Meconium peritonitis: newborn radiograph with a calcified mass in the mid abdomen from in-utero perforation. <span class="fig-src">Crack the Core, p. 208</span>
 
 ### Abdominal calcification in a child
-Calcification on a pediatric radiograph is a clue worth chasing:
+Calcification on a pediatric radiograph:
 - **Meconium peritonitis**
 - **Tumors:** neuroblastoma, teratoma, hepatoblastoma
 - **Adrenal hemorrhage** (calcifies as it heals)
@@ -413,7 +413,7 @@ The diagnosis is clinical. Imaging decides whether the blind rectal pouch ends *
 | Surgery | Colostomy then repair | Single-stage anoplasty |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Imperforate anus → think VACTERL, and get a screening spinal ultrasound for tethered cord.** The key complication to know is a fistula to the genitourinary tract.
+> **Imperforate anus → think VACTERL, and get a screening spinal ultrasound for tethered cord.** Key complication: a fistula to the genitourinary tract.
 
 ---
 
@@ -452,7 +452,7 @@ The pyloric muscle hypertrophies and progressively obstructs the stomach outlet.
 - An **overdistended stomach** pushes the pylorus posteriorly and out of view (false negative). **Off-axis measurements** make false positives.
 
 > [!pearl] Pearl · Crack the Core
-> Crack the Core quotes **4 mm wall and 14 mm length** (Core Radiology uses >3 mm and >15 mm; criteria vary by institution). The classic trick: pyloric stenosis **does not happen at birth or after 3 months.** Buzzword: **paradoxical aciduria** (hypochloremic metabolic alkalosis).
+> Crack the Core quotes **4 mm wall and 14 mm length** (Core Radiology uses >3 mm and >15 mm; criteria vary by institution). Pyloric stenosis **does not happen at birth or after 3 months.** Buzzword: **paradoxical aciduria** (hypochloremic metabolic alkalosis).
 
 ### Gastric volvulus (CTC)
 - **Organoaxial:** rotation along the long axis; the greater curve flips above the lesser curve. Older adults with paraesophageal hernias ("O" for older).
@@ -550,10 +550,10 @@ NEC is a combination of **ischemia and infection** in immature bowel, triggered 
 Early NEC is treated medically (antibiotics, TPN, stop feeds). **Pneumoperitoneum usually means emergency surgery**, though bowel-sparing percutaneous drainage is used in some centers. After recovery, a **contrast enema looks for stricture, the most common late complication.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pneumatosis is the most definitive finding; then look for portal venous gas.** A dirty exam trick is several days of films with an **unchanging bowel gas pattern**: a fixed loop means dead bowel.
+> **Pneumatosis is the most definitive finding; then look for portal venous gas.** Several days of films with an **unchanging bowel gas pattern**: a fixed loop means dead bowel.
 
 > [!pearl] Pearl · Crack the Core
-> **Pneumatosis vs stool:** first ask whether the baby has been fed (no feeds = no stool). Then ask whether it moves (stool moves, pneumatosis stays put). Trivia: **maternal breast milk** is the only factor shown to lower NEC risk.
+> **Pneumatosis vs stool:** first ask whether the baby has been fed (no feeds = no stool). Then ask whether it moves (stool moves, pneumatosis stays put). **Maternal breast milk** is the only factor shown to lower NEC risk.
 
 ---
 
@@ -571,7 +571,7 @@ Causes overlap with adults (adhesions, hernia), and most are surgical. Mnemonic 
 - **Equivocal ultrasound → MRI** (about 10 minutes). Most sensitive MRI finding: periappendiceal fat infiltration on **T2 without fat saturation**.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Over age 4, appendicitis is the most common cause of bowel obstruction.** In the peds section expect it on ultrasound: blind-ending, non-compressible, >6 mm. **Mesenteric adenitis** (a cluster of big right lower quadrant nodes, usually viral) is the classic clinical mimic.
+> **Over age 4, appendicitis is the most common cause of bowel obstruction.** Ultrasound: blind-ending, non-compressible, >6 mm. **Mesenteric adenitis** (a cluster of big right lower quadrant nodes, usually viral) is the classic clinical mimic.
 
 ### Inguinal hernia
 **Indirect** hernias dominate in children, through a **patent processus vaginalis**, lateral to the inferior epigastric vessels. Imaging shows bowel in the inguinal canal or scrotum; an irreducible hernia risks **incarceration**, the most common complication. Umbilical hernias are common but rarely incarcerate.
@@ -776,7 +776,7 @@ A malignant embryonal tumor and **the most common primary liver tumor of early c
 > Hepatoblastoma: large heterogeneous, lobulated mass in the right lobe on contrast-enhanced CT. <span class="fig-src">Crack the Core, p. 213</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Know three things about hepatoblastoma: **(1) Wilms / Beckwith-Wiedemann association, (2) high AFP, (3) precocious puberty from β-hCG.**
+> Hepatoblastoma: **(1) Wilms / Beckwith-Wiedemann association, (2) high AFP, (3) precocious puberty from β-hCG.**
 
 ### Hepatocellular carcinoma
 Usually **over age 5**; the **second most common pediatric liver malignancy**. Like adults, it usually arises in **cirrhosis**: alpha-1-antitrypsin deficiency, **glycogen storage disease**, **tyrosinemia**, **biliary atresia**, Wilson disease, chronic viral hepatitis. **AFP is elevated.** It looks like adult HCC (arterial enhancement, washout) and often invades veins.
@@ -787,13 +787,13 @@ Usually **over age 5**; the **second most common pediatric liver malignancy**. L
 > **Fibrolamellar scar vs FNH scar:** the fibrolamellar scar is **T2 dark and doesn't enhance**; the FNH scar is **T2 bright and enhances late**. Fibrolamellar calcifies more often than ordinary HCC and is **gallium avid**.
 
 ### Undifferentiated embryonal sarcoma
-A highly aggressive tumor of **school-age children (6–10)**. **AFP normal.** An ill-defined, heterogeneous mass with **solid and cystic parts** (necrosis and hemorrhage), septations, and a fibrous pseudocapsule; it can rupture. Think of it as the **malignant counterpart of mesenchymal hamartoma**, in an older child.
+A highly aggressive tumor of **school-age children (6–10)**. **AFP normal.** An ill-defined, heterogeneous mass with **solid and cystic parts** (necrosis and hemorrhage), septations, and a fibrous pseudocapsule; it can rupture. The **malignant counterpart of mesenchymal hamartoma**, in an older child.
 
 ### Metastases
 **Wilms tumor and neuroblastoma** are the classic sources, at any age.
 
 ### Fetal hepatomegaly (CTC)
-Two testable prenatal scenarios:
+Two prenatal scenarios:
 - **Big fetal liver and big placenta** after 20 weeks → **congenital syphilis** (the liver is the first organ involved and the last to recover).
 - **Big fetal liver with advanced maternal age** → **transient abnormal myelopoiesis (TAM)**, a pre-leukemic condition seen only in **Down syndrome**. 80% resolve; 20% progress to myeloid leukemia.
 
@@ -827,7 +827,7 @@ The pancreas is affected in about 90% of CF patients. Thick secretions block the
 > **Pancreatitis in a toddler who can't ride a bike and wasn't in a car crash = non-accidental trauma** until proven otherwise.
 
 ### Sickle cell spleen
-Think "too big" or "too small."
+Too big or too small:
 - **Too big: acute splenic sequestration** is the **second most common cause of death in sickle cell patients under 10**. The clue is a **large spleen** with pain, tachycardia, and hypotension, since most sickle cell spleens are small. Enlarged spleens can also get abscesses and large wedge-shaped infarcts.
 - **Too small: autosplenectomy.** Repeated micro-infarcts shrink the spleen to a tiny, often **calcified** nubbin by about **age 8**.
 
@@ -844,7 +844,7 @@ Think "too big" or "too small."
 - **Situs inversus totalis:** a complete mirror image of chest and abdomen. Associated with **primary ciliary dyskinesia** (Kartagener).
 - **Situs ambiguus (heterotaxy):** organs neither normal nor mirrored, with **right or left isomerism**.
 
-Reason it out from the lungs. The right lung has **two fissures**; the left has one. Two fissures on both sides = two right sides = **right isomerism**. The spleen is a left-sided organ, so a patient with two right sides has **no spleen (asplenia)**; a patient with two left sides has **many spleens (polysplenia)**.
+The right lung has **two fissures**; the left has one. Two fissures on both sides = two right sides = **right isomerism**. The spleen is a left-sided organ, so a patient with two right sides has **no spleen (asplenia)**; a patient with two left sides has **many spleens (polysplenia)**.
 
 > [!figure] Figure 137.42
 > ![[CTC1 p218 d2 crop.jpg|520]]
@@ -883,7 +883,7 @@ Reason it out from the lungs. The right lung has **two fissures**; the left has 
 > Left: aorta and IVC side by side on the same side (reversed/juxtaposed), seen with **asplenia**. Right: interrupted IVC with **azygos continuation** draining to the SVC, seen with **polysplenia**. <span class="fig-src">Crack the Core, p. 217</span>
 
 > [!pearl] Pearl · Crack the Core
-> Memory trick for the vessels: the IVC belongs on the right. If you are "bilateral left," you have no proper right-sided IVC, so you get **azygos continuation (polysplenia)**. The other pattern (reversed aorta/IVC) goes with **asplenia**.
+> The IVC belongs on the right. If you are "bilateral left," you have no proper right-sided IVC, so you get **azygos continuation (polysplenia)**. The other pattern (reversed aorta/IVC) goes with **asplenia**.
 
 ---
 
@@ -910,11 +910,11 @@ Reason it out from the lungs. The right lung has **two fissures**; the left has 
 > **Biliary atresia.** Kasai portoenterostomy before 3 months. Look for polysplenia.
 
 > [!question]- A 2-month-old in heart failure has a large hypervascular liver mass with peripheral enhancement and a normal AFP.
-> **Infantile hepatic hemangioma** (hemangioendothelioma). Expect a big celiac artery and small infraceliac aorta; watch for Kasabach-Merritt. Most involute; propranolol helps.
+> **Infantile hepatic hemangioma** (hemangioendothelioma). Big celiac artery and small infraceliac aorta; watch for Kasabach-Merritt. Most involute; propranolol helps.
 
 > [!question]- A 2-year-old with Beckwith-Wiedemann has a calcified, heterogeneous right liver mass with tumor in the IVC and AFP of 20,000.
 > **Hepatoblastoma.**
 
 ---
 
-← [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] →
+← [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric gastrointestinal - Questions|Practice questions]] · [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] →

@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 6 of 9*
 
-← [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Upper extremity vessels|8.7 Upper extremity vessels]] →
+← [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Mesenteric and pelvic vessels - Questions|Practice questions]] · [[Vascular - Upper extremity vessels|8.7 Upper extremity vessels]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Mesenteric and pelvic vessels|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Mesenteric and pelvic vessels|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Mesenteric and pelvic vessels - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - **Origins:** celiac **T12**, SMA **T12–L1**, renals **L1–L2**, IMA **L3** (left of midline). **Inferior pancreaticoduodenal = first SMA branch.**
@@ -100,7 +100,7 @@ Arises from the **left anterior aorta at L3**. Branches: **left colic** (descend
 > SMA and IMA branches: inferior pancreaticoduodenal (first SMA branch), middle colic, right colic, ileocolic, and appendicular from the SMA; left colic, sigmoid branches, and superior rectal from the IMA. The arc of Riolan (dashed, middle colic to left colic) runs medially and the marginal artery runs along the colon. <span class="fig-src">Crack the Core, p. 303</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Highest-yield mesenteric facts:** the **inferior pancreaticoduodenal is the first SMA branch**, and the **arc of Riolan** connects the **middle colic (SMA) to the left colic (IMA)**.
+> The **inferior pancreaticoduodenal is the first SMA branch**, and the **arc of Riolan** connects the **middle colic (SMA) to the left colic (IMA)**.
 
 ### External iliac branches
 - **Inferior epigastric** → connects with the superior epigastric (from the internal thoracic).
@@ -112,7 +112,7 @@ Arises from the **left anterior aorta at L3**. Branches: **left colic** (descend
 - **Posterior division** (pelvic and gluteal muscles): **iliolumbar**, **lateral sacral**, **superior gluteal**.
 
 > [!pearl] Pearl · Crack the Core
-> **Posterior division mnemonic: "I Love Sex" = Iliolumbar, Lateral sacral, Superior gluteal.** Expect it as a written question. Also: the **ovarian arteries** arise from the anterior-medial **aorta** in 80–90% (rarely from the internal iliac) and connect with the uterine artery.
+> **Posterior division mnemonic: "I Love Sex" = Iliolumbar, Lateral sacral, Superior gluteal.** The **ovarian arteries** arise from the anterior-medial **aorta** in 80–90% (rarely from the internal iliac) and connect with the uterine artery.
 
 ### Persistent sciatic artery
 A variant continuation of the **internal iliac** that runs **behind the femur** and supplies the leg; it is prone to **aneurysm**. Covered with images in [[Vascular - Lower extremity vessels#Persistent sciatic artery|Lower extremity vessels]].
@@ -147,7 +147,7 @@ A variant continuation of the **internal iliac** that runs **behind the femur** 
 | When big | SMA or IMA occlusion | SMA or IMA occlusion |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **SMA–IMA collaterals matter twice:** in **chronic mesenteric ischemia**, and as the **access route for treating a type II endoleak** from the IMA.
+> **SMA–IMA collaterals matter** in **chronic mesenteric ischemia**, and as the **access route for treating a type II endoleak** from the IMA.
 
 ### Iliac collaterals
 - **External iliac ↔ thoracic aorta:** inferior epigastric ↔ superior epigastric ↔ internal mammary.
@@ -564,7 +564,7 @@ In portal hypertension, most **gastric varices** are fed by the **left gastric (
 - **Treatment:** coil embolization or surgical ligation of the gonadal vein (equivalent outcomes).
 
 > [!pearl] Pearl · Crack the Core
-> **Classic next-step question:** an **isolated right varicocele** or a **non-decompressible** varicocele → **image the abdomen** (CT, MR, or US) for a mass (RCC, retroperitoneal tumor, fibrosis). An isolated left or bilateral decompressible varicocele needs no cancer hunt.
+> An **isolated right varicocele** or a **non-decompressible** varicocele → **image the abdomen** (CT, MR, or US) for a mass (RCC, retroperitoneal tumor, fibrosis). An isolated left or bilateral decompressible varicocele needs no cancer hunt.
 
 ### Pelvic congestion syndrome
 - A potentially treatable cause of **chronic pelvic pain**, classically in **multiparous premenopausal women**.
@@ -608,4 +608,4 @@ In portal hypertension, most **gastric varices** are fed by the **left gastric (
 
 ---
 
-← [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Upper extremity vessels|8.7 Upper extremity vessels]] →
+← [[Vascular - Abdominal aorta|8.5 Abdominal aorta]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Mesenteric and pelvic vessels - Questions|Practice questions]] · [[Vascular - Upper extremity vessels|8.7 Upper extremity vessels]] →

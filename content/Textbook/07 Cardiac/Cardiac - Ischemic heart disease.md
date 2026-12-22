@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 4 of 9*
 
-← [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] →
+← [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Ischemic heart disease - Questions|Practice questions]] · [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Ischemic heart disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Ischemic heart disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Ischemic heart disease - Questions|Question bank (30)]]
 
 > [!summary] If you remember nothing else
 > - **Most chest radiographs in acute MI are normal**; the most common abnormality is **pulmonary venous hypertension or edema** (a bad sign).
@@ -38,14 +38,14 @@ cssclasses: [textbook, sys-cardiac]
 ## 1. Plain film in myocardial infarction
 *Core Rad p. 521*
 
-**Most initial chest radiographs in acute MI are normal.** When abnormal, the most common finding is **increased pulmonary venous pressure or frank pulmonary edema**, and edema after MI is a **poor prognostic sign**. The radiograph can also show complications (pericardial effusion, LV aneurysm, papillary muscle rupture) or an alternative cause of chest pain such as pneumothorax or pneumonia.
+**Most initial chest radiographs in acute MI are normal.** When abnormal, the most common finding is **increased pulmonary venous pressure or frank pulmonary edema**, and edema after MI is a **poor prognostic sign**. Radiographs can also show complications (pericardial effusion, LV aneurysm, papillary muscle rupture) or an alternative cause of chest pain such as pneumothorax or pneumonia.
 
 ---
 
 ## 2. MRI of ischemia and infarction
 *Core Rad pp. 521–522 · CTC pp. 137–139*
 
-CTC's framing: imaging of ischemic heart disease is cardiac MRI or nuclear medicine, and **cardiac MRI gives the most complete evaluation**. An MI usually starts with rupture of an unstable plaque and abrupt occlusion. **The wave of necrosis always starts subendocardially and moves toward the epicardium.**
+Imaging of ischemic heart disease is cardiac MRI or nuclear medicine, and **cardiac MRI gives the most complete evaluation**. An MI usually starts with rupture of an unstable plaque and abrupt occlusion. **The wave of necrosis always starts subendocardially and moves toward the epicardium.**
 
 ### Stress MRI for ischemia
 Like stress echo and nuclear scintigraphy, cardiac MRI can be done with **pharmacologic stress**. Cine shows **wall motion abnormality or reduced wall thickening** in the affected territory. Stress perfusion shows a **regional first-pass perfusion defect that always involves the subendocardium**.
@@ -56,8 +56,6 @@ Like stress echo and nuclear scintigraphy, cardiac MRI can be done with **pharma
 > Pharmacologic stress cardiac MRI shows RCA ischemia (top image rest, bottom image stress): first-pass images show a regadenoson-induced perfusion defect in the apical inferior and inferoseptal segments (red arrows), a moderate-size area of ischemia in the RCA territory. <span class="fig-src">Core Radiology, p. 521</span>
 
 ### Stunned, hibernating, and scar
-CTC's testable vocabulary:
-
 <div class="tbl-cap"><b>Table 60.1</b></div>
 
 | | Stunned | Hibernating | Infarct / scar |
@@ -97,7 +95,7 @@ In an acute infarct, **edema is T2 bright** and is usually **larger than the LGE
 > **T2 bright minus enhanced = salvageable tissue.** Cardiac MRI can be done within 24 hours of an MI if the patient is stable; increased T2 signal is seen in roughly the first week.
 
 ### Microvascular obstruction (MVO)
-Necrosis also destroys capillaries, so contrast can't reach the core of the infarct even after the epicardial artery is reopened. On delayed images MVO is **a dark (hypoenhancing) area inside an enhancing infarct**, "islands of dark in an ocean of enhancement." It usually follows **reperfusion after prolonged ischemia** and is a **strong poor prognostic sign** (death, worse LV remodeling, poor functional recovery).
+Necrosis also destroys capillaries, so contrast cannot reach the core of the infarct even after the epicardial artery is reopened. On delayed images MVO is **a dark (hypoenhancing) area inside an enhancing infarct**, "islands of dark in an ocean of enhancement." It usually follows **reperfusion after prolonged ischemia** and is a **strong poor prognostic sign** (death, worse LV remodeling, poor functional recovery).
 
 > [!figure] Figure 60.3
 > ![[CR p522 fig3.jpg|520]]
@@ -119,12 +117,12 @@ Necrosis also destroys capillaries, so contrast can't reach the core of the infa
 | | Acute MI | Chronic MI |
 | --- | --- | --- |
 | Delayed enhancement | Yes | Yes |
-| Wall thickness | **Normal** (for the test) | **Thinned** if transmural |
+| Wall thickness | **Normal** | **Thinned** if transmural |
 | T2 signal | **Bright (edema)** | Dark (scar) |
 | Microvascular obstruction | Can be present | **Never** |
 
 > [!pearl|margin] Pearl · Crack the Core
-> How do you call an MI on contrast MRI? **(1) The enhancement follows a vascular territory and (2) it extends from the endocardium toward the epicardium.**
+> MI on contrast MRI: **(1) The enhancement follows a vascular territory and (2) it extends from the endocardium toward the epicardium.**
 
 ---
 
@@ -187,7 +185,7 @@ A **contained rupture**: only **pericardial adhesions** hold it in, and there is
 > True vs false ventricular aneurysm: the true aneurysm involves the anterolateral/apical wall with a wide mouth; the false aneurysm bulges from the posterolateral wall through a narrow neck. <span class="fig-src">Crack the Core, p. 139</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **The question is always true vs false.** True: mouth wider than body, myocardium intact, anterolateral. False: **mouth narrow compared with the body, no myocardium, posterolateral, higher rupture risk.**
+> True: mouth wider than body, myocardium intact, anterolateral. False: **mouth narrow compared with the body, no myocardium, posterolateral, higher rupture risk.**
 
 <div class="tbl-cap"><b>Table 60.4</b></div>
 
@@ -204,7 +202,7 @@ A **contained rupture**: only **pericardial adhesions** hold it in, and there is
 A **subacute, immune-mediated pericarditis** about **2–6 weeks after MI** (CTC says 4–6 weeks), with **pericardial and pleural effusions**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> On a test, a **recently normal heart that is suddenly huge** after an MI = pericardial effusion from **Dressler syndrome**.
+> A **recently normal heart that is suddenly huge** after an MI = pericardial effusion from **Dressler syndrome**.
 
 ---
 
@@ -230,4 +228,4 @@ A **subacute, immune-mediated pericarditis** about **2–6 weeks after MI** (CTC
 
 ---
 
-← [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] →
+← [[Cardiac - Cardiac MRI|7.3 Cardiac MRI]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Ischemic heart disease - Questions|Practice questions]] · [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] →

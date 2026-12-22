@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 14 of 20*
 
-← [[MSK - Foot and ankle|13.13 Foot and ankle]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Hip|13.15 Hip]] →
+← [[MSK - Foot and ankle|13.13 Foot and ankle]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Knee - Questions|Practice questions]] · [[MSK - Hip|13.15 Hip]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Knee|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Knee|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Knee - Questions|Question bank (20)]]
 
 > [!summary] If you remember nothing else
 > - **Knee dislocation (or a PCL tear from a posterior dislocation) → CT angiography** for the popliteal artery, even with normal pulses.
@@ -53,7 +53,7 @@ The knee can dislocate in any direction, but **anterior** is the most common. Th
 > Posterior knee dislocation with vascular injury: frontal radiograph (top image) shows marked widening of the joint space with slight lateral displacement of the tibia, suggesting dislocation, and an ossific fragment over the joint space (red arrow). Intraoperative digital subtraction angiogram (bottom image) shows complete traumatic occlusion of the popliteal artery (arrow) just above the knee. <span class="fig-src">Core Radiology, p. 1013</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Gamesmanship:** any history suggesting a **posterior knee dislocation** (landing hard on the feet, a hyperextension tackle) or a **PCL tear** on MRI → look at the **popliteal flow void**, and the next step is **CTA run-off** or angiography.
+> Any history suggesting a **posterior knee dislocation** (landing hard on the feet, a hyperextension tackle) or a **PCL tear** on MRI → look at the **popliteal flow void**, and the next step is **CTA run-off** or angiography.
 
 ### Patellar fracture
 - A **direct blow** usually makes a **comminuted** fracture.
@@ -81,7 +81,7 @@ The knee can dislocate in any direction, but **anterior** is the most common. Th
 | Symptoms | Usually none | Acute pain, effusion |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **For multiple choice, a fragment in the upper lateral corner of the patella is bipartite.** A **transverse** patellar stress fracture is high risk; a longitudinal one is low risk.
+> **A fragment in the upper lateral corner of the patella is bipartite.** A **transverse** patellar stress fracture is high risk; a longitudinal one is low risk.
 
 ### Tibial plateau fracture
 Tibial plateau fractures usually come from **axial loading** with valgus (landing on a straight leg). They are graded with the **Schatzker classification**.
@@ -151,7 +151,7 @@ Tendons and ligaments running at about **55° to the main magnetic field** show 
 ## 3. Meniscal tears
 *Core Rad pp. 1015–1018 · CTC pp. 53–54*
 
-Tears are named by the direction of the tear line. Think of how each looks on a sagittal image and how it changes from slice to slice.
+Tears are named by the direction of the tear line.
 
 ### Horizontal and oblique tears
 A **horizontal tear** splits the meniscus into upper and lower leaves, **parallel to the tibial plateau**; an **oblique tear** is at a slight angle to it. The terms are often used interchangeably. Together they are the **most common meniscal tear**, usually in the **posterior horn of the medial meniscus**, and are more often **degenerative** than traumatic. Because the plane is parallel to the plateau, the surface of the meniscus can look normal from above. Horizontal tears are the ones linked to **parameniscal cysts**.
@@ -216,7 +216,7 @@ Which sign you get depends on which meniscus tore and on the ACL. An **intact AC
 | ACL | **Must be intact** | Any |
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship:** the bucket-handle tear is most likely shown as the **double PCL** Aunt Minnie, or as "not enough bow ties" (the opposite of a discoid meniscus). A double PCL **indirectly proves the ACL is intact**.
+> Bucket-handle tear: **double PCL** sign, or "not enough bow ties" (the opposite of a discoid meniscus). A double PCL **indirectly proves the ACL is intact**.
 
 ### Radial (transverse) tears
 A **radial tear** is vertical and runs **perpendicular to the arc**, from the free edge toward the periphery. It cuts the circumferential "hoop" fibers that hold the meniscus together, so it leads to **extrusion** and early osteoarthritis. A single image may look like a longitudinal tear, but on serial sagittal images:
@@ -277,7 +277,7 @@ A congenital malformation ranging from a thick meniscus to a complete disc that 
 > Discoid meniscus on coronal MRI: the meniscus stretches across the tibial plateau into the notch (arrow). <span class="fig-src">Crack the Core, p. 54</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship: "pediatric patient with a meniscal tear" = discoid meniscus.** On sagittal they need to show 3 or more bow ties; on coronal, a meniscus stretching into the notch. The rare **Wrisberg variant** is the type most prone to injury.
+> **"Pediatric patient with a meniscal tear" = discoid meniscus.** On sagittal, 3 or more bow ties; on coronal, a meniscus stretching into the notch. The rare **Wrisberg variant** is the type most prone to injury.
 
 <div class="tbl-cap"><b>Table 128.3</b></div>
 
@@ -316,7 +316,7 @@ ACL tears are acute injuries, usually in people **stopping and pivoting**. On MR
 >
 > ACL tear: sagittal fluid-sensitive MRI shows frank rupture of the ACL (arrows), with discontinuity of the fibers and increased signal. <span class="fig-src">Core Radiology, p. 1020</span>
 
-**Secondary signs** are worth looking for when the ligament itself is hard to see:
+**Secondary signs:**
 - **Kissing contusions:** bone marrow edema in the **lateral femoral condyle** (at the terminal sulcus) and the **posterolateral tibial plateau** (pivot shift). Very specific for ACL tear.
 - **Deep lateral femoral notch sign:** an impaction depression of the lateral femoral condyle's terminal sulcus.
 - **Buckled PCL** and **anterior tibial translation** (the MRI version of a positive drawer test).
@@ -340,7 +340,7 @@ ACL tears are acute injuries, usually in people **stopping and pivoting**. On MR
 > Secondary sign of ACL tear in a different patient: sagittal PD MRI shows buckling of the PCL (arrow). <span class="fig-src">Core Radiology, p. 1021</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The kissing contusion pattern (lateral femoral condyle + posterolateral tibial plateau) is about 95% specific for ACL tear in adults.** An osteochondral injury at the impaction site is highly testable.
+> **The kissing contusion pattern (lateral femoral condyle + posterolateral tibial plateau) is about 95% specific for ACL tear in adults.** Look for an osteochondral injury at the impaction site.
 
 > [!pitfall] Pitfall · Crack the Core
 > **O'Donoghue's unhappy triad = ACL tear + MCL tear + medial meniscus tear.** ACL tears also go with posterolateral corner injuries, and a **missed posterolateral corner injury is a common cause of ACL graft failure**.
@@ -362,7 +362,7 @@ A **Segond fracture** is a small **avulsion of the lateral tibial plateau** (the
 | Associated injury | **ACL tear** (~75%) | **PCL tear**, medial meniscus tear | Cruciate tear (~90%, usually PCL), posterolateral corner |
 
 > [!pearl] Pearl · Crack the Core
-> **Segond = lateral tibial plateau = ACL.** The common distractor is the medial tibia, which is the reverse Segond (PCL). An avulsed **fibular head** (arcuate sign) goes with posterolateral corner and cruciate injury.
+> **Segond = lateral tibial plateau = ACL.** A medial tibial avulsion is the reverse Segond (PCL). An avulsed **fibular head** (arcuate sign) goes with posterolateral corner and cruciate injury.
 
 ### ACL reconstruction
 Grafts are either **bone-patellar tendon-bone** (middle third of the patellar tendon) or **hamstring** (semitendinosus and/or gracilis, less donor-site morbidity). The graft runs between a tibial and a femoral tunnel and should **parallel the intercondylar roof, just behind Blumensaat's line**.
@@ -459,7 +459,7 @@ LCL injury is **less common** than MCL injury and usually comes with damage to o
 **A PLC injury is a surgical near-emergency**; outcomes are poor without prompt repair.
 
 > [!pitfall] Pitfall · Crack the Core
-> **The single image most likely to stand for a PLC injury is edema in the fibular head** (or an arcuate avulsion). Why it matters: a **missed PLC injury is a common cause of ACL reconstruction failure**.
+> **The single image most likely to stand for a PLC injury is edema in the fibular head** (or an arcuate avulsion). A **missed PLC injury is a common cause of ACL reconstruction failure**.
 
 ### Iliotibial band syndrome
 **Fluid on both sides (superficial and deep) of the IT band** near the lateral femoral condyle, from friction between the band and the femur. It causes anterolateral knee pain, classically in **runners**. Distinguish it from a **lateral meniscal tear**, because ITB syndrome is treated without surgery.
@@ -589,7 +589,7 @@ The knee has **three compartments and six cartilage surfaces**: patella and troc
 > **SONK is a misnomer: think "SINK" (subchondral insufficiency).** Classic story: an **older woman with sudden pain after rising from a chair**, **medial femoral condyle**, lots of edema, often with a meniscal tear.
 
 > [!pearl] Pearl · Crack the Core
-> **OCD trivia:** most common in **males under 18**, at the **lateral aspect of the medial femoral condyle**. Unstable = **high T2 signal undercutting the fragment**; enhancing granulation tissue at the interface doesn't prove stability.
+> **OCD:** most common in **males under 18**, at the **lateral aspect of the medial femoral condyle**. Unstable = **high T2 signal undercutting the fragment**; enhancing granulation tissue at the interface doesn't prove stability.
 
 <div class="tbl-cap"><b>Table 128.8</b></div>
 
@@ -622,7 +622,7 @@ A benign proliferation of the synovium, now considered a **tumor** (tenosynovial
 > PVNS: sagittal gradient-echo MRI (left) shows extremely dark masses accentuated by susceptibility blooming (arrows). At arthroscopy (right), multiple brownish synovial-based masses are seen. <span class="fig-src">Core Radiology, p. 1029</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Most likely presentation: blooming on gradient echo.** The knee accounts for 65–80% of cases; treatment is complete synovectomy, with 20–50% recurrence.
+> **Blooming on gradient echo.** The knee accounts for 65–80% of cases; treatment is complete synovectomy, with 20–50% recurrence.
 
 <div class="tbl-cap"><b>Table 128.9</b></div>
 
@@ -647,7 +647,7 @@ A benign proliferation of the synovium, now considered a **tumor** (tenosynovial
 > Lipoma arborescens on MRI: frond-like synovial projections (arrows) that follow fat signal. <span class="fig-src">Crack the Core, p. 109</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Buzzword: "frond-like" fat in the suprapatellar bursa.** A sneaky way to show it is a **gradient echo** image with **chemical shift artifact** at the fat-fluid interface, or an ultrasound with a frond-like echogenic mass in an effusion.
+> **Buzzword: "frond-like" fat in the suprapatellar bursa.** It may be shown as a **gradient echo** image with **chemical shift artifact** at the fat-fluid interface, or an ultrasound with a frond-like echogenic mass in an effusion.
 
 ---
 
@@ -672,7 +672,7 @@ A **popliteal cyst** fed by a **ball-valve** connection with the knee joint. It 
 Tears of either the **plantaris tendon** or the **medial head of the gastrocnemius** (at the musculotendinous junction) have both been called "tennis leg." On MRI, a **plantaris rupture** shows a fluid collection **between the soleus and the medial head of the gastrocnemius**.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Classic trick: "the Achilles seems ruptured but the patient can still plantar flex" = plantaris rupture.** About 10% of people don't have a plantaris. It has an association with ACL tears.
+> **"The Achilles seems ruptured but the patient can still plantar flex" = plantaris rupture.** About 10% of people don't have a plantaris. It has an association with ACL tears.
 
 ---
 
@@ -685,7 +685,7 @@ Tears of either the **plantaris tendon** or the **medial head of the gastrocnemi
 > **Bucket-handle tear of the medial meniscus (double PCL sign).** The ACL must be intact for this sign.
 
 > [!question]- A 9-year-old has lateral joint-line clicking. The lateral meniscus is a bow tie on four consecutive 4 mm sagittal slices.
-> **Discoid lateral meniscus**, prone to tears. "Pediatric meniscal tear" on a test = discoid meniscus.
+> **Discoid lateral meniscus**, prone to tears.
 
 > [!question]- A frontal knee radiograph after a twisting injury shows a small flake of bone off the lateral tibial plateau.
 > **Segond fracture.** About 75% have an ACL tear; recommend **MRI**. (A medial plateau flake would be a reverse Segond, with PCL tear.)
@@ -704,4 +704,4 @@ Tears of either the **plantaris tendon** or the **medial head of the gastrocnemi
 
 ---
 
-← [[MSK - Foot and ankle|13.13 Foot and ankle]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Hip|13.15 Hip]] →
+← [[MSK - Foot and ankle|13.13 Foot and ankle]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Knee - Questions|Practice questions]] · [[MSK - Hip|13.15 Hip]] →

@@ -7,7 +7,7 @@ id: M044
 system: GI
 topics: ["Overview of pancreatic neoplasms", "Solid epithelial neoplasms"]
 parts: [B138, B139]
-minutes: 13
+minutes: 9
 knowledge: "[[GI - Pancreas]]"
 done: false
 tags: [radiology/session, radiology/gi]
@@ -15,137 +15,114 @@ tags: [radiology/session, radiology/gi]
 
 # GI: Pancreatic neoplasms overview and solid epithelial tumors
 
-⏱ about 13 minutes · Session 138 of 398 · Thu Jun 24, 2027 · Full notes: [[GI - Pancreas#5. Overview of pancreatic neoplasms|Pancreatic neoplasms]] · [[GI - Pancreas#6. Solid epithelial neoplasms|Solid epithelial neoplasms]]
+Session 138 of 398 · Thu Jun 24, 2027 · ~9 min · Notes: [[GI - Pancreas#5. Overview of pancreatic neoplasms|Pancreatic neoplasms]] · [[GI - Pancreas#6. Solid epithelial neoplasms|Solid epithelial neoplasms]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 70-year-old smoker has painless jaundice and weight loss. Two coronal contrast-enhanced CT images:
+**Case 1.** Older smoker, painless jaundice. Two coronal CT images.
 
 ![[CR p155 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which two tubes are dilated?
-2. What is at the red arrows?
-3. What is the diagnosis and the name of the sign?
-4. Which vessels decide whether it can be removed?
+Dilated tubes? Red arrows? Dx and sign? Vessels deciding resectability?
 
-> [!success]- Answer (tap to open)
-> **Pancreatic head ductal adenocarcinoma, double duct sign.**
-> 1. The **CBD** (markedly) and the **pancreatic duct** (PD, moderately).
-> 2. A poorly defined, **hypoenhancing mass** in the pancreatic head, blocking both ducts.
-> 3. **Double duct sign**: a head mass obstructs the CBD and pancreatic duct together.
-> 4. The **SMA and celiac axis** above all (plus SMV, portal vein, common hepatic and splenic arteries). More than **180° of contact** with the SMA or celiac means **unresectable**.
+> [!success]- Answer
+> **Pancreatic head adenocarcinoma, double duct sign**
+> - CBD (marked) + pancreatic duct (moderate) dilated
+> - Red arrows: ill-defined hypoenhancing head mass
+> - **SMA, celiac** (+ SMV, PV, CHA, splenic); >180° SMA/celiac → unresectable
 >
-> *Image: Core Radiology 2e, p. 155*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/164759?lang=us)
+> *CR 2e p155* · [Radiopaedia](https://radiopaedia.org/cases/164759?lang=us)
 
 ---
 
-## The one idea (about 1 min)
+## Overview of pancreatic neoplasms
 
-**Sort every pancreatic tumor into one of four bins, then narrow down.** For a solid mass, the first question is simply: **darker or brighter than the gland in the arterial phase?** Dark and blocking the duct is adenocarcinoma, by far the commonest; bright points to a neuroendocrine tumor or a hypervascular met.
-
----
-
-## Overview of pancreatic neoplasms (about 3 min)
-
-1. **Solid epithelial**: mostly **ductal adenocarcinoma** (80–90% of all pancreatic tumors).
-2. **Cystic epithelial**: serous, mucinous cystic, solid pseudopapillary, IPMN.
-3. **Endocrine**: insulinoma, gastrinoma and the rare ones.
-4. **Other**: mainly **metastases**.
-
-> [!tip] Crack the Core
-> Solid pancreatic tumors come in two kinds: **ductal adenocarcinoma is hypovascular**, and **islet cell (neuroendocrine) tumors are hypervascular**.
-
-### The cystic tumors at a glance
-
-| Tumor | Typical patient | Headline |
-| --- | --- | --- |
-| **Serous cystic neoplasm** | Elderly woman | Benign, **many small cysts** |
-| **Mucinous cystic neoplasm** | Middle-aged woman | Can turn malignant; **one or a few big cysts** |
-| **Solid pseudopapillary tumor** | Young woman | **Mixed**, bleeds |
-| **IPMN** | Elderly man | Can turn malignant; **connects to the duct** |
-
-### The endocrine tumors at a glance
-
-- **Insulinoma**: mostly **small and benign**.
-- **Gastrinoma**: causes **Zollinger-Ellison**.
-- **Glucagonoma, VIPoma, somatostatinoma**: rare, often malignant.
-- **Cystic neuroendocrine tumor**: belongs in the cystic differential too.
-
-Before calling a cyst a tumor, remember that the **most common cystic pancreatic lesion is a pseudocyst**. Ask about prior pancreatitis.
-
-> [!tip] Crack the Core
-> Neuroendocrine tumors travel with **MEN1 and von Hippel-Lindau**. A **non-functioning** one is found late, so it tends to be **large and calcified**.
-
----
-
-## Solid epithelial neoplasms (about 4 min)
-
-Now the big bin. **Adenocarcinoma is dark, and it blocks the duct.** Image it in the **pancreatic phase (~40 s)**, when the gland is brightest and the tumor stands out most. Then flip the logic both ways:
-
-- A pancreatic mass **with no duct dilation** is probably **something else**.
-- A dilated duct or double duct **with no visible mass** is still suspicious; about **10%** of adenocarcinomas are **isoattenuating**.
-
-> [!tip] Crack the Core
-> **Painless jaundice plus a palpable gallbladder (Courvoisier) = pancreatic head cancer**, more so with migratory thrombophlebitis (Trousseau). On MRI the mass is **dark on T1** against the normally bright gland. Marker: **CA 19-9**.
-
-### Resectability in one table
-
-| Contact with the vessel | Term |
+| Bin | Tumors |
 | --- | --- |
-| Less than 180° | **Abutment** |
-| More than 180°, or vessel deformed | **Encasement** |
-
-Spread to the **duodenum, distal stomach or CBD** does not stop surgery; they come out with the Whipple.
+| Solid epithelial | **Ductal adenocarcinoma (80–90%)**, acinar cell |
+| Cystic epithelial | Serous, mucinous cystic, SPT, IPMN |
+| Endocrine | Insulinoma, gastrinoma, rare types, cystic NET |
+| Other | Metastasis (RCC, melanoma, thyroid) |
 
 > [!tip] Crack the Core
-> **SMA or celiac involvement = unresectable. GDA involvement is fine**, since the GDA is taken with the Whipple anyway.
+> Solid: adenocarcinoma **hypovascular**; islet cell (NET) **hypervascular**
 
-**Risk factors:** smoking (strongest), alcohol, chronic pancreatitis, family history, and syndromes such as **BRCA, HNPCC, Peutz-Jeghers** and ataxia-telangiectasia. On barium, a head mass widens the duodenal sweep (**Frostberg inverted-3**).
-
----
-
-## Lookalikes: solid pancreatic masses (about 3 min)
-
-Cover the right two columns and name the tumor, then check.
-
-| Image | Tumor | What gives it away |
+| Cystic tumor | Patient | Key |
 | --- | --- | --- |
-| ![[CTC1 p343 d1.jpg\|240]] | **Ductal adenocarcinoma, phase matters** | The common one. Unenhanced: only the dilated duct. At **40 s**: dark mass on bright gland. Delayed: the mass **fades to isodense and hides**. |
-| ![[CTC1 p344 d1.jpg\|240]] | **Neuroendocrine tumor** | **Brighter** than the gland in the arterial phase (arrow), the opposite of adenocarcinoma. |
-| ![[CTC1 p343 d2.jpg\|240]] | **Periampullary tumor** | Mass **within 2 cm of the major papilla** (arrow), from CBD, ampulla, duodenum or pancreas. MRCP sees it best; **better prognosis** than pancreatic cancer. |
-| ![[CR p156 fig1.jpg\|240]] | **Acinar cell carcinoma** | Rare and aggressive. **Large, mixed solid and cystic** tail mass in an older man. Lipase flood causes **fat necrosis, bone infarcts and eosinophilia**. |
-| — | **Metastasis** | Usually **renal cell**, melanoma or thyroid. Renal cell mets are hypervascular too. |
-| — | **Mass without duct dilation** | Think **autoimmune or groove pancreatitis, neuroendocrine tumor, lymphoma, metastasis** (renal, thyroid, melanoma), duodenal GIST or a node. |
+| Serous | Elderly woman | Benign, many small cysts |
+| Mucinous cystic | Middle-aged woman | Malignant potential, 1 or few big cysts |
+| SPT | Young woman | Heterogeneous, bleeds |
+| IPMN | Elderly man | Malignant potential, **duct communication** |
 
-*Images: Crack the Core Vol 1, pp. 343–344; Core Radiology 2e, p. 156.*
+- Endocrine: insulinoma small, benign; gastrinoma → Zollinger-Ellison; glucagonoma/VIPoma/somatostatinoma rare, often malignant; cystic NET in cystic DDx
+- Most common cystic pancreatic lesion = **pseudocyst** (prior pancreatitis?)
+
+> [!tip] Crack the Core
+> NET → **MEN1, VHL**. Non-functioning → found late → large, calcified
 
 ---
 
-## Check yourself (about 2 min)
+## Solid epithelial neoplasms
 
-> [!question]- A solid pancreatic mass is brighter than the gland on arterial-phase CT. Which two tumor groups lead the list?
-> **Neuroendocrine tumor**, and a **hypervascular metastasis** (usually renal cell).
+**Ductal adenocarcinoma**
+- >60 yr, slight male predominance; smoking strongest risk; also alcohol, chronic pancreatitis, family history
+- Syndromes: BRCA, HNPCC, Peutz-Jeghers, ataxia-telangiectasia
+- Head most common; **hypoenhancing**, ill-defined; upstream duct dilation + atrophy; **double duct**
+- **Pancreatic phase (~40 s)** → most conspicuous
+- Mass **without** duct dilation → probably not adenocarcinoma
+- Dilated duct **without** visible mass → still suspicious (~10% isoattenuating)
+- Barium: widened duodenal sweep, **Frostberg inverted-3**
 
-> [!question]- What fraction of pancreatic tumors are ductal adenocarcinoma?
-> **80–90%.**
+> [!tip] Crack the Core
+> Painless jaundice + palpable GB (Courvoisier) = head cancer; ± Trousseau. MRI: **T1 dark** vs bright gland. **CA 19-9**
 
-> [!question]- Which cystic pancreatic tumor typically affects elderly men and connects to the duct?
-> **IPMN** (intraductal papillary mucinous neoplasm).
+| Vessel contact | Term |
+| --- | --- |
+| <180° | Abutment |
+| >180° or deformed | Encasement |
 
-> [!question]- A head mass wraps 200° around the SMA. Resectable?
-> **No.** More than 180° of SMA contact is encasement, which makes it unresectable.
+- Duodenum, distal stomach, CBD involvement → still resectable (Whipple)
 
-> [!question]- On delayed images a pancreatic mass is no longer visible, but the duct is still dilated. Why?
-> Adenocarcinoma **becomes isodense on delayed images**; it is most conspicuous in the **pancreatic (~40 s) phase**.
+> [!tip] Crack the Core
+> SMA or celiac = unresectable; GDA fine (removed with Whipple)
 
-> [!question]- Which syndrome raises the risk of ampullary carcinoma?
-> **Gardner syndrome.**
+---
 
-Want more? Read the full [[GI - Pancreas#5. Overview of pancreatic neoplasms|neoplasm overview]] and [[GI - Pancreas#6. Solid epithelial neoplasms|solid neoplasms]] sections, or go on to [[GI - Pancreas#7. Cystic epithelial neoplasms|cystic epithelial neoplasms]].
+## Lookalikes: solid pancreatic masses
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CTC1 p343 d1.jpg\|240]] | **Adenocarcinoma by phase** | Unenhanced: duct only; 40 s: dark mass, bright gland; delayed: isodense, hides |
+| ![[CTC1 p344 d1.jpg\|240]] | **NET** | Brighter than gland, arterial phase (arrow) |
+| ![[CTC1 p343 d2.jpg\|240]] | **Periampullary tumor** | Within 2 cm of major papilla (arrow); MRCP best; better prognosis |
+| ![[CR p156 fig1.jpg\|240]] | **Acinar cell carcinoma** | Large mixed solid-cystic tail mass, elderly man; lipase → fat necrosis, bone infarcts, eosinophilia |
+| — | **Metastasis** | RCC (hypervascular), melanoma, thyroid |
+| — | **Mass, no duct dilation** | Autoimmune/groove pancreatitis, NET, lymphoma, met, duodenal GIST, node |
+
+*CTC1 pp343–344; CR 2e p156*
+
+---
+
+## Check yourself
+
+> [!question]- Solid mass brighter than gland, arterial phase. Top two groups?
+> NET; hypervascular met (RCC)
+
+> [!question]- Fraction of pancreatic tumors that are ductal adenocarcinoma?
+> 80–90%
+
+> [!question]- Cystic tumor of elderly men communicating with duct?
+> IPMN
+
+> [!question]- Head mass, 200° SMA contact. Resectable?
+> No (encasement)
+
+> [!question]- Mass invisible on delayed images, duct still dilated. Why?
+> Adenocarcinoma isodense on delay; best at ~40 s
+
+> [!question]- Syndrome raising ampullary carcinoma risk?
+> Gardner

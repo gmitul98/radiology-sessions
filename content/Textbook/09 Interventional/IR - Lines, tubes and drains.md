@@ -88,7 +88,7 @@ A short **synthetic (PTFE) tube** bridging an artery and a vein.
 | **Pulseless fistula** | **Thrombosed access** |
 
 > [!nextstep] Next step · Crack the Core
-> **Physical exam buzzwords:** **arm or breast swelling and chest wall collaterals = central venous stenosis**; **pale, cold, painful hand during dialysis = steal (DASS)**, relieved by compressing the access and treated **surgically** (DRIL or banding); **high-pitched, systole-only, discontinuous bruit = stenosis**; **water-hammer pulse before** a stenosis and a **diminished pulse beyond** it. Normal: soft compressible pulse, **low-pitched continuous bruit**, thrill only at the arterial anastomosis.
+> **Physical exam:** **arm or breast swelling and chest wall collaterals = central venous stenosis**; **pale, cold, painful hand during dialysis = steal (DASS)**, relieved by compressing the access and treated **surgically** (DRIL or banding); **high-pitched, systole-only, discontinuous bruit = stenosis**; **water-hammer pulse before** a stenosis and a **diminished pulse beyond** it. Normal: soft compressible pulse, **low-pitched continuous bruit**, thrill only at the arterial anastomosis.
 
 > [!figure] Figure 83.3
 > ![[CTC2 p386 d2.jpg|520]]
@@ -96,7 +96,7 @@ A short **synthetic (PTFE) tube** bridging an artery and a vein.
 > Straight forearm graft (radial artery to basilic vein) with stenosis at the venous anastomosis: forceful pulse in the graft upstream, high-pitched bruit and strong thrill at the narrowing. <span class="fig-src">Crack the Core, p. 386</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **When to fistulogram for "slow flows":** **<600 mL/min in a graft, <500 mL/min in a fistula.** The patient's first step is a **physical exam**.
+> **When to fistulogram for "slow flows":** **<600 mL/min in a graft, <500 mL/min in a fistula.** First step: **physical exam**.
 
 ### Treating stenosis
 - **Venous outflow stenoses get angioplasty**, often needing **high-pressure or cutting balloons** for fibrotic lesions.
@@ -106,7 +106,7 @@ A short **synthetic (PTFE) tube** bridging an artery and a vein.
 > **Only absolute contraindication: an infected access** (endocarditis risk). **Access <30 days old with a stenosis → send it back to the surgeon** (technical problem). Stenoses **>7 cm** respond poorly. Contrast allergy → **CO2**. Puncture **toward the venous anastomosis** (antegrade) for the usual venous problems; to see the **arterial anastomosis, occlude the outflow** so contrast refluxes into the artery.
 
 > [!nextstep] Next step · Crack the Core
-> **Angioplasty moves:** heparin 3000–5000 units, 5–6 F sheath, **6–8 mm balloon** with prolonged inflations, and keep the wire across the lesion. **Stent** for **elastic recoil** or **restenosis within 3 months**. **Nitroglycerin** separates spasm (improves) from stenosis (doesn't). Treated stenoses **recur ~75% within 6 months**.
+> **Angioplasty:** heparin 3000–5000 units, 5–6 F sheath, **6–8 mm balloon** with prolonged inflations, and keep the wire across the lesion. **Stent** for **elastic recoil** or **restenosis within 3 months**. **Nitroglycerin** separates spasm (improves) from stenosis (doesn't). Treated stenoses **recur ~75% within 6 months**.
 
 ### Thrombosed access
 Fistulas and grafts both thrombose. **Grafts are easier to declot** because the clot usually stays in the graft. Thrombosis is usually caused by an **underlying venous stenosis, which must also be treated**. Clot can be removed **pharmacologically (thrombolysis) or mechanically (thrombectomy)**.
@@ -145,7 +145,7 @@ Central lines are inserted **centrally** (neck) or **peripherally** (arm). Choic
 **Subcutaneous ports.** Last **months to years**. IR prefers the **internal jugular**; surgeons usually use the **subclavian**. Needs **conscious sedation and antibiotic prophylaxis**. The **pocket should be snug** so the port can't **flip** (some suture it in). **Access only with a Huber (non-coring) needle**; a regular needle cores out silicone with each stick.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Septic patient? No tunneled line or port**; they get a **temporary** line until cultures clear.
+> **Septic patient: no tunneled line or port**; they get a **temporary** line until cultures clear.
 
 ### PICC placement
 - **First choice: the basilic vein**, which lies **medial and superficial** to the brachial veins.
@@ -198,10 +198,10 @@ Collections may be **sterile serous fluid or abscesses**. Conventional teaching 
 > **Drain size:** **6–8 F** clear fluid, **8–10 F** thin pus, **10–12 F** thick pus, **≥12 F** debris. Always a **pigtail**. **Diverticular abscess: drain if ≥2 cm, with a tube ≥10 F.** A **three-way stopcock on a 12 F drain cuts the functional lumen to ~6 F**: don't.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Gamesmanship:** any option to **turn on color Doppler before sticking** is right (don't core a pseudoaneurysm). **Aspirate all the pus** before leaving the drain. **Never withhold antibiotics** in a septic patient to "protect cultures."
+> **Turn on color Doppler before sticking** (don't core a pseudoaneurysm). **Aspirate all the pus** before leaving the drain. **Never withhold antibiotics** in a septic patient to "protect cultures."
 
 > [!pearl] Pearl · Crack the Core
-> **Flushing vs irrigation:** flushing keeps the tube open; irrigating washes the cavity. **Keep irrigation volume smaller than the cavity.** "Fevers that wax and wane with the flush schedule" = bacteremia from over-irrigation. **You put in 20 mL and get back 5 mL → stop**, you're seeding a new undrained pocket.
+> **Flushing vs irrigation:** flushing keeps the tube open; irrigating washes the cavity. **Keep irrigation volume smaller than the cavity.** "Fevers that wax and wane with the flush schedule" = bacteremia from over-irrigation. **20 mL in, 5 mL back → stop**: seeding a new undrained pocket.
 
 ### Troubleshooting and removal
 <div class="tbl-cap"><b>Table 83.5</b></div>
@@ -242,7 +242,7 @@ Pick the **shortest** route that avoids bowel, solid organs, vessels (**inferior
 *Core Rad p. 649 · CTC p. 430*
 
 ### Thoracentesis
-One of the most common IR procedures: **ultrasound-guided** fluid removal, typically through a **valved 7 F catheter**.
+**Ultrasound-guided** fluid removal, typically through a **valved 7 F catheter**.
 - Choose the **intercostal level with the most fluid**, ideally with fluid **above and below** the entry point to allow for lung movement with breathing.
 - Pre-procedure ultrasound shows **viscous fluid, septations, or clot**, which may need a larger needle.
 - Enter **just above the rib** to avoid the neurovascular bundle under the rib's lower edge.
@@ -253,7 +253,7 @@ One of the most common IR procedures: **ultrasound-guided** fluid removal, typic
 > **Pneumothorax** is the most common complication. A **trapped lung** (thick pleural rind, often malignant) won't re-expand, so drainage is often pointless, a post-tap "vacuum" pneumothorax needs no treatment, and **pleurodesis won't work**. In the **paravertebral** region the intercostal vessels leave the rib's protection, so they're easier to injure there.
 
 > [!pearl] Pearl · Crack the Core
-> **Chest tube trivia:** **continuous bubbling in the Pleur-evac = air leak**, think **bronchopleural fistula**. INR should be **<1.5**. Recurrent **malignant effusion as an outpatient → indwelling tunneled pleural catheter** (PleurX).
+> **Chest tube:** **continuous bubbling in the Pleur-evac = air leak**, think **bronchopleural fistula**. INR should be **<1.5**. Recurrent **malignant effusion as an outpatient → indwelling tunneled pleural catheter** (PleurX).
 
 ### Paracentesis
 - Usually in a **lower quadrant**. **Mark or watch the inferior epigastric vessels** with ultrasound.
@@ -291,7 +291,7 @@ One of the most common IR procedures: **ultrasound-guided** fluid removal, typic
 4. The tube can be **used after 24 hours**, once the patient has been checked for peritoneal signs.
 5. **Leave the tube in at least a month** for a mature transperitoneal tract.
 
-*Crack the Core describes four T-tacks (removed at 3–6 weeks) and says timing of first use varies (12–24 hours or immediately); give Core Radiology's numbers but recognize CTC's.*
+*Crack the Core describes four T-tacks (removed at 3–6 weeks) and says timing of first use varies (12–24 hours or immediately).*
 
 > [!figure] Figure 83.6
 > ![[CTC2 p408 d1.jpg|520]]
@@ -299,7 +299,7 @@ One of the most common IR procedures: **ultrasound-guided** fluid removal, typic
 > Ideal gastrostomy target (circle): the mid-to-distal gastric body, midway between the greater and lesser curvatures (away from the gastroepiploic and gastric arteries), left of midline and lateral to the rectus to avoid the inferior epigastric artery. <span class="fig-src">Crack the Core, p. 408</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Target: mid-to-distal body, equidistant from the curvatures, left of midline lateral to the rectus.** Give **barium the night before** to outline the colon. **Ascites → drain it first.** Anatomy trivia: the **cardia is the most posterior part** of the stomach.
+> **Target: mid-to-distal body, equidistant from the curvatures, left of midline lateral to the rectus.** Give **barium the night before** to outline the colon. **Ascites → drain it first.** The **cardia is the most posterior part** of the stomach.
 
 <div class="tbl-cap"><b>Table 83.8</b></div>
 

@@ -7,110 +7,89 @@ id: M006
 system: Thoracic
 topics: ["Who gets which pneumonia", "Radiographic patterns of pneumonia"]
 parts: [B737, B738]
-minutes: 11
+minutes: 8
 knowledge: "[[Thoracic - Pulmonary infection]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Who gets which pneumonia and radiographic patterns
+# Chest: Who gets which pneumonia, radiographic patterns
 
-⏱ about 11 minutes · Session 78 of 398 · Tue Mar 30, 2027 · Full notes: [[Thoracic - Pulmonary infection#1. Who gets which pneumonia|Who gets which pneumonia]] · [[Thoracic - Pulmonary infection#2. Radiographic patterns of pneumonia|Patterns of pneumonia]]
+Session 78 of 398 · Tue Mar 30, 2027 · ~8 min · Notes: [[Thoracic - Pulmonary infection#1. Who gets which pneumonia|Who gets which pneumonia]] · [[Thoracic - Pulmonary infection#2. Radiographic patterns of pneumonia|Patterns of pneumonia]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Pneumonia questions are mostly about **the host**, and only roughly about the film. Where the patient caught it (community, hospital, ventilator) and what kind of person they are (young and healthy, elderly smoker, alcoholic, immunocompromised) tell you the likely organism far better than the radiograph does. The pattern on the film then narrows the **type** of organism, not the exact bug, by showing how the infection spreads. These sections of the notes have no images, so there is no unknown case today.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Who gets which pneumonia (about 3 min)
+## Who gets which pneumonia
 
-- **Community:** *Strep pneumoniae* is number one.
-- **Hospital, nursing home, recent admission:** **MRSA** and resistant gram-negatives like **Pseudomonas**.
-- **Ventilator:** often mixed, mostly gram-negative rods (**Pseudomonas, Acinetobacter**).
-- **Immunocompromised:** all of the above plus opportunists; **neutropenia favors fungi**.
+- Host/setting predicts organism better than the film; pattern narrows organism type only
+- **Community**: *S. pneumoniae* #1
+- **Hospital / healthcare (nursing home, admitted >2 d in past 90 d)**: **MRSA**, resistant gram-negatives (**Pseudomonas**)
+- **Ventilator**: polymicrobial, mostly GNRs (**Pseudomonas, Acinetobacter**)
+- **Immunocompromised**: all above + opportunists (PCP, Aspergillus, Nocardia, CMV); **neutropenia → fungal**
+- **Pseudomonas**: ventilated ICU pts, CF
+- **Anthrax**: wide mediastinum (hemorrhagic nodes), effusion; bioterrorism
 
 > [!tip] Crack the Core
-> Where aspiration lands depends on **posture**. Lying flat: **posterior upper-lobe segments and superior lower-lobe segments**. Upright: the **lower-lobe bases**. The right side is favored.
-
-### Two more worth a line
-
-- **Pseudomonas:** ventilated ICU patients and **cystic fibrosis**.
-- **Anthrax:** a **wide mediastinum** from hemorrhagic nodes, with effusions; think bioterrorism.
+> Aspiration by posture: supine → posterior upper-lobe + superior lower-lobe segments; upright → basal lower lobes; R > L
 
 > [!tip] Crack the Core
-> Pneumonia that clears should still be checked for an underlying mass. Repeat the film at about **6 weeks** in a younger patient and about **3 months** in an older one, who heals more slowly.
+> Follow-up CXR to exclude underlying mass: ~6 wk young, ~3 mo elderly (slower resolution)
 
 ---
 
-## Radiographic patterns of pneumonia (about 3 min)
+## Radiographic patterns of pneumonia
 
-Ask where the infection spreads:
-
-- **Through the alveoli across a whole lobe:** lobar pneumonia, usually bacterial.
-- **Along the airways in patches:** bronchopneumonia, from bacteria, viruses, or aspiration.
-- **As a fine haze:** the so-called interstitial pattern, which on CT is really ground glass from atypical organisms, viruses, or Pneumocystis.
-
-> [!tip] Crack the Core
-> **Round pneumonia belongs to children.** In an adult, a round opacity should not be called round pneumonia until follow-up has excluded a mass.
-
-### Why round pneumonia is round
-
-Children have immature collateral air channels between alveoli (the **pores of Kohn**), so the infection cannot spread sideways and stays as a ball. Adults have mature channels, which is why the same appearance in an adult points elsewhere.
-
-### Why "interstitial" is a misnomer
-
-The label describes how it looks on a radiograph. When the same patient gets a CT, the usual finding is ground glass, so think of atypical organisms, viruses, and Pneumocystis rather than a true interstitial disease.
-
----
-
-## Lookalikes (about 4 min)
-
-There are no images in these sections. Cover the right column and name it, then check.
-
-### Match the bug to the patient
-
-| Image | Organism | What gives it away |
+| Pattern | Spread / findings | Causes |
 | --- | --- | --- |
-| — | **Klebsiella** | Alcoholic or nursing home patient; the lobe swells so much it **bows the fissure**. Cavities and empyema are more frequent. |
-| — | **Legionella** | **Elderly smoker** or COPD, often severe; air-conditioning exposure. The film lags behind clinical recovery. |
-| — | **Mycoplasma** | **Young, healthy** patient (most common CAP at ages 5–20); can look like anything, including tree-in-bud. |
-| — | **Staph aureus** | Patchy bilateral bronchopneumonia with **abscesses**; septic emboli in endocarditis. |
-| — | **Actinomyces** | Peripheral lower lobe infection that **crosses into the chest wall and ribs**; poor dentition. |
+| **Lobar** | Single lobe; air bronchograms (large bronchi patent) | Bacterial; commonest CAP picture |
+| **Bronchopneumonia** | Patchy peribronchial, multilobar | Staph, gram-negatives, viruses, aspiration |
+| **"Interstitial"** | Misnomer; CXR haze = **GGO on CT** | Mycoplasma, Chlamydia, viruses, PCP |
+| **Round** | Mass-like, **children** | *S. pneumoniae*; pores of Kohn immature |
 
-### Four patterns
-
-| Image | Pattern | What gives it away |
-| --- | --- | --- |
-| — | **Lobar pneumonia** | One lobe consolidated, **air bronchograms** because the larger airways stay open. The usual face of community pneumonia. |
-| — | **Bronchopneumonia** | **Patchy consolidation around bronchi** in several lobes. Staph, gram-negatives, viruses, aspiration. |
-| — | **"Interstitial" pneumonia** | Reticular haze on the film that turns out to be **ground glass on CT**. Mycoplasma, Chlamydia, viruses, PCP. |
-| — | **Round pneumonia** | A **mass-like** opacity in a **child**, usually pneumococcus. |
+> [!tip] Crack the Core
+> Round pneumonia = pediatric Dx; round opacity in adult → follow-up to exclude mass
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: match the bug to the patient
 
-> [!question]- An alcoholic has a right upper lobe pneumonia that pushes the minor fissure downward. Which organism?
-> **Klebsiella.** The bulging fissure reflects a lobe swollen with exudate.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Klebsiella** | Alcoholic/nursing home; **bulging fissure**; more cavitation, empyema |
+| — | **Legionella** | Elderly smoker/COPD, severe; air conditioners; CXR lags clinical recovery |
+| — | **Mycoplasma** | Young, healthy; most common CAP age 5–20; any pattern incl. tree-in-bud |
+| — | **Staph aureus** | Patchy bilateral bronchopneumonia, abscesses; septic emboli (endocarditis) |
+| — | **Actinomyces** | Peripheral lower lobe → chest wall/ribs; poor dentition |
 
-> [!question]- A patient intubated for a week develops a new pneumonia. Which organisms lead the list?
-> **Gram-negative rods such as Pseudomonas and Acinetobacter**, often more than one organism together.
+## Lookalikes: four patterns
 
-> [!question]- A bedridden patient aspirates while lying supine. Which segments are hit?
-> **Posterior segments of the upper lobes and superior segments of the lower lobes.**
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Lobar** | One lobe, air bronchograms |
+| — | **Bronchopneumonia** | Patchy peribronchial, several lobes |
+| — | **"Interstitial"** | Reticular on CXR → GGO on CT |
+| — | **Round** | Mass-like opacity, child, pneumococcus |
 
-> [!question]- A dense right lower lobe consolidation with branching air bronchograms. Most likely pattern and cause?
-> **Lobar pneumonia, usually bacterial** (pneumococcus is the leading community cause).
+---
 
-> [!question]- A 6-year-old has a round, mass-like opacity and fever. Diagnosis?
-> **Round pneumonia**, typically *Strep pneumoniae*. Immature pores of Kohn keep it spherical.
+## Check yourself
 
-> [!question]- A 60-year-old has a round opacity labeled "round pneumonia." What should you recommend?
-> **Follow-up imaging to exclude a mass.** Round pneumonia is a pediatric diagnosis.
+> [!question]- Alcoholic, RUL pneumonia pushing minor fissure down: organism?
+> Klebsiella (bulging fissure)
 
-Want more? Read the full [[Thoracic - Pulmonary infection#1. Who gets which pneumonia|who gets which pneumonia]] and [[Thoracic - Pulmonary infection#2. Radiographic patterns of pneumonia|patterns]] sections, then [[Thoracic - Pulmonary infection#3. Complications of pneumonia|complications of pneumonia]].
+> [!question]- Intubated 1 wk, new pneumonia: leading organisms?
+> GNRs (Pseudomonas, Acinetobacter), often polymicrobial
+
+> [!question]- Supine aspiration: segments?
+> Posterior upper lobes, superior lower lobes
+
+> [!question]- Dense RLL consolidation with air bronchograms: pattern, cause?
+> Lobar pneumonia, bacterial (pneumococcus)
+
+> [!question]- 6-year-old, fever, round mass-like opacity?
+> Round pneumonia (*S. pneumoniae*); immature pores of Kohn
+
+> [!question]- 60-year-old, "round pneumonia" on report: recommend?
+> Follow-up to exclude mass; round pneumonia = pediatric Dx

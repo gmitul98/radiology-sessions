@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 11 of 20*
 
-← [[MSK - Basics of trauma|13.10 Basics of trauma]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of MRI|13.12 Basics of MRI]] →
+← [[MSK - Basics of trauma|13.10 Basics of trauma]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Atraumatic fractures - Questions|Practice questions]] · [[MSK - Basics of MRI|13.12 Basics of MRI]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Atraumatic fractures|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Atraumatic fractures|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Atraumatic fractures - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Fatigue (stress) fracture = abnormal stress on normal bone** (the runner, the military recruit). **Insufficiency fracture = normal stress on abnormal bone** (the osteoporotic older woman).
@@ -61,10 +61,10 @@ The terms overlap and there is no clean cutoff between "normal" and "abnormal" s
 | Classic sites | Tibia, metatarsals, calcaneus, navicular, femoral neck | Sacrum, pubic rami, femoral neck, vertebral bodies, medial femoral condyle | Anywhere there is a lesion |
 
 > [!pearl] Pearl · Crack the Core
-> **Classic scenarios:** the fatigue fracture is the driven cross-country runner who runs until her legs break; the insufficiency fracture is the osteoporotic woman who gets a **compression fracture walking down a few steps**.
+> **Classic scenarios:** the fatigue fracture is the cross-country runner; the insufficiency fracture is the osteoporotic woman who gets a **compression fracture walking down a few steps**.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Word trap:** people sometimes use "pathologic fracture" to mean insufficiency fracture, but **on a multiple-choice test it almost always means a fracture through a lytic lesion** (a metastasis, or a benign lesion like a bone cyst or ABC).
+> People sometimes use "pathologic fracture" to mean insufficiency fracture, but **on a test it almost always means a fracture through a lytic lesion** (a metastasis, or a benign lesion like a bone cyst or ABC).
 
 ### Bone stress injury
 **Bone stress injury** is the spectrum of damage in a stress fracture. Early on it may only show **periosteal reaction**, mid-grade injury shows **marrow edema** on MRI, and advanced injury shows a **cortical fracture line**.
@@ -75,7 +75,7 @@ The terms overlap and there is no clean cutoff between "normal" and "abnormal" s
 *CTC pp. 12–13*
 
 ### Compressive vs tensile side
-This idea predicts which stress fractures heal. Bone on the **compressive side** is pushed together with each step and heals well. Bone on the **tensile side** is pulled apart and heals poorly.
+Bone on the **compressive side** is pushed together with each step and heals well. Bone on the **tensile side** is pulled apart and heals poorly.
 
 - **Tibia:** the **most common stress fracture in young athletes**. Most are on the **posteromedial (compressive) cortex** of the proximal or distal third. **Anterior (tensile) mid-shaft** fractures, the "dreaded black line," often don't heal.
 - **Femoral neck:** **medial (compressive, inferior)** neck fractures are typical in young people and do well. **Lateral (tensile, superior)** neck fractures are more common in older patients and can displace.
@@ -144,7 +144,7 @@ The most likely answer for a non-traumatic sacral abnormality. Causes: postmenop
 > **"Old lady with sudden knee pain on standing" = SONK.** Think "SINK, not SONK": it is an insufficiency fracture, not osteonecrosis.
 
 ### Osteoporotic vs neoplastic vertebral compression fracture
-A compression fracture in an older patient raises one question: osteoporosis, or a pathologic fracture through a metastasis? Compare the marrow on **T1** with a **normal disc** as the internal control.
+Osteoporotic vs pathologic fracture through a metastasis: Compare the marrow on **T1** with a **normal disc** as the internal control.
 
 > [!figure] Figure 125.3
 > ![[CTC2 p72 d3.jpg|520]]
@@ -190,7 +190,7 @@ An **atypical fracture** is a special insufficiency fracture that occurs **only 
 > **Femoral shaft: medial cortex = classic stress fracture; lateral cortex = bisphosphonate (atypical) fracture.** The early sign is cortical thickening along the lateral femur, before a fracture line appears.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Bone scan trivia:** diffusely **decreased** skeletal uptake can be caused by **free Tc-99m** or **bisphosphonate therapy**.
+> Diffusely **decreased** skeletal uptake can be caused by **free Tc-99m** or **bisphosphonate therapy**.
 
 ---
 
@@ -232,4 +232,4 @@ A **pathologic fracture** is a fracture through a **focal lesion**. The lesion i
 
 ---
 
-← [[MSK - Basics of trauma|13.10 Basics of trauma]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of MRI|13.12 Basics of MRI]] →
+← [[MSK - Basics of trauma|13.10 Basics of trauma]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Atraumatic fractures - Questions|Practice questions]] · [[MSK - Basics of MRI|13.12 Basics of MRI]] →

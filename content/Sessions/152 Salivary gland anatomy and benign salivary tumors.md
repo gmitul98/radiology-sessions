@@ -7,146 +7,132 @@ id: M265
 system: Head & Neck
 topics: ["Anatomy of the salivary glands", "Benign salivary neoplasms"]
 parts: [B280, B281]
-minutes: 13
+minutes: 10
 knowledge: "[[Head & Neck - Salivary glands]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Salivary gland anatomy and benign salivary tumors
+# Head & Neck: Salivary anatomy, benign salivary tumors
 
-⏱ about 13 minutes · Session 152 of 398 · Thu Jul 15, 2027 · Full notes: [[Head & Neck - Salivary glands#1. Anatomy of the salivary glands|Salivary anatomy]] · [[Head & Neck - Salivary glands#2. Benign salivary neoplasms|Benign salivary neoplasms]]
+Session 152 of 398 · Thu Jul 15, 2027 · ~10 min · Notes: [[Head & Neck - Salivary glands#1. Anatomy of the salivary glands|Salivary anatomy]] · [[Head & Neck - Salivary glands#2. Benign salivary neoplasms|Benign salivary neoplasms]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 45-year-old woman has a painless lump in front of her left ear that has grown slowly over two years. Axial MRI: T2 (top left), T1 (top right), and post-contrast fat-saturated T1 (bottom):
+**Case 1.** Axial MRI: T2 (top left), T1 (top right), post-contrast FS T1 (bottom).
 
 ![[CR p790 fig1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the signal on each sequence.
-2. What is the most likely diagnosis?
-3. What is the standard operation, and why remove it at all?
+Signal? Dx? Surgery and why?
 
-> [!success]- Answer (tap to open)
-> **Pleomorphic adenoma (benign mixed tumor) of the left parotid.**
-> 1. A small, sharply marginated mass in the **front of the superficial left parotid** (arrows): **very bright on T2**, dark on T1, and **enhancing strongly**.
-> 2. The most common salivary tumor (about 70%), typically in a **middle-aged woman**. Look for **bosselated** (knobby) margins and a thin dark capsule on T2.
-> 3. **Superficial parotidectomy.** It can turn malignant over time, and it must come out **intact**, since spilled tumor recurs as many nodules.
+> [!success]- Answer
+> **Pleomorphic adenoma**, anterior superficial left parotid (arrows)
+> - T2 very bright, T1 dark, strong enhancement, well circumscribed
+> - Most common salivary tumor (~70%); typical pt = middle-aged woman
+> - Bosselated margin; thin T2-dark capsule
+> - Tx: **superficial parotidectomy**; malignant transformation risk; remove intact (spill → multinodular recurrence)
 >
-> *Image: Core Radiology 2e, p. 790*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/pleomorphic-adenoma-of-the-parotid-gland)
+> *CR 2e p790* · [Radiopaedia](https://radiopaedia.org/cases/pleomorphic-adenoma-of-the-parotid-gland)
 
 ---
 
-## The one idea (about 1 min)
+## Anatomy of the salivary glands
 
-**The smaller the gland, the more likely a tumor in it is cancer.** Parotid tumors are mostly benign; the submandibular gland is in the middle; sublingual and minor salivary gland tumors are mostly malignant. The minor glands are scattered through the head and neck mucosa, densest in the **palate**.
-
-In the parotid, two benign tumors cover most masses, and they come from **different patients**: **pleomorphic adenoma** in a middle-aged woman, **Warthin tumor** in an **older male smoker**.
+- Major glands, large → small: parotid, submandibular, sublingual; minor glands throughout mucosa, densest in **palate**
+- Malignancy risk: sublingual/minor > submandibular > parotid
 
 > [!tip] Crack the Core
-> **Big gland, benign tumors; small gland, malignant tumors.** Learn the ducts in one breath: **parotid = Stensen, submandibular = Wharton, sublingual = Rivinus.**
-
----
-
-## Anatomy of the salivary glands (about 4 min)
-
-### The parotid space
+> Big gland = mostly benign tumors; small gland = mostly malignant. Ducts: parotid = **Stensen**, submandibular = **Wharton**, sublingual = **Rivinus**
 
 ![[CTC2 p261 d1 crop.jpg|520]]
 
-The dotted outline marks the parotid space on an axial drawing. It holds the gland, the **facial nerve**, and the **retromandibular vein**.
+- Parotid space (dotted): gland + **CN VII** + **retromandibular vein**
+- CN VII divides superficial vs deep lobe; nerve not seen → **retromandibular vein** (just medial to nerve) = landmark
+- Deep lobe → **stylomandibular tunnel** → prestyloid parapharyngeal space
+- **Parotid tail** = superficial lobe over mandibular angle
+- Only salivary gland with **intraglandular nodes** (mostly superficial lobe) → lymphoma, nodal mets
+- Accessory parotid tissue along Stensen duct, over masseter
 
-- The facial nerve splits the gland into **superficial and deep lobes**. You can't see the nerve, so use the **retromandibular vein**, which runs just medial to it, as the dividing line.
-- The **deep lobe** reaches through the **stylomandibular tunnel** into the prestyloid parapharyngeal space.
-- The **parotid tail** is the superficial lobe hanging over the mandibular angle.
-- It is the **only salivary gland with lymph nodes inside**, which is why lymphoma and nodal metastases appear there.
-- **Accessory parotid tissue** may sit along Stensen duct, on top of the masseter.
-
-*Image: Crack the Core Vol 2, p. 261.*
+*CTC2 p261*
 
 > [!tip] Crack the Core
-> Superficial vs deep lobe sets the surgical approach. A second landmark: draw a line from the outer surface of the **posterior digastric belly** to the outer surface of the **mandibular ramus**. Lateral is superficial; medial is deep.
+> Lobe sets surgical approach. Alt landmark: line from lateral posterior digastric belly to lateral mandibular ramus; lateral = superficial, medial = deep
 
-### Two normal variants that fool people
-
-- **Stafne bone cavity:** the submandibular gland scallops the inner cortex near the mandibular angle. It is not a lytic lesion.
-- **Mylohyoid boutonnière:** a normal gap in the mylohyoid that lets sublingual gland tissue bulge into the submandibular space and **mimic a mass**.
+**Normal variants**
+- **Stafne bone cavity**: submandibular gland scallops inner mandible at angle; not lytic lesion
+- **Mylohyoid boutonnière**: mylohyoid gap → sublingual tissue herniates into submandibular space; mimics mass
 
 ---
 
-## Benign salivary neoplasms (about 3 min)
+## Benign salivary neoplasms
 
-With the lobes and landmarks in place, the two common benign tumors. **Pleomorphic adenoma** is a single, very T2-bright, strongly enhancing mass. **Warthin tumor** is a heterogeneous, weakly enhancing, partly cystic mass in the **parotid tail**, often on **both sides**.
+**Pleomorphic adenoma (benign mixed tumor)**
+- Most common tumor of major and minor glands; parotid most often; **90% superficial lobe**
+- MRI: well defined, bosselated, **very T2 bright**, strong enhancement; large → heterogeneous
+- Risk of carcinoma ex PA → superficial parotidectomy
+
+**Warthin tumor**
+- 2nd most common benign parotid tumor; elderly man, **smoker**
+- Heterogeneous, **weak enhancement**, ± complicated cystic parts
+- Up to 20% bilateral/multifocal (CTC ~15%) = most common multifocal/bilateral parotid neoplasm; **parotid tail**
+- Malignant change rare
 
 > [!tip] Crack the Core
-> **Warthin tumor is hot on Tc-99m pertechnetate**; it is essentially the only parotid tumor that is (the very rare oncocytoma is the other). It also **occurs only in the parotid**.
-
-### The pair people mix up: pleomorphic adenoma vs Warthin
+> Warthin = **hot on Tc-99m pertechnetate** (only other: rare oncocytoma); **parotid only**
 
 | | Pleomorphic adenoma | Warthin |
 | --- | --- | --- |
-| Patient | Middle-aged woman | Older man, smoker |
-| Where | Any gland, usually parotid | **Parotid only**, tail |
-| How many | One | Often several or bilateral |
-| MRI | Very T2 bright, strong enhancement | Mixed, weak enhancement, cysts |
+| Patient | Middle-aged woman | Elderly male smoker |
+| Site | Any gland, mostly parotid | Parotid only, tail |
+| Number | Single | Bilateral/multifocal up to 20% |
+| MRI | Very T2 bright, strong enhancement | Heterogeneous, weak enhancement, cysts |
 | Pertechnetate | Cold | **Hot** |
-| Turns malignant | Yes | Rarely |
+| Malignant change | Yes | Rare |
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: glands
 
-### Three glands side by side
-
-| Image | Gland | What gives it away |
+| Image | Gland | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p261 d1 crop.jpg\|240]] | **Parotid** | Behind the ramus; **Stensen duct** opens in the cheek opposite the upper second molar; intraglandular nodes. |
-| — | **Submandibular** | Wraps around the **back edge of the mylohyoid**, partly in the floor of the mouth and mostly in the neck. **Wharton duct** opens beside the frenulum. Most stones. |
-| — | **Sublingual** | Anterior floor of the mouth. Drains by many small **Rivinus ducts**, sometimes joining a **Bartholin duct** into Wharton. |
+| ![[CTC2 p261 d1 crop.jpg\|240]] | **Parotid** | Behind ramus; Stensen opens opposite upper 2nd molar; intraglandular nodes |
+| — | **Submandibular** | Wraps posterior free edge of mylohyoid; Wharton opens by frenulum; most stones |
+| — | **Sublingual** | Anterior floor of mouth; Rivinus ducts ± Bartholin duct into Wharton |
 
-*Image: Crack the Core Vol 2, p. 261.*
+## Lookalikes: bright or cystic parotid mass
 
-### Cystic or bright parotid masses
-
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p790 fig1 crop.jpg\|240]] | **Pleomorphic adenoma** | Single, **very T2 bright**, bosselated, **enhances strongly**; superficial lobe in 90%. |
-| — | **Warthin tumor** | Elderly male smoker; **tail of the parotid**; heterogeneous with **weak enhancement** and cystic parts; up to 20% bilateral or multifocal. |
-| — | **Low-grade mucoepidermoid carcinoma** | **Identical to a pleomorphic adenoma** on MRI: well defined, T2 bright, enhancing. Biopsy decides. |
-| ![[CR p792 fig1.jpg\|240]] | **HIV lymphoepithelial lesions** | **Many** rim-enhancing cysts in **both** parotids (arrows), plus neck nodes. |
-| ![[CR p794 fig2.jpg\|240]] | **First branchial cleft cyst** | One simple, **very T2-bright** cyst at the **edge of the parotid** near the ear (arrow), no solid enhancing part. |
+| ![[CR p790 fig1 crop.jpg\|240]] | **Pleomorphic adenoma** | Single, very T2 bright, bosselated, strong enhancement |
+| — | **Warthin** | Older male smoker, tail, weak enhancement, cysts, bilateral |
+| — | **Low-grade mucoepidermoid** | Identical to PA on MRI → biopsy |
+| ![[CR p792 fig1.jpg\|240]] | **HIV lymphoepithelial lesions** | Many rim-enhancing cysts, both parotids, + neck nodes |
+| ![[CR p794 fig2.jpg\|240]] | **1st branchial cleft cyst** | Single simple T2-bright cyst at parotid margin, infra-auricular; no enhancing solid part |
 
-*Images: Core Radiology 2e, pp. 790, 792, 794.*
+*CR 2e pp790, 792, 794*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 2 cm mass sits in the palate. Is it more likely benign or malignant than the same mass in the parotid?
-> **More likely malignant.** Minor salivary glands are small, so their tumors skew malignant.
+> [!question]- 2 cm palatal mass vs same in parotid: which more likely malignant?
+> Palate (minor gland)
 
-> [!question]- On an axial MRI you can't see the facial nerve. Which structure marks the plane between superficial and deep lobes?
-> **The retromandibular vein**, just medial to the nerve.
+> [!question]- Facial nerve not visible. Landmark between lobes?
+> Retromandibular vein (just medial to nerve)
 
-> [!question]- Why can the parotid, but not the submandibular gland, host a metastasis from a scalp melanoma?
-> **It is the only salivary gland with intraglandular lymph nodes.**
+> [!question]- Why can parotid, not submandibular, harbor scalp SCC nodal mets?
+> Only salivary gland with intraglandular nodes
 
-> [!question]- A 70-year-old smoker has masses in both parotid tails that light up on a pertechnetate scan. Diagnosis?
-> **Bilateral Warthin tumors**, the commonest multifocal or bilateral parotid neoplasm.
+> [!question]- Elderly smoker, masses in both parotid tails, hot on pertechnetate?
+> Bilateral Warthin tumors
 
-> [!question]- A well-defined, very T2-bright, enhancing parotid mass. Which malignancy can look exactly the same?
-> **Low-grade mucoepidermoid carcinoma.**
+> [!question]- Well-defined, very T2-bright, enhancing parotid mass. Malignant mimic?
+> Low-grade mucoepidermoid carcinoma
 
-> [!question]- Why does the surgeon insist on removing a pleomorphic adenoma in one piece?
-> **Spilled tumor seeds many recurrent nodules**, and the tumor carries a risk of malignant change.
-
-Want more? Read the full [[Head & Neck - Salivary glands#1. Anatomy of the salivary glands|salivary anatomy]] and [[Head & Neck - Salivary glands#2. Benign salivary neoplasms|benign neoplasms]] sections, or go on to [[Head & Neck - Salivary glands#3. Malignant salivary neoplasms|malignant salivary neoplasms]].
+> [!question]- Why remove pleomorphic adenoma intact?
+> Spill → multinodular recurrence; also malignant transformation risk

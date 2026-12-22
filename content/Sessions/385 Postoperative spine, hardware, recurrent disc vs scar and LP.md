@@ -7,194 +7,184 @@ id: M299
 system: Spine
 topics: ["Overview and fusion hardware complications", "Adjacent segment degeneration and recurrent disc herniation vs scar", "Failed back surgery syndrome (CTC) and lumbar puncture, myelography, and blood patch (ctc)"]
 parts: [B684, B685, B686]
-minutes: 18
+minutes: 12
 knowledge: "[[Spine - Postoperative spine imaging]]"
 done: false
 tags: [radiology/session, radiology/spine]
 ---
 
-# Spine: Postoperative spine, hardware, recurrent disc vs scar and LP
+# Spine: Postoperative spine, hardware, recurrent disc vs scar, LP
 
-⏱ about 18 minutes · Session 385 of 398 · Fri Jun 16, 2028 · Full notes: [[Spine - Postoperative spine imaging#1. Overview|Overview]] · [[Spine - Postoperative spine imaging#2. Fusion hardware complications|Hardware complications]] · [[Spine - Postoperative spine imaging#3. Adjacent segment degeneration|Adjacent segment degeneration]] · [[Spine - Postoperative spine imaging#4. Recurrent disc herniation vs scar|Recurrent disc vs scar]] · [[Spine - Postoperative spine imaging#5. Failed back surgery syndrome (CTC)|Failed back surgery]] · [[Spine - Postoperative spine imaging#6. Lumbar puncture, myelography, and blood patch (CTC)|Lumbar puncture]]
+Session 385 of 398 · Fri Jun 16, 2028 · ~12 min · Notes: [[Spine - Postoperative spine imaging#1. Overview|Overview]] · [[Spine - Postoperative spine imaging#2. Fusion hardware complications|Hardware complications]] · [[Spine - Postoperative spine imaging#3. Adjacent segment degeneration|Adjacent segment degeneration]] · [[Spine - Postoperative spine imaging#4. Recurrent disc herniation vs scar|Recurrent disc vs scar]] · [[Spine - Postoperative spine imaging#5. Failed back surgery syndrome (CTC)|Failed back surgery]] · [[Spine - Postoperative spine imaging#6. Lumbar puncture, myelography, and blood patch (CTC)|Lumbar puncture]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-Five years after a lumbosacral fusion, a patient has new low back pain. Coronal CT:
+**Case 1.** Coronal CT, instrumented lumbosacral fusion.
 
 ![[CR p906 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Look at the lowest pair of screws. What surrounds them?
-2. What does that mean?
-3. What else can look exactly the same?
-4. Why is CT better than radiographs here?
+Around the S1 screws? Meaning? Mimic? Best modality?
 
-> [!success]- Answer (tap to open)
-> **Loosening of both S1 screws.**
-> 1. A **dark rim of lucency** along the upper edge of each S1 screw (arrows).
-> 2. The bone around the screw has resorbed: the screw is **loose**.
-> 3. **Infection** can make the same halo, so correlate with the clinical picture.
-> 4. CT shows the thin lucent rim around metal much more clearly.
+> [!success]- Answer
+> **Bilateral S1 screw loosening**
+> - Lucency along superior aspects of both S1 screws (arrows)
+> - Lucent halo = loosening
+> - Mimic: infection
+> - CT best for peri-screw lucency
 >
-> *Image: Core Radiology 2e, p. 906*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/pedicle-screw-loosening)
+> *CR 2e p906* · [Radiopaedia](https://radiopaedia.org/cases/pedicle-screw-loosening)
 
-### Case 2
-
-Leg pain comes back months after an L5–S1 discectomy. Axial T1 after contrast at L5–S1:
+**Case 2.** Post-discectomy; axial post-contrast T1 at L5–S1.
 
 ![[CR p907 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe how the tissue in the front of the canal enhances.
-2. Recurrent disc or scar?
-3. Why couldn't you answer this without contrast?
-4. Why does the distinction matter?
+Enhancement? Disc or scar? Why contrast? Why it matters?
 
-> [!success]- Answer (tap to open)
-> **Recurrent disc herniation.**
-> 1. The protrusion enhances **only around its edge** (arrows); its center stays dark.
-> 2. **Recurrent disc.** Disc material doesn't enhance, or shows just a thin rim. Scar would enhance **all the way through**.
-> 3. On plain T1, disc and scar have the **same intermediate signal**.
-> 4. A recurrent disc **can be operated on again**; scar can't.
+> [!success]- Answer
+> **Recurrent disc herniation**
+> - Peripheral rim enhancement only (arrows)
+> - Disc: none or thin rim; scar: homogeneous
+> - Pre-contrast T1: both intermediate
+> - Recurrent disc re-operable; scar not
 >
-> *Image: Core Radiology 2e, p. 907*
+> *CR 2e p907*
 
 ---
 
-## The one idea (about 1 min)
+## Overview
 
-**Know what the surgeon was trying to do, and you know what to look for.** Spine operations do one or more of three jobs:
-
-- **Stabilize and fuse** (trauma, scoliosis): check for broken hardware, screw position, lucency around screws, and whether the fusion mass is healing.
-- **Decompress** (disc and degenerative disease): look for a cause of returning pain, such as recurrent disc, scar, arachnoiditis, adjacent segment degeneration, or infection.
-- **Remove a lesion** (tumor): look for **recurrence**.
-
-Remember too that a **fused spine fractures more easily**, because stress piles up at the ends of the rigid segment. And when the patient comes back for a myelogram or LP, the procedure has its own short checklist.
+- Fusion (trauma, scoliosis) → hardware fracture, screw position, peri-screw lucency, fusion healing
+- Decompression (disc/degenerative) → recurrent disc, scar, arachnoiditis, adjacent segment degeneration, infection
+- Lesion excision (tumor) → recurrence
+- Fused spine fractures more easily (stress at segment ends)
 
 ---
 
-## Fusion hardware and adjacent segment degeneration (about 2 min)
+## Fusion hardware, adjacent segment
 
-The hardware failures (loosening, fracture, malposition) are in the first lookalike table. The other late fusion problem is the level next door: once a level is fused, the level **next to it** takes on extra motion and wears out faster, at roughly **3% a year**. Weak paraspinal muscles add to the risk.
+| Finding | Meaning |
+| --- | --- |
+| Lucent rim around screw | Loosening (or infection) |
+| Broken screw/rod | Failure; motion at non-healed fusion |
+| Tip in canal/foramen/anterior | Malposition |
+| New degeneration above/below | Adjacent segment degeneration |
+
+- Adjacent segment: ~3%/yr; poor paraspinal muscles ↑ risk
 
 > [!tip] Crack the Core
-> When a fusion fails over time, the level **above** it is usually the one that wears out. This is mostly a lumbar problem; the thoracic spine barely moves, so it rarely happens there.
+> Level above fusion usually fails; lumbar > cervical; thoracic rare (little motion)
 
 ---
 
-## Recurrent disc vs scar (about 2 min)
+## Recurrent disc vs scar
 
-After a discectomy, **give gadolinium**. The rule is short: **scar lights up evenly; disc doesn't (or only at its rim).**
-
-> [!tip] Crack the Core
-> This is a classic "this vs that." Before contrast, scar and leftover disc are **indistinguishable**. After contrast, **scar enhances and disc doesn't**. That is the whole answer.
-
-### What the recurrent disc looks like on T2
+| | Recurrent disc | Epidural scar |
+| --- | --- | --- |
+| Pre-contrast T1 | Intermediate | Intermediate |
+| Post-contrast | None / thin rim | Homogeneous (incl. delayed) |
+| Mass effect | Pushes sac/root | Retracts sac |
+| Location | Disc level, contiguous | Posterior, surgical bed |
+| Rx | Re-operable | Not surgical |
 
 ![[CR p907 fig2.jpg|520]]
 
-Same patient as Case 2, sagittal T2: a **mixed but mostly bright** protrusion at L5–S1 (arrows) pressing toward the sac. T2 alone can't settle disc vs scar; the contrast image did.
+- Same patient, sagittal T2: heterogeneous, mostly bright L5–S1 protrusion (arrows)
 
-*Image: Core Radiology 2e, p. 907.*
-
----
-
-## Failed back surgery syndrome (about 2 min)
-
-**FBSS** is pain that persists or returns after disc surgery, in roughly **40%** of patients by Crack the Core's figure. Run through the imaging causes: **recurrent disc, scar, arachnoiditis, adjacent segment degeneration, and a conjoined root** that was mistaken for a fragment (all in the second lookalike table).
+*CR 2e p907*
 
 > [!tip] Crack the Core
-> **Arachnoiditis** has two looks to memorize: **clumped roots** and the **empty thecal sac** (roots stuck to the walls). Enhancement of the roots is **expected for the first 6 weeks** after surgery; after that, think inflammation or infection.
+> Scar vs disc: identical pre-contrast; scar enhances, disc does not
+
+---
+
+## Failed back surgery syndrome
+
+- Persistent/recurrent pain after disc surgery, ~40% (CTC)
+- Causes: recurrent disc, epidural fibrosis, arachnoiditis (~10–15% of surgeries), adjacent segment degeneration, conjoined root mistaken for fragment
 
 > [!tip] Crack the Core
-> The conjoined root is the **most common nerve root anomaly**. Spotting it before surgery saves a patient from an operation on a normal structure.
+> Arachnoiditis: clumped roots, empty thecal sac; root enhancement normal for 6 wk post-op
+
+> [!tip] Crack the Core
+> Conjoined root = commonest root anomaly; asymmetric anterolateral sac corner on axial T1
 
 ---
 
-## Lumbar puncture, myelography and blood patch (about 3 min)
+## LP, myelography, blood patch
 
-Know what to **hold**, **where to enter**, and how to **prevent and treat the post-puncture headache**.
+- Absolute CI: ↑ICP/obstructed CSF, bleeding diathesis; myelogram: iodinated contrast allergy
+- Relative: entry-site infection/hematoma/scar; myelogram within a week, seizures
+- Hold: warfarin 4–5 d, clopidogrel 7 d, LMWH 12 h, heparin 2–4 h (normal PTT); **aspirin/NSAIDs OK**
+- Fluoro LP indications: severe spondylosis, post-surgical, habitus; myelogram if MRI contraindicated
+- L2–L3 or L3–L4, just off midline; below conus (~L1–L2; low conus → go lower)
+- Aspirate before injecting; needle drifts away from bevel
+- Contrast should flow away and outline cauda equina; pooling/tracking = subdural or epidural
 
-### Lumbar puncture in five facts
+> [!tip] Crack the Core
+> Aspirin, NSAIDs need not stop; clopidogrel 7 d, warfarin 4–5 d, LMWH 12 h
 
-- **Hold:** warfarin 4–5 days, clopidogrel 7 days, LMWH 12 hours, heparin 2–4 hours with a normal PTT. **Aspirin and NSAIDs can continue.**
-- **Don't puncture** with raised intracranial pressure or blocked CSF flow, a bleeding disorder, or (for myelography) an iodinated contrast allergy.
-- **Enter at L2–L3 or L3–L4**, just off midline, and **stay below the conus** (normally ending near L1–L2). If the conus is low, go lower.
-- **Aspirate before you inject.** The needle drifts away from its bevel, so turn the bevel opposite the way you want to steer.
-- On a myelogram, contrast should **run freely away from the tip and outline the roots**. Pooling at the tip, or tracking along the back or side of the sac, means you are **subdural or epidural**.
+> [!tip] Crack the Core
+> Check for low-lying conus before puncture
 
-### Post-dural puncture headache
+**PDPH**
+- CSF leak → intracranial hypotension; bilateral, worse upright, better supine, worse straining; 24–48 h
+- Prevent: small needle (25 G; 22 G for diagnostic LP), non-cutting, stylet back before withdrawal, bevel parallel to dural fibers
+- Blood patch: 3–20 mL autologous after ~72 h conservative; ≥2 attempts before surgery
+- Severe/atypical → head CT (subdural)
 
-A leak of CSF lowers intracranial pressure. The headache affects both sides, **gets worse sitting or standing and better lying flat**, and usually starts **1–2 days** after the puncture. Lower the risk with a **small, non-cutting needle**, the **bevel parallel to the dural fibers**, and the **stylet replaced before withdrawal**. If it lasts despite about 3 days of conservative care, give an **epidural blood patch** (3–20 mL of the patient's own blood). Severe or unusual symptoms need a **head CT** to look for a subdural hematoma.
+> [!tip] Crack the Core
+> Prevent PDPH: bevel parallel, small non-cutting needle, stylet in before withdrawal
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: after fusion
 
-### What goes wrong after fusion
-
-Cover the right two columns and name the complication from the image or clue, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p906 fig1.jpg\|240]] | **Screw loosening** | **Lucent halo** hugging the screw (arrows). Best on CT. Infection is the lookalike. |
-| ![[CR p906 fig2.jpg\|240]] | **Screw fracture** | Lateral film: one S1 screw is **snapped across its shaft** (arrow). Often from motion at a fusion that never healed. |
-| — | **Malpositioned screw** | Screw tip ending in the **canal, the foramen, or out the front** of the vertebral body. |
-| ![[CR p906 fig4.jpg\|240]] | **Adjacent segment degeneration** | Lateral film after L4–L5 fusion: the **L3–L4 disc above** has lost height, with sclerosis, small spurs and retrolisthesis (arrows). Eleven years earlier it was normal. |
+| ![[CR p906 fig1.jpg\|240]] | **Loosening** | Peri-screw lucent halo (arrows) |
+| ![[CR p906 fig2.jpg\|240]] | **Screw fracture** | S1 screw broken (arrow) |
+| — | **Malposition** | Tip in canal, foramen, anterior |
+| ![[CR p906 fig4.jpg\|240]] | **Adjacent segment degeneration** | L3–L4 above L4–L5 fusion: height loss, sclerosis, spurs, retrolisthesis |
 
-*Images: Core Radiology 2e, p. 906.*
+## Lookalikes: pain after disc surgery
 
-### Causes of pain after disc surgery
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p907 fig1.jpg\|240]] | **Recurrent or residual disc** | Mass **at the disc level**, continuous with the disc; **no enhancement** or only a thin rim. Tends to **push** on the sac or root. |
-| — | **Epidural scar (fibrosis)** | Tissue that enhances **evenly**, also on delayed images; usually **behind** the sac in the surgical bed, and tends to **pull** the sac toward it. |
-| — | **Arachnoiditis** | Roots **clumped** into cords or a single central band, or plastered to the wall (**empty sac**). Follows about 10–15% of spine operations. |
-| — | **Adjacent segment degeneration** | New wear at the level **next to a fusion** (image above). |
-| — | **Conjoined nerve root** | Two roots in one dural sleeve; on axial T1 the **front corner of the sac is asymmetric**. Resected as a "disc," it leaves the patient no better. |
+| ![[CR p907 fig1.jpg\|240]] | **Recurrent disc** | Rim enhancement only |
+| — | **Scar** | Homogeneous enhancement, posterior, retracts sac |
+| — | **Arachnoiditis** | Clumped roots / empty sac |
+| — | **Conjoined root** | Asymmetric sac corner |
 
-*Image: Core Radiology 2e, p. 907.*
-
----
-
-## Check yourself (about 3 min)
-
-> [!question]- A lateral film of a lumbar fusion shows a screw broken in two. What usually lies behind this?
-> **Ongoing motion at a fusion that hasn't healed.** The metal fatigues and breaks.
-
-> [!question]- After a tumor resection from the spine, what is the main thing you look for on follow-up?
-> **Recurrence.**
-
-> [!question]- A dark rim surrounds a pedicle screw on CT, and the patient has a fever. What's on your differential?
-> **Loosening or infection.** They look the same, so the clinical picture decides.
-
-> [!question]- After a discectomy, uniformly enhancing tissue sits behind the thecal sac and draws it backward. Diagnosis, and is it surgical?
-> **Epidural fibrosis (scar).** Not a surgical lesion.
-
-> [!question]- About how fast does the level next to a fusion degenerate?
-> **About 3% per year**, usually the level above.
-
-> [!question]- Why is the thoracic spine rarely affected by adjacent segment degeneration?
-> **It moves very little**, so there is little extra motion to transfer.
-
-> [!question]- A patient on aspirin is booked for a fluoroscopic LP. Does the aspirin need to be stopped?
-> **No.** Aspirin and NSAIDs are fine; clopidogrel is held for 7 days.
-
-> [!question]- Months after back surgery, axial T2 shows the roots stuck to the walls of the sac and nothing in its center. Diagnosis?
-> **Arachnoiditis**, the empty thecal sac sign.
-
-> [!question]- Two days after an LP, a headache vanishes when the patient lies down and persists after 3 days of fluids and caffeine. Next step?
-> **Epidural blood patch.**
+*CR 2e pp906–907*
 
 ---
 
-Want more? Read the full [[Spine - Postoperative spine imaging#2. Fusion hardware complications|hardware]], [[Spine - Postoperative spine imaging#4. Recurrent disc herniation vs scar|recurrent disc vs scar]], [[Spine - Postoperative spine imaging#5. Failed back surgery syndrome (CTC)|failed back surgery]] and [[Spine - Postoperative spine imaging#6. Lumbar puncture, myelography, and blood patch (CTC)|lumbar puncture]] sections, or try the [[Spine - Postoperative spine imaging#7. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Broken fusion screw: usual cause?
+> Motion at a non-healed fusion
+
+> [!question]- Follow-up after spinal tumor resection: look for?
+> Recurrence
+
+> [!question]- Peri-screw lucency + fever?
+> Loosening vs infection
+
+> [!question]- Post-discectomy, homogeneously enhancing tissue behind sac, retracting it?
+> Epidural scar; not surgical
+
+> [!question]- Adjacent segment degeneration rate?
+> ~3%/yr, usually level above
+
+> [!question]- Aspirin before fluoro LP?
+> Continue
+
+> [!question]- Roots stuck to sac walls, empty center?
+> Arachnoiditis
+
+> [!question]- Positional headache 2 d post-LP, persists after 3 d conservative care?
+> Epidural blood patch

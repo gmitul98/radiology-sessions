@@ -7,181 +7,178 @@ id: M273
 system: Head & Neck
 topics: ["Otosclerosis, third windows, and labyrinthitis", "Cerebellopontine angle and IAC masses"]
 parts: [B290, B291]
-minutes: 15
+minutes: 12
 knowledge: "[[Head & Neck - Temporal bone and skull base]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Otosclerosis, third windows, labyrinthitis and CPA masses
+# Head & Neck: Otosclerosis, third windows, labyrinthitis, CPA masses
 
-⏱ about 15 minutes · Session 260 of 398 · Fri Dec 17, 2027 · Full notes: [[Head & Neck - Temporal bone and skull base#7. Otosclerosis, third windows, and labyrinthitis|Otosclerosis and labyrinthitis]] · [[Head & Neck - Temporal bone and skull base#8. Cerebellopontine angle and IAC masses|CPA and IAC masses]]
+Session 260 of 398 · Fri Dec 17, 2027 · ~12 min · Notes: [[Head & Neck - Temporal bone and skull base#7. Otosclerosis, third windows, and labyrinthitis|Otosclerosis and labyrinthitis]] · [[Head & Neck - Temporal bone and skull base#8. Cerebellopontine angle and IAC masses|CPA and IAC masses]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A 32-year-old woman has slowly worsening conductive hearing loss in both ears. Axial noncontrast CT of the right temporal bone:
+**Case 1.** Axial noncontrast CT, right temporal bone.
 
 ![[CR p824 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is abnormal just in front of the oval window?
-2. Name the diagnosis and its subtype.
-3. Where else should you look before you sign off?
+Abnormality anterior to oval window? Dx and subtype? Where else to look?
 
-> [!success]- Answer (tap to open)
-> **Fenestral otospongiosis (otosclerosis).**
-> 1. The normally dense bone **in front of the oval window** is **lucent** (yellow arrow), at the **fissula ante fenestram** (red arrow).
-> 2. **Fenestral** type, the more common one. The spongy bone fixes the **stapes footplate**, so hearing loss starts **conductive**.
-> 3. **Around the cochlea** (retrofenestral disease adds sensorineural loss) and **the other ear** (bilateral in about 85%).
+> [!success]- Answer
+> **Fenestral otospongiosis (otosclerosis)**
+> - Yellow arrow: lucent bone anterior to oval window; red arrow: **fissula ante fenestram**
+> - Fenestral = more common; fixes **stapes footplate** → conductive loss
+> - Check **around cochlea** (retrofenestral → SNHL) and **other ear** (bilateral 85%)
 >
-> *Image: Core Radiology 2e, p. 824*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/fenestral-otosclerosis-9)
+> *CR 2e p824* · [Radiopaedia](https://radiopaedia.org/cases/fenestral-otosclerosis-9)
 
-### Case 2
-
-A 40-year-old has left facial twitching. Axial MRI: T2 (top left), ADC map (top right), and DWI (bottom):
+**Case 2.** Axial MRI: T2 (top left), ADC (top right), DWI (bottom).
 
 ![[CR p828 fig1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. How does the left CPA lesion compare with CSF on T2?
-2. What do the ADC and DWI show?
-3. Name the diagnosis, and the cyst it is most often confused with.
+T2 vs CSF? ADC/DWI? Dx and main mimic?
 
-> [!success]- Answer (tap to open)
-> **Epidermoid cyst of the left CPA.**
-> 1. A **lobulated** lesion (arrows) that is about **as bright as CSF** on T2 and wraps around nearby structures.
-> 2. **Dark on ADC, bright on DWI**: restricted diffusion.
-> 3. Epidermoids grow from ectodermal rests by shedding keratin. They also **fail to null on FLAIR**. The mimic is an **arachnoid cyst**, which follows CSF on every sequence, nulls on FLAIR, and doesn't restrict. Post-op DWI finds residual tumor.
+> [!success]- Answer
+> **Epidermoid cyst, left CPA**
+> - Lobulated, CSF-like on T2 (arrows); insinuates around structures
+> - ADC dark, DWI bright → **restricted diffusion**
+> - Ectodermal rests, keratin shedding; **doesn't null on FLAIR**
+> - Mimic: **arachnoid cyst** (CSF on all sequences, nulls on FLAIR, no restriction)
+> - Post-op DWI → residual tumor
 >
-> *Image: Core Radiology 2e, p. 828*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/epidermoid-cyst-cerebellopontine-angle-1)
+> *CR 2e p828* · [Radiopaedia](https://radiopaedia.org/cases/epidermoid-cyst-cerebellopontine-angle-1)
 
 ---
 
-## The one idea (about 1 min)
+## Otosclerosis, third windows, labyrinthitis
 
-Follow the hearing pathway inward. The inner ear is a fluid system with **two windows**: the stapes pushes in at the oval window and the round window lets the pressure out. Disease that **stiffens a window** (otosclerosis at the oval window, round window occlusion) causes **conductive** loss. A **new hole**, such as superior canal dehiscence, is a **third window** that leaks sound energy and lets sound stir the balance organ. Labyrinthitis affects the fluid itself. Then the nerve leaves through the **IAC** into the angle, where three lesions cover most masses: **vestibular schwannoma (over 75%)**, **meningioma (10–15%)** and **epidermoid (about 5%)**, told apart at the **porus acousticus** and on DWI.
+**Otospongiosis (otosclerosis)**
+- Otic capsule dysplasia; dense bone → **spongy, lucent** bone (active); later re-densifies
+- Young/middle-aged **woman**; **bilateral 85%**; conductive early → mixed
+- **Fenestral** (more common): fissula ante fenestram, anterior to oval window; fixes stapes
+- **Retrofenestral (cochlear):** lucency around cochlea ± vestibule, canals, IAC; adds **SNHL**; red promontory = **Schwartze sign**
+- CT = test
+- Cochlear demineralization DDx: otosclerosis; **OI** (child); **fibrous dysplasia** (young adult); **Paget** (older adult)
 
 > [!tip] Crack the Core
-> **Conductive hearing loss in an adult woman means otosclerosis.** Retrofenestral disease is **bilateral and symmetric** almost every time. Treatment is **stapedectomy** with a prosthesis, or a cochlear implant.
+> Conductive loss in adult woman = otosclerosis; retrofenestral bilateral, symmetric ~100%; Rx fluoride (controversial), **stapedectomy** + prosthesis, or cochlear implant
 
----
+**Round window occlusion**
+- Inflammatory tissue, bone lesion, **high-riding jugular bulb**, congenital absence → conductive loss
 
-## Otosclerosis, third windows and labyrinthitis (about 4 min)
-
-### Otosclerosis
-
-- **Fenestral** (commoner): lucent bone at the fissula ante fenestram in front of the oval window; it fixes the stapes footplate and gives **conductive** loss.
-- **Retrofenestral**: lucency **around the cochlea**, adding **sensorineural** loss. A red promontory on otoscopy is the **Schwartze sign**.
-- Bilateral in about 85%, so always check the other ear.
-
-**Cochlear demineralization by age:** otosclerosis; **osteogenesis imperfecta** (child); **fibrous dysplasia** (young adult); **Paget** (older adult).
-
-### Superior canal dehiscence
-
-The bone roof over the superior semicircular canal is **missing**, creating a third window. Sound or pressure brings on vertigo (**Tullio phenomenon**). Look on **coronal or oblique reformats parallel to the superior canal**.
-
-### Labyrinthitis in three stages
-
-1. **Acute:** enhancement only; fluid still normal on T2.
-2. **Fibrous:** fluid turns **dark on T2**, mild enhancement.
-3. **Ossificans:** bone in the lumen; dark on T2, no enhancement. **CT is best** to show it.
-
-Spread from otomastoiditis is usually one-sided; **bacterial meningitis gives bilateral** labyrinthitis. The main mimic of acute labyrinthitis is an **intralabyrinthine schwannoma**, whose enhancement is **focal and discrete**, a filling defect on T2.
+**Superior canal dehiscence**
+- Missing bone over superior canal = **third window**
+- Conductive loss + sound-induced vertigo (**Tullio**)
+- Coronal/oblique reformats **parallel to the canal**
 
 > [!tip] Crack the Core
-> **Cochlear calcification is a relative contraindication to a cochlear implant**, so report ossificans promptly in a deaf child after meningitis.
+> SSCD = Aunt Minnie; "noise-induced vertigo"/Tullio; CTC links to chronic ↑ ICP
 
----
-
-## Cerebellopontine angle and IAC masses (about 4 min)
-
-From the labyrinth, the nerves run through the IAC into the angle.
-
-- **Vestibular schwannoma:** grows into the IAC and **widens the porus**, the "ice cream cone". Strong, heterogeneous enhancement; cystic when large; calcification rare.
-- **Meningioma:** broad dural base with a **dural tail**, homogeneous enhancement, calcified in about 20%, **hyperostosis**; usually **leaves the porus alone**. It can reach into Dorello canal and wrap the basilar artery.
-- **Epidermoid:** CSF-like on T2 but **restricts diffusion** and fails to null on FLAIR.
-- **Arachnoid cyst:** matches CSF on **all** sequences.
+**Labyrinthitis**
+- Viral most often; otomastoiditis → unilateral; **bacterial meningitis → bilateral**
+- **Acute:** labyrinthine enhancement only; T2 fluid normal
+- **Fibrous:** T2 **dark**, mild enhancement
+- **Ossificans:** calcified lumen; T2 dark, no enhancement; **CT best**
+- Mimic: **intralabyrinthine schwannoma** (focal, discrete enhancement; T2 filling defect)
 
 > [!tip] Crack the Core
-> **Bilateral vestibular schwannomas mean NF2.** Epidermoid vs arachnoid cyst: **the epidermoid restricts, the arachnoid cyst doesn't.**
+> Ossificans: childhood meningitis (~2–18 mo) + SNHL; cochlear calcification = **relative contraindication to cochlear implant**
 
-### Others in the angle
-
-- **IAC lipoma:** the reason for a **non-contrast T1**; fat-saturates; CN VIII often runs through it.
-- **Trigeminal schwannoma** can reach into **Meckel cave**.
-- **Ependymoma** squeezes out the **foramen of Luschka**.
-- **Aneurysm:** avid "mass" with **flow voids and pulsation artifact**; confirm on CTA or MRA.
-- Intra-axial tumors growing outward (hemangioblastoma, glioma) and petrous bone tumors can also present here.
+| | Acute | Fibrous | Ossificans | Intralabyrinthine schwannoma |
+| --- | --- | --- | --- | --- |
+| T2 fluid | Normal | Dark | Dark | Focal defect |
+| Enhancement | Diffuse | Mild | None | Focal |
+| CT | Normal | Normal | Bone in lumen | Normal |
 
 ---
 
-## Lookalikes (about 4 min)
+## CPA and IAC masses
 
-### The otic capsule
+- CPA: pons, cerebellum, posterior petrous bone; CN V, VII, VIII, AICA
+- **Vestibular schwannoma (over 75%):** 5th–7th decade; NF2 → 2nd decade, bilateral; T2 bright; avid heterogeneous enhancement; cystic when large; **ice cream cone**; **widens porus**; calcs rare
+- **Meningioma (10–15%):** dural tail, hyperostosis, calcs ~20%, homogeneous; porus usually normal
+- **Epidermoid (~5%):** CSF-like CT/T1/T2; doesn't null FLAIR; **restricts**; rare T1-bright "white epidermoid"
+- **Arachnoid cyst:** CSF on all sequences
+- Trigeminal schwannoma → **Meckel cave**
 
-Cover the right two columns and name the entity, then check.
+> [!tip] Crack the Core
+> Bilateral vestibular schwannomas = **NF2**
 
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p824 fig2.jpg\|240]] | **Retrofenestral otosclerosis** | Lucency **around the cochlea** (yellow) plus a fenestral focus (red). Adds sensorineural loss; a red promontory is the **Schwartze sign**. |
-| ![[CTC2 p245 d1 crop.jpg\|240]] | **Superior canal dehiscence** | Bone roof over the superior canal is **missing** (right) compared with normal (left). Sound-induced vertigo (**Tullio**). |
-| ![[CR p825 fig1.jpg\|240]] | **Acute labyrinthitis** | **Diffuse enhancement** of the inner ear (arrow); fluid still normal on T2. |
-| ![[CTC2 p242 d1 crop.jpg\|240]] | **Labyrinthitis ossificans** | **Bone filling the cochlear lumen** (right) vs a normal cochlea (left). Childhood meningitis; CT is best. |
-| — | **Intralabyrinthine schwannoma** | The main mimic of acute labyrinthitis: enhancement is **focal and discrete**, a filling defect on T2. |
-
-*Images: Core Radiology 2e, pp. 824–825; Crack the Core Vol 2, pp. 242, 245.*
-
-### The CPA mass
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p826 fig3.jpg\|240]] | **Vestibular schwannoma** | **Ice cream cone**: scoop against the cerebellopontine junction (yellow), cone in the IAC, **porus widened** (blue). |
-| ![[CR p826 fig2.jpg\|240]] | **Schwannoma, post-contrast** | Strong, **heterogeneous** enhancement extending into the canal (red); cystic when large; calcification rare. |
-| ![[CR p827 fig2.jpg\|240]] | **Meningioma** | Broad, **homogeneously** enhancing prepontine and CPA mass, reaching into the porus (red) and **Dorello canal** (green), and wrapping the basilar artery (blue). |
-| — | **Arachnoid cyst** | Matches CSF on **all** sequences, including FLAIR and DWI. |
-| — | **Aneurysm** | Avid "mass" with **flow voids and pulsation artifact**; confirm on CTA or MRA. |
-
-*Images: Core Radiology 2e, pp. 826–827.*
+> [!tip] Crack the Core
+> Epidermoid restricts, arachnoid cyst doesn't; dermoid = fat; rupture → chemical meningitis, fat droplets
 
 | | Schwannoma | Meningioma |
 | --- | --- | --- |
-| Porus | **Widened** | Usually normal |
-| Shape | Centered on the IAC | Broad base, **dural tail** |
-| Calcium | Rare | About 20% |
-| Bone | Smooth remodeling | **Hyperostosis** |
+| Share | ~75% | ~10–15% |
+| Porus | Widened | Usually normal |
+| Shape | Ice cream cone, IAC-centered | Broad base, dural tail |
+| Enhancement | Heterogeneous, cysts | Homogeneous |
+| Calcs | Rare | ~20% |
+| Bone | Smooth remodeling | Hyperostosis |
+
+| | Epidermoid | Arachnoid cyst | Dermoid |
+| --- | --- | --- | --- |
+| T1/T2 | CSF | CSF | Fat |
+| FLAIR | Doesn't null | Nulls | — |
+| DWI | Restricts | No | — |
+| Site | Off midline, CPA | Anywhere | Usually midline |
+
+**Others**
+- **Aneurysm** (PICA, AICA, vertebral, basilar): avid "mass"; **flow voids, pulsation artifact** → CTA/MRA
+- **IAC lipoma:** why non-contrast T1; fat-sats; CN VIII through it (SNHL)
+- Exophytic intra-axial: hemangioblastoma, glioma; medulloblastoma lateral in older children/young adults
+- **Ependymoma:** through **foramen of Luschka**
+- Petrous tumors: chondrosarcoma, endolymphatic sac tumor
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: otic capsule
 
-> [!question]- A patient gets vertigo from loud sounds. Which reformat do you check, and for what?
-> **Coronal or oblique images parallel to the superior canal**, for **superior canal dehiscence**.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p824 fig2.jpg\|240]] | **Retrofenestral otosclerosis** | Cochlear capsule lucency (yellow) + fenestral focus (red) |
+| ![[CTC2 p245 d1 crop.jpg\|240]] | **SSCD** | No bone roof over superior canal (right) vs normal (left) |
+| ![[CR p825 fig1.jpg\|240]] | **Acute labyrinthitis** | Diffuse inner ear enhancement (arrow) |
+| ![[CTC2 p242 d1 crop.jpg\|240]] | **Labyrinthitis ossificans** | Bone filling cochlear lumen (right) |
+| — | **Intralabyrinthine schwannoma** | Focal discrete enhancement |
 
-> [!question]- The labyrinth enhances in one small, sharply defined spot. Labyrinthitis or schwannoma?
-> **Intralabyrinthine schwannoma.** Labyrinthitis enhancement is diffuse.
+*CR 2e pp824–825; CTC2 pp242, 245*
 
-> [!question]- A child deafened by meningitis is referred for an implant. What CT finding must you report?
-> **Labyrinthitis ossificans** (bone in the cochlea).
+## Lookalikes: CPA mass
 
-> [!question]- A CPA mass has a dural tail, calcification, and a normal-sized porus. Diagnosis?
-> **Meningioma.**
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p826 fig3.jpg\|240]] | **Vestibular schwannoma (T2)** | Scoop at CP junction (yellow), cone in IAC, widened porus (blue) |
+| ![[CR p826 fig2.jpg\|240]] | **Schwannoma (post-contrast)** | Heterogeneous enhancement into IAC (red) |
+| ![[CR p827 fig2.jpg\|240]] | **Meningioma** | Homogeneous prepontine/CPA mass; porus (red), Dorello canal (green), encased basilar (blue) |
+| — | **Arachnoid cyst** | CSF on all sequences |
+| — | **Aneurysm** | Flow voids, pulsation artifact |
 
-> [!question]- A CSF-like CPA lesion stays bright on FLAIR. What test confirms your suspicion?
-> **DWI**, which shows restriction in an epidermoid.
-
-> [!question]- A 20-year-old has enhancing masses in both IACs. Syndrome?
-> **NF2** (bilateral vestibular schwannomas).
+*CR 2e pp826–827*
 
 ---
 
-Want more? Read the full [[Head & Neck - Temporal bone and skull base#7. Otosclerosis, third windows, and labyrinthitis|otosclerosis and labyrinthitis]] and [[Head & Neck - Temporal bone and skull base#8. Cerebellopontine angle and IAC masses|CPA]] sections, or go on to [[Head & Neck - Temporal bone and skull base#9. Temporal bone fractures|temporal bone fractures]].
+## Check yourself
+
+> [!question]- Sound-induced vertigo: which reformat, looking for?
+> Coronal/oblique parallel to superior canal; SSCD
+
+> [!question]- Small sharply defined labyrinthine enhancement: labyrinthitis or schwannoma?
+> Intralabyrinthine schwannoma
+
+> [!question]- Child deaf after meningitis, implant planned: CT finding to report?
+> Labyrinthitis ossificans
+
+> [!question]- CPA mass, dural tail, calcs, normal porus?
+> Meningioma
+
+> [!question]- CSF-like CPA lesion bright on FLAIR: confirming sequence?
+> DWI (epidermoid restricts)
+
+> [!question]- Young adult, bilateral IAC enhancing masses?
+> NF2

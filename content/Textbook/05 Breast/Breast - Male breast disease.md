@@ -111,7 +111,7 @@ Enlargement of the male breast from **fat alone** (obesity). There is **no discr
 | Location | **Centered behind the nipple** | **Eccentric** to the nipple (or retracting it) |
 | Laterality | Often bilateral (asymmetric) | Unilateral |
 | Mammography | **Flame-shaped** density with fat | Irregular, dense, discrete mass |
-| Ultrasound | Vague fan-shaped hypoechoic area (nodular type can look scary) | Discrete irregular mass, angular or spiculated |
+| Ultrasound | Vague fan-shaped hypoechoic area (nodular type can mimic a mass) | Discrete irregular mass, angular or spiculated |
 | Calcifications | No | ~25% |
 | Exam | Soft-rubbery, mobile, often tender | **Fixed, hard**; abnormal nodes |
 | Management | BI-RADS 2; treat the cause | Biopsy (BI-RADS 4–5) |
@@ -126,7 +126,7 @@ Enlargement of the male breast from **fat alone** (obesity). There is **no discr
 - **Fibroadenomas, cysts, and lobular cancer essentially don't occur**, because men lack lobules.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Men don't get lobule-based disease:** no lobular carcinoma, no fibroadenoma, no cysts. If a question shows a classic fibroadenoma in a man, that is the trick.
+> **Men don't get lobule-based disease:** no lobular carcinoma, no fibroadenoma, no cysts. 
 
 ---
 
@@ -140,7 +140,7 @@ The ACR Appropriateness Criteria for a symptomatic male breast:
 - **Exam highly suspicious for cancer** (fixed mass, nodes, nipple retraction, ulceration): **mammography and ultrasound**, staging the breast and axilla.
 
 > [!pitfall] Pitfall · Crack the Core
-> **A cancer workup in a man is never complete without a mammogram.** Gynecomastia can look like a BI-RADS 5 mass on ultrasound but is obviously benign on mammography. The oldest trick: an outside ultrasound "shows cancer," your mammogram shows **flame-shaped subareolar density** → **BI-RADS 2 gynecomastia**.
+> **A cancer workup in a man is never complete without a mammogram.** Gynecomastia can look like a BI-RADS 5 mass on ultrasound but is obviously benign on mammography. An outside ultrasound "shows cancer," your mammogram shows **flame-shaped subareolar density** → **BI-RADS 2 gynecomastia**.
 
 ---
 

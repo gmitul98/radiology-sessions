@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 8 of 20*
 
-← [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] →
+← [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Metabolic bone disease - Questions|Practice questions]] · [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Metabolic bone disease|Core Rad]] · [[Catalog/CTC2 - MSK#2 Osteoporosis, Osteopenia & AVN|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Metabolic bone disease|Core Rad]] · [[Catalog/CTC2 - MSK#2 Osteoporosis, Osteopenia & AVN|CTC]] · Questions: [[MSK - Metabolic bone disease - Questions|Question bank (17)]]
 
 > [!summary] If you remember nothing else
 > - **DEXA T-score** (vs young adults) defines disease after menopause and in men ≥50: **≥ −1.0 normal, −1.0 to −2.5 osteopenia, ≤ −2.5 osteoporosis.** Before that, use the **Z-score** (vs age-matched): ≤ −2.0 is below the expected range.
@@ -44,7 +44,7 @@ cssclasses: [textbook, sys-msk]
 ### Terms
 **Osteopenia** just means the bones look too lucent. It is most often from osteoporosis, but not always (osteomalacia, hyperparathyroidism, and marrow-replacing tumors look similar on a radiograph).
 
-**Osteoporosis** is low bone mass and the most common metabolic bone disease, causing millions of fractures each year. Bone density peaks around age 30 and then falls, faster in women after menopause. Radiographs show a thin sharp cortex, prominent vertical trabeculae, and spotty lucencies.
+**Osteoporosis** is low bone mass and the most common metabolic bone disease. Bone density peaks around age 30 and then falls, faster in women after menopause. Radiographs show a thin sharp cortex, prominent vertical trabeculae, and spotty lucencies.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Osteoporotic fractures, in order: spine, then hip, then wrist.**
@@ -66,7 +66,7 @@ cssclasses: [textbook, sys-msk]
 > **"Unilateral RA with preserved joint spaces" = reflex sympathetic dystrophy (CRPS).** It follows trauma or infection, most often in the hand or shoulder, and causes severe disuse-type osteopenia. On bone scan it is three-phase hot, with **periarticular uptake** on delays.
 
 > [!pearl] Pearl · Crack the Core
-> **Transient osteoporosis of the hip:** the test version is a **woman in the third trimester with left hip pain** (in real life it is more common in middle-aged men). Radiograph: a strikingly lucent femoral head. MRI: diffuse marrow edema. Joint space normal. It **resolves on its own in months.** **Regional migratory osteoporosis** is the same process hopping from joint to joint.
+> **Transient osteoporosis of the hip:** classically a **woman in the third trimester with left hip pain** (more common in middle-aged men). Radiograph: a strikingly lucent femoral head. MRI: diffuse marrow edema. Joint space normal. It **resolves on its own in months.** **Regional migratory osteoporosis** is the same process hopping from joint to joint.
 
 <div class="tbl-cap"><b>Table 122.1</b></div>
 
@@ -99,10 +99,10 @@ The scan reports three numbers:
 | Premenopausal women, men <50 | **Z-score** | > −2.0 = within expected range for age | **≤ −2.0 = below expected range for age** |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Memory aid: Z-score compares you to the "Z-ame age."** The T-score compares you to a young adult and is the one that defines osteopenia and osteoporosis.
+> **Z-score = same age.** The T-score (young adult) defines osteopenia and osteoporosis.
 
 ### Pitfalls
-DEXA only measures density in a box, so anything that adds or removes density in that box fools it.
+Anything that adds or removes density in the measured box alters the result.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Falsely high density (false negative for osteoporosis):** osteophytes, dermal or vascular calcification, metal, a **compression fracture** in the measured vertebra, and including too much femoral shaft in the hip box. **Falsely low density:** missing normal structures, such as after a **laminectomy**.
@@ -202,7 +202,7 @@ The hallmarks are **diffuse demineralization** and **subperiosteal and subligame
 >
 > Hyperparathyroidism: radiograph of the hand (top image) shows subperiosteal resorption and scalloping of the radial margins of the second and third proximal and middle phalanges (arrows). Lateral skull radiograph in a different patient (bottom image) shows the classic salt-and-pepper appearance due to trabecular resorption. <span class="fig-src">Core Radiology, p. 983</span>
 
-Crack the Core draws the classic ways it gets shown on a test:
+Crack the Core's classic presentations:
 
 > [!figure] Figure 122.4
 > ![[CTC2 p117 d1.jpg|520]]
@@ -215,7 +215,7 @@ Complications: **insufficiency fractures** and **tendon and ligament ruptures**.
 > **Buzzwords for hyperparathyroidism:** subperiosteal resorption of the radial 2nd and 3rd fingers, tuft resorption, rugger jersey spine, brown tumors, **superior and inferior rib notching**, and a pelvis with **wide SI joints** and narrowed ("constricted") femoral necks.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship:** they can show any of these classic pictures in a renal failure patient and ask for the mechanism: **phosphate retention** (renal failure) drives the secondary hyperparathyroidism.
+> In a renal failure patient, the mechanism: **phosphate retention** (renal failure) drives the secondary hyperparathyroidism.
 
 ### Renal osteodystrophy
 Renal osteodystrophy is the combination of **osteomalacia** (abnormal vitamin D metabolism) and **secondary hyperparathyroidism** from long-standing renal failure.
@@ -276,7 +276,7 @@ Chronic Paget makes a **"caricature of normal bone"**: a thick cortex, **coarse 
 > Classic look of Paget disease: an expanded bone with a coarse, thick trabecular pattern (proximal femur). <span class="fig-src">Crack the Core, p. 99</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Wide bone with thick trabeculae" = Paget.** Nothing else really does that. Alkaline phosphatase is elevated in the active phase.
+> **"Wide bone with thick trabeculae" = Paget.** Alkaline phosphatase is elevated in the active phase.
 
 #### Skull
 - **Lytic phase: osteoporosis circumscripta**, a large, sharply marginated lytic area (frontal and occipital).
@@ -365,7 +365,7 @@ An autosomal recessive defect of **glucocerebrosidase**. Lipid-laden macrophages
 - **Hepatosplenomegaly.**
 
 > [!pearl] Pearl · Crack the Core
-> **"H-shaped vertebra" = sickle cell. If sickle cell isn't an option, choose Gaucher.** The spleen decides it: sickle cell autoinfarcts the spleen (small, calcified), Gaucher has **splenomegaly**. A sneaky way to ask about H-shaped vertebrae is "which causes widening of the disc space?"
+> **"H-shaped vertebra" = sickle cell. If sickle cell isn't an option, choose Gaucher.** The spleen decides it: sickle cell autoinfarcts the spleen (small, calcified), Gaucher has **splenomegaly**. H-shaped vertebrae may be described as "widening of the disc space."
 
 ### Dense spine lookalikes
 
@@ -382,7 +382,7 @@ An autosomal recessive defect of **glucocerebrosidase**. Lipid-laden macrophages
 *Core Rad pp. 988–989 · CTC pp. 98, 101, 121–123*
 
 ### Normal marrow and reconversion
-Understanding marrow makes the anemias easy. **Red (hematopoietic) marrow** turns into **yellow (fatty) marrow** with age, in a fixed order:
+**Red (hematopoietic) marrow** turns into **yellow (fatty) marrow** with age, in a fixed order:
 - From the **extremities toward the axial skeleton** (hands and feet first).
 - Within a long bone: **epiphyses** first (right after they ossify), then the **diaphysis**, then the distal metaphysis, and last the **proximal metaphysis**.
 - It is complete by the mid 20s. Adults keep red marrow in the axial skeleton and the proximal femoral and humeral metaphyses.
@@ -400,7 +400,7 @@ Understanding marrow makes the anemias easy. **Red (hematopoietic) marrow** turn
 When the body needs more blood cells (chronic anemia), **reconversion** happens in the **exact reverse order**: spine, then flat bones, then long-bone metaphyses, then diaphyses. The epiphyses are spared unless demand is extreme.
 
 > [!pitfall] Pitfall · Crack the Core
-> **T1 is the money sequence for marrow.** Yellow marrow is bright. Red marrow is darker but should **never be darker than normal muscle or disc** on T1, because it is still about 40% fat. **Darker than disc = infiltrated marrow** (leukemia, myeloma, metastases).
+> **T1 is the key sequence for marrow.** Yellow marrow is bright. Red marrow is darker but should **never be darker than normal muscle or disc** on T1, because it is still about 40% fat. **Darker than disc = infiltrated marrow** (leukemia, myeloma, metastases).
 
 > [!figure] Figure 122.18
 > ![[CTC2 p123 d1.jpg|520]]
@@ -424,7 +424,7 @@ An autosomal recessive defect in the **beta chain** of hemoglobin. Sickled cells
 > Sickle cell disease: lateral thoracic spine radiograph (left image) shows characteristic central endplate depressions (arrows), H-shaped vertebral bodies representing vertebral body avascular necrosis. Frontal pelvic radiograph (right image) in a skeletally immature patient with sickle cell anemia shows marked flattening and sclerosis of both femoral heads (arrows), representing advanced (Ficat stage IV) avascular necrosis. <span class="fig-src">Core Radiology, p. 988</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **H-shaped vertebrae are only seen in about 10% of sickle cell patients**, but when shown, sickle cell is the answer.
+> **H-shaped vertebrae are only seen in about 10% of sickle cell patients.**
 
 **Dactylitis (hand-foot syndrome):** infants and toddlers still have red marrow in the small bones of the hands and feet. Vaso-occlusion (worse in the cold) causes painful swelling, with soft-tissue swelling and periosteal reaction on radiographs.
 
@@ -444,7 +444,7 @@ An autosomal recessive defect of the alpha or beta globin chains. Like sickle ce
 - **Ribs:** expanded ("jail bars"); **extramedullary hematopoiesis** is common.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Thalassemia obliterates the sinuses; sickle cell does not.** That is the classic way to tell the two apart on a skull or face image.
+> **Thalassemia obliterates the sinuses; sickle cell does not.**
 
 <div class="tbl-cap"><b>Table 122.6</b></div>
 
@@ -518,4 +518,4 @@ Abnormal proliferation of **mast cells**. The marrow reacts to them with either 
 
 ---
 
-← [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] →
+← [[MSK - Musculoskeletal interventions|13.7 Musculoskeletal interventions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Metabolic bone disease - Questions|Practice questions]] · [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] →

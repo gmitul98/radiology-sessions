@@ -7,167 +7,147 @@ id: M354
 system: MSK
 topics: ["Triangular fibrocartilage complex", "Finger tendon injuries"]
 parts: [B457, B458]
-minutes: 13
+minutes: 9
 knowledge: "[[MSK - Wrist and hand]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: TFCC tears and finger tendon injuries
+# MSK: TFCC tears, finger tendon injuries
 
-⏱ about 13 minutes · Session 374 of 398 · Thu Jun 1, 2028 · Full notes: [[MSK - Wrist and hand#10. Triangular fibrocartilage complex|TFCC]] · [[MSK - Wrist and hand#11. Finger tendon injuries|Finger tendon injuries]]
+Session 374 of 398 · Thu Jun 1, 2028 · ~9 min · Notes: [[MSK - Wrist and hand#10. Triangular fibrocartilage complex|TFCC]] · [[MSK - Wrist and hand#11. Finger tendon injuries|Finger tendon injuries]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 24-year-old fell on an outstretched hand and now has ulnar-sided wrist pain. Coronal fat-suppressed PD:
+**Case 1.** Coronal fat-suppressed PD, wrist.
 
 ![[CR p1076 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Which structure is abnormal at the arrow?
-2. Does it look worn out or freshly torn? What tells you?
-3. Name the Palmer type.
-4. On an arthrogram, where would radiocarpal contrast go?
+Structure at arrow? Traumatic or degenerative? Palmer type? Arthrogram finding?
 
-> [!success]- Answer (tap to open)
-> **Traumatic central TFC tear, Palmer IA.**
-> 1. **The TFC disc**, which has a thin slit-like perforation in its central part.
-> 2. **Traumatic:** the disc is of normal thickness, the radial cartilage is normal, and there is no degenerative change around it.
-> 3. **Palmer IA**, a central perforation (type I = traumatic, sorted by location).
-> 4. **Into the distal radioulnar joint.** Radiocarpal contrast in the DRUJ means a TFC tear.
+> [!success]- Answer
+> **Traumatic central TFC tear, Palmer IA**
+> - Slit-like central disc perforation
+> - Traumatic: normal disc thickness, normal radial cartilage, no degeneration
+> - Radiocarpal contrast → DRUJ
 >
-> *Image: Core Radiology 2e, p. 1076*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/triangular-fibrocartilage-tear-palmer-1a)
+> *CR 2e p1076* · [Radiopaedia](https://radiopaedia.org/cases/triangular-fibrocartilage-tear-palmer-1a)
 
-### Case 2
-
-A basketball player jammed his finger on the ball and now can't straighten the fingertip. Lateral radiograph of the finger:
+**Case 2.** Lateral finger radiograph.
 
 ![[CR p1077 fig5.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the bone fragment (arrow): dorsal or volar?
-2. Which tendon pulled it off?
-3. Name the injury.
-4. What would a fragment on the opposite side mean?
+Fragment side? Tendon? Injury? Opposite-side fragment?
 
-> [!success]- Answer (tap to open)
-> **Mallet finger.**
-> 1. **Dorsal**, at the base of the distal phalanx.
-> 2. **The extensor tendon** (its terminal part, where the lateral bands meet).
-> 3. **Mallet finger:** a blow to the fingertip disrupts the extensor at the distal phalanx, so the **DIP can't be extended**.
-> 4. A **volar** fragment from the distal phalanx base means the **flexor digitorum profundus** pulled off: **jersey finger**.
+> [!success]- Answer
+> **Mallet finger**
+> - Dorsal flake, distal phalanx base
+> - Terminal extensor (lateral bands)
+> - Fingertip blow → cannot extend DIP
+> - Volar fragment = FDP avulsion = **jersey finger**
 >
-> *Image: Core Radiology 2e, p. 1077*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/mallet-finger-44)
+> *CR 2e p1077* · [Radiopaedia](https://radiopaedia.org/cases/mallet-finger-44)
 
 ---
 
-## The one idea (about 1 min)
+## Triangular fibrocartilage complex
 
-**At the wrist and in the fingers, name the soft-tissue injury by where it attaches.** The TFC disc is a cushion over the ulnar head: contrast leaking from the radiocarpal joint into the **DRUJ** means it is torn, and the next question is **trauma or wear** (wear goes with a long ulna). In the fingers, the **side** of the avulsed flake and the **level** tell you the tendon: **dorsal distal = mallet (extensor)**, **volar distal = jersey (FDP)**, **middle phalanx central slip = boutonnière**.
-
-> [!tip] Crack the Core
-> **Degenerative (class 2) TFC tears outnumber traumatic (class 1) ones**, and a central perforation is almost expected in older people. **Central tear + positive ulnar variance + lunate cysts = ulnar impaction.**
-
----
-
-## Triangular fibrocartilage complex (about 4 min)
-
-The **TFCC** steadies and cushions the **DRUJ**. It is a set of ligaments supporting a fibrocartilage disc, the **TFC proper**.
-
-- **Radial side:** the disc attaches to the radius's **articular cartilage**, so intermediate signal there is normal.
-- **Ulnar side:** it attaches to the **ulnar styloid** and the **fovea** (the hollow at the styloid base).
-- Front and back edges: the **volar and dorsal radioulnar ligaments**.
-- **Ligamentum subcruentum:** normally bright tissue at the ulnar attachment. **Not a tear.**
-- **Meniscus homolog:** loose fibrovascular tissue, unrelated to the knee meniscus, usually not assessed.
+- Stabilizes, cushions DRUJ; ligaments supporting the TFC disc
+- Radial attachment: articular cartilage (intermediate signal normal)
+- Ulnar attachment: styloid + fovea
+- Edges: dorsal, volar radioulnar ligaments
+- **Ligamentum subcruentum**: normally bright at ulnar attachment, not a tear
+- **Meniscus homolog**: fibrovascular, not usually assessed
 
 ![[CTC2 p19 d1.jpg|520]]
 
-> **Crack the Core, p. 19:** A coronal sketch of the TFCC: the triangular disc between radius and ulna, its styloid and foveal attachments with the ligamentum subcruentum between them, the meniscus homolog, the prestyloid recess, the ulnar collateral ligament and the ECU tendon.
+- Disc, styloid/foveal attachments, subcruentum, meniscus homolog, prestyloid recess, UCL, ECU
+
+*CTC2 p19*
 
 > [!tip] Crack the Core
-> **Five TFCC parts:** articular disc, dorsal and volar radioulnar ligaments, meniscus homolog, ulnar collateral ligament, and ECU sheath. Surgeons care mostly about the **disc and the radioulnar ligaments**. The **ulnar side has a blood supply and can heal; the radial side does not** (like the red and white zones of the knee meniscus).
+> 5 parts: disc, dorsal/volar RU ligaments, meniscus homolog, UCL, ECU sheath; surgeons care about disc + RU ligaments. Ulnar side vascular (heals), radial avascular
 
-**Palmer classification**
+**Palmer**
+- **I (traumatic)**: IA central perforation; IB ulnar avulsion; IC distal avulsion; ID radial avulsion
+- **II (degenerative)**: graded by radiolunate cartilage damage; positive ulnar variance / ulnar impaction
+- Radiocarpal contrast reaching DRUJ = TFC tear
 
-- **Type I, traumatic**, by location: **IA central perforation**, **IB ulnar avulsion**, **IC distal avulsion**, **ID radial avulsion**.
-- **Type II, degenerative**, graded by how much **lunate and radial cartilage** damage there is. Goes with **positive ulnar variance / ulnar impaction**.
-
-| | Traumatic (Palmer I) | Degenerative (Palmer II) |
+| | Palmer I | Palmer II |
 | --- | --- | --- |
-| Cause | Fall on an extended wrist | Wear; positive ulnar variance |
+| Cause | Fall on extended wrist | Wear; positive variance |
 | Disc | Normal thickness, focal slit | Thin, central defect |
-| Cartilage | Normal | Radial and lunate cartilage loss, lunate cysts |
+| Cartilage | Normal | Radial/lunate loss, lunate cysts |
 | Patient | Younger | Older |
+
+> [!tip] Crack the Core
+> Degenerative more common than traumatic; central perforation expected in older patients. Central tear + positive variance + lunate cysts = ulnar impaction
 
 ---
 
-## Finger tendon injuries (about 2 min)
+## Finger tendon injuries
 
-**The extensor mechanism:** the **central slip** inserts on the base of the **middle phalanx**; the **lateral bands** come together on the base of the **distal phalanx**.
+- Central slip → middle phalanx base; lateral bands → distal phalanx base
 
 ![[CR p1077 fig2.jpg|520]]
 
-> **Core Radiology, p. 1077:** Finger extensor anatomy: the central band ending on the middle phalanx base and the two lateral slips joining on the distal phalanx base.
+- Central band to middle phalanx; lateral slips to distal phalanx
 
-- **Mallet finger:** the extensor gives way at the **distal phalanx** after a blow to the fingertip; the **DIP won't straighten**; there may be a **dorsal flake**.
-- **Jersey finger:** the **FDP avulses from the distal phalanx** with a **volar** flake. Classically the **ring finger** of a player grabbing a jersey. Memory aid: jersey = flexor.
-- **Boutonnière:** the **central slip** fails at the middle phalanx. The PIP pushes up between the lateral bands, like a button through its hole, and sticks, giving **fixed PIP flexion with DIP hyperextension**. **Most often from rheumatoid arthritis**, sometimes trauma.
+*CR 2e p1077*
 
----
+| | Mallet | Jersey | Boutonnière |
+| --- | --- | --- | --- |
+| Tendon | Terminal extensor | FDP | Extensor central slip |
+| Site | Distal phalanx base, dorsal | Distal phalanx base, volar | Middle phalanx base |
+| Posture | Cannot extend DIP | Cannot flex DIP | PIP flexed, DIP hyperextended |
+| Cause | Fingertip blow | Grabbing jersey (ring finger) | RA, trauma |
 
-## Lookalikes (about 2 min)
-
-### TFC: is it torn, and why?
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p1076 fig1.jpg\|240]] | **Degenerative TFC tear (Palmer II)** | Thin TFC with a central defect (yellow), frayed radial cartilage (red) and a **cyst in the ulnar lunate** (blue). |
-| ![[CR p1076 fig4.jpg\|240]] | **TFC tear on arthrography** | After a radiocarpal injection, contrast has **leaked into the DRUJ** (arrows). |
-| ![[CR p1076 fig3.jpg\|240]] | **TFC tear on MR arthrography** | Contrast runs from the radiocarpal joint (blue) through a small torn TFC (red) into the DRUJ (yellow). |
-| — | **Ligamentum subcruentum** | Bright tissue at the **ulnar attachment** of a normal TFC. Leave it alone. |
-
-### Which finger tendon?
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| — | **Mallet finger** | **Dorsal** flake at the distal phalanx base; can't extend the DIP. (See Case 2.) |
-| ![[CR p1077 fig4.jpg\|240]] | **Jersey finger** | A **volar** fragment pulled **proximally** to lie beside the head of the middle phalanx (arrow). FDP avulsion. |
-| ![[CR p1077 fig6.jpg\|240]] | **Boutonnière deformity** | PIP stuck **flexed** (yellow arrow) and DIP **hyperextended** (red arrow), here in RA. |
-
-*Images: Core Radiology 2e, pp. 1076–1077.*
+- Boutonnière: PIP herniates between lateral bands (button through hole)
+- Jersey = flexor
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: TFC
 
-> [!question]- Radiocarpal injection fills the distal radioulnar joint.
-> **TFC tear.** If it's degenerative, look for positive ulnar variance and lunate cysts (ulnar impaction).
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p1076 fig1.jpg\|240]] | **Degenerative tear (Palmer II)** | Thin TFC, central defect (yellow), radial cartilage loss (red), ulnar lunate cyst (blue) |
+| ![[CR p1076 fig4.jpg\|240]] | **Tear, arthrography** | Radiocarpal contrast in DRUJ (arrows) |
+| ![[CR p1076 fig3.jpg\|240]] | **Tear, MR arthrography** | Radiocarpal (blue) → torn TFC (red) → DRUJ (yellow) |
+| — | **Ligamentum subcruentum** | Bright ulnar attachment; normal |
 
-> [!question]- On coronal MRI, a bright band sits between the TFC and the ulnar styloid in an otherwise normal wrist. Tear?
-> **No.** That is the **ligamentum subcruentum**, normally bright.
+## Lookalikes: finger tendons
 
-> [!question]- Which side of the TFC can heal, and why?
-> **The ulnar side**, which has a blood supply; the radial side does not.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Mallet** | Dorsal distal phalanx flake |
+| ![[CR p1077 fig4.jpg\|240]] | **Jersey** | Volar fragment retracted to middle phalanx head (arrow) |
+| ![[CR p1077 fig6.jpg\|240]] | **Boutonnière (RA)** | PIP flexed (yellow), DIP hyperextended (red) |
 
-> [!question]- A 60-year-old has a thin TFC with a central hole, worn cartilage on the radius and lunate, and a long ulna. Palmer class?
-> **Palmer II (degenerative)**, part of ulnar impaction.
+*CR 2e pp1076–1077*
 
-> [!question]- A football player can't bend the tip of his ring finger; a small volar fragment sits near the middle phalanx head.
-> **Jersey finger** (FDP avulsion). A dorsal fragment would be mallet finger.
+---
 
-> [!question]- A rheumatoid patient's finger is fixed bent at the PIP and overextended at the DIP. Which structure failed?
-> **The central slip** of the extensor at the middle phalanx: **boutonnière deformity**.
+## Check yourself
 
-Want more? Read the full [[MSK - Wrist and hand#10. Triangular fibrocartilage complex|TFCC]] and [[MSK - Wrist and hand#11. Finger tendon injuries|finger tendon]] sections, or go on to [[MSK - Wrist and hand#12. Thumb injuries|thumb injuries]].
+> [!question]- Radiocarpal injection fills DRUJ?
+> TFC tear (degenerative → check variance, lunate cysts)
+
+> [!question]- Bright band between TFC and ulnar styloid, otherwise normal?
+> Ligamentum subcruentum; not a tear
+
+> [!question]- Which TFC side heals?
+> Ulnar (vascular)
+
+> [!question]- 60-year-old: thin TFC, central hole, radial/lunate cartilage wear, long ulna?
+> Palmer II (ulnar impaction)
+
+> [!question]- Cannot flex ring fingertip, volar fragment near middle phalanx head?
+> Jersey finger (FDP)
+
+> [!question]- RA finger: PIP fixed flexed, DIP hyperextended. Structure?
+> Central slip (boutonnière)

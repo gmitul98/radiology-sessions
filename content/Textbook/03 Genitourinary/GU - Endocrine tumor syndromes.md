@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 18 of 18*
 
-← [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[OB - First trimester pregnancy|4.1 First trimester pregnancy]] →
+← [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Endocrine tumor syndromes - Questions|Practice questions]] · [[OB - First trimester pregnancy|4.1 First trimester pregnancy]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CTC1 - Endocrine#2 Syndromes (MEN etc.)|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CTC1 - Endocrine#2 Syndromes (MEN etc.)|CTC]] · Questions: [[GU - Endocrine tumor syndromes - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **MEN 1 = the three Ps:** parathyroid (nearly everyone, the most common feature), pancreatic/duodenal NET (gastrinoma most often), pituitary (prolactinoma most often).
@@ -34,7 +34,7 @@ cssclasses: [textbook, sys-gu]
 ## 1. Multiple endocrine neoplasia
 *CTC pp. 479, 481, 483*
 
-MEN syndromes are autosomal dominant. Each has three core tumors; the exam loves to ask which tumor belongs to which syndrome.
+MEN syndromes are autosomal dominant. Each has three core tumors.
 
 <div class="tbl-cap"><b>Table 163.1</b> The MEN syndromes</div>
 
@@ -56,7 +56,7 @@ MEN syndromes are autosomal dominant. Each has three core tumors; the exam loves
 - MEN 2B patients have a typical look: bumpy lips and tongue from mucosal neuromas, long thin limbs. Intestinal ganglioneuromatosis brings constipation, diarrhea and bloating.
 
 > [!pearl] Pearl · Crack the Core
-> **A memory hook.** MEN 1: all three start with **P** (pituitary, parathyroid, pancreas). MEN 2A: the **A**'s, **a**drenal pheo, **a**ggressive (medullary) thyroid cancer and **a** lot of calcium (parathyroid). MEN 2B: a "wanna-**B**e" 2A with the same pheo and medullary cancer, but it swaps the parathyroid for **neuromas/ganglioneuromas** and a marfanoid body.
+> MEN 1: all three start with **P** (pituitary, parathyroid, pancreas). MEN 2A: the **A**'s, **a**drenal pheo, **a**ggressive (medullary) thyroid cancer and **a** lot of calcium (parathyroid). MEN 2B: a "wanna-**B**e" 2A with the same pheo and medullary cancer, but it swaps the parathyroid for **neuromas/ganglioneuromas** and a marfanoid body.
 
 > [!nextstep] Next step · Crack the Core
 > **MEN 2 patient + adrenal mass = pheochromocytoma** until proven otherwise. Check plasma metanephrines before any biopsy or surgery.
@@ -66,7 +66,7 @@ MEN syndromes are autosomal dominant. Each has three core tumors; the exam loves
 ## 2. Other hereditary tumor syndromes
 *CTC pp. 479, 483*
 
-Pheochromocytoma and paraganglioma are the bridge between the adrenal and these syndromes. Crack the Core's rule: with a pheo, **think VHL first, then MEN 2A and 2B**; NF1, Sturge-Weber and tuberous sclerosis are less likely to be the answer.
+Crack the Core's rule: with a pheo, **think VHL first, then MEN 2A and 2B**; NF1, Sturge-Weber and tuberous sclerosis are less likely.
 
 <div class="tbl-cap"><b>Table 163.2</b> Hereditary syndromes with endocrine and GU tumors</div>
 
@@ -80,7 +80,7 @@ Pheochromocytoma and paraganglioma are the bridge between the adrenal and these 
 | **NF1** | Neurofibromas | Pheo in a small minority |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Carney triad vs Carney complex.** The **triad** is extra-adrenal paraganglioma, gastric GIST and pulmonary chondroma. The **complex** is cardiac myxoma, spotty skin pigmentation and endocrine overactivity. Same name, different lists.
+> **Carney triad vs Carney complex.** The **triad** is extra-adrenal paraganglioma, gastric GIST and pulmonary chondroma. The **complex** is cardiac myxoma, spotty skin pigmentation and endocrine overactivity.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Bilateral epididymal papillary cystadenomas → think VHL** and image the kidneys, pancreas and brain.
@@ -95,7 +95,7 @@ The adrenal rules for pheochromocytoma itself (rule of 10s, >120 HU enhancement,
 Carcinoid (well-differentiated neuroendocrine) tumors make **serotonin** and other vasoactive substances. The **syndrome** is **flushing, diarrhea, abdominal pain, wheezing and right heart failure**.
 
 - **It needs liver metastases.** Hormone released from a gut primary goes through the portal vein, and the liver breaks it down. Once tumor sits in the liver, its products drain straight into the systemic veins. (Primaries that drain directly into systemic veins, such as bronchial or ovarian carcinoids, can cause it without liver disease.)
-- **Only about 10%** of carcinoid patients get the syndrome. It's far more common on tests than in practice.
+- **Only about 10%** of carcinoid patients get the syndrome.
 - **Where they arise:** about **70% in the GI tract**. The most common GI site in current series is the **small bowel, especially the distal ileum**; older texts said appendix.
 - **Associated tumors:** patients with GI carcinoids have more **synchronous GI adenocarcinomas**.
 - **The heart:** circulating serotonin thickens and stiffens the **right-sided valves**, classically **tricuspid regurgitation** (pulmonic stenosis also). The lungs inactivate serotonin, so the left side is usually spared.
@@ -142,4 +142,4 @@ Carcinoid (well-differentiated neuroendocrine) tumors make **serotonin** and oth
 
 ---
 
-← [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[OB - First trimester pregnancy|4.1 First trimester pregnancy]] →
+← [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Endocrine tumor syndromes - Questions|Practice questions]] · [[OB - First trimester pregnancy|4.1 First trimester pregnancy]] →

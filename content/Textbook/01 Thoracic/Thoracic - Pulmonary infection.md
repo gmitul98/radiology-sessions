@@ -56,7 +56,7 @@ cssclasses: [textbook, sys-thoracic]
 ### The immunocompromised patient
 Any of the above, plus opportunists: **Pneumocystis**, fungi such as **Aspergillus**, **Nocardia**, **CMV**. The type of immune defect matters: **neutropenia predisposes to fungal pneumonia**.
 
-Crack the Core's bug-by-bug list, worth knowing for buzzword questions:
+Crack the Core's bug-by-bug list:
 
 <div class="tbl-cap"><b>Table 3.1</b></div>
 
@@ -127,7 +127,7 @@ The **split pleura sign** is enhancement of both the thickened visceral and pari
 | Treatment | **Chest tube** | **No chest tube** (risk of bronchopleural fistula); antibiotics, drainage if needed |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **THIS vs THAT: empyema = lentiform, split pleura, chest tube. Abscess = round, claw sign, no chest tube** because of the risk of creating a bronchopleural fistula.
+> **Empyema = lentiform, split pleura, chest tube. Abscess = round, claw sign, no chest tube** because of the risk of creating a bronchopleural fistula.
 
 ### Empyema necessitans
 An empyema that **eats through into the chest wall**. Most often **tuberculosis**; **Actinomyces** is the other classic cause.
@@ -315,7 +315,7 @@ The pandemic respiratory virus that emerged in early 2020. Findings are nonspeci
 > [!pearl] Pearl · Crack the Core
 > **COVID: bilateral, peripheral, lower-zone ground glass**, with crazy paving if the septa thicken; the second most classic look is the **reverse halo**. Late (>14 days) it leaves **fibrous stripes**. Effusions are uncommon. Imaging is **not used for screening**; patients have more arterial and venous clots and more barotrauma on the ventilator. "Severe disease" = **>50% lung involvement** within 24–48 h.
 
-Other viral trivia from Crack the Core:
+Other viruses (CTC):
 - **CMV:** multiple nodules, ground glass, or consolidation in **bone marrow transplant** patients, typically in the **early period (30–90 days)**.
 - **Varicella:** multiple peripheral nodules that heal into **tiny calcified nodules**. Pneumonia is more common in immunocompromised adults.
 - **Measles:** multifocal ground glass with small nodules.
@@ -385,7 +385,7 @@ An opportunistic fungus (formerly *P. carinii*) in patients with **CD4 <200** or
 The **most common fungal infection in AIDS**, usually with **CD4 <100**; lung infection usually coexists with **cryptococcal meningitis**. Appearance ranges from ground glass to consolidation to **cavitary nodules**, or miliary disease, often with nodes or effusions.
 
 ### Bone marrow transplant
-Crack the Core tests infections by time after transplant:
+Infections by time after transplant (CTC):
 
 <div class="tbl-cap"><b>Table 3.8</b></div>
 
@@ -429,7 +429,7 @@ Key CT finding: **central (upper-lobe) bronchiectasis with mucoid impaction**, w
 > **Central bronchiectasis + asthma (or CF) = ABPA.** Diagnosis needs both a positive Aspergillus skin test or specific IgE **and** a total IgE >1000.
 
 ### Aspergilloma (saprophytic aspergillosis)
-A **fungus ball** (mycetoma) of tangled hyphae and debris living in a **pre-existing cavity**. The fungus didn't make the cavity; it moved into it.
+A **fungus ball** (mycetoma) of tangled hyphae and debris living in a **pre-existing cavity**. 
 - Most common cavities: **prior TB and sarcoidosis**. Less often bronchogenic cyst, sequestration, or a pneumatocele.
 - The ball is **mobile** and moves when the patient changes position.
 - When symptomatic, **hemoptysis** is the most common symptom. Treatment is **embolization or resection**, not antifungals.
@@ -441,7 +441,7 @@ A **fungus ball** (mycetoma) of tangled hyphae and debris living in a **pre-exis
 > Aspergilloma and Monod sign: CT shows an irregular opacity resting dependent within a left upper lobe cavity, representing an aspergilloma (arrows). The Monod sign is the curvilinear air surrounding the aspergilloma. This patient has prior TB with biapical scarring and a left apical cavity. <span class="fig-src">Core Radiology, p. 30</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Gamesmanship:** they may show a fungus ball and hope you call it invasive. **Don't.** An aspergilloma lives in a normal-immunity host with an old cavity, and **it moves with positional change**.
+> **A fungus ball is not invasive.** An aspergilloma lives in a normal-immunity host with an old cavity, and **it moves with positional change**.
 
 ### Semi-invasive (chronic necrotizing) aspergillosis
 Necrotizing granulomatous inflammation, similar in pathology to reactivation TB, in **debilitated, diabetic, alcoholic, or COPD** patients. Cough, chronic fever, sometimes hemoptysis. CT: segmental consolidation, often with **cavitation and pleural thickening**, progressing slowly over months to years.
@@ -466,7 +466,7 @@ An aggressive infection where hyphae **invade and occlude small pulmonary arteri
 > Air crescent sign: Noncontrast CT shows a lesion in the left lower lobe with a crescent-shaped air collection anteriorly (arrows). <span class="fig-src">Core Radiology, p. 31</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Halo = early invasive aspergillosis** in a neutropenic patient. **Air crescent = healing**, usually about **2–3 weeks** into treatment as the marrow recovers. They may also show peripheral wedge-shaped infarcts alongside halo nodules.
+> **Halo = early invasive aspergillosis** in a neutropenic patient. **Air crescent = healing**, usually about **2–3 weeks** into treatment as the marrow recovers. Peripheral wedge-shaped infarcts may accompany halo nodules.
 
 <div class="tbl-cap"><b>Table 3.10</b></div>
 

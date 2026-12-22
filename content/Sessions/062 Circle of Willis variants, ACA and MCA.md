@@ -7,7 +7,7 @@ id: M229
 system: Neuro
 topics: ["Circle of Willis variants", "Anterior and middle cerebral arteries"]
 parts: [B493, B494]
-minutes: 11
+minutes: 8
 knowledge: "[[Neuro - Neurovascular anatomy]]"
 done: false
 tags: [radiology/session, radiology/neuro]
@@ -15,103 +15,103 @@ tags: [radiology/session, radiology/neuro]
 
 # Neuro: Circle of Willis variants, ACA and MCA
 
-⏱ about 11 minutes · Session 62 of 398 · Mon Mar 8, 2027 · Full notes: [[Neuro - Neurovascular anatomy#3. Circle of Willis variants|Circle of Willis variants]] · [[Neuro - Neurovascular anatomy#4. Anterior and middle cerebral arteries|ACA and MCA]]
+Session 62 of 398 · Mon Mar 8, 2027 · ~8 min · Notes: [[Neuro - Neurovascular anatomy#3. Circle of Willis variants|Circle of Willis variants]] · [[Neuro - Neurovascular anatomy#4. Anterior and middle cerebral arteries|ACA and MCA]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-**A stroke pattern is a map of who supplies what, and the map varies.** The tidy, symmetric circle in the textbook shows up in only **about a quarter** of people. Variants are normal, but some change what an occlusion does: a single blocked vessel can infarct territory you would not expect, or both hemispheres at once. When a stroke pattern doesn't fit, **ask which variant would explain it**.
-
-Beyond the circle, the ICA ends by splitting into two arteries that head in opposite directions. The **ACA turns medial** and runs up and back over the corpus callosum to feed the **medial frontal and parietal lobes, including the leg area**. The **MCA turns lateral** into the Sylvian fissure and feeds the **convexity: face and arm**.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Circle of Willis variants (about 3 min)
+## Circle of Willis variants
+
+- Complete symmetric circle only **~25%**
+- Odd stroke pattern → which variant explains it?
+
+| Variant | Frequency | Significance |
+| --- | --- | --- |
+| Hypoplastic P-comm | ~1/3 (absent rare) | Less collateral flow |
+| **Fetal PCA** | ~20–30% | ICA disease → occipital infarct |
+| Hypoplastic / absent A-comm | ~10% / ~5% | Less cross-fill; may be duplicated/fenestrated |
+| ACA trifurcation | 2–13% | Three A2s |
+| Absent A1 | Rare | — |
+| **Azygos ACA** | ~3% | **Holoprosencephaly**, aneurysms; bilateral ACA infarcts |
+| **Bihemispheric ACA** | 2–7% | Dominant A2 feeds both sides |
 
 > [!tip] Crack the Core
-> **Fetal PCA is probably the most common variant**, up to about 30%. Two consequences: an **ICA occlusion can infarct the MCA and PCA territories on the same side**, and the P-comm runs **superolateral** to CN III rather than superomedial.
-
-### How often each one turns up
-
-- **Hypoplastic P-comm** about a third; absent is rare.
-- **Fetal PCA** about 20 to 30%.
-- **Hypoplastic A-comm** about 10%, **absent** about 5%, sometimes duplicated or fenestrated.
-- **ACA trifurcation** 2 to 13%; **absent A1** rare.
+> **Fetal PCA** = probably commonest (≤~30%): ICA occlusion → ipsilateral **MCA + PCA** infarcts; P-comm **superolateral** to CN III (not superomedial)
 
 > [!tip] Crack the Core
-> Infarcts in the anterior and posterior circulation of the **same hemisphere** from one embolus should make you think **fetal PCA** before you think of two separate events.
+> Same-hemisphere anterior + posterior infarcts from one embolus → **fetal PCA** before two separate events
+
+- **Fenestration**: splits and **rejoins**; vertebrobasilar commonest; **aneurysms**
+- **Duplication**: splits, never rejoins
 
 ---
 
-## Anterior and middle cerebral arteries (about 3 min)
+## Anterior and middle cerebral arteries
 
-On a frontal angiogram, the whole trick is **ACA medial, MCA lateral**.
+- **ACA**: medial; medial frontal/parietal, **leg** motor area
+- **MCA**: lateral, Sylvian fissure; convexity, **face and arm**
+- **A1**: ICA terminus → A-comm; **Heubner**, medial lenticulostriates
+- **A2**: A-comm → pericallosal/callosomarginal origin; **orbitofrontal, frontopolar**
+- **A3+**: pericallosal (on callosum), callosomarginal (cingulate sulcus)
+- **M1**: horizontal, to Sylvian fissure; **lateral lenticulostriates**
+- **M2** insular; **M3** opercular; **M4** cortical
+- Practice: M1 = pre-bifurcation, M2 = post; formal border = turn up into Sylvian fissure
 
 ![[CTC2 p141 d3.jpg|520]]
 
-*AP (Towne) view of a single ICA injection: the ACA (A1, A2, A3) climbs near the midline, and the MCA (M1, M2, M3) swings out to the side. Only one half of the head fills, a quick sign you are looking at an AP projection. Image: Crack the Core Vol 2, p. 141.*
+- AP (Towne), single ICA injection: ACA (A1–A3) medial, MCA (M1–M3) lateral; half the head empty
+
+*CTC2 p141*
 
 > [!tip] Crack the Core
-> On an AP view of one ICA injection, **half the head is empty**, the MCA is lateral and the ACA medial. Typical injection rates are about 6 to 7 mL/s for the ICA and 3 to 5 mL/s for a vertebral.
-
-In everyday reports people call the MCA **M1 before its bifurcation and M2 after**, although the formal M1/M2 border is where the vessel turns up into the Sylvian fissure.
+> AP single ICA injection: **half head blank**, MCA lateral, ACA medial; ICA ~6–7 mL/s, vertebral ~3–5 mL/s
 
 > [!tip] Crack the Core
-> **Pericallosal is the thicker, lower one** along the corpus callosum; callosomarginal is the higher, more superficial branch.
+> **Pericallosal = thicker, lower** (on callosum); callosomarginal = higher, superficial
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: which variant?
 
-### Which variant explains it?
-
-Cover the right two columns and name the variant.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p143 d1.jpg\|240]] | **Fetal PCA** | The PCA fills from the ICA through a **large P-comm**; the P1 from the basilar is tiny. |
-| ![[CTC2 p227 d2.jpg\|240]] | **Fetal PCA stroke pattern** | One carotid embolus infarcts **MCA and PCA territory in the same hemisphere**. |
-| — | **Azygos ACA** | A **single A2** feeds both hemispheres (~3%). Goes with **holoprosencephaly** and aneurysms; occlusion gives **bilateral ACA infarcts**. |
-| — | **Bihemispheric ACA** | One dominant A2 supplies both ACA territories while the other is small. Same risk of bilateral infarcts. |
-| — | **Fenestration** | A vessel splits and **rejoins**; commonest in the vertebrobasilar system; linked to **aneurysms**. A **duplication** splits and never rejoins. |
+| ![[CTC2 p143 d1.jpg\|240]] | **Fetal PCA** | PCA from ICA via large P-comm; tiny P1 |
+| ![[CTC2 p227 d2.jpg\|240]] | **Fetal PCA stroke** | One carotid embolus → MCA + PCA, same side |
+| — | **Azygos ACA** | Single A2 for both hemispheres; holoprosencephaly; bilateral ACA infarcts |
+| — | **Bihemispheric ACA** | Dominant A2, other small; bilateral infarct risk |
+| — | **Fenestration** | Splits + rejoins; vertebrobasilar; aneurysms |
 
-### Name the segment
+## Lookalikes: name the segment
 
-Cover the right two columns and name the segment from its course.
-
-| Image | Diagnosis | What gives it away |
+| Image | Segment | Discriminator |
 | --- | --- | --- |
-| — | **A1** | ICA terminus to the A-comm. Gives **Heubner** and the medial lenticulostriates. |
-| — | **A2** | A-comm up to where pericallosal and callosomarginal arise. Early branches: **orbitofrontal, frontopolar**. |
-| ![[CTC2 p141 d2.jpg\|240]] | **Pericallosal vs callosomarginal** | Lateral view: the **pericallosal** (PCB) is the **thicker, lower** vessel hugging the callosum; the callosomarginal runs above it in the cingulate sulcus. |
-| — | **M1** | Horizontal, ICA terminus to the Sylvian fissure. Gives the **lateral lenticulostriates**. |
-| — | **M2 / M3 / M4** | M2 climbs over the **insula**; M3 runs out over the **operculum**; M4 are small cortical branches. |
+| — | **A1** | ICA terminus → A-comm; Heubner |
+| — | **A2** | A-comm → pericallosal origin; orbitofrontal, frontopolar |
+| ![[CTC2 p141 d2.jpg\|240]] | **Pericallosal vs callosomarginal** | Lateral view: pericallosal thicker, lower; callosomarginal above in cingulate sulcus |
+| — | **M1** | Horizontal; lateral lenticulostriates |
+| — | **M2 / M3 / M4** | Insula / operculum / cortex |
 
-*Images: Crack the Core Vol 2, pp. 141, 143, 227.*
+*CTC2 pp141, 143, 227*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A single carotid embolus infarcts both the MCA territory and the occipital lobe on one side. Which variant?
-> **Fetal PCA**: the occipital lobe gets its blood from the ICA through a large P-comm.
+> [!question]- One carotid embolus: MCA territory + ipsilateral occipital lobe?
+> Fetal PCA
 
-> [!question]- One occlusion causes infarcts in both ACA territories. Which variant, and which brain malformation goes with it?
-> **Azygos ACA** (or a dominant bihemispheric A2). Azygos ACA is associated with **holoprosencephaly**.
+> [!question]- One occlusion, both ACA territories infarcted. Variant + malformation?
+> Azygos ACA (or dominant bihemispheric A2); holoprosencephaly
 
-> [!question]- What is the difference between a fenestration and a duplication?
-> **A fenestration rejoins; a duplication doesn't.** Fenestrations carry an aneurysm association.
+> [!question]- Fenestration vs duplication?
+> Fenestration rejoins (aneurysm link); duplication doesn't
 
-> [!question]- A stroke causes weakness mainly of the contralateral leg. Which artery?
-> **The ACA**, which supplies the medial frontal and parietal cortex where the leg is represented.
+> [!question]- Contralateral leg weakness. Artery?
+> ACA
 
-> [!question]- On an AP angiogram after one ICA injection, which branch runs lateral?
-> **The MCA.** The ACA stays medial.
+> [!question]- AP angiogram, one ICA injection: lateral branch?
+> MCA
 
-> [!question]- Which MCA segment gives off the lateral lenticulostriate arteries?
-> **M1**, the horizontal segment.
-
-Want more? Read the full [[Neuro - Neurovascular anatomy#3. Circle of Willis variants|variants]] and [[Neuro - Neurovascular anatomy#4. Anterior and middle cerebral arteries|ACA and MCA]] sections, or go on to [[Neuro - Neurovascular anatomy#7. Arterial territories|arterial territories]].
+> [!question]- MCA segment giving lateral lenticulostriates?
+> M1

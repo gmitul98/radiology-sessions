@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 6 of 9*
 
-← [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] →
+← [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric musculoskeletal - Questions|Practice questions]] · [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Musculoskeletal|Core Rad]] · [[Catalog/CTC1 - Pediatrics#13 MSK|CTC MSK]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Musculoskeletal|Core Rad]] · [[Catalog/CTC1 - Pediatrics#13 MSK|CTC MSK]] · Questions: [[Peds - Pediatric musculoskeletal - Questions|Question bank (65)]]
 
 > [!summary] If you remember nothing else
 > - **Salter-Harris: SALTR.** Type II (metaphysis) is the most common (~75%). Higher number = more risk of growth arrest. Type V (crush) is missed and has the worst prognosis; its late sign is a **physeal bar**.
@@ -82,8 +82,6 @@ Alternative mnemonic: **SMETC** (Slip, Metaphysis, Epiphysis, Through, Crushed).
 > [!pearl|margin] Pearl · Crack the Core
 > **Type 3 is the backwards "E" for Epiphysis.** Type 2 involves the metaphysis ("Above," away from the joint) and is the most common at 75%.
 
-Core Radiology's type II example is in a finger:
-
 > [!figure] Figure 139.3
 > ![[CR p1160 fig1.jpg|520]]
 >
@@ -137,10 +135,10 @@ A **bony bridge across the physis** is the late result of physeal injury and cau
 > Physeal bar: coronal CT shows a bony bridge crossing the growth plate (arrow), the late result of a physeal injury. <span class="fig-src">Crack the Core, p. 237</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> Growth arrest is most likely asked by **showing a physeal bar**. "Bony bridge across the physis" is the buzzword for an old **Salter-Harris V** crush.
+> Growth arrest shows as a **physeal bar**. "Bony bridge across the physis" is the buzzword for an old **Salter-Harris V** crush.
 
 ### Buckle (torus) fracture
-A buckle fracture is unique to children: the cortex **buckles** without a true break. It is often subtle. The normal cortex should be so smooth that "a marble could roll down it without bouncing"; **any focal cortical bump or angle in a child should be treated as a buckle fracture**. The distal radius is the classic site.
+A buckle fracture is unique to children: the cortex **buckles** without a true break. It is often subtle. **Any focal cortical bump or angle in a child should be treated as a buckle fracture**. The distal radius is the classic site.
 
 > [!figure] Figure 139.9
 > ![[CR p1163 fig1.jpg|520]]
@@ -183,7 +181,7 @@ The elbow has six secondary ossification centers that appear in a fixed order, r
 > Elbow ossification centers (CRITOE) on frontal (top) and flexed lateral (bottom) views: capitellum, radial head, internal (medial) epicondyle, trochlea, olecranon, external (lateral) epicondyle, with the ages they appear. <span class="fig-src">Core Radiology, p. 1161</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **The importance of "IT":** you should never see the **trochlea** without the **internal (medial) epicondyle**. If you do, the "trochlea" is probably the displaced medial epicondyle sitting in the joint. The trochlea can also ossify from several centers and look fragmented, which is normal.
+> **"IT":** you should never see the **trochlea** without the **internal (medial) epicondyle**. If you do, the "trochlea" is probably the displaced medial epicondyle sitting in the joint. The trochlea can also ossify from several centers and look fragmented, which is normal.
 
 ### Fat pads
 An effusion lifts the fat pads. A thin **anterior** fat pad is normal. **The posterior fat pad should never be visible**; if you see it, there is an effusion, and in trauma that means a fracture until proven otherwise, even if none is visible ("posterior is positive").
@@ -289,7 +287,7 @@ An **apophysis** is an ossification center at a tendon attachment; it is a growt
 | Look | Bone fleck + swelling (cartilage sleeve hidden) | Fragmentation at the patellar tip | Fragmentation + soft tissue swelling |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **THIS vs THAT:** patellar sleeve avulsion is **acute**; SLJ is **chronic**. Same location, different story.
+> Patellar sleeve avulsion is **acute**; SLJ is **chronic**.
 
 ---
 
@@ -324,10 +322,10 @@ An **apophysis** is an ossification center at a tendon attachment; it is a growt
 > **A CML in a non-ambulatory infant is highly specific; the only real exception is birth trauma.** After about age 1 it becomes less specific. **Posterior medial rib fractures under age 3** are similarly reliable.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Don't forget the belly.** A duodenal hematoma or traumatic pancreatitis in a child too young to fall on bicycle handlebars should make you say NAT.
+> A duodenal hematoma or traumatic pancreatitis in a child too young to fall on bicycle handlebars should make you say NAT.
 
 ### Abuse mimics
-**OI and rickets** can both cause multiple fractures of different ages. Clues to a mimic are **wormian bones and abnormal bone density**; on the exam they will show you one of those.
+**OI and rickets** can both cause multiple fractures of different ages. Clues to a mimic are **wormian bones and abnormal bone density**.
 
 <div class="tbl-cap"><b>Table 139.5</b></div>
 
@@ -384,7 +382,7 @@ DDH is abnormal development of the femoral head–acetabulum relationship: a **s
 > Hip lines: Hilgenreiner (H), Perkins (P), Shenton's arc (S), acetabular angle, and the ideal location of the femoral epiphysis (below H, medial to P). <span class="fig-src">Crack the Core, p. 250</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **"The alpha angle is the alpha male"**: it is the bigger angle (>60°). The acetabular angle on radiographs is roughly its complement and should be **<30°**. And don't measure in the **first week** of life; maternal-hormone laxity throws it off.
+> **The alpha angle is the bigger angle (>60°).** The acetabular angle on radiographs is roughly its complement and should be **<30°**. And don't measure in the **first week** of life; maternal-hormone laxity throws it off.
 
 ### Proximal focal femoral deficiency (PFFD)
 A congenital spectrum from a hypoplastic to an absent proximal femur, giving a **short leg with varus deformity**. It can mimic DDH, but in DDH the femur is normal in length.
@@ -446,7 +444,7 @@ A limp can come from trauma, septic arthritis, an occult fracture, AVN, or malig
 > **Kocher criteria:** fever, inability to bear weight, high ESR (or CRP), WBC >12,000. **3–4 positive = septic until proven otherwise.** A child who bears weight with a normal CRP is very unlikely to be septic; **CRP is the strongest independent predictor**. Workup: radiographs → ultrasound for effusion → aspirate based on Kocher and judgment; MRI only if aspiration can't be done.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Air arthrogram trivia:** pulling on the leg under fluoroscopy and seeing gas enter the joint (vacuum phenomenon) argues against an effusion, and so against a septic hip.
+> **Air arthrogram:** pulling on the leg under fluoroscopy and seeing gas enter the joint (vacuum phenomenon) argues against an effusion, and so against a septic hip.
 
 ### Legg-Calvé-Perthes disease (LCP)
 **Idiopathic AVN of the femoral capital epiphysis.** Typical patient: a **small boy (4:1), 4–8 years old**, more often white. **Usually unilateral (80–90%)**; if bilateral, look for a systemic cause like **sickle cell or steroids**.
@@ -469,7 +467,7 @@ A limp can come from trauma, septic arthritis, an occult fracture, AVN, or malig
 A **Salter-Harris I fracture through the proximal femoral physis**: the epiphysis slips posteromedially (or, put the other way, the metaphysis migrates superolaterally). Classic patient: an **obese adolescent boy, 10–16 years** (CTC: 12–15), more common in Black children, presenting with hip or **knee** pain. **Rickets** and endocrine problems raise the risk. Unlike most SH I fractures, it has a bad outcome if not fixed.
 
 - **AP view:** asymmetric widening of the physis; **Klein's line** (along the lateral femoral neck) should cut through part of the lateral epiphysis. If it misses the epiphysis, or cuts less of it than on the other side, think SCFE.
-- **Frog-leg lateral** shows the slip and widening best. It's the answer to "next step."
+- **Frog-leg lateral** shows the slip and widening best.
 - **Look at the other hip.** SCFE is bilateral in about a third (usually not at the same time).
 - **"Pre-slip":** physeal widening and edema without displacement, seen best on **MRI**.
 - **Main complication: AVN** (also chondrolysis). Treatment is **in-situ screw fixation**.
@@ -490,7 +488,7 @@ A **Salter-Harris I fracture through the proximal femoral physis**: the epiphysi
 > Klein's line: normally it cuts through the lateral femoral epiphysis; in SCFE the slipped epiphysis falls medial to it and the line misses it. <span class="fig-src">Crack the Core, p. 251</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The frog-leg view is the money view**: always the answer on next-step SCFE questions, and more sensitive for the Klein's line abnormality. Remember to call the **contralateral hip**.
+> **Frog-leg view** is the next step for SCFE and more sensitive for the Klein's line abnormality. Call the **contralateral hip**.
 
 <div class="tbl-cap"><b>Table 139.7</b></div>
 
@@ -519,7 +517,7 @@ A **Salter-Harris I fracture through the proximal femoral physis**: the epiphysi
 ### Hindfoot valgus vs varus
 On the lateral view, look at the angle between the long axes of the **talus and calcaneus** (normally an acute angle, roughly 25–45°).
 - **Hindfoot valgus:** the talus slides "nose down" off the calcaneus, the **talocalcaneal angle widens**, and the arch is lost (flat foot).
-- **Hindfoot varus:** the talus and calcaneus become **nearly parallel** (like two clubs stacked), the angle narrows. This is the clubfoot pattern.
+- **Hindfoot varus:** the talus and calcaneus become **nearly parallel**, the angle narrows. This is the clubfoot pattern.
 
 > [!figure] Figure 139.33
 > ![[CTC1 p248 d1 crop.jpg|520]]
@@ -561,7 +559,7 @@ Literally a "congenital, plantar-flexed, inward-turned foot." More common in **b
 - High arch
 
 > [!nextstep] Next step · Crack the Core
-> **Clubfoot surgery's most common complication is overcorrection** into a **rocker-bottom** flat foot. If you blank on a foot question, translate the name: talipes equino-varus = congenital, plantar-flexed, turned in.
+> **Clubfoot surgery's most common complication is overcorrection** into a **rocker-bottom** flat foot. Talipes equino-varus = congenital, plantar-flexed, turned in.
 
 <div class="tbl-cap"><b>Table 139.9</b></div>
 
@@ -615,7 +613,7 @@ Childhood osteomyelitis is usually **hematogenous** (adults: usually direct spre
 > Osteomyelitis, same patient: Coronal fluid-sensitive T2-weighted MRI of both knees shows extensive marrow edema of the proximal left tibial metaphysis extending across the physis into the epiphysis (arrow) and into the soft tissues. The right knee appears normal. <span class="fig-src">Core Radiology, p. 1170</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Osteomyelitis trivia:** hematogenous in kids, **metaphysis** most common, **~10 days** before radiographs show anything, and it can rapidly destroy cartilage once it reaches the joint. More in [[MSK - Musculoskeletal infection]].
+> **Osteomyelitis:** hematogenous in kids, **metaphysis** most common, **~10 days** before radiographs show anything, and it can rapidly destroy cartilage once it reaches the joint. More in [[MSK - Musculoskeletal infection]].
 
 ### Discitis
 **Isolated discitis is unique to children** because the pediatric disc has its own blood supply; infection starts in the disc (in adults, it starts in the endplate and crosses the disc).
@@ -700,7 +698,7 @@ The **most common chronic arthritis of childhood**: arthritis lasting **>6 weeks
 Finger words: brachydactyly (short), polydactyly (extra), syndactyly (fused), camptodactyly (flexion contracture), clinodactyly (radially angled, usually the 5th), arachnodactyly (long spidery).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Meso is in the middle; acro sounds like acromegaly (hands); rhizo is the other one.** **Most dwarfs are rhizomelic**; if you have to guess, guess that.
+> **Meso is in the middle; acro sounds like acromegaly (hands); rhizo is the other one.** **Most dwarfs are rhizomelic.**
 
 ### Achondroplasia
 The **most common skeletal dysplasia** and nonlethal dwarfism (FGFR3 mutation; normal intelligence and lifespan; **advanced paternal age**).
@@ -738,7 +736,7 @@ Autosomal recessive; usually fatal from a **small, bell-shaped thorax** with pul
 | Other | Tombstone pelvis, frontal bossing | **Cloverleaf skull** | Trident acetabulum, renal disease |
 
 > [!pearl] Pearl · Crack the Core
-> **Live dwarf + short femurs/humeri + pedicles narrowing as you go down = achondroplasia.** Dead dwarf with telephone-receiver femurs (± cloverleaf skull) = thanatophoric. Dead dwarf with short ribs and **normal** vertebrae = Jeune. Extra trivia: **Ellis-van Creveld** is the dwarf with extra fingers; **pseudoachondroplasia** isn't present at birth and spares the skull.
+> **Live dwarf + short femurs/humeri + pedicles narrowing as you go down = achondroplasia.** Dead dwarf with telephone-receiver femurs (± cloverleaf skull) = thanatophoric. Dead dwarf with short ribs and **normal** vertebrae = Jeune. **Ellis-van Creveld** is the dwarf with extra fingers; **pseudoachondroplasia** isn't present at birth and spares the skull.
 
 ### Cleidocranial dysostosis
 Short stature with normal intelligence.
@@ -814,7 +812,7 @@ Lysosomal storage disorders, told apart mostly clinically and biochemically. Sha
 | Notes | — | Dwarf; changes progress over the first years |
 
 > [!pearl|margin] Pearl · Crack the Core
-> The **hand radiograph** is the MPS image you'll most likely be shown: **wide metacarpals with proximal pointing**.
+> MPS **hand radiograph**: **wide metacarpals with proximal pointing**.
 
 ---
 
@@ -926,7 +924,7 @@ Abnormal proliferation of Langerhans cells (dendritic histiocytes; **Birbeck gra
 > LCH: beveled-edge lytic skull lesion on a lateral skull radiograph (left) and vertebra plana (right). <span class="fig-src">Crack the Core, p. 242</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Round lucent skull lesion in a child: LCH (and neuroblastoma metastases).** **Vertebra plana DDx:** LCH first, then leukemia/lymphoma, chronic osteomyelitis, OI. And **any lytic lesion in a patient under 30: include infection and EG.**
+> **Round lucent skull lesion in a child: LCH (and neuroblastoma metastases).** **Vertebra plana DDx:** LCH first, then leukemia/lymphoma, chronic osteomyelitis, OI. **Any lytic lesion in a patient under 30: include infection and EG.**
 
 <div class="tbl-cap"><b>Table 139.16</b></div>
 
@@ -1042,7 +1040,7 @@ The periosteum covers the bone except where cartilage is. Anything that irritate
 > Symmetric periosteal reaction along the femoral diaphysis (arrows). This child was on prostaglandin therapy for congenital heart disease. <span class="fig-src">Core Radiology, p. 1181</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic trick:** a chest radiograph with **sternotomy wires** or other congenital heart clues, then periosteal reaction in the arms = prostaglandins.
+> A chest radiograph with **sternotomy wires** or other congenital heart clues, then periosteal reaction in the arms = prostaglandins.
 
 **Caffey disease (infantile cortical hyperostosis).** Rare, self-limited inflammation in the first **6 months**: soft tissue swelling, irritability, and thick periosteal new bone in the **mandible** (most common; very hot on bone scan), **clavicles**, scapula, and ulna.
 
@@ -1078,7 +1076,7 @@ A benign, idiopathic **enlargement of the sternocleidomastoid** in a neonate, ca
 > Torticollis: Bilateral neck ultrasound shows fusiform enlargement of the left sternocleidomastoid muscle (arrow). The right side is normal. <span class="fig-src">Core Radiology, p. 1182</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> The shortened SCM tilts the head **toward** the lesion and turns the **chin away** from it. Don't memorize just "toward" or "away"; know which part of the head they mean.
+> The shortened SCM tilts the head **toward** the lesion and turns the **chin away** from it.
 
 ### Carpal coalition
 Fibrous, cartilaginous, or osseous union of carpal bones, usually asymptomatic. **Lunotriquetral** is the most common, then **capitohamate**.
@@ -1152,4 +1150,4 @@ Absent or hypoplastic radius (usually with an absent thumb). DDx: **VACTERL, Hol
 
 ---
 
-← [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] →
+← [[Peds - Pediatric genitourinary|14.5 Pediatric genitourinary]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric musculoskeletal - Questions|Practice questions]] · [[Peds - Pediatric neuroimaging|14.7 Pediatric neuroimaging]] →

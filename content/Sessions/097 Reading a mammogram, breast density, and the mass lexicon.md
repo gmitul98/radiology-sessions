@@ -7,144 +7,134 @@ id: M124
 system: Breast
 topics: ["Diagnostic mammography and how to read a mammogram", "Masses and the BI-RADS mass lexicon"]
 parts: [B038, B039]
-minutes: 13
+minutes: 9
 knowledge: "[[Breast - Mammography]]"
 done: false
 tags: [radiology/session, radiology/breast]
 ---
 
-# Breast: Reading a mammogram, breast density, and the mass lexicon
+# Breast: Reading a mammogram, density, mass lexicon
 
-⏱ about 13 minutes · Session 97 of 398 · Mon Apr 26, 2027 · Full notes: [[Breast - Mammography#3. Diagnostic mammography and how to read a mammogram|Diagnostic mammography]] · [[Breast - Mammography#4. Fibroglandular density and skin thickening|Density and skin thickening]] · [[Breast - Mammography#5. Masses and the BI-RADS mass lexicon|Masses and the mass lexicon]]
+Session 97 of 398 · Mon Apr 26, 2027 · ~9 min · Notes: [[Breast - Mammography#3. Diagnostic mammography and how to read a mammogram|Diagnostic mammography]] · [[Breast - Mammography#4. Fibroglandular density and skin thickening|Density and skin thickening]] · [[Breast - Mammography#5. Masses and the BI-RADS mass lexicon|Masses and the mass lexicon]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A screening CC view showed an oval mass in the inner front of the breast, partly hidden by tissue. This is the spot compression view:
+**Case 1.** CC: oval inner anterior mass, partly obscured; spot compression view.
 
 ![[CR p381 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which margin term fits now?
-2. Is that margin reassuring or worrying?
-3. What's the next step?
+Margin term? Reassuring or worrying? Next step?
 
-> [!success]- Answer (tap to open)
-> **Microlobulated margin, so biopsy (BI-RADS 4).**
-> 1. On the screening CC the edges looked **partly obscured**; spot compression spreads the tissue and shows a **finely undulating, serrated edge** (arrows): **microlobulated**.
-> 2. **Worrying.** Microlobulated is in the suspicious half of the margin scale.
-> 3. **Biopsy.** It showed a **papilloma with carcinoma in situ**. Spot views often change the margin call, which is why you get them.
+> [!success]- Answer
+> **Microlobulated mass → biopsy**
+> - CC: partly obscured margins; spot: finely undulating serrated edge (arrows)
+> - Microlobulated = suspicious side of margin scale
+> - Biopsy: papilloma with carcinoma in situ
+> - Spot compression often changes the margin call
 >
 > ![[CR p381 fig2.jpg|420]]
 >
-> *Images: Core Radiology 2e, p. 381 (spot view above, original CC here)*
+> *CR 2e p381 (spot above; original CC here)*
 
 ---
 
-## The one idea (about 1 min)
+## Diagnostic mammography and reading
 
-Read every mammogram in the same four steps:
-1. **Is it technically adequate?**
-2. **Are the two sides symmetric**, view by view?
-3. **Search for the four signs of cancer: mass, calcifications, architectural distortion, asymmetry.** Look at calcifications at **1:1 or more magnification**; look for distortion on the **whole breast** at once.
-4. **Compare with old studies, ideally 2 or more years back.** A patch of tissue that grows a little each year can be a cancer you'd miss against last year alone.
-
-When step 3 turns up a mass, describe it in the BI-RADS words, and let **newness and margin** drive the decision.
+- Indications: symptom (lump, pain, skin thickening, discharge), annual post-cancer, BI-RADS 3 follow-up, screening callback
+- Localize in 3D → problem-solving views ± US → results before leaving
+- Read:
+  1. Technical adequacy
+  2. Side-to-side symmetry by view
+  3. Four signs: **mass, calcifications, distortion, asymmetry**; calcs at ≥1:1; distortion on whole breast
+  4. Priors **≥2 yr** back (slow growth)
 
 > [!tip] Crack the Core
-> Schedule mammograms and MRI in the **follicular phase (days 7–14)**; tenderness and density peak late in the luteal phase.
+> Mammo/MRI in follicular phase (days 7–14); tenderness/density peak late luteal; compare with 2-yr-old studies
 
 ---
 
-## Diagnostic mammography (about 1 min)
+## Fibroglandular density and skin thickening
 
-A **diagnostic** mammogram is for a symptom (lump, pain, skin thickening, discharge), the **yearly study after breast cancer**, **follow-up of a BI-RADS 3** finding, or a **screening callback**. The finding is located in 3D, worked up with extra views and ultrasound as needed, and the woman leaves with her result.
+- 4 categories required: fatty, scattered, heterogeneously dense, extremely dense
+- Dense: ↑ risk (extremely dense ~5× vs fatty) + masks cancer
+- **Bilateral** ↑ density/skin: usually benign, systemic (hormones, pregnancy/lactation, weight loss, fluid overload)
+- HRT: ↑ density, no skin thickening; CHF: bilateral trabecular blurring + skin thickening
+- **Unilateral** ↑ density: worry lymphatic obstruction
 
-## Fibroglandular density and skin thickening (about 2 min)
-
-Every report must name one of four density categories (see the lookalikes). Dense tissue cuts both ways: it **raises risk** (extremely dense breasts carry about **5×** the risk of fatty ones) and it **hides cancer**.
-
-### The pair people mix up, one side vs both sides
-- **Both breasts denser, or both with thick skin:** usually benign and systemic. Think **hormones**, pregnancy or lactation, weight loss, or **fluid overload** (heart, kidney or liver failure).
-- **One breast denser or one side with thick skin:** worry about **lymphatic blockage**, **inflammatory carcinoma**, locally advanced cancer, or axillary nodes. Benign one-sided causes are **radiation** and **mastitis**.
-- Hormone therapy adds density **without** skin thickening; heart failure gives **both** sides trabecular blurring and skin thickening.
-
-> [!tip] Crack the Core
-> Both breasts denser with no clear cause? Think of a **prolactinoma or drugs (classically antipsychotics)**, along with pregnancy and hormone therapy.
-
----
-
-## Masses and the BI-RADS mass lexicon (about 3 min)
-
-A **mass** has **convex borders on two views**; on one view only it's an **asymmetry**. Then ask two questions:
-- **Is it new?** A new mass is suspicious however it looks.
-- **What's the margin?** Margin is the most telling descriptor. A malignant-looking mass stays suspicious **even if stable**, because slow cancers like **tubular carcinoma** can sit unchanged for years. **Size doesn't predict malignancy**, though growth matters.
-
-> [!tip] Crack the Core
-> Memory aids: shape is **ROI** (round, oval, irregular); mammographic margin is **COMIS** (circumscribed, obscured, microlobulated, indistinct, spiculated).
-
-Other associated features to mention: distortion, calcifications, skin retraction, skin or trabecular thickening, and an axillary node that has **lost its fatty hilum**.
-
-### The pair people mix up, nipple retraction vs inversion
-- **Retraction:** the nipple is tethered or pulled at an angle.
-- **Inversion:** the whole nipple points inward; it can be developmental and bilateral.
-- Either one is fine if **long-standing**; if **new**, look for a cancer underneath.
-
-> [!tip] Crack the Core
-> **Nipple enhancement on MRI is normal**; don't call it Paget disease.
-
----
-
-## Lookalikes (about 4 min)
-
-### The four density categories
-
-Cover the right two columns and pick the category.
-
-| Image | Category | What gives it away |
+| | Benign | Malignant |
 | --- | --- | --- |
-| ![[CR p378 fig2.jpg\|240]] | **Almost entirely fatty** | Nearly all dark fat with thin strands. |
-| ![[CR p378 fig1.jpg\|240]] | **Scattered, heterogeneously dense, extremely dense** (left to right) | Scattered patches of tissue; then dense enough to **hide small masses**; then so dense that **sensitivity drops**. |
+| Usually unilateral | Radiation, mastitis, focal skin inflammation | Inflammatory carcinoma, locally advanced cancer, axillary node obstruction |
+| Uni- or bilateral | Fluid overload (CHF, renal, liver) | — |
 
-*Images: Core Radiology 2e, p. 378.*
+> [!tip] Crack the Core
+> Unexplained bilateral ↑ density → prolactinoma, drugs (antipsychotics), pregnancy, HRT; late pregnancy/lactation → US more sensitive
 
-### The three mass descriptor sets
+> [!tip] Crack the Core
+> Non-lactating, one red thick-skinned breast = inflammatory cancer until proven otherwise; bilateral + trabecular blurring = CHF/fluid overload
 
-Cover the right two columns and recite each list, least to most worrying.
+---
 
-| Image | Descriptor | What gives it away |
+## Masses and the BI-RADS mass lexicon
+
+- **Mass** = convex borders on 2 views; 1 view = **asymmetry**
+- **New** mass → suspicious, full workup
+- Malignant-looking mass stays suspicious **even if stable** (tubular carcinoma)
+- Stable + all benign features → almost always benign
+- **Margin** = most important; size poor predictor (growth matters)
+- Margin (benign → malignant): circumscribed (≥75% sharp), obscured (>25% hidden), microlobulated, indistinct, spiculated (malignant until proven otherwise)
+- Shape: round, oval (2–3 gentle lobulations OK), irregular (most suspicious)
+- Density: fat-containing, low, equal, high; most mass-forming cancers equal/high; circumscribed fat-containing = benign
+- Location: quadrant on mammo; clock face on US; depth in thirds
+- Associated: distortion, calcs, skin/nipple retraction, skin/trabecular thickening, node without fatty hilum
+- Nipple retraction (tethered/angled) vs inversion (whole nipple in; may be developmental, bilateral)
+
+> [!tip] Crack the Core
+> Shape = ROI; margin = COMIS
+
+> [!tip] Crack the Core
+> Nipple retraction/inversion fine if chronic; new → look for cancer; nipple enhancement on MRI normal (not Paget)
+
+---
+
+## Lookalikes: density categories
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p382 fig2.jpg\|240]] | **Margin** | **Circumscribed** (75% or more sharp), **obscured** (over 25% hidden by tissue), **microlobulated**, **indistinct**, **spiculated** (malignant until proven otherwise). |
-| ![[CR p382 fig1.jpg\|240]] | **Shape** | **Round, oval, irregular.** Irregular is the most suspicious; an oval can have two or three gentle lobulations. |
-| ![[CR p382 fig4.jpg\|240]] | **Density** | **Fat-containing, low, equal, high.** Most cancers that form a mass are equal or high; a circumscribed fat-containing mass is benign. |
+| ![[CR p378 fig2.jpg\|240]] | **Almost entirely fatty** | Nearly all fat, thin strands |
+| ![[CR p378 fig1.jpg\|240]] | **Scattered → heterogeneously dense → extremely dense** | Patchy tissue; may hide small masses; ↓ sensitivity |
 
-*Images: Core Radiology 2e, p. 382.*
+## Lookalikes: mass descriptor sets
 
----
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p382 fig2.jpg\|240]] | **Margin** | Circumscribed, obscured, microlobulated, indistinct, spiculated |
+| ![[CR p382 fig1.jpg\|240]] | **Shape** | Round, oval, irregular |
+| ![[CR p382 fig4.jpg\|240]] | **Density** | Fat-containing (oil cyst), low, equal, high |
 
-## Check yourself (about 2 min)
-
-> [!question]- A non-lactating woman has one red breast with thick skin. Leading concern?
-> **Inflammatory carcinoma** until proven otherwise.
-
-> [!question]- Both breasts show skin thickening and blurred trabeculae in a patient with heart failure. Concern?
-> **Low.** Bilateral changes like this usually mean **fluid overload**.
-
-> [!question]- How far back should your comparison study go?
-> **At least 2 years**, to catch slow growth.
-
-> [!question]- A mass looks the same on two views but more than a quarter of its edge is hidden by overlying tissue. Margin term?
-> **Obscured.** It implies you suspect the mass is really circumscribed underneath.
-
-> [!question]- A fibroadenoma-like oval circumscribed mass is new since last year. Category?
-> **BI-RADS 4, biopsy.** A new mass needs full workup no matter how benign it looks.
-
-> [!question]- Something is seen on the MLO only. Is it a mass?
-> **No, it's an asymmetry** until a second view shows convex borders.
+*CR 2e pp378–382*
 
 ---
 
-Want more? Read the full [[Breast - Mammography#3. Diagnostic mammography and how to read a mammogram|diagnostic mammography]], [[Breast - Mammography#4. Fibroglandular density and skin thickening|density and skin thickening]] and [[Breast - Mammography#5. Masses and the BI-RADS mass lexicon|mass lexicon]] sections, then [[Breast - Mammography#9. Asymmetries and architectural distortion|asymmetries and distortion]].
+## Check yourself
+
+> [!question]- Non-lactating, one red breast, thick skin?
+> Inflammatory carcinoma until proven otherwise
+
+> [!question]- CHF, bilateral skin thickening + trabecular blurring?
+> Low concern; fluid overload
+
+> [!question]- Comparison study age?
+> ≥2 yr
+
+> [!question]- >25% of margin hidden by tissue: term?
+> Obscured (implies likely circumscribed underneath)
+
+> [!question]- Oval circumscribed mass, new since last year?
+> Suspicious; full workup/biopsy
+
+> [!question]- Finding on MLO only: mass?
+> No; asymmetry until convex borders on 2nd view

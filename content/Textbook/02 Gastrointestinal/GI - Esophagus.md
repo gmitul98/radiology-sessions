@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 6 of 11*
 
-← [[GI - Spleen|2.5 Spleen]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Stomach|2.7 Stomach]] →
+← [[GI - Spleen|2.5 Spleen]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Esophagus - Questions|Practice questions]] · [[GI - Stomach|2.7 Stomach]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Esophagus|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Esophagus|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Esophagus - Questions|Question bank (26)]]
 
 > [!summary] If you remember nothing else
 > - **Barium unless you suspect a leak** (then water-soluble). **Avoid high-osmolar water-soluble contrast if the patient may aspirate** (pneumonitis).
@@ -138,7 +138,7 @@ Findings are **distal** and best seen on **double-contrast** images:
 > Reflux esophagitis: thickened esophageal folds on double-contrast esophagram. <span class="fig-src">Core Radiology, p. 175</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Reflux esophagitis is the most common cause of fold thickening.** The natural history Crack the Core wants you to know: fold thickening → stricture → Barrett's → adenocarcinoma.
+> **Reflux esophagitis is the most common cause of fold thickening.** Natural history: fold thickening → stricture → Barrett's → adenocarcinoma.
 
 ### Barrett's esophagus
 **Metaplasia of the normal squamous lining to gastric-type (columnar) mucosa**, a long-term result of reflux and the **precursor of esophageal adenocarcinoma**. Nearly 10% of patients with reflux esophagitis have some metaplasia.
@@ -149,7 +149,7 @@ Findings are **distal** and best seen on **double-contrast** images:
 > **Barrett's is shown as a high stricture with a hiatal hernia.** Buzzword: **reticular mucosal pattern**.
 
 ### Infectious esophagitis
-In practice endoscopy and biopsy sort these out, but each has a classic look:
+Endoscopy and biopsy make the diagnosis; classic looks:
 - **Candida:** ranges from scattered **plaques** in mild disease to a **shaggy** esophagus when severe.
 - **Herpes:** **small, discrete ulcers** scattered through the esophagus.
 - **CMV and HIV:** a **large, flat, ovoid ulcer**.
@@ -160,7 +160,7 @@ In practice endoscopy and biopsy sort these out, but each has a classic look:
 > Candida esophagitis: spot image from a double-contrast esophagram shows a diffuse, shaggy appearance to the entire visualized esophagus, consistent with severe candidiasis. <span class="fig-src">Core Radiology, p. 175</span>
 
 > [!pearl] Pearl · Crack the Core
-> Candida plaques are **longitudinally oriented filling defects with normal mucosa in between**. The stem will hint at it: HIV, transplant, or a **motility disorder (achalasia, scleroderma)**, since stasis predisposes to Candida.
+> Candida plaques are **longitudinally oriented filling defects with normal mucosa in between**. Clues: HIV, transplant, or a **motility disorder (achalasia, scleroderma)**, since stasis predisposes to Candida.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Herpes has a halo:** small, multiple ulcers with a rim of edema. **CMV and HIV look the same: a giant flat ulcer.**
@@ -262,7 +262,7 @@ A benign **mucosal** lesion **with malignant potential**, usually arising in **B
 > **Squamous papilloma** is the **most common benign mucosal lesion** of the esophagus (hyperplastic squamous epithelium).
 
 ### Fibrovascular polyp
-A **pedunculated mass of mesenchymal tissue with a lot of fat**, with **no malignant potential**. It grows in the **cervical esophagus** and gradually elongates. The presentation can be dramatic: the patient **regurgitates a fleshy mass** into the mouth. **CT showing fat in the lesion is usually diagnostic.**
+A **pedunculated mass of mesenchymal tissue with a lot of fat**, with **no malignant potential**. It grows in the **cervical esophagus** and gradually elongates. The patient may **regurgitate a fleshy mass** into the mouth. **CT showing fat in the lesion is usually diagnostic.**
 
 ### Inflammatory polyp
 Not a tumor: an **enlarged gastric fold** that pokes up into the distal esophagus. It is almost always associated with **reflux** and **must be continuous with a gastric fold**.
@@ -310,7 +310,7 @@ Varices **change size and shape with peristalsis and Valsalva**, which separates
 - **Neurenteric cyst:** associated with **vertebral body anomalies**.
 
 > [!pearl] Pearl · Crack the Core
-> A duplication cyst can't be diagnosed on barium (only nonspecific mass effect). They'll show it on **CT: a water-density cyst in the posterior mediastinum abutting the esophagus**. Trivia: the **ileum** is the most common site of GI duplication cysts; the **esophagus is second**. Large ones present in infants with dysphagia or breathing trouble.
+> A duplication cyst can't be diagnosed on barium (only nonspecific mass effect). **CT: a water-density cyst in the posterior mediastinum abutting the esophagus**. The **ileum** is the most common site of GI duplication cysts; the **esophagus is second**. Large ones present in infants with dysphagia or breathing trouble.
 
 ### Foreign body
 - A radiopaque foreign body is best seen on a **lateral radiograph or CT**.
@@ -342,7 +342,7 @@ The two types can't be reliably told apart on imaging, but their location and ri
 | Trend | — | **Incidence rising** |
 
 > [!pearl] Pearl · Crack the Core
-> On barium, look for the words **"irregular contour" and "abrupt (shouldered) edges."** **The critical stage is T3 (through to the adventitia) vs T4 (invading neighboring structures)**, because CT decides it; earlier stages belong to endoscopic ultrasound.
+> On barium: **irregular contour and abrupt (shouldered) edges.** **The critical stage is T3 (through to the adventitia) vs T4 (invading neighboring structures)**, because CT decides it; earlier stages belong to endoscopic ultrasound.
 
 ### Metastases
 Direct invasion is most often from **gastric, lung, or breast** cancer; blood-borne spread is very rare. Mediastinal nodal disease is usually prominent, and the **mid-esophagus** is hit most often because it sits next to those nodes.
@@ -389,13 +389,13 @@ The **lower esophageal sphincter fails to relax** and the smooth-muscle esophagu
 **Pseudoachalasia** is the same picture caused by a **cancer at the GE junction**. The way to tell: in true achalasia the beak **eventually opens briefly when the patient stands** (the column of barium forces it), but the fixed narrowing of pseudoachalasia **never relaxes**.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Pseudoachalasia:** they'll show you a mass, tell you the GE junction never relaxed, or load the stem with cancer risk factors (smoking, drinking, chronic reflux). **Next step: CT.**
+> **Pseudoachalasia:** a mass, a GE junction that never relaxes, or cancer risk factors (smoking, drinking, chronic reflux). **Next step: CT.**
 
 ### Scleroderma
 A systemic collagen disease. The esophagus is involved in **80%**: smooth muscle atrophy and fibrosis stop peristalsis in the **distal two-thirds**, and the esophagus dilates. Unlike achalasia, the **LES is incompetent**, so there is free reflux, which leads to strictures, Barrett's, and adenocarcinoma. Stasis also causes Candida and aspiration. **The esophageal dilation often shows up before the skin changes.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> They'll pair the esophagram with **lung findings (NSIP: ground glass with subpleural sparing)** or a small bowel series with tightly packed folds (**hidebound bowel**).
+> Associated: **lung findings (NSIP: ground glass with subpleural sparing)** or a small bowel series with tightly packed folds (**hidebound bowel**).
 
 <div class="tbl-cap"><b>Table 16.7</b></div>
 
@@ -450,7 +450,7 @@ A clinical syndrome of **chest pain or dysphagia** from repetitive non-propulsiv
 > Zenker diverticulum: lateral and right anterior oblique barium esophagram images show contrast filling a blind-ending pouch (arrows) arising posteriorly from the pharyngoesophageal junction at C5. <span class="fig-src">Core Radiology, p. 182</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Z is at the back of the alphabet," so Zenker is posterior.** The question they always ask is the site of weakness: **Killian's dehiscence (triangle)**. Sneaky trivia: it arises from the **hypopharynx**, not the cervical esophagus.
+> **"Z is at the back of the alphabet," so Zenker is posterior.** Site of weakness: **Killian's dehiscence (triangle)**. It arises from the **hypopharynx**, not the cervical esophagus.
 
 ### Killian-Jamieson diverticulum
 Arises in the **proximal cervical esophagus** through the Killian-Jamieson space, a weak area **below** the cricopharyngeus attachment. It points **anterolaterally**, is **best seen on the AP view**, and is more often **bilateral**. Less common than Zenker. Both Zenker and Killian-Jamieson are **false diverticula** (no muscle or adventitia in the wall).
@@ -524,7 +524,7 @@ With a normal left arch, an aberrant right subclavian artery is the **last branc
 >
 > Aberrant right subclavian artery: oblique single-contrast esophagram (top image) shows a smooth posterior indentation of the proximal thoracic esophagus (arrow). Aortogram in the same patient (bottom image) shows the aberrant right subclavian artery (aRS, * at origin) crossing the midline toward the right arm. The left vertebral artery arises directly from the arch, and the right vertebral artery off the aberrant subclavian is hypoplastic. <span class="fig-src">Core Radiology, p. 184</span>
 
-Crack the Core insists on the lateral esophagram vascular impressions:
+Lateral esophagram vascular impressions (CTC):
 
 > [!figure] Figure 16.24
 > ![[CTC1 p199 d1.jpg|520]]
@@ -548,14 +548,14 @@ Crack the Core insists on the lateral esophagram vascular impressions:
 
 <div class="tbl-cap"><b>Table 16.11</b></div>
 
-| Anomaly | Esophagus | Trachea | Trivia |
+| Anomaly | Esophagus | Trachea | Notes |
 | --- | --- | --- | --- |
 | **Pulmonary sling** | **Anterior** impression | Posterior impression | **Only one that passes between trachea and esophagus**; tracheal stenosis, complete rings |
 | **Double aortic arch** | Posterior | Anterior | **Most common symptomatic vascular ring** |
 | **Aberrant subclavian** | **Posterior** | None | **Most common arch anomaly**; dysphagia lusoria; Kommerell diverticulum |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Dysphagia lusoria** = trouble swallowing from an aberrant right subclavian artery. It's high yield precisely because it is a Latin name for something most patients never feel.
+> **Dysphagia lusoria** = trouble swallowing from an aberrant right subclavian artery.
 
 ---
 
@@ -587,4 +587,4 @@ Crack the Core insists on the lateral esophagram vascular impressions:
 
 ---
 
-← [[GI - Spleen|2.5 Spleen]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Stomach|2.7 Stomach]] →
+← [[GI - Spleen|2.5 Spleen]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Esophagus - Questions|Practice questions]] · [[GI - Stomach|2.7 Stomach]] →

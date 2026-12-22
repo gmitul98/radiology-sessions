@@ -65,7 +65,7 @@ cssclasses: [textbook, sys-vascular]
 > Waveforms around a stenosis: upstream the waveform may be monophasic with reduced PSV and lost diastolic flow; within the stenosis there is a high-velocity jet (possible aliasing); downstream the waveform is tardus parvus (slow upstroke, small rounded peak). <span class="fig-src">Crack the Core, p. 340</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Word trap:** it is correct to say tardus parvus is found **downstream** of a stenosis, and equally correct to say it is caused by an **upstream** stenosis. Read the question carefully.
+> Tardus parvus is found **downstream** of a stenosis; equivalently, it is caused by an **upstream** stenosis.
 
 ---
 
@@ -105,7 +105,7 @@ Normal PSV in large arteries is about **60–100 cm/s**. The **Society of Radiol
 - **Pitfall:** an occluded or nearly occluded ICA may have **no detectable flow**, so velocities can be falsely reassuring.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Memorize 125 / 230 / 2 / 4 / 100.** <50% stenosis doesn't change PSV. 50–69% = PSV 125–230, ratio 2–4, EDV 40–100. ≥70% = PSV >230, ratio >4, EDV >100.
+> **125 / 230 / 2 / 4 / 100.** <50% stenosis doesn't change PSV. 50–69% = PSV 125–230, ratio 2–4, EDV 40–100. ≥70% = PSV >230, ratio >4, EDV >100.
 
 ### Waveform analysis
 <div class="tbl-cap"><b>Table 73.3</b></div>
@@ -127,7 +127,7 @@ Normal PSV in large arteries is about **60–100 cm/s**. The **Society of Radiol
 > Severe internal carotid artery stenosis: spectral waveform of the proximal ICA (left image) shows spectral broadening and markedly elevated peak systolic velocity of 634 cm/s, consistent with severe stenosis. The grayscale image also shows hypoechoic plaque. Evaluation distal to the stenosis (right image) shows a tardus parvus waveform and decreased peak systolic velocity. <span class="fig-src">Core Radiology, p. 586</span>
 
 ### Internal vs external carotid
-The brain is always on, so the ICA needs flow all through diastole. The ECA feeds the face muscles, which only need it when you eat or talk.
+The ICA supplies the brain, which needs flow all through diastole; the ECA supplies the face muscles.
 
 <div class="tbl-cap"><b>Table 73.4</b></div>
 
@@ -170,7 +170,7 @@ A **tardus parvus** waveform in the carotid means the narrowing is further upstr
 - **Bilateral** → **aortic valve stenosis**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Unilateral tardus parvus = innominate stenosis; bilateral = aortic stenosis.** They show both sides to prove it is the valve.
+> **Unilateral tardus parvus = innominate stenosis; bilateral = aortic stenosis.**
 
 ### Subclavian steal
 **Stenosis or occlusion of the proximal subclavian artery** (usually the left) with **retrograde flow in the vertebral artery** on the same side; the arm "steals" blood from the vertebrobasilar circulation. On ultrasound they show two things: **reversed vertebral flow** and a **high-velocity subclavian stenosis**.
@@ -188,7 +188,7 @@ Steal is a spectrum:
 > Early steal: a mid-systolic notch with antegrade late-systolic flow gives the waveform a "bunny" outline. <span class="fig-src">Crack the Core, p. 341</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Sneaky version: "early steal"** — a mid-systolic deceleration with still-antegrade flow (the bunny waveform). It is the first step on the way to complete reversal.
+> **Early steal:** a mid-systolic deceleration with still-antegrade flow (the bunny waveform). It is the first step on the way to complete reversal.
 
 ### Aortic valve disease
 - **Aortic regurgitation:** **reversal of diastolic flow**, shown in **both** CCAs. It can also show **pulsus bisferiens** (a double systolic peak), which is seen in HOCM too.
@@ -248,7 +248,8 @@ A **left ventricular assist device** pumps blood continuously from the LV to the
 ### Causes
 **Atherosclerosis** (ostium/proximal, older patients) and **FMD** (mid-to-distal "string of beads," young women) are the two main causes; NF1, PAN, Takayasu, and radiation are rarer. The causes, their locations, and treatment are compared in [[Vascular - Mesenteric and pelvic vessels#6. Renal arteries|Mesenteric and pelvic vessels]].
 
---- | --- | --- |
+| | Atherosclerosis | FMD |
+| --- | --- | --- |
 | Patient | Older, vascular risk factors | **Young to middle-aged woman** |
 | Location | **Ostium / proximal** | **Mid to distal** |
 | Look | Focal narrowing with plaque | **String of beads** |

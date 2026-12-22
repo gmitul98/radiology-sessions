@@ -7,7 +7,7 @@ id: M045
 system: GI
 topics: ["Pancreatic cystic neoplasms", "Neuroendocrine tumors"]
 parts: [S80, B140]
-minutes: 14
+minutes: 10
 knowledge: "[[GI - Pancreas]]"
 done: false
 tags: [radiology/session, radiology/gi]
@@ -15,138 +15,129 @@ tags: [radiology/session, radiology/gi]
 
 # GI: Pancreatic cystic neoplasms and neuroendocrine tumors
 
-⏱ about 14 minutes · Session 146 of 398 · Wed Jul 7, 2027 · Full notes: [[GI - Pancreas#7. Cystic epithelial neoplasms|Cystic epithelial neoplasms]] · [[GI - Pancreas#8. Neuroendocrine tumors|Neuroendocrine tumors]]
+Session 146 of 398 · Wed Jul 7, 2027 · ~10 min · Notes: [[GI - Pancreas#7. Cystic epithelial neoplasms|Cystic epithelial neoplasms]] · [[GI - Pancreas#8. Neuroendocrine tumors|Neuroendocrine tumors]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-An older patient with a history of "chronic pancreatitis" has axial (left) and coronal (right) T2-weighted MRI:
+**Case 1.** Older patient, "chronic pancreatitis" history. Axial (left), coronal (right) T2 MRI.
 
 ![[CR p158 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the main pancreatic duct doing?
-2. Which cystic tumor communicates with the duct?
-3. Main duct or branch duct type, and why does it matter?
-4. Which duct size is a high-risk stigma?
+Main duct? Which cystic tumor communicates with duct? Main vs branch, why? High-risk duct size?
 
-> [!success]- Answer (tap to open)
-> **Main duct intraductal papillary mucinous neoplasm (IPMN).**
-> 1. The **main duct is dilated** (arrows), and the gland is atrophic.
-> 2. **IPMN** is the cystic tumor that **communicates with the duct**; serous cystadenoma and MCN don't.
-> 3. **Main duct type** (main duct over 5 mm). It has **higher malignant potential** than branch duct IPMN and can **mimic chronic pancreatitis**, as it did here.
-> 4. **Main duct ≥10 mm** (Fukuoka high-risk stigma, along with an enhancing nodule ≥5 mm or obstructive jaundice) → resect.
+> [!success]- Answer
+> **Main duct IPMN**
+> - Dilated main duct (arrows), atrophic gland
+> - IPMN communicates with duct (serous, MCN don't)
+> - Main duct (>5 mm) → higher malignant potential; mimics chronic pancreatitis
+> - **Main duct ≥10 mm** = high-risk stigma (also nodule ≥5 mm, obstructive jaundice) → resect
 >
-> *Image: Core Radiology 2e, p. 158*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/11538)
+> *CR 2e p158* · [Radiopaedia](https://radiopaedia.org/cases/11538)
 
 ---
 
-## The one idea (about 1 min)
+## Cystic epithelial neoplasms
 
-The non-adenocarcinoma pancreatic tumors sort by **who the patient is and what the lesion is made of**:
+- Most common cystic lesion = **pseudocyst** (pancreatitis history)
+- Simple epithelial cysts rare: VHL, ADPKD, CF
 
-- **Cystic:** **first rule out a pseudocyst, then think of the family** (daughter, mother, grandmother, grandfather).
-- **Neuroendocrine:** **bright in the late arterial phase**, and their size depends on whether they make hormones. **Functioning** tumors announce themselves with symptoms, so they are found **small**; **non-functioning** tumors grow silently, so they are found **large**, often with **necrosis, cystic change and calcium**.
-
----
-
-## Cystic epithelial neoplasms (about 4 min)
-
-The most common cystic pancreatic lesion is a **pseudocyst** (history of pancreatitis). The tumors: **SPT = daughter** (young woman, solid and cystic, capsule), **MCN = mother** (middle-aged woman, few big cysts, body/tail, peripheral calcification), **serous = grandmother** (elderly woman, many tiny cysts, central scar), **IPMN = grandfather** (elderly man, **communicates with the duct**).
+| | SPT (daughter) | MCN (mother) | Serous (grandmother) | IPMN (grandfather) |
+| --- | --- | --- | --- | --- |
+| Patient | Young woman/child | Middle-aged woman | Elderly woman | Elderly man |
+| Site | Tail | Body/tail | Head (~70%) | Any |
+| Cysts | Solid + cystic, hemorrhage | <6, >2 cm | >6, <2 cm | Duct-communicating |
+| Capsule | Yes | Yes | No | — |
+| Calcs | Variable | Peripheral | Central stellate | — |
+| Malignancy | Low | Yes → resect | Benign | Premalignant |
 
 > [!tip] Crack the Core
-> **Side-branch IPMN is "the pulmonary nodule of the pancreas":** common, usually meaningless, often in the head or uncinate, usually benign under 3 cm. **Main duct IPMN is "the bad one."**
-
-### The whole family on one page
+> Side-branch IPMN = "pulmonary nodule of pancreas": common, head/uncinate, usually benign <3 cm. Main duct IPMN = the bad one
 
 ![[CTC1 p342 d1.jpg|520]]
 
-> **Crack the Core, p. 342:** Serous cystadenoma (grandmother, microcystic with a central star), mucinous cystic neoplasm (mother, unilocular with thick septa in the body/tail), and solid pseudopapillary tumor (daughter, solid and cystic with a capsule).
+- Serous: microcystic + central star; MCN: unilocular, thick septa, body/tail; SPT: solid-cystic + capsule (*CTC1 p342*)
 
 > [!tip] Crack the Core
-> **"Grandma serous is the HEAD of the household":** about 70% are in the head. Associated with **von Hippel-Lindau**.
+> Grandma serous = HEAD of household (~70% head); VHL
+
+| Fukuoka: worrisome → EUS | High-risk → resect |
+| --- | --- |
+| Cyst ≥3 cm | Obstructive jaundice |
+| Enhancing nodule <5 mm | Enhancing nodule ≥5 mm |
+| Thick enhancing wall | Main duct ≥10 mm |
+| Main duct 5–9 mm | |
+| Abrupt caliber change + atrophy, nodes, ↑ CA 19-9, growth >5 mm/2 yr | |
 
 ---
 
-## Neuroendocrine tumors (about 4 min)
+## Neuroendocrine tumors
 
-A cystic neuroendocrine tumor belongs in the cyst differential too, which leads into the solid, hypervascular group. A **hypervascular liver lesion plus a pancreatic mass** is most likely neuroendocrine tumor with a liver metastasis.
+- **Hypervascular**, best on **late arterial** phase
+- Functioning → found small; non-functioning → large, necrosis, cystic change, calcification
+- Hypervascular liver lesion + pancreatic mass → NET with liver met
 
 > [!tip] Crack the Core
-> These tumors go with **MEN1 and von Hippel-Lindau** (VHL links them to serous cystadenoma, too). Crack the Core calls **non-functioning** tumors the most common type overall, and about **80%** of them are malignant.
+> NET → **MEN1, VHL**. Non-functioning = most common type (CTC), ~80% malignant
 
-### Gastrinoma triangle
+**Gastrinoma triangle**
 
 ![[CR p160 fig1.jpg|520]]
 
-> The dotted triangle on this axial CT outlines where most gastrinomas arise. *Core Radiology 2e, p. 160*
-
 ![[CTC1 p344 d2.jpg|520]]
 
-> The same triangle as a sketch, which shows about 90% of gastrinomas falling inside it. *Crack the Core Vol 1, p. 344*
-
-Its three corners:
-1. **Top**: where the **cystic duct joins the CBD**.
-2. **Bottom**: the **second and third parts of the duodenum**.
-3. **Medial**: the **pancreatic neck and body**.
+- ~90% of gastrinomas inside (*CR 2e p160; CTC1 p344*)
+- Superior: cystic duct–CBD junction; inferior: D2–D3; medial: pancreatic neck/body
 
 > [!tip] Crack the Core
-> **A jejunal ulcer is the buzzword for Zollinger-Ellison.** Gastrinoma is the most common functioning tumor in **MEN1**, where it is often **multiple and in the duodenum**.
+> Jejunal ulcer = Zollinger-Ellison. Gastrinoma = most common functioning tumor in MEN1 (multiple, duodenal)
 
-High gastrin can also cause **gastric carcinoids**, which may shrink once the gastrinoma is removed.
-
----
-
-## Lookalikes (about 4 min)
-
-### Four pancreatic cysts
-
-Cover the right two columns and name the lesion from the image, then check.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CTC1 p342 d2.jpg\|240]] | **IPMN** | **Connects to the duct.** Main duct type = diffusely dilated duct; side-branch type = a small cyst hanging off the duct. |
-| ![[CR p157 fig2.jpg\|240]] | **Serous cystadenoma** | **Many tiny cysts** (over 6, each under 2 cm) with **central stellate calcification** (yellow arrow), or innumerable thin septa on T2 (red arrows). Usually in the **head**; benign. |
-| ![[CR p157 fig1.jpg\|240]] | **Mucinous cystic neoplasm** | Cystic tail mass with **peripheral calcification** (arrow). Middle-aged woman, body/tail, capsule, no duct communication. Resected. |
-| — | **Pseudocyst** | **History of pancreatitis**; encapsulated fluid with a fibrous wall and no epithelial lining, formed after **more than 4 weeks**, without necrosis. |
-
-*Images: Crack the Core Vol 1, p. 342; Core Radiology 2e, p. 157.*
-
-### The hormone-making tumors
-
-| Image | Tumor | What gives it away |
-| --- | --- | --- |
-| — | **Insulinoma** | The **commonest** functioning tumor. **Whipple triad**: low glucose, symptoms of it, relief with glucose. **Small, single**, only ~10% malignant; best prognosis. |
-| — | **Gastrinoma** | Second commonest. **Zollinger-Ellison**: ulcers, reflux, diarrhea. **Liver mets in ~60%** at diagnosis. Lives in the **gastrinoma triangle**. |
-| — | **Glucagonoma** | **Migrating rash** (necrolytic migratory erythema), diabetes, sore tongue. Mostly malignant. |
-| — | **VIPoma** | **Profuse watery diarrhea** and **low potassium**. Most are malignant. |
-| — | **Somatostatinoma** | Very rare; pain, diarrhea, poor glucose tolerance. |
+- High gastrin → gastric carcinoids (may regress after resection)
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: pancreatic cysts
 
-> [!question]- A 25-year-old woman has a large, encapsulated, solid and cystic tail mass with internal hemorrhage.
-> **Solid pseudopapillary tumor** (the daughter). Low malignant potential; resected.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CTC1 p342 d2.jpg\|240]] | **IPMN** | Duct communication; main duct dilated vs side-branch cyst |
+| ![[CR p157 fig2.jpg\|240]] | **Serous cystadenoma** | Many tiny cysts, central stellate calc (yellow), thin septa on T2 (red); head; benign |
+| ![[CR p157 fig1.jpg\|240]] | **MCN** | Cystic tail mass, peripheral calc (arrow); middle-aged woman; resect |
+| — | **Pseudocyst** | Pancreatitis; fibrous wall, no epithelium; >4 wk; no necrosis |
 
-> [!question]- A 70-year-old man has a 2 cm uncinate cyst that communicates with a 4 mm main duct. Years later the duct is 11 mm with a 6 mm enhancing nodule.
-> **IPMN that now involves the main duct and has high-risk stigmata** (duct ≥10 mm, enhancing nodule ≥5 mm) → resection.
+## Lookalikes: functioning tumors
 
-> [!question]- A branch duct IPMN measures 3.2 cm with a 7 mm main duct but no nodule. Resect?
-> **Not yet: worrisome features → EUS.** Cyst ≥3 cm and main duct 5–9 mm are worrisome, not high-risk.
+| Image | Tumor | Discriminator |
+| --- | --- | --- |
+| — | **Insulinoma** | Most common; Whipple triad; small, solitary; ~10% malignant |
+| — | **Gastrinoma** | 2nd; Zollinger-Ellison; liver mets ~60%; triangle |
+| — | **Glucagonoma** | Migratory rash, diabetes, glossitis; mostly malignant |
+| — | **VIPoma** | Watery diarrhea, hypokalemia; mostly malignant |
+| — | **Somatostatinoma** | Very rare; pain, diarrhea, glucose intolerance |
 
-> [!question]- A patient has fasting hypoglycemia that improves with glucose. A 1 cm brightly enhancing pancreatic nodule is found. Diagnosis?
-> **Insulinoma**, the most common functioning tumor and usually benign.
+*CTC1 p342; CR 2e p157*
 
-> [!question]- Profuse watery diarrhea and hypokalemia with a pancreatic tail mass. Which tumor?
-> **VIPoma.**
+---
 
-> [!question]- A large, partly calcified, necrotic pancreatic mass with no hormone symptoms. Most likely type of neuroendocrine tumor?
-> **Non-functioning** neuroendocrine tumor, found late and therefore big.
+## Check yourself
 
-Want more? Read the full [[GI - Pancreas#7. Cystic epithelial neoplasms|cystic neoplasms]] and [[GI - Pancreas#8. Neuroendocrine tumors|neuroendocrine]] sections, [[GI - Pancreas#3. Acute pancreatitis|acute pancreatitis]] for pseudocyst vs walled-off necrosis, or go on to [[GI - Pancreas#9. Systemic disease, fatty pancreas, and mimics|systemic disease and mimics]].
+> [!question]- 25-year-old woman, large encapsulated solid-cystic tail mass, hemorrhage?
+> SPT; low malignant potential, resect
+
+> [!question]- Uncinate IPMN; years later main duct 11 mm + 6 mm enhancing nodule?
+> High-risk stigmata → resect
+
+> [!question]- Branch duct IPMN 3.2 cm, main duct 7 mm, no nodule. Resect?
+> Not yet; worrisome → EUS
+
+> [!question]- Fasting hypoglycemia relieved by glucose, 1 cm enhancing nodule?
+> Insulinoma
+
+> [!question]- Watery diarrhea + hypokalemia + tail mass?
+> VIPoma
+
+> [!question]- Large calcified necrotic NET, no hormone symptoms?
+> Non-functioning NET

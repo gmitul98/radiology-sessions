@@ -7,182 +7,148 @@ id: M272
 system: Head & Neck
 topics: ["Intratemporal facial nerve", "Inner ear anatomy and congenital malformations"]
 parts: [B288, B289]
-minutes: 15
+minutes: 11
 knowledge: "[[Head & Neck - Temporal bone and skull base]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Facial nerve, inner ear anatomy and malformations
+# H&N: Facial nerve, inner ear anatomy and malformations
 
-⏱ about 15 minutes · Session 247 of 398 · Tue Nov 30, 2027 · Full notes: [[Head & Neck - Temporal bone and skull base#5. Intratemporal facial nerve|Intratemporal facial nerve]] · [[Head & Neck - Temporal bone and skull base#6. Inner ear anatomy and congenital malformations|Inner ear malformations]]
+Session 247 of 398 · Tue Nov 30, 2027 · ~11 min · Notes: [[Head & Neck - Temporal bone and skull base#5. Intratemporal facial nerve|Intratemporal facial nerve]] · [[Head & Neck - Temporal bone and skull base#6. Inner ear anatomy and congenital malformations|Inner ear malformations]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A 62-year-old has right facial weakness, hearing loss in the right ear, and a painful rash in the right ear canal. Axial post-contrast T1 MRI:
+**Case 1.** Right facial weakness, right SNHL, rash in right EAC. Axial post-contrast T1.
 
 ![[CR p820 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which structures enhance (yellow and red arrows)?
-2. Why is the enhancement at the yellow arrow abnormal?
-3. What is the diagnosis?
+Enhancing structures (yellow, red)? Why is yellow abnormal? Dx?
 
-> [!success]- Answer (tap to open)
-> **Ramsay Hunt syndrome (herpes zoster oticus).**
-> 1. The **right facial nerve inside the IAC** (yellow arrow) enhances, and the **cochlea** enhances faintly (red arrow).
-> 2. The **canalicular** segment is proximal to the geniculate ganglion, so it **should never enhance**.
-> 3. Zoster reactivation: facial nerve enhancement **plus IAC and labyrinth** enhancement, ear canal **vesicles**, facial weakness, and often sensorineural loss. CN V can be involved too.
+> [!success]- Answer
+> **Ramsay Hunt syndrome (herpes zoster oticus)**
+> - Right CN VII in IAC (yellow); faint cochlea (red)
+> - Canalicular segment is proximal to geniculate → never normal
+> - VZV: CN VII + IAC/labyrinth enhancement, EAC vesicles, SNHL; CN V often involved
 >
-> *Image: Core Radiology 2e, p. 820*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/ramsay-hunt-syndrome-2)
+> *CR 2e p820* · [Radiopaedia](https://radiopaedia.org/cases/ramsay-hunt-syndrome-2)
 
-### Case 2
-
-A 6-year-old's sensorineural hearing loss has been getting worse since infancy. Axial noncontrast CT of the left temporal bone:
+**Case 2.** Axial noncontrast CT, left temporal bone.
 
 ![[CR p823 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Compare the structure at the yellow arrow with the one at the red arrow.
-2. What is the diagnosis?
-3. What associated cochlear abnormality should you look for?
+Yellow vs red structure? Dx? Associated cochlear anomaly?
 
-> [!success]- Answer (tap to open)
-> **Enlarged vestibular aqueduct (EVA).**
-> 1. The vestibular aqueduct (yellow) is **wider than the posterior semicircular canal** next to it (red). Normally it is never bigger.
-> 2. EVA is the **most common finding** when CT for congenital sensorineural loss is positive. It is usually **bilateral**, and the hearing loss **progresses**; the wider the aqueduct, the likelier the decline. Formal child cutoffs: over 1.9 mm at the operculum or over 0.9 mm at the midpoint.
-> 3. **Modiolar deficiency** and **incomplete partition type II** (Mondini).
+> [!success]- Answer
+> **Enlarged vestibular aqueduct**
+> - Aqueduct (yellow) wider than adjacent posterior SCC (red)
+> - Most common positive CT finding in unexplained SNHL; bilateral; progressive; wider → more likely to progress
+> - Cincinnati: over 1.9 mm operculum and/or over 0.9 mm midpoint (CTC: over 1.5 mm)
+> - Look for modiolar deficiency, IP-II
 >
-> *Image: Core Radiology 2e, p. 823*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/enlarged-vestibular-aqueducts-4)
+> *CR 2e p823* · [Radiopaedia](https://radiopaedia.org/cases/enlarged-vestibular-aqueducts-4)
 
 ---
 
-## The one idea (about 1 min)
+## Intratemporal facial nerve
 
-Two inner temporal bone topics, each with one rule. For the **facial nerve**, know **which segments may enhance**: the geniculate ganglion, tympanic and mastoid segments have a vascular plexus, so some enhancement there is normal; anything **before the geniculate** (cisternal, canalicular, labyrinthine) or **outside the temporal bone** is abnormal, and nodular enhancement suggests tumor. For the **inner ear**, **the earlier development stops, the worse the malformation**.
-
-> [!tip] Crack the Core
-> **Bell palsy's classic finding is enhancement of the canalicular (IAC) segment.** Ramsay Hunt adds a **rash around the ear**.
-
----
-
-## The intratemporal facial nerve (about 4 min)
-
-### The course
+- Segments: cisternal → canalicular (IAC) → labyrinthine → geniculate (anterior genu) → tympanic (under lateral SCC) → posterior genu → mastoid → stylomastoid foramen → extratemporal (parotid)
+- Branches: GSPN (geniculate; lacrimation); nerve to stapedius + chorda tympani (mastoid)
+- **Normal enhancement**: geniculate, tympanic, mastoid (± labyrinthine)
+- **Abnormal**: cisternal, canalicular, extratemporal; nodular → tumor
+- **Schwannoma**: geniculate > labyrinthine/tympanic; smooth canal widening, no calcification; brisk enhancement; up to 30% no palsy; large → conductive loss
+- **Venous malformation** ("hemangioma"): geniculate > IAC; honeycomb + bone spicules; heterogeneous T2
+- **Bell palsy**: most common sudden unilateral palsy (HSV-1); image only if atypical/recurrent/slow; smooth uniform enhancement IAC → tympanic; may persist after recovery
+- **Ramsay Hunt**: + IAC/labyrinth enhancement, EAC vesicles
+- **Lyme**: rash, arthritis, myocarditis, palsy (can be bilateral)
+- **Perineural spread**: adenoid cystic, lymphoma, skin cancer via parotid; extratemporal first → stylomastoid foramen/mastoid; widened foramen, lost fat
 
 ![[CTC2 p243 d2 crop.jpg|520]]
 
-Left: the cisternal segment heads into the IAC. Middle: the **labyrinthine segment** bends at the **geniculate ganglion (anterior genu)** and becomes the **tympanic segment**. Right: the tympanic segment turns down as the **mastoid segment** to the **stylomastoid foramen**.
+- Cisternal into IAC; LS → geniculate → TS; TS → MS → SMF
 
-Branches: **greater superficial petrosal** at the geniculate (tears); **nerve to stapedius** and **chorda tympani** (taste, front two-thirds of the tongue) from the mastoid segment. The tympanic segment runs **under the lateral semicircular canal**.
-
-*Image: Crack the Core Vol 2, p. 243.*
-
-### Causes of an enhancing nerve or palsy
-
-- **Bell palsy:** sudden palsy after a viral illness; **smooth, uniform** enhancement from the IAC to the tympanic segment, nerve not enlarged. Image only if atypical or slow to recover.
-- **Ramsay Hunt:** zoster, with IAC and labyrinth enhancement and ear canal vesicles.
-- **Lyme disease:** another cause of facial palsy, and it can be **bilateral**.
-- **Schwannoma:** **smooth widening** of the bony canal, favors the geniculate; up to 30% have no palsy.
-- **Venous malformation ("hemangioma"):** also geniculate; CT shows an expansile **honeycomb with bone spicules**.
-- **Perineural tumor spread:** parotid or skin cancer climbing from the **extratemporal** nerve; widened stylomastoid foramen or **lost fat** there.
-
----
-
-## Inner ear anatomy and congenital malformations (about 4 min)
-
-Next door to the facial nerve is the labyrinth.
-
-### Anatomy in brief
-
-The cochlea has **2.5 turns** around the **modiolus**. Pressure from the stapes climbs the **scala vestibuli**, turns at the **helicotrema**, and returns down the **scala tympani** to the round window. The **vestibular aqueduct** carries the endolymphatic duct from the crus commune to the sac on the back of the petrous bone.
-
-### The malformation ladder
-
-Malformations visible on imaging involve the **bony labyrinth**. From most to least severe:
-
-1. **Michel aplasia** (no inner ear)
-2. **Cochlear aplasia**
-3. **Common cavity:** cochlea and vestibule form **one undivided** space
-4. **Incomplete partition type I:** **empty cystic cochlea, no modiolus**, dilated vestibule, a **"figure 8"** but still two separate chambers
-5. **Cochlear hypoplasia**
-6. **Incomplete partition type II (Mondini):** the commonest; **1.5 turns** with a cystic apex, often with **EVA**
-
-This order matters for prognosis and cochlear implant planning.
+*CTC2 p243*
 
 > [!tip] Crack the Core
-> **Michel aplasia can mimic labyrinthitis ossificans.** Check the **vestibular aqueduct**: it is **absent in Michel** but present in ossificans.
+> Normal enhancement: geniculate, tympanic, mastoid (± labyrinthine); cisternal, canalicular, extratemporal never normal
 
-| | Mondini (IP-II) | Michel |
-| --- | --- | --- |
-| Arrest | Late (7th week) | Early (3rd week) |
-| Cochlea | Cystic apex, normal base | Absent |
-| Vestibular aqueduct | **Large** | **Absent** |
-| Hearing | Some high tones kept | Deaf |
+> [!tip] Crack the Core
+> Bell palsy: canalicular enhancement classic; Ramsay Hunt: VZV, periauricular rash, ± CN V
 
 ---
 
-## Lookalikes (about 3 min)
+## Inner ear anatomy and malformations
 
-### An enhancing facial nerve
+- Otic capsule = densest bone
+- Cochlea 2.5 turns around **modiolus**; scala vestibuli → helicotrema → scala tympani → round window
+- Scala media: endolymph, organ of Corti; cochlear aqueduct: scala tympani → subarachnoid space
+- Vestibular aqueduct: crus commune → endolymphatic duct/sac
+- Imaging-visible malformations involve bony labyrinth; earlier arrest = worse
 
-| Image | Diagnosis | What gives it away |
+| Malformation (severe → mild) | Frequency | Key |
 | --- | --- | --- |
-| ![[CR p819 fig1.jpg\|240]] | **Facial nerve schwannoma** | **Smooth widening** of the bony facial canal (arrows, here the tympanic segment); bright enhancement. Favors the geniculate. Up to 30% have no palsy. |
-| — | **Venous malformation ("hemangioma")** | Also geniculate. CT: expansile **honeycomb with bone spicules**. |
-| — | **Bell palsy** | **Smooth, uniform** enhancement from the IAC to the tympanic segment, nerve not enlarged. |
-| — | **Perineural tumor spread** | From the **extratemporal** nerve; widened stylomastoid foramen or **lost fat** there. |
+| Michel aplasia | ~1% | No inner ear, atretic IAC, no CN VIII |
+| Cochlear aplasia | ~3% | No cochlea; vestibule/SCC present |
+| Common cavity | ~25% | One undivided cavity |
+| IP-I | ~6% | Empty cystic cochlea, no modiolus; "figure 8" |
+| Cochlear hypoplasia | ~15% | Small bud; small IAC |
+| IP-II (Mondini) | over 50% | 1.5 turns, cystic apex; EVA |
 
-*Image: Core Radiology 2e, p. 819.*
-
-### Abnormal cochleas
-
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
+| | Mondini | Michel |
 | --- | --- | --- |
-| ![[CR p822 fig1.jpg\|240]] | **Incomplete partition type II (Mondini)** | **1.5 turns**: normal basal turn, middle and apical turns merged into a **cystic apex** (yellow); poor modiolus; EVA too (red). |
-| ![[CR p823 fig1.jpg\|240]] | **Severe aplasia** | **No cochlea**, a small dysplastic vestibule (yellow), and a **narrow IAC** (red). |
-| ![[CTC2 p245 d2 crop.jpg\|240]] | **Normal vs enlarged aqueduct** | Left: aqueduct smaller than the posterior canal. Right: aqueduct larger (grey arrow). |
-| — | **Incomplete partition type I** | **Empty cystic cochlea, no modiolus**, dilated vestibule: a **"figure 8"**, but still two separate chambers. |
-| — | **Common cavity** | Cochlea and vestibule form **one undivided** space. |
+| Arrest | 7th wk | 3rd wk |
+| Hearing | Some high frequency | Deaf |
+| Vestibular aqueduct | Large | Absent |
+| Frequency | Most common | Very rare |
 
-*Images: Core Radiology 2e, pp. 822–823; Crack the Core Vol 2, p. 245.*
+> [!tip] Crack the Core
+> Michel mimics labyrinthitis ossificans → vestibular aqueduct absent in Michel; anencephaly, thalidomide
 
-*Note: the aplasia image (p. 823) shows a vestibular remnant, which strictly fits cochlear aplasia better than true Michel aplasia, where nothing forms.*
+> [!tip] Crack the Core
+> EVA: most common congenital SNHL cause; bilateral; modiolus absent in over 90%; progressive, not born deaf
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: facial nerve lesions and abnormal cochleas
 
-> [!question]- Enhancement of the tympanic and mastoid segments alone, in an asymptomatic patient. Normal or abnormal?
-> **Can be normal.** Those segments have a perineural venous plexus.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p819 fig1.jpg\|240]] | **CN VII schwannoma** | Smooth tympanic canal widening (arrows) |
+| — | **Venous malformation** | Honeycomb + spicules |
+| — | **Bell palsy** | Smooth enhancement IAC → tympanic, normal size |
+| — | **Perineural spread** | Extratemporal → SMF; lost fat |
+| ![[CR p822 fig1.jpg\|240]] | **IP-II** | 1.5 turns, cystic apex (yellow), EVA (red) |
+| ![[CR p823 fig1.jpg\|240]] | **Severe aplasia** | No cochlea, dysplastic vestibule (yellow), small IAC (red) |
+| ![[CTC2 p245 d2 crop.jpg\|240]] | **Normal vs EVA** | VA smaller vs larger than PSCC |
+| — | **IP-I** | Cystic cochlea, no modiolus, figure 8 |
+| — | **Common cavity** | Single cavity |
 
-> [!question]- CT shows an expansile lesion at the geniculate ganglion with bone spicules inside. Schwannoma or venous malformation?
-> **Venous malformation.** Schwannomas smoothly widen the canal without calcification.
+*CR 2e pp819–823 · CTC2 p245*
 
-> [!question]- A parotid cancer patient loses the fat signal in the stylomastoid foramen. What does that mean?
-> **Perineural spread along the facial nerve.**
-
-> [!question]- What is the most common cochlear malformation?
-> **Incomplete partition type II (Mondini).**
-
-> [!question]- On one axial slice, how can you call EVA without measuring?
-> **The aqueduct is wider than the adjacent posterior semicircular canal.**
-
-> [!question]- Cochlea and vestibule are one big undivided sac. Name it.
-> **Common cavity.**
+- CR labels p823 aplasia as Michel; vestibular remnant fits cochlear aplasia better
 
 ---
 
-Want more? Read the full [[Head & Neck - Temporal bone and skull base#5. Intratemporal facial nerve|facial nerve]] and [[Head & Neck - Temporal bone and skull base#6. Inner ear anatomy and congenital malformations|inner ear]] sections, or go on to [[Head & Neck - Temporal bone and skull base#7. Otosclerosis, third windows, and labyrinthitis|otosclerosis and labyrinthitis]].
+## Check yourself
+
+> [!question]- Tympanic + mastoid enhancement only, asymptomatic?
+> Can be normal
+
+> [!question]- Expansile geniculate lesion with bone spicules?
+> Venous malformation
+
+> [!question]- Parotid cancer, lost stylomastoid foramen fat?
+> Perineural spread along CN VII
+
+> [!question]- Most common cochlear malformation?
+> IP-II (Mondini)
+
+> [!question]- Call EVA on one axial slice without measuring?
+> Aqueduct wider than adjacent PSCC
+
+> [!question]- Cochlea + vestibule one undivided sac?
+> Common cavity

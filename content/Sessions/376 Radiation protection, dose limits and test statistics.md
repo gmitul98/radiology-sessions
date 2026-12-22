@@ -7,124 +7,127 @@ id: M398
 system: Physics
 topics: ["Radiation protection and dose limits", "Statistics"]
 parts: [B658, B659]
-minutes: 12
+minutes: 8
 knowledge: "[[Physics - Physics quick review]]"
 done: false
 tags: [radiology/session, radiology/physics]
 ---
 
-# Physics: Radiation protection, dose limits and test statistics
+# Physics: Radiation protection, dose limits, test statistics
 
-⏱ about 12 minutes · Session 376 of 398 · Mon Jun 5, 2028 · Full notes: [[Physics - Physics quick review#11. Radiation protection and dose limits|Dose limits]] · [[Physics - Physics quick review#12. Statistics|Statistics]]
+Session 376 of 398 · Mon Jun 5, 2028 · ~8 min · Notes: [[Physics - Physics quick review#11. Radiation protection and dose limits|Dose limits]] · [[Physics - Physics quick review#12. Statistics|Statistics]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections of the notes have no images, so the session starts with the core idea and uses the tables as recall drills.
-
-## The one idea (about 1 min)
-
-Two sets of numbers the boards love to test:
-
-- **Dose limits** form a **ladder of tens** (public 1, worker 50, extremities 500 mSv), with the fetus of a declared pregnant worker at 5 and the lens of the eye in between. The odd one out: the **public limit is lower than the fetal limit** for a radiation worker.
-- **Test statistics** depend on **which way the question reads**: from the disease to the test (sensitivity, specificity, fixed by the test) or from the test to the disease (PPV, NPV, which shift with prevalence).
-
-> [!tip] Crack the Core
-> **I-131 patients can go home** when retained activity is **33 mCi or less** or the dose rate at 1 meter is **7 mR/h or less**. For a few days they sleep alone and keep their distance; **breastfeeding stops for this child** and **pregnancy waits 6 to 12 months**.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Radiation protection and dose limits (about 4 min)
+## Dose limits
 
-### The limits
-
-Cover the right column and give the number.
-
-| Who or what | Limit |
+| Who | Annual limit |
 | --- | --- |
-| **General public** | **1 mSv (100 mrem)** a year. |
-| **Declared pregnant worker's fetus** | **5 mSv (0.5 rem)** for the pregnancy, **0.5 mSv per month**. |
-| **Occupational whole body** | **50 mSv (5 rem)** a year. |
-| **Lens of the eye** | **150 mSv** (the NRC figure Core Radiology uses; the ICRP recommends 20 mSv a year averaged over 5 years). |
-| **Extremities, skin, any single organ** | **500 mSv (50 rem)** a year. |
-| **Unrestricted area** | No more than **0.02 mSv (2 mrem) in any hour**. |
+| Occupational whole body | **50 mSv (5 rem)** |
+| Lens of eye | **150 mSv** |
+| Skin, extremity, any organ | **500 mSv (50 rem)** |
+| Fetus, declared pregnant worker | **5 mSv (0.5 rem)** per pregnancy; 0.5 mSv/month |
+| General public | **1 mSv (100 mrem)** |
+| Unrestricted area | ≤0.02 mSv (2 mrem) in any hour |
 
-### Background radiation
-
-- About **3 mSv a year**, not counting medical exposure.
-- **Radon** is the biggest piece: about **55%** in Core Radiology (NCRP puts radon and thoron near 73% of natural background). It's an **alpha emitter** with a **3.8-day** half-life, born from radium. Its effective dose is high because alpha has **WR 20** and the lung takes it all.
-
-### Four ways to cut dose
-
-1. **Time:** less beam-on time, pulsed fluoro.
-2. **Distance:** **double the distance, a quarter of the dose**.
-3. **Shielding:** aprons, thyroid collars, ceiling shields. An apron cuts the measured dose about **20-fold**.
-4. **Technique:** collimate, filter, avoid magnification, keep the detector close and the tube far.
-
----
-
-## Statistics (about 4 min)
-
-From protecting people to judging tests. Start with the two-by-two table:
-
-|  | Disease present | Disease absent |
-| --- | --- | --- |
-| **Test positive** | TP | FP |
-| **Test negative** | FN | TN |
-
-- **Sensitivity and specificity** start from the truth. "Of the people who have it, how many test positive?" They belong to the **test** and **don't change with prevalence**.
-- **PPV and NPV** start from the result. "My test is positive; how likely is disease?" They depend on **who you test**: **PPV rises** and **NPV falls** as prevalence goes up.
+- Public limit (1 mSv) lower than worker's fetus (5 mSv)
+- Lead apron → ~20× lower measured dose; maternal tissue ~halves fetal dose again
 
 > [!tip] Crack the Core
-> The screening audit numbers to know: **PPV1** (any screen that isn't BI-RADS 1 or 2) of **about 4%**, with **3 to 8 cancers per 1,000** screens. Expect them in a question that asks you to judge a radiologist's audit.
+> NRC in rem: 5 total body, 50 skin/extremity/organ, 0.5 fetus, 100 mrem public, 2 mrem/h unrestricted
 
-### Reading an ROC curve
-
-- It plots **sensitivity (true-positive fraction)** on the vertical axis against **1 − specificity (false-positive fraction)** on the horizontal.
-- Picture two overlapping bell curves, normals and abnormals. The cutoff decides how many of each fall on the positive side.
-- **Lower the threshold** (call more things positive) and the point slides **up and to the right**: more true positives, but more false positives too.
-- A better test bows toward the **upper left**. The **area under the curve** sums it up: **0.5** is a coin toss, **1.0** is perfect.
-
-### Quick worked example
-
-100 patients with disease, 90 test positive: sensitivity **90%**. 100 without disease, 80 test negative: specificity **80%**. PPV here is 90 / (90 + 20), about **82%**; test a population where the disease is rarer and the same test's PPV drops.
+> [!tip] Crack the Core
+> I-131 release: ≤33 mCi retained or ≤7 mR/h at 1 m; few days sleep alone, distance, hygiene; stop breastfeeding this child; delay pregnancy
 
 ---
 
-## Lookalikes, the four measures (about 2 min)
+## Background radiation
 
-Cover the right two columns and write the formula.
+- ~**3 mSv/yr** (excluding medical); location-dependent
+- Doubling dose ~1 Gy → 3 mSv/yr adds ~0.3% to baseline mutation rate
+- **Radon** ~55% (CR): alpha emitter, T½ 3.8 d, parent radium (T½ 1,600 yr)
+- High effective dose: WR = 20, lung only (WT ~0.1); ~20,000 US deaths/yr
 
-| Image | Measure | What gives it away |
+---
+
+## Lowering dose
+
+1. **Time**: less fluoro, pulsed
+2. **Distance**: 2× distance → ¼ dose
+3. **Shielding**: aprons, thyroid shields, ceiling shields
+4. **Technique**: collimate, filter, avoid magnification, detector close, tube far
+
+---
+
+## Statistics
+
+| | Disease + | Disease − |
 | --- | --- | --- |
-| — | **Sensitivity** | **TP / (TP + FN).** The disease column. High sensitivity makes a negative result useful for ruling out. |
-| — | **Specificity** | **TN / (TN + FP).** The no-disease column. |
-| — | **Positive predictive value** | **TP / (TP + FP).** The positive row. Grows with prevalence. |
-| — | **Negative predictive value** | **TN / (TN + FN).** The negative row. Shrinks as prevalence rises. |
+| Test + | TP | FP |
+| Test − | FN | TN |
+
+| Measure | Formula | Prevalence-dependent |
+| --- | --- | --- |
+| Sensitivity | TP / (TP + FN) | No |
+| Specificity | TN / (TN + FP) | No |
+| PPV | TP / (TP + FP) | Yes, ↑ with prevalence |
+| NPV | TN / (TN + FN) | Yes, ↓ with prevalence |
+
+**ROC curve**
+- y = TPF (sensitivity); x = FPF (1 − specificity)
+- Two overlapping distributions; threshold sets the split
+- Lower threshold → up and right (↑ sensitivity, ↑ FP)
+- Better test bows to upper left; AUC 0.5 = chance, 1.0 = perfect
+
+> [!tip] Crack the Core
+> Screening mammo audit: PPV1 (not BI-RADS 1/2) ~4%; 3–8 cancers per 1,000 screens
+
+**Worked example**
+- 100 diseased, 90 positive → sensitivity 90%
+- 100 healthy, 80 negative → specificity 80%
+- PPV = 90 / (90 + 20) ≈ 82%; lower prevalence → lower PPV
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: the four measures
 
-> [!question]- A technologist declares her pregnancy. What is the fetal dose limit?
-> **5 mSv for the pregnancy, 0.5 mSv per month.**
+| Image | Measure | Discriminator |
+| --- | --- | --- |
+| — | **Sensitivity** | Disease column; TP / (TP + FN) |
+| — | **Specificity** | No-disease column; TN / (TN + FP) |
+| — | **PPV** | Positive row; TP / (TP + FP) |
+| — | **NPV** | Negative row; TN / (TN + FN) |
 
-> [!question]- You step from 1 m to 2 m away from the patient during fluoro. How much does your dose fall?
-> **To one quarter**, by the inverse-square law.
+## Lookalikes: dose ladder
 
-> [!question]- What is the largest single source of natural background radiation?
-> **Radon**, an alpha emitter that mainly doses the lung.
-
-> [!question]- You use the same test in a population where the disease is far more common. What happens to sensitivity and PPV?
-> **Sensitivity stays the same; PPV goes up.** Only the predictive values depend on prevalence.
-
-> [!question]- Lowering the cutoff for a positive call moves the operating point which way on the ROC curve?
-> **Up and to the right**: sensitivity rises, and so does the false-positive rate.
-
-> [!question]- What does an AUC of 0.5 mean?
-> **The test does no better than chance.**
+| Image | Who | Limit |
+| --- | --- | --- |
+| — | **Public** | 1 mSv |
+| — | **Fetus (worker)** | 5 mSv |
+| — | **Worker whole body** | 50 mSv |
+| — | **Lens** | 150 mSv |
+| — | **Extremity/skin/organ** | 500 mSv |
 
 ---
 
-Want more? Read the full [[Physics - Physics quick review#11. Radiation protection and dose limits|radiation protection]] and [[Physics - Physics quick review#12. Statistics|statistics]] sections, review [[Physics - Physics quick review#10. Radiation biology|radiation biology]], or try the [[Physics - Physics quick review#13. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Declared pregnant tech: fetal limit?
+> 5 mSv/pregnancy; 0.5 mSv/month
+
+> [!question]- 1 m → 2 m from patient: dose change?
+> ¼ (inverse square)
+
+> [!question]- Largest natural background source?
+> Radon (alpha, lung)
+
+> [!question]- Same test, higher prevalence: sensitivity, PPV?
+> Sensitivity same; PPV ↑
+
+> [!question]- Lower threshold: ROC point moves?
+> Up and right
+
+> [!question]- AUC 0.5?
+> Chance

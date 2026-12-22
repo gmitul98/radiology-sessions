@@ -7,133 +7,119 @@ id: M123
 system: Breast
 topics: ["Screening mammography", "Standard views and positioning"]
 parts: [B036, B037]
-minutes: 12
+minutes: 9
 knowledge: "[[Breast - Mammography]]"
 done: false
 tags: [radiology/session, radiology/breast]
 ---
 
-# Breast: Screening mammography, standard views and positioning
+# Breast: Screening mammography, standard views, positioning
 
-⏱ about 12 minutes · Session 79 of 398 · Wed Mar 31, 2027 · Full notes: [[Breast - Mammography#1. Screening mammography|Screening mammography]] · [[Breast - Mammography#2. Standard views and positioning|Standard views and positioning]]
+Session 79 of 398 · Wed Mar 31, 2027 · ~9 min · Notes: [[Breast - Mammography#1. Screening mammography|Screening mammography]] · [[Breast - Mammography#2. Standard views and positioning|Standard views and positioning]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-Two close-ups from screening mammograms. The skin was normal in both.
+**Case 1.** Mammograms, two close-ups; normal skin.
 
 ![[CTC2 p463 d1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. What is wrong with the lines the arrows point to?
-2. What is the cause?
-3. Why does it matter for reading the study?
-4. What category do you give the screener?
+Abnormality at arrows? Cause? Why it matters? Category?
 
-> [!success]- Answer (tap to open)
-> **Motion blur.**
-> 1. The **Cooper ligaments** look **thick and fuzzy** instead of being thin, crisp white lines.
-> 2. **Blur**, from patient motion or an exposure that was too long or too short, usually low on the MLO where compression was poor. If the skin were thick too, you'd think of **edema** instead.
-> 3. Blur can make benign calcifications look amorphous and can **hide faint ones**.
-> 4. **BI-RADS 0 for a technical repeat.**
+> [!success]- Answer
+> **Blur (motion)**
+> - Cooper ligaments thick, fuzzy instead of thin crisp lines
+> - Cause: motion or too-long/short exposure; usually inferior MLO, poor compression
+> - Thick ligaments + thick skin → edema instead
+> - Blur → benign calcs look amorphous; faint calcs hidden
+> - **BI-RADS 0** for technical repeat
 >
-> *Image: Crack the Core Vol 2, p. 463*
+> *CTC2 p463*
 
 ---
 
-## The one idea (about 1 min)
+## Screening mammography
 
-Screening looks for **cancer before it causes symptoms**, so two things must be right: **who you screen and how**, and **whether the pictures are good enough to read**. Screen by risk, starting at 40. Then, before hunting for cancer, check that both views are technically adequate, because each view has its own blind spot.
+- Goal: preclinical cancer in asymptomatic women
+- Yield **2–8 cancers/1,000**; sensitivity ↓ in dense breasts
+- RCTs: mortality ↓ **≥20%, age 40–74**; modeling: biggest benefit from starting at **40**
+- Mortality ↓ ~2.2%/yr since 1990 (screening + adjuvant therapy)
+- Harms: tiny radiation risk; overdiagnosis (false positives, anxiety, unneeded biopsies)
+- **Offline (batch)** = most screening; **online** → more callbacks/false positives, no added cancers
+- Diagnostic = always online
+
+> [!tip] Crack the Core
+> Risk-based: average (<15% lifetime) → mammo/tomo, MRI not appropriate; high (≥20%, BRCA, chest RT) → mammo + MRI; trans women: from 40 after ≥5 yr hormones; trans men with residual tissue (even post-reduction) → screen
+
+> [!tip] Crack the Core
+> Danger zones: medial, inferior, retroglandular; search deliberately
+
+| Org | Start | Interval | Stop |
+| --- | --- | --- | --- |
+| **ACR / SBI** | 40 | Annual | While healthy |
+| **ACS 2015** | 45 (option 40) | Annual 45–54; biennial ≥55 | Life expectancy ≥10 yr |
+| **USPSTF 2009 (book)** | 50 (individual 40–49) | Biennial | 74 |
+| **USPSTF 2024 (beyond book)** | 40 | Biennial | 74 |
+
+- All agree screening from 40 ↓ mortality; later starts = harm/benefit weighting
 
 ---
 
-## Screening mammography (about 3 min)
+## Standard views and positioning
 
-Screening finds about **2–8 cancers per 1,000 women** and works less well in **dense breasts**. Randomized trials show it lowers breast cancer deaths by **at least 20% in women 40 to 74**, and models show the **largest benefit comes from starting at 40**. Breast cancer mortality has dropped about 2.2% a year since 1990, credited to screening and better adjuvant treatment.
+- **CC**: transaxial; may miss inferior posterior breast
+- **MLO**: 45–60°, parallel to pectoralis; **most tissue** of any single view; may miss superior-medial
+- Adequacy:
+  1. **PNL on CC within 1 cm of PNL on MLO**
+  2. MLO pectoralis convex, reaching nipple level
+  3. No blur/artifact
+  4. Nipple in profile on ≥1 view
 
-The costs: a tiny radiation risk and **overdiagnosis** (false positives, anxiety, unneeded biopsies).
-
-> [!tip] Crack the Core
-> **Screen by risk.** Average risk (under 15% lifetime): mammography or tomosynthesis, and **MRI is not appropriate**. High risk (20% or more, BRCA, chest radiation): **mammography plus MRI**. Transgender women: reasonable from 40 after at least 5 years of hormones. Transgender men with remaining breast tissue, even after reduction, are screened.
-
-All the guideline groups (table below) agree that screening from 40 saves lives; later start ages reflect how each group weighs harms against benefits in younger women.
-
-### The pair people mix up: online vs offline reading
-- **Offline (batch) reading** is how most screening is read.
-- **Online** screening, with the patient waiting, causes **more callbacks and false positives without finding more cancers**.
-- **Diagnostic** mammograms are always read online.
-
-> [!tip] Crack the Core
-> The **danger zones** where cancers hide on screening are the **medial, inferior, and retroglandular** breast, where there is usually no dense tissue to catch your eye. Search them on purpose.
-
----
-
-## Standard views and positioning (about 3 min)
-
-- **CC** is a straight top-to-bottom (transaxial) view. It can **miss the inferior posterior breast**.
-- **MLO** is tilted 45–60°, parallel to the pectoralis. It shows **the most tissue of any one view** but can **miss the upper inner (medial) breast**.
-
-Adequacy checklist: **PNL on the CC within 1 cm of the PNL on the MLO**; **pectoralis convex and reaching the nipple level** on the MLO; **no blur**; **nipple in profile** on at least one view.
-
-> [!tip] Crack the Core
-> **"Camel nose"** means the breast wasn't lifted up and out on the MLO and sags. The inframammary fold should show, and a **relaxed, convex pectoralis** means more tissue. Poor posterior lateral coverage on the CC calls for an **XCCL**.
-
-### The pair people mix up: blur vs edema
-- **Blur:** fuzzy, thick Cooper ligaments with **normal skin**.
-- **Edema:** thick ligaments **plus skin thickening**.
-
-> [!tip] Crack the Core
-> **Magnification views use no grid** (an air gap does the job). Swap the **MLO for an LMO** in women with **kyphosis, pectus excavatum, or a medial pacemaker or central line**.
-
----
-
-## Lookalikes (about 4 min)
-
-Cover the right two columns and recall the rule or what each image teaches, then check.
-
-### The screening guidelines side by side
-
-| Image | Organization | What gives it away |
+| | Blur | Edema |
 | --- | --- | --- |
-| — | **ACR / SBI** | Start at **40**, **every year**, continue while in good health. The current US standard for average risk. |
-| — | **ACS (2015)** | Start at **45** (option at 40); yearly to 54, then **every 2 years from 55**; continue with 10+ years of life expectancy. |
-| — | **USPSTF (2009 version in the book)** | Start at **50** (individual choice in the 40s), **every 2 years**, stop at **74**. |
-| — | **USPSTF (2024 update)** | Now **every 2 years from 40 to 74** (an update beyond the book). |
+| Cooper ligaments | Thick, fuzzy | Thick |
+| Skin | Normal | Thickened |
 
-### What the technologist checks
+> [!tip] Crack the Core
+> Camel nose = breast not lifted up/out on MLO, sags; IMF should show; relaxed convex pectoralis = more tissue; poor posterolateral CC coverage → **XCCL**
 
-| Image | Point | What gives it away |
-| --- | --- | --- |
-| ![[CTC2 p460 d2 crop.jpg\|240]] | **Adequate MLO** | The posterior nipple line reaches the pectoralis; viewed back to back, the two pectorals form a **V or U**. |
-| ![[CTC2 p460 d3 crop.jpg\|240]] | **Adequate CC** | Nipple in profile and **pointing straight**; CC PNL at least the MLO PNL minus 1 cm (MLO 10 cm, CC 9 cm or more). |
-| ![[CTC2 p464 d1 crop.jpg\|240]] | **One-view blind spots** | The inferior back of the breast can drop off the CC; the medial breast can drop off the MLO. |
-| ![[CTC2 p463 d2.jpg\|240]] | **Grid lines** | Fine **horizontal lines** across the image. |
-
-*Images: Crack the Core Vol 2, pp. 460–464.*
+> [!tip] Crack the Core
+> Magnification views: no grid (air gap); **LMO** instead of MLO for kyphosis, pectus excavatum, medial pacemaker/central line
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: technical adequacy
 
-> [!question]- A 42-year-old at average risk asks when to start screening. What does ACR recommend?
-> **Annual mammography starting now (age 40).**
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CTC2 p460 d2 crop.jpg\|240]] | **Adequate MLO** | PNL reaches pectoralis; back-to-back pectorals = V or U |
+| ![[CTC2 p460 d3 crop.jpg\|240]] | **Adequate CC** | Nipple in profile, straight; CC PNL ≥ MLO PNL − 1 cm (MLO 10 → CC ≥9) |
+| ![[CTC2 p464 d1 crop.jpg\|240]] | **One-view blind spots** | Inferior posterior off CC; medial off MLO |
+| ![[CTC2 p463 d2.jpg\|240]] | **Grid lines** | Fine horizontal lines |
 
-> [!question]- Should an average-risk woman with a 12% lifetime risk get screening MRI?
-> **No.** Under 15% lifetime risk, MRI is not appropriate.
+*CTC2 pp460–464*
 
-> [!question]- Why do practices read screening mammograms in batches?
-> **Online (immediate) reading** raises callbacks and false positives **without finding more cancers**.
+---
 
-> [!question]- The MLO PNL is 11 cm and the CC PNL is 9 cm. Is the CC adequate?
-> **No.** The CC must be within 1 cm of the MLO, so at least 10 cm here.
+## Check yourself
 
-> [!question]- Which single view shows the most breast tissue, and what can it miss?
-> **The MLO.** It can miss the superior-medial breast.
+> [!question]- 42 yo, average risk: ACR screening?
+> Annual mammography from 40 (start now)
 
-> [!question]- A woman with a medial pacemaker needs screening. Which view replaces the MLO?
-> **The LMO.**
+> [!question]- 12% lifetime risk: screening MRI?
+> No (<15% → not appropriate)
 
-Want more? Read the full [[Breast - Mammography#1. Screening mammography|screening]] and [[Breast - Mammography#2. Standard views and positioning|views and positioning]] sections, including [[Breast - Mammography#Is the study technically adequate?|technical adequacy]].
+> [!question]- Why batch-read screeners?
+> Online reading ↑ callbacks/false positives, no more cancers
+
+> [!question]- MLO PNL 11 cm, CC PNL 9 cm: CC adequate?
+> No; needs ≥10 cm
+
+> [!question]- Single view with most tissue; blind spot?
+> MLO; superior-medial breast
+
+> [!question]- Medial pacemaker: replace MLO with?
+> LMO

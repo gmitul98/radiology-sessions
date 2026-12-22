@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 4 of 18*
 
-← [[GU - Kidneys|3.3 Kidneys]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Bladder|3.5 Bladder]] →
+← [[GU - Kidneys|3.3 Kidneys]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ureter - Questions|Practice questions]] · [[GU - Bladder|3.5 Bladder]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Ureter|Core Rad]] · [[Catalog/CTC1 - GU#9 Ureter|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Ureter|Core Rad]] · [[Catalog/CTC1 - GU#9 Ureter|CTC]] · Questions: [[GU - Ureter - Questions|Question bank (11)]]
 
 > [!summary] If you remember nothing else
 > - **CT urography** = unenhanced + nephrographic (~100 s) + excretory (~15 min). Split bolus in patients under 35 to save dose.
@@ -41,7 +41,7 @@ cssclasses: [textbook, sys-gu]
 *Core Rad p. 269 · CTC pp. 384–385*
 
 ### CT urography (CTU)
-CTU looks at the kidneys, ureters, and bladder in one exam. The trick is to **fill and distend the ureters and bladder with contrast**. Its most common indication is **hematuria**, which can come from a stone, a renal mass (RCC), or a urothelial tumor (TCC).
+CTU looks at the kidneys, ureters, and bladder in one exam. Key step: **fill and distend the ureters and bladder with contrast**. Its most common indication is **hematuria**, which can come from a stone, a renal mass (RCC), or a urothelial tumor (TCC).
 
 Protocols vary, but a typical one:
 - **Distend the system:** about 900 mL of oral water, plus either 250 mL IV saline or 10 mg IV furosemide.
@@ -81,7 +81,7 @@ Upper tract cancer is uncommon, but **TCC is still the most common ureteral tumo
 - a stricture, or
 - a **filling defect** on the excretory phase.
 
-Multiple filling defects are seen in about **40%**, because TCC loves to be **multifocal**. **Always look at the bladder for a second (synchronous) tumor.**
+Multiple filling defects are seen in about **40%**, because TCC tends to be **multifocal**. **Always look at the bladder for a second (synchronous) tumor.**
 
 > [!figure|panels] Figure 24.2
 > ![[CR p269 fig2.jpg|520]] ![[CR p269 fig1.jpg|520]]
@@ -103,7 +103,7 @@ Multiple filling defects are seen in about **40%**, because TCC loves to be **mu
 > Common sites of urothelial carcinoma along the urinary tract: renal pelvis, proximal ureter, distal ureter, and bladder. The bladder is by far the most common; within the ureter, the distal third is most common. <span class="fig-src">Crack the Core, p. 398</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Bottom line:** bladder cancer can be isolated, but **ureteral cancer usually comes with bladder cancer**. If someone smoked enough to get upper tract TCC, they probably have multifocal disease.
+> Bladder cancer can be isolated, but **ureteral cancer usually comes with bladder cancer**. If someone smoked enough to get upper tract TCC, they probably have multifocal disease.
 
 **Risk factors:** smoking, aniline (azo) dyes, cyclophosphamide, aristolochic acid (**Balkan nephropathy**), analgesic abuse, horseshoe kidney, stones, ureteral pseudodiverticulosis, and Lynch syndrome (HNPCC).
 
@@ -115,7 +115,7 @@ Multiple filling defects are seen in about **40%**, because TCC loves to be **mu
 - **Hematogenous metastases:** rare (GI, prostate, kidney, breast). They infiltrate the tissue around the ureter and go through the whole wall.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Squamous cell carcinoma goes with schistosomiasis**: both start with "S."
+> **Squamous cell carcinoma goes with schistosomiasis.**
 
 ---
 
@@ -126,7 +126,7 @@ Multiple filling defects are seen in about **40%**, because TCC loves to be **mu
 **The most common benign tumor of the ureter.** It usually involves the **proximal ureter** and has a **long stalk**, so it can be large. It looks like an **elongated, smooth, tubular filling defect**, seen best on coronal excretory-phase CTU images. Treated with endoscopic (transurethral) excision.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **For the test (and real life), a renal pelvis or ureteral filling defect is clot, calculus, or cancer.** A polyp question would be pure trivia: "which features favor a polyp?"
+> **A renal pelvis or ureteral filling defect is clot, calculus, or cancer.**
 
 <div class="tbl-cap"><b>Table 24.1</b></div>
 
@@ -177,7 +177,7 @@ A rare reaction to chronic irritation (stones, infection), named for the **white
 A rare chronic **granulomatous** condition ("soft plaque") linked to chronic UTI, usually **E. coli**, typically in middle-aged women (CTC adds: often immunocompromised). The **bladder** is involved most, then the kidney, upper tract, and urethra. Imaging shows **multiple flat filling defects** in the distal ureter and/or bladder. It is **not premalignant** and usually gets better with antibiotics.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Leukoplakia is the premalignant one (squamous cell carcinoma, not TCC); malakoplakia is NOT premalignant.** Step 1 buzzword for malakoplakia: **Michaelis-Gutmann bodies**.
+> **Leukoplakia is the premalignant one (squamous cell carcinoma, not TCC); malakoplakia is NOT premalignant.** Malakoplakia: **Michaelis-Gutmann bodies**.
 
 *Crack the Core simply calls leukoplakia premalignant; Core Radiology limits the cancer link to the bladder. Either way, the cancer is squamous cell.*
 
@@ -191,7 +191,7 @@ A rare chronic **granulomatous** condition ("soft plaque") linked to chronic UTI
 | Buzzword | White patch | Michaelis-Gutmann bodies |
 
 ### Ureteral tuberculosis
-**Multiple ureteral strictures** suggest TB, especially with renal TB (parenchymal calcification and scarring) or bladder TB (a small, thick-walled bladder). Remember TB also calcifies the ureteral wall.
+**Multiple ureteral strictures** suggest TB, especially with renal TB (parenchymal calcification and scarring) or bladder TB (a small, thick-walled bladder). TB also calcifies the ureteral wall.
 
 ---
 
@@ -212,7 +212,7 @@ On CTU, the first worry with any ureteral filling defect is **cancer**. The diff
 A thick-walled upper tract from bleeding into the wall, in patients on long-term anticoagulation or with hemophilia. It is a classic **mimic of TCC**.
 
 > [!pearl] Pearl · Crack the Core
-> **Expect pre- and post-contrast images:** a high-density thickening on the non-contrast scan that **does not enhance** is hematoma, not tumor. A non-contrast image plus a history of hemophilia should be enough.
+> A high-density thickening on the non-contrast scan that **does not enhance** is hematoma, not tumor. A non-contrast image plus a history of hemophilia should be enough.
 
 ---
 
@@ -236,7 +236,7 @@ Can be **primary** or **secondary** (infection, stones, prior surgery). Primary 
 > **Classic history: a teenager with flank pain after drinking a lot of fluid.** It is the most common congenital GU anomaly in newborns (bilateral in ~20%). Treatment is pyeloplasty, and **reporting a crossing vessel** changes the surgery.
 
 ### Retrocaval (circumcaval) ureter
-Really a problem with how the IVC develops: the IVC forms in front of the right ureter and pins it. It is usually silent but can cause partial obstruction and UTIs.
+An IVC developmental anomaly: the IVC forms in front of the right ureter and pins it. It is usually silent but can cause partial obstruction and UTIs.
 
 > [!figure] Figure 24.6
 > ![[CTC1 p222 d1.jpg|520]]
@@ -310,4 +310,4 @@ A focal dilation of the **last part of the ureter that bulges into the bladder**
 
 ---
 
-← [[GU - Kidneys|3.3 Kidneys]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Bladder|3.5 Bladder]] →
+← [[GU - Kidneys|3.3 Kidneys]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ureter - Questions|Practice questions]] · [[GU - Bladder|3.5 Bladder]] →

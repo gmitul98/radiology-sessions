@@ -7,161 +7,139 @@ id: M134
 system: Breast
 topics: ["Axillary masses", "Other malignancies"]
 parts: [B020, B021]
-minutes: 13
+minutes: 8
 knowledge: "[[Breast - Breast masses]]"
 done: false
 tags: [radiology/session, radiology/breast]
 ---
 
-# Breast: Axillary masses, angiosarcoma and breast lymphoma
+# Breast: Axillary masses, angiosarcoma, breast lymphoma
 
-⏱ about 13 minutes · Session 269 of 398 · Mon Jan 3, 2028 · Full notes: [[Breast - Breast masses#7. Axillary masses|Axillary masses]] · [[Breast - Breast masses#8. Other malignancies|Other malignancies]]
+Session 269 of 398 · Mon Jan 3, 2028 · ~8 min · Notes: [[Breast - Breast masses#7. Axillary masses|Axillary masses]] · [[Breast - Breast masses#8. Other malignancies|Other malignancies]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A woman is recalled from screening. MLO view of the axilla:
+**Case 1.** MLO mammogram, axilla.
 
 ![[CR p426 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the axillary findings.
-2. One side or both: why does it matter?
-3. Which ultrasound features would you look for?
+Findings? Unilateral vs bilateral significance? US features to look for?
 
-> [!success]- Answer (tap to open)
-> **Malignant axillary adenopathy.**
-> 1. Several **round, dense** axillary masses; the top one has **indistinct margins** (arrows). Normal nodes are smaller, oval and have a fatty center.
-> 2. **One side** points to **metastatic breast cancer** in the same breast; **both sides** points to a **systemic** cause (lymphoma, leukemia, collagen vascular disease, infection, a non-breast primary).
-> 3. Round shape, **cortex over 3 mm**, a **focal or eccentric cortical bulge**, and a hilum that is **pushed in or erased**. Loss of the fatty hilum is the most specific bad sign.
+> [!success]- Answer
+> **Malignant axillary adenopathy**
+> - Multiple **round, high-density** nodes; uppermost with **indistinct margins** (arrows)
+> - Unilateral → ipsilateral breast cancer met; bilateral → systemic (lymphoma, leukemia, CVD, infection, non-breast primary)
+> - US: round, **cortex over 3 mm**, focal/eccentric cortical bulge, hilum indented or obliterated
+> - Fatty hilum loss = most specific
 >
-> *Image: Core Radiology 2e, p. 426*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/normal-and-pathological-axillary-lymph-nodes)
+> *CR 2e p426* · [Radiopaedia](https://radiopaedia.org/cases/normal-and-pathological-axillary-lymph-nodes)
 
-### Case 2
-
-A woman treated years ago with lumpectomy and radiation for right breast cancer (she now has bilateral implants) notices purplish skin change over the right breast. Breast MRI:
+**Case 2.** Treated right breast cancer; bilateral implants. Breast MRI.
 
 ![[CR p427 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the arrows pointing to, and what are the two sequences?
-2. What is the diagnosis?
-3. What history makes it likely, and why is it often caught late?
+Sequences and arrows? Dx? Why often diagnosed late?
 
-> [!success]- Answer (tap to open)
-> **Radiation-associated (secondary) angiosarcoma.**
-> 1. The left panel is a post-contrast subtraction image and the right panel is fat-suppressed T2. The arrows mark nodular areas hugging the skin of the right breast that **enhance strongly and are bright on T2**.
-> 2. Angiosarcoma of the treated breast. Mammography and ultrasound add little; MRI shows it best.
-> 3. **Breast conservation plus radiation.** The secondary form starts in the dermis and subcutis, so it shows up as skin thickening and a bruise-like color that is easily blamed on old radiation change.
+> [!success]- Answer
+> **Radiation-associated (secondary) angiosarcoma**
+> - Left: post-contrast subtraction; right: fat-sat T2
+> - Arrows: **T2-bright, enhancing** nodular areas contiguous with skin
+> - After breast conservation + radiation; arises in **dermis/subcutis**
+> - Skin thickening, bruise-like discoloration → mistaken for treatment change
+> - Mammo/US nonspecific; MRI best
 >
-> *Image: Core Radiology 2e, p. 427*
+> *CR 2e p427*
 
 ---
 
-## The one idea (about 1 min)
+## Axillary masses
 
-Outside the usual ductal cancers, **context makes the call**. In the axilla, **count the sides first**: one side means look for a breast cancer on that side, both sides means a systemic cause. For the rare non-epithelial breast malignancies, the **setting** gives each away: an irradiated breast with late skin change (angiosarcoma), a soft-edged mass with no calcium, or a late fluid collection around a textured implant (lymphoma).
+- **Unilateral** enlarged nodes → breast cancer met (size alone nonspecific)
+- Suspicious US: focal cortical bulge; round; hilar indentation/obliteration; cortex **over 3 mm**; eccentric thickening
+- **Bilateral** → systemic: CVD, lymphoma, leukemia, non-breast mets, infection
+- **Gold:** dense specks, prior gold therapy (RA)
+- **Silicone:** echogenic **snowstorm** node, shadowing; ruptured/leaking implant
+- **Tail of Spence / accessory breast tissue:** palpable; any breast disease can arise there
+- **Epidermal inclusion / sebaceous cysts:** axilla, inframammary fold
 
 > [!tip] Crack the Core
-> **Losing the central fatty hilum is the most specific sign of a bad node.** Quoted biopsy thresholds are a cortex over 2.3 mm (some use 3 mm) or an irregular outer margin. Staging trivia: **Rotter nodes count as level 2.**
+> **Loss of fatty hilum** = most specific; biopsy if cortex over 2.3 mm (or 3 mm) or irregular margin; **Rotter nodes = level 2**
+
+> [!tip] Crack the Core
+> Dense specks, no cancer history → **gold** (RA); snowstorm node → **silicone**
 
 ---
 
-## Axillary masses (about 3 min)
+## Other malignancies
 
-Size alone isn't specific; **shape and cortex** matter more. A bad node is round, with a thick or lopsided cortex and a hilum that is squeezed or gone.
-
-- **Unilateral abnormal nodes:** metastatic breast cancer on that side.
-- **Bilateral abnormal nodes:** systemic disease (lymphoma, leukemia, collagen vascular disease, infection, metastasis from outside the breast).
-- **Gold node:** dense calcific specks from old **gold therapy** for rheumatoid arthritis.
-- **Silicone node:** echogenic, shadowing **"snowstorm"** node from silicone leaking from an implant.
-- **Axillary breast tissue:** normal **tail of Spence** or **accessory breast tissue** that feels like a lump. Any breast disease can arise in it.
-- **Epidermal inclusion or sebaceous cyst:** skin-based mass, common in the **axilla** and the inframammary fold.
+**Angiosarcoma** (rare, aggressive)
+- **Primary:** younger woman; parenchymal mass or diffuse enlargement
+- **Secondary:** post breast conservation + radiation; dermis/subcutis; skin thickening, bruise-like color → delayed dx
+- MRI: **T2 bright, intense enhancement**
 
 > [!tip] Crack the Core
-> Dense calcific specks in a node with **no cancer history** suggest **gold therapy** for rheumatoid arthritis. An echogenic, shadowing **"snowstorm"** node means **silicone**.
+> New skin thickening/"bruising" years after lumpectomy + XRT → **angiosarcoma**, not just radiation change
 
----
+**Lymphoma**
+- Primary: **DLBCL**; palpable mass ± nodes; **indistinct margins**; hypoechoic; **calcs rare**
+- Known lymphoma + new breast mass → breast cancer still first → sample (lymphoma = chemoradiation, not surgery)
+- **BIA-ALCL:** T-cell; **textured implants**; new **peri-implant effusion over 12 mo** after placement
 
-## Other malignancies (about 3 min)
-
-From the nodes back into the breast. Not every breast cancer comes from the ducts.
-
-### Angiosarcoma
-
-- **Secondary:** after breast conservation and radiation. Starts in the **dermis and subcutis**, so it appears as skin thickening with a bruised, purplish look years later, involving the skin and deeper tissue. MRI shows it best (T2 bright, avidly enhancing).
-- **Primary:** a **younger woman, no radiation**; a mass or diffuse enlargement arising in the parenchyma.
-
-> [!tip] Crack the Core
-> After lumpectomy and radiation, **new skin thickening with a bruised look years later should make you think of angiosarcoma**, not just treatment change.
-
-### Lymphoma
-
-- **Primary breast lymphoma:** usually **diffuse large B-cell**: a palpable, often solitary and dense mass with **indistinct margins**, hypoechoic on ultrasound, **no calcifications**, rarely distortion.
-- **Secondary breast lymphoma:** **more common than primary**; often several masses or an inflammatory picture with skin thickening; it can look like anything.
-- **BIA-ALCL:** a T-cell lymphoma tied to **textured implants**: a **new effusion around the implant more than 12 months** after placement. Aspirate it and send cytology (CD30).
-- A new breast mass in someone with known lymphoma is **still most likely breast cancer**. Sample it, because **lymphoma is treated with chemotherapy and radiation, not surgery**.
-
-> [!tip] Crack the Core
-> **Enlarged axillary nodes do not point to lymphoma**; many diseases cause them. Lymphoma is proven on tissue with immunohistochemistry.
-
----
-
-## Lookalikes (about 3 min)
-
-### Things in the axilla
-
-Cover the right two columns and name each one.
-
-| Image | Diagnosis | What gives it away |
+| | Primary lymphoma | Secondary lymphoma |
 | --- | --- | --- |
-| ![[CR p426 fig2.jpg\|240]] | **Metastatic node** | Enlarged node with **lopsided cortical thickening** up to about 1 cm; the fatty hilum is squeezed. |
-| ![[CTC2 p491 d1.jpg\|240]] | **Gold (left) or silicone (right) node** | Left: **dense specks** in a node from old **gold therapy**. Right: a bright, speckled **"snowstorm"** node from **silicone**. |
-| — | **Systemic adenopathy** | **Both axillae**: lymphoma, leukemia, collagen vascular disease, infection. |
-| — | **Axillary breast tissue** | Normal **tail of Spence** or accessory breast tissue that feels like a lump. |
-| — | **Epidermal inclusion or sebaceous cyst** | Skin-based mass in the axilla or inframammary fold. |
+| Frequency | Less common | **More common** (most common secondary breast malignancy) |
+| Type | NHL, DLBCL | Systemic |
+| Look | Solitary, larger, hyperdense; distortion rare | Multiple or inflammatory skin thickening; anything |
 
-### Rare malignancies side by side
+> [!tip] Crack the Core
+> Axillary nodes ≠ lymphoma; confirm with tissue, immunohistochemistry
 
-| Image | Diagnosis | What gives it away |
+---
+
+## Lookalikes: axilla
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p427 fig2.jpg\|240]] | **Secondary angiosarcoma** | Prior radiation; disease in the **skin and the deeper tissue** of one breast, with avid enhancement (this MIP shows the right side lit up). |
-| — | **Primary angiosarcoma** | **Younger woman, no radiation**; parenchymal mass or diffuse enlargement. |
-| — | **Primary breast lymphoma** | Dense mass, **indistinct margins**, **no calcifications**. |
-| — | **Secondary breast lymphoma** | Several masses or an inflammatory picture. |
-| — | **BIA-ALCL** | **Late peri-implant effusion** around a textured implant. |
+| ![[CR p426 fig2.jpg\|240]] | **Metastatic node** | Asymmetric cortical thickening up to 1 cm |
+| ![[CTC2 p491 d1.jpg\|240]] | **Gold (left) / silicone (right) node** | Dense specks / snowstorm |
+| — | **Systemic adenopathy** | Bilateral |
+| — | **Axillary breast tissue** | Tail of Spence, accessory tissue |
+| — | **Epidermal inclusion / sebaceous cyst** | Skin-based |
 
-*Images: Core Radiology 2e, pp. 426–427; Crack the Core Vol 2, p. 491.*
+## Lookalikes: rare malignancies
 
----
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p427 fig2.jpg\|240]] | **Secondary angiosarcoma (MIP)** | Prior XRT; skin + deep tissue enhancement |
+| — | **Primary angiosarcoma** | Young, no XRT |
+| — | **Primary lymphoma** | Indistinct mass, no calcs |
+| — | **Secondary lymphoma** | Multiple / inflammatory |
+| — | **BIA-ALCL** | Late peri-implant effusion, textured implant |
 
-## Check yourself (about 2 min)
-
-> [!question]- A woman has enlarged, round nodes in both axillae and nothing in either breast. What category of cause?
-> **Systemic**: lymphoma, leukemia, collagen vascular disease, infection or metastasis from outside the breast.
-
-> [!question]- Which single ultrasound feature is the most specific for a malignant node?
-> **Loss of the fatty hilum.**
-
-> [!question]- A woman with ruptured silicone implants has a node with an echogenic "snowstorm" appearance. Diagnosis?
-> **Silicone adenopathy.**
-
-> [!question]- Ten years after right lumpectomy and radiation, a woman has purple, bruise-like thickened skin over that breast, and MRI shows T2 bright, avidly enhancing dermal nodules. Diagnosis?
-> **Radiation-associated angiosarcoma.** It arises in the dermis and subcutis of the treated breast.
-
-> [!question]- Textured implants were placed 8 years ago; now one breast swells and ultrasound shows a large fluid collection around the implant. What should you consider?
-> **BIA-ALCL.** Any new peri-implant effusion beyond a year after placement deserves aspiration and cytology (CD30).
-
-> [!question]- Which feature makes primary breast lymphoma less like an ordinary epithelial cancer on the mammogram?
-> **Calcifications are rare.** Lymphoma usually gives a mass with indistinct margins and no calcium.
+*CR 2e pp426–427; CTC2 p491*
 
 ---
 
-Want more? Read the full [[Breast - Breast masses#7. Axillary masses|axillary masses]] and [[Breast - Breast masses#8. Other malignancies|other malignancies]] sections, the implant section in [[Breast - Postsurgical imaging|postsurgical imaging]], or the [[Breast - Breast masses#9. Practice cases|breast mass practice cases]].
+## Check yourself
+
+> [!question]- Bilateral round axillary nodes, normal breasts?
+> Systemic cause (lymphoma, leukemia, CVD, infection, non-breast met)
+
+> [!question]- Most specific US sign of malignant node?
+> Loss of fatty hilum
+
+> [!question]- Ruptured silicone implants; snowstorm node?
+> Silicone adenopathy
+
+> [!question]- Post lumpectomy + XRT; bruise-like skin thickening; T2-bright enhancing dermal nodules?
+> Radiation-associated angiosarcoma
+
+> [!question]- Textured implants 8 y ago; new peri-implant effusion?
+> BIA-ALCL
+
+> [!question]- Mammographic feature making primary lymphoma unlike epithelial cancer?
+> Calcifications rare

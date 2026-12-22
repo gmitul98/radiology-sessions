@@ -7,7 +7,7 @@ id: M036
 system: GI
 topics: ["Portal vein pathologies", "Portal hypertension"]
 parts: [B109, B110]
-minutes: 14
+minutes: 10
 knowledge: "[[GI - Hepatic Doppler]]"
 done: false
 tags: [radiology/session, radiology/gi]
@@ -15,154 +15,137 @@ tags: [radiology/session, radiology/gi]
 
 # GI: Portal vein pathologies and portal hypertension
 
-⏱ about 14 minutes · Session 61 of 398 · Fri Mar 5, 2027 · Full notes: [[GI - Hepatic Doppler#3. Portal vein pathologies|Portal vein pathologies]] · [[GI - Hepatic Doppler#4. Portal hypertension|Portal hypertension]]
+Session 61 of 398 · Fri Mar 5, 2027 · ~10 min · Notes: [[GI - Hepatic Doppler#3. Portal vein pathologies|Portal vein pathologies]] · [[GI - Hepatic Doppler#4. Portal hypertension|Portal hypertension]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A patient with a history of pancreatitis two years ago has an abdominal ultrasound. Transverse grayscale and color Doppler of the porta hepatis:
+**Case 1.** Pancreatitis 2 years ago. Porta hepatis, grayscale + color Doppler.
 
 ![[CR p125 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the tubular spaces (arrows)?
-2. Where is the main portal vein?
-3. What is the diagnosis?
-4. Is the underlying problem acute or chronic?
+Tubular spaces? Main portal vein? Dx? Acute or chronic?
 
-> [!success]- Answer (tap to open)
-> **Cavernous transformation of the portal vein.**
-> 1. A tangle of **small collateral veins** in the porta hepatis (arrows); color fills them all.
-> 2. **No normal portal vein can be found**; the collaterals have taken its place and may refill the right and left branches.
-> 3. **Cavernous transformation**, the end result of portal vein thrombosis. Pancreatitis is one cause of bland thrombus.
-> 4. **Chronic.** It takes roughly a **year** to form, so it proves an old occlusion.
+> [!success]- Answer
+> **Cavernous transformation of the portal vein**
+> - Tangle of small collaterals in porta hepatis, all with flow
+> - **No identifiable portal vein**; collaterals may refill R/L branches
+> - End result of PV thrombosis (pancreatitis → bland clot)
+> - **Chronic**: ~1 year to form
 >
-> *Image: Core Radiology 2e, p. 125*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/cavernous-transformation-of-the-portal-vein-15)
+> *CR 2e p125* · [Radiopaedia](https://radiopaedia.org/cases/cavernous-transformation-of-the-portal-vein-15)
 
-### Case 2
-
-A patient with long-standing alcohol use has an abdominal ultrasound for a large belly. Left upper quadrant (left) and left lobe of the liver with color Doppler (right):
+**Case 2.** Long-standing alcohol use. LUQ (L), left lobe color Doppler (R).
 
 ![[CR p126 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the round dark structures at the splenic hilum (arrows)?
-2. What is the vessel with flow in the left lobe of the liver?
-3. What single diagnosis ties these together?
+Splenic hilar structures? Left lobe vessel? Unifying Dx?
 
-> [!success]- Answer (tap to open)
-> **Portal hypertension.**
-> 1. **Splenic hilar varices** in an **enlarged spleen** (15 cm between the calipers).
-> 2. A **recanalized umbilical (paraumbilical) vein** running from the left portal vein toward the anterior abdominal wall.
-> 3. That vein alone **proves portal hypertension**; the varices and splenomegaly support it.
+> [!success]- Answer
+> **Portal hypertension**
+> - **Splenic hilar varices**; **splenomegaly** (15 cm)
+> - **Recanalized paraumbilical vein** from left PV toward anterior wall
+> - Paraumbilical vein alone = **diagnostic**
 >
-> *Image: Core Radiology 2e, p. 126*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/176529)
+> *CR 2e p126* · [Radiopaedia](https://radiopaedia.org/cases/176529)
 
 ---
 
-## The one idea (about 1 min)
+## Portal vein pathologies
 
-A normal portal vein is **calm, gently wavy, always above the baseline, about 16–40 cm/s**. Every abnormal pattern breaks one of those rules, and the commonest reason it breaks is **portal hypertension**, which you never measure directly on ultrasound: you infer it from **what the blood does** and **where it escapes to**.
+- Normal PV: gently undulating, above baseline, ~16–40 cm/s
 
----
-
-## Portal vein pathologies (about 3 min)
-
-| Pattern | Think of |
+| Pattern | Causes |
 | --- | --- |
-| **Pulsatile** (big swings, may reach the baseline) | **Tricuspid regurgitation, right heart failure** |
-| **Slow** (under 16 cm/s) | **Portal hypertension**, most often |
-| **Reversed** (below the baseline) | **Portal hypertension** |
-| **Absent** | **Thrombosis, tumor invasion**, or stagnant flow |
+| **Pulsatile** (large swings, ± touches baseline) | **TR, right heart failure** |
+| **Slow** (<16 cm/s) | **Portal hypertension** (commonest) |
+| **Reversed** (below baseline) | **Portal hypertension** |
+| **Absent** | **Thrombosis, tumor invasion**, stagnant flow |
 
 > [!tip] Crack the Core
-> **Very slow or stagnant flow in portal hypertension can mimic thrombosis.** At default settings it may show no color at all. Drop the velocity scale, raise the gain and optimize the settings before you call a clot.
+> Very slow/stagnant flow mimics thrombosis → **lower scale**, optimize settings before calling clot
 
-**Bland thrombus** comes from hypercoagulable states (cancer, dehydration) or nearby inflammation (**pancreatitis, hepatitis**); in infants, **omphalitis** or dehydration. Either bland or tumor clot can widen the vein, so **internal flow** is the deciding feature: **tumor thrombus** expands the vein and shows color flow inside it, usually from HCC. Chronic occlusion ends as **cavernous transformation** (Case 1).
+**Thrombosis**
+- Bland: hypercoagulable (cancer, dehydration), **pancreatitis, hepatitis**; infants: **omphalitis**, dehydration
+- Either type can expand vein; **internal color flow = tumor thrombus** (usually **HCC**)
+- Chronic → **cavernous transformation**
 
-### The pair people mix up: portal venous gas vs pneumobilia
-
-Portal blood flows **into** the liver, so gas reaches the **periphery** (within 2 cm of the capsule). Bile flows **out** to the hilum, so biliary gas stays **central**.
-
-> [!tip] Crack the Core
-> **Portal venous gas means bowel ischemia until proven otherwise.** If the cause isn't known, get an **emergent CT** and look for pneumatosis. Pneumobilia usually just follows a sphincterotomy.
-
----
-
-## Portal hypertension (about 3 min)
-
-Now the commonest cause of a sick portal trace, sign by sign:
-
-- **Flow:** the portal vein slows to **under 16 cm/s**, or turns around and runs **away from the liver (hepatofugal)**, opposite to the hepatic artery. Reversed flow clinches it.
-- **Escape routes:** varices and portosystemic shunts, most often **gastroesophageal, paraumbilical and splenorenal**.
-- **Backed-up organs:** a portal vein **wider than 13 mm** in quiet breathing, **splenomegaly**, **ascites**, and tiny iron-laden splenic bleeds (**Gamna-Gandy bodies**).
-
-As portal inflow falls, the **hepatic artery speeds up** to compensate (the arterial buffer response). In hepatofugal flow, the blood in the portal vein is arterial blood that has shunted across.
-
-> [!tip] Crack the Core
-> Only the **recanalized paraumbilical vein** is diagnostic by itself. Gastric varices or a splenorenal shunt **on their own** can come from **splenic vein thrombosis** (pancreatitis, tumor) with a normal portal pressure.
-
-> [!tip] Crack the Core
-> **Hepatofugal = fleeing the liver** (think fugitive). Once you see the portal vein and hepatic artery traced on **opposite sides of the baseline**, the diagnosis is made.
-
-**Most common cause:** cirrhosis from **alcohol** in the US; **schistosomiasis** worldwide.
-
----
-
-## Lookalikes (about 3 min)
-
-### The sick portal vein
-
-| Image | Diagnosis | What gives it away |
+| | Portal venous gas | Pneumobilia |
 | --- | --- | --- |
-| ![[CR p124 fig1.jpg\|240]] | **Portal vein thrombosis (partial)** | Echogenic material in the main portal vein (arrows) and **no color flow** in its proximal part. |
-| ![[CR p125 fig1.jpg\|240]] | **Cavernous transformation** | Many small collaterals with flow; **no portal vein** left. Chronic. |
-| — | **Tumor thrombus** | Clot that **expands the vein** and shows **color flow inside it**; usually HCC. |
-| ![[CR p125 fig2.jpg\|240]] | **Portal venous gas** | Tiny bright foci branching **out to the liver edge** (arrows); spikes on spectral Doppler. |
-| — | **Pulsatile portal vein** | Large swings in the trace; check the **right heart** (TR, failure). |
+| Location | **Peripheral** (≤2 cm of capsule) | **Central** (porta) |
+| Why | Portal flow into liver | Bile flows to hilum |
+| Cause | **Bowel ischemia** until proven otherwise | Sphincterotomy, stent, anastomosis |
+| Action | **Emergent CT** (pneumatosis) if unexplained | Usually expected |
 
-### Where is the block?
-
-The same Doppler picture can come from three levels. Sort the cause by its relation to the sinusoids.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| — | **Pre-sinusoidal: portal vein thrombosis** | Clot or **no flow** in the main portal vein; liver may look normal. |
-| ![[CR p126 fig1.jpg\|240]] | **Sinusoidal: cirrhosis** | Nodular liver plus the full portal hypertension picture: splenomegaly, varices, recanalized umbilical vein. |
-| — | **Post-sinusoidal: Budd-Chiari** | **No flow in the hepatic veins** (or IVC clot); caudate spared. |
-| — | **Isolated splenic vein thrombosis** | Gastric varices or a splenorenal shunt, but **normal portal flow and no paraumbilical vein**. Not portal hypertension. |
-
-*Images: Core Radiology 2e, pp. 124–126.*
+> [!tip] Crack the Core
+> **Portal venous gas = bowel ischemia** until proven otherwise; unknown cause → emergent CT
 
 ---
 
-## Check yourself (about 2 min)
+## Portal hypertension
 
-> [!question]- A cirrhotic patient's portal vein contains an expanding clot with color flow inside it. Diagnosis?
-> **Tumor thrombus**, most often from **HCC**.
+- PV **<16 cm/s** or **hepatofugal** (opposite to HA) → reversed = **diagnostic**
+- **Arterial buffer**: ↓ portal inflow → ↑ HA velocity; hepatofugal PV blood = shunted arterial blood
+- Shunts: **gastroesophageal, paraumbilical, splenorenal**
+- PV **>13 mm** (quiet breathing), **splenomegaly**, **ascites**, **Gamna-Gandy bodies** (siderotic splenic bleeds)
+- Commonest cause: **alcohol** cirrhosis (US); **schistosomiasis** (worldwide)
 
-> [!question]- The portal vein trace swings widely and touches the baseline with each beat. What should you look for?
-> **Tricuspid regurgitation or right heart failure.**
+| Level | Example |
+| --- | --- |
+| Pre-sinusoidal | **PV thrombosis** |
+| Sinusoidal | **Cirrhosis** |
+| Post-sinusoidal | **Budd-Chiari**, IVC thrombosis |
 
-> [!question]- Branching echogenic foci reach within 1 cm of the liver capsule in a sick ICU patient. Next step?
-> **Emergent CT** to look for bowel ischemia (pneumatosis). This is portal venous gas.
+> [!tip] Crack the Core
+> **Recanalized paraumbilical vein** = only diagnostic shunt; isolated gastric varices/splenorenal shunt → may be **splenic vein thrombosis** (pancreatitis, tumor)
 
-> [!question]- A cirrhotic patient's main portal vein traces below the baseline while the hepatic artery traces above it. What does that mean?
-> **Hepatofugal portal flow, diagnostic of portal hypertension.** Look next for the paraumbilical vein, varices, splenomegaly and ascites.
+> [!tip] Crack the Core
+> **Hepatofugal = fleeing** (fugitive); PV and HA on **opposite sides of baseline** = Dx
 
-> [!question]- A patient with old pancreatitis has gastric varices and a normal-sized portal vein with forward flow. Portal hypertension?
-> **Not necessarily.** Isolated gastric varices point to **splenic vein thrombosis**, which can make varices without true portal hypertension.
+---
 
-> [!question]- What portal vein diameter in quiet respiration suggests portal hypertension?
-> **More than 13 mm.**
+## Lookalikes: the sick portal vein
 
-Want more? Read the full [[GI - Hepatic Doppler#3. Portal vein pathologies|portal vein]] and [[GI - Hepatic Doppler#4. Portal hypertension|portal hypertension]] sections, or go on to [[GI - Hepatic Doppler#5. TIPS|TIPS]].
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p124 fig1.jpg\|240]] | **PV thrombosis (partial)** | Echogenic material, no flow proximal PV |
+| ![[CR p125 fig1.jpg\|240]] | **Cavernous transformation** | Collaterals with flow, no PV; chronic |
+| — | **Tumor thrombus** | Expanded vein, **internal flow**; HCC |
+| ![[CR p125 fig2.jpg\|240]] | **Portal venous gas** | Branching bright foci to liver edge; Doppler spikes |
+| — | **Pulsatile PV** | Large swings → right heart (TR, failure) |
+
+## Lookalikes: level of block
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Pre-sinusoidal: PV thrombosis** | Clot / no flow in main PV |
+| ![[CR p126 fig1.jpg\|240]] | **Sinusoidal: cirrhosis** | Splenomegaly, varices, recanalized umbilical vein |
+| — | **Post-sinusoidal: Budd-Chiari** | No hepatic vein flow (or IVC clot) |
+| — | **Isolated splenic vein thrombosis** | Gastric varices/splenorenal shunt; normal PV flow, no paraumbilical vein |
+
+*CR 2e pp124–126*
+
+---
+
+## Check yourself
+
+> [!question]- Cirrhotic, expanded PV clot with internal color flow?
+> Tumor thrombus (HCC)
+
+> [!question]- PV trace swings widely, touches baseline each beat?
+> TR or right heart failure
+
+> [!question]- ICU pt, branching echogenic foci within 1 cm of capsule. Next step?
+> Emergent CT (portal venous gas → ischemia)
+
+> [!question]- PV below baseline, HA above?
+> Hepatofugal flow = portal hypertension
+
+> [!question]- Old pancreatitis, gastric varices, normal PV with forward flow. Portal HTN?
+> Not necessarily: splenic vein thrombosis
+
+> [!question]- PV diameter suggesting portal HTN?
+> Over 13 mm (quiet breathing)

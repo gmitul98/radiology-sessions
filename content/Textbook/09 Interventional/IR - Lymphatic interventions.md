@@ -48,7 +48,7 @@ The lymphatic system is a large network of vessels, nodes, and lymphoid organs. 
 > Diagram of the lymphatic system: lymph from the legs and abdomen collects in the cisterna chyli (the oval structure in the upper abdomen), rises as the thoracic duct, and drains into the left jugular and subclavian venous junction. The right lymphatic trunk drains the right upper body. The spleen and parotid are shown as lymphoid organs. <span class="fig-src">Core Radiology, p. 627</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Mediastinal compartments:** the **upper thoracic duct** lies in the superior mediastinum and the **lower thoracic duct** in the posterior mediastinum, alongside the esophagus and descending aorta. That's why **esophagectomy** is the classic surgery that injures it.
+> **Mediastinal compartments:** the **upper thoracic duct** lies in the superior mediastinum and the **lower thoracic duct** in the posterior mediastinum, alongside the esophagus and descending aorta. **Esophagectomy** is the classic surgery that injures it.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Intestinal lymphangiectasia** can be secondary to obstruction of the thoracic duct (or anywhere downstream of the bowel). The lymph backs up and dilates the intestinal and serosal lymphatics.
@@ -64,7 +64,7 @@ A chylous leak (chylothorax or chylous ascites) happens when the thoracic duct o
 - **Nontraumatic:** **malignancy (especially lymphoma)**, or idiopathic.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Lymphangioleiomyomatosis (LAM)** is the lung cyst disease linked to **chylothorax**, which is high-yield trivia. Unlike LCH, its cysts are diffuse and don't spare the costophrenic angles.
+> **Lymphangioleiomyomatosis (LAM)** is the lung cyst disease linked to **chylothorax**. Unlike LCH, its cysts are diffuse and don't spare the costophrenic angles.
 
 > [!figure] Figure 79.2
 > ![[CTC1 p75 d1.jpg|520]]
@@ -93,10 +93,10 @@ A chylous leak (chylothorax or chylous ascites) happens when the thoracic duct o
 > **Old-school pedal lymphangiogram:** inject about **0.5 mL methylene blue between the toes** on both sides, wait ~30 minutes for the blue lymphatics to appear, **cut down** and cannulate a lymphatic with a **27–30 gauge** needle, then inject lipiodol with serial spot films until the cisterna chyli fills.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Lipiodol dose limit: about 20 mL total if there is no leak.** Inject too much and you risk **oil pneumonitis** (the oil embolizes to the lungs).
+> **Lipiodol dose limit: about 20 mL total if there is no leak.** More risks **oil pneumonitis** (the oil embolizes to the lungs).
 
 > [!nextstep] Next step · Crack the Core
-> **Why take down the thoracic duct?** A **chylous pleural effusion after surgery** that won't stop. The lymphangiogram used to be a staging test for nodal cancer and lymphoma before CT; now it is mainly the first step of TDE.
+> **Indication for TDE:** a **chylous pleural effusion after surgery** that won't stop. The lymphangiogram used to be a staging test for nodal cancer and lymphoma before CT; now it is mainly the first step of TDE.
 
 ### Complications
 - **Non-target embolization:** if the needle passes through the **IVC**, glue can travel to the **pulmonary arteries** and cause an acute pulmonary embolus. It may or may not cause symptoms.

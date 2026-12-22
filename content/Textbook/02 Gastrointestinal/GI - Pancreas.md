@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 4 of 11*
 
-← [[GI - Biliary imaging|2.3 Biliary imaging]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Spleen|2.5 Spleen]] →
+← [[GI - Biliary imaging|2.3 Biliary imaging]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Pancreas - Questions|Practice questions]] · [[GI - Spleen|2.5 Spleen]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Pancreas|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Pancreas|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Pancreas - Questions|Question bank (29)]]
 
 > [!summary] If you remember nothing else
 > - **Pancreas divisum** is the most common ductal anomaly: the CBD **crosses** the dominant dorsal duct, which drains through the minor papilla. **Santorini is Superior and Small.**
@@ -54,7 +54,7 @@ Three things are constant even when there is an anomaly:
 3. The **duct of Santorini always drains to the minor papilla**.
 
 > [!pearl] Pearl · Crack the Core
-> **"Santorini is Superior, and Santorini is Small"**: the accessory duct drains to the upper, minor papilla. Normal pancreas trivia: it is **brighter than the liver on ultrasound** and the **brightest organ on non-contrast T1**. The pancreas is retroperitoneal (the tail may be intraperitoneal).
+> **"Santorini is Superior, and Santorini is Small"**: the accessory duct drains to the upper, minor papilla. Normal pancreas: **brighter than the liver on ultrasound** and the **brightest organ on non-contrast T1**. The pancreas is retroperitoneal (the tail may be intraperitoneal).
 
 ### Pancreas divisum
 The **most common congenital ductal anomaly**. The ventral and dorsal ducts **fail to fuse**. The small ventral duct (Wirsung) drains only the ventral pancreas with the CBD through the major papilla, and the **dorsal duct, which drains most of the gland, empties through the small minor papilla** via Santorini. The minor papilla can't keep up, which **raises the risk of pancreatitis**. Treatment is sphincterotomy or stenting. A cystic dilation of the dorsal duct at the minor papilla is a **Santorinicele**.
@@ -72,7 +72,7 @@ The imaging sign is the **crossing duct sign**: the CBD crosses over the dominan
 > Normal fused ducts (~85%) vs pancreas divisum (~15%): in divisum the dorsal pancreas drains through Santorini to the minor papilla, separate from the small ventral duct and CBD. <span class="fig-src">Crack the Core, p. 338</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pancreas divisum is the most common anatomic variant of the pancreas (~15%)**, and the testable consequence is **pancreatitis**. It is a less common cause of chronic pancreatitis too.
+> **Pancreas divisum is the most common anatomic variant of the pancreas (~15%)**, and the consequence is **pancreatitis**. It is a less common cause of chronic pancreatitis too.
 
 ### Annular pancreas
 A rare anomaly in which pancreatic tissue **encircles the duodenum**, from abnormal rotation of the ventral bud. **In a neonate** it causes duodenal obstruction and is in the differential of the **double bubble**. **In an adult** it causes pancreatitis, peptic ulcer disease, or duodenal obstruction.
@@ -98,7 +98,7 @@ The body and tail are missing.
 The pancreas is squashed against the spine in blunt trauma. **The only thing that really matters is whether the duct is intact**; a duct injury goes to surgery. The most common delayed complication is a **pancreatic fistula** (10–20%), then abscess.
 
 > [!nextstep] Next step · Crack the Core
-> **Low-density fluid cutting across enhancing pancreas = laceration**, not contusion. Suspected duct injury → **next step MRCP or ERCP**. **Traumatic pancreatitis in a child too young to ride a bike = non-accidental trauma.** Peripancreatic fluid alone is nonspecific (it can just be resuscitation; they would show you a flat IVC or a fluid-overloaded patient).
+> **Low-density fluid cutting across enhancing pancreas = laceration**, not contusion. Suspected duct injury → **next step MRCP or ERCP**. **Traumatic pancreatitis in a child too young to ride a bike = non-accidental trauma.** Peripancreatic fluid alone is nonspecific (it can just be resuscitation: flat IVC or a fluid-overloaded patient).
 
 ---
 
@@ -149,13 +149,13 @@ Severity can be graded with the **Balthazar grade** or the **CT severity index**
 > Acute pancreatitis: contrast-enhanced axial CT (left image) shows diffuse pancreatic enlargement and peripancreatic edema; the parenchyma enhances uniformly, without necrosis. Transverse ultrasound (right image) shows a diffusely enlarged, heterogeneous pancreas (arrows) from edema. <span class="fig-src">Core Radiology, p. 151</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Other causes worth knowing:** ERCP (usually mild), drugs (**valproic acid** is the classic), **trauma (the most common cause in children)**, pancreatic cancer, viral infection in kids, **hypercalcemia**, **hyperlipidemia**, autoimmune, divisum, groove pancreatitis, and the Trinidad scorpion bite (a classic trivia answer).
+> **Other causes:** ERCP (usually mild), drugs (**valproic acid** is the classic), **trauma (the most common cause in children)**, pancreatic cancer, viral infection in kids, **hypercalcemia**, **hyperlipidemia**, autoimmune, divisum, groove pancreatitis, and the Trinidad scorpion bite.
 
 > [!pearl] Pearl · Crack the Core
-> **Outcome follows the amount of necrosis.** Necrotizing pancreatitis turns deadly once it is **infected** (mortality ~50–70%). Severe pancreatitis is biphasic: weeks 1–2 are a sterile inflammatory (SIRS/ARDS) phase, and **infection usually arrives in weeks 3–4**. On a "most important finding" question, **infected necrosis beats necrosis, which beats hemorrhage or fluid**.
+> **Outcome follows the amount of necrosis.** Necrotizing pancreatitis turns deadly once it is **infected** (mortality ~50–70%). Severe pancreatitis is biphasic: weeks 1–2 are a sterile inflammatory (SIRS/ARDS) phase, and **infection usually arrives in weeks 3–4**. Order of importance: **infected necrosis beats necrosis, which beats hemorrhage or fluid**.
 
 ### Collections (revised Atlanta)
-The two questions are: **is there necrosis**, and **has it been more than 4 weeks** (time for a wall to form)?
+Two questions: **is there necrosis**, and **has it been more than 4 weeks** (time for a wall to form)?
 
 <div class="tbl-cap"><b>Table 14.2</b></div>
 
@@ -169,7 +169,7 @@ A **pseudocyst** is enzyme-rich fluid enclosed by a **fibrous wall without an ep
 Any of these can be **sterile or infected**. **Gas suggests infection, but no gas doesn't exclude it.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> Radiologists love to argue about these words, so they are high yield. **Gas** is seen in only about **20%** of infected collections.
+> **Gas** is seen in only about **20%** of infected collections.
 
 ### Complications outside the pancreas
 - **Kidneys:** perirenal inflammation, which can compress or thrombose the renal vein.
@@ -354,9 +354,9 @@ A rare, aggressive variant seen in **elderly men**. The tumor makes **lots of li
 ## 7. Cystic epithelial neoplasms
 *Core Rad pp. 156–159 · CTC pp. 340, 342*
 
-Before calling a pancreatic cyst a tumor, remember that **the most common cystic pancreatic lesion by far is a pseudocyst** (look for a history of pancreatitis). True simple epithelial cysts are rare and come with syndromes: **VHL, polycystic kidney disease, cystic fibrosis**.
+**The most common cystic pancreatic lesion by far is a pseudocyst** (look for a history of pancreatitis). True simple epithelial cysts are rare and come with syndromes: **VHL, polycystic kidney disease, cystic fibrosis**.
 
-The cystic tumors are easiest to remember as a family:
+The cystic tumors:
 
 > [!figure] Figure 14.14
 > ![[CTC1 p342 d1.jpg|520]]
@@ -629,4 +629,4 @@ Usually done with a kidney transplant for type 1 diabetes with renal failure. Ar
 
 ---
 
-← [[GI - Biliary imaging|2.3 Biliary imaging]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Spleen|2.5 Spleen]] →
+← [[GI - Biliary imaging|2.3 Biliary imaging]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Pancreas - Questions|Practice questions]] · [[GI - Spleen|2.5 Spleen]] →

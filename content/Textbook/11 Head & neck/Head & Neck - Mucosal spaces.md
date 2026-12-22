@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 7 of 12*
 
-← [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] →
+← [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Mucosal spaces - Questions|Practice questions]] · [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#16 SCCa & Infrahyoid Neck|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#16 SCCa & Infrahyoid Neck|CTC]] · Questions: [[Head & Neck - Mucosal spaces - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Squamous cell carcinoma (SCC) is the cancer of the mucosal spaces.** Older smoker/drinker, or a **young adult with HPV**. A **cystic level II node in a young adult is HPV oropharyngeal SCC until proven otherwise**, not a branchial cleft cyst.
@@ -91,7 +91,7 @@ The nasopharynx sits behind the nasal cavity and runs from the top of the pharyn
 > Skull base invasion: sagittal T1 drawings comparing normal bright clival marrow (left) with loss of the T1 marrow signal where tumor has invaded the clivus (right). About 30% of patients have skull base erosion; MRI is better than CT for this. <span class="fig-src">Crack the Core, p. 269</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Mind map:** a **unilateral mastoid effusion in an adult** or a **pathologic retropharyngeal node** means look hard at the **fossa of Rosenmüller**. A pathologic retropharyngeal or supraclavicular node means **look at the clivus** for marrow replacement.
+> A **unilateral mastoid effusion in an adult** or a **pathologic retropharyngeal node** means look hard at the **fossa of Rosenmüller**. A pathologic retropharyngeal or supraclavicular node means **look at the clivus** for marrow replacement.
 
 > [!pearl] Pearl · Crack the Core
 > **Nodal metastases are present in about 90%** of nasopharyngeal cancers, and the **retropharyngeal nodes are usually first**. The disease is more common in **Asian (especially Chinese) patients** with a **bimodal age** distribution (15–30 and over 40). **Parapharyngeal space involvement worsens the prognosis.**
@@ -186,7 +186,7 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 > The mylohyoid line on the inner surface of the mandible: infection from teeth above the line (anterior teeth) spreads to the sublingual space; infection from teeth below it (second and third molars) spreads to the submandibular space. <span class="fig-src">Crack the Core, p. 257</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Odontogenic infection trivia:** infection is **more common after a tooth extraction** than from an intact abscessed tooth. **Anterior teeth → sublingual space; 2nd and 3rd molars → submandibular space.** And an **odontogenic abscess is the most common masticator space "mass" in an adult.**
+> **Odontogenic infection:** infection is **more common after a tooth extraction** than from an intact abscessed tooth. **Anterior teeth → sublingual space; 2nd and 3rd molars → submandibular space.** And an **odontogenic abscess is the most common masticator space "mass" in an adult.**
 
 ### Oral cavity SCC
 - **SCC is the most common oral cavity malignancy.** Risk factors are smoking, chewing tobacco, and HPV (HPV is much less important here than in the oropharynx).
@@ -228,7 +228,7 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 > Plunging ranula: axial contrast-enhanced CT shows a low-density cyst extending from the floor of mouth into the submandibular space (arrows). <span class="fig-src">Crack the Core, p. 258</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Three ranula facts:** (1) it arises from the **sublingual gland/space** or minor glands, (2) it is called **"plunging"** once it goes **under the mylohyoid into the submandibular space**, and (3) a plunging ranula may also be called **"diving" or "cervical."**
+> **Ranula:** (1) it arises from the **sublingual gland/space** or minor glands, (2) it is called **"plunging"** once it goes **under the mylohyoid into the submandibular space**, and (3) a plunging ranula may also be called **"diving" or "cervical."**
 
 <div class="tbl-cap"><b>Table 103.3</b></div>
 
@@ -239,8 +239,8 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 | Key clue | Tail into the sublingual space | Fat | Moves with tongue protrusion; embedded in strap muscles |
 
 ### Two bony "don't call it cancer" lesions (CTC)
-- **Torus palatinus:** a normal-variant **bony exostosis** from the **midline hard palate**. It looks scary but is benign. Classic history: an older patient whose dentures don't fit.
-- **Osteonecrosis of the mandible:** the trivia is the cause: **prior radiation** (historically, radium dial painters licking their brushes) or **bisphosphonates**.
+- **Torus palatinus:** a normal-variant **bony exostosis** from the **midline hard palate**. Benign. Classic history: an older patient whose dentures don't fit.
+- **Osteonecrosis of the mandible:** causes: **prior radiation** (historically, radium dial painters licking their brushes) or **bisphosphonates**.
 
 > [!figure] Figure 103.12
 > ![[CTC2 p258 d1 crop2.jpg|520]]
@@ -269,7 +269,7 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 > Thyroglossal duct cyst: axial CT shows a thin-walled midline cyst (arrow) in front of the airway; the drawing shows the classic midline anterior neck location. <span class="fig-src">Crack the Core, p. 171</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Buzzword: midline cyst in the neck of a kid.** **Next step: confirm a normal thyroid in its normal place** (ultrasound ± I-123 or Tc scan). **An enhancing solid nodule in the cyst = cancer (usually papillary).** Treatment is the **Sistrunk procedure**: remove the cyst, the tract, and the **middle of the hyoid**, which lowers recurrence.
+> **Midline cyst in the neck of a kid.** **Next step: confirm a normal thyroid in its normal place** (ultrasound ± I-123 or Tc scan). **An enhancing solid nodule in the cyst = cancer (usually papillary).** Treatment is the **Sistrunk procedure**: remove the cyst, the tract, and the **middle of the hyoid**, which lowers recurrence.
 
 ### Lingual thyroid
 - Thyroid tissue that **never descended** and stays at the **tongue base**. It is the **most common site of ectopic thyroid**.
@@ -278,7 +278,7 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 - It can get any normal thyroid disease, including thyroiditis and cancer.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Nuclear medicine (I-123 or Tc-99m pertechnetate) is the best test for ectopic thyroid**, and that is how it will be shown. On CT the tissue is **dense before contrast** because of its iodine.
+> **Nuclear medicine (I-123 or Tc-99m pertechnetate) is the best test for ectopic thyroid**. On CT the tissue is **dense before contrast** because of its iodine.
 
 ### Lymphatic malformations
 - Embryologic lymphatics that fail to connect to the developing veins. **Three types, classified by cyst size:**
@@ -326,7 +326,7 @@ Jaw lesions are either **odontogenic** (from a tooth) or **non-odontogenic** (th
 > Dentigerous cyst: a lucency surrounding the crown of an unerupted tooth, which is displaced. <span class="fig-src">Crack the Core, p. 259</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Dentigerous cysts displace teeth**, sometimes far: into the **mandibular condyle or the floor of the orbit**. Think of it as developmental, while periapical cysts are acquired from infection.
+> **Dentigerous cysts displace teeth**, sometimes far: into the **mandibular condyle or the floor of the orbit**. Developmental, while periapical cysts are acquired from infection.
 
 ### Ameloblastoma
 - A **benign but locally aggressive** epithelial tumor.
@@ -363,10 +363,10 @@ Jaw lesions are either **odontogenic** (from a tooth) or **non-odontogenic** (th
 > Odontogenic keratocyst: a lucency extending along the length of the mandibular body and ramus with little cortical expansion. <span class="fig-src">Crack the Core, p. 260</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Multiple odontogenic keratocysts = Gorlin syndrome** (basal cell nevus syndrome). CTC expects the classic test picture to be multilocular with **daughter cysts**.
+> **Multiple odontogenic keratocysts = Gorlin syndrome** (basal cell nevus syndrome). CTC: classically multilocular with **daughter cysts**.
 
 ### Two more from Crack the Core
-- **Odontoma:** a "tooth hamartoma" and actually the **most common odontogenic tumor**. It starts lucent but is usually shown mature: **dense with a lucent rim**, sometimes large with fluffy calcification.
+- **Odontoma:** a "tooth hamartoma" and actually the **most common odontogenic tumor**. It starts lucent; mature: **dense with a lucent rim**, sometimes large with fluffy calcification.
 - **Osteosarcoma of the mandible:** rare, **less aggressive** than long-bone osteosarcoma, and in **older patients (30s–40s)**. Different from the facial osteosarcomas at the edge of the radiation field 5–10 years after treating retinoblastoma in a child.
 
 > [!figure] Figure 103.24
@@ -485,7 +485,7 @@ Crack the Core walks through the same levels on axial images, top to bottom:
 > Laryngocele: axial drawing of an air-filled sac off the supraglottic larynx, and a coronal drawing of the internal (within the paraglottic space) and external (through the thyrohyoid membrane) types. <span class="fig-src">Crack the Core, p. 271</span>
 
 > [!pearl] Pearl · Crack the Core
-> **About 15% of laryngoceles are caused by an obstructing tumor.** Fluid-filled: consider **saccular cyst** if offered. Air and fluid with infection: **laryngopyocele**. **Internal** stays inside the thyrohyoid membrane; **external (mixed)** pokes through it.
+> **About 15% of laryngoceles are caused by an obstructing tumor.** Fluid-filled: consider **saccular cyst**. Air and fluid with infection: **laryngopyocele**. **Internal** stays inside the thyrohyoid membrane; **external (mixed)** pokes through it.
 
 ### Laryngeal SCC
 - **The most common laryngeal malignancy** (about 85%+). Less common tumors (lymphoma, chondrosarcoma) are **submucosal**, so the endoscopist can't see them.
@@ -599,4 +599,4 @@ Any sarcoma can occur in the larynx: synovial sarcoma, chondrosarcoma, rhabdomyo
 
 ---
 
-← [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] →
+← [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Mucosal spaces - Questions|Practice questions]] · [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] →

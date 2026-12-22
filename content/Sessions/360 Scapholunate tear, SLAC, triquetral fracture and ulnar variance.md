@@ -7,156 +7,130 @@ id: M352
 system: MSK
 topics: ["Scapholunate ligament injury and SLAC", "Triquetral fracture and ulnar variance, kienböck, and ulnar impaction"]
 parts: [B453, B454]
-minutes: 12
+minutes: 9
 knowledge: "[[MSK - Wrist and hand]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Scapholunate tear, SLAC, triquetral fracture and ulnar variance
+# MSK: Scapholunate tear, SLAC, triquetral fracture, ulnar variance
 
-⏱ about 12 minutes · Session 360 of 398 · Thu May 11, 2028 · Full notes: [[MSK - Wrist and hand#4. Scapholunate ligament injury and SLAC|Scapholunate and SLAC]] · [[MSK - Wrist and hand#6. Triquetral fracture|Triquetral fracture]] · [[MSK - Wrist and hand#7. Ulnar variance, Kienböck, and ulnar impaction|Ulnar variance]]
+Session 360 of 398 · Thu May 11, 2028 · ~9 min · Notes: [[MSK - Wrist and hand#4. Scapholunate ligament injury and SLAC|Scapholunate and SLAC]] · [[MSK - Wrist and hand#6. Triquetral fracture|Triquetral fracture]] · [[MSK - Wrist and hand#7. Ulnar variance, Kienböck, and ulnar impaction|Ulnar variance]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 32-year-old manual worker has had a year of dorsal wrist pain and stiffness, with no clear injury. PA radiograph:
+**Case 1.** PA wrist radiograph.
 
 ![[CR p1074 fig1 crop2.jpg|520]]
 
-Before you open the answer, decide:
-1. Which carpal bone looks wrong (yellow arrow), and how?
-2. Compare the ulna with the radius at the red arrow.
-3. What is the diagnosis?
-4. What would the lunate look like on T1 MRI?
+Abnormal bone (yellow)? Ulna vs radius (red)? Dx? T1 MRI?
 
-> [!success]- Answer (tap to open)
-> **Kienböck disease (avascular necrosis of the lunate).**
-> 1. **The lunate is small, irregular and collapsing**, and the radiolunate joint space is badly narrowed.
-> 2. **The ulna is slightly shorter than the radius: negative ulnar variance.** It loads the lunate more and is the classic association.
-> 3. **Kienböck disease**, typically in people in their 20s to 40s. The lunate goes sclerotic, then small and fragmented.
-> 4. **Dark on T1.**
+> [!success]- Answer
+> **Kienböck disease (lunate AVN)**
+> - Small, irregular lunate; severe radiolunate narrowing
+> - Slight **negative ulnar variance** (↑ lunate load)
+> - 20s–40s; sclerosis → small, fragmented
+> - T1 dark
 >
-> *Image: Core Radiology 2e, p. 1074*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/kienbock-disease-with-negative-ulnar-variance-1)
+> *CR 2e p1074* · [Radiopaedia](https://radiopaedia.org/cases/kienbock-disease-with-negative-ulnar-variance-1)
 
-### Case 2
-
-A 50-year-old fell onto her outstretched hand. Frontal (left) and lateral (right) radiographs:
+**Case 2.** Frontal (left) and lateral (right) wrist radiographs.
 
 ![[CR p1074 fig1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. Is the frontal view abnormal?
-2. What is at the arrow on the lateral?
-3. Name the fracture.
+Frontal abnormal? Arrow on lateral? Fracture?
 
-> [!success]- Answer (tap to open)
-> **Dorsal triquetral avulsion fracture.**
-> 1. **No.** This fracture is very hard to see on the frontal view.
-> 2. **A small bone flake on the back of the carpus**, just dorsal to the triquetrum.
-> 3. **Triquetral fracture**, best seen on the **lateral**. Always look behind the carpus on a lateral wrist film.
+> [!success]- Answer
+> **Dorsal triquetral avulsion fracture**
+> - Frontal normal
+> - Lateral: avulsion flake dorsal to triquetrum
+> - Best seen on lateral
 >
-> *Image: Core Radiology 2e, p. 1074*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/triquetral-fracture-2)
+> *CR 2e p1074* · [Radiopaedia](https://radiopaedia.org/cases/triquetral-fracture-2)
 
 ---
 
-## The one idea (about 1 min)
+## Scapholunate ligament injury and SLAC
 
-**Wrist pain on the radial side starts with the scapholunate ligament; on the ulnar side, it starts with the ulna's length.** A torn SL ligament lets the scaphoid and lunate drift apart (gap > 3 mm), the lunate tips into **DISI**, and years later the wrist collapses (**SLAC**). On the ulnar side, measure **ulnar variance**: a **short ulna** goes with **Kienböck**; a **long ulna** grinds the lunate (**ulnar impaction**). And don't forget the fracture that hides on the frontal view: the **dorsal triquetral flake**.
-
-> [!tip] Crack the Core
-> **Kienböck ↔ negative ulnar variance** is the fact they want. **Positive** variance goes with **ulnar impaction** and **degenerative TFC tears**.
-
----
-
-## Scapholunate ligament injury and SLAC (about 3 min)
-
-The SL ligament is torn by a **fall on an outstretched hand**. It is **U-shaped**, with dorsal, central (membranous) and volar parts; the **dorsal part is the strongest** and matters most for stability.
-
-- **Terry Thomas sign:** an SL gap of **more than ~3 mm**, named for a gap-toothed British actor.
-- With the ligament gone, the lunate is pulled into **DISI**.
-- A **clenched-fist view** loads the joint and can widen the gap.
+- FOOSH; U-shaped ligament (dorsal, membranous, volar); **dorsal strongest**
+- **Terry Thomas**: SL gap over ~3 mm
+- Torn → lunate into **DISI**
+- Clenched-fist view widens gap
 
 ![[CTC2 p15 d4.jpg|520]]
 
-> **Crack the Core, p. 15:** The SL ligament drawn as fibers tying scaphoid (S) to lunate (L). Once they tear, the two bones move apart.
+- SL ligament fibers tie S to L; tear → bones separate
+
+*CTC2 p15*
 
 > [!tip] Crack the Core
-> **Next step for a suspected SL injury with a normal film: a clenched-fist view.** SL disruption comes with **10–30% of distal radius and carpal fractures**.
+> Suspected SL injury, normal film → clenched-fist view. SL disruption in 10–30% of distal radius/carpal fractures
 
-**SLAC wrist** (scapholunate advanced collapse) follows a chronic SL tear, or **CPPD** or osteoarthritis. The scaphoid flexes, the **radioscaphoid joint wears out first**, and the **capitate sinks proximally into the SL gap**. **SNAC** (scaphoid nonunion advanced collapse) reaches the same end from a scaphoid nonunion.
+- **SLAC**: chronic SL tear (or CPPD, OA) → scaphoid flexes → **radioscaphoid** arthritis first → capitate migrates into SL gap
+- **SNAC**: same end from scaphoid nonunion
 
 > [!tip] Crack the Core
-> **SLAC = SL tear (or CPPD). SNAC = scaphoid nonunion.** Same sequence: radioscaphoid arthritis first, then capitate migration and DISI. Treatment is **fusion** (for strength) or **proximal row carpectomy** (to keep motion).
+> SLAC = SL tear/CPPD; SNAC = scaphoid nonunion; radioscaphoid → capitate migration → DISI. Rx: fusion (strength) or PRC (motion)
 
 ---
 
-## Triquetral fracture (about 1 min)
+## Triquetral fracture
 
-**Hard to see on the frontal view, best on the lateral**, as a small **avulsion fragment dorsal to the triquetrum** (see Case 2).
+- Occult on frontal; lateral: **dorsal avulsion flake** behind triquetrum
 
 ---
 
-## Ulnar variance, Kienböck and ulnar impaction (about 2 min)
+## Ulnar variance, Kienböck, ulnar impaction
 
-**Ulnar variance** compares the length of the ulna with the radius at the wrist.
+- Ulnar variance = ulnar vs radial length at wrist
+- **Negative** → ↑ lunate load → **Kienböck**
+- **Positive** → **ulnar impaction**: cysts/sclerosis ulnar lunate (± triquetrum), degenerative TFC tear
 
-- **Negative** (ulna short) → more load on the lunate → **Kienböck disease**.
-- **Positive** (ulna long) → **ulnar impaction (abutment) syndrome**: the ulnar head grinds the **lunate**, giving **cysts and sclerosis on the ulnar side of the lunate** (and triquetrum) and **degenerative TFC tears**.
-
-| | Kienböck disease | Ulnar impaction |
+| | Kienböck | Ulnar impaction |
 | --- | --- | --- |
-| Ulnar variance | **Negative** | **Positive** |
-| Lunate | Whole lunate sclerotic, collapsed, T1 dark | Cysts / sclerosis on its **ulnar side** |
+| Variance | Negative | Positive |
+| Lunate | Whole lunate sclerotic, collapsed, T1 dark | Ulnar-side cysts/sclerosis |
 | TFC | Usually normal | Central degenerative tear |
 
+> [!tip] Crack the Core
+> Kienböck ↔ negative variance; positive → ulnar impaction, degenerative TFC tears
+
 ---
 
-## Lookalikes (about 2 min)
+## Lookalikes: collapse and abutment
 
-### Collapse and abutment
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p14 d3.jpg\|240]] | **Scapholunate tear** | Gap between scaphoid and lunate **over 3 mm** (double arrow). |
-| ![[CTC2 p15 d1 crop.jpg\|240]] | **SLAC / SNAC wrist** | Wear concentrated at the **radioscaphoid joint**, the first joint to go. |
-| ![[CTC2 p20 d1 crop.jpg\|240]] | **Neutral vs positive ulnar variance** | Left: ulna and radius level. Right: a **long ulna** pushing on the lunate, which grows **cysts**. |
-| ![[CTC2 p20 d2 crop.jpg\|240]] | **Negative ulnar variance** | Ulna **shorter** than the radius: the setup for Kienböck. |
-| ![[CR p1076 fig1.jpg\|240]] | **Ulnar impaction on MRI** | Coronal GRE: thin TFC with a **central tear** (yellow), worn radial cartilage (red), and a **cyst in the ulnar lunate** (blue). |
+| ![[CTC2 p14 d3.jpg\|240]] | **SL tear** | SL gap over 3 mm (double arrow) |
+| ![[CTC2 p15 d1 crop.jpg\|240]] | **SLAC/SNAC** | Radioscaphoid wear first |
+| ![[CTC2 p20 d1 crop.jpg\|240]] | **Neutral vs positive variance** | Long ulna abuts lunate → cysts |
+| ![[CTC2 p20 d2 crop.jpg\|240]] | **Negative variance** | Short ulna → Kienböck setup |
+| ![[CR p1076 fig1.jpg\|240]] | **Ulnar impaction (MRI)** | Central TFC tear (yellow), cartilage loss (red), ulnar lunate cyst (blue) |
 
-*Images: Crack the Core Vol 2, pp. 14–15, 20; Core Radiology 2e, p. 1076.*
+*CTC2 pp14–15, 20 · CR 2e p1076*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- The scapholunate interval is 5 mm and the lunate is tilted dorsally on the lateral.
-> **SL ligament tear with DISI** (Terry Thomas sign). Chronic cases progress to SLAC wrist.
+> [!question]- SL interval 5 mm, lunate tilted dorsal?
+> SL tear with DISI (Terry Thomas) → SLAC
 
-> [!question]- A patient with a suspected SL tear has a normal PA film. Next step?
-> **Clenched-fist view**, which loads the joint and widens the gap.
+> [!question]- Suspected SL tear, normal PA. Next?
+> Clenched-fist view
 
-> [!question]- A wrist with CPPD shows radioscaphoid arthritis and the capitate sitting down between the scaphoid and lunate. Name the pattern.
-> **SLAC wrist.** CPPD is one of its causes along with chronic SL tears.
+> [!question]- CPPD wrist, radioscaphoid arthritis, capitate between scaphoid and lunate?
+> SLAC
 
-> [!question]- A 30-year-old has a small, sclerotic, collapsing lunate and negative ulnar variance.
-> **Kienböck disease** (lunate AVN).
+> [!question]- Small sclerotic collapsing lunate, negative variance?
+> Kienböck
 
-> [!question]- Positive ulnar variance, cysts on the ulnar side of the lunate, and a central TFC defect.
-> **Ulnar impaction syndrome.**
+> [!question]- Positive variance, ulnar lunate cysts, central TFC defect?
+> Ulnar impaction
 
-> [!question]- After a fall, the PA wrist is normal. Where should you look on the lateral?
-> **Behind the triquetrum**, for a small dorsal avulsion flake.
-
-Want more? Read the full [[MSK - Wrist and hand#4. Scapholunate ligament injury and SLAC|scapholunate and SLAC]], [[MSK - Wrist and hand#6. Triquetral fracture|triquetral fracture]] and [[MSK - Wrist and hand#7. Ulnar variance, Kienböck, and ulnar impaction|ulnar variance]] sections, or go on to the [[MSK - Wrist and hand#8. Extensor compartments and tendon problems|extensor compartments]].
+> [!question]- Fall, normal PA. Where to look on lateral?
+> Dorsal to triquetrum (avulsion flake)

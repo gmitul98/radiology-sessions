@@ -7,7 +7,7 @@ id: M115
 system: OB
 topics: ["Fetal face and neck", "Fetal thorax"]
 parts: [B570, B571]
-minutes: 13
+minutes: 10
 knowledge: "[[OB - Second and third trimesters]]"
 done: false
 tags: [radiology/session, radiology/ob]
@@ -15,174 +15,145 @@ tags: [radiology/session, radiology/ob]
 
 # OB: Fetal face, neck and thorax
 
-⏱ about 13 minutes · Session 282 of 398 · Fri Jan 21, 2028 · Full notes: [[OB - Second and third trimesters#10. Fetal face and neck|Fetal face and neck]] · [[OB - Second and third trimesters#11. Fetal thorax|Fetal thorax]]
+Session 282 of 398 · Fri Jan 21, 2028 · ~10 min · Notes: [[OB - Second and third trimesters#10. Fetal face and neck|Fetal face and neck]] · [[OB - Second and third trimesters#11. Fetal thorax|Fetal thorax]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A routine second-trimester anatomy scan. Transverse view through the fetal chest:
+**Case 1.** Transverse US through the fetal thorax.
 
 ![[CR p354 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the heart (yellow arrows), and is that normal?
-2. What is the fluid-filled structure beside it (red arrow)?
-3. Diagnosis? Which type is this, by side and position?
-4. What decides whether the baby survives?
+Heart position (yellow)? Structure at red arrow? Dx and type? What decides survival?
 
-> [!success]- Answer (tap to open)
-> **Congenital diaphragmatic hernia (Bochdalek type).**
-> 1. The heart is **shoved to the right**. An abnormal heart position is a key clue to a chest mass.
-> 2. The **stomach**, sitting in the **left chest**. The two classic signs are a cystic structure in the chest and **no stomach below the diaphragm**.
-> 3. **CDH**, the commonest fetal chest mass. **Left and posterior** is Bochdalek ("**B**ochdalek = **b**ack to the left"), by far the commonest.
-> 4. **Pulmonary hypoplasia**, the main cause of death. Look also for associated **heart disease**.
+> [!success]- Answer
+> **Congenital diaphragmatic hernia, Bochdalek**
+> - Heart pushed **right** (yellow arrows)
+> - **Stomach in left hemithorax** (red arrow); classic: chest cyst + **no stomach below diaphragm**
+> - Most common fetal chest mass; Bochdalek = **back, left**, by far most common
+> - Survival: **pulmonary hypoplasia**; check for **heart disease**
 >
-> *Image: Core Radiology 2e, p. 354*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/congenital-diaphragmatic-hernia-bochdalek-antenatal-1)
+> *CR 2e p354* · [Radiopaedia](https://radiopaedia.org/cases/congenital-diaphragmatic-hernia-bochdalek-antenatal-1)
 
 ---
 
-## The one idea (about 1 min)
+## Fetal face and neck
 
-Face and chest anomalies matter for two reasons beyond themselves. **What blocks swallowing raises the fluid** (big clefts, micrognathia, CDH, CHAOS all cause **polyhydramnios**), and **what crowds the chest shrinks the lungs** (CDH, big masses, oligohydramnios, small rib cages → **pulmonary hypoplasia**). Then ask the syndrome question: **clefts, micrognathia, hygromas and CDH travel with aneuploidy; CPAM usually travels alone.**
+- Check: two orbits, nose + lips, **nasal bone**, chin size on profile
+- **Absent/small nasal bone**: 1st trimester → **T21**; later → aneuploidy only with other markers
+- **Cleft lip/palate**: most common face anomaly; lip → nostril ± alveolus/palate; uni- or bilateral
+  - Assoc.: **T13, T18**, cardiac, CNS → full survey
+  - Large cleft → poor swallowing → **polyhydramnios**
+- **Micrognathia**: small chin; isolated or syndromic (**T18**); severe → polyhydramnios, **airway obstruction** at birth
+- **Cystic hygroma**: lymphatic malformation; **most common fetal neck mass**; septated cyst at back of neck
+  - Very thick nuchal fold may be a hygroma
+  - Assoc.: **Turner** (also Down), hydrops
+  - Mimic: **occipital cephalocele** → skull defect
 
 > [!tip] Crack the Core
-> **Things to know about CDH:** about 85% are left-sided; mortality is driven by **pulmonary hypoplasia**; and **essentially all are malrotated**. On the exam it's shown as a newborn chest film or a third-trimester MRI.
+> Clefts: ~**30%** chromosomal; isolated cleft palate hard to see; philtrum notch ≠ cleft; **midline** cleft → holoprosencephaly
+
+> [!tip] Crack the Core
+> Complex cyst at back of fetal neck = **cystic hygroma** → Turner, then Down
 
 ---
 
-## Face and neck (about 3 min)
+## Fetal thorax
 
-Check **two orbits**, a normal **nose and lips**, the **nasal bone**, and a normal-sized **chin** on the profile.
+- Normal lungs homogeneous, ~liver echogenicity
+- Abnormal heart position/axis → chest mass (or lung agenesis)
 
-### Nasal bone
+| | CDH | CPAM | Sequestration |
+| --- | --- | --- | --- |
+| Look | Stomach/bowel in chest; no stomach below diaphragm | Echogenic mass ± cysts | Echogenic solid mass, **left base** |
+| Supply | Abdominal | **Pulmonary** | **Systemic (aorta)** |
+| Other anomalies | Common (heart) | **Rare** | Variable |
+| Course | Pulmonary hypoplasia | Often shrinks | May shrink; can be subdiaphragmatic |
 
-**Absent or small:** in the **first trimester**, linked to **trisomy 21**; later, linked to aneuploidy **when other markers are present**.
-
-### Cleft lip and palate
-
-The **commonest fetal face anomaly**: a line defect from the **lip to the nostril**, sometimes running on through the alveolar ridge and palate; one side or both. Linked to **trisomies 13 and 18**, and to **heart and brain anomalies**, so search fully. Big clefts impair swallowing → **polyhydramnios**.
-
-> [!tip] Crack the Core
-> About **30% of clefts come with a chromosomal abnormality**. A cleft lip shows up on ultrasound, but an **isolated cleft palate is very hard to see**. Don't call the normal philtrum notch a cleft. A **midline** cleft means look for **holoprosencephaly**.
-
-### Micrognathia
-
-A **small chin**, alone or with a syndrome (e.g., **trisomy 18**). Severe cases impair swallowing (**polyhydramnios**) and can **block the airway after birth** because the tongue has no room.
-
-### Cystic hygroma
-
-A **lymphatic malformation** and the **commonest fetal neck mass**: a **septated cyst at the back of the neck**. A very thick nuchal fold may really be one. Strongly linked to **Turner syndrome** (also Down) and to **hydrops**. Main mimic behind the head: an **occipital cephalocele**, which has a **skull defect**.
+**CDH**
+- Most common fetal chest mass; bowel most often herniates
+- **Bochdalek**: posterior, left; heart → right
+- **Morgagni**: anterior, more often right, liver
+- CR calls right CDH Morgagni; standard: Morgagni = anterior/medial, Bochdalek can be right
+- Complications: **pulmonary hypoplasia** (main killer), obstruction → polyhydramnios, IVC compression → ascites
 
 > [!tip] Crack the Core
-> **A complex cystic mass at the back of the fetal neck = cystic hygroma.** The follow-up question is the association: **Turner** first, then Down.
+> CDH: ~85% left; death from **pulmonary hypoplasia**; essentially all **malrotated**; shown as newborn CXR or 3rd-trimester MRI
 
----
-
-## The fetal thorax (about 4 min)
-
-Moving down from the neck: normal fetal lungs are **uniform and about as bright as the liver**. A **shifted heart or abnormal axis** is the key clue to a chest mass (or a missing lung).
-
-### Congenital diaphragmatic hernia
-
-Abdominal contents (mostly bowel) push into the chest through a diaphragm defect. **The commonest fetal chest mass.**
-
-- **Bochdalek:** **posterior and left**, by far the commonest; heart pushed **right**.
-- **Morgagni:** **anterior**, more often right, usually carrying **liver**. *Core Radiology calls a right-sided CDH a Morgagni hernia; in standard teaching Morgagni means anterior and medial, and Bochdalek hernias can also be on the right.*
-- **Two classic signs:** a **cystic mass in the chest** and **no stomach under the diaphragm**.
-- Most are isolated, but a good minority have other anomalies, mostly **heart disease**.
-- Complications: **pulmonary hypoplasia**, bowel obstruction with **polyhydramnios**, IVC compression with ascites.
-
-### CPAM
-
-A hamartoma of small airways that **connects to the bronchial tree** and is fed by the **pulmonary** circulation (formerly CCAM).
-
-- Classically typed by cyst size (I large, II small, III too small to see and so solid and bright), but **overall lesion size** now drives prognosis.
-- **Not linked to other anomalies**, unlike CDH.
-- Many **fade on ultrasound** in the third trimester (about 90% shrink) but stay visible on CT or MRI.
+**CPAM** (formerly CCAM)
+- Small-airway hamartoma; **connects** to bronchial tree; pulmonary supply
+- Types by cyst size (I large, II small, III microcystic → solid, bright); **lesion size** now drives prognosis
+- ~90% shrink on 3rd-trimester US; still seen on CT/MRI
 
 ![[CTC1 p185 d2 crop.jpg|520]]
 
-*The typical CPAM drawn: a cluster of big cysts ringed by smaller ones, taking over part of one lung.*
+- Large cysts ringed by smaller cysts, replacing part of a lung
 
-### Bronchopulmonary sequestration
+*CTC1 p185*
 
-Lung tissue with **no normal bronchial connection** and a **systemic artery, usually from the aorta**.
-
-- Classic look: an **echogenic, mostly solid mass at the left base** (left lower lobe).
-- It can sit **below the diaphragm** and mimic an **adrenal mass**.
-- **Color Doppler showing an aortic feeder makes the diagnosis.** Without it, it looks like CPAM, but with fewer cysts, less mass effect, and almost always in a lower lobe. **Hybrid lesions** are common at pathology.
+**Sequestration**
+- No bronchial connection; **systemic artery from aorta**
+- Echogenic solid mass, **LLL**; may be **below diaphragm** (mimics adrenal mass)
+- **Doppler aortic feeder** = Dx; vs CPAM: fewer cysts, less mass effect, lower lobe
+- Hybrid CPAM/sequestration common
 
 > [!tip] Crack the Core
-> **A CPAM-looking lesion with a systemic feeder from the aorta is a sequestration**, not a CPAM.
+> CPAM-like lesion + **aortic feeder** = sequestration
 
-**Bronchogenic, enteric duplication and neurenteric cysts** nearly always look like a **single simple cyst** in the chest.
+- Bronchogenic, enteric duplication, neurenteric cysts → single simple chest cyst
 
-### Pulmonary hypoplasia
+**Pulmonary hypoplasia**
+- Causes: chest mass (CDH), **oligohydramnios**, short-rib skeletal dysplasia
+- Coronal: small **bell-shaped** chest; normal heart looks **too big**
+- Buzzwords: ↓ thoracic circumference; **lung-to-head ratio under 1**
 
-Lungs that didn't grow, from a **chest mass** (usually CDH), **oligohydramnios** (the fetus must breathe fluid for its lungs to grow), or a **skeletal dysplasia with short ribs**. On a coronal image a **small bell-shaped chest** makes the normal heart look **too big**. Buzzwords: **small thoracic circumference** and a **lung-to-head ratio under 1**.
-
-### CHAOS (laryngeal or tracheal atresia)
-
-Lung fluid can't get out, so both lungs become **big and bright**, the **diaphragms flatten or invert**, and the trachea and main bronchi dilate. **Ascites and polyhydramnios** often follow (heart and esophagus squeezed). Usually **lethal**.
+**CHAOS** (laryngeal/tracheal atresia)
+- Both lungs **large, echogenic**; diaphragms **flat/inverted**; dilated trachea + mainstems
+- Ascites, polyhydramnios; usually **lethal**
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes
 
-### The face and neck
-
-| Image | Finding | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p353 fig2.jpg\|240]] | **Absent nasal bone** | Profile with **no bright nasal bone** where it should sit (arrow). First trimester: think trisomy 21. |
-| ![[CR p354 fig2.jpg\|240]] | **Cleft lip** | 3D surface rendering with a **gap in the upper lip** running toward the nostril (arrow). Search for aneuploidy. |
-| ![[CR p354 fig1.jpg\|240]] | **Micrognathia** | Profile with a **small, receding chin** (arrow). Think trisomy 18; airway risk at birth. |
-| — | **Cystic hygroma** | **Septated cyst behind the neck**, no skull defect. Turner first, then Down. |
-| — | **Occipital cephalocele** | Mass behind the head **with a skull defect**; meninges ± brain. |
+| ![[CR p353 fig2.jpg\|240]] | **Absent nasal bone** | No bright nasal bone on profile (arrow) |
+| ![[CR p354 fig2.jpg\|240]] | **Cleft lip** | 3D: upper-lip gap toward nostril (arrow) |
+| ![[CR p354 fig1.jpg\|240]] | **Micrognathia** | Small receding chin (arrow) |
+| — | **Cystic hygroma** | Septated posterior neck cyst; skull intact |
+| — | **Occipital cephalocele** | Posterior mass with skull defect |
+| ![[CR p354 fig3.jpg\|240]] | **CDH** | Stomach in left chest; heart right |
+| ![[CR p355 fig1.jpg\|240]] | **CPAM** | Echogenic mass with small cysts (calipers); heart right |
+| — | **Sequestration** | Solid left-base mass, aortic feeder |
+| ![[CR p356 fig2.jpg\|240]] | **CHAOS** | Big bright lungs (yellow); inverted diaphragms (red) |
+| — | **Pulmonary hypoplasia** | Small lungs, bell chest, heart looks big, diaphragm normal |
 
-*Images: Core Radiology 2e, pp. 353–354.*
-
-### Chest masses
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p354 fig3.jpg\|240]] | **CDH** | **Stomach in the left chest** (red arrow), heart pushed right (yellow arrows); **no stomach below the diaphragm**. Often other anomalies (heart). |
-| ![[CR p355 fig1.jpg\|240]] | **CPAM** | **Bright mass with small cysts** (calipers) in the left chest, heart pushed right; **pulmonary** supply; usually isolated; often shrinks. |
-| — | **Sequestration** | **Solid bright mass at the left base** with a **feeder from the aorta**; may sit below the diaphragm. |
-| ![[CR p356 fig2.jpg\|240]] | **CHAOS** | **Both lungs big and bright** (arrows), diaphragms flattened or inverted; ascites and polyhydramnios. |
-| — | **Pulmonary hypoplasia** | **Small lungs** in a small bell-shaped chest; the **heart looks too big**; diaphragm normal. |
-
-*Images: Core Radiology 2e, pp. 354–356.*
+*CR 2e pp353–356*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A fetus has hydrops and an echogenic mass at the left lung base fed by an artery arising directly from the aorta.
-> **Bronchopulmonary sequestration** (systemic supply). A CPAM is supplied by the pulmonary circulation.
+> [!question]- Echogenic left-base lung mass, feeder directly from aorta?
+> Sequestration (CPAM = pulmonary supply)
 
-> [!question]- An echogenic cystic lung mass seen at 22 weeks is barely visible at 34 weeks. Is it gone?
-> **No.** CPAMs often fade on ultrasound late in pregnancy but are still seen on CT or MRI.
+> [!question]- Cystic lung mass at 22 wk barely seen at 34 wk. Gone?
+> No; CPAM fades on US, persists on CT/MRI
 
-> [!question]- Both fetal lungs are huge and bright, the diaphragms are inverted and there's ascites. Diagnosis?
-> **CHAOS** from laryngeal or tracheal atresia.
+> [!question]- Huge bright lungs, inverted diaphragms, ascites?
+> CHAOS (laryngeal/tracheal atresia)
 
-> [!question]- Which two ultrasound buzzwords describe pulmonary hypoplasia?
-> **Small thoracic circumference** and a **lung-to-head ratio under 1**.
+> [!question]- Two US buzzwords for pulmonary hypoplasia?
+> Small thoracic circumference; LHR under 1
 
-> [!question]- A septated cystic mass sits behind the fetal neck and the skull is intact. Diagnosis and main association?
-> **Cystic hygroma;** Turner syndrome (then Down).
+> [!question]- Septated cyst behind fetal neck, skull intact. Dx and association?
+> Cystic hygroma; Turner (then Down)
 
-> [!question]- A median cleft lip is seen. Where else must you look?
-> **The brain, for holoprosencephaly**, and think trisomy 13.
+> [!question]- Midline cleft lip. Look where?
+> Brain: holoprosencephaly
 
-> [!question]- Polyhydramnios and a small, receding chin. Which trisomy fits?
-> **Trisomy 18** (micrognathia impairs swallowing).
-
----
-
-Want more? Read the full [[OB - Second and third trimesters#10. Fetal face and neck|face and neck]] and [[OB - Second and third trimesters#11. Fetal thorax|thorax]] sections, or go on to [[OB - Second and third trimesters#12. Fetal heart|the fetal heart]].
+> [!question]- Polyhydramnios + small receding chin. Trisomy?
+> 18

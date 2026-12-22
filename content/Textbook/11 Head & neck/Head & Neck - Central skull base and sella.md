@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 5 of 12*
 
-← [[Head & Neck - Salivary glands|11.4 Salivary glands]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] →
+← [[Head & Neck - Salivary glands|11.4 Salivary glands]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Central skull base and sella - Questions|Practice questions]] · [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Central skull base and sella|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Central skull base and sella|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Head & Neck - Central skull base and sella - Questions|Question bank (20)]]
 
 > [!summary] If you remember nothing else
 > - **Cavernous sinus contains CN III, IV, V1, V2, VI, sympathetics, and the ICA.** **CN VI sits free next to the carotid** (palsies first); the rest ride in the lateral wall. **CN II and V3 are not in it.**
@@ -75,7 +75,7 @@ The posterior pituitary normally migrates down from the diencephalon. If that de
 The gland enhances in the order of its blood supply: **first the stalk and posterior pituitary** (direct arterial supply), **then the anterior pituitary** (via the hypophyseal portal system). The whole gland is homogeneously enhanced by **30–60 seconds** and then washes out.
 
 > [!pearl] Pearl · Crack the Core
-> **Newborn pituitary trivia:** at birth both the anterior and posterior pituitary are **T1 bright**; the anterior lobe stays bright only until about **2 months**. A bright, convex anterior pituitary in a neonate is normal.
+> **Newborn pituitary:** at birth both the anterior and posterior pituitary are **T1 bright**; the anterior lobe stays bright only until about **2 months**. A bright, convex anterior pituitary in a neonate is normal.
 
 ---
 
@@ -107,7 +107,7 @@ The **cavernous sinuses** are paired dural venous sinuses on either side of the 
 > Coronal drawing of the sella with the pituitary in the middle and the cavernous sinuses on each side; the cranial nerves are the small circles in the lateral wall and the carotid lies medially. <span class="fig-src">Crack the Core, p. 137</span>
 
 > [!pearl] Pearl · Crack the Core
-> The question is usually **what is (or is NOT) in the cavernous sinus.** **CN II and CN V3 are not.** Because **CN VI sits right next to the carotid** in the open sinus, a **lateral rectus palsy** is often the first sign of cavernous sinus disease.
+> **CN II and CN V3 are not in the cavernous sinus.** Because **CN VI sits right next to the carotid** in the open sinus, a **lateral rectus palsy** is often the first sign of cavernous sinus disease.
 
 <div class="tbl-cap"><b>Table 101.1</b></div>
 
@@ -123,7 +123,7 @@ The **cavernous sinuses** are paired dural venous sinuses on either side of the 
 | Meckel cave | Trigeminal ganglion |
 
 > [!pearl|margin] Pearl · Crack the Core
-> "What goes where" questions write themselves. The two to know cold: **R2V2 = foramen rotundum carries V2**, and **foramen spinosum carries the middle meningeal artery**.
+> **R2V2 = foramen rotundum carries V2**, and **foramen spinosum carries the middle meningeal artery**.
 
 ### Venous connections
 - **Inflow:** the **superior and inferior ophthalmic veins** and the sphenoparietal sinus.
@@ -186,7 +186,7 @@ Microadenomas may only cause subtle signal change on routine sequences; contrast
 **Pituitary apoplexy** is sudden **hemorrhage (or infarction) of the pituitary**, usually into an adenoma: severe headache, visual loss, and hypopituitarism. Acutely the gland is enlarged and may be **T1 bright** from blood. Over time it shrinks to a partially empty sella. **Sheehan syndrome** is apoplexy in a **postpartum** woman (the gland is enlarged in pregnancy and infarcts after hemorrhage-related hypotension), with hypopituitarism.
 
 > [!pearl] Pearl · Crack the Core
-> Apoplexy trivia: associated with **bromocriptine** (and other prolactin drugs), **postpartum (Sheehan)**, and **cerebral angiography**. The gland is **T1 bright** (a plain adenoma is T1 dark). It is an emergency because sudden loss of ACTH/cortisol causes **hypotension**. Late Sheehan looks like **an empty sella**.
+> Apoplexy: associated with **bromocriptine** (and other prolactin drugs), **postpartum (Sheehan)**, and **cerebral angiography**. The gland is **T1 bright** (a plain adenoma is T1 dark). It is an emergency because sudden loss of ACTH/cortisol causes **hypotension**. Late Sheehan looks like **an empty sella**.
 
 ---
 
@@ -230,7 +230,7 @@ Inflammation of the pituitary, often including the stalk. By histology:
 > Rathke cleft cyst: axial FLAIR (top image) and coronal post-contrast T1-weighted MRI (bottom image) show a FLAIR hyperintense, T1 hypointense sellar and suprasellar cyst (yellow arrows) with faint peripheral rim enhancement. The pituitary is pushed to the right and the optic chiasm is elevated (red arrow). <span class="fig-src">Core Radiology, p. 799</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> Rapid review: **pituitary lesion that is T2 bright = Rathke cleft cyst; pituitary lesion that is calcified = craniopharyngioma.** Rathke cysts **do not enhance**.
+> **Pituitary lesion that is T2 bright = Rathke cleft cyst; pituitary lesion that is calcified = craniopharyngioma.** Rathke cysts **do not enhance**.
 
 <div class="tbl-cap"><b>Table 101.3</b></div>
 
@@ -265,7 +265,7 @@ Raised CSF pressure without a mass or hydrocephalus. Patients are typically **ob
 *Core Rad pp. 800–804 · CTC pp. 206–209, 581*
 
 ### How to think about it
-The differential is long, but **patient age and a few imaging features** usually narrow it to two or three. The **MOuSTACHE** mnemonic (not in order of frequency):
+**Patient age and a few imaging features** usually narrow the differential. The **MOuSTACHE** mnemonic (not in order of frequency):
 - **M**eningioma, **M**etastasis
 - **O**ptic pathway glioma
 - **S**ellar lesion with extension (macroadenoma)
@@ -296,7 +296,7 @@ The differential is long, but **patient age and a few imaging features** usually
 
 ### Aneurysm
 - The suprasellar/parasellar region is the **most common site of giant intracranial aneurysms**, usually from the **supraclinoid or cavernous ICA**.
-- Always keep it on the list to **avoid a catastrophic biopsy.**
+- Keep it on the list to **avoid biopsy.**
 - MRI may show **flow void or pulsation artifact**; a thrombosed one can have a calcified rim and layered clot. **CTA or MRA** confirms it.
 
 ### Metastases
@@ -483,7 +483,7 @@ Like any bone, the clivus can host **metastases** (e.g., breast cancer), be inva
 *Core Rad pp. 807–808 · CTC pp. 136, 266*
 
 ### Anatomy
-The **pterygopalatine fossae** are inverted-pyramid spaces in the deep face. They are a **crossroads** for disease spreading between the face and the middle cranial fossa. They contain **fat**, the **pterygopalatine ganglion**, **V2 branches**, and distal **maxillary artery** branches.
+The **pterygopalatine fossae** are inverted-pyramid spaces in the deep face. Disease spreads through them between the face and the middle cranial fossa. They contain **fat**, the **pterygopalatine ganglion**, **V2 branches**, and distal **maxillary artery** branches.
 
 <div class="tbl-cap"><b>Table 101.10</b></div>
 
@@ -508,7 +508,7 @@ The **pterygopalatine fossae** are inverted-pyramid spaces in the deep face. The
 > Sagittal and coronal CT showing the stacked relationship of the superior orbital fissure (SOF), inferior orbital fissure (IOF), foramen rotundum (FR), and pterygopalatine fossa (PPF). Foramen rotundum opens into the top of the PPF. <span class="fig-src">Crack the Core, p. 136</span>
 
 > [!pearl] Pearl · Crack the Core
-> The main blood supply to the **posterior nose is the sphenopalatine artery** (terminal internal maxillary artery), which leaves the PPF through the sphenopalatine foramen. That's the vessel embolized for posterior epistaxis.
+> The main blood supply to the **posterior nose is the sphenopalatine artery** (terminal internal maxillary artery), which leaves the PPF through the sphenopalatine foramen. Embolized for posterior epistaxis.
 
 ### Pathology
 The PPF is involved by **direct invasion or perineural spread** from:
@@ -525,7 +525,7 @@ Imaging signs, in order:
 3. **Enhancement and enlargement of the foramina and canals** leading out of the fossa (rotundum, vidian, palatine): **perineural spread**.
 
 > [!pearl] Pearl · Crack the Core
-> **"Perineural spread" → think adenoid cystic carcinoma (minor salivary glands) and melanoma.** Watch for spread through the **PPF to the orbital apex and cavernous sinus**. For multiple choice, an **expanded foramen alone favors a schwannoma** over perineural tumor.
+> **"Perineural spread" → think adenoid cystic carcinoma (minor salivary glands) and melanoma.** Watch for spread through the **PPF to the orbital apex and cavernous sinus**. An **expanded foramen alone favors a schwannoma** over perineural tumor.
 
 ---
 
@@ -563,4 +563,4 @@ Imaging signs, in order:
 
 ---
 
-← [[Head & Neck - Salivary glands|11.4 Salivary glands]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] →
+← [[Head & Neck - Salivary glands|11.4 Salivary glands]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Central skull base and sella - Questions|Practice questions]] · [[Head & Neck - Temporal bone and skull base|11.6 Temporal bone and skull base]] →

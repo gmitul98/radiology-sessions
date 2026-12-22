@@ -7,144 +7,148 @@ id: M151
 system: Nucs
 topics: ["Liver-spleen imaging", "Esophageal and gastric motility"]
 parts: [B522, B523]
-minutes: 13
+minutes: 9
 knowledge: "[[Nucs - Gastrointestinal]]"
 done: false
 tags: [radiology/session, radiology/nucs]
 ---
 
-# Nuc Med: Liver-spleen scintigraphy and GI motility studies
+# Nucs: Liver-spleen scintigraphy, GI motility
 
-⏱ about 13 minutes · Session 191 of 398 · Thu Sep 9, 2027 · Full notes: [[Nucs - Gastrointestinal#1. Liver-spleen imaging|Liver-spleen imaging]] · [[Nucs - Gastrointestinal#2. Esophageal and gastric motility|Motility studies]]
+Session 191 of 398 · Thu Sep 9, 2027 · ~9 min · Notes: [[Nucs - Gastrointestinal#1. Liver-spleen imaging|Liver-spleen imaging]] · [[Nucs - Gastrointestinal#2. Esophageal and gastric motility|Motility studies]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A man had his spleen removed after a car crash years ago. CT now shows several small soft-tissue nodules in the abdomen. Tc-99m sulfur colloid, anterior (left) and posterior (right):
+**Case 1.** Post-traumatic splenectomy. Tc-99m sulfur colloid, anterior and posterior.
 
 ![[CR p463 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What's missing from the left upper quadrant?
-2. What are the scattered spots?
-3. Which other tracer is even more specific for this?
+LUQ? Scattered foci? More specific tracer?
 
-> [!success]- Answer (tap to open)
-> **Splenosis.**
-> 1. **No spleen.** The only large organ is the liver.
-> 2. The small foci scattered through the abdomen are **implants of splenic tissue** seeded at the time of the injury. They take up colloid because they contain reticuloendothelial cells, and they matched the CT nodules.
-> 3. A **Tc-99m heat-damaged RBC** scan, which goes only to splenic tissue.
+> [!success]- Answer
+> **Splenosis**
+> - No spleen in LUQ
+> - Scattered RE-containing implants; matched CT nodules on SPECT/CT
+> - More specific: **Tc-99m heat-damaged RBCs**
 >
-> *Image: Core Radiology 2e, p. 463*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/splenosis-history-of-uterine-leiomyosarcoma-1)
+> *CR 2e p463* · [Radiopaedia](https://radiopaedia.org/cases/splenosis-history-of-uterine-leiomyosarcoma-1)
 
 ---
 
-## The one idea (about 1 min)
+## Liver-spleen imaging
 
-One tracer, two jobs. **Tc-99m sulfur colloid** injected into a vein is **eaten by reticuloendothelial cells**, so it maps the liver, spleen and marrow. The same colloid (or DTPA) mixed into food **stays in the bowel lumen**, so it shows **how fast the gut moves**.
-
----
-
-## Liver-spleen imaging (about 3 min)
-
-Kupffer cells in the liver take most of it, then the spleen and marrow: roughly **85% liver, 10% spleen, 5% marrow**. So:
-
-- A lesion **with Kupffer cells** (FNH, regenerating nodule) can look **normal or hot**.
-- A lesion **without them** (adenoma, HCC, metastasis, abscess, cyst) is **cold**.
-- A sick liver eats less, so the colloid **shifts** to the spleen and marrow.
+- IV sulfur colloid → RE cells (Kupffer, spleen, marrow); Kupffer ~10% of liver mass
+- Liver 80–90% (CTC 85/10/5 liver/spleen/marrow)
+- T½ physical 6 h; blood clearance 2–3 min
+- Normal: spleen slightly < liver
 
 > [!tip] Crack the Core
-> **Particle size decides where colloid goes.** About 0.1–1.0 µm is right for the liver. **Bigger particles go to the spleen** (very big ones stick in the lungs); **smaller ones go to marrow**.
+> Particle 0.1–1.0 µm = liver; too big → spleen (very big → lungs); too small → marrow
 
-### The pair people mix up, FNH vs adenoma
-
-Both are hypervascular liver masses in young women. Sulfur colloid splits them: **FNH contains Kupffer cells**, so it blends in or glows; **adenoma doesn't**, so it's a hole. HIDA uptake adds weight to FNH.
-
-> [!tip] Crack the Core
-> **A hemangioma on a tagged RBC scan** is cold or normal early and then **fills in brightly on delayed blood-pool images** (30 min to 3 h). Small ones under 1.5 cm are the usual miss.
-
-### Odd uptake to recognize
-
-- **Lungs:** too much aluminum in the colloid (first thought), cirrhosis, COPD with infection, Langerhans cell histiocytosis.
-- **Kidneys:** CHF most often; in a **transplant, rejection**.
-
----
-
-## Esophageal and gastric motility (about 3 min)
-
-Now the lumen studies. The numbers to know:
-
-- **Esophageal transit:** water clears in **5–11 seconds**; more than 90% of the peak is gone **by 15 seconds**. Slow in **scleroderma and achalasia**.
-- **Gastric emptying (solid):** egg-white meal, images every hour to 4 hours. **Normal is under 10% left at 4 hours.**
-
-*Note: Core Radiology describes transit in scleroderma and achalasia as "reduced"; it means clearance falls, so transit takes longer.*
+**Focal lesions**
+- Cyst = most common photopenic defect
+- Cold: HCC, adenoma, abscess, mets (cold in cirrhosis → HCC)
+- Hot: FNH, regenerating nodule, **Budd-Chiari caudate** (drains to IVC)
+- FNH: Kupffer cells → usually iso, can be hot; ~1/3 cold; **HIDA uptake** (ductules)
+- Adenoma: no Kupffer → **cold**
 
 > [!tip] Crack the Core
-> **Solids have a lag phase** while the stomach grinds the meal down; **liquids leave right away** in an exponential curve. Diabetics may have a longer lag. Solids are the more sensitive test, but a few patients have trouble only with liquids.
+> Exam: FNH hot (really ~30–40%); adenoma cold
 
-### Patient prep that changes the answer
-
-- **Prokinetics** (metoclopramide, erythromycin, domperidone): stop **2 days before**, or a slow stomach can look normal.
-- **Opiates and anticholinergics**: stop **2 days before**, or a normal stomach can look slow.
-- **Ondansetron** is fine.
-
-> [!tip] Crack the Core
-> Use the **geometric mean** of anterior and posterior counts. Food slides from the back of the stomach to the front as it empties, and without this correction the counts appear to go up.
-
----
-
-## Lookalikes (about 3 min)
-
-### Liver-spleen patterns
-
-Cover the right two columns and name the pattern.
-
-| Image | Diagnosis | What gives it away |
+| Lesion | SC | Helpful tracer |
 | --- | --- | --- |
-| ![[CR p462 fig1.jpg\|240]] | **Normal** | Even liver and spleen uptake; **spleen a bit fainter than liver**; marrow barely seen. |
-| ![[CR p463 fig1.jpg\|240]] | **Splenosis** | No spleen in its bed; small hot nodules elsewhere in the abdomen. |
-| — | **Colloid shift** | Spleen **as bright as or brighter than** the liver, marrow visible. Usually **cirrhosis**. |
-| — | **FNH** | Normal or hot (Kupffer cells), about a third cold; **takes up HIDA** (bile ductules). |
-| — | **Hepatic adenoma** | **Always cold**: no Kupffer cells. |
-| — | **Budd-Chiari** | Liver cold except a relatively **hot caudate**, which drains straight to the IVC. |
+| FNH | Hot/neutral/cold | HIDA uptake |
+| Adenoma | Cold | — |
+| Hemangioma | Cold | Tagged RBC hot on delays |
+| HCC, abscess | Cold | Gallium hot |
+| Focal fat | Cold | Xe-133 hot |
+| Cyst | Photopenic | — |
 
-### Which motility study answers which question
+> [!tip] Crack the Core
+> Hemangioma on RBC scan: cold/normal early, hot on delayed blood pool (30 min–3 h); false neg <1.5 cm; angiosarcoma also hot on flow
 
-| Image | Study | What gives it away |
+**Colloid shift**: spleen ≥ liver, marrow ↑ → liver dysfunction (cirrhosis)
+
+> [!tip] Crack the Core
+> Shift: cirrhosis, diffuse mets, portal HTN, hypersplenism, marrow activation (CTC: DM, splenic trauma). Fatty liver ↓ uptake; Xe-133 hot; FDG unchanged
+
+**Lung uptake**: cirrhosis, COPD + infection, LCH, high aluminum
+
+> [!tip] Crack the Core
+> Lung uptake → excess aluminum first. Renal uptake → CHF; transplant → rejection. Rare: Coxsackie B, DIC, TTP
+
+**Splenic tissue**: SC or heat-damaged RBC (more specific) → splenule, splenosis
+
+> [!tip] Crack the Core
+> Critical organ: IV SC liver; damaged RBC spleen; oral SC proximal colon
+
+---
+
+## Esophageal and gastric motility
+
+- SC or DTPA in food/liquid; stays in lumen
+- **Esophageal transit**: supine, 10 mL water; normal 5–11 s, >90% cleared by 15 s; abnormal in scleroderma, achalasia
+- CR "reduced" transit = reduced clearance (prolonged time)
+- **Reflux scintigraphy**: neonates, SC in milk/formula; delayed lung images for aspiration; older → orange juice
+- **Salivagram**: SC drop under/at tongue base; bronchi/lung activity = aspiration; more sensitive in children
+- **Gastric emptying**: ≤1 mCi SC in egg whites + toast, jam, water in 10 min; hourly to 4 h; **normal <10% at 4 h**
+- Liquid: DTPA in water, shorter
+
+> [!tip] Crack the Core
+> Solids: lag phase (longer in DM); liquids exponential, no lag; solids more sensitive, some liquid-only problems
+
+> [!tip] Crack the Core
+> Stop prokinetics 2 d (false neg); stop opiates/anticholinergics 2 d (false pos); ondansetron OK; geometric mean (back-to-front migration)
+
+---
+
+## Lookalikes: liver-spleen patterns
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p464 fig1.jpg\|240]] | **Normal solid gastric emptying** | Stomach full at 1 hour, nearly empty at 4 hours; the curve falls to about **1% retained**. |
-| ![[CTC1 p530 d1 crop.jpg\|240]] | **Solid vs liquid curves** | Solid curve (left) starts slowly, then drops; liquid curve (right) plunges from the start. |
-| — | **Reflux scintigraphy** | Mostly **neonates**: colloid in milk or formula; watch for tracer climbing the esophagus, and look at the **lungs later** for aspiration. |
-| — | **Salivagram** | A drop of colloid **on the tongue**; tracer in the **bronchi or lungs** means aspiration. More sensitive than a reflux study in children. |
-| — | **Liquid-phase emptying** | Tc-99m **DTPA in water**; shorter imaging because liquids empty fast. |
+| ![[CR p462 fig1.jpg\|240]] | **Normal** | Spleen slightly < liver, faint marrow |
+| ![[CR p463 fig1.jpg\|240]] | **Splenosis** | No spleen; scattered foci |
+| — | **Colloid shift** | Spleen ≥ liver, marrow visible |
+| — | **FNH** | Iso/hot, HIDA + |
+| — | **Adenoma** | Cold |
+| — | **Budd-Chiari** | Hot caudate |
+
+*CR 2e pp462–463*
+
+## Lookalikes: motility studies
+
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p464 fig1.jpg\|240]] | **Normal solid emptying** | 1% retained at 4 h |
+| ![[CTC1 p530 d1 crop.jpg\|240]] | **Solid vs liquid curves** | Solid lag (left); liquid immediate (right) |
+| — | **Reflux study** | Neonates; delayed lung images |
+| — | **Salivagram** | Tongue drop; lung activity |
+| — | **Liquid phase** | DTPA, short |
+
+*CR 2e p464; CTC1 p530*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- Sulfur colloid: the spleen is brighter than the liver and the spine marrow is easy to see. Most likely cause?
-> **Colloid shift from cirrhosis.** The failing liver takes up less, so more goes to spleen and marrow.
+> [!question]- Spleen > liver, marrow visible on SC?
+> Colloid shift (cirrhosis)
 
-> [!question]- A liver mass is cold on sulfur colloid. Can it be FNH?
-> **Yes, about a third of FNH is cold.** But a classic exam answer is FNH hot and **adenoma cold**.
+> [!question]- Cold liver mass on SC. FNH possible?
+> Yes (~1/3 cold); exam: FNH hot, adenoma cold
 
-> [!question]- Sulfur colloid scan with diffuse lung activity. What do you suspect first?
-> **Excess aluminum** in the colloid preparation.
+> [!question]- Diffuse lung activity on SC?
+> Excess aluminum
 
-> [!question]- A diabetic has 30% of the solid meal still in the stomach at 4 hours, with prokinetics held for 3 days. Result?
-> **Delayed gastric emptying (gastroparesis).** Normal is under 10% at 4 hours, and the drug hold was long enough.
+> [!question]- 30% retained at 4 h, prokinetics held 3 d?
+> Delayed emptying
 
-> [!question]- A patient on daily oxycodone has slow emptying. Can you trust the result?
-> **No.** Opiates slow the stomach and give a **false positive**; they should be stopped 2 days before.
+> [!question]- On oxycodone, slow emptying. Trust?
+> No; false positive; stop 2 d before
 
-> [!question]- Which test is most sensitive for aspiration in a child?
-> **The salivagram.**
-
----
-
-Want more? Read the full [[Nucs - Gastrointestinal#1. Liver-spleen imaging|liver-spleen]] and [[Nucs - Gastrointestinal#2. Esophageal and gastric motility|motility]] sections, then go on to [[Nucs - Gastrointestinal#3. Meckel imaging|Meckel imaging]].
+> [!question]- Most sensitive aspiration test in a child?
+> Salivagram

@@ -7,144 +7,129 @@ id: M167
 system: Cardiac
 topics: ["Other cardiac devices", "Great vessels and congenital heart on the chest film (CTC)"]
 parts: [B078, B079]
-minutes: 13
+minutes: 9
 knowledge: "[[Cardiac - Plain film imaging of heart disease]]"
 done: false
 tags: [radiology/session, radiology/cardiac]
 ---
 
-# Cardiac: Cardiac devices and congenital heart shapes on the chest film
+# Cardiac: Devices and congenital heart shapes on the chest film
 
-⏱ about 13 minutes · Session 109 of 398 · Wed May 12, 2027 · Full notes: [[Cardiac - Plain film imaging of heart disease#4. Other cardiac devices|Other cardiac devices]] · [[Cardiac - Plain film imaging of heart disease#5. Great vessels and congenital heart on the chest film (CTC)|Congenital heart on the chest film]]
+Session 109 of 398 · Wed May 12, 2027 · ~9 min · Notes: [[Cardiac - Plain film imaging of heart disease#4. Other cardiac devices|Other cardiac devices]] · [[Cardiac - Plain film imaging of heart disease#5. Great vessels and congenital heart on the chest film (CTC)|Congenital heart on the chest film]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 70-year-old with ischemic cardiomyopathy and a low ejection fraction. Frontal chest radiograph:
+**Case 1.** Frontal CXR.
 
 ![[CR p504 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. How many leads are there, and where does each one end?
-2. Which lead is thicker than the others, and why?
-3. One lead isn't inside a cardiac chamber. How did it get there?
-4. Name the device.
+Number of leads and tips? Thick lead? Lead outside a chamber? Device?
 
-> [!success]- Answer (tap to open)
-> **ICD with biventricular pacing (three leads).**
-> 1. **Right atrium** (yellow arrow), **right ventricular apex** (red arrow), and a **cardiac vein** on the posterior or lateral LV (blue arrow).
-> 2. The RV lead carries a thick **shock coil**: it is the combined **ICD and pacing** lead.
-> 3. The third lead enters the **coronary sinus**, which opens into the right atrium, and runs out into a posterolateral **cardiac vein** to pace the LV.
-> 4. An **ICD–biventricular pacemaker**.
+> [!success]- Answer
+> **ICD–biventricular pacemaker (3 leads)**
+> - Tips: right atrium (yellow), RV apex (red), posterolateral cardiac vein (blue)
+> - RV lead has thick **shock coil** = combined ICD/pacing lead
+> - Third lead: **coronary sinus** → cardiac vein → LV pacing
 >
-> *Image: Core Radiology 2e, p. 504*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/biventricular-pacemaker-1)
+> *CR 2e p504* · [Radiopaedia](https://radiopaedia.org/cases/biventricular-pacemaker-1)
 
 ---
 
-## The one idea (about 1 min)
+## Other cardiac devices
 
-The chest film rewards a fixed routine. For hardware, the routine is to **follow every wire to its tip and count**; for congenital heart disease, it is **arch side, heart size, then pulmonary flow**.
-
-- One lead in the right atrial appendage plus one at the RV apex = a **dual-chamber pacemaker**. A thick **coil** on the RV lead = an **ICD**. A third lead curling **posteriorly along the AV groove** into a cardiac vein = **biventricular pacing**. Devices that aren't leads are recognized by **shape and position**.
-- For a congenital heart film, also make sure you know whether the child is **cyanotic**.
+- Follow every lead to its tip; count
+- RA appendage + RV apex leads = **dual-chamber pacemaker**
+- Thick coil on RV lead = **ICD**
+- Third lead posterior along AV groove into cardiac vein = **biventricular**
+- **IABP**: balloon in descending thoracic aorta; radiopaque tip just below arch, distal to left subclavian origin
+- **Loop recorder**: small rectangle, left chest wall
+- **LVAD**: pump at LV apex; driveline exits abdominal wall
 
 > [!tip] Crack the Core
-> **A left-sided pacing lead travels through the coronary sinus**, which drains into the right atrium near the tricuspid valve. A lead heading posteriorly along the AV groove is **where it should be**, not malpositioned.
+> Left-sided pacing lead runs through **coronary sinus** (drains to RA near tricuspid valve). Posterior course along AV groove = correct, not malpositioned.
 
----
-
-## Other cardiac devices (about 3 min)
-
-Cover the right two columns and name it, then check.
-
-| Image | Device | What gives it away |
+| Image | Device | Discriminator |
 | --- | --- | --- |
-| ![[CR p504 fig2.jpg\|240]] | **Dual-chamber pacemaker** | Two thin leads: one in the **right atrium** (yellow arrow), one at the **RV apex** (red arrow). No shock coil. |
-| ![[CR p504 fig3.jpg\|240]] | **Intra-aortic balloon pump + loop recorder** | Inflated balloon in the descending aorta (yellow arrows) with its **metal tip near the arch** (red arrow); a small rectangular **loop recorder** over the left chest (blue arrow). |
-| ![[CR p504 fig4.jpg\|240]] | **LVAD** | Large pump at the **LV apex** (yellow arrow) with a **driveline** leaving through the abdominal wall (red arrow). A single-lead ICD too (blue arrow). |
-| — | **Single-lead ICD** | One lead to the RV apex with a thick **shock coil**. |
+| ![[CR p504 fig2.jpg\|240]] | **Dual-chamber pacemaker** | RA lead (yellow) + RV apex lead (red); no coil |
+| ![[CR p504 fig3.jpg\|240]] | **IABP + loop recorder** | Balloon in descending aorta (yellow), tip near arch (red); loop recorder (blue) |
+| ![[CR p504 fig4.jpg\|240]] | **LVAD** | Pump at LV apex (yellow), driveline through abdominal wall (red); single-lead ICD (blue) |
+| — | **Single-lead ICD** | One RV apex lead with coil |
 
-*Images: Core Radiology 2e, p. 504.*
-
-### Where the balloon pump tip belongs
-
-The radiopaque tip should sit **just beyond the left subclavian origin**, projecting near the bottom of the aortic arch, with the balloon in the **descending thoracic aorta**.
+*CR 2e p504*
 
 ---
 
-## Great vessels and congenital heart on the chest film (about 4 min)
+## Great vessels and congenital heart on the chest film
 
-Once the hardware is accounted for, the same disciplined look works for a child's heart. Ask three things in order:
-
-1. **Which side is the arch on?** Defined by which side of the **trachea** it passes.
-2. **How big is the heart?**
-3. **What does pulmonary blood flow look like?** Increased or decreased.
+- CTC order: **arch side → heart size → pulmonary flow**; must know if cyanotic
+- Arch side = relation to **trachea**
 
 ![[CTC1 p127 d1.jpg|520]]
 
-*The arch is named by its relationship to the trachea (T): passing to the left of it is normal; passing to the right is a right arch. Crack the Core Vol 1, p. 127.*
+- Left arch (normal) vs right arch relative to trachea (T)
 
-- **Right arch, mirror-image branching** (left subclavian from the **front** of the arch) → **congenital heart disease**.
-- **Right arch, aberrant left subclavian** (from the **back** of the arch) → a vascular ring, usually **without** heart disease.
+*CTC1 p127*
+
+- Right arch + **mirror-image** branching (left subclavian from front) → **CHD**
+- Right arch + **aberrant left subclavian** (from back) → vascular ring, usually no CHD
 
 > [!tip] Crack the Core
-> Mirror-image right arch: **TOF in about 90%**, truncus in about 6%. Flip the question: in **truncus**, about **a third** have a right arch, vs about a quarter in TOF. So TOF is the commoner cause, but truncus has the **stronger association**. Read the wording carefully.
+> Mirror-image right arch → TOF ~90%, truncus ~6%. In truncus, right arch ~1/3 (TOF ~25%). TOF more common; truncus more associated. Read the wording.
 
-### The silhouettes
-
-Cover the right two columns and name the lesion, then check.
-
-| Image | Diagnosis | What gives it away |
+| Sign | Dx | Why |
 | --- | --- | --- |
-| — | **D-transposition** | **Egg on a string**: the great arteries lie front-to-back, so the upper mediastinum is narrow. |
-| — | **Supracardiac TAPVR** | **Snowman**: the vertical vein, innominate vein and SVC form a wide "head" above the heart. |
-| — | **Tetralogy of Fallot** | **Boot**: RV hypertrophy lifts the apex; the PA segment is concave. |
-| — | **Coarctation** | **Figure 3** contour of the aorta around the narrowing, plus **rib notching** (ribs 4 to 8). |
-| — | **Ebstein anomaly** | **Box-shaped** heart from a huge right atrium. |
-
-All six classic shapes, including the **scimitar** vein of PAPVR with a small right lung:
+| **Egg on a string** | D-TGA | Narrow superior mediastinum (great vessels AP-stacked) |
+| **Snowman** | Supracardiac TAPVR | Vertical vein + innominate + SVC |
+| **Boot** | TOF | RVH lifts apex; concave PA segment |
+| **Figure 3** | Coarctation | Pre/post-stenotic dilation; rib notching 4–8 |
+| **Box** | Ebstein | Huge RA |
+| **Scimitar** | PAPVR + small right lung | Curved vein toward IVC |
 
 ![[CTC1 p130 d1.jpg|520]]
 
-*Cartoon overlays of the six classic shapes: egg on a string, snowman, boot, figure 3, box, and the curved scimitar vein. Crack the Core Vol 1, p. 130.*
+- Overlays: egg on a string, snowman, boot, figure 3, box, scimitar
 
-### Then sort by pulmonary flow
+*CTC1 p130*
 
 | Flow | Cyanotic lesions |
 | --- | --- |
-| **Increased** | TAPVR (especially infracardiac), D-transposition, truncus (look for a right arch), single ventricle |
-| **Decreased** | Tetralogy, Ebstein, tricuspid atresia |
+| **Increased** | TAPVR (esp. infracardiac), D-TGA, truncus (right arch), single ventricle |
+| **Decreased** | TOF, Ebstein, tricuspid atresia |
 
 > [!tip] Crack the Core
-> A massive **box heart in a cyanotic infant** → **Ebstein** (or pulmonary atresia without a VSD). A huge heart in an infant who is **pink** suggests **high-output failure from outside the heart**: a **hepatic hemangioendothelioma** or a **vein of Galen malformation**.
+> Box heart + cyanotic → **Ebstein** (or PA without VSD). Huge heart + acyanotic → extracardiac high output: **hepatic hemangioendothelioma**, **vein of Galen malformation**.
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: right arch
 
-> [!question]- A pacemaker has two leads: one ends in the right atrial appendage, the other at the RV apex, neither with a coil. What is it?
-> **Dual-chamber pacemaker.** A thick coil on the RV lead would make it an ICD.
-
-> [!question]- A third lead runs posteriorly along the left AV groove. Malpositioned?
-> **No.** It is an LV lead in the **coronary sinus**, part of **biventricular pacing**.
-
-> [!question]- A large metallic device sits at the cardiac apex with a cable running down through the abdominal wall. What is it?
-> **Left ventricular assist device (LVAD)**: pump at the LV apex and an external **driveline**.
-
-> [!question]- A cyanotic newborn has a narrow superior mediastinum, an oval heart and increased pulmonary flow. Diagnosis?
-> **D-transposition of the great arteries** (egg on a string). The arteries are stacked front to back.
-
-> [!question]- A right aortic arch with mirror-image branching. Which lesion is most common, and which is most strongly associated?
-> **TOF is most common** (about 90% of these arches). **Truncus** has the **higher rate** of right arch (about a third).
-
-> [!question]- A non-cyanotic infant has massive cardiomegaly and high-output failure. Where should you look?
-> **Outside the heart**: the liver (**hepatic hemangioendothelioma**) or the brain (**vein of Galen malformation**).
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Right arch, mirror-image** | Left subclavian from front; CHD (TOF, truncus) |
+| — | **Right arch, aberrant left subclavian** | From back; vascular ring; usually no CHD |
 
 ---
 
-Want more? Read the full [[Cardiac - Plain film imaging of heart disease#4. Other cardiac devices|other cardiac devices]] and [[Cardiac - Plain film imaging of heart disease#5. Great vessels and congenital heart on the chest film (CTC)|congenital heart on the chest film]] sections, or go on to [[Cardiac - Plain film imaging of heart disease#6. Coronary CT angiography|coronary CT angiography]].
+## Check yourself
+
+> [!question]- Two leads (RA appendage, RV apex), no coil?
+> Dual-chamber pacemaker (coil → ICD)
+
+> [!question]- Third lead running posteriorly along left AV groove. Malpositioned?
+> No; coronary sinus LV lead (biventricular)
+
+> [!question]- Metal device at cardiac apex, cable through abdominal wall?
+> LVAD (pump + driveline)
+
+> [!question]- Cyanotic newborn, narrow superior mediastinum, ↑ flow?
+> D-TGA (egg on a string)
+
+> [!question]- Mirror-image right arch: most common vs most associated lesion?
+> TOF most common (~90%); truncus higher right-arch rate (~1/3)
+
+> [!question]- Acyanotic infant, massive cardiomegaly, high-output failure. Where to look?
+> Liver (hemangioendothelioma) or brain (vein of Galen)

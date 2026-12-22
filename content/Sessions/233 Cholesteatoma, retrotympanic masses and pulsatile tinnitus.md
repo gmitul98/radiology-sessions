@@ -7,149 +7,158 @@ id: M271
 system: Head & Neck
 topics: ["Cholesteatoma", "Retrotympanic masses, vascular variants, and pulsatile tinnitus"]
 parts: [S72, B287]
-minutes: 14
+minutes: 11
 knowledge: "[[Head & Neck - Temporal bone and skull base]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Cholesteatoma, retrotympanic masses and pulsatile tinnitus
+# H&N: Cholesteatoma, retrotympanic masses, pulsatile tinnitus
 
-⏱ about 14 minutes · Session 233 of 398 · Mon Nov 8, 2027 · Full notes: [[Head & Neck - Temporal bone and skull base#3. Middle ear inflammation and cholesteatoma|Middle ear and cholesteatoma]] · [[Head & Neck - Temporal bone and skull base#4. Retrotympanic masses, vascular variants, and pulsatile tinnitus|Retrotympanic masses]]
+Session 233 of 398 · Mon Nov 8, 2027 · ~11 min · Notes: [[Head & Neck - Temporal bone and skull base#3. Middle ear inflammation and cholesteatoma|Middle ear and cholesteatoma]] · [[Head & Neck - Temporal bone and skull base#4. Retrotympanic masses, vascular variants, and pulsatile tinnitus|Retrotympanic masses]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-An adult with chronic ear drainage and conductive hearing loss. Coronal noncontrast CT of the right temporal bone:
+**Case 1.** Coronal noncontrast CT, right temporal bone.
 
 ![[CR p816 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What's in the middle ear, and what bone is missing?
-2. Diagnosis?
-3. Which structures must the report comment on before surgery?
-4. Which MRI sequence would confirm it?
+Middle ear content? Missing bone? Dx? Pre-op report items? Confirming MRI?
 
-> [!success]- Answer (tap to open)
-> **Acquired (pars flaccida) cholesteatoma.**
-> 1. A **soft-tissue mass in the attic** (yellow arrows) with near-complete **erosion of the scutum** (red arrow). The ossicles were eroded too.
-> 2. **Cholesteatoma.** Opacification alone is nonspecific; **bone erosion** is what favors cholesteatoma over chronic otitis media.
-> 3. Bone over the **lateral semicircular canal** (fistula), the **facial nerve canal**, and the **tegmen** and sigmoid plate.
-> 4. **Non-EPI DWI:** cholesteatoma is **bright (restricts)** and doesn't enhance.
+> [!success]- Answer
+> **Cholesteatoma (acquired, pars flaccida pattern)**
+> - Middle ear soft-tissue mass (yellow); scutum nearly gone (red); ossicles eroded
+> - Opacification nonspecific; **bone erosion** favors cholesteatoma over COM
+> - Report: lateral SCC (fistula), facial canal, tegmen tympani, sigmoid plate
+> - **Non-EPI DWI**: restricts, no enhancement
 >
-> *Image: Core Radiology 2e, p. 816*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/epitympanic-cholesteatoma-1)
+> *CR 2e p816* · [Radiopaedia](https://radiopaedia.org/cases/epitympanic-cholesteatoma-1)
 
-### Case 2
-
-An ENT surgeon sees a red mass behind the left eardrum and wants to biopsy it. Axial noncontrast CT of the left temporal bone:
+**Case 2.** Red retrotympanic mass; axial noncontrast CT, left temporal bone.
 
 ![[CR p814 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the soft tissue in the middle ear (arrow), and where does it run?
-2. What is the diagnosis?
-3. What do you tell the surgeon?
+Structure and course? Dx? Advice to surgeon?
 
-> [!success]- Answer (tap to open)
-> **Aberrant internal carotid artery.**
-> 1. A **tubular** soft-tissue structure enters the middle ear through a **dehiscent bony covering** and curves across the **cochlear promontory** (arrow).
-> 2. The cervical ICA is underdeveloped, so flow reroutes through enlarged middle ear branches (**inferior tympanic and caroticotympanic**). Look for an **enlarged inferior tympanic canaliculus** and, the key point, **joining the horizontal petrous carotid canal**. In this patient the **foramen spinosum was absent**, hinting at an added persistent stapedial artery.
-> 3. **Do not biopsy.**
+> [!success]- Answer
+> **Aberrant ICA**
+> - Tubular structure through dehiscent bony cover, across cochlear promontory (arrows)
+> - Hypoplastic cervical ICA → enlarged inferior tympanic + caroticotympanic collaterals
+> - Enlarged inferior tympanic canaliculus; **joins horizontal petrous carotid canal** (key)
+> - Absent foramen spinosum here → likely persistent stapedial artery too
+> - **Do not biopsy**
 >
-> *Image: Core Radiology 2e, p. 814*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/aberrant-internal-carotid-artery-in-the-middle-ear)
+> *CR 2e p814* · [Radiopaedia](https://radiopaedia.org/cases/aberrant-internal-carotid-artery-in-the-middle-ear)
 
 ---
 
-## The one idea (about 1 min)
+## Retrotympanic color
 
-**The color behind the eardrum narrows the list.** **White:** cholesteatoma. **Red:** paraganglioma, aberrant or lateralized ICA, persistent stapedial artery, or cochlear otosclerosis (Schwartze sign). **Blue:** dehiscent jugular bulb, cholesterol granuloma, or blood. Then CT decides: does the mass **erode bone in order** (cholesteatoma), is it a **tube that joins a canal** (vessel), or a **mass on the promontory** (tumor)?
+| Color | Think |
+| --- | --- |
+| **White** | Cholesteatoma |
+| **Red** | Paraganglioma, aberrant ICA, lateralized ICA, persistent stapedial artery, cochlear otosclerosis (Schwartze) |
+| **Blue** | Dehiscent jugular bulb, cholesterol granuloma, hemotympanum |
+
+---
+
+## Cholesteatoma
+
+- Keratin + squamous epithelium; no cholesterol, not a tumor; = epidermoid histologically
+- Conductive loss, white retrotympanic mass
+- Acquired (most): retraction pocket (primary) or perforation (secondary); congenital: intact drum, no surgery
+- **Pars flaccida** (most acquired): Prussak space, lateral to malleus neck
+- **Pars tensa** and congenital: medial to ossicles; inner ear earlier/more often
+- CT: erosion of scutum/ossicles favors cholesteatoma
+- Labyrinthine fistula: usually lateral SCC; fluctuating SNHL + vertigo; pneumolabyrinth proves it
+- MRI: DWI bright, no enhancement; non-EPI DWI (postop recurrence)
 
 > [!tip] Crack the Core
-> On a multiple-choice question, **erosion** (scutum or ossicles) and **ossicular displacement** point to cholesteatoma. Chronic otitis media alone essentially never displaces the ossicles.
+> Pars flaccida sequence: Prussak space → scutum first → malleus head pushed medially → long process incus → lateral SCC fistula
 
----
+> [!tip] Crack the Core
+> Erosion or ossicular displacement → cholesteatoma; COM essentially never displaces ossicles
 
-## Cholesteatoma (about 3 min)
-
-**Cholesteatoma is skin in the wrong place, and it eats bone in a set order.** The usual acquired type starts in **Prussak space**, lateral to the malleus neck. It erodes the **scutum first**, pushes the malleus head medially, then erodes the **long process of the incus**, and can fistulize into the **lateral** semicircular canal. The **pars tensa** type sits **medial to the ossicles**, like the congenital type, and reaches the inner ear earlier and more often.
-
-### The MRI that separates it from cholesterol granuloma
+| | Chronic otitis media | Cholesteatoma |
+| --- | --- | --- |
+| Scutum/ossicle erosion | Rare (under 10%) | Common (~75%) |
+| Ossicle displacement | Never | Possible |
+| DWI | No restriction | Restricts |
 
 ![[CR p817 fig3.jpg|520]]
 
-> **Core Radiology, p. 817:** Cholesteatoma: no enhancement on post-contrast T1 (left, arrow) and a bright focus on DWI (right, arrow). Cholesterol granuloma differs: bright on T1 before contrast, and no restricted diffusion.
+- Cholesteatoma: no enhancement (left), bright DWI (right)
+- Cholesterol granuloma: T1 bright pre-contrast, no restriction
+
+*CR 2e p817*
 
 ---
 
-## Retrotympanic masses, vascular variants and pulsatile tinnitus (about 3 min)
+## Vascular variants and paraganglioma
 
-The red and blue masses are mostly vessels and paragangliomas.
+- **Aberrant ICA**: most common arterial variant; tube to horizontal carotid canal; big inferior tympanic canaliculus
+- **Lateralized ICA**: petrous ICA bulges into anterior mesotympanum; canaliculus **normal**
+- **Persistent stapedial artery**: over promontory, along tympanic CN VII; **absent foramen spinosum**
+- Venous: sigmoid/jugular bulb dehiscence or diverticulum; high-riding bulb (round window)
+- **Paraganglioma**: most common primary middle ear tumor; pulsatile tinnitus, conductive loss, red mass
+  - Under 5% malignant; hereditary: SDH, MEN2, NF1, VHL
+  - Avid enhancement, salt-and-pepper; embolize pre-op; Ga-68 DOTATATE most sensitive
+
+| Name | Site | Key |
+| --- | --- | --- |
+| Tympanicum | Cochlear promontory (Jacobson nerve) | Jugular plate intact |
+| Jugulotympanicum/jugulare | Jugular foramen ± middle ear | Plate eroded, permeative |
+| Vagale | Below jugular foramen, above bifurcation | ICA displaced anteriorly |
+| Carotid body | Bifurcation | Splays ICA/ECA |
 
 > [!tip] Crack the Core
-> **Middle ear floor (jugular plate) intact = glomus tympanicum. Destroyed = glomus jugulare.** The tympanicum buzz phrase is "sitting on the **cochlear promontory**."
+> Aberrant ICA: do not biopsy; look for horizontal carotid canal connection
 
-### Paraganglioma facts
+> [!tip] Crack the Core
+> Floor intact = tympanicum; floor destroyed = jugulare; buzzword "on the cochlear promontory"
 
-- **Most common primary middle ear tumor**; presents with **pulsatile tinnitus** or conductive loss.
-- Four sites: **tympanicum**, **jugulare/jugulotympanicum**, **vagale** (pushes the ICA forward), **carotid body** (spreads ICA and ECA apart).
-- Hereditary links: **SDH mutations, MEN2, NF1, VHL**. Under 5% are malignant.
-- **Ga-68 DOTATATE PET-CT** is the most sensitive test; **embolize** before surgery.
-
-### Other causes of pulsatile tinnitus
-
-Venous variants: **sigmoid sinus or jugular bulb dehiscence**, **diverticulum**, or a **high-riding jugular bulb**, which may crowd the round window.
+> [!tip] Crack the Core
+> CTC: familial cases multiple/bilateral; old "10% bilateral, 10% malignant"; In-111 octreotide, FDG avid. CR: malignancy under 5%
 
 ---
 
-## Lookalikes, masses behind the eardrum (about 4 min)
+## Lookalikes: masses behind the eardrum
 
-Cover the right two columns and name the lesion, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p241 d1 crop.jpg\|240]] | **Pars flaccida cholesteatoma** | Lives in **Prussak space** (top arrow), between the ossicle and the lateral attic wall; the **scutum** (bottom arrow) goes first. **White** mass behind the drum. |
-| — | **Pars tensa cholesteatoma** | Sits **medial to the ossicles**, like the congenital type, and reaches the inner ear earlier and more often. |
-| ![[CTC2 p250 d1.jpg\|240]] | **Cholesterol granuloma** | **Bright on T1 and T2**, no restricted diffusion. Shown here in the petrous apex, its usual home; in the middle ear it is a **blue** retrotympanic mass. |
-| ![[CR p815 fig1 crop.jpg\|240]] | **Glomus tympanicum** | **Avidly enhancing** middle ear mass (yellow arrows) with **flow voids** (red arrows), on the **cochlear promontory**, jugular plate intact. **Red** mass behind the drum. |
-| ![[CR p833 fig1.jpg\|240]] | **Glomus jugulare** | **Moth-eaten, permeative** destruction around the jugular foramen (arrows), climbing into the middle ear. |
-| ![[CTC2 p248 d1.jpg\|240]] | **Aberrant ICA** | Coronal CT: a tube crossing the middle ear (arrow) that **connects to the horizontal carotid canal**. |
-| — | **Lateralized ICA** | Petrous ICA bulges into the front of the middle ear, but the **inferior tympanic canaliculus is normal**. |
-| — | **Persistent stapedial artery** | Vessel along the promontory and **tympanic facial nerve**, with an **absent foramen spinosum**. |
-| — | **Dehiscent jugular bulb** | A **blue** mass: the bulb pokes through a gap in the middle ear floor. |
+| ![[CTC2 p241 d1 crop.jpg\|240]] | **Pars flaccida cholesteatoma** | Prussak space (top arrow); scutum (bottom arrow) erodes first |
+| ![[CTC2 p250 d1.jpg\|240]] | **Cholesterol granuloma** | T1 + T2 bright, no restriction; blue mass in middle ear |
+| ![[CR p815 fig1 crop.jpg\|240]] | **Glomus tympanicum** | Enhancing (yellow) with flow voids (red), promontory, plate intact |
+| ![[CR p833 fig1.jpg\|240]] | **Glomus jugulare** | Permeative destruction at jugular foramen |
+| ![[CTC2 p248 d1.jpg\|240]] | **Aberrant ICA** | Tube across middle ear to horizontal carotid canal |
+| — | **Lateralized ICA** | Normal inferior tympanic canaliculus |
+| — | **Persistent stapedial artery** | No foramen spinosum |
+| — | **Dehiscent jugular bulb** | Blue; through middle ear floor gap |
 
-*Images: Crack the Core Vol 2, pp. 241, 248, 250; Core Radiology 2e, pp. 815, 833.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A 40-year-old with chronic drainage has a soft-tissue mass lateral to the malleus head and a blunted scutum on coronal CT. What else should you check?
-> **Pars flaccida cholesteatoma.** Check the long process of the incus, the lateral semicircular canal, the facial canal and the tegmen.
-
-> [!question]- Expansile petrous apex lesion, bright on T1 and T2, no restricted diffusion, stays bright with fat saturation.
-> **Cholesterol granuloma.** T1 dark, T2 bright and restricting would be a congenital cholesteatoma (epidermoid).
-
-> [!question]- Sudden fluctuating sensorineural hearing loss and vertigo in a patient with cholesteatoma; air is seen in the lateral canal.
-> **Labyrinthine fistula** (pneumolabyrinth), the usual site being the lateral semicircular canal.
-
-> [!question]- A red retrotympanic mass sits on the promontory and the jugular plate is intact. Diagnosis?
-> **Glomus tympanicum.**
-
-> [!question]- A middle ear "mass" joins the horizontal carotid canal and the inferior tympanic canaliculus is wide. What must you avoid?
-> **Biopsy.** It is an aberrant ICA.
-
-> [!question]- Which test is most sensitive for multiple paragangliomas?
-> **Ga-68 DOTATATE PET-CT** (somatostatin receptor imaging).
+*CTC2 pp241, 248, 250 · CR 2e pp815, 833*
 
 ---
 
-Want more? Read the full [[Head & Neck - Temporal bone and skull base#3. Middle ear inflammation and cholesteatoma|middle ear and cholesteatoma]] and [[Head & Neck - Temporal bone and skull base#4. Retrotympanic masses, vascular variants, and pulsatile tinnitus|retrotympanic masses]] sections, then [[Head & Neck - Temporal bone and skull base#5. Intratemporal facial nerve|the intratemporal facial nerve]] or the [[Head & Neck - Temporal bone and skull base#10. Petrous apex|petrous apex]].
+## Check yourself
+
+> [!question]- Mass lateral to malleus head, blunted scutum. Dx; what else to check?
+> Pars flaccida cholesteatoma; incus long process, lateral SCC, facial canal, tegmen
+
+> [!question]- Expansile petrous apex lesion, T1/T2 bright, no restriction, bright on fat sat?
+> Cholesterol granuloma (cholesteatoma = T1 dark, restricts)
+
+> [!question]- Cholesteatoma, fluctuating SNHL + vertigo, air in lateral canal?
+> Labyrinthine fistula
+
+> [!question]- Red mass on promontory, jugular plate intact?
+> Glomus tympanicum
+
+> [!question]- Middle ear "mass" joining horizontal carotid canal, wide canaliculus. Avoid?
+> Biopsy (aberrant ICA)
+
+> [!question]- Most sensitive test for paragangliomas?
+> Ga-68 DOTATATE PET-CT

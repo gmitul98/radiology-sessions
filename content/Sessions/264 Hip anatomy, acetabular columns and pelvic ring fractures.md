@@ -7,153 +7,137 @@ id: M338
 system: MSK
 topics: ["Hip anatomy", "Pelvic ring fractures"]
 parts: [B398, S40]
-minutes: 13
+minutes: 9
 knowledge: "[[MSK - Hip]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Hip anatomy, acetabular columns and pelvic ring fractures
+# MSK: Hip anatomy, acetabular columns, pelvic ring fractures
 
-⏱ about 13 minutes · Session 264 of 398 · Thu Dec 23, 2027 · Full notes: [[MSK - Hip#1. Hip anatomy|Hip anatomy]] · [[MSK - Hip#2. Acetabular and pelvic ring fractures|Acetabular and pelvic ring fractures]]
+Session 264 of 398 · Thu Dec 23, 2027 · ~9 min · Notes: [[MSK - Hip#1. Hip anatomy|Hip anatomy]] · [[MSK - Hip#2. Acetabular and pelvic ring fractures|Acetabular and pelvic ring fractures]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A young man falls from a height and arrives hypotensive. A drawing of his pelvic injury pattern:
+**Case 1.** Pelvic injury diagram.
 
 ![[CTC2 p44 d1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. Which way has the left hemipelvis moved?
-2. Name the force pattern.
-3. Is this ring stable?
-4. He stays hypotensive with a growing pelvic hematoma. Next step?
+Direction of hemipelvis shift? Pattern? Stable? Hypotension + growing hematoma → next step?
 
-> [!success]- Answer (tap to open)
-> **Vertical shear injury of the pelvic ring.**
-> 1. **Upward** (arrows): the hemipelvis is pushed cranially.
-> 2. **Vertical shear**, with ramus fractures in front and a vertical break in the posterior ring.
-> 3. **Unstable.** Both the anterior and posterior ring are disrupted. Stable injuries are the isolated ones: a single ramus, iliac wing, acetabulum, or avulsion.
-> 4. **Angiography** for embolization. Pelvic fractures can tear arteries, and instability or an enlarging hematoma sends the patient to angio.
+> [!success]- Answer
+> **Vertical shear**
+> - Hemipelvis pushed **upward** (arrows)
+> - Ramus fractures + vertical posterior ring disruption
+> - **Unstable** (anterior + posterior ring)
+> - Hemodynamic instability or growing hematoma → **angiography**
 >
-> *Image: Crack the Core Vol 2, p. 44*
->
-> For the open book (APC) pattern on a real radiograph, [see a full case on Radiopaedia](https://radiopaedia.org/cases/open-book-pelvic-fracture-3).
+> *CTC2 p44* · Open book on radiograph: [Radiopaedia](https://radiopaedia.org/cases/open-book-pelvic-fracture-3)
 
 ---
 
-## The one idea (about 1 min)
-
-The pelvis is a **ring**, and the acetabulum is a cup held up by **two columns** that meet above it like an upside-down Y. On the frontal film each column has **its own line**, so a break in a line names the column that broke. For the ring as a whole, the **direction of force** predicts how it breaks: push from the front and it opens like a book; squeeze from the side and it buckles inward; drive one leg up and that half slides upward.
-
-> [!tip] Crack the Core
-> **Iliopectineal = anterior, ilioischial = posterior.** To remember it, you sit on your **ischium**, which is at the back.
-
----
-
-## Hip anatomy (about 4 min)
-
-### The two columns on the AP pelvis
+## Hip anatomy
 
 ![[CR p1032 fig1 crop.jpg|520]]
 
-> **Core Radiology, p. 1032:** The iliopectineal line (yellow) marks the anterior column and the ilioischial line (white) marks the posterior column. The anterior (blue) and posterior (green) acetabular walls are outlined over the femoral head.
+- **Iliopectineal line** (yellow) = **anterior column**
+- **Ilioischial line** (white) = **posterior column**
+- Anterior wall (blue), posterior wall (green); **posterior wall more lateral**
+- Columns join above joint as inverted Y
 
-The **posterior wall is the more lateral** of the two walls. Trace both lines and both walls on every AP pelvis.
-
-### Bones, cartilage and ligaments
-
-- **Ilium, pubis, ischium:** the three acetabular bones: ilium **above**, pubis **in front**, ischium **behind**. In children they meet at the **triradiate cartilage**.
-- **Labrum:** fibrocartilage running about **270°** around the rim. **Anteroinferiorly there is no labrum**; the **transverse ligament** bridges the gap, so don't call that gap a tear.
-- **Pulvinar:** the fat-filled center of the acetabulum with no cartilage, inside a **horseshoe** of cartilage. The **fovea capitis** is the bare spot on the femoral head where the ligamentum teres attaches.
-- **Trochanters:** both are apophyses. **Greater:** gluteus medius and minimus insert. **Lesser:** iliopsoas inserts. An adult lesser trochanter fracture is **pathologic** until proven otherwise.
-- **Basicervical region:** the base of the femoral neck, just above the intertrochanteric crest.
+*CR 2e p1032*
 
 > [!tip] Crack the Core
-> **Corona mortis** is a connection between the **inferior epigastric and obturator vessels** crossing the superior pubic ramus. A surgeon going in from the side can tear it and cause heavy bleeding.
+> Iliopectineal = anterior; ilioischial = posterior (you sit on your ischium)
 
-### Axial MRI at the femoral head
+- Acetabulum: **ilium** superior, **pubis** anterior, **ischium** posterior; **triradiate cartilage** in children
+- Cartilage **horseshoe**; **pulvinar** = central fat, no cartilage
+- **Labrum** ~**270°**; **no labrum anteroinferiorly** → **transverse ligament**
+- Ligamentum teres → **fovea capitis** (only uncovered part of head)
+- **Greater trochanter:** gluteus medius, minimus; **lesser:** iliopsoas; both apophyses
+- Adult lesser trochanter fracture = **pathologic** until proven otherwise
+- **Basicervical:** base of femoral neck, above intertrochanteric crest
+
+> [!tip] Crack the Core
+> **Corona mortis:** inferior epigastric–obturator anastomosis over superior pubic ramus; torn in lateral approach → hemorrhage
+
+**Axial MRI at femoral head**
 
 ![[CR p1032 fig2.jpg|520]]
 
-Use this slice as a self-test (the labels are cut off). In front: **iliopsoas, sartorius, rectus femoris**, tensor fascia lata and the femoral vessels. Medially: pectineus and obturator internus. Behind and to the side: **gluteus minimus, medius and maximus** and the iliotibial band. The **sciatic nerve** runs at the back with the obturator internus and gemelli. The ligamentum teres reaches the femoral head.
+- Anterior: iliopsoas, sartorius, rectus femoris, TFL, femoral vessels
+- Medial: pectineus, obturator internus
+- Lateral/posterior: gluteus minimus, medius, maximus; IT band
+- Posterior: **sciatic nerve** with obturator internus, gemelli; ligamentum teres to head
+
+*CR 2e p1032*
 
 ---
 
-## Acetabular and pelvic ring fractures (about 3 min)
+## Acetabular and pelvic ring fractures
 
-Now put the anatomy under load.
-
-### Acetabular fractures
-
-A broken **iliopectineal line** means the anterior column; a broken **ilioischial line** means the posterior column. The **posterior wall** is the most common element to break. Fractures are classified by **Judet-Letournel**: 5 elementary patterns (posterior wall, posterior column, anterior wall, anterior column, transverse) and 5 combinations. The type number says nothing about severity.
+**Acetabular**
+- Iliopectineal break → anterior column; ilioischial break → posterior column
+- **Judet-Letournel:** 10 types = 5 elementary (posterior wall, posterior column, anterior wall, anterior column, transverse) + 5 combinations; number ≠ severity
+- **Posterior wall** most commonly fractured
 
 > [!tip] Crack the Core
-> **Both-column fracture:** the fracture separates the ilium above the hip, so **no part of the acetabular joint surface stays attached to the axial skeleton**.
+> Both-column: ilium separated above hip → **no articular surface attached to axial skeleton**
 
-### Unstable pelvic ring patterns
-
-- **Anteroposterior compression ("open book"):** **diastasis of the pubic symphysis**; the pelvis is sprung open from the front.
-- **Lateral compression:** force from the side drives the hemipelvis **inward**: buckled or overlapping **ramus fractures** and **sacral compression**.
-- **Vertical shear:** one hemipelvis **shifted upward**, with ramus fractures and a vertical posterior ring disruption (the unknown).
+**Unstable ring patterns**
+- **APC ("open book"):** **pubic symphysis diastasis**
+- **Lateral compression:** hemipelvis driven inward; buckled/overlapping ramus fractures; sacral compression
+- **Vertical shear:** hemipelvis **shifted upward**
 
 > [!tip] Crack the Core
-> **Isolated fractures that are considered stable:** acetabular, pubic ramus, iliac wing, and avulsion fractures. **If the patient is hemodynamically unstable or the hematoma is growing, the next step is an angiogram.**
+> Stable isolated fractures: acetabular, pubic ramus, iliac wing, avulsion. Hemodynamically unstable or growing hematoma → **angiogram**
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: pelvic patterns
 
-### Four ways the pelvis breaks
-
-Cover the right two columns and name the pattern, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Anteroposterior compression ("open book")** | **Diastasis of the pubic symphysis**; the pelvis is sprung open from the front. |
-| ![[CTC2 p44 d2.jpg\|240]] | **Lateral compression** (the drawing is labeled) | Force from the side drives the hemipelvis **inward**: buckled or overlapping **ramus fractures** and **sacral compression**. |
-| — | **Vertical shear** | One hemipelvis **shifted upward**, with ramus fractures and a vertical posterior ring disruption. |
-| — | **Acetabular fracture** | Broken **iliopectineal line** = anterior column; broken **ilioischial line** = posterior column. The **posterior wall** breaks most often. |
+| — | **APC (open book)** | Symphyseal diastasis |
+| ![[CTC2 p44 d2.jpg\|240]] | **Lateral compression** | Hemipelvis inward; ramus fractures; sacral compression |
+| — | **Vertical shear** | Hemipelvis upward |
+| — | **Acetabular fracture** | Iliopectineal (anterior) or ilioischial (posterior) line break |
 
-*Image: Crack the Core Vol 2, p. 44.*
+*CTC2 p44*
 
-### Structures people mix up
+## Lookalikes: structures
 
-| Image | Structure | What to remember |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1031 fig1.jpg\|240]] | **Greater vs lesser trochanter** | **Greater:** gluteus medius and minimus. **Lesser:** iliopsoas. Adult lesser trochanter fracture = **pathologic** until proven otherwise. |
-| — | **Labrum vs transverse ligament** | Labrum about **270°** of the rim; **anteroinferior gap** bridged by the transverse ligament. |
-| — | **Pulvinar vs fovea capitis** | **Pulvinar:** fat in the acetabular center. **Fovea:** bare spot on the head for the ligamentum teres. |
-| — | **Ilium, pubis, ischium** | Above, in front, behind; meet at the **triradiate cartilage** in children. |
+| ![[CR p1031 fig1.jpg\|240]] | **Greater vs lesser trochanter** | Glutei medius/minimus vs iliopsoas |
+| — | **Labrum vs transverse ligament** | Anteroinferior gap = transverse ligament |
+| — | **Pulvinar vs fovea** | Central acetabular fat vs head insertion of ligamentum teres |
+| — | **Ilium/pubis/ischium** | Superior/anterior/posterior; triradiate cartilage |
 
-*Image: Core Radiology 2e, p. 1031.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Which acetabular line marks the posterior column?
-> **The ilioischial line.** The iliopectineal line marks the anterior column.
-
-> [!question]- On the frontal film, which acetabular wall is more lateral?
-> **The posterior wall.**
-
-> [!question]- Where on the acetabular rim is there normally no labrum?
-> **Anteroinferiorly**, where the **transverse ligament** takes its place. Don't call that gap a tear.
-
-> [!question]- AP pelvis after a head-on crash shows a widely separated pubic symphysis. Which pattern?
-> **Anteroposterior compression (open book).** Symphyseal diastasis is its classic finding.
-
-> [!question]- The iliopectineal line is intact, but the ilioischial line is broken. Which column?
-> **Posterior column.** The iliopectineal line belongs to the anterior column.
-
-> [!question]- A pedestrian struck from the side has overlapping left pubic ramus fractures and a buckled left sacral ala.
-> **Lateral compression.** The hemipelvis was driven inward.
+*CR 2e p1031*
 
 ---
 
-Want more? Read the full [[MSK - Hip#1. Hip anatomy|hip anatomy]] and [[MSK - Hip#2. Acetabular and pelvic ring fractures|pelvic fracture]] sections, or go on to [[MSK - Hip#3. Hip dislocation and femoral head fractures|hip dislocation]].
+## Check yourself
+
+> [!question]- Line marking posterior column?
+> Ilioischial
+
+> [!question]- More lateral acetabular wall on frontal film?
+> Posterior
+
+> [!question]- Normal labral gap location?
+> Anteroinferior (transverse ligament)
+
+> [!question]- Widely separated pubic symphysis?
+> APC (open book)
+
+> [!question]- Iliopectineal intact, ilioischial broken?
+> Posterior column
+
+> [!question]- Overlapping ramus fractures + buckled sacral ala after side impact?
+> Lateral compression

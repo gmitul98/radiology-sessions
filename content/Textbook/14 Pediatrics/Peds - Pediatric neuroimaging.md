@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 7 of 9*
 
-← [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Craniofacial, neck vein and head ultrasound extras|14.8 Craniofacial, neck vein and head ultrasound extras]] →
+← [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric neuroimaging - Questions|Practice questions]] · [[Peds - Craniofacial, neck vein and head ultrasound extras|14.8 Craniofacial, neck vein and head ultrasound extras]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Neuroimaging|Core Rad]] · [[Catalog/CTC1 - Pediatrics#1 Skull & Scalp|CTC skull and scalp]] · [[Catalog/CTC1 - Pediatrics#2 Brain - Select Topics|CTC brain]] · [[Catalog/CTC1 - Pediatrics#14 Spine|CTC spine]] · [[Catalog/CTC2 - Neuro Brain#2 Brain Development|CTC brain development]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Neuroimaging|Core Rad]] · [[Catalog/CTC1 - Pediatrics#1 Skull & Scalp|CTC skull and scalp]] · [[Catalog/CTC1 - Pediatrics#2 Brain - Select Topics|CTC brain]] · [[Catalog/CTC1 - Pediatrics#14 Spine|CTC spine]] · [[Catalog/CTC2 - Neuro Brain#2 Brain Development|CTC brain development]] · Questions: [[Peds - Pediatric neuroimaging - Questions|Question bank (56)]]
 
 > [!summary] If you remember nothing else
 > - **Myelination runs inferior → superior, posterior → anterior, central → peripheral.** The brainstem and posterior limb of the internal capsule are myelinated at birth. Adult T1 pattern by ~1 year, adult T2 pattern by ~2 years.
@@ -46,7 +46,7 @@ cssclasses: [textbook, sys-peds]
 *Core Rad p. 1184 · CTC Vol 2 pp. 149–150, 159*
 
 ### How myelin changes the MRI
-A newborn brain looks "backwards" compared with an adult brain. Unmyelinated white matter is full of water and low in fat, so it is **dark on T1 and bright on T2**. As myelin matures, water falls and fat (cholesterol, glycolipids) rises, so mature white matter becomes **bright on T1 and dark on T2**. Put simply, a baby's T1 looks like an adult's T2, and vice versa.
+A newborn brain looks "backwards" compared with an adult brain. Unmyelinated white matter is full of water and low in fat, so it is **dark on T1 and bright on T2**. As myelin matures, water falls and fat (cholesterol, glycolipids) rises, so mature white matter becomes **bright on T1 and dark on T2**.
 
 - **T1 changes come first:** the adult T1 pattern is reached around **1 year**; the adult T2 pattern around **2 years** ("1 for T1, 2 for T2").
 - So **T1 is the better sequence in the first year** (especially 0–6 months) and **T2 is better in the second year** (6–18 months).
@@ -64,7 +64,7 @@ Myelination goes **inferior to superior, posterior to anterior, central to perip
 > Brain myelination pattern: the arrow runs from the brainstem upward and backward-to-forward, showing myelination spreading inferior → superior and posterior → anterior. <span class="fig-src">Crack the Core, p. 149</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **High-yield trivia: the brainstem and the posterior limb of the internal capsule are myelinated at birth.** The subcortical frontal white matter is the last to go (terminal zones up to ~40 months).
+> **The brainstem and the posterior limb of the internal capsule are myelinated at birth.** The subcortical frontal white matter is the last to go (terminal zones up to ~40 months).
 
 ### Other age-related signal changes
 - **Pituitary:** both anterior and posterior lobes are T1 bright at birth; the anterior lobe loses that brightness by about 2 months.
@@ -114,7 +114,7 @@ Normal sutures have a serrated (saw-tooth) edge. An early-closing suture loses i
 > Head shapes by fused suture: metopic → trigonocephaly, sagittal → scaphocephaly, coronal → brachycephaly, lambdoid → turricephaly (bilateral). <span class="fig-src">Crack the Core, p. 153</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **For multiple choice, think of synostosis as syndromic**, but know that **sagittal and unilateral coronal synostosis are usually idiopathic.** About 85% of cases are isolated and 15% syndromic.
+> **Think of synostosis as syndromic**, but **sagittal and unilateral coronal synostosis are usually idiopathic.** About 85% of cases are isolated and 15% syndromic.
 
 ### Positional plagiocephaly vs lambdoid synostosis
 "Plagiocephaly" just means "flat head." Most of the time it refers to **deformational (positional) plagiocephaly**, a benign flattening from sleeping on the same side. True lambdoid synostosis is rare.
@@ -205,7 +205,7 @@ Congenital rests of skin elements trapped in the calvarium, making a slowly grow
 | MRI | T1 variable, T2 bright, no enhancement | T1 bright (fat), ± wall enhancement |
 
 ### Scalp hematomas from birth trauma
-Three layers, three hematomas. The relation to the sutures is the key.
+The relation to the sutures is the key.
 
 > [!figure] Figure 140.11
 > ![[CTC1 p159 d1.jpg|520]]
@@ -291,7 +291,7 @@ Clusters of normal neurons in the wrong place, from **arrested radial migration*
 >
 > Periventricular nodular heterotopia: T2-weighted MRI shows extensive bilateral periventricular nodular heterotopia (arrows), most prominent on the right. <span class="fig-src">Core Radiology, p. 1186</span>
 
-Crack the Core lines up the migration disorders as one spectrum:
+Migration spectrum (CTC):
 
 > [!figure] Figure 140.17
 > ![[CTC2 p161 d1 crop.jpg|520]]
@@ -311,12 +311,12 @@ Crack the Core lines up the migration disorders as one spectrum:
 | Associations | LIS1, DCX, seizures | X-linked (F>M) | Muscular dystrophy, eye anomalies | Seizures | SEGA, tubers |
 
 ### Hemimegalencephaly (CTC)
-Hamartomatous overgrowth of all or part of one hemisphere from failed neuronal proliferation/differentiation, often with polymicrogyria, pachygyria, and heterotopia. The trap is mistaking it for atrophy of the other side.
+Hamartomatous overgrowth of all or part of one hemisphere from failed neuronal proliferation/differentiation, often with polymicrogyria, pachygyria, and heterotopia. Mimic: atrophy of the other side.
 
 > [!figure] Figure 140.18
 > ![[CTC2 p160 d1 crop.jpg|520]]
 >
-> Hemimegalencephaly vs Rasmussen encephalitis: the trick is which side the dilated ventricle is on. Big hemisphere with a big ventricle = hemimegalencephaly; small hemisphere with a big ventricle = atrophy (Rasmussen). <span class="fig-src">Crack the Core, p. 160</span>
+> Hemimegalencephaly vs Rasmussen encephalitis: key is which side the dilated ventricle is on. Big hemisphere with a big ventricle = hemimegalencephaly; small hemisphere with a big ventricle = atrophy (Rasmussen). <span class="fig-src">Crack the Core, p. 160</span>
 
 > [!pearl] Pearl · Crack the Core
 > **Big side + big ventricle = hemimegalencephaly. Small side + big ventricle = atrophy** (Rasmussen encephalitis, or Dyke-Davidoff-Masson, which adds ipsilateral calvarial thickening, enlarged sinuses, and a midline shift toward the small side).
@@ -354,7 +354,7 @@ Several things make a hole in the cortex, but **only schizencephaly is lined by 
 | Lining | **Gray matter** | White matter / gliosis | — |
 | Extent | Ventricle to pia | Focal hole | Hemispheres gone; falx, cerebellum, midbrain remain |
 
-Crack the Core's two-question algorithm for a "destroyed-looking" brain: **Is the cortical mantle there? If yes, is the falx there?**
+Algorithm for a "destroyed-looking" brain (CTC): **Is the cortical mantle there? If yes, is the falx there?**
 
 > [!figure] Figure 140.21
 > ![[CTC2 p164 d1 crop.jpg|520]]
@@ -401,7 +401,7 @@ Complete agenesis changes the shape of the ventricles:
 > Callosal agenesis: "steer horn" frontal horns on coronal and parallel, widely spaced ("racing car") lateral ventricles on axial, from Probst bundles running alongside the interhemispheric fissure. <span class="fig-src">Crack the Core, p. 152</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Colpocephaly on a test should make you think callosal agenesis, then look for a pericallosal lipoma.**
+> **Colpocephaly → think callosal agenesis, then look for a pericallosal lipoma.**
 
 ### Intracranial lipoma
 The most classic association of callosal dysgenesis. **About half are in the interhemispheric fissure (pericallosal)**; the quadrigeminal cistern is next (~25%). They are congenital malformations, not true tumors, rarely symptomatic, and rarely treated. **Non-fat-saturated T1 is the key sequence.**
@@ -460,7 +460,7 @@ Holoprosencephaly is **failure of the forebrain to divide into two hemispheres**
 
 ### Septo-optic dysplasia and other minor forms
 - **Septo-optic dysplasia (de Morsier syndrome):** **absent septum pellucidum, hypoplastic optic nerves/chiasm**, and pituitary abnormalities. Associated with schizencephaly.
-- **Arhinencephaly:** absent olfactory bulbs and tracts ("can't smell"); tested as **Kallmann syndrome** (with hypogonadism).
+- **Arhinencephaly:** absent olfactory bulbs and tracts ("can't smell"); seen in **Kallmann syndrome** (with hypogonadism).
 - **Meckel-Gruber:** occipital encephalocele + multiple renal cysts + polydactyly, also linked to holoprosencephaly.
 
 > [!figure] Figure 140.31
@@ -510,10 +510,10 @@ A **cephalocele** is herniation of intracranial contents through a skull defect,
 More on syrinx in [[Spine - Intramedullary lesions#Syrinx (syringohydromyelia)]].
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic Chiari I association = cervical syrinx. Less classic but testable = Klippel-Feil** (congenital cervical fusion). Crouzon has Chiari I in about 70%.
+> **Classic Chiari I association = cervical syrinx. Less classic = Klippel-Feil** (congenital cervical fusion). Crouzon has Chiari I in about 70%.
 
 ### Chiari II malformation
-A completely different disease. It is a hindbrain, spine, and skull-base malformation driven by **CSF leaking out of an open spinal defect**, which lowers the pressure below and pulls the hindbrain down.
+A hindbrain, spine, and skull-base malformation driven by **CSF leaking out of an open spinal defect**, which lowers the pressure below and pulls the hindbrain down.
 - **A myelomeningocele is always present**, usually lumbar.
 - **The vermis, tonsils, and medulla herniate** through the foramen magnum, with **tectal beaking**.
 - The fourth ventricle is low, long, and thin; it can become **trapped (encysted)** behind the medulla.
@@ -567,7 +567,7 @@ The **classic Dandy-Walker malformation** has: **(1) a hypoplastic vermis** (mai
 >
 > Dandy-Walker malformation: T2-weighted axial MRI shows an enlarged fourth ventricle communicating with a large retrocerebellar cyst, which displaces the tentorium upwards. There is hydrocephalus, with dilation of the temporal horns and third ventricle. <span class="fig-src">Core Radiology, p. 1190</span>
 
-Crack the Core lines up the cystic posterior fossa lookalikes from least to most severe:
+Cystic posterior fossa lookalikes, least to most severe (CTC):
 
 > [!figure] Figure 140.40
 > ![[CTC2 p156 d1.jpg|520]]
@@ -663,7 +663,7 @@ A multisystem neurocutaneous disorder from a defect on **chromosome 17**, autoso
 > **NF1 reflex buzzwords:** absent/dysplastic greater sphenoid wing, tibial pseudarthrosis, scoliosis, lateral thoracic meningocele, and a lambdoid (asterion) bone defect. Optic nerve glioma is the brain tumor tied to NF1.
 
 ### Neurofibromatosis 2 (NF2)
-Autosomal dominant, **chromosome 22**, about 10 times rarer than NF1, and unrelated to it. **Despite the name, there are no neurofibromas.** Remember **MISME: Multiple Inherited Schwannomas, Meningiomas, and Ependymomas.** It typically presents with hearing loss, and **bilateral vestibular schwannomas are diagnostic.**
+Autosomal dominant, **chromosome 22**, about 10 times rarer than NF1, and unrelated to it. **Despite the name, there are no neurofibromas.** **MISME: Multiple Inherited Schwannomas, Meningiomas, and Ependymomas.** It typically presents with hearing loss, and **bilateral vestibular schwannomas are diagnostic.**
 
 > [!figure|panels] Figure 140.46
 > ![[CR p1192 fig1.jpg|520]] ![[CR p1192 fig2.jpg|520]]
@@ -671,7 +671,7 @@ Autosomal dominant, **chromosome 22**, about 10 times rarer than NF1, and unrela
 > Multiple cranial nerve schwannomas and meningioma in NF2: coronal (top image) and axial (bottom image) post-contrast T1-weighted MRI show enhancing bilateral cerebellopontine angle masses extending into the internal auditory canals, consistent with vestibulocochlear schwannomas (yellow arrows). On the axial image, another schwannoma arising from the right trigeminal nerve sits along the margin of the cavernous sinus (red arrow). A large enhancing mass in the atrium of the right lateral ventricle on the coronal image is a meningioma (blue arrow). <span class="fig-src">Core Radiology, p. 1192</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Tumors everywhere" = NF2.** The classic distractor: **there are no neurofibromas in NF2.**
+> **"Tumors everywhere" = NF2.**
 
 <div class="tbl-cap"><b>Table 140.10</b></div>
 
@@ -799,16 +799,16 @@ Ischemic or hemorrhagic injury to the **periventricular white matter watershed**
 > **Cystic PVL on day 1 of life means the insult was at least 2 weeks before birth**, because cysts take weeks to form. The most severe grade (subcortical cysts) is actually more common in term infants.
 
 ### Hypoxic-ischemic injury in term infants
-Neither book covers term HIE in detail; in brief, the pattern depends on the brain's maturity and the type of insult. Profound, abrupt asphyxia in a term baby injures the most metabolically active, already-myelinating areas: **thalami, posterior putamina, perirolandic cortex, and brainstem**, with **loss of the normal bright posterior limb of the internal capsule** on T1. Partial, prolonged hypoxia injures the **parasagittal watershed** cortex and white matter. In preterm infants the white matter (PVL) and germinal matrix are the vulnerable sites. Diffusion imaging is the most sensitive early sequence. For the adult HIE pattern and the reversal (white cerebellum) sign, see [[Neuro - Toxic and metabolic disorders#3. Hypoxic ischemic encephalopathy]].
+For the adult HIE pattern and the reversal (white cerebellum) sign, see [[Neuro - Toxic and metabolic disorders#3. Hypoxic ischemic encephalopathy]].
 
 <div class="tbl-cap"><b>Table 140.12</b></div>
 
-| | Germinal matrix hemorrhage | PVL | Term HIE (profound) |
-| --- | --- | --- | --- |
-| Who | Premature (<32 wk) | Premature, <1500 g | Term |
-| Where | **Caudothalamic groove** → ventricles | **Periventricular white matter** dorsolateral to ventricles | Thalami, putamina, perirolandic, PLIC |
-| Imaging | Bright focus/clot on US; T1 bright | WM brighter than choroid → cysts | DWI restriction; lost PLIC signal |
-| Outcome | Hydrocephalus, porencephaly | Cerebral palsy (~50%) | Variable; deep gray injury is worst |
+| | Germinal matrix hemorrhage | PVL |
+| --- | --- | --- |
+| Who | Premature (<32 wk) | Premature, <1500 g |
+| Where | **Caudothalamic groove** → ventricles | **Periventricular white matter** dorsolateral to ventricles |
+| Imaging | Bright focus/clot on US; T1 bright | WM brighter than choroid → cysts |
+| Outcome | Hydrocephalus, porencephaly | Cerebral palsy (~50%) |
 
 ---
 
@@ -825,10 +825,10 @@ TORCH infections do most of their harm in the **first two trimesters**. **Calcif
 | **Toxoplasmosis** | Second most common; cat litter exposure | **Random/basal ganglia calcifications + hydrocephalus** |
 | **Rubella** | Rare thanks to vaccination | Fewer calcifications; vasculopathy with T2-bright white matter |
 | **HSV** | HSV-2 in ~90%; targets endothelium (not the limbic system as in adults) | **Hemorrhagic infarcts → severe encephalomalacia** (can look like hydranencephaly) |
-| **HIV** (not a TORCH, but tested with them) | Transmitted in pregnancy, delivery, or breastfeeding | **Frontal-predominant atrophy**, basal ganglia calcification (preceded by faint enhancement), fusiform aneurysms |
+| **HIV** (not a TORCH) | Transmitted in pregnancy, delivery, or breastfeeding | **Frontal-predominant atrophy**, basal ganglia calcification (preceded by faint enhancement), fusiform aneurysms |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **CMV = periventricular calcification (and polymicrogyria). Toxo = scattered/basal ganglia calcification + hydrocephalus.** That pairing is the most likely question.
+> **CMV = periventricular calcification (and polymicrogyria). Toxo = scattered/basal ganglia calcification + hydrocephalus.**
 
 Adult infections and congenital CMV in more detail are in [[Neuro - Brain infection#2. Viral infection]].
 
@@ -837,7 +837,7 @@ Adult infections and congenital CMV in more detail are in [[Neuro - Brain infect
 ## 9. Non-accidental head trauma (CTC)
 *CTC Vol 1 pp. 160, 162–163, 254*
 
-Abusive head trauma is a leading cause of death and disability from trauma in infants. The radiologist's job is to recognize patterns that don't fit the story.
+Abusive head trauma is a leading cause of death and disability from trauma in infants.
 
 - **Subdural hematomas are much more linked to abuse than epidurals.** Shaking tears the **bridging cortical veins**.
 - **Subdurals of different ages** (mixed density/signal) point to repeated injury.
@@ -905,10 +905,10 @@ The spinal canal grows faster than the cord. If the cord is tethered, it gets st
 > Tethered cord with a lipoma: sagittal and axial T2 MRI showing a low cord ending in a fatty mass (arrows). <span class="fig-src">Crack the Core, p. 256</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Screening rules:** **low dimples below the gluteal crease do NOT need screening** (they never reach the canal; they may become pilonidal sinuses). **High dimples above the crease, hair tufts, and anal atresia do.** The most likely question: "Which of these does NOT get screened?" Answer: the low dimple.
+> **Screening rules:** **low dimples below the gluteal crease do NOT need screening** (they never reach the canal; they may become pilonidal sinuses). **High dimples above the crease, hair tufts, and anal atresia do.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Myelomeningocele goes with Chiari II; lipomyelomeningocele does not.** A classic distractor.
+> **Myelomeningocele goes with Chiari II; lipomyelomeningocele does not.**
 
 ### Terminal ventricle (ventriculus terminalis)
 A small (~4 mm) cystic dilation of the central canal at the conus, a normal developmental variant from incomplete regression. Usually asymptomatic.
@@ -950,7 +950,7 @@ Skin-covered. Grouped by whether there is a subcutaneous mass.
 | Clue | Open back lesion, high AFP | Fatty lump above gluteal crease | CSF sac only | Thin T1-bright filum | Filum >2 mm |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Currarino triad = ANTERIOR sacral meningocele + anorectal malformation + sacrococcygeal defect (scimitar sacrum).** The trap answer is "posterior" sacral meningocele.
+> **Currarino triad = ANTERIOR sacral meningocele + anorectal malformation + sacrococcygeal defect (scimitar sacrum).**
 
 ### Spondylolysis (CTC)
 A **pars interarticularis stress fracture**, a classic cause of back pain in adolescent athletes (though only ~25% are symptomatic). **L5 in 90%+**, then L4. On oblique radiographs it is the **"collar on the Scottie dog"** (the eye is the pedicle). On frontal views the contralateral pedicle may become sclerotic from stress. If the vertebra slips forward, it is spondylolisthesis, which narrows the neural foramina and widens the canal.
@@ -985,4 +985,4 @@ A **pars interarticularis stress fracture**, a classic cause of back pain in ado
 
 ---
 
-← [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Craniofacial, neck vein and head ultrasound extras|14.8 Craniofacial, neck vein and head ultrasound extras]] →
+← [[Peds - Pediatric musculoskeletal|14.6 Pediatric musculoskeletal]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric neuroimaging - Questions|Practice questions]] · [[Peds - Craniofacial, neck vein and head ultrasound extras|14.8 Craniofacial, neck vein and head ultrasound extras]] →

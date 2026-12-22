@@ -7,136 +7,130 @@ id: M182
 system: Vascular
 topics: ["Anatomy of the thoracic aorta", "Normal arch branching and common variants"]
 parts: [B755, B756]
-minutes: 14
+minutes: 11
 knowledge: "[[Vascular - Aortic anatomy and variants]]"
 done: false
 tags: [radiology/session, radiology/vascular]
 ---
 
-# Vascular: Thoracic aorta landmarks and arch branching variants
+# Vascular: Thoracic aorta landmarks, arch branching variants
 
-⏱ about 14 minutes · Session 13 of 398 · Wed Dec 23, 2026 · Full notes: [[Vascular - Aortic anatomy and variants#1. Anatomy of the thoracic aorta|Thoracic aorta anatomy]] · [[Vascular - Aortic anatomy and variants#2. Normal arch branching and common variants|Arch branching and variants]] · [[Vascular - Aortic anatomy and variants#3. Aberrant subclavian arteries and the right arch|Aberrant subclavians and right arch]]
+Session 13 of 398 · Wed Dec 23, 2026 · ~11 min · Notes: [[Vascular - Aortic anatomy and variants#1. Anatomy of the thoracic aorta|Thoracic aorta anatomy]] · [[Vascular - Aortic anatomy and variants#2. Normal arch branching and common variants|Arch branching and variants]] · [[Vascular - Aortic anatomy and variants#3. Aberrant subclavian arteries and the right arch|Aberrant subclavians and right arch]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 58-year-old woman has mild trouble swallowing solids. CTA of the chest, axial (left) and 3D (right):
+**Case 1.** Dysphagia; chest CTA axial + 3D.
 
 ![[CR p542 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which vessel is abnormal, and where does it arise?
-2. What is the bulge at its origin called?
-3. What does a barium swallow show, and what is the symptom called?
-4. Why mention this on a neck CT before thyroid surgery?
+Abnormal vessel and origin? Bulge at origin? Esophagram finding, symptom name? Why mention before thyroid surgery?
 
-> [!success]- Answer (tap to open)
-> **Left arch with an aberrant right subclavian artery and a diverticulum of Kommerell.**
-> 1. The **right subclavian** comes straight off the arch as the **last branch**, past the left subclavian, and crosses **behind the esophagus**.
-> 2. The widened origin (arrows) is a **diverticulum of Kommerell**.
-> 3. A **posterior indentation** on the esophagus. Swallowing trouble from it is **dysphagia lusoria**, which is rare; most people have no symptoms.
-> 4. The right laryngeal nerve is **non-recurrent** in this anatomy, so the surgeon needs to look for it in an unusual place.
+> [!success]- Answer
+> **Left arch, aberrant right subclavian, diverticulum of Kommerell**
+> - Right subclavian = **last arch branch** (after left subclavian), passes **behind esophagus**
+> - Dilated origin (arrows) = **Kommerell** diverticulum
+> - Esophagram: **posterior indentation**; dysphagia = **dysphagia lusoria** (rare; most asymptomatic)
+> - Right laryngeal nerve **non-recurrent** → report on neck CT pre-thyroidectomy
 >
-> *Image: Core Radiology 2e, p. 542*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/aberrant-right-subclavian-artery-with-kommerell-diverticulum-3)
+> *CR 2e p542* · [Radiopaedia](https://radiopaedia.org/cases/aberrant-right-subclavian-artery-with-kommerell-diverticulum-3)
 
 ---
 
-## The one idea (about 1 min)
+## Thoracic aorta anatomy
 
-Learn the thoracic aorta as a string of **named landmarks**, from the valve to the diaphragm, and then learn its branches by counting them and finding the **last one**. Most reports and most test questions hang on one landmark (the **root** for dilation, the **ascending aorta** for Stanford A, the **isthmus** for blunt trauma) or on one out-of-place branch.
-
-> [!tip] Crack the Core
-> The **ductus bump is a normal finding**, not a pseudoaneurysm. It is a smooth, gently sloping bulge on the lesser curve at the isthmus. A traumatic pseudoaneurysm sits in the same place but has **sharp edges and an abrupt step-off**.
-
----
-
-## Anatomy of the thoracic aorta (about 2 min)
-
-The aorta is widest at the root and narrows as it goes down: Crack the Core gives about **3.6 cm at the root** and **2.4 cm in the distal descending aorta**.
+- Segments: root → ascending → arch (transverse) → descending
+- Root = annulus → sinotubular junction
+- Diameter tapers: ~3.6 cm root, ~2.4 cm distal descending (CTC)
 
 ![[CR p540 fig1.jpg|520]]
 
-> The whole set on one CTA: the oblique view through the outflow tract (top left) shows annulus, sinuses and sinotubular junction; the candy-cane view (right) runs from the ascending aorta over the arch to the isthmus, ductus bump and hiatus. *Core Radiology 2e, p. 540.*
+- Top left (LVOT oblique): annulus, sinuses, ST junction
+- Right (candy cane): ascending, arch, isthmus, ductus bump (circle), descending, hiatus
 
-### The pair people mix up, ductus bump vs pseudoaneurysm
-
-Same spot, different edges. The bump **slopes gently** into the wall and comes with a normal mediastinum. An injury has **abrupt, irregular margins** and often a **mediastinal hematoma**. Know the normal variant before calling trauma.
-
----
-
-## Arch branching and its variants (about 3 min)
-
-From the arch come the great vessels. A normal left arch gives **brachiocephalic, left common carotid, left subclavian**, in that order. If a subclavian comes off **last** and runs **behind the esophagus**, it is aberrant. For a right arch, the question becomes **where the left subclavian comes from**: front of the arch (mirror image) or back of the arch (aberrant).
-
-Arch side is defined by which side of the **trachea** the arch passes.
+*CR 2e p540*
 
 > [!tip] Crack the Core
-> **Right arch with mirror-image branching → think congenital heart disease.** It is *most often* seen with **tetralogy of Fallot**, but **truncus** has the *highest rate* of right arch. Read the wording.
+> Ductus bump = normal; smooth, gently sloping, lesser curve at isthmus; pseudoaneurysm = sharp margins, abrupt step-off
 
-### Numbers, in order
+| | Ductus bump | Traumatic pseudoaneurysm |
+| --- | --- | --- |
+| Site | Isthmus, lesser curve | Isthmus |
+| Margins | Smooth, sloping | Sharp, abrupt step-off |
 
-Core Radiology: normal 66%, common origin 13%, left vertebral off the arch 6%. Crack the Core: 75%, 15%, 5%, plus 10% for the left carotid arising from the brachiocephalic trunk. The **order** is what matters: **normal > common origin > separate left vertebral**.
+---
+
+## Arch branching and variants
+
+- Normal left arch: brachiocephalic → left CCA → left subclavian
+- Each subclavian: vertebral, internal mammary, thyrocervical trunk
+- Arch side = side of **trachea** it passes
+- Subclavian as **last branch** behind esophagus = aberrant
+- Right arch: left subclavian from **front** (mirror) vs **back** (aberrant)
+
+| Pattern | CR | CTC |
+| --- | --- | --- |
+| Normal | 66% | 75% |
+| Common origin ("bovine") | 13% | 15% |
+| Left CCA off brachiocephalic | — | 10% |
+| Left vertebral off arch | 6% | 5% |
+
+- Order constant: normal > common origin > separate left vertebral
+- Variants matter for aneurysm repair: covering a branch → end-organ ischemia
 
 > [!tip] Crack the Core
-> The **aberrant right subclavian is the most common arch anomaly** and usually causes nothing. If the stem adds **dysphagia** and a **posterior esophageal impression**, answer **dysphagia lusoria**.
+> Mirror-image right arch → congenital heart disease; most often seen with TOF, but truncus has highest right-arch rate
+
+> [!tip] Crack the Core
+> Aberrant right subclavian = commonest arch anomaly, usually asymptomatic; + dysphagia + posterior esophageal impression = dysphagia lusoria
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: landmarks
 
-Cover the right column(s) and name each one, then check.
-
-### Landmarks, valve to diaphragm
-
-| Image | Landmark | What to know |
+| Image | Landmark | Key facts |
 | --- | --- | --- |
-| ![[CR p540 fig1.jpg\|240]] | **Annulus, sinuses, sinotubular junction** | Annulus = fibrous ring of the valve. Three **sinuses of Valsalva** sit above it: right and left give the coronaries; the posterior one is the **non-coronary sinus**. The **root** runs from annulus to sinotubular junction. |
-| ![[CTC2 p302 d1.jpg\|240]] | **Ascending aorta and arch** | The ascending aorta begins at the **ST junction**; the arch (transverse aorta) carries the great vessels. |
-| ![[CTC2 p302 d1.jpg\|240]] | **Isthmus** | Short segment between the **left subclavian origin** and the **ligamentum arteriosum**. The usual site of **blunt aortic injury**. |
-| ![[CR p540 fig1.jpg\|240]] | **Ductus bump** | Smooth bulge on the **underside** of the proximal descending aorta at the ligamentum (circled on the candy-cane view). Normal. |
-| — | **Aortic hiatus** | Where the descending aorta passes through the diaphragm (about **T12**) and becomes the abdominal aorta. |
+| ![[CR p540 fig1.jpg\|240]] | **Annulus, sinuses, ST junction** | 3 sinuses of Valsalva; R + L → coronaries; posterior = non-coronary |
+| ![[CTC2 p302 d1.jpg\|240]] | **Ascending aorta, arch** | Ascending starts at ST junction; arch carries great vessels |
+| ![[CTC2 p302 d1.jpg\|240]] | **Isthmus** | Left subclavian origin → ligamentum arteriosum; blunt injury site |
+| ![[CR p540 fig1.jpg\|240]] | **Ductus bump** | Smooth lesser-curve bulge at ligamentum; normal |
+| — | **Aortic hiatus** | ~T12; becomes abdominal aorta |
 
-*Images: Core Radiology 2e, p. 540; Crack the Core Vol 2, p. 302.*
+*CR 2e p540 · CTC2 p302*
 
-### Arch variants
+## Lookalikes: arch variants
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p302 d2.jpg\|240]] | **Common origin ("bovine" arch)** | Brachiocephalic and left common carotid **share one origin** (middle drawing). The most common variant, about 13%. The name is a misnomer. |
-| — | **Left vertebral from the arch** | A **four-vessel arch**: left vertebral is the third branch, between left carotid and left subclavian (about 6%). In a third it ends as the **PICA**. |
-| ![[CTC1 p128 d1.jpg\|240]] | **Aberrant right subclavian** | Last branch of a **left** arch, passing behind the esophagus, often from a **Kommerell** bulge (arrow). About 1%; the **most common arch anomaly**. |
-| ![[CTC1 p127 d2.jpg\|240]] | **Right arch, mirror image** | Top drawing: left subclavian comes off the **front** of a right arch. Strong link to **congenital heart disease** (about 90% of these have TOF). |
-| ![[CTC1 p127 d2.jpg\|240]] | **Right arch, aberrant left subclavian** | Bottom drawing: left subclavian comes off the **back** and runs behind the esophagus. With the left ligamentum it makes a **vascular ring**; usually no heart disease. |
+| ![[CTC2 p302 d2.jpg\|240]] | **Common origin ("bovine")** | Brachiocephalic + left CCA share origin; ~13%; misnomer |
+| — | **Left vertebral off arch** | 4-vessel arch, 3rd branch; ~6%; ends as PICA in ~1/3 |
+| ![[CTC1 p128 d1.jpg\|240]] | **Aberrant right subclavian** | Last branch of left arch, retroesophageal, Kommerell (arrow); ~1% |
+| ![[CTC1 p127 d2.jpg\|240]] | **Right arch, mirror image** | Top: left subclavian from front; ~90% TOF |
+| ![[CTC1 p127 d2.jpg\|240]] | **Right arch, aberrant left subclavian** | Bottom: left subclavian from back, retroesophageal; + left ligamentum = vascular ring; usually no CHD |
 
-*Images: Crack the Core Vol 1, pp. 127–128; Crack the Core Vol 2, p. 302.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A trauma-free patient's CTA shows a smooth bulge under the proximal descending aorta at the ligamentum arteriosum. What is it?
-> **Ductus bump (ductus diverticulum)**, a normal variant; its margins slope gently and there is no hematoma.
-
-> [!question]- Which segment lies between the left subclavian origin and the ligamentum arteriosum, and why care?
-> **The isthmus**; it is where blunt aortic injury happens.
-
-> [!question]- Which sinus of Valsalva has no coronary artery?
-> **The posterior (non-coronary) sinus.** The right and left sinuses give the right and left coronary arteries.
-
-> [!question]- A child with cyanotic heart disease has a right arch whose left subclavian arises from the front of the arch. Which arch, and which lesion is most common with it?
-> **Mirror-image right arch; tetralogy of Fallot** (truncus has the higher rate of right arch, but TOF is more common overall).
-
-> [!question]- A right arch has its left subclavian as the last branch, running behind the esophagus from a dilated origin. Is this a ring?
-> **Yes.** The left ligamentum arteriosum completes a vascular ring; heart disease is usually absent.
-
-> [!question]- Why do arch branching variants matter before aortic aneurysm repair?
-> **Covering or blocking a variant branch can cause ischemia** of the organ it feeds.
+*CTC1 pp127–128 · CTC2 p302*
 
 ---
 
-Want more? Read the full [[Vascular - Aortic anatomy and variants#1. Anatomy of the thoracic aorta|thoracic aorta anatomy]], [[Vascular - Aortic anatomy and variants#2. Normal arch branching and common variants|arch branching]] and [[Vascular - Aortic anatomy and variants#3. Aberrant subclavian arteries and the right arch|aberrant subclavian and right arch]] sections, or go on to [[Vascular - Aortic anatomy and variants#4. Vascular rings and slings (CTC)|vascular rings and slings]].
+## Check yourself
+
+> [!question]- No trauma; smooth bulge under proximal descending aorta at ligamentum?
+> Ductus bump (normal)
+
+> [!question]- Segment from left subclavian origin to ligamentum; significance?
+> Isthmus; blunt aortic injury site
+
+> [!question]- Sinus of Valsalva without coronary?
+> Posterior (non-coronary)
+
+> [!question]- Cyanotic child, right arch, left subclavian from front. Arch type; commonest lesion?
+> Mirror-image right arch; TOF (truncus has higher right-arch rate)
+
+> [!question]- Right arch, left subclavian last, retroesophageal, dilated origin. Ring?
+> Yes (left ligamentum completes it); CHD usually absent
+
+> [!question]- Why do arch variants matter before aneurysm repair?
+> Covering a variant branch → ischemia

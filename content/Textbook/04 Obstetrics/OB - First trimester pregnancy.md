@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-ob]
 ---
 *Chapter 4 · Obstetrics — section 1 of 3*
 
-← [[GU - Endocrine tumor syndromes|3.18 Endocrine tumor syndromes]] · [[Textbook/index|Contents]] · [[Textbook/04 Obstetrics/index|Chapter 4]] · [[OB - Second and third trimesters|4.2 Second and third trimesters]] →
+← [[GU - Endocrine tumor syndromes|3.18 Endocrine tumor syndromes]] · [[Textbook/index|Contents]] · [[Textbook/04 Obstetrics/index|Chapter 4]] · [[OB - First trimester pregnancy - Questions|Practice questions]] · [[OB - Second and third trimesters|4.2 Second and third trimesters]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Obstetrics]] · Index: [[Catalog/CR 04 - Obstetrical Imaging#First trimester pregnancy|Core Rad]] · [[Catalog/CTC1 - Reproductive#13 Early Pregnancy|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Obstetrics]] · Index: [[Catalog/CR 04 - Obstetrical Imaging#First trimester pregnancy|Core Rad]] · [[Catalog/CTC1 - Reproductive#13 Early Pregnancy|CTC]] · Questions: [[OB - First trimester pregnancy - Questions|Question bank (6)]]
 
 > [!summary] If you remember nothing else
 > - **Order of appearance on TVUS:** gestational sac **5 wk** → yolk sac **5.5 wk** → embryo with heartbeat **6 wk** → amnion ~7 wk.
@@ -54,7 +54,7 @@ cssclasses: [textbook, sys-ob]
   - **MSD ≥25 mm with no embryo:** **diagnostic of failed pregnancy**.
 
 Two signs help prove the fluid is a real early sac:
-- **Intradecidual sign:** a small sac buried in the echogenic decidua on one side of the cavity, seen from about 4.5 weeks. The thin echogenic line of the cavity should **pass by** the sac rather than end at it, so you don't mistake fluid in the canal for a sac.
+- **Intradecidual sign:** a small sac buried in the echogenic decidua on one side of the cavity, seen from about 4.5 weeks. The thin echogenic line of the cavity should **pass by** the sac rather than end at it, (not fluid in the canal).
 - **Double decidual sac sign:** two echogenic rings around the sac, the **decidua capsularis** (inner) and **decidua vera/parietalis** (outer), with a thin crescent of fluid between them.
 
 > [!figure] Figure 33.1
@@ -138,7 +138,7 @@ The **double bleb sign** is the earliest look at the embryo: two small fluid sac
 *Core Rad p. 326 · CTC pp. 445, 447*
 
 ### Dating convention
-- **Gestational (menstrual) age is counted from the first day of the last menstrual period, not from conception.** A "6-week" pregnancy has really existed for about 4 weeks. (Menstrual age = embryologic age + 14 days.)
+- **Gestational (menstrual) age is counted from the first day of the last menstrual period, not from conception.** (Menstrual age = embryologic age + 14 days.)
 - For **IVF** with a known implantation date, **add 2 weeks** to match spontaneous pregnancies.
 - **Embryo** = up to 10 weeks; **fetus** = after 10 weeks.
 
@@ -165,7 +165,7 @@ Between 5 and 6 weeks, the appearance alone dates the pregnancy:
 *Core Rad p. 327 · CTC pp. 445, 447*
 
 ### Diagnostic vs suspicious
-These criteria are built to avoid ever calling a living pregnancy dead, so only the left column justifies intervention.
+Only the diagnostic (left) column justifies intervention.
 
 <div class="tbl-cap"><b>Table 33.2</b></div>
 
@@ -220,10 +220,10 @@ Bleeding where the chorion attaches to the uterine wall.
 ### Overview
 An ectopic is a pregnancy **outside the endometrial cavity**. Bleeding can lead to life-threatening hypovolemic shock. The classic presentation (positive test, vaginal bleeding, pelvic pain, tender adnexal mass) is seen in **less than half** of patients.
 
-Any woman with a **newly positive pregnancy test and pain or bleeding** is a **"rule-out ectopic"** patient. She may have a normal or abnormal IUP, one too early to see, an ectopic, or a miscarriage. Imaging's job is to **find an IUP** and to **search the likely ectopic sites**, especially the adnexa.
+Any woman with a **newly positive pregnancy test and pain or bleeding** is a **"rule-out ectopic"** patient. She may have a normal or abnormal IUP, one too early to see, an ectopic, or a miscarriage. Imaging should **find an IUP** and **search the likely ectopic sites**, especially the adnexa.
 
 ### Risk stratification
-A definite diagnosis is the exception; most of the time imaging gives a probability.
+Most of the time imaging gives a probability rather than a definite diagnosis.
 
 <div class="tbl-cap"><b>Table 33.3</b></div>
 
@@ -236,7 +236,7 @@ A definite diagnosis is the exception; most of the time imaging gives a probabil
 | No IUP | Normal | **5–33% risk**; if stable, follow up with ultrasound |
 
 > [!pearl] Pearl · Crack the Core
-> **The "big 3" with a positive hCG:** (1) a live embryo or yolk sac outside the uterus = slam dunk. (2) Empty uterus + **any adnexal mass other than a corpus luteum** = **75–85% PPV**, rising to **~97% with a moderate amount of free fluid**. (3) Empty uterus + **moderate free fluid alone** = ~70% PPV, more if the fluid is **echogenic** (blood).
+> **The "big 3" with a positive hCG:** (1) a live embryo or yolk sac outside the uterus = diagnostic. (2) Empty uterus + **any adnexal mass other than a corpus luteum** = **75–85% PPV**, rising to **~97% with a moderate amount of free fluid**. (3) Empty uterus + **moderate free fluid alone** = ~70% PPV, more if the fluid is **echogenic** (blood).
 
 > [!nextstep] Next step · Crack the Core
 > **Risk factors:** prior **PID**, **tubal surgery**, endometriosis, **ovulation induction**, a **prior ectopic**, and an **IUD**.
@@ -295,7 +295,7 @@ With no IUP, an extrauterine sac or tubal ring has a **PPV >95%**; an extrauteri
 | Contains yolk sac or embryo | Never | Diagnostic when present |
 
 ### Following β-hCG
-Serial hCG levels support the imaging:
+Serial hCG:
 - **Normal IUP:** hCG **rises exponentially** (a normal doubling time makes ectopic less likely).
 - **Ectopic:** hCG **plateaus**.
 - **Spontaneous abortion:** hCG **falls**.
@@ -395,7 +395,7 @@ A rare **malignant** trophoblastic tumor that can follow a mole, a normal pregna
 > Retained products of conception: an echogenic mass (arrow) within the endometrial cavity. <span class="fig-src">Crack the Core, p. 467</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Classic story:** continued bleeding after delivery or an abortion. Flow can be **anything from none to a lot**. A sneaky way to show it is an endometrium **>10 mm** with echogenic, shadowing bits, or **>5 mm after D&C**. Associations: **medical termination**, **second-trimester miscarriage**, and **placenta accreta**.
+> **Classic story:** continued bleeding after delivery or an abortion. Flow can be **anything from none to a lot**. Can present as an endometrium **>10 mm** with echogenic, shadowing bits, or **>5 mm after D&C**. Associations: **medical termination**, **second-trimester miscarriage**, and **placenta accreta**.
 
 <div class="tbl-cap"><b>Table 33.7</b></div>
 
@@ -411,7 +411,7 @@ A rare **malignant** trophoblastic tumor that can follow a mole, a normal pregna
 *Core Rad pp. 333–335 · CTC p. 468*
 
 ### Why placentation matters
-The type of placentation (**chorionicity** and **amnionicity**) drives the risk of complications and how closely the pregnancy is followed, so **always state it when you first describe twins**.
+The type of placentation (**chorionicity** and **amnionicity**) drives the risk of complications and how closely the pregnancy is followed, so **always state it**.
 - **Zygosity can't be determined by ultrasound.** Imaging and management use chorionicity and amnionicity instead.
 - **Chorionicity = number of placentas.** Monochorionic twins share one; dichorionic twins each have their own.
 - **Amnionicity = number of amniotic sacs.** Monoamniotic twins share one sac (and so must share a placenta). Diamniotic twins have separate sacs and may or may not share a placenta. The **number of amniotic sacs usually matches the number of yolk sacs**.
@@ -559,7 +559,6 @@ A complication of **monochorionic** twins (mono/di or mono/mono): **abnormal vas
 ## 10. Evaluating the first trimester embryo
 *Core Rad p. 338 · CTC pp. 455, 460*
 
-The embryo is too small for a full survey, but a few key structures can be checked.
 
 ### Crown-rump length
 The **CRL** assigns gestational age from **6 to 12 weeks**. It is easy to measure at this stage because the embryo can't flex or extend its neck much.
@@ -599,7 +598,7 @@ It has to be measured properly:
 > Nuchal translucency: the anechoic space between the skin and the soft tissue over the cervical spine, measured with calipers (arrow) in a mid-sagittal view. <span class="fig-src">Crack the Core, p. 460</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **NT ≥3 mm = think trisomy 21** (or another aneuploidy). Don't confuse it with the **nuchal fold**, a second-trimester measurement that is abnormal at **≥6 mm**. CTC gives the NT window as 9–12 weeks; use Core Rad's **11–14 weeks (CRL 45–85 mm)**.
+> **NT ≥3 mm = think trisomy 21** (or another aneuploidy). Don't confuse it with the **nuchal fold**, a second-trimester measurement that is abnormal at **≥6 mm**. CTC gives the NT window as 9–12 weeks; Core Rad gives **11–14 weeks (CRL 45–85 mm)**.
 
 ### Prosencephalon and rhombencephalon
 By **8 weeks** the forebrain (prosencephalon) and hindbrain (rhombencephalon) can be told apart. Both are hypoechoic, and the **rhombencephalon is much more prominent**, appearing as a cystic space in the posterior head. **Absence of these structures may be the earliest sign of anencephaly.**
@@ -610,7 +609,7 @@ By **8 weeks** the forebrain (prosencephalon) and hindbrain (rhombencephalon) ca
 > Normal rhombencephalon: grayscale ultrasound of an embryo (calipers) shows a normal hypoechoic/anechoic rhombencephalon (arrow). <span class="fig-src">Core Radiology, p. 338</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Two normal findings that are classic distractors:** the **cystic rhombencephalon** (6–8 weeks) is normal; **don't call it Dandy-Walker**. **Physiologic midgut herniation** into the cord base (9–11 weeks, CTC; standard teaching says it should be back by about 12 weeks) is normal; **don't call it an omphalocele**.
+> **Two normal findings:** the **cystic rhombencephalon** (6–8 weeks) is normal; **don't call it Dandy-Walker**. **Physiologic midgut herniation** into the cord base (9–11 weeks, CTC; standard teaching says it should be back by about 12 weeks) is normal; **don't call it an omphalocele**.
 
 ---
 
@@ -641,4 +640,4 @@ By **8 weeks** the forebrain (prosencephalon) and hindbrain (rhombencephalon) ca
 
 ---
 
-← [[GU - Endocrine tumor syndromes|3.18 Endocrine tumor syndromes]] · [[Textbook/index|Contents]] · [[Textbook/04 Obstetrics/index|Chapter 4]] · [[OB - Second and third trimesters|4.2 Second and third trimesters]] →
+← [[GU - Endocrine tumor syndromes|3.18 Endocrine tumor syndromes]] · [[Textbook/index|Contents]] · [[Textbook/04 Obstetrics/index|Chapter 4]] · [[OB - First trimester pregnancy - Questions|Practice questions]] · [[OB - Second and third trimesters|4.2 Second and third trimesters]] →

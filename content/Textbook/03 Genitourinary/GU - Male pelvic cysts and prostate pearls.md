@@ -12,9 +12,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 16 of 18*
 
-← [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] →
+← [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male pelvic cysts and prostate pearls - Questions|Practice questions]] · [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CTC1 - Reproductive#9 Misc Male / Scrotum|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CTC1 - Reproductive#9 Misc Male / Scrotum|CTC]] · Questions: [[GU - Male pelvic cysts and prostate pearls - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Male pelvic cyst: first decide midline or lateral.** Midline = utricle, Müllerian duct, or ejaculatory duct cyst. Lateral = seminal vesicle cyst or a diverticulum of the vas ampulla.
@@ -36,7 +36,7 @@ cssclasses: [textbook, sys-gu]
 *CTC pp. 402, 435–436*
 
 ### Embryology first
-Most male pelvic cysts are leftovers of one of three embryologic structures. Knowing which structure made which organ explains where each cyst sits and what it is associated with.
+Most male pelvic cysts are leftovers of one of three embryologic structures.
 
 > [!figure] Figure 161.1
 > ![[CTC1 p402 d2.jpg|520]]
@@ -80,7 +80,7 @@ A cyst in the expected position of one seminal vesicle, **lateral** to the midli
 > **Seminal vesicle cyst on MRI → look at the kidney on the same side.** An empty renal fossa makes it congenital (Zinner).
 
 ### Utricle cyst vs Müllerian duct cyst
-Both are midline Müllerian remnants and both can look like a simple cyst behind the prostatic urethra. They differ in shape, height and plumbing.
+Both are midline Müllerian remnants that can look like a simple cyst behind the prostatic urethra.
 
 <div class="tbl-cap"><b>Table 161.3</b> Utricle vs Müllerian duct cyst</div>
 
@@ -95,7 +95,7 @@ Both are midline Müllerian remnants and both can look like a simple cyst behind
 Both carry a very small, mostly case-report, risk of cancer arising in the cyst (endometrioid, clear cell, squamous).
 
 > [!pitfall] Pitfall · Crack the Core
-> A trick way to show a utricle cyst is on a **retrograde urethrogram**: contrast fills a small pouch off the back of the prostatic urethra. A Müllerian cyst would stay dark.
+> A utricle cyst can be shown on a **retrograde urethrogram**: contrast fills a small pouch off the back of the prostatic urethra. A Müllerian cyst would stay dark.
 
 ### Ejaculatory duct cyst
 A cyst along the course of an ejaculatory duct inside the prostate, from duct obstruction. Because it connects to the seminal tract it can contain **sperm**, and it presents with **infertility, low ejaculate volume or hematospermia**.
@@ -123,7 +123,7 @@ Symmetric, bilateral, tubular ("tram-track") calcification of the vasa deferenti
 *CTC pp. 433–434*
 
 ### Common, but usually not lethal
-Prostate cancer behaves a lot like low-grade breast cancer: very common, often found only because someone looked, and most men with it die of something else. When PSA screening became widespread, the number of diagnoses jumped, mostly low-grade disease that would never have caused harm.
+Prostate cancer is very common, often found only on screening, and most men with it die of something else. When PSA screening became widespread, the number of diagnoses jumped, mostly low-grade disease that would never have caused harm.
 
 *Crack the Core quotes about 1 in 6 men diagnosed and about 3% dying of it; current US estimates are closer to 1 in 8 diagnosed and roughly 1 in 40–45 dying of it.*
 
@@ -145,7 +145,7 @@ Prostate cancer behaves a lot like low-grade breast cancer: very common, often f
 *Crack the Core says screening starts at 50. Current US guidance (USPSTF) is a shared decision for men aged 55–69, starting earlier (40–45) for Black men and those with a strong family history.*
 
 ### Signal summary of prostate lesions
-One table that pulls together how the common prostate findings look across the three mpMRI ingredients.
+Common prostate findings across the three mpMRI sequences.
 
 <div class="tbl-cap"><b>Table 161.5</b> Prostate lesions across T2, ADC and contrast</div>
 
@@ -187,4 +187,4 @@ One table that pulls together how the common prostate findings look across the t
 
 ---
 
-← [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] →
+← [[GU - Renal vascular disease and renal odds and ends|3.15 Renal vascular disease and renal odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male pelvic cysts and prostate pearls - Questions|Practice questions]] · [[GU - Gender-affirming surgery|3.17 Gender-affirming surgery]] →

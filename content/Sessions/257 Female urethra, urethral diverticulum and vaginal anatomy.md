@@ -7,146 +7,118 @@ id: M094
 system: GU
 topics: ["Female urethra", "Vagina anatomy and imaging"]
 parts: [B180, B181]
-minutes: 11
+minutes: 8
 knowledge: "[[GU - Female genitourinary system]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Female urethra, urethral diverticulum and vaginal anatomy
+# GU: Female urethra, urethral diverticulum, vaginal anatomy
 
-⏱ about 11 minutes · Session 257 of 398 · Tue Dec 14, 2027 · Full notes: [[GU - Female genitourinary system#1. Female urethra|Female urethra]] · [[GU - Female genitourinary system#2. Vagina anatomy and imaging|Vagina anatomy]]
+Session 257 of 398 · Tue Dec 14, 2027 · ~8 min · Notes: [[GU - Female genitourinary system#1. Female urethra|Female urethra]] · [[GU - Female genitourinary system#2. Vagina anatomy and imaging|Vagina anatomy]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A 45-year-old woman has recurrent UTIs, dribbling after voiding and pain with intercourse. Axial (left) and coronal (right) T2-weighted MRI:
+**Case 1.** Axial (left) and coronal (right) T2 MRI.
 
 ![[CR p293 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the bright structure, and how is it shaped?
-2. What does the red arrow mark?
-3. What's the diagnosis?
-4. What two complications would you look for inside it?
+Bright structure and shape? Red arrow? Dx? Two complications inside it?
 
-> [!success]- Answer (tap to open)
-> **Female urethral diverticulum.**
-> 1. A **T2-bright, fluid-filled sac** (yellow arrows) wrapped around the urethra in a **U, or saddlebag**, shape. On the coronal view it looks like a lobulated bright focus at the urethra.
-> 2. The **normal, collapsed urethra**, sitting inside the curve of the diverticulum.
-> 3. **Urethral diverticulum**, which fits the classic symptoms: dribbling, dysuria and dyspareunia.
-> 4. **Stones**, from urine sitting still, and rarely **cancer**, usually adenocarcinoma. An enhancing solid part is the warning sign.
+> [!success]- Answer
+> **Female urethral diverticulum**
+> - Yellow arrows: T2-bright sac, **U/saddlebag** shape around urethra; coronal: lobulated bright focus
+> - Red arrow: normal collapsed urethra
+> - Classic triad: dribbling, dysuria, dyspareunia; recurrent UTIs
+> - Complications: **stones** (stasis); rarely **cancer** (usually adenocarcinoma) → enhancing solid part
 >
-> *Image: Core Radiology 2e, p. 293*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/female-urethral-diverticulum)
+> *CR 2e p293* · [Radiopaedia](https://radiopaedia.org/cases/female-urethral-diverticulum)
 
 ---
 
-## The one idea (about 1 min)
+## Female urethra
 
-The female urethra and lower vagina are best read as **anatomy plus glands**. Know where each gland sits (Skene beside the meatus, Bartholin behind and to the side of the introitus, Gartner remnants in the upper vagina), and the cysts and diverticula that come from them name themselves. **MRI is the test of choice** for the distal urethra and lower vagina, and the vagina's **thirds** decide where a tumor spreads.
+- Short; no named segments
+- Proximal ⅓ **urothelial**; distal ⅔ **squamous**
 
-> [!tip] Crack the Core
-> **Buzzword: saddlebag.** The classic history is **recurrent UTIs**, and about 60% of these patients also have stress incontinence.
-
----
-
-## The female urethra (about 3 min)
-
-The female urethra is **short and has no named segments**. Its upper third is lined by **urothelium** and the lower two thirds by **squamous** epithelium.
-
-### Urethral diverticulum
-
-- A paraurethral (Skene) gland gets infected, blocks, swells and finally ruptures into the urethra.
-- The result is a cyst that **communicates with the urethra**, typically off the **posterolateral wall of the mid-urethra**, often curving around it in a U shape.
-- Complications: **stones**, and rarely **cancer**.
+**Urethral diverticulum**
+- Women ≫ men
+- Skene (paraurethral) gland infection → obstruction → dilation → rupture into urethra
+- 3 Ds: dribbling (post-void), dysuria, dyspareunia; recurrent UTIs; stress incontinence common
+- MRI best: T2-bright cyst, **posterolateral mid-urethra**; U/saddlebag, may be circumferential
+- Stones; rarely cancer (adenocarcinoma) → enhancing solid component
 
 ![[CTC1 p399 d2 crop.jpg|520]]
 
-The diagram maps cell type onto the urethra: a tumor in a **diverticulum** is usually adenocarcinoma, one in the **prostatic urethra** is transitional cell, and one in the **bulbar or penile urethra** is squamous cell.
-*Image: Crack the Core Vol 1, p. 399*
+- Urethral cancer by site: diverticulum = **adenocarcinoma**; prostatic = **TCC**; bulbar/penile = **SCC**
+
+*CTC1 p399*
 
 > [!tip] Crack the Core
-> **Cancer arising in a urethral diverticulum is usually adenocarcinoma** (about 60%). That's the factoid they like.
+> Buzzword **saddlebag**; mid-urethra, posterolateral; recurrent UTIs; ~60% stress incontinence
+
+> [!tip] Crack the Core
+> Cancer in urethral diverticulum = **adenocarcinoma (~60%)**
 
 ---
 
-## Vagina anatomy and imaging (about 3 min)
+## Vagina anatomy and imaging
 
-Behind the urethra is the vagina: a **fibromuscular tube, 8 to 10 cm long, divided into thirds**.
+- 8–10 cm fibromuscular tube; vault with anterior, posterior, lateral **fornices**
+- **Posterior fornix** covered by peritoneum of pouch of Douglas
+- Support: levator ani, cardinal, pubocervical, uterosacral ligaments, perineal body
+- **Skene glands:** beside urethral meatus; homolog of **prostate**
+- **Bartholin glands:** posterolateral to introitus; homolog of **Cowper (bulbourethral) glands**
+- Arteries: vaginal, uterine, internal pudendal, middle rectal (all **internal iliac**); veins → internal iliac
+- **MRI** = modality of choice for distal urethra/vagina; vaginal gel can distend
 
-- At the top, the vault surrounds the cervix with **anterior, posterior and lateral fornices**.
-- The **posterior fornix** sits right against the peritoneum of the **pouch of Douglas**, which is why cul-de-sac fluid lies just behind it.
-- **Skene glands** beside the urethral meatus (the female counterpart of the **prostate**) and **Bartholin glands** posterolateral to the introitus (the counterpart of the **bulbourethral (Cowper) glands**).
-- Support: the **perineal body and levator ani**, with the cardinal (transverse cervical), pubocervical and uterosacral ligaments.
-- On MRI, gel placed in the vagina by the patient distends it and can sharpen the picture.
-
-> [!tip] Crack the Core
-> **Bartholin is below.** Bartholin structures lie below the pubic symphysis, back toward the anus; Gartner duct cysts lie above it in the upper vagina. Learn the glands now and the cysts become easy.
-
-### Lymph drainage by thirds
-
-| Part of vagina | First nodes |
+| Vagina | First nodes |
 | --- | --- |
-| Upper third | External iliac |
-| Middle third | Internal iliac and sacral |
-| Lower third | Superficial inguinal and perirectal |
-
-**Blood supply:** the vaginal, uterine, internal pudendal and middle rectal arteries, all from the **internal iliac**. The veins drain back to the internal iliac veins.
+| Upper ⅓ | External iliac |
+| Middle ⅓ | Internal iliac, sacral |
+| Lower ⅓ | Superficial inguinal, perirectal |
 
 > [!tip] Crack the Core
-> Location tells you the source of a vaginal metastasis too: **upper third, anterior wall** comes from the upper genital tract, and **lower third, posterior wall** comes from the GI tract. The uterus sits above and in front; the rectum below and behind.
+> Bartholin **below** the symphysis (posterior, near anus); Gartner **above** (anterolateral upper vagina)
+
+> [!tip] Crack the Core
+> Vaginal mets: upper ⅓ anterior wall → upper genital tract; lower ⅓ posterior wall → GI tract
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: bright structure at the urethra
 
-### A bright thing at the urethra
-
-Cover the right two columns and name each one from the image.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p293 fig1 crop.jpg\|240]] | **Urethral diverticulum, sagittal** | A round T2-bright sac at the urethra (arrow, left) that **doesn't enhance** after contrast (right). The large dark mass above is an incidental fibroid. |
-| ![[CTC1 p397 d1 crop.jpg\|240]] | **Urethral diverticulum, diagram** | Fluid pouch (arrow) off the back of the mid-urethra, squeezed between urethra and vagina. The classic conference view. |
-| ![[CR p295 fig3.jpg\|240]] | **Skene duct cyst** | A small bright cyst (yellow arrow) **beside the urethral opening**, below the pubic symphysis (red arrow). It does not wrap around the urethra. |
-| — | **Gartner duct cyst** | In the **anterolateral upper vagina, above** the symphysis. A Wolffian duct remnant, usually incidental. |
+| ![[CR p293 fig1 crop.jpg\|240]] | **Urethral diverticulum (sagittal)** | T2-bright sac (arrow), **no enhancement**; incidental fibroid above |
+| ![[CTC1 p397 d1 crop.jpg\|240]] | **Urethral diverticulum (diagram)** | Pouch off posterior mid-urethra, between urethra and vagina |
+| ![[CR p295 fig3.jpg\|240]] | **Skene duct cyst** | Beside meatus (yellow arrow), below symphysis (red arrow); doesn't wrap urethra |
+| — | **Gartner duct cyst** | Anterolateral upper vagina, **above** symphysis; Wolffian remnant; incidental |
 
-### The parts and their partners
-
-| Image | Structure | What gives it away |
-| --- | --- | --- |
-| — | **Skene (paraurethral) glands** | Paired glands **on either side of the urethral opening**. The female counterpart of the **prostate**; they make mucus at the meatus. |
-| — | **Bartholin glands** | Paired, pea-sized, **posterolateral to the vaginal opening**, part of the vulva. The counterpart of the male **bulbourethral (Cowper) glands**; they make lubricating fluid. |
-| — | **Posterior fornix** | The deepest recess behind the cervix, covered by peritoneum of the **rectouterine pouch**. |
-| — | **Perineal body and levator ani** | Part of the support system, with the cardinal, pubocervical and uterosacral ligaments. |
+*CR 2e pp293, 295; CTC1 p397*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- Where does a female urethral diverticulum most often arise?
-> **The posterolateral wall of the mid-urethra.** It often curves around the urethra in a U shape.
+> [!question]- Usual origin site of female urethral diverticulum?
+> Posterolateral wall, mid-urethra
 
-> [!question]- A known urethral diverticulum now has an enhancing nodule along its wall. What cancer is most likely?
-> **Adenocarcinoma.** It's the commonest cancer inside a urethral diverticulum.
+> [!question]- Diverticulum with new enhancing mural nodule. Likely cancer?
+> Adenocarcinoma
 
-> [!question]- What lining covers the upper third of the female urethra?
-> **Transitional (urothelial) epithelium.** The lower two thirds are squamous.
+> [!question]- Lining of proximal ⅓ female urethra?
+> Urothelial (transitional); distal ⅔ squamous
 
-> [!question]- A tumor in the lower third of the vagina spreads first to which nodes?
-> **Superficial inguinal and perirectal nodes.** The upper third drains to external iliac and the middle third to internal iliac and sacral nodes.
+> [!question]- Lower ⅓ vaginal tumor: first nodes?
+> Superficial inguinal, perirectal
 
-> [!question]- Which glands are the female homolog of the prostate?
-> **Skene (paraurethral) glands**, on either side of the urethral meatus.
+> [!question]- Female homolog of prostate?
+> Skene glands
 
-> [!question]- Which vaginal fornix touches the pouch of Douglas?
-> **The posterior fornix.** It is covered by the peritoneum of the rectouterine pouch.
-
----
-
-Want more? Read the full [[GU - Female genitourinary system#1. Female urethra|female urethra]] and [[GU - Female genitourinary system#2. Vagina anatomy and imaging|vagina anatomy]] sections, or go on to [[GU - Female genitourinary system#3. Benign vaginal cysts|benign vaginal cysts]].
+> [!question]- Fornix touching pouch of Douglas?
+> Posterior fornix

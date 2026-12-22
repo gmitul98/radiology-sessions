@@ -7,143 +7,164 @@ id: M129
 system: Breast
 topics: ["Role and technique and indications", "Background parenchymal enhancement and foci"]
 parts: [B007, B008]
-minutes: 15
+minutes: 11
 knowledge: "[[Breast - Breast MRI]]"
 done: false
 tags: [radiology/session, radiology/breast]
 ---
 
-# Breast: Breast MRI technique, indications, BPE, foci and masses
+# Breast: MRI technique, indications, BPE, foci, masses
 
-⏱ about 15 minutes · Session 181 of 398 · Wed Aug 25, 2027 · Full notes: [[Breast - Breast MRI#1. Role and technique|Role and technique]] · [[Breast - Breast MRI#2. Indications|Indications]] · [[Breast - Breast MRI#3. Background parenchymal enhancement and foci|BPE and foci]] · [[Breast - Breast MRI#4. Masses (BI-RADS MRI lexicon)|Masses]]
+Session 181 of 398 · Wed Aug 25, 2027 · ~11 min · Notes: [[Breast - Breast MRI#1. Role and technique|Role and technique]] · [[Breast - Breast MRI#2. Indications|Indications]] · [[Breast - Breast MRI#3. Background parenchymal enhancement and foci|BPE and foci]] · [[Breast - Breast MRI#4. Masses (BI-RADS MRI lexicon)|Masses]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A woman with a newly diagnosed cancer deep in the breast has a staging MRI. Axial post-contrast fat-suppressed image, patient prone:
+**Case 1.** Axial contrast-enhanced fat-suppressed breast MRI.
 
 ![[CR p404 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What do the yellow arrows show?
-2. What do the red arrows show, and what does it mean?
-3. Which two signs together suggest this?
-4. Why is MRI the right test for this question?
+Yellow arrows? Red arrows? Which two signs? Why MRI?
 
-> [!success]- Answer (tap to open)
-> **Pectoralis muscle invasion by breast cancer.**
-> 1. **Yellow:** a poorly marginated enhancing mass in the far back of the breast.
-> 2. **Red:** the **pectoralis muscle enhancing**, which it normally shouldn't. The tumor has grown into it.
-> 3. The **fat plane** between the tumor and the muscle is **gone**, and the **muscle itself enhances**. Look for both together.
-> 4. Staging MRI shows the **true extent** of disease: size, more foci, nodes and **chest wall invasion**, all of which change the surgery.
+> [!success]- Answer
+> **Pectoralis invasion by breast cancer**
+> - Yellow: ill-defined enhancing mass, far posterior breast
+> - Red: **pectoralis enhancing**
+> - Signs: lost fat plane + muscle enhancement (both)
+> - Staging MRI: true extent (size, extra foci, nodes, chest wall) → changes surgery
 >
-> *Image: Core Radiology 2e, p. 404*
+> *CR 2e p404*
 
 ---
 
-## The one idea (about 1 min)
+## Role and technique
 
-Breast MRI is the **most sensitive test for cancer**, and it gets that power from **dynamic contrast enhancement**, not from plain T1 or T2. It **adds to mammography rather than replacing it**, because it is **poor at microcalcifications**. Once you have the enhanced images, every enhancing thing gets sorted first by **size and form**: background, focus or mass.
+- Complements mammography; power = **dynamic contrast**, not plain T1/T2
+- Very high NPV; problem = benign/malignant overlap → lexicon morphology + kinetics
+- Weak for **microcalcifications** (mammo better)
+- **Prone**, dedicated breast coil, **both breasts**
+- Fat-sat T1 pre + dynamic post gad; fat sat essential
+- **Subtraction**: removes T1-bright ductal fluid/blood mimicking enhancement
+- MIP of subtractions = 3D overview; CAD angiomap colors kinetics
+
+> [!tip] Crack the Core
+> Fat sat is everything; failed fat sat = the one reasonable MRI technical recall (BI-RADS 0)
 
 ---
 
-## Role and technique (about 1 min)
+## Indications
 
-Technique in one breath: **prone, both breasts, dedicated breast coil**, fat-saturated T1 **before and repeatedly after gadolinium**, then **subtraction** images (so blood or proteinaceous fluid that is already bright on T1 isn't mistaken for enhancement) and a **MIP** for the overview.
-
-## Indications (about 2 min)
-
-> [!tip] Crack the Core
-> The **number one reason** for breast MRI is **screening high-risk women**. Others to recognize on a list: extent of a new cancer, axillary metastasis with an unknown primary, a diagnostic dilemma, and suspected silicone implant rupture.
-
-### Numbers worth keeping
-- **Multifocal** (same quadrant) or **multicentric** (more than one quadrant) disease may turn a lumpectomy into a mastectomy.
-- MRI measures tumor size closest to pathology; mammography and ultrasound **underestimate** it.
-- Enhancement around a lumpectomy bed can be normal **up to 18 months**; anything new or later than that is suspicious.
+- **High-risk screening**: lifetime risk ≥20%; BRCA1/2 50–85%; young chest radiation; occult ca 2–5%
+- **Staging**: multifocal (1 quadrant, 1–20%), multicentric (>1 quadrant, 2–24%, → mastectomy); size closest to path (mammo/US underestimate); nodes; chest wall (lost fat plane + muscle enhancement)
+- Contralateral ca: mammo 0.1–2% vs MRI 3–5%
+- **Residual/recurrent**: positive margins → nodular enhancement around cavity; post-lumpectomy enhancement normal ≤18 mo; later or new = suspicious
+- **Neoadjuvant chemo**: response after 1–2 cycles; kinetics change (washout may disappear); residual extent
+- **Problem solving**: only after full mammo/US workup
+- **Axillary mets, unknown primary**
+- **Implants**: silicone rupture, **no gad** → no cancer eval; saline → no MRI
 
 > [!tip] Crack the Core
-> The risk model you should **not** use to decide on MRI screening is **Gail**, because it leaves out detailed family history; **Tyrer-Cuzick** is the safer answer. Crack the Core quotes chest radiation of about 20 Gy as high risk, *but current ACR guidance counts 10 Gy or more before age 30*.
+> #1 indication = high-risk screening; also extent of new ca, unknown primary, dilemma, silicone rupture
+
+> [!tip] Crack the Core
+> Don't use **Gail** (ignores detailed family history); Tyrer-Cuzick best. CTC: ~20 Gy chest RT = high risk; ACR: ≥10 Gy before 30
 
 ---
 
-## BPE, foci and masses (about 3 min)
+## BPE and foci
 
-With the indication settled, the reading starts by sorting what enhances:
-- **Background parenchymal enhancement (BPE):** normal glandular tissue lighting up under hormonal influence. Graded minimal, mild, moderate or marked on the **first post-contrast** series.
-- **Focus:** a dot **under 5 mm**, too small to describe further.
-- **Mass:** a 3D lesion **5 mm or larger** that pushes tissue aside; described by **shape, margin and internal enhancement**.
+- **BPE**: normal hormonal enhancement; minimal/mild/moderate/marked on **first post-contrast**
+- Posterior + upper outer; peak **luteal**; scan **days 7–14**
+- Tamoxifen ↓ BPE (rebound after stopping)
+- **Focus**: <5 mm dot, no mass effect, no pre-contrast correlate
+- Multiple bilateral foci = BPE, benign
+- Isolated conspicuous focus: may be BI-RADS 3; washout/suspicious feature → **call it a mass**
 
 > [!tip] Crack the Core
-> Expect the question **"when should the MRI be scheduled?"** Answer: **days 7 to 14** of the cycle (follicular phase), when BPE is lowest. BPE is graded on the first post-contrast images.
+> BPE graded on first post-contrast; schedule days 7–14 (follicular)
 
-Shape uses the same words as mammography and ultrasound:
+> [!tip] Crack the Core
+> Foci ~2–3% malignant; biopsy if different, ill-defined or washout; solitary persistent focus on baseline → BI-RADS 3
+
+---
+
+## Masses
+
+- ≥5 mm, 3D, displaces tissue; shape, margin, internal enhancement (+ T2)
+- **Shape**: round, oval, irregular (suspicious)
 
 ![[CR p407 fig1.jpg|520]]
 
-*Round, oval (a few gentle lobulations allowed) and irregular. Irregular is the suspicious one. Core Radiology 2e, p. 407.*
+- Round, oval, irregular: cartoon + MRI
 
-### Why margin matters most
-**Margin is the strongest single predictor of cancer on MRI.** Judge it on the **early** post-contrast images, before the surrounding tissue fills in and blurs the edge. Note that on MRI "irregular" is used for **both shape and margin**.
+*CR 2e p407*
 
-**Rim enhancement traps:** an **inflamed cyst** and **fat necrosis** can also show a rim, though the rim still counts as suspicious until explained.
+- **Margin = most predictive**: circumscribed (benign) vs irregular, spiculated
+- Spiculated → ca 84–91%
+- MRI "irregular" = shape **and** margin (mammo: shape only)
+- Judge on **early** post-contrast (later blurred)
+- **Internal**: homogeneous (either); heterogeneous (suspicious); **rim** (up to 84% malignant; 16% of cancers; pitfalls inflamed cyst, fat necrosis); **dark septations** (>95% PPV fibroadenoma)
+- Hyalinized FA (older) may barely enhance
+- ILC may not enhance → negative MRI doesn't exclude
+
+| | Fibroadenoma | IDC | DCIS |
+| --- | --- | --- | --- |
+| Finding | Mass | Mass | NME |
+| Shape/margin | Round/oval, circumscribed | Irregular, spiculated | Linear/segmental |
+| Internal | Homogeneous, dark septations | Heterogeneous, rim | Clumped, clustered ring |
+| T2 | Bright | Usually not | — |
+| Kinetics | Type I | Type III | Often unhelpful |
 
 > [!tip] Crack the Core
-> Some descriptors have been **retired** and now appear only as wrong answers: "smooth" margin, "enhancing internal septations", "central enhancement". The live term is **dark (non-enhancing) internal septations**, and it means fibroadenoma.
+> Retired: "smooth" margin, "enhancing internal septations", "central enhancement". Live term: dark internal septations = FA
+
+> [!tip] Crack the Core
+> Irregular, spiculated, heterogeneous, rim → biopsy; kinetics can't rescue
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: indication
 
-### What was the MRI for?
-
-Cover the right two columns and name the indication.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p404 fig2.jpg\|240]] | **Staging: chest wall invasion** | Sagittal view of the unknown case's patient: mass against the chest wall, fat plane lost, **pectoralis enhancing** (red arrows). |
-| ![[CR p405 fig1.jpg\|240]] | **Surveillance: new second primary** | One-breast study after a **mastectomy on the other side**; a **new small enhancing mass** with irregular margins (arrows). |
-| — | **High-risk screening** | **Lifetime risk 20% or more**, BRCA carrier, or chest radiation when young. MRI finds a hidden cancer in 2 to 5%. |
-| — | **Unknown primary** | **Axillary metastasis** with a normal mammogram and ultrasound; MRI hunts for the occult breast cancer. |
-| — | **Silicone implant check** | **No gadolinium**, so it looks for **rupture only**, not cancer. Saline implants don't need MRI. |
+| ![[CR p404 fig2.jpg\|240]] | **Chest wall invasion** | Sagittal; lost fat plane, enhancing pectoralis |
+| ![[CR p405 fig1.jpg\|240]] | **Contralateral second primary** | Post-mastectomy, new irregular enhancing mass |
+| — | **High-risk screen** | ≥20%, BRCA, young chest RT |
+| — | **Unknown primary** | Axillary met, negative mammo/US |
+| — | **Silicone implant** | No gad; rupture only |
 
-*Images: Core Radiology 2e, pp. 404–405.*
+## Lookalikes: benign vs biopsy
 
-### Benign or biopsy?
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **BPE** | Symmetric, both breasts, often **posterior and upper outer**; strongest in the **luteal phase**; less on **tamoxifen**. Normal. |
-| — | **Multiple bilateral foci** | Scattered dots in both breasts: part of the background, benign. A lone focus that **looks different or washes out** is treated as a mass. |
-| ![[CTC2 p504 d1 crop.jpg\|240]] | **Fibroadenoma** (left panel) | Bright oval mass; the inset shows a **dark, non-enhancing internal septation**, which has over 95% PPV. |
-| ![[CR p407 fig2.jpg\|240]] | **Suspicious mass** | Top: margins. **Spiculated** is malignant in 84 to 91%. Bottom: internal patterns. **Rim** enhancement is highly suspicious; **dark septations** favor fibroadenoma. |
+| — | **BPE** | Symmetric, posterior/UOQ, luteal |
+| — | **Bilateral foci** | Scattered; benign |
+| ![[CTC2 p504 d1 crop.jpg\|240]] | **Fibroadenoma** (left) | Bright oval, dark septation |
+| ![[CR p407 fig2.jpg\|240]] | **Margins/internal patterns** | Spiculated, rim = suspicious; dark septations = FA |
 
-*Images: Crack the Core Vol 2, p. 504; Core Radiology 2e, p. 407.*
-
----
-
-## Check yourself (about 3 min)
-
-> [!question]- A woman with a palpable axillary adenocarcinoma metastasis has a normal mammogram and breast ultrasound. Next step?
-> **Contrast-enhanced breast MRI**, to find the hidden breast primary.
-
-> [!question]- A woman with silicone implants wants one MRI to check for rupture and for cancer. Can the implant protocol do both?
-> **No.** The implant protocol has no gadolinium and can't assess for cancer; that needs a separate contrast study.
-
-> [!question]- Why must breast MRI include subtraction images?
-> Fluid or blood in ducts can be **bright on T1 before contrast**; subtracting the pre-contrast images keeps it from looking like enhancement.
-
-> [!question]- Patchy symmetric enhancement in both breasts, worst posteriorly and upper outer, on a study done on cycle day 24. What is it?
-> **Background parenchymal enhancement**, at its peak in the luteal phase. Repeat in **days 7 to 14** if it limits the read.
-
-> [!question]- A 4 mm isolated dot of enhancement shows washout on manually placed kinetics. Focus or mass?
-> **Treat it as a mass** and work it up. Washout or any suspicious feature overrides the size rule.
-
-> [!question]- A BRCA1 carrier has a new 9 mm round mass with spiculated margins and a persistent (type I) curve. BI-RADS?
-> **BI-RADS 4, biopsy.** Spiculation is the most predictive feature, and a benign curve can't rescue it.
+*CR 2e pp404–407; CTC2 p504*
 
 ---
 
-Want more? Read the full [[Breast - Breast MRI#2. Indications|indications]] and [[Breast - Breast MRI#4. Masses (BI-RADS MRI lexicon)|MRI mass lexicon]] sections, or go on to [[Breast - Breast MRI#5. Non-mass enhancement (NME)|non-mass enhancement]].
+## Check yourself
+
+> [!question]- Axillary adenocarcinoma met, normal mammo/US. Next?
+> Contrast breast MRI for occult primary
+
+> [!question]- Silicone implant protocol for rupture + cancer?
+> No; no gad → rupture only
+
+> [!question]- Why subtraction?
+> T1-bright ductal fluid/blood mimics enhancement
+
+> [!question]- Symmetric posterior/UOQ enhancement, cycle day 24?
+> BPE (luteal peak); repeat days 7–14
+
+> [!question]- 4 mm isolated dot with washout. Focus or mass?
+> Treat as mass
+
+> [!question]- 9 mm round spiculated mass, type I curve. Management?
+> Biopsy; spiculation overrides benign curve

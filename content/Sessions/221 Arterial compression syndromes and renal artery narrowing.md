@@ -7,168 +7,149 @@ id: M192
 system: Vascular
 topics: ["Arterial compression syndromes", "Renal arteries"]
 parts: [B769, B770]
-minutes: 13
+minutes: 9
 knowledge: "[[Vascular - Mesenteric and pelvic vessels]]"
 done: false
 tags: [radiology/session, radiology/vascular]
 ---
 
-# Vascular: Arterial compression syndromes and renal artery narrowing
+# Vascular: Arterial compression syndromes, renal artery narrowing
 
-⏱ about 13 minutes · Session 221 of 398 · Thu Oct 21, 2027 · Full notes: [[Vascular - Mesenteric and pelvic vessels#5. Arterial compression syndromes|Compression syndromes]] · [[Vascular - Mesenteric and pelvic vessels#6. Renal arteries|Renal arteries]]
+Session 221 of 398 · Thu Oct 21, 2027 · ~9 min · Notes: [[Vascular - Mesenteric and pelvic vessels#5. Arterial compression syndromes|Compression syndromes]] · [[Vascular - Mesenteric and pelvic vessels#6. Renal arteries|Renal arteries]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A thin 28-year-old woman has crampy pain after meals and has lost weight. Sagittal CTA:
+**Case 1.** Sagittal CTA.
 
 ![[CTC2 p325 d1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which vessel is narrowed, and what shape is the narrowing?
-2. What is the diagnosis?
-3. In which phase of breathing does it get worse?
-4. How is it treated?
+Vessel, shape? Dx? Breathing phase? Rx?
 
-> [!success]- Answer (tap to open)
-> **Median arcuate ligament syndrome (MALS, Dunbar syndrome).**
-> 1. The **celiac trunk** origin (arrow) is pushed down and kinked into a **hook**, with dilation just beyond it.
-> 2. The ligament, a band of the diaphragmatic crura, is squeezing the celiac artery.
-> 3. **Expiration** makes it worse, so inspiration/expiration CTA or MRA grades it.
-> 4. **Surgical release of the ligament.** Angioplasty fails and a stent gets crushed.
+> [!success]- Answer
+> **Median arcuate ligament syndrome (Dunbar)**
+> - Celiac origin pressed down, **hooked** (arrow); post-stenotic dilation
+> - Ligament (part of crura) compresses celiac
+> - Worse on **expiration** → dynamic insp/exp CTA/MRA
+> - Rx: **surgical release**; PTA fails, stents crushed
 >
-> *Image: Crack the Core Vol 2, p. 325*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/median-arcuate-ligament-syndrome-10)
+> *CTC2 p325* · [Radiopaedia](https://radiopaedia.org/cases/median-arcuate-ligament-syndrome-10)
 
-### Case 2
-
-A 34-year-old woman has new, hard-to-control hypertension. MIP image from an abdominal MRA:
+**Case 2.** MIP, abdominal MRA.
 
 ![[CR p568 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What do the renal arteries look like at the arrows?
-2. Which part of the artery is involved, and which part is spared?
-3. Name the diagnosis.
-4. How is it treated?
+Renal arteries? Segment involved/spared? Dx? Rx?
 
-> [!success]- Answer (tap to open)
-> **Fibromuscular dysplasia (medial fibroplasia).**
-> 1. Both renal arteries are **beaded**: short narrowings alternating with small bulges.
-> 2. The **mid** segments are hit; the **ostia are normal**. That location argues against atherosclerosis.
-> 3. FMD is non-inflammatory and non-atherosclerotic, mostly in **young to middle-aged women**, and bilateral in about two-thirds.
-> 4. **Angioplasty alone, no stent.** Stents make later re-treatment harder and narrow inside.
+> [!success]- Answer
+> **FMD, medial fibroplasia**
+> - Bilateral **beaded** renal arteries (arrows)
+> - Mid segments; **ostia spared** → not atherosclerosis
+> - Non-inflammatory, non-atherosclerotic; young–middle-aged women; bilateral ~2/3
+> - Rx: **angioplasty alone, no stent**
 >
-> *Image: Core Radiology 2e, p. 568*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/59558)
+> *CR 2e p568* · [Radiopaedia](https://radiopaedia.org/cases/59558)
 
 ---
 
-## The one idea (about 1 min)
+## Arterial compression syndromes
 
-A narrowed abdominal vessel is explained by **two questions: what is squeezing it, and where along it is the narrowing?** Outside pressure from a normal neighbor gives the compression syndromes. Disease in the wall gives renal artery stenosis, and the **site along the artery plus the patient** names the cause.
+| | MALS | SMA syndrome | Nutcracker |
+| --- | --- | --- | --- |
+| Squeezed | Celiac artery | Duodenum (D3) | Left renal vein |
+| By | Median arcuate ligament | SMA vs aorta | SMA vs aorta (aorta vs spine if retroaortic) |
+| Patient | Young thin woman | Thin, weight loss, burns | Woman 30s–40s |
+| Sign | Hooked celiac, worse expiration | Angle under 22°, distance under 8 mm, dilated stomach/duodenum | Narrow LRV, dilated upstream, gonadal collaterals |
+
+- Most mild celiac compression asymptomatic
+- MALS CTA: GDA–SMA collaterals
+- SMA syndrome normal: angle 28–65°, distance 10–34 mm
+- May-Thurner: left CIV under right CIA
 
 > [!tip] Crack the Core
-> The MALS buzzword is a **hooked celiac that worsens on expiration**. The enlarged pancreaticoduodenal collaterals can even form **aneurysms**. The fix is **surgery**, not a balloon.
-
----
-
-## Arterial compression syndromes (about 2 min)
-
-Four syndromes, one theme: a **normal structure pinches a neighbor**. Name **what is squeezed** and **what is doing the squeezing**, and the diagnosis follows.
-
-- Celiac artery under the arcuate ligament = **MALS**.
-- Duodenum between SMA and aorta = **SMA syndrome**.
-- Left renal vein between SMA and aorta = **nutcracker**.
-- Left common iliac vein under the right common iliac artery = **May-Thurner**.
-
-Most people with mild celiac compression never have symptoms; only call it a syndrome when the story fits.
-
-### The pair people mix up, SMA syndrome vs nutcracker
+> MALS: hooked celiac, worse on expiration; pancreaticoduodenal collaterals may form **aneurysms**; Rx surgical
 
 ![[CTC2 p328 d3 crop.jpg|520]]
 
-> **Crack the Core, p. 328:** both the left renal vein (upper circle) and the duodenum (lower circle) pass through the same gap under the SMA. Pinch the vein and you get **nutcracker**; pinch the bowel and you get **SMA syndrome**.
+- LRV (upper circle) and duodenum (lower circle) share aortomesenteric space → nutcracker vs SMA syndrome
+
+*CTC2 p328*
 
 > [!tip] Crack the Core
-> SMA syndrome needs more than a tight angle: the **stomach and first two parts of the duodenum must be dilated**. Treat with nutrition first; operate only if that fails.
+> SMA syndrome also needs **dilated stomach + D1–D2**; nutrition first, surgery if fails
 
 ---
 
-## Renal arteries (about 2 min)
+## Renal arteries
 
-From the gap under the SMA, follow the renal arteries out to the kidneys. **Where along the renal artery is the narrowing?**
+| | Atherosclerosis | FMD | NF1 |
+| --- | --- | --- | --- |
+| Patient | Older, risk factors | Young/middle-aged woman | Child, HTN |
+| Site | Ostium/proximal | **Mid–distal** | Ostium |
+| Look | Focal plaque | **String of beads** | Smooth ostial narrowing |
+| Rx | Medical ± stent | **PTA, no stent** | PTA or surgery |
 
-- **Ostium/proximal, older patient with vascular risk factors:** atherosclerosis, about 75% of RAS in adults. Chronic stenosis causes hypertension.
-- **Mid to distal, young woman:** FMD.
-- **Ostium, child with hypertension:** NF1 (wall dysplasia), which can mimic Takayasu.
+- Atherosclerosis ~75% of adult RAS; chronic → HTN
+- Stent + PTA patency better than PTA; CTC: medical first (CORAL)
+- FMD: medial fibroplasia (beads) vs **intimal** (children, smooth focal); SCAD link
+- NF1: wall dysplasia; mimics Takayasu (CR: most common pediatric RAS)
 
 ![[CTC2 p329 d1.jpg|520]]
 
-> **Crack the Core, p. 329:** three kidneys side by side. NF1 narrows the very **ostium**, atherosclerosis the **proximal** artery, and FMD the **distal** artery with its beads.
+- NF1 → ostium; atherosclerosis → proximal; FMD → distal
+
+*CTC2 p329*
 
 > [!tip] Crack the Core
-> **Renovascular hypertension in a young woman means FMD** until proven otherwise. If you find it, CTC suggests a **head-to-pelvis CTA** to look for FMD elsewhere and for hidden aneurysms.
+> Renovascular HTN in young woman = **FMD**; then head-to-pelvis CTA for other FMD, aneurysms
 
 > [!tip] Crack the Core
-> Doppler numbers for RAS: **peak systolic velocity over 180 cm/s** and a **renal-to-aortic ratio over 3.5** (some use 3.0).
+> RAS Doppler: PSV over 180 cm/s; renal:aortic ratio over 3.5 (some 3.0)
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: things that get squeezed
 
-### Things that get squeezed
-
-Cover the right two columns and name each one, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **MALS** | Case 1: celiac origin hooked downward, worse breathing out; young thin woman. |
-| — | **SMA syndrome** | Duodenum (3rd part) trapped; aortomesenteric **angle under 22°** and **distance under 8 mm**, plus a **dilated stomach and proximal duodenum**. Thin kids, burn patients, big weight loss. |
-| ![[CTC2 p328 d4 crop.jpg\|240]] | **Nutcracker** | **Left renal vein** narrowed between SMA and aorta, swollen upstream, with a gonadal collateral (arrow). Flank pain and hematuria. |
-| ![[CR p573 fig1.jpg\|240]] | **May-Thurner** | Right common iliac artery (red arrow) crossing the left iliac vein at the confluence (yellow arrow); left leg DVT. |
+| — | **MALS** | Hooked celiac, worse on expiration |
+| — | **SMA syndrome** | D3 trapped; angle under 22°, distance under 8 mm; dilated stomach/duodenum |
+| ![[CTC2 p328 d4 crop.jpg\|240]] | **Nutcracker** | LRV squeezed by SMA/aorta; collateral (arrow); flank pain, hematuria |
+| ![[CR p573 fig1.jpg\|240]] | **May-Thurner** | Right CIA (red) crossing iliac venous confluence (yellow) |
 
-*Images: Crack the Core Vol 2, p. 328; Core Radiology 2e, p. 573.*
+## Lookalikes: renal artery narrowing
 
-### Renal artery narrowing
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Atherosclerotic RAS** | Focal plaque at the **ostium or first centimeter**; older smoker. Stent beats balloon alone, though CTC favors medical therapy first (CORAL). |
-| — | **FMD, medial fibroplasia** | Case 2: mid-distal **string of beads**, ostium spared. |
-| — | **FMD, intimal fibroplasia** | Rarer; **children**; a **smooth focal** stenosis instead of beads. |
-| — | **NF1** | Child with high blood pressure; smooth **ostial** narrowing from a dysplastic wall. |
-| — | **Renal AVF** | Not a stenosis: big feeding artery and **renal vein filling in the arterial phase**. Usually after biopsy or trauma; many close on their own. |
+| — | **Atherosclerotic RAS** | Ostial/proximal plaque; older |
+| — | **FMD, medial** | Mid–distal beads; ostium spared |
+| — | **FMD, intimal** | Child; smooth focal stenosis |
+| — | **NF1** | Child; smooth ostial narrowing |
+| — | **Renal AVF** | Big feeder, **early renal vein filling**; post-biopsy/trauma; most close spontaneously |
+
+*CTC2 p328; CR 2e p573*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 30-year-old woman has postprandial pain. Sagittal CTA shows a hooked celiac origin that tightens on expiration. Should IR place a stent?
-> **No.** It is **MALS**, and the ligament crushes stents; the treatment is **surgical release**.
+> [!question]- Young woman, postprandial pain; hooked celiac tightening on expiration. Stent?
+> No; MALS → surgical release
 
-> [!question]- A burn patient who lost a lot of weight is vomiting. The aortomesenteric angle is 15° and the distance 6 mm, with a dilated duodenal bulb. Diagnosis?
-> **SMA (Wilkie) syndrome**; the fat pad that normally props the SMA open is gone.
+> [!question]- Burn patient, vomiting; angle 15°, distance 6 mm, dilated duodenum?
+> SMA (Wilkie) syndrome
 
-> [!question]- What is compressed in each: MALS, SMA syndrome, nutcracker?
-> **Celiac artery, third part of the duodenum, left renal vein.** The last two share the space between SMA and aorta.
+> [!question]- Compressed structure: MALS, SMA syndrome, nutcracker?
+> Celiac; D3; left renal vein
 
-> [!question]- A 35-year-old woman has beading of the mid-to-distal renal arteries on both sides with normal ostia. Angioplasty or stent?
-> **Angioplasty without a stent.** It is FMD; blood pressure improves in nearly everyone after balloon alone.
+> [!question]- Woman, bilateral mid–distal renal beading, normal ostia. PTA or stent?
+> PTA alone (FMD)
 
-> [!question]- A 70-year-old smoker has a tight stenosis right at the renal artery origin. Most likely cause?
-> **Atherosclerosis**, which favors the ostium and proximal segment.
+> [!question]- Older smoker, tight stenosis at renal origin?
+> Atherosclerosis
 
-> [!question]- After a renal biopsy, the arterial phase CT shows early filling of the renal vein. What happened, and what usually comes next?
-> **An acquired AV fistula.** Most close by themselves; embolize if it causes hematuria or bleeding.
-
----
-
-Want more? Read the full [[Vascular - Mesenteric and pelvic vessels#5. Arterial compression syndromes|compression syndromes]] and [[Vascular - Mesenteric and pelvic vessels#6. Renal arteries|renal arteries]] sections, the venous squeezes in [[Vascular - Mesenteric and pelvic vessels#8. Abdominal and pelvic veins|abdominal and pelvic veins]], or the Doppler side in [[Vascular - Vascular ultrasound#4. Renal artery stenosis|renal artery stenosis on ultrasound]].
+> [!question]- After renal biopsy, early renal vein filling in arterial phase?
+> Acquired AVF; most close; embolize if hematuria/bleeding

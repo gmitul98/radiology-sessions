@@ -7,248 +7,207 @@ id: M385
 system: Peds
 topics: ["Osteochondroses and tibial bowing", "Periosteal reaction in an infant", "Miscellaneous"]
 parts: [B628, B629, B630]
-minutes: 18
+minutes: 13
 knowledge: "[[Peds - Pediatric musculoskeletal]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: Osteochondroses, bowing, infant periosteal reaction and odds and ends
+# Peds: Osteochondroses, bowing, infant periosteal reaction, odds and ends
 
-⏱ about 18 minutes · Session 343 of 398 · Tue Apr 18, 2028 · Full notes: [[Peds - Pediatric musculoskeletal#11. Osteochondroses and tibial bowing|Osteochondroses and bowing]] · [[Peds - Pediatric musculoskeletal#12. Periosteal reaction in an infant|Infant periosteal reaction]] · [[Peds - Pediatric musculoskeletal#13. Miscellaneous|Miscellaneous]]
+Session 343 of 398 · Tue Apr 18, 2028 · ~13 min · Notes: [[Peds - Pediatric musculoskeletal#11. Osteochondroses and tibial bowing|Osteochondroses and bowing]] · [[Peds - Pediatric musculoskeletal#12. Periosteal reaction in an infant|Infant periosteal reaction]] · [[Peds - Pediatric musculoskeletal#13. Miscellaneous|Miscellaneous]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A heavy 2½-year-old who walked at 9 months has worsening bowed legs. Standing frontal radiograph of both legs:
+**Case 1.** Frontal radiograph, both legs.
 
 ![[CR p1180 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the bowing: at the knee joint, or in the bone below it?
-2. What do the arrows show?
-3. Diagnosis, and which form?
-4. How does physiologic bowing differ?
+Where is the bend? Arrows? Dx and form? Vs physiologic?
 
-> [!success]- Answer (tap to open)
-> **Infantile Blount disease (tibia vara).**
-> 1. In the **proximal tibial metaphysis**, not at the joint.
-> 2. The **inner parts of both upper tibial metaphyses slope down** (arrows). Later they can sink further and grow a beak.
-> 3. The **infantile** form: about 2–3 years, early walking and obesity, usually **both sides**. The adolescent form (about 12) is usually one-sided.
-> 4. Physiologic bowing is a **smooth, symmetric** outward curve of the whole leg at **18 months to 2 years**, with normal metaphyses, and it fades.
+> [!success]- Answer
+> **Infantile Blount disease (tibia vara)**
+> - Varus at proximal tibial metaphysis, not knee joint
+> - Medial proximal tibial metaphyses slope down (arrows); later depression + beak
+> - Infantile (~2–3 y): early walking, obesity, bilateral; adolescent (~12): unilateral
+> - Physiologic: smooth symmetric lateral bowing 18 mo–2 y, resolves
 >
-> *Image: Core Radiology 2e, p. 1180*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/blount-disease-16)
+> *CR 2e p1180* · [Radiopaedia](https://radiopaedia.org/cases/blount-disease-16)
 
-### Case 2
-
-A 2-week-old in the cardiac ICU waiting for heart surgery has a film of the thigh. Frontal radiograph of the femur:
+**Case 2.** Child with congenital heart disease. Frontal femur radiograph.
 
 ![[CR p1181 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What runs along the shaft (arrows)?
-2. Is it aggressive or smooth, one-sided or symmetric?
-3. What is the likely cause in this baby?
-4. Why can't you call it physiologic?
+Arrows? Pattern? Cause? Why not physiologic?
 
-> [!success]- Answer (tap to open)
-> **Periosteal reaction from prostaglandin therapy.**
-> 1. A thin layer of **new bone** lifted along both sides of the femoral shaft.
-> 2. **Smooth and symmetric**, along the **diaphysis**.
-> 3. Babies kept on **prostaglandin E1 or E2 to hold the ductus open** for congenital heart disease get this, because the drug damps osteoclast activity. Look for sternotomy wires on the chest film.
-> 4. Physiologic new bone does not appear **before 1 month**; it shows up at about 1–4 months. This baby is too young, and the heart unit gives a better explanation.
+> [!success]- Answer
+> **Prostaglandin periosteal reaction**
+> - Symmetric periosteal new bone along femoral diaphysis
+> - PGE1/E2 keeps ductus open; reduces osteoclast activity
+> - Chest film clue: sternotomy wires
+> - Physiologic new bone never before 1 month
 >
-> *Image: Core Radiology 2e, p. 1181*
+> *CR 2e p1181*
 
-### Case 3
-
-A 3-week-old holds her head tilted to one side. Ultrasound of both sides of the neck, right and left:
+**Case 3.** Bilateral neck ultrasound.
 
 ![[CR p1182 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Which side is abnormal, and what structure is involved (arrow)?
-2. What is the diagnosis?
-3. Which way does the head tilt and the chin point?
-4. How is it treated?
+Abnormal side, structure? Dx? Head tilt, chin? Treatment?
 
-> [!success]- Answer (tap to open)
-> **Fibromatosis colli.**
-> 1. The **left sternocleidomastoid** is swollen into a smooth spindle shape; the right is normal.
-> 2. A benign, idiopathic enlargement of the SCM in a newborn that causes **torticollis**. On real-time scanning the swelling moves with the muscle.
-> 3. The short muscle tilts the head **toward** the lump and turns the **chin away** from it.
-> 4. **Physical therapy**; it usually settles.
+> [!success]- Answer
+> **Fibromatosis colli (torticollis)**
+> - Fusiform enlargement of left SCM (arrow); right normal
+> - Benign idiopathic neonatal SCM enlargement; moves with muscle
+> - Head tilts **toward** lesion; chin turns **away**
+> - Physical therapy; usually resolves
 >
-> *Image: Core Radiology 2e, p. 1182*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/fibromatosis-colli-17)
+> *CR 2e p1182* · [Radiopaedia](https://radiopaedia.org/cases/fibromatosis-colli-17)
 
 ---
 
-## The one idea (about 1 min)
+## Osteochondroses and tibial bowing
 
-**This is the "everything else" list of the growing skeleton, and each entry hangs on one place, one age, or one pattern.** Osteochondroses are named by the bone they hit. Bowed legs are sorted by **where** the bend is and **which way** it goes. New bone along an infant's shafts is sorted by **age**, **symmetry** and **one clue** elsewhere on the film (heart surgery wires, a hot jaw, a metaphyseal gouge, a healing fracture).
-
-> [!tip] Crack the Core
-> **Physiologic periosteal new bone is NOT physiologic** if it shows **before 1 month**, if the **tibia gets it before the femur** (it runs from proximal to distal), or if it **misses the diaphysis**.
-
----
-
-## Osteochondroses and tibial bowing (about 4 min)
-
-### Osteochondroses
-
-Disorders of an epiphysis or apophysis with sclerosis, fragmentation and collapse. Once blamed on AVN, most are now thought to start with **trauma** (AVN may follow). Most are commoner in boys.
+- Epiphysis/apophysis sclerosis, fragmentation, collapse; mostly traumatic now (AVN may follow); mostly boys
 
 | Name | Site | Notes |
 | --- | --- | --- |
-| **Legg-Calvé-Perthes** | Femoral capital epiphysis | Boys 4–8 (see the hip section) |
-| **Kienböck** | Lunate | Adults 20–40; negative ulnar variance |
-| **Freiberg** | **Second metatarsal head** | Teenage girls; flattened head, later arthritis |
-| **Köhler** | **Tarsal navicular** | Boys 4–6; settles without surgery |
-| **Panner** | **Capitellum** | Ages 5–10, throwers; **no loose bodies** |
-| **Little league elbow** | Medial epicondyle apophysis | Throwers |
-| **Osgood-Schlatter** | Tibial tubercle | Jumpers and kickers 10–15; fragments **and** swelling |
-| **Sinding-Larsen-Johansson** | Lower patellar pole | Jumpers 10–15 |
-| **Scheuermann** | Thoracic vertebrae | Kyphosis (below) |
-| **Sever** | Calcaneal apophysis | Heel pain; a dense apophysis is normal, fragmentation is more telling |
+| **Legg-Calvé-Perthes** | Femoral capital epiphysis | Boys 4–8 |
+| **Kienböck** | Lunate | 20–40; negative ulnar variance |
+| **Freiberg** | 2nd MT head | Adolescent girls; flat head, OA |
+| **Köhler** | Navicular | Boys 4–6; self-limited |
+| **Panner** | Capitellum | 5–10; no loose bodies |
+| **Little League elbow** | Medial epicondyle apophysis | Throwers |
+| **Osgood-Schlatter** | Tibial tubercle | 10–15; fragmentation + swelling |
+| **Sinding-Larsen-Johansson** | Inferior patellar pole | Jumpers 10–15 |
+| **Scheuermann** | Thoracic vertebrae | Kyphosis |
+| **Sever** | Calcaneal apophysis | Sclerosis normal; fragmentation more suggestive |
 
-- **Scheuermann kyphosis:** **three or more neighboring thoracic bodies** wedged at least 5° each, with ragged endplates and Schmorl nodes, adding up to a kyphosis **over 40°** (normal 20–40°). *(Core Radiology calls it AVN of several vertebrae; it is now seen as an endplate growth disorder.)*
-- **Madelung deformity:** the **ulnar side of the distal radial physis** grows poorly, so the radial joint surface tilts toward the ulna and the carpus wedges down between the two bones.
-
-> [!tip] Crack the Core
-> **Panner versus OCD of the capitellum:** Panner is the **younger** child (5–10) with **no loose bodies**; OCD is a teenage thrower with fragments.
-
-### Blount disease
-
-Osteochondrosis of the **posteromedial upper tibial physis and metaphysis**: **varus bend at the metaphysis**, inward tibial twist, and unequal leg lengths. Later the medial metaphysis sinks and grows a beak.
+- Scheuermann: 3+ adjacent thoracic bodies wedged 5°+ each, endplate irregularity, Schmorl nodes, kyphosis over 40° (normal 20–40°); CR: AVN; current: endplate/growth disorder
+- Madelung: ulnar-side distal radial physis growth disturbance → articular surface slopes medially, carpus wedges
 
 > [!tip] Crack the Core
-> **Blount: "two sides, not before two."** The infantile form is bilateral and isn't diagnosed before 2; there are **two age groups, 2–3 and about 12**. **Physiologic bowing** is smooth, outward, symmetric and normal from **18 months to 2 years**.
+> Panner = younger (5–10), no loose bodies; OCD = teen thrower, fragments
 
-### Bowed legs, a short list
+**Blount**
+- Posteromedial proximal tibial physis/metaphysis; metaphyseal varus, internal torsion, leg-length discrepancy
+- Later: medial metaphyseal depression + beak
+
+> [!tip] Crack the Core
+> Blount: "two sides, not before two"; ages 2–3 and ~12. Physiologic bowing: smooth, lateral, symmetric, 18 mo–2 y
 
 | Bowing | Direction | Clue |
 | --- | --- | --- |
-| **Physiologic** | Outward, both sides, symmetric | 18 months to 2 years; goes away |
-| **Blount** | Varus at the upper tibial **metaphysis** | Medial beak; early walker, heavy |
-| **Rickets** | Outward | **Frayed, cupped** metaphyses, wide physes |
-| **Hypophosphatasia** | Outward | "Rickets in a newborn" |
-| **NF1** | **Forward and outward**, one leg | **Fibular pseudarthrosis**, thin fibula |
-| **OI** | Every long bone | Fractures, thin bones |
+| Physiologic | Lateral, bilateral | 18 mo–2 y; resolves |
+| Blount | Varus at metaphysis | Medial beak; early walker, obese |
+| Rickets | Lateral | Frayed cupped metaphyses |
+| Hypophosphatasia | Lateral | Newborn rickets |
+| NF1 | Anterolateral, unilateral | Fibular pseudarthrosis |
+| OI | All long bones | Fractures, osteopenia |
 
 ![[CTC1 p247 d1.jpg|520]]
 
-> **Crack the Core, p. 247:** A lateral leg film in NF1, a classic Aunt Minnie. The tibia bows forward and the lower fibula has a false joint where it never healed (dashed box).
+*CTC1 p247*: NF1 anterior tibial bowing, distal fibular pseudarthrosis
 
 ---
 
-## Periosteal reaction in an infant (about 3 min)
+## Periosteal reaction in an infant
 
-From bent bones to bones with an extra coat. The periosteum covers bone everywhere except at cartilage, and anything that irritates it (trauma, infection, inflammation, tumor, metabolic disease) makes it lay down new bone. "Periosteal reaction," "periostitis" and "periosteal new bone" mean the same thing.
-
-- **Physiologic new bone:** thin, smooth, symmetric, along the **shafts**, at about **1–4 months** (Crack the Core: around 3 months, gone by 6), from fast growth and loose periosteum. Despite the old name, it is not "of the newborn."
-- **Prostaglandins:** Case 2.
-- **Caffey disease (infantile cortical hyperostosis):** rare, self-limited, in the first **6 months**: swelling, an irritable baby, and **thick** new bone in the **mandible** (commonest, very hot on bone scan), **clavicles**, scapula and ulna.
-- **The rest:** infection (osteomyelitis, aggressive; **congenital syphilis**, symmetric); aggressive tumors (**neuroblastoma**, leukemia, Ewing, osteosarcoma); healing fractures, accidental or **abuse**; metabolic causes (rickets, **scurvy**, **too much vitamin A**); and **sickle cell dactylitis**.
+- Periosteal reaction = periostitis = periosteal new bone
+- Physiologic: thin, smooth, symmetric diaphyses, 1–4 mo (CTC: ~3 mo, gone by 6)
+- Prostaglandins: Case 2
+- **Caffey**: first 6 mo; swelling, irritability; thick new bone in mandible (hot on bone scan), clavicles, scapula, ulna
+- Others: osteomyelitis, congenital syphilis; neuroblastoma, leukemia, Ewing, osteosarcoma; healing fx (incl. abuse); rickets, scurvy, hypervitaminosis A; sickle dactylitis
 
 > [!tip] Crack the Core
-> **Classic trick:** a chest film with **sternotomy wires** or other signs of congenital heart disease, then new bone along the arm bones. The answer is **prostaglandins**.
+> Not physiologic if before 1 mo, tibia before femur, or diaphysis spared
+
+> [!tip] Crack the Core
+> Sternotomy wires / CHD on chest film + arm periosteal reaction = prostaglandins
 
 | Cause | Age | Pattern | Clue |
 | --- | --- | --- | --- |
-| Physiologic | 1–4 months (to 6) | Thin, smooth, symmetric shafts, femur first | Never before 1 month |
-| Prostaglandins | Newborn | Symmetric, long bones | Heart disease, sternotomy wires |
-| Caffey | Under 6 months | Thick; **jaw**, clavicle, ulna | Irritable baby, hot mandible |
-| Congenital syphilis | From 6–8 weeks | Symmetric | **Wimberger sign**, metaphyseal lucency |
-| Abuse | Any | Healing fractures | CMLs, posterior ribs |
-| Neuroblastoma or leukemia | Any | Aggressive | Lucent metaphyseal bands, a primary mass |
+| Physiologic | 1–4 mo | Thin symmetric diaphyses, femur first | Never before 1 mo |
+| Prostaglandins | Neonate | Symmetric long bones | CHD, sternotomy wires |
+| Caffey | Under 6 mo | Thick; mandible, clavicle, ulna | Irritable, hot mandible |
+| Congenital syphilis | 6–8 wk on | Symmetric | Wimberger sign, metaphyseal lucency |
+| Abuse | Any | Healing fx | CMLs, posterior ribs |
+| Neuroblastoma / leukemia | Any | Aggressive | Lucent bands, primary mass |
 
 ---
 
-## Odds and ends (about 3 min)
+## Miscellaneous
 
-- **Fibromatosis colli:** Case 3.
-- **Carpal coalition:** fibrous, cartilaginous or bony fusion of carpal bones, usually painless. **Lunotriquetral** is commonest, then **capitohamate**.
-- **Sickle cell hand-foot syndrome:** painful swollen hands or feet from **ischemic dactylitis** in an infant or toddler. It settles over weeks, and **periosteal reaction can show up about 2 weeks after the pain is gone**, so don't call osteomyelitis on a late film.
-- **NF1:** forward-outward tibial bowing with **pseudarthrosis**, and **short, sharp, dysplastic scoliosis**.
-- **Gaucher disease**, the commonest lysosomal storage disease: big liver and spleen, **Erlenmeyer flask** distal femurs, **AVN of the femoral heads**, **bone infarcts**, and **H-shaped vertebrae** from central endplate infarcts.
-- **Klippel-Feil:** congenital fusion of cervical bodies, which are tall and thin with a **"wasp waist"** where the disc should be. Goes with **Sprengel** (high scapula) and an **omovertebral bone** joining scapula to neck.
-- **Bifid rib:** the commonest cause of a front chest wall "lump" in a child; a single one (often the fourth) is normal. **Many bifid ribs mean Gorlin syndrome**: falx calcification, odontogenic keratocysts in the jaw, and basal cell cancers.
-- **Radial dysplasia:** a missing or small radius, usually with no thumb. Think **VACTERL, Holt-Oram, Fanconi anemia, and TAR**.
-- **Caudal regression:** missing sacrum or coccyx, linked to **maternal diabetes**, VACTERL and the Currarino triad.
-- **Scoliosis** is usually **idiopathic in teenage girls**; also from segmentation anomalies and NF1.
+- **Carpal coalition**: usually asymptomatic; lunotriquetral most common, then capitohamate
+- **Sickle hand-foot**: ischemic dactylitis, infant/toddler; periosteal reaction ~2 wk after pain resolves (not osteomyelitis)
+- **NF1**: anterolateral tibial bowing + pseudarthrosis; short sharp dysplastic scoliosis
+- **Gaucher** (commonest lysosomal storage): HSM, Erlenmeyer flask femurs, femoral head AVN, infarcts, H-shaped vertebrae
+- **Klippel-Feil**: congenital cervical fusion, tall narrow bodies, "wasp waist"; Sprengel, omovertebral bone
+- **Bifid rib**: commonest pediatric anterior chest wall "lump"; single = normal (often 4th); many → **Gorlin** (falx Ca, odontogenic keratocysts, BCC)
+- **Radial dysplasia**: VACTERL, Holt-Oram, Fanconi, TAR
+- **Caudal regression**: maternal diabetes, VACTERL, Currarino triad
+- **Scoliosis**: usually idiopathic, adolescent girls; segmentation anomalies, NF1
 
 > [!tip] Crack the Core
-> **TAR kids keep their thumbs.** A missing radius **with** a thumb means TAR; a missing radius **and** thumb means Fanconi, Holt-Oram or VACTERL.
+> Torticollis: head tilts toward lesion, chin away
+
+> [!tip] Crack the Core
+> TAR keeps thumbs; absent radius + thumb → Fanconi, Holt-Oram, VACTERL
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: infant shaft new bone
 
-Cover the right two columns and name it from the image or the clue, then check.
-
-### New bone along an infant's shafts
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1181 fig1.jpg\|240]] | **Prostaglandin therapy** | Smooth, symmetric shaft new bone (arrows) in a newborn with heart disease. |
-| — | **Physiologic new bone** | Thin and symmetric, **1–4 months**, femur before tibia, always along the shaft. |
-| — | **Caffey disease** | **Thick** new bone in the **jaw**, clavicles and ulna; irritable baby under 6 months. |
-| — | **Congenital syphilis** | Symmetric new bone **plus** a gouge out of the medial upper tibial metaphysis, from 6–8 weeks. |
-| — | **Sickle cell dactylitis** | Hands or feet, new bone appearing **after** the pain has gone. |
+| ![[CR p1181 fig1.jpg\|240]] | **Prostaglandins** | Symmetric diaphyseal; CHD |
+| — | **Physiologic** | 1–4 mo, femur first |
+| — | **Caffey** | Thick; jaw, clavicle, ulna; under 6 mo |
+| — | **Congenital syphilis** | Symmetric + Wimberger sign |
+| — | **Sickle dactylitis** | Hands/feet, after pain resolves |
 
-*Image: Core Radiology 2e, p. 1181.*
+## Lookalikes: bowing and coalition
 
-### Bowed legs and joined bones
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1180 fig1.jpg\|240]] | **Infantile Blount** | Both upper tibial metaphyses slope down on the inner side (arrows); toddler. |
-| — | **Physiologic bowing** | Smooth, symmetric outward curve, **normal** metaphyses, 18 months to 2 years. |
-| — | **NF1 bowing** | One leg, **forward** bend, false joint in the fibula. |
-| ![[CR p1182 fig2.jpg\|240]] | **Lunotriquetral coalition** | Lunate and triquetrum joined by bone (arrows), no gap between them. |
+| ![[CR p1180 fig1.jpg\|240]] | **Infantile Blount** | Medial metaphyseal sloping, bilateral |
+| — | **Physiologic bowing** | Smooth, normal metaphyses |
+| — | **NF1** | Unilateral, anterior, fibular pseudarthrosis |
+| ![[CR p1182 fig2.jpg\|240]] | **Lunotriquetral coalition** | Osseous bridge (arrows) |
 
-*Images: Core Radiology 2e, pp. 1180, 1182.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A neonate in the cardiac ICU with sternotomy wires has smooth, symmetric periosteal reaction along the long bones.
-> **Prostaglandin E therapy** to keep the ductus arteriosus open.
-
-> [!question]- A 3-week-old has thin, smooth new bone along the tibiae but not the femurs. Physiologic?
-> **No.** It is too early (under 1 month), and the tibia shouldn't be involved before the femur.
-
-> [!question]- A 4-month-old is irritable with a swollen jaw, and the mandible is very hot on bone scan with thick new bone. Diagnosis?
-> **Caffey disease** (infantile cortical hyperostosis).
-
-> [!question]- A 7-year-old thrower has a fragmented capitellum with no loose bodies. Panner or OCD?
-> **Panner disease.** OCD is an older child or teen, usually with loose fragments.
-
-> [!question]- A 14-year-old has a thoracic kyphosis of 55° with three wedged vertebrae and Schmorl nodes. Diagnosis?
-> **Scheuermann kyphosis.**
-
-> [!question]- A child has a single short, bowed leg with a forward tibial bend and a broken-looking, unhealed distal fibula. Which syndrome?
-> **Neurofibromatosis type 1** (tibial bowing with pseudarthrosis).
-
-> [!question]- A child has several bifid ribs and calcification of the falx. What jaw lesion and skin cancer go with it?
-> **Odontogenic keratocysts and basal cell carcinomas.** This is Gorlin syndrome.
-
-> [!question]- A newborn has no radius on either side but both thumbs are present, and the platelet count is low. Diagnosis?
-> **TAR** (thrombocytopenia with absent radius).
-
-> [!question]- An adult with Gaucher disease has flared distal femurs. What do you call that shape, and what hip problem do you look for?
-> **Erlenmeyer flask deformity.** Look for **AVN of the femoral heads**.
+*CR 2e pp1180–1182*
 
 ---
 
-Want more? Read the full [[Peds - Pediatric musculoskeletal#11. Osteochondroses and tibial bowing|osteochondroses and bowing]], [[Peds - Pediatric musculoskeletal#12. Periosteal reaction in an infant|infant periosteal reaction]] and [[Peds - Pediatric musculoskeletal#13. Miscellaneous|miscellaneous]] sections, or try the [[Peds - Pediatric musculoskeletal#14. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Neonate, sternotomy wires, symmetric long-bone periosteal reaction?
+> Prostaglandin E therapy
+
+> [!question]- 3-week-old, tibial new bone, femurs spared. Physiologic?
+> No (under 1 mo; tibia before femur)
+
+> [!question]- Irritable infant, swollen jaw, hot mandible, thick new bone?
+> Caffey disease
+
+> [!question]- 7-year-old thrower, fragmented capitellum, no loose bodies?
+> Panner
+
+> [!question]- Teen: 55° thoracic kyphosis, 3 wedged vertebrae, Schmorl nodes?
+> Scheuermann
+
+> [!question]- Unilateral anterior tibial bow, distal fibular pseudarthrosis?
+> NF1
+
+> [!question]- Multiple bifid ribs + falx Ca. Jaw lesion, skin cancer?
+> Odontogenic keratocysts, BCC (Gorlin)
+
+> [!question]- Absent radii, thumbs present, low platelets?
+> TAR
+
+> [!question]- Gaucher: flared distal femurs. Name? Hip problem?
+> Erlenmeyer flask; femoral head AVN

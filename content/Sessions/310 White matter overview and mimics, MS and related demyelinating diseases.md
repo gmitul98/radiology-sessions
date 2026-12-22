@@ -7,235 +7,208 @@ id: M247
 system: Neuro
 topics: ["White matter overview and mimics", "Multiple sclerosis and its mimics"]
 parts: [B513, S79]
-minutes: 15
+minutes: 13
 knowledge: "[[Neuro - White matter disease]]"
 done: false
 tags: [radiology/session, radiology/neuro]
 ---
 
-# Neuro: White matter overview and mimics, MS and related demyelinating diseases
+# Neuro: White matter overview and mimics, MS and related diseases
 
-⏱ about 15 minutes · Session 310 of 398 · Thu Mar 2, 2028 · Full notes: [[Neuro - White matter disease#1. White matter overview and mimics|Overview and mimics]] · [[Neuro - White matter disease#2. Multiple sclerosis and related demyelinating diseases|MS and related diseases]]
+Session 310 of 398 · Thu Mar 2, 2028 · ~13 min · Notes: [[Neuro - White matter disease#1. White matter overview and mimics|Overview and mimics]] · [[Neuro - White matter disease#2. Multiple sclerosis and related demyelinating diseases|MS and related diseases]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 30-year-old woman has had two episodes of numbness a year apart. Parasagittal FLAIR:
+**Case 1.** Parasagittal FLAIR.
 
 ![[CR p732 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where are the lesions, and which way do they point?
-2. Name the sign and the diagnosis.
-3. How could a single MRI show dissemination in time?
+Location and orientation? Sign and Dx? Dissemination in time on one scan?
 
-> [!success]- Answer (tap to open)
-> **Multiple sclerosis, Dawson fingers.**
-> 1. Ovoid FLAIR-bright lesions **along the corpus callosum** (arrows), oriented **perpendicular to the ventricle**.
-> 2. **Dawson fingers**: the inflammation tracks along the medullary venules. Involvement of the **callososeptal interface** is about 98% specific for MS.
-> 3. **Enhancing and non-enhancing lesions on the same scan** (lesions of different ages), or a new lesion on follow-up.
+> [!success]- Answer
+> **Multiple sclerosis: Dawson fingers**
+> - Ovoid FLAIR-bright lesions along corpus callosum, **perpendicular to ventricle** (arrows)
+> - Follow medullary venules; callososeptal interface ~98% specific for MS
+> - DIT on one scan: enhancing + non-enhancing lesions; or new lesion on follow-up
 >
-> *Image: Core Radiology 2e, p. 732*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/multiple-sclerosis-18)
+> *CR 2e p732* · [Radiopaedia](https://radiopaedia.org/cases/multiple-sclerosis-18)
 
 ---
 
-## The one idea (about 1 min)
+## White matter overview
 
-Injured white matter is **bright on T2 and FLAIR**, so the work is in the **pattern**. Punctate and patchy deep spots in an older patient are **microvascular**. **Ovoid lesions where small vessel disease doesn't go** (the **corpus callosum**, juxtacortical white matter, posterior fossa and cervical cord) are **MS**. **Dissemination in space** (McDonald 2017) needs lesions in at least two of periventricular, cortical or juxtacortical, infratentorial and spinal cord; **dissemination in time** needs old and active lesions together or a new one later. And demyelination of any kind has **little mass effect for its size**.
+- Injury = T2/FLAIR bright; demyelination = **little mass effect for size**
+- Scattered subcortical/deep/periventricular foci: older → chronic microvascular ischemia; younger → migraine, prior infection/inflammation, demyelination
 
-> [!tip] Crack the Core
-> **Involvement of the callososeptal interface is about 98% specific for MS** and helps separate it from vascular disease and ADEM. Look along the undersurface of the corpus callosum on sagittal FLAIR.
-
----
-
-## White matter overview and mimics (about 4 min)
-
-### The two big patterns
-
-The commonest picture is **scattered T2-bright foci** in the subcortical, deep and periventricular white matter. In **older adults** it is almost always **chronic microvascular ischemia**. In **younger adults** the same picture fits **chronic migraine**, old infection or inflammation, or **demyelination**.
-
-| | Vascular pattern (microangiopathy) | Perivascular pattern (MS) |
+| | Vascular (microangiopathy) | Perivascular (MS) |
 | --- | --- | --- |
-| Shape | Punctate or patchy | **Ovoid, fusiform** |
+| Shape | Punctate/patchy | **Ovoid, fusiform** |
 | Corpus callosum | Rare | **Common** |
 | Juxtacortical | Rare | **Common** |
 | Infratentorial | Rare | **Common** |
 | Basal ganglia | **Common** | Rare |
 
 > [!tip] Crack the Core
-> **A single lesion larger than 15 mm suggests the cause is not vascular.** When you think "not vascular," think demyelinating, and then think MS first, because it is by far the most common.
+> Single lesion over 15 mm → not vascular → demyelinating → MS first
 
-**Subcortical U-fibers** are the short arcuate tracts just under the cortex that link neighboring gyri. Whether a disease **hits or spares** them is one of the most useful ways to sort white matter diseases.
+- **Subcortical U-fibers:** short arcuate tracts linking adjacent gyri; involved vs spared = key sorter
 
 ![[CTC2 p180 d1.jpg|520]]
 
-*The U-fibers (arrows) curve along the underside of the cortex from one gyrus to the next. Image: Crack the Core Vol 2, p. 180.*
+*CTC2 p180*
 
-### Normal things that look like disease
+## Mimics
 
-**Virchow-Robin (perivascular) spaces** are tiny fluid spaces around deep penetrating vessels. They cluster in the **lower third of the basal ganglia** (around the lenticulostriates), the **centrum semiovale** and the **midbrain**.
-
-- On CT they can look like old lacunes; their **low basal ganglia** location is the clue.
-- On MRI they **match CSF on every sequence, including FLAIR**. A lacune usually has a **FLAIR-bright rim of gliosis**.
-- **Big perivascular spaces plus a J-shaped sella** suggest a **mucopolysaccharidosis** (Hurler, Hunter).
+- **Virchow-Robin spaces:** lower third basal ganglia, centrum semiovale, midbrain
+  - CT mimics lacunes; MRI = CSF on all sequences incl. FLAIR; lacune has gliotic FLAIR rim
+  - Enlarged + J-shaped sella → mucopolysaccharidosis (Hurler, Hunter)
+- **Ependymitis granularis:** FLAIR-bright frontal horn caps; normal; no inflammation
 
 > [!tip] Crack the Core
-> **Dilated perivascular spaces, three settings:** mucopolysaccharidoses, **cryptococcal meningitis** ("gelatinous pseudocysts"), and age-related atrophy. Trivia: they hold interstitial fluid rather than true CSF.
+> Dilated PVS: mucopolysaccharidoses, cryptococcal meningitis (gelatinous pseudocysts), age-related atrophy; contain interstitial fluid, not CSF
 
-**Ependymitis granularis** is a FLAIR-bright cap at the **frontal horns** from normal backup of interstitial CSF. There is **no inflammation**, despite the name. Don't call it periventricular disease.
+## Demyelinating vs dysmyelinating
 
-### Demyelinating vs dysmyelinating
+- Demyelinating: normal myelin destroyed (MS; adults)
+- Dysmyelinating: myelin never forms/turns over normally (leukodystrophies; children; symmetric, extensive)
 
-| | Demyelinating | Dysmyelinating |
-| --- | --- | --- |
-| What happens | **Normal myelin is destroyed** | Myelin **never forms or turns over properly** |
-| Classic example | **MS** | **Leukodystrophies** |
-| Patient | Usually adult | Usually child |
-
-The **leukodystrophies** are inherited, mostly untreatable, usually **symmetric and extensive** white matter diseases of childhood. Sort them by **where** and by **head size**:
-
-| Leukodystrophy | Head | Where | Extra clue |
+| Leukodystrophy | Head | Where | Clue |
 | --- | --- | --- | --- |
-| **Adrenoleukodystrophy** (X-linked) | Normal | **Parieto-occipital**, across the **splenium** | Boys; leading edge enhances and restricts |
-| **Metachromatic** (commonest) | Normal | Periventricular and deep, more frontal | **Tigroid** stripes; U-fibers spared |
-| **Alexander** | **Large** | **Frontal** | May enhance; cerebellum and middle cerebellar peduncles too |
-| **Canavan** | **Large** | **U-fibers first** | **High NAA** on MRS |
-| **Krabbe** | **Small** | Centrum semiovale, periventricular, parieto-occipital | **Dense thalami and caudate** on CT |
-| **Pelizaeus-Merzbacher** | Normal | Complete lack of myelin, U-fibers included | No enhancement, no restriction |
+| Adrenoleukodystrophy | Normal | Parieto-occipital, splenium | Boys; leading edge enhances/restricts |
+| Metachromatic (commonest) | Normal | Periventricular, deep, frontal | Tigroid; U-fibers spared |
+| Alexander | **Big** | Frontal | Enhances; cerebellum, MCP |
+| Canavan | **Big** | U-fibers first | **High NAA** |
+| Krabbe | **Small** | Centrum semiovale, periventricular, parieto-occipital | **Dense thalami/caudate** on CT |
+| Pelizaeus-Merzbacher | Normal | Total lack of myelin incl. U-fibers | No enhancement/restriction |
 
 > [!tip] Crack the Core
-> **Big head:** Alexander (frontal) or Canavan (high NAA). **Small head, dense thalami on CT:** Krabbe. **Back of the brain in a boy:** adrenoleukodystrophy. **Tigroid:** metachromatic.
+> Big head: Alexander (frontal), Canavan (NAA); small head + dense thalami: Krabbe; posterior in boy: ALD; tigroid: metachromatic
 
 ---
 
-## Multiple sclerosis and related demyelinating diseases (about 5 min)
+## Multiple sclerosis
 
-### MS
-
-Probably autoimmune inflammation in which lymphocytes attack **oligodendrocytes**, the cells that make CNS myelin. It is the **commonest chronic demyelinating disease** and may travel with **Graves disease and myasthenia gravis**. Classic patient: a **woman aged 20–40** of Northern European descent from a northern latitude.
-
-- **Relapsing-remitting** (about 85%): attacks resolve partly or fully.
-- **Primary progressive:** slow onset without discrete attacks.
-- **Secondary progressive:** starts relapsing-remitting, then recovery fades and disability builds.
+- Autoimmune; lymphocytes attack oligodendrocytes; commonest chronic demyelinating disease
+- With Graves, myasthenia gravis
+- Woman 20–40, Northern European, northern latitude
+- Forms: relapsing-remitting (~85%); primary progressive; secondary progressive
 
 ### McDonald 2017
 
-- **Space:** T2-bright lesions of **3 mm or more** in at least **two** of **periventricular, cortical or juxtacortical, infratentorial, spinal cord**. Cortical lesions joined in 2017 (CTC still quotes 2010).
-- **Time:** **enhancing plus non-enhancing lesions on one scan**, or a **new T2 or enhancing lesion** later.
-- **CIS** (clinically isolated syndrome) and **RIS** (radiologically isolated syndrome) are the in-between labels.
+- **DIS:** lesions 3 mm or larger in at least 2 of periventricular, cortical/juxtacortical, infratentorial, cord (cortical added 2017; CTC quotes 2010)
+- **DIT:** enhancing + non-enhancing on one scan, or new T2/enhancing lesion later
+- CIS, RIS = intermediate labels
 
 > [!tip] Crack the Core
-> **Dissemination in time on one scan** is the favorite question: one lesion that **enhances** (active) and one that **doesn't** (old).
+> DIT on one scan: one enhancing (active) + one non-enhancing (old) lesion
 
-### Where MS lives and what else to look for
+### Imaging
 
-Favored sites: **periventricular**, **corpus callosum**, juxtacortical, **temporal** white matter, **brainstem and cerebellum**, and the **cervical cord**. **Dawson fingers** point **perpendicular to the ventricles** because inflammation follows the medullary venules.
-
-- **Central vein sign:** a dark dot or line in the middle of a FLAIR lesion; **fairly specific for MS**.
-- **Leptomeningeal enhancement:** an emerging marker of active inflammation.
-- **Black holes:** **T1-dark** lesions mean severe demyelination and **axonal loss**.
-- **Chronic MS:** atrophy and a **thin corpus callosum**.
-- **MRS** of an active plaque can mimic high-grade glioma: **low NAA, high choline**.
-- **Enhancement = active plaque**; no enhancement = chronic.
+- Sites: periventricular, corpus callosum, juxtacortical, temporal, brainstem, cerebellum, cervical cord
+- **Dawson fingers:** perpendicular to ventricles (medullary venules)
+- **Central vein sign:** relatively specific
+- Leptomeningeal enhancement: emerging active marker
+- **Black holes:** T1 dark → axonal loss
+- Chronic: atrophy, thin corpus callosum
+- MRS active plaque: low NAA, high choline (mimics glioma)
+- Enhancement = active; none = chronic
 
 > [!tip] Crack the Core
-> **Acute plaques enhance and can restrict.** **FLAIR** is better for periventricular and juxtacortical lesions, **T2** is better in the **posterior fossa**; children more often have **posterior fossa** lesions; **2 or more oligoclonal bands** support MS.
+> Callososeptal interface ~98% specific (vs vascular, ADEM); check sagittal FLAIR
 
-**Cord MS.** Not required for diagnosis, but common. The **cervical cord** is the commonest site (about 65%). Lesions are **short** (under two vertebral bodies), **peripheral** and usually **one-sided** (under half the cross-section). Up to 20% have cord disease alone.
+> [!tip] Crack the Core
+> Acute plaques enhance, can restrict; FLAIR better periventricular/juxtacortical, T2 better posterior fossa; kids more posterior fossa; 2 or more oligoclonal bands
+
+- **Cord:** cervical ~65%; short (under 2 VB), peripheral, unilateral (under half cross-section); cord-only up to 20%
 
 ### Tumefactive MS
 
-A big, mass-like, ring-enhancing plaque. Two clues favor demyelination over tumor or abscess: **little or no mass effect** for its size, and an **incomplete ("open") ring**, open toward the cortex, whose enhancing arc is the leading edge.
+- Large ring-enhancing; **little mass effect**; **incomplete (open) ring** toward cortex = leading edge
 
 ![[CTC2 p179 d1.jpg|520]]
 
-> **Crack the Core, p. 179:** A complete ring (left) puts abscess and tumor first. An **incomplete ring, open on one side** (right), is the classic look of demyelination; the enhancing arc is the leading edge.
+- Complete ring → abscess, tumor; open ring → demyelination
+
+*CTC2 p179*
 
 > [!tip] Crack the Core
-> **Things that cross the corpus callosum:** lymphoma, GBM, radiation necrosis, **tumefactive MS**, Marchiafava-Bignami, **PML**, diffuse axonal injury, transient splenial lesions. An **infarct almost never does**, because the callosum's blood supply is rich and redundant.
+> Cross corpus callosum: lymphoma, GBM, radiation necrosis, tumefactive MS, Marchiafava-Bignami, PML, DAI, transient splenial lesion; infarct almost never (redundant supply)
 
 ### Variants
 
-- **Baló concentric sclerosis:** **onion-skin rings** of demyelinated and normal myelin; pathognomonic, more in younger patients.
-- **Marburg variant:** **fulminant**, fatal within months. (CTC calls it a childhood variant; standard teaching says it mostly affects young adults. The point to know is that it is rapidly fatal.)
+- **Baló:** concentric onion-skin rings; pathognomonic; younger
+- **Marburg:** fulminant, fatal within months (CTC: childhood; standard: young adults)
 
 > [!tip] Crack the Core
-> **Marburg means death.** A febrile prodrome then rapidly progressive, fatal demyelination is the answer.
+> Marburg = death; febrile prodrome then rapidly fatal demyelination
 
-### NMOSD
+## NMOSD
 
-**Neuromyelitis optica spectrum disorder** is a **separate disease** that targets the **optic nerves and cord**, with a worse prognosis than MS. The **aquaporin-4 IgG** antibody is highly specific. Cord lesions are **long (3 or more vertebral bodies) and central**, the opposite of MS.
-
-> [!tip] Crack the Core
-> **Optic neuritis plus transverse myelitis = NMO.** Antibody: **aquaporin-4**. For MS it is oligoclonal bands.
-
-### ADEM
-
-A **monophasic** demyelination, mostly in **children**, after a **virus or vaccine**. Most recover fully. Imaging can look **identical to MS**, and some cases are later relabeled MS when attacks recur. **Hurst variant** (acute hemorrhagic leukoencephalitis) is rapidly fatal, with multifocal T2 lesions plus **white matter hemorrhage** that can merge into hematomas. (CTC says the hemorrhage is only seen at autopsy; learn Core Rad's version, which shows it on GRE/SWI.)
+- Separate disease; optic nerves + cord; worse prognosis than MS
+- **Aquaporin-4 IgG** highly specific
+- Cord: **long (3 or more VB), central**
 
 > [!tip] Crack the Core
-> **ADEM:** a child after a virus or vaccine, **large** T2-bright lesions that may enhance in a nodular or open-ring pattern, and **no callososeptal involvement**.
+> Optic neuritis + transverse myelitis = NMO; aquaporin-4 (MS: oligoclonal bands)
 
----
+## ADEM
 
-## Lookalikes (about 3 min)
+- Monophasic; children; after virus or vaccine; most recover
+- Can look identical to MS; some later relabeled MS
+- **Hurst** (acute hemorrhagic leukoencephalitis): fatal in days; WM hemorrhage → confluent hematomas (CTC: autopsy only; CR: visible on GRE/SWI → learn CR)
 
-### MS and its mimics
-
-Cover the Diagnosis column, name the entity from the clue, then check.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p733 fig1.jpg\|240]] | **Tumefactive MS** | Ring-enhancing lesion in the middle cerebellar peduncle (arrow) with **no mass effect**: the 4th ventricle is normal. |
-| — | **ADEM** | Child or teen **after a virus or vaccine**. Large, often asymmetric lesions **all the same age**; **monophasic**; spares the callososeptal interface. |
-| — | **NMOSD** | **Optic neuritis plus transverse myelitis**. Cord lesion is **long (3 or more vertebral bodies) and central**; **aquaporin-4** antibody. |
-| — | **Small vessel ischemic disease** | Older patient with vascular risk factors. Punctate or patchy deep and periventricular lesions, basal ganglia; **never the corpus callosum**. |
-| — | **Virchow-Robin spaces** | Low basal ganglia, centrum semiovale, midbrain; **suppress on FLAIR**, no gliotic rim. |
-| — | **Ependymitis granularis** | Thin FLAIR-bright caps at the **frontal horns** only; normal. |
-
-*Image: Core Radiology 2e, p. 733.*
-
-### MS, ADEM and NMOSD side by side
+> [!tip] Crack the Core
+> ADEM: child after virus/vaccine, large T2 lesions, nodular or open-ring enhancement, callososeptal spared
 
 | | MS | ADEM | NMOSD |
 | --- | --- | --- | --- |
-| Patient | Woman 20–40 | Child after virus or vaccine | Adult, often a woman |
-| Course | Usually relapsing | **Monophasic** | Relapsing, worse prognosis |
-| Brain | Ovoid, callososeptal, Dawson fingers | Large, asymmetric, callososeptal spared | Few or atypical |
-| Lesion ages | Mixed | All the same | — |
+| Patient | Woman 20–40 | Child post virus/vaccine | Adult, often woman |
+| Course | Relapsing | **Monophasic** | Relapsing, worse |
+| Brain | Ovoid, callososeptal, Dawson | Large, asymmetric, callososeptal spared | Few/atypical |
+| Lesion ages | Mixed | Same | — |
 | Cord | Short, peripheral | Can be long | **Long, central** |
-| Lab | Oligoclonal bands | — | **Aquaporin-4 IgG** |
+| Lab | Oligoclonal bands | — | **AQP4 IgG** |
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: MS and mimics
 
-> [!question]- A teenager has large, asymmetric white matter lesions two weeks after a viral illness. The callososeptal interface is spared.
-> **ADEM.** Monophasic and post-infectious; callososeptal involvement would favor MS.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p733 fig1.jpg\|240]] | **Tumefactive MS** | Ring-enhancing right MCP lesion; normal 4th ventricle (no mass effect) |
+| — | **ADEM** | Post virus/vaccine; monophasic; same-age lesions; callososeptal spared |
+| — | **NMOSD** | Optic neuritis + myelitis; long central cord lesion |
+| — | **Small vessel ischemia** | Older; punctate deep, basal ganglia; callosum rare |
+| — | **Virchow-Robin spaces** | Suppress on FLAIR; no gliotic rim |
+| — | **Ependymitis granularis** | Frontal horn caps only |
 
-> [!question]- Spinal MRI shows a cord lesion spanning less than two vertebral bodies, peripheral and on one side. MS or NMOSD?
-> **MS.** NMOSD gives long-segment, central cord lesions.
-
-> [!question]- A 75-year-old with hypertension has punctate deep white matter lesions and lesions in the basal ganglia; the corpus callosum is clean.
-> **Chronic small vessel ischemia.** It never involves the corpus callosum.
-
-> [!question]- Small round fluid spots low in the basal ganglia that go dark on FLAIR with no bright rim.
-> **Virchow-Robin spaces**, a normal finding (not lacunes).
-
-> [!question]- A toddler with macrocephaly has white matter disease starting in the subcortical U-fibers and a high NAA peak.
-> **Canavan disease.**
-
-> [!question]- A boy has symmetric white matter disease across the splenium and parieto-occipital lobes with an enhancing leading edge.
-> **X-linked adrenoleukodystrophy.**
-
-> [!question]- A large ring-enhancing lesion with an open ring facing the cortex and almost no mass effect.
-> **Tumefactive demyelination**, not tumor or abscess.
+*CR 2e p733*
 
 ---
 
-Want more? Read the full [[Neuro - White matter disease#1. White matter overview and mimics|white matter overview and mimics]] and [[Neuro - White matter disease#2. Multiple sclerosis and related demyelinating diseases|MS and related diseases]] sections, or go on to [[Neuro - White matter disease#3. Vascular white matter disease|vascular white matter disease]].
+## Check yourself
+
+> [!question]- Teen, large asymmetric lesions 2 weeks after virus, callososeptal spared?
+> ADEM
+
+> [!question]- Cord lesion under 2 VB, peripheral, unilateral. MS or NMOSD?
+> MS
+
+> [!question]- Hypertensive 75-yr-old, punctate deep + basal ganglia lesions, callosum clean?
+> Chronic small vessel ischemia
+
+> [!question]- Low basal ganglia fluid spots dark on FLAIR, no rim?
+> Virchow-Robin spaces
+
+> [!question]- Macrocephalic toddler, U-fibers first, high NAA?
+> Canavan
+
+> [!question]- Boy, splenium/parieto-occipital disease, enhancing leading edge?
+> X-linked adrenoleukodystrophy
+
+> [!question]- Large open-ring lesion facing cortex, minimal mass effect?
+> Tumefactive demyelination

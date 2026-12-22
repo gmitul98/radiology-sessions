@@ -7,117 +7,110 @@ id: M038
 system: GI
 topics: ["Biliary anatomy and variants", "Cholecystitis"]
 parts: [B090, S18]
-minutes: 12
+minutes: 9
 knowledge: "[[GI - Biliary imaging]]"
 done: false
 tags: [radiology/session, radiology/gi]
 ---
 
-# GI: Biliary anatomy, variants and cholecystitis
+# GI: Biliary anatomy, variants, cholecystitis
 
-⏱ about 12 minutes · Session 81 of 398 · Fri Apr 2, 2027 · Full notes: [[GI - Biliary imaging#1. Biliary anatomy and variants|Biliary anatomy]] · [[GI - Biliary imaging#2. Gallstones and cholecystitis|Gallstones and cholecystitis]]
+Session 81 of 398 · Fri Apr 2, 2027 · ~9 min · Notes: [[GI - Biliary imaging#1. Biliary anatomy and variants|Biliary anatomy]] · [[GI - Biliary imaging#2. Gallstones and cholecystitis|Gallstones and cholecystitis]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Know the **normal tubes and numbers** first, because both variants and disease are defined against them. Variants are tested through what they cause a surgeon (a leak, a clipped duct, Mirizzi). And a thick gallbladder wall on its own means very little: **acute cholecystitis is stones plus a sonographic Murphy sign**, after which you hunt for the complications that change management. Neither part had an unknown case, so go straight to the anatomy.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Biliary anatomy and variants (about 3 min)
+## Biliary anatomy and variants
 
-Follow the bile downhill. The right and left hepatic ducts merge into the **common hepatic duct (CHD)**; once the **cystic duct** joins, it becomes the **common bile duct (CBD)**, which passes behind the duodenum and through the pancreatic head to the ampulla.
+- R + L hepatic ducts → **CHD**; + cystic duct → **CBD** → behind duodenum, through pancreatic head → ampulla (sphincter of Oddi)
+- Porta hepatis (sagittal US): **CBD anterior**, R hepatic artery between, **portal vein posterior**
+- Normal GB: **<4 cm wide, <10 cm long, wall <3 mm**; distended when fasting = normal
+- Cystic duct folds = spiral valves of Heister
 
-At the porta hepatis, picture a three-layer stack on sagittal ultrasound: **duct in front, right hepatic artery in the middle, portal vein at the back.**
-
-Normal gallbladder numbers: **under 4 cm wide, under 10 cm long, wall under 3 mm.** A fasting gallbladder is supposed to be full.
-
-> [!tip] Crack the Core
-> A **long common channel** (CBD and pancreatic duct fusing early, outside the duodenal wall) has two testable consequences: **pancreatitis**, because enzymes reflux more easily, and an association with **type I choledochal cysts**.
-
-### Variants worth one line each
-
-- **Duct of Luschka:** a small accessory duct from the gallbladder bed. Think of it when a **bile leak persists after cholecystectomy**.
-- **Aberrant right posterior duct:** only matters in a **right-lobe liver donor**, since the recipient then needs two duct anastomoses.
-- **Phrygian cap:** the fundus folded over on itself. No significance.
-- **Intrahepatic gallbladder:** the location variant you will see most often.
+| Variant | Consequence |
+| --- | --- |
+| **Duct of Luschka** | Persistent bile leak post-cholecystectomy |
+| **Low cystic duct insertion** | CBD ligated by mistake; **Mirizzi** |
+| **Aberrant R posterior duct** | Matters only in R-lobe liver donor (2 anastomoses) |
+| **Long common channel** | Junction outside duodenal wall, >15 mm; choledochal cyst, stricture, biliary cancer |
+| **Phrygian cap** | None |
+| **Intrahepatic GB** | Commonest location variant |
 
 > [!tip] Crack the Core
-> Variants are tested through their consequences: Luschka means a **leak**, low insertion means **Mirizzi** or a clipped CBD, and a long common channel means **pancreatitis** or a **choledochal cyst**.
+> Long common channel → pancreatitis (enzyme reflux) + type I choledochal cyst
 
 ---
 
-## Gallstones and cholecystitis (about 3 min)
+## Gallstones and cholecystitis
 
-Wall over 3 mm, a gallbladder over 4 cm wide, pericholecystic fluid and a hyperemic wall only **support** the diagnosis. Once you've made the call, look for **gangrene** (asymmetric wall, membranes) and **gas** (emphysematous).
+- **Acute calculous**: stone in neck/cystic duct; US first
+- **Stones + sonographic Murphy** = high PPV
+- Supportive: wall >3 mm, GB >4 cm wide, pericholecystic fluid/fat, hyperemic wall
+- Then search for complications: **gangrene**, **gas**
+- Rx: cholecystectomy; poor surgical candidate → cholecystostomy (bridge)
 
 > [!tip] Crack the Core
-> **The two most sensitive ultrasound findings are the sonographic Murphy sign and gallstones.** The pain of cholecystitis is constant, unlike on-and-off biliary colic.
+> Most sensitive US findings: Murphy sign + stones; pain constant (vs intermittent colic)
 
-### Gas in the wall on CT
+> [!tip] Crack the Core
+> HIDA: GB not filled by 4 h (1 h post-morphine) = cystic duct obstruction; **rim sign** → gangrene/perforation
 
 ![[CR p133 fig1.jpg|520]]
 
-> **Core Radiology, p. 133:** The CT of the emphysematous gallbladder in the lookalike table shows gas within the gallbladder wall (arrows), matching the bright foci on ultrasound.
+- Emphysematous: intramural gas on CT (arrows) = bright foci on US
+
+*CR 2e p133*
 
 > [!tip] Crack the Core
-> **Gangrenous cholecystitis buzzword: sloughed membranes or "cobwebs"** in the lumen. A nontender gallbladder doesn't reassure you, because the nerves in the dead wall no longer work.
+> Gangrenous: sloughed membranes/"cobwebs"; Murphy may be absent (dead wall nerves)
 
-**Acalculous cholecystitis** is the same picture without stones in an ICU, TPN, sepsis or post-valve-surgery patient. HIDA shows no gallbladder filling, and a **percutaneous cholecystostomy** is often the definitive treatment.
-
----
-
-## Lookalikes (about 5 min)
-
-Cover the right two columns and name what you see, then check.
-
-### Normal anatomy and variants
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p130 fig2.jpg\|240]] | **Normal porta hepatis** | Sagittal US: CBD on top, right hepatic artery as a small dot between, portal vein below. |
-| ![[CTC1 p323 d1.jpg\|240]] | **Normal pancreaticobiliary junction** | The CBD and pancreatic duct meet right at the duodenal wall, inside the sphincter. |
-| ![[CTC1 p323 d2.jpg\|240]] | **Long common channel** | The two ducts fuse early, in the pancreatic head, giving a shared segment over **15 mm**. Linked to choledochal cyst, stricture and biliary cancer. |
-| ![[CTC1 p326 d2.jpg\|240]] | **Spiral valves of Heister** | The boxed folds at the gallbladder neck and cystic duct. Normal; a name to recognize. |
-| — | **Low cystic duct insertion** | The cystic duct runs low and parallel to the CHD. Risks: the CBD gets clipped by mistake, and **Mirizzi syndrome**. |
-
-### Thick wall or sick gallbladder?
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p132 fig1.jpg\|240]] | **Acute calculous cholecystitis** | Thick, echogenic wall (yellow arrows) around a lumen with **stones** (red arrow). Add a positive Murphy sign and you're done. |
-| ![[CR p133 fig3.jpg\|240]] | **Gangrenous cholecystitis** | **Asymmetric** wall, **gap in mucosal enhancement** (red arrow) from necrosis, sometimes sloughed **membranes** in the lumen. Murphy sign may be absent. |
-| ![[CR p133 fig2.jpg\|240]] | **Emphysematous cholecystitis** | **Bright foci in the wall** (arrows) with **dirty shadowing** from gas. Elderly diabetics; high perforation risk. |
-| ![[CR p137 fig1.jpg\|240]] | **Wall thickening from cirrhosis, CHF or hepatitis** | Thick wall (8 mm here) but **no stones and no Murphy sign**. Edema from low albumin or heart failure, or a neighboring inflamed liver. |
-
-*Images: Core Radiology 2e, pp. 130, 132, 133, 137; Crack the Core Vol 1, pp. 323, 326.*
+- **Acalculous**: no stones; ICU, sepsis, TPN, trauma, **post-valve surgery**; HIDA positive; **cholecystostomy often definitive**
 
 ---
 
-## Check yourself (about 3 min)
+## Lookalikes: anatomy and variants
 
-> [!question]- On a sagittal US of the porta hepatis, which tube lies most anterior?
-> **The common bile duct.** The right hepatic artery runs between it and the portal vein, which is posterior.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p130 fig2.jpg\|240]] | **Normal porta hepatis** | CBD top, RHA dot between, PV below |
+| ![[CTC1 p323 d1.jpg\|240]] | **Normal junction** | CBD + PD meet at duodenal wall |
+| ![[CTC1 p323 d2.jpg\|240]] | **Long common channel** | Early fusion in pancreatic head; >15 mm shared segment |
+| ![[CTC1 p326 d2.jpg\|240]] | **Spiral valves of Heister** | Folds at GB neck/cystic duct; normal |
+| — | **Low cystic insertion** | Low, parallel to CHD; clipped CBD, Mirizzi |
 
-> [!question]- Bile keeps leaking from a drain after an uncomplicated cholecystectomy. Which variant should you think of?
-> **Duct of Luschka**, an accessory duct draining the gallbladder bed that can be cut during surgery.
+## Lookalikes: thick wall or sick gallbladder
 
-> [!question]- MRCP shows the CBD and pancreatic duct joining 2 cm before the ampulla. What two problems is this patient at risk for?
-> **Pancreatitis and a choledochal cyst** (plus biliary stricture and biliary cancer). This is a long common channel.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p132 fig1.jpg\|240]] | **Acute calculous cholecystitis** | Thick echogenic wall + stones; + Murphy |
+| ![[CR p133 fig3.jpg\|240]] | **Gangrenous** | Asymmetric wall, mucosal enhancement gap, membranes; Murphy may be absent |
+| ![[CR p133 fig2.jpg\|240]] | **Emphysematous** | Bright wall foci, **dirty shadowing**; elderly diabetic; ↑ perforation |
+| ![[CR p137 fig1.jpg\|240]] | **Wall thickening: cirrhosis/CHF/hepatitis** | 8 mm wall, no stones, no Murphy |
 
-> [!question]- An ICU patient on TPN after valve surgery has a distended gallbladder, thick wall and pericholecystic fluid, but no stones. Next step?
-> **Percutaneous cholecystostomy** for acalculous cholecystitis. Here it's often the definitive treatment, not just a bridge.
+*CR 2e pp130–137; CTC1 pp323, 326*
 
-> [!question]- On HIDA, the gallbladder still hasn't filled at 4 hours, and there's a rim of increased activity in the liver around the gallbladder fossa. What does the rim mean?
-> **A sicker gallbladder**, such as gangrene or perforation. Non-filling means the cystic duct is obstructed.
+---
 
-> [!question]- A patient with hepatitis has an 8 mm gallbladder wall, no stones and no Murphy sign. Cholecystitis?
-> **Probably not.** The inflamed liver next door thickens the wall; check for stones and a Murphy sign before calling it.
+## Check yourself
 
-> [!question]- An elderly diabetic has bright foci in the gallbladder wall with dirty shadowing. Diagnosis and urgency?
-> **Emphysematous cholecystitis.** It carries a higher perforation risk and needs emergent cholecystectomy (or cholecystostomy if surgery is too risky).
+> [!question]- Sagittal US porta: most anterior tube?
+> CBD (RHA between; PV posterior)
 
-Want more? Read the full [[GI - Biliary imaging#1. Biliary anatomy and variants|biliary anatomy]] and [[GI - Biliary imaging#2. Gallstones and cholecystitis|gallstones and cholecystitis]] sections, then [[GI - Biliary imaging#4. Gallbladder imaging patterns|gallbladder imaging patterns]] or the [[GI - Biliary imaging#10. Practice cases|practice cases]].
+> [!question]- Persistent bile leak after routine cholecystectomy: variant?
+> Duct of Luschka
+
+> [!question]- MRCP: CBD + PD join 2 cm before ampulla: risks?
+> Pancreatitis, choledochal cyst (+ stricture, biliary cancer)
+
+> [!question]- ICU, TPN, post-valve surgery; distended thick-walled GB, fluid, no stones: next step?
+> Percutaneous cholecystostomy (acalculous; often definitive)
+
+> [!question]- HIDA: no GB filling at 4 h + rim of hepatic activity around fossa?
+> Cystic duct obstruction; rim → gangrene/perforation
+
+> [!question]- Hepatitis, 8 mm wall, no stones, no Murphy: cholecystitis?
+> Probably not; adjacent liver inflammation
+
+> [!question]- Elderly diabetic, bright wall foci, dirty shadowing: Dx, urgency?
+> Emphysematous cholecystitis; emergent cholecystectomy (or cholecystostomy)

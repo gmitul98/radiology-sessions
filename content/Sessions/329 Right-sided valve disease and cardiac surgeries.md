@@ -7,128 +7,147 @@ id: M178
 system: Cardiac
 topics: ["Right-sided valve disease", "Cardiac surgeries (CTC)"]
 parts: [B088, B089]
-minutes: 14
+minutes: 10
 knowledge: "[[Cardiac - Valvular disease]]"
 done: false
 tags: [radiology/session, radiology/cardiac]
 ---
 
-# Cardiac: Right-sided valve disease and cardiac surgeries
+# Cardiac: Right-sided valve disease, cardiac surgeries
 
-⏱ about 14 minutes · Session 329 of 398 · Wed Mar 29, 2028 · Full notes: [[Cardiac - Valvular disease#6. Right-sided valve disease|Right-sided valve disease]] · [[Cardiac - Valvular disease#7. Cardiac surgeries (CTC)|Cardiac surgeries]]
+Session 329 of 398 · Wed Mar 29, 2028 · ~10 min · Notes: [[Cardiac - Valvular disease#6. Right-sided valve disease|Right-sided valve disease]] · [[Cardiac - Valvular disease#7. Cardiac surgeries (CTC)|Cardiac surgeries]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 1 min)
-
-Both topics are about **plumbing**: what reaches the right heart, and how surgeons reroute it. Right-sided valve disease is mostly about **what reaches the right heart before the lungs** (carcinoid products, an IV drug user's bacteria, the pressure of pulmonary hypertension). For an operation, name it by **what it connects** and **which ventricle ends up pumping to the body**.
-
-> [!tip] Crack the Core
-> The one fact to own: **Glenn is vein to artery** (SVC → pulmonary artery); **Blalock-Taussig is artery to artery** (subclavian → pulmonary artery).
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Right-sided valve disease (about 4 min)
+## Right-sided valve disease
 
-In **carcinoid**, the tumor's vasoactive products damage the **tricuspid and pulmonic** valves, but only once there are **liver metastases**, because a healthy liver clears them from gut venous blood. The **lungs** inactivate what gets through, so the left-sided valves are usually spared.
+**Carcinoid heart disease**
+- Tricuspid + pulmonic dysfunction; left valves can be involved
+- Only after **liver mets** (liver otherwise clears serotonin)
+- Lungs inactivate products → left side usually spared
 
 > [!tip] Crack the Core
-> Carcinoid on the **left** side of the heart means the substances skipped the lungs: a **primary bronchial carcinoid** or a **right-to-left shunt**.
+> Left-sided carcinoid valve disease → bronchial primary or right-to-left shunt
 
-- **Tricuspid regurgitation:** the commonest tricuspid lesion (weak annulus). Adults: mostly **pulmonary arterial hypertension**; also IV drug endocarditis and carcinoid. It is a volume load, so the **RV dilates**, not hypertrophies.
-- **Pulmonary regurgitation:** the classic patient had **tetralogy repair**: opening the RV outflow damages the pulmonary valve, which fails over time.
-- **Ebstein anomaly:** **septal and posterior** tricuspid leaflets sit **low** toward the apex: "atrialized" RV, huge RA, TR, **box-shaped heart**. Linked to **maternal lithium**, though most are sporadic.
-- **Tricuspid atresia:** small RV, with an **ASD or PFO** almost always present. Usually has pulmonic stenosis, so **lung flow is decreased**.
+**Tricuspid regurgitation**
+- Commonest tricuspid lesion (weak annulus)
+- Adults: mostly **pulmonary arterial hypertension**; also IVDU endocarditis, carcinoid
 
-### Pulmonary stenosis by level
+> [!tip] Crack the Core
+> TR → RV **dilation**, not hypertrophy
+
+**Pulmonary stenosis**: valvular (most common), subvalvular, supravalvular
 
 ![[CTC1 p126 d1.jpg|520]]
 
-*Three levels, three associations: Williams above the valve, Noonan at the valve, tetralogy below it. Valvular stenosis is the commonest. Crack the Core Vol 1, p. 126.*
+*CTC1 p126*: Williams = supravalvular; Noonan = valvular; TOF = subvalvular
 
 > [!tip] Crack the Core
-> **Noonan = valvular pulmonic stenosis. Alagille = peripheral pulmonary artery stenosis. Williams = supravalvular stenosis, aortic and pulmonic.**
+> Noonan = valvular PS; Alagille = peripheral PA stenosis; Williams = supravalvular (aortic + pulmonic)
 
-### Timing the fix after tetralogy
+**Pulmonary regurgitation**
+- Classic: repaired **TOF** (RVOT repair disrupts valve → fails later)
+- Cardiac MRI times valve replacement; operate before severe RV dilation (RVEDV ~150 mL/m²)
+- CTC gives 150 mL; usual threshold indexed to BSA
 
-**Cardiac MRI** tracks the dilating RV and decides when to replace the pulmonary valve. Results are good if surgery happens **before the RV gets severely enlarged**, around an RV end-diastolic volume of **150 mL/m²**.
+**Ebstein**
+- Septal + posterior tricuspid leaflets displaced apically → atrialized RV, huge RA, TR
+- CXR: **box-shaped heart**
+- Maternal **lithium** (most sporadic)
+
+**Tricuspid atresia**
+- Hypoplastic RV; ASD/PFO nearly always; asplenia association
+- Usually PS → decreased vascularity (increased if no PS)
 
 ---
 
-## Cardiac surgeries (about 5 min)
+## Cardiac surgeries
 
-- **Hypoplastic left heart** is palliated in **three stages**: **Norwood (or Sano)** in the first days, **Glenn** at 3 to 6 months, **Fontan** at 1½ to 5 years. The single **right** ventricle becomes the systemic pump.
-- For transposition: **atrial switch** leaves the **RV** systemic; **Rastelli** and **Jatene** make the **LV** systemic.
-
-### The details that get asked
-
-- **Sano** = a Norwood with an **RV-to-PA conduit** instead of a BT shunt, avoiding the shunt's steal into the low-pressure lungs. Norwood failures: coronary injury or **overshunting** with pulmonary edema.
-- **Classic BT** goes on the side **opposite the arch**; the **modified BT** (Gore-Tex graft) goes on the **same side** and is easier. Watch for **stenosis at the pulmonary insertion**.
-- **Classic Glenn** = SVC to right PA end-to-end, right lung only. **Bidirectional Glenn** = end-to-side, both lungs.
-- **Fontan:** systemic veins drain **passively** into the pulmonary arteries with **no pump**. Complications: a **big right atrium with arrhythmias**, and **plastic bronchitis** (coughing up bronchial casts).
-- **Senning** uses the patient's own atrial tissue; **Mustard** uses pericardium or synthetic material.
-- **Jatene (arterial switch)**: the great arteries are cut and swapped, with the **coronaries moved** to the new aorta. No conduit; LV systemic.
-- **PA banding** lowers pulmonary pressure (target about a third of systemic), usually for infant heart failure before a later repair.
-
-### Valve and root operations
+**Valve/root**
+- **Bentall**: composite graft = aortic valve + root + ascending aorta; coronaries reimplanted; Marfan
+- **Ross**: child's pulmonary valve → aortic position; pulmonary homograft; autograft grows
 
 > [!tip] Crack the Core
-> **Bentall = one composite graft replacing the aortic valve, root and ascending aorta, with the coronaries sewn back in** (think **Marfan**). **Ross** = the child's own **pulmonary valve** moved into the aortic position, with a homograft in the pulmonary spot; the autograft grows with the child.
+> Bentall = one graft for valve/root/ascending aorta, coronaries reimplanted (Marfan); Ross = pulmonary autograft to aortic position
 
-Heart transplant: **orthotopic** removes the native heart except the **back wall of the left atrium**, to which the donor heart is sewn. **Heterotopic** leaves the native heart in place, so you see **two hearts**.
+**HLHS palliation** (3 stages; single RV becomes systemic)
+1. Norwood or Sano: first days
+2. Glenn: 3–6 mo
+3. Fontan: 1½–5 y
+
+- **Norwood**: native aorta + pulmonary trunk joined, arch graft-augmented, ASD enlarged, BT shunt to lungs, ductus removed; failure = coronary injury or overshunting (pulmonary edema)
+- **Sano**: RV-to-PA conduit instead of BT (no steal)
+- **Glenn**: classic = SVC → RPA end-to-end, right lung only; bidirectional = end-to-side, both lungs; earlier shunt taken down
+- **Fontan**: systemic veins → PAs passively, no pump; complications = big RA + arrhythmia, **plastic bronchitis** (bronchial casts)
+
+**Shunts/other**
+- Classic BT: subclavian → PA, side **opposite** arch; hard, distorts PA
+- Modified BT: Gore-Tex, **same** side as arch; easier
+- PA banding: PA pressure to ~1/3 systemic; infant CHF before delayed repair; single ventricle most common
+- Atrial switch (Mustard, Senning): atrial baffle; **RV systemic**; Senning = own atrial tissue; Mustard = pericardium/synthetic
+- Rastelli: TGA + VSD + pulmonary outflow obstruction; RV baffle VSD → aorta, RV-to-PA conduit; **LV systemic**; conduit wears out
+- Jatene (arterial switch): great arteries swapped, coronaries moved (Lecompte); no conduit; **LV systemic**
+
+| | Glenn | BT | Fontan |
+| --- | --- | --- | --- |
+| Connection | Vein → artery (SVC → PA) | Artery → artery (subclavian → PA) | Systemic veins → PAs |
+| Purpose | Systemic venous blood to lungs | Increase lung flow | Bypass RV |
+| Complication | SVC syndrome, PA aneurysm | PA insertion stenosis | Big RA/arrhythmia; plastic bronchitis |
+
+> [!tip] Crack the Core
+> Glenn = vein to artery; BT = artery to artery
+
+**Heart transplant**
+- Orthotopic: native heart removed except posterior LA (with pulmonary veins); donor sewn to LA cuff
+- Heterotopic: native heart left; two hearts
+
+> [!tip] Crack the Core
+> Orthotopic = donor sewn to recipient LA cuff; heterotopic = two hearts
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: right-heart valve disease
 
-### Right-heart valve problems
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Carcinoid heart disease** | **Tricuspid and pulmonic** dysfunction in a patient with **liver metastases**. |
-| — | **Tricuspid regurgitation** | Pulmonary hypertension, IV drugs or carcinoid; **dilated RV**. |
-| — | **Pulmonary regurgitation** | Years after **tetralogy repair**. |
-| — | **Ebstein anomaly** | Low tricuspid leaflets, atrialized RV, **box-shaped heart**, maternal lithium. |
-| — | **Tricuspid atresia** | Small RV, ASD or PFO, **decreased lung flow**. |
+| — | **Carcinoid** | Tricuspid + pulmonic disease, liver mets |
+| — | **TR** | PAH, IVDU, carcinoid; dilated RV |
+| — | **Pulmonary regurgitation** | Repaired TOF |
+| — | **Ebstein** | Apical leaflets, atrialized RV, box heart, lithium |
+| — | **Tricuspid atresia** | Small RV, ASD/PFO, decreased lung flow |
 
-### Name that operation
+## Lookalikes: name the operation
 
-| Image | Operation | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p146 d2.jpg\|240]] | **Norwood** | Small native aorta joined to the pulmonary trunk and the **arch enlarged with a graft**, a **bigger ASD**, and a **shunt** (BT or Sano) to the lungs. |
-| ![[CTC1 p147 d1.jpg\|240]] | **Blalock-Taussig shunt** | A graft from the **subclavian artery** to the **right pulmonary artery**. |
-| ![[CTC1 p148 d1.jpg\|240]] | **Atrial switch (Mustard, Senning)** | A **baffle in the atria** reroutes venous return; the **RV stays systemic**. |
-| ![[CTC1 p148 d2.jpg\|240]] | **Rastelli** | A **baffle in the ventricle** from the VSD to the aorta plus an **RV-to-PA conduit**. For transposition with VSD and pulmonary outflow obstruction. |
-| — | **Fontan** | Systemic veins drain **passively** into the pulmonary arteries with **no pump**, bypassing the right heart. |
+| ![[CTC1 p146 d2.jpg\|240]] | **Norwood** | Graft-augmented aorta/arch, enlarged ASD, shunt to lungs |
+| ![[CTC1 p147 d1.jpg\|240]] | **BT shunt** | Subclavian → RPA graft |
+| ![[CTC1 p148 d1.jpg\|240]] | **Atrial switch** | Atrial baffle; RV systemic |
+| ![[CTC1 p148 d2.jpg\|240]] | **Rastelli** | Ventricular baffle VSD → aorta + RV-to-PA conduit |
+| — | **Fontan** | Passive systemic venous flow to PAs |
 
-*Images: Crack the Core Vol 1, pp. 146–148.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Thickened, retracted tricuspid and pulmonic valves in a patient with liver metastases from a small bowel tumor. Diagnosis?
-> **Carcinoid heart disease.** Left-sided disease would point to a bronchial primary or a right-to-left shunt.
-
-> [!question]- Severe TR. Will the RV wall get thick or will the chamber get big?
-> **The chamber dilates.** TR is a volume load; it doesn't cause RV hypertrophy.
-
-> [!question]- An adult had tetralogy repair as a baby and now has free pulmonary regurgitation. How is valve replacement timed?
-> With **cardiac MRI**, operating before the RV becomes severely dilated (RV end-diastolic volume about 150 mL/m²).
-
-> [!question]- A teenager with a single ventricle coughs up branching rubbery casts. Which operation did he have?
-> A **Fontan**. This is **plastic bronchitis**.
-
-> [!question]- A child has a graft from the subclavian artery to the right pulmonary artery. Name it and its classic complication.
-> **(Modified) Blalock-Taussig shunt**, artery to artery. Watch for **stenosis at the pulmonary insertion**.
-
-> [!question]- After repair of transposition, which operations leave the right ventricle pumping to the body?
-> The **atrial switches (Mustard and Senning)**. Rastelli and Jatene leave the **LV** systemic.
+*CTC1 pp146–148*
 
 ---
 
-Want more? Read the full [[Cardiac - Valvular disease#6. Right-sided valve disease|right-sided valve disease]] and [[Cardiac - Valvular disease#7. Cardiac surgeries (CTC)|cardiac surgeries]] sections, or the [[Cardiac - Valvular disease#8. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Tricuspid + pulmonic valve disease, liver mets. Dx?
+> Carcinoid heart disease (left-sided → bronchial primary or R-to-L shunt)
+
+> [!question]- Severe TR: RV hypertrophy or dilation?
+> Dilation (volume load)
+
+> [!question]- Repaired TOF, free PR. How is valve replacement timed?
+> Cardiac MRI; before severe RV dilation (RVEDV ~150 mL/m²)
+
+> [!question]- Single ventricle, coughing up bronchial casts. Operation?
+> Fontan (plastic bronchitis)
+
+> [!question]- Subclavian → RPA graft. Name, complication?
+> (Modified) BT shunt; PA insertion stenosis
+
+> [!question]- TGA repairs leaving RV systemic?
+> Atrial switch (Mustard, Senning); Rastelli/Jatene → LV systemic

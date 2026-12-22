@@ -7,212 +7,182 @@ id: M378
 system: Peds
 topics: ["Congenital renal malformations", "Cystic renal disease in children"]
 parts: [B617, B618]
-minutes: 14
+minutes: 12
 knowledge: "[[Peds - Pediatric genitourinary]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: Kidneys in the wrong place and cystic kidneys in children
+# Peds: Renal malformations, cystic kidneys in children
 
-⏱ about 14 minutes · Session 256 of 398 · Mon Dec 13, 2027 · Full notes: [[Peds - Pediatric genitourinary#5. Congenital renal malformations|Renal malformations]] · [[Peds - Pediatric genitourinary#6. Cystic renal disease in children|Cystic renal disease]]
+Session 256 of 398 · Mon Dec 13, 2027 · ~12 min · Notes: [[Peds - Pediatric genitourinary#5. Congenital renal malformations|Renal malformations]] · [[Peds - Pediatric genitourinary#6. Cystic renal disease in children|Cystic renal disease]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A boy has an "absent left kidney" reported on an outside ultrasound. Contrast CT, an axial slice through the upper abdomen (top) and a delayed slice through the bladder (bottom), with a drawing beside them:
+**Case 1.** Contrast CT: axial upper abdomen (top), delayed image through bladder (bottom); drawing beside.
 
 ![[CTC1 p220 d1.jpg|520]]
 
-Before you open the answer, decide:
-1. What's in the left renal fossa (top arrow)?
-2. What do you see entering the bladder (bottom arrow)?
-3. What's the diagnosis, and which kidney is the ectopic one?
+Left renal fossa? Bladder? Dx? Which kidney is ectopic?
 
-> [!success]- Answer (tap to open)
-> **Crossed fused renal ectopia.**
-> 1. The left renal fossa is **empty** (top arrow).
-> 2. **Two contrast-filled ureters entering the bladder on opposite sides** (bottom arrow). The left kidney exists; it just lives on the right.
-> 3. One kidney, usually the **left**, crosses the midline and fuses to the **lower pole** of the other. The **lower** of the two is the ectopic one, and its ureter crosses back to enter the bladder on its own side. Watch for stones, infection and hydronephrosis.
+> [!success]- Answer
+> **Crossed fused renal ectopia**
+> - Top arrow: **empty** left renal fossa
+> - Bottom arrow: **two ureters** entering bladder on opposite sides
+> - One kidney (usually **left**) crosses, fuses to **lower pole** of the other
+> - Ectopic = **inferior** kidney; its ureter crosses back
+> - Complications: stones, infection, hydronephrosis
 >
-> *Image: Crack the Core Vol 1, p. 220*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/77327)
+> *CTC1 p220* · [Radiopaedia](https://radiopaedia.org/cases/77327)
 
-### Case 2
-
-A newborn has a palpable mass in one flank. Longitudinal ultrasound of that side:
+**Case 2.** Longitudinal US of one kidney.
 
 ![[CR p1149 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Is there any normal kidney tissue or a central pelvis?
-2. Do the fluid spaces join each other?
-3. What's the diagnosis, and what is the main alternative?
-4. Which other organ must you look at?
+Normal parenchyma or pelvis? Do spaces connect? Dx and main alternative? What else to check?
 
-> [!success]- Answer (tap to open)
-> **Multicystic dysplastic kidney (MCDK).**
-> 1. **No.** Round cysts of different sizes take the place of the kidney, with no rim of cortex and no central collecting pelvis.
-> 2. **No.** Each cyst is walled off from its neighbors. That is the key difference from **severe hydronephrosis**, where the dilated calyces all open into one large central pelvis.
-> 3. If you're unsure, **DMSA** settles it: an MCDK takes up nothing, while even a badly obstructed kidney shows a faint cortex.
-> 4. **The other kidney.** Problems on the opposite side are common, and **UPJ obstruction** is the classic one.
+> [!success]- Answer
+> **Multicystic dysplastic kidney (MCDK)**
+> - Cysts of various sizes replace kidney; no cortex, no central pelvis
+> - Cysts **don't communicate** (hydronephrosis: calyces connect to central pelvis)
+> - Unsure → **DMSA**: MCDK no uptake; hydronephrotic kidney faint cortex
+> - Check **contralateral kidney** (UPJ obstruction classic)
 >
-> *Image: Core Radiology 2e, p. 1149*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/multicystic-dysplastic-kidney-10)
+> *CR 2e p1149* · [Radiopaedia](https://radiopaedia.org/cases/multicystic-dysplastic-kidney-10)
 
 ---
 
-## The one idea (about 1 min)
+## Missing, fused and ectopic kidneys
 
-**A child's kidney can be in the wrong place, the wrong shape, or replaced by cysts, and each version has one test that settles it.** When a kidney seems missing, prove it never formed before you call it agenesis: look across the midline and in the pelvis, and count the ureters at the bladder. When a kidney is cystic, ask whether the cysts **connect**, whether they are **visible at all**, and what the **other organs** show.
-
-> [!tip] Crack the Core
-> **Unilateral renal agenesis means look at the reproductive organs.** About 70% of women have a genital anomaly, usually a unicornuate uterus. About 20% of men are missing the same-side epididymis and vas and have a **seminal vesicle cyst**.
-
----
-
-## Missing, fused and ectopic kidneys (about 3 min)
-
-### Renal agenesis
-
-- **Bilateral:** not survivable. **Potter sequence**: no kidneys, no urine, oligohydramnios, small lungs.
-- **Unilateral:** one large compensating kidney. A **flat (pancake) adrenal** on the empty side shows the kidney never formed, rather than having been removed. Before birth, look for a **missing renal artery** off the aorta.
-- **Reproductive tract on the same side:** in girls a unicornuate uterus or a rudimentary horn (Core Radiology files these under Mayer-Rokitansky-Küster-Hauser); in boys an absent epididymis and vas with a **seminal vesicle cyst**.
-
-### Horseshoe kidney
-
-The **commonest fusion anomaly**. The **lower poles join** across the midline, and the kidney can't rise past the **inferior mesenteric artery**. The classic association is **Turner syndrome**. Three risks:
-
-- **Trauma:** the isthmus can be crushed against the spine, so contact sports such as football and wrestling are discouraged.
-- **Poor drainage:** stones and infection.
-- **Tumors:** about double the **Wilms** risk, plus urothelial carcinoma and renal carcinoid.
-
-### Crossed fused ectopia
-
-Both kidneys sit on one side and are joined, but **two ureters still enter the bladder on opposite sides**. It is more common in males and travels with **VACTERL**.
+**Renal agenesis**
+- **Bilateral:** lethal; **Potter sequence** (no urine, oligohydramnios, pulmonary hypoplasia)
+- **Unilateral:** hypertrophied solitary kidney; **pancake (lying-down) adrenal** = never formed (vs removed); prenatal: absent renal artery
+- Ipsilateral reproductive anomalies: girls unicornuate uterus/rudimentary horn (CR: under MRKH); boys absent epididymis + vas, **seminal vesicle cyst**
 
 > [!tip] Crack the Core
-> **In crossed fused ectopia the ectopic kidney is the lower one.** The classic test picture is an empty fossa on one slice and two ureters entering the bladder on a delayed image.
+> Unilateral agenesis → check reproductive organs: women ~70% genital anomaly (unicornuate uterus); men ~20% absent epididymis/vas + seminal vesicle cyst
 
-### Clots in newborn kidney vessels (CTC)
+**Horseshoe kidney**
+- Most common fusion anomaly; **lower poles** fused; ascent stopped by **IMA**
+- **Turner** syndrome
+- Risks: trauma (isthmus vs spine → avoid contact sports); stasis → stones, infection; tumors (**Wilms ~2×**, TCC, carcinoid)
+
+**Crossed fused ectopia**
+- Both kidneys on one side, fused; each ureter enters bladder on its own side
+- Male > female; **VACTERL**
+
+> [!tip] Crack the Core
+> Ectopic kidney = **inferior** one. Classic: "absent" kidney on one slice + two ureters on delayed bladder image
+
+**Neonatal renal vessel thrombosis (CTC)**
 
 | | Renal vein thrombosis | Renal artery thrombosis |
 | --- | --- | --- |
-| Setting | Infant of a **diabetic mother**, sepsis, dehydration | **Umbilical artery catheter** |
-| Kidney | **Swollen** early, small later | **Not enlarged** |
-| Clue | Usually one side, more often the left | **Severe hypertension** |
+| Setting | Diabetic mother, sepsis, dehydration | Umbilical artery catheter |
+| Kidney | Enlarged acutely, atrophic later | Not enlarged |
+| Clue | Unilateral, left more often | Severe hypertension |
 
 ---
 
-## Cystic kidneys in children (about 4 min)
+## Cystic renal disease in children
 
-From kidneys in the wrong place to kidneys full of fluid. Sort them by three questions: do the cysts connect, can you see them at all, and what else is involved?
+**MCDK**
+- Most common neonatal cystic renal mass
+- Failed ureteric bud induction of metanephric blastema, or pelvic/proximal ureteral atresia in utero
+- Usually unilateral; contralateral abnormality common (CR 20–30%, CTC ~50%), mostly **UPJ obstruction**
+- **Involutes** to nubbin; Wilms link weakly supported
 
-### Multicystic dysplastic kidney
-
-- The **commonest cystic renal mass in a newborn**. The kidney never develops properly, either because the ureteric bud fails to induce the metanephric blastema or because the renal pelvis or upper ureter is atretic before birth.
-- Usually **one side**, but the opposite urinary tract is often abnormal too (Core Radiology says 20–30%, Crack the Core about half), most often with **UPJ obstruction**.
-- It usually **shrinks away** to a small nubbin of soft tissue, so many adults with a "solitary kidney" probably had one. A link with Wilms tumor has been suggested but is weakly supported.
-
-> [!warning] Pitfall
-> MCDK cysts are **large and separate**, and there is **no working kidney tissue**. Never stop at the abnormal side: check the other kidney.
+> [!tip] Crack the Core
+> Macroscopic cysts **don't communicate**, no functioning tissue; always check the other kidney
 
 | | MCDK | Severe hydronephrosis |
 | --- | --- | --- |
-| Cysts | Random sizes, **don't connect** | Dilated calyces **open into a central pelvis** |
-| Largest space | Anywhere | In the middle (the pelvis) |
-| Kidney tissue | None | Thin rim of cortex |
-| DMSA or MAG3 | **No function** | Some cortical uptake |
-| Course | Shrinks | Stays until treated |
+| Cysts | Random sizes, separate | Calyces connect to central pelvis |
+| Largest space | Anywhere | Central |
+| Parenchyma | None | Thin cortex |
+| DMSA/MAG3 | No function | Some uptake |
+| Course | Involutes | Persists |
 
-### Multilocular cystic nephroma
-
-- A **benign cystic tumor with many septa**. Two age peaks: **young boys** (Core Radiology says 3 months to 2 years, Crack the Core about 4 years) and **middle-aged women**.
-- Linked to **DICER1** mutations and **pleuropulmonary blastoma**.
-- Imaging: thin **enhancing septa**, no solid nodules, no necrosis. It classically **pushes into the renal pelvis**, which can obstruct the kidney.
-- Imaging can't separate it from a **cystic Wilms tumor** (or a cystic RCC in an adult), so it is removed.
+**Multilocular cystic nephroma**
+- Benign multiseptated cystic neoplasm; bimodal: **young boys** (CR 3 mo–2 y; CTC ~4 y) and **middle-aged women**
+- **DICER1**, pleuropulmonary blastoma
+- Enhancing septa, no nodules/necrosis; **herniates into renal pelvis** (± hydronephrosis)
+- Indistinguishable from cystic Wilms (cystic RCC in adults) → resect
 
 > [!tip] Crack the Core
-> **The buzzword is "herniates into the renal pelvis," and the ages are little boys and 40-year-old women.** Newer names split it into pediatric and adult cystic nephroma, but if you are asked for the age pattern, the two-peak answer is still the safe one.
+> "Protrudes into the renal pelvis"; little boys + 40-year-old women; newer pediatric/adult split, but bimodal answer is safe
 
-### A simple cyst in a child means think syndrome
-
-A single simple renal cyst is **unusual in a child**, so look for a syndrome:
+**Simple renal cyst in a child** → rare → think syndrome
 
 | Syndrome | Kidney | Elsewhere |
 | --- | --- | --- |
-| **Tuberous sclerosis** | Cysts, **angiomyolipomas** | Cardiac rhabdomyoma; cortical tubers, subependymal nodules, subependymal giant cell astrocytoma |
-| **Von Hippel-Lindau** | Cysts, **RCC** (it kills up to 30% of patients) | Pheochromocytoma; pancreatic cysts and tumors; hemangioblastomas of the brain and cord |
+| **TSC** | Cysts, **AMLs** | Cardiac rhabdomyoma; tubers, SENs, SEGA |
+| **VHL** | Cysts, **RCC** (kills up to 30%) | Pheo; pancreatic cysts/tumors; CNS hemangioblastomas |
 
-### The two polycystic diseases
-
-- **ADPKD** is mainly an adult disease, but roughly **half of carriers already have a few cysts in the first decade**. Big kidneys with many visible cysts of varying size, plus **liver cysts** (sometimes pancreatic). More in [[GU - Kidneys]].
-- **ARPKD** comes from diffuse dilation of the **collecting tubules**. The cysts are too small to see one by one, so the kidneys are **large and uniformly bright** with no corticomedullary distinction.
-  - **The earlier it shows, the worse the outlook.** In the fetus it causes severe **oligohydramnios and small lungs**, and the bladder may be empty.
-  - **Congenital hepatic fibrosis is always present**, and it runs **opposite** to the kidney disease: bad liver, milder kidneys, and the reverse. Children who present later tend to die of **portal hypertension**.
+**Polycystic disease**
+- **ADPKD:** usually adult; ~half have some cysts in 1st decade; big kidneys, many visible cysts; liver (± pancreatic) cysts
+- **ARPKD:** collecting tubule dilation; cysts too small to resolve → **big, diffusely echogenic kidneys**, lost CMD
+  - Earlier = worse; fetal: oligohydramnios, pulmonary hypoplasia, empty bladder
+  - **Congenital hepatic fibrosis always**; inverse severity to kidneys; late presenters → portal HTN
 
 > [!tip] Crack the Core
-> **ARPKD means big, bright kidneys plus hepatic fibrosis**, with liver and kidney severity running in opposite directions.
+> ARPKD = big bright kidneys + hepatic fibrosis; liver and kidney severity inverse
+
+| | ARPKD | ADPKD | MCDK |
+| --- | --- | --- | --- |
+| Age | Fetus–child | Usually adult | Neonate |
+| Sides | Bilateral | Bilateral | Usually unilateral |
+| Kidneys | Big, echogenic, no visible cysts | Big, many visible cysts | Separate cysts, no parenchyma |
+| Liver | Hepatic fibrosis | Cysts | Normal |
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: shape and position
 
-Cover the right two columns and name it from the image or the clue, then check.
-
-### Kidneys in the wrong shape or place
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Unilateral agenesis** | One big kidney; a **pancake adrenal** on the empty side; reproductive anomalies on the same side. |
-| — | **Bilateral agenesis** | Not survivable. **Potter sequence**: no urine, oligohydramnios, small lungs. |
-| — | **Horseshoe kidney** | **Lower poles joined** in front of the spine; held down by the **IMA**; think **Turner**. |
-| ![[CTC1 p220 d1.jpg\|240]] | **Crossed fused ectopia** | Empty fossa on one side, both kidneys joined on the other; **two ureters** still reach the bladder on **opposite sides**. |
+| — | **Unilateral agenesis** | One big kidney; pancake adrenal; ipsilateral reproductive anomaly |
+| — | **Bilateral agenesis** | Potter sequence |
+| — | **Horseshoe** | Lower poles fused anterior to spine; IMA; Turner |
+| ![[CTC1 p220 d1.jpg\|240]] | **Crossed fused ectopia** | Empty fossa; two ureters to opposite sides of bladder |
 
-### Cystic kidneys
+## Lookalikes: cystic kidneys
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1149 fig2.jpg\|240]] | **MCDK** | Newborn; round cysts of many sizes that **don't touch each other's lumens**; no cortex and no central pelvis. |
-| — | **Severe hydronephrosis** | The spaces **all drain into one big central pelvis**, with a thin rim of cortex that still takes up DMSA. |
-| ![[CTC1 p221 d1 crop.jpg\|240]] | **ARPKD** | Both kidneys **large and diffusely echogenic**, no corticomedullary distinction, no cysts you can count. Check the liver. |
-| ![[CTC1 p229 d1 crop.jpg\|240]] | **Multilocular cystic nephroma** | A well-marginated cystic mass with septa that **bulges medially into the renal pelvis**. Little boy or a woman in her 40s. |
-| — | **ADPKD** | Big kidneys with **many visible cysts** of different sizes; liver cysts. Usually found in adults. |
+| ![[CR p1149 fig2.jpg\|240]] | **MCDK** | Separate cysts; no cortex or central pelvis |
+| — | **Severe hydronephrosis** | Spaces drain to central pelvis; cortex takes up DMSA |
+| ![[CTC1 p221 d1 crop.jpg\|240]] | **ARPKD** | Big echogenic kidney, lost CMD; check liver |
+| ![[CTC1 p229 d1 crop.jpg\|240]] | **Multilocular cystic nephroma** | Septated cystic mass bulging into pelvis |
+| — | **ADPKD** | Many visible cysts; liver cysts; adults |
 
-*Images: Crack the Core Vol 1, pp. 220, 221, 229; Core Radiology 2e, p. 1149.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A girl with Turner syndrome has fused lower renal poles in front of the spine. Diagnosis, and what sport advice applies?
-> **Horseshoe kidney.** Avoid contact sports, since the isthmus can be crushed against the spine.
-
-> [!question]- A man has one kidney on CT and a cyst beside the bladder on the same side as the missing kidney. What is the cyst?
-> A **seminal vesicle cyst**, which travels with same-side renal agenesis (and a missing vas and epididymis).
-
-> [!question]- A newborn with an umbilical artery catheter develops severe hypertension. The kidney isn't enlarged. Diagnosis?
-> **Renal artery thrombosis.**
-
-> [!question]- A newborn flank mass shows separate cysts of different sizes, no parenchyma, and no uptake on DMSA. Diagnosis and next look?
-> **MCDK.** Look at the **other kidney**, especially for UPJ obstruction. It usually shrinks on its own.
-
-> [!question]- A fetus has huge, bright kidneys, very little amniotic fluid, and an empty bladder. Which other organ is always involved?
-> **The liver (congenital hepatic fibrosis).** This is ARPKD; liver and kidney severity run in opposite directions.
-
-> [!question]- A 2-year-old boy has a septated cystic renal mass pushing into the renal pelvis. Why is it removed if it is probably benign?
-> **Multilocular cystic nephroma can't be told from a cystic Wilms tumor** on imaging, so it is resected.
-
-> [!question]- A 6-year-old has a few small renal cysts, a cardiac rhabdomyoma and subependymal nodules. Which renal tumor do you watch for?
-> **Angiomyolipoma.** This is tuberous sclerosis; renal cysts in a child should prompt a syndrome search.
+*CTC1 pp220, 221, 229; CR 2e p1149*
 
 ---
 
-Want more? Read the full [[Peds - Pediatric genitourinary#5. Congenital renal malformations|renal malformations]] and [[Peds - Pediatric genitourinary#6. Cystic renal disease in children|cystic renal disease]] sections, or go on to [[Peds - Pediatric genitourinary#7. Renal tumors by age|renal tumors by age]].
+## Check yourself
+
+> [!question]- Turner syndrome; lower poles fused anterior to spine. Dx and advice?
+> Horseshoe kidney; avoid contact sports
+
+> [!question]- Man with one kidney and ipsilateral cyst beside the bladder?
+> Seminal vesicle cyst (with absent vas/epididymis)
+
+> [!question]- Neonate with umbilical artery catheter, severe HTN, kidney not enlarged?
+> Renal artery thrombosis
+
+> [!question]- Separate cysts, no parenchyma, no DMSA uptake. Dx and next look?
+> MCDK; check other kidney (UPJ obstruction)
+
+> [!question]- Fetus: huge bright kidneys, oligohydramnios, empty bladder. Other organ?
+> Liver (congenital hepatic fibrosis); ARPKD
+
+> [!question]- Young boy, septated cystic mass into renal pelvis. Why resect?
+> Can't exclude cystic Wilms
+
+> [!question]- Child with renal cysts, cardiac rhabdomyoma, SENs. Renal tumor to watch?
+> AML (TSC)

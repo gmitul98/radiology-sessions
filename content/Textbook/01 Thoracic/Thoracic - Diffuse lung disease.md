@@ -47,7 +47,7 @@ cssclasses: [textbook, sys-thoracic]
 
 Interstitial lung disease (ILD) is either **idiopathic** or **secondary** to something known: drugs, collagen vascular disease, or an occupational or environmental exposure. A disease can only be called an *idiopathic* interstitial pneumonia when nothing else explains it. Symptoms (cough, dyspnea) are nonspecific, so the age, sex, exposures, time course, and **CT pattern** do most of the work.
 
-The lung only has a few ways to respond to injury: recruit lymphocytes or macrophages, fill with inflammatory debris, and lay down fibrosis. That is why each **histologic pattern** has several possible **clinical causes**. (The secondary pulmonary lobule, nodule distributions, and basic patterns are in [[Thoracic - Patterns of lung disease]].)
+Each **histologic pattern** has several possible **clinical causes**. (The secondary pulmonary lobule, nodule distributions, and basic patterns are in [[Thoracic - Patterns of lung disease]].)
 
 <div class="tbl-cap"><b>Table 7.1</b></div>
 
@@ -111,7 +111,7 @@ NSIP is both the clinical syndrome and the pathologic pattern. Patients are **yo
 - Histology: **uniform** thickening of the alveolar walls by inflammation and/or fibrosis (homogeneous, unlike UIP).
 - **Ground glass**, often **peribronchovascular**, is the key finding that separates it from UIP.
 - **Immediate subpleural sparing** is not always present but is **very specific** for NSIP; UIP never does this.
-- Like UIP, it is **lower lobe** predominant. Upper lobe disease should make you think of chronic HP or sarcoid instead.
+- Like UIP, it is **lower lobe** predominant. Upper lobe disease: think chronic HP or sarcoid.
 
 > [!figure] Figure 7.3
 > ![[CR p56 fig1.jpg|520]]
@@ -335,7 +335,7 @@ The two most common pneumoconioses. They come from different dusts (silica in mi
 > **PMF vs lung cancer on MRI:** **PMF is T2 dark, cancer is T2 bright.** And **cavitation in silicosis = think TB first.**
 
 > [!pearl] Pearl · Crack the Core
-> Other inhalational exposures to know by name: **berylliosis** (aerospace metal; sarcoid look-alike with hilar nodes and upper lobe reticulation), **silo filler's disease** (nitrogen dioxide; pulmonary edema pattern, recovery within ~5 weeks), and **talcosis** (IV drug users injecting crushed pills; **hyperdense micronodules** and PMF-like masses).
+> Other inhalational exposures: **berylliosis** (aerospace metal; sarcoid look-alike with hilar nodes and upper lobe reticulation), **silo filler's disease** (nitrogen dioxide; pulmonary edema pattern, recovery within ~5 weeks), and **talcosis** (IV drug users injecting crushed pills; **hyperdense micronodules** and PMF-like masses).
 
 ### Asbestos-related disease
 **Asbestosis** means the **lung fibrosis** caused by asbestos, not just exposure. End-stage asbestosis is a **UIP pattern**.
@@ -429,7 +429,7 @@ A systemic small-vessel vasculitis with the classic triad of **sinus disease, lu
 *Core Rad p. 63 · CTC p. 71*
 
 ### Drug toxicity
-The lung has a limited set of injury responses, and drugs (most often **cytotoxic** chemotherapy) can produce any of them: **edema** (leaky capillaries), **ARDS/DAD**, **organizing pneumonia**, **eosinophilic pneumonia**, **bronchiolitis obliterans**, **hemorrhage**, **NSIP**, and **UIP**. So with any new diffuse lung disease, check the medication list.
+Drugs (most often **cytotoxic** chemotherapy) can produce any injury pattern: **edema** (leaky capillaries), **ARDS/DAD**, **organizing pneumonia**, **eosinophilic pneumonia**, **bronchiolitis obliterans**, **hemorrhage**, **NSIP**, and **UIP**.
 
 ### Radiation injury
 Up to **40%** of patients have radiographic changes after radiotherapy, most without symptoms. The change usually follows the **radiation port**, with **straight, non-anatomic margins** that ignore fissures.
@@ -560,7 +560,7 @@ The alveoli fill with **proteinaceous, lipid-rich material (surfactant)**. Most 
 > Crazy paving: interlobular septal thickening on top of ground glass, on CT (left) and as a drawing (right). <span class="fig-src">Crack the Core, p. 89</span>
 
 > [!nextstep] Next step · Crack the Core
-> **On multiple choice, crazy paving = PAP**, even though edema, hemorrhage, ARDS, adenocarcinoma, PCP, and COVID are more common in real life. PAP trivia: **Nocardia** infection (including **brain abscesses**), strong link with **smoking**, **spares the apices and costophrenic angles**, can progress to fibrosis (~30%), treated with **whole-lung lavage**. Mnemonic **CRAZY Paving**: **C**OP/Cancer/COVID, **R**espiratory distress (ARDS), **A**lveolar proteinosis, **Z** for lipoid pneumonia (too fat to "zip up"), **Y** for hemorrhage ("why are you bleeding?"), **P**CP.
+> **Crazy paving = PAP** (edema, hemorrhage, ARDS, adenocarcinoma, PCP, and COVID are more common). PAP: **Nocardia** infection (including **brain abscesses**), strong link with **smoking**, **spares the apices and costophrenic angles**, can progress to fibrosis (~30%), treated with **whole-lung lavage**. Mnemonic **CRAZY Paving**: **C**OP/Cancer/COVID, **R**espiratory distress (ARDS), **A**lveolar proteinosis, **Z** for lipoid pneumonia (too fat to "zip up"), **Y** for hemorrhage ("why are you bleeding?"), **P**CP.
 
 ### Lipoid pneumonia (CTC)
 - **Exogenous:** aspiration of **mineral oil** (laxatives in the elderly) or other oils. A chronic or slowly growing consolidation that has **fat density (negative HU)** on CT; it can also make crazy paving. An acute form is seen in children who swallow hydrocarbons and in fire-eaters.
@@ -572,7 +572,7 @@ The alveoli fill with **proteinaceous, lipid-rich material (surfactant)**. Most 
 > Lipoid pneumonia: a consolidation in the lower lobe on lung window (left) that measures fat density on soft-tissue window (right). <span class="fig-src">Crack the Core, p. 90</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship: "why are they showing the lung on a soft-tissue window?"** Usually to show **fat** (lipoid pneumonia or hamartoma). A **bone window** on a diffuse lung process suggests calcification (pulmonary alveolar microlithiasis).
+> **Lung shown on a soft-tissue window:** usually to show **fat** (lipoid pneumonia or hamartoma). A **bone window** on a diffuse lung process suggests calcification (pulmonary alveolar microlithiasis).
 
 ---
 
@@ -616,7 +616,7 @@ The alveoli fill with **proteinaceous, lipid-rich material (surfactant)**. Most 
 > LAM: thin-walled round cysts uniformly distributed through both lungs, with a chylothorax (arrow). <span class="fig-src">Crack the Core, p. 75</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Chylothorax** is the high-yield LAM association. Tuberous sclerosis may be hinted at without being named: seizures, intellectual disability, adenoma sebaceum, or **kidneys full of AMLs**.
+> **Chylothorax** is the key LAM association. Tuberous sclerosis clues: seizures, intellectual disability, adenoma sebaceum, or **kidneys full of AMLs**.
 
 ### Lymphoid (lymphocytic) interstitial pneumonia (LIP)
 - Both a syndrome and a pathologic pattern: a **benign lymphoproliferative** infiltrate of the interstitium.
@@ -642,7 +642,7 @@ The alveoli fill with **proteinaceous, lipid-rich material (surfactant)**. Most 
 > BHD: a few oval, thin-walled cysts in the lower, paramediastinal lungs, with bilateral renal masses. <span class="fig-src">Crack the Core, p. 75</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Lower lobe, paramediastinal, oval cysts + kidney tumors = BHD.** The kidney findings (bilateral oncocytomas and chromophobe RCCs) may be how they show it.
+> **Lower lobe, paramediastinal, oval cysts + kidney tumors = BHD.** Kidneys: bilateral oncocytomas and chromophobe RCCs.
 
 ### Cystic lung disease side by side
 

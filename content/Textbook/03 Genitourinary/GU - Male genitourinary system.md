@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 6 of 18*
 
-← [[GU - Bladder|3.5 Bladder]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - MRI of the prostate|3.7 MRI of the prostate]] →
+← [[GU - Bladder|3.5 Bladder]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male genitourinary system - Questions|Practice questions]] · [[GU - MRI of the prostate|3.7 MRI of the prostate]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Male genitourinary system|Core Rad]] · [[Catalog/CTC1 - GU#12 Urethra|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Male genitourinary system|Core Rad]] · [[Catalog/CTC1 - GU#12 Urethra|CTC]] · Questions: [[GU - Male genitourinary system - Questions|Question bank (8)]]
 
 > [!summary] If you remember nothing else
 > - **Posterior urethra = prostatic + membranous; anterior urethra = bulbous + penile.** The bulbomembranous junction divides them.
@@ -68,7 +68,7 @@ The male urethra has four segments. The **posterior urethra** is the prostatic a
 > **Finding the bulbomembranous junction** (which separates anterior from posterior injuries): look for the **cone** of the proximal bulbous urethra, or, if the urethra isn't opacified, draw a line between the **bottoms of the obturator foramina**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Fancy-sounding anatomy is testable:** the **fossa navicularis** is the tip of the urethra, and the **prostatic utricle** in the middle of the verumontanum is a Müllerian remnant.
+> The **fossa navicularis** is the tip of the urethra, and the **prostatic utricle** in the middle of the verumontanum is a Müllerian remnant.
 
 ---
 
@@ -90,7 +90,7 @@ The two can be combined ("dynamic urethrography"). A RUG can fill the posterior 
 ## 3. Urethral strictures
 *Core Rad p. 277 · CTC p. 396*
 
-Where a stricture sits tells you its cause:
+Location by cause:
 - **Infection (STD), most often chronic gonococcal urethritis:** the **bulbous urethra**. Chronic infection can lead to a **periurethral abscess** and a **urethroperineal fistula**.
 - **Straddle injury:** also the **bulbous urethra**, where it gets crushed against the bottom of the pubic symphysis.
 - **Iatrogenic (Foley catheter):** the **penile urethra at the penoscrotal junction**.
@@ -106,7 +106,7 @@ Where a stricture sits tells you its cause:
 > Straddle injury stricture is a short segment of the bulbous urethra (left); a gonococcal stricture is a long, irregular segment of the bulbous urethra (right). <span class="fig-src">Crack the Core, p. 396</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Straddle = short stricture; gonococcal = long and irregular.** Both are in the bulbous urethra, which is the most likely question.
+> **Straddle = short stricture; gonococcal = long and irregular.** Both are in the bulbous urethra.
 
 <div class="tbl-cap"><b>Table 26.2</b></div>
 
@@ -266,4 +266,4 @@ Rare. **Squamous cell carcinoma is >95%** of primary penile cancers, usually on 
 
 ---
 
-← [[GU - Bladder|3.5 Bladder]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - MRI of the prostate|3.7 MRI of the prostate]] →
+← [[GU - Bladder|3.5 Bladder]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Male genitourinary system - Questions|Practice questions]] · [[GU - MRI of the prostate|3.7 MRI of the prostate]] →

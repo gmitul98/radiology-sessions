@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 1 of 16*
 
-← [[IR - Odds and ends from the IR review|9.14 Odds and ends from the IR review]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] →
+← [[IR - Odds and ends from the IR review|9.14 Odds and ends from the IR review]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neuroimaging fundamentals - Questions|Practice questions]] · [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Neuroimaging fundamentals|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Neuroimaging fundamentals|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Neuroimaging fundamentals - Questions|Question bank (7)]]
 
 > [!summary] If you remember nothing else
 > - **Communicating hydrocephalus** = all ventricles big, block at the cisterns or arachnoid granulations (blood, pus, cancer). **Noncommunicating** = a block inside the ventricles (colloid cyst, aqueductal stenosis, posterior fossa mass).
@@ -80,7 +80,7 @@ The first question about any brain lesion is which compartment it lives in.
 > **Pars bracket sign** is the practical one: high on the brain, find the bracket made by the paired pars marginalis; the **central sulcus is immediately in front of it** (present about 95% of the time).
 
 > [!pearl] Pearl · Crack the Core
-> **"Name another way" trivia:** superior frontal sulcus joins the precentral sulcus; **precentral gyrus is thicker than postcentral (about 1.5 : 1)**; the postcentral sulcus is **bifid ~85%**; the **intraparietal sulcus intersects the postcentral sulcus**; the most prominent sulcus reaching the midline is the central sulcus (~70%). The hand knob (inverted omega) controls the hand; **ACA territory gets the legs, MCA the rest**.
+> Superior frontal sulcus joins the precentral sulcus; **precentral gyrus is thicker than postcentral (about 1.5 : 1)**; the postcentral sulcus is **bifid ~85%**; the **intraparietal sulcus intersects the postcentral sulcus**; the most prominent sulcus reaching the midline is the central sulcus (~70%). The hand knob (inverted omega) controls the hand; **ACA territory gets the legs, MCA the rest**.
 
 ### The ventricles
 - Two **lateral ventricles** (frontal horn, body, atrium/trigone, occipital horn, temporal horn) drain through the **foramina of Monro** into the midline **third ventricle**.
@@ -123,7 +123,7 @@ The basal (subarachnoid) cisterns are CSF spaces around the base of the brain an
 > The ambient cistern is the bridge between the interpeduncular cistern in front and the quadrigeminal plate cistern behind. <span class="fig-src">Crack the Core, p. 134</span>
 
 > [!pearl] Pearl · Crack the Core
-> The basal cisterns are tested two ways: **anatomy** (the five points of the suprasellar "star") and **mass effect**. A flattened or reversed quadrigeminal "smile" means upward herniation (see section 4).
+> Basal cisterns: **anatomy** (the five points of the suprasellar "star") and **mass effect**. A flattened or reversed quadrigeminal "smile" means upward herniation (see section 4).
 
 ### CSF production, flow, and absorption
 - CSF is made mainly by the **choroid plexus**, found in the **body and temporal horn of each lateral ventricle, the roof of the third ventricle, and the roof of the fourth ventricle**. There is **no choroid plexus in the aqueduct or in the frontal or occipital horns**.
@@ -174,7 +174,7 @@ A form of communicating hydrocephalus with **normal CSF pressure** and the clini
 > **Buzz phrase: "ventricular size out of proportion to atrophy."** Elderly patient (60s), ataxia comes first and is worst, upward bowing of the corpus callosum, maybe an aqueductal flow void. **Communicating hydrocephalus + elderly + ataxia = NPH**; treated with a shunt.
 
 ### Shunt complications (CTC)
-CTC adds the shunt problems that show up on boards:
+CTC adds these shunt problems:
 - **Proximal obstruction** (more common than distal): choroid plexus or debris grows into the catheter. The ventricles get bigger compared with the last study.
 - **Distal obstruction:** a loculated **pseudocyst** around the peritoneal tip, or catheter migration.
 - **Overshunting:** slit-like ventricles and **subdural hygromas or hematomas** (less CSF, so more blood by Monro-Kellie).
@@ -262,7 +262,7 @@ The **cingulate gyrus slides under the falx**; in practice, midline shift.
 - Blocking the contralateral **foramen of Monro** can trap and enlarge the opposite lateral ventricle.
 
 > [!pearl|margin] Pearl · Crack the Core
-> The trivia for subfalcine herniation is always the same: **ACA compression → ACA infarct**.
+> Subfalcine herniation: **ACA compression → ACA infarct**.
 
 ### Downward transtentorial herniation
 **Effacement of the perimesencephalic cisterns** is the warning sign of impending or actual transtentorial herniation.
@@ -379,7 +379,7 @@ DWI picks up infarction **within minutes**, but restricted diffusion has a long 
 - **Treatment:** radiosurgery, antiangiogenic therapy
 
 > [!pearl] Pearl · Crack the Core
-> **"It restricts" on a test:** supratentorial = **abscess or lymphoma**; CP angle = **epidermoid**; a sneaky one = **herpes encephalitis** in the medial temporal lobes. Of stroke, tumor, abscess, and MS, the classic restrictors are **stroke and abscess**.
+> **Restricting lesions:** supratentorial = **abscess or lymphoma**; CP angle = **epidermoid**; also **herpes encephalitis** in the medial temporal lobes. Of stroke, tumor, abscess, and MS, the classic restrictors are **stroke and abscess**.
 
 ### GRE and SWI
 - **T2\* GRE** has no 180° refocusing pulse, so it loses signal wherever the field is uneven.
@@ -425,7 +425,7 @@ The main peaks run in **alphabetical order from left to right** on a reversed pp
 | **Lipids** | 0.9–1.4 (broad) | Necrosis | Up in high-grade tumor, abscess, infarct |
 | **Lactate** | 1.3 (doublet) | Anaerobic metabolism | Up in high-grade tumor, abscess, **mitochondrial disease (Leigh)** |
 
-**Hunter's angle:** a line across the tops of choline, creatine, and NAA should **rise to the right like a plane taking off**. Most diseases raise choline and/or drop NAA and flip the angle.
+**Hunter's angle:** a line across the tops of choline, creatine, and NAA should **rise to the right**. Most diseases raise choline and/or drop NAA and flip the angle.
 
 > [!figure|panels] Figure 84.17
 > ![[CR p660 fig2.jpg|520]] ![[CR p660 fig1.jpg|520]]
@@ -441,7 +441,7 @@ The main peaks run in **alphabetical order from left to right** on a reversed pp
 > **Lactate and lipid overlap at about 1.3 ppm.** To tell them apart, use an **intermediate TE (~144 ms), which flips the lactate doublet upside down**. Lactate is normal in the first hours of life.
 
 > [!pearl] Pearl · Crack the Core
-> **MRS trivia list:** **NAA very high = Canavan**; **alanine = meningioma**; **glutamine/glutamate up = hepatic encephalopathy**; **myoinositol up in Alzheimer disease and low-grade glioma**; NAA is a neuronal marker, so non-glial tumors (mets, meningioma) have little or none.
+> **MRS:** **NAA very high = Canavan**; **alanine = meningioma**; **glutamine/glutamate up = hepatic encephalopathy**; **myoinositol up in Alzheimer disease and low-grade glioma**; NAA is a neuronal marker, so non-glial tumors (mets, meningioma) have little or none.
 
 Clinical uses in tumors:
 - **Big lipid/lactate peaks:** high-grade glioma (if non-enhancing) or **lymphoma** (if enhancing).
@@ -488,7 +488,7 @@ The **dura** also lacks a BBB but normally doesn't enhance visibly (see pachymen
 **Vascular enhancement** is different: it reflects more blood flow (vasodilation, hyperemia, new vessels, AV shunting). CTA mostly shows vessels; parenchymal and dural-fold enhancement is best a few minutes after injection. Routine post-contrast MRI is done in that parenchymal phase, and most intracranial MRA is non-contrast time-of-flight.
 
 > [!pearl] Pearl · Crack the Core
-> **Four enhancement patterns, four classic answers:** heterogeneous = **tumor**; complete **ring = abscess** (or tumor); **incomplete ring = demyelination**; **gyriform = subacute stroke** (about 1 week; also PRES or encephalitis).
+> **Four enhancement patterns:** heterogeneous = **tumor**; complete **ring = abscess** (or tumor); **incomplete ring = demyelination**; **gyriform = subacute stroke** (about 1 week; also PRES or encephalitis).
 
 > [!figure] Figure 84.19
 > ![[CTC2 p220 d1.jpg|520]]
@@ -626,7 +626,7 @@ Causes:
 - **Inflammatory amyloid angiopathy** often shows leptomeningeal enhancement with cortical edema and microbleeds.
 
 > [!pearl] Pearl · Crack the Core
-> **Basilar meningeal enhancement + hydrocephalus = TB meningitis** (sarcoid looks identical; if TB isn't a choice, pick sarcoid). TB can cause vasculitis and infarcts. Fungal and carcinomatous meningitis are "lumpier and thicker." Infants with meningitis often get **sterile reactive subdural effusions**.
+> **Basilar meningeal enhancement + hydrocephalus = TB meningitis** (sarcoid looks identical). TB can cause vasculitis and infarcts. Fungal and carcinomatous meningitis are "lumpier and thicker." Infants with meningitis often get **sterile reactive subdural effusions**.
 
 <div class="tbl-cap"><b>Table 84.9</b></div>
 
@@ -680,4 +680,4 @@ Subarachnoid FLAIR signal overlaps with leptomeningeal enhancement:
 
 ---
 
-← [[IR - Odds and ends from the IR review|9.14 Odds and ends from the IR review]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] →
+← [[IR - Odds and ends from the IR review|9.14 Odds and ends from the IR review]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Neuroimaging fundamentals - Questions|Practice questions]] · [[Neuro - Neurovascular anatomy|10.2 Neurovascular anatomy]] →

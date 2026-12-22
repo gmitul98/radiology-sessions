@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 3 of 11*
 
-← [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Pancreas|2.4 Pancreas]] →
+← [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Biliary imaging - Questions|Practice questions]] · [[GI - Pancreas|2.4 Pancreas]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Biliary imaging|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Biliary imaging|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Biliary imaging - Questions|Question bank (34)]]
 
 > [!summary] If you remember nothing else
 > - **Stone vs sludge vs polyp:** stone = echogenic, mobile, shadowing; sludge = mobile, no shadow; polyp = fixed, no shadow (may have flow in the stalk).
@@ -46,7 +46,7 @@ cssclasses: [textbook, sys-gi]
 ### Normal anatomy
 The right and left hepatic ducts join to form the **common hepatic duct (CHD)**. The **cystic duct** from the gallbladder joins the CHD to form the **common bile duct (CBD)**, which runs down behind the duodenum and through the pancreatic head to the **sphincter of Oddi** at the ampulla.
 
-At the porta hepatis the CBD lies **anterior** to the portal vein, with the right hepatic artery usually passing between the two. On a sagittal ultrasound you see this as the classic stack: duct on top, artery in the middle, portal vein below.
+At the porta hepatis the CBD lies **anterior** to the portal vein, with the right hepatic artery usually passing between the two. On sagittal ultrasound: duct on top, artery in the middle, portal vein below.
 
 > [!figure] Figure 13.1
 > ![[CR p130 fig1.jpg|520]]
@@ -59,7 +59,7 @@ At the porta hepatis the CBD lies **anterior** to the portal vein, with the righ
 > Normal porta hepatis, sagittal oblique ultrasound (magnified): common bile duct anteriorly, right hepatic artery in cross-section between, and the portal vein posteriorly. <span class="fig-src">Core Radiology, p. 130</span>
 
 ### Gallbladder anatomy
-The gallbladder sits under the interlobar fissure, between the right and left lobes. It has a **fundus, body, and neck**. The normal gallbladder is **<4 cm wide and <10 cm long**, and its wall is **<3 mm**. It distends with fasting and empties after a meal, so a mildly distended gallbladder in a fasting patient is normal. The folds in the cystic duct have a testable name: the **spiral valves of Heister**.
+The gallbladder sits under the interlobar fissure, between the right and left lobes. It has a **fundus, body, and neck**. The normal gallbladder is **<4 cm wide and <10 cm long**, and its wall is **<3 mm**. It distends with fasting and empties after a meal, so a mildly distended gallbladder in a fasting patient is normal. The folds in the cystic duct are the **spiral valves of Heister**.
 
 > [!figure] Figure 13.3
 > ![[CTC1 p326 d1.jpg|520]]
@@ -78,7 +78,7 @@ The gallbladder sits under the interlobar fissure, between the right and left lo
 When the cystic duct joins low, the surgeon may mistake the common duct for the cystic duct during cholecystectomy and ligate it by accident. A low, parallel-running cystic duct also sets up **Mirizzi syndrome** (section 7).
 
 ### Aberrant right posterior duct
-This only matters when the patient is a **right-lobe liver donor**, because the two right hepatic ducts then need separate anastomoses in the recipient.
+Relevant when the patient is a **right-lobe liver donor**, because the two right hepatic ducts then need separate anastomoses in the recipient.
 
 ### Long common channel (pancreaticobiliary maljunction)
 The CBD and pancreatic duct join **outside the duodenal wall**, forming a common channel **>15 mm** long, before the sphincter of Oddi. The ducts may or may not be dilated. Associations: **choledochal cyst**, bile duct stricture, and **increased risk of biliary cancer**.
@@ -94,7 +94,7 @@ The CBD and pancreatic duct join **outside the duodenal wall**, forming a common
 > Long common channel: the CBD and pancreatic duct fuse early, within the pancreatic head, before the sphincter complex. <span class="fig-src">Crack the Core, p. 323</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Long common channel → pancreatitis** (pancreatic enzymes reflux more easily) and an association with **type I choledochal cysts**. Those are the two testable consequences.
+> **Long common channel → pancreatitis** (pancreatic enzymes reflux more easily) and an association with **type I choledochal cysts**.
 
 ---
 
@@ -121,7 +121,7 @@ A gallbladder **packed full of stones** (or one giant stone) can be hard to reco
 > [!pearl] Pearl · Crack the Core
 > **Gallstones are found in ~10% of asymptomatic people;** ~75% are cholesterol and 25% pigment. **A child with gallstones → think sickle cell.** A stone may not shadow if it is <3 mm (or if it isn't a stone).
 
-The kind of shadow tells you what is making it: a stone throws a **clean** shadow, and gas throws a **dirty** one.
+A stone throws a **clean** shadow; gas throws a **dirty** one.
 
 > [!figure] Figure 13.9
 > ![[CTC1 p327 d1.jpg|520]]
@@ -172,7 +172,7 @@ On MRI, the same features show up as T2-bright wall edema and fluid around the g
 Cholecystitis **without stones** in very sick patients: ICU, sepsis, prolonged TPN, trauma. It comes from bile stasis and poor perfusion. The ultrasound looks like ordinary cholecystitis without the stone, and the Murphy sign often can't be tested because the patient is ventilated or obtunded. **Percutaneous cholecystostomy is often the definitive treatment**, unlike calculous cholecystitis, where it is only a bridge.
 
 > [!nextstep] Next step · Crack the Core
-> **Think of it as the gallbladder version of non-occlusive mesenteric ischemia.** The classic scenario is a patient **after heart valve surgery**. A thick wall and pericholecystic fluid count for more than distension, and the **HIDA is positive** (no gallbladder filling), just as with a stone.
+> Classic scenario: a patient **after heart valve surgery**. A thick wall and pericholecystic fluid count for more than distension, and the **HIDA is positive** (no gallbladder filling), just as with a stone.
 
 ### Emphysematous cholecystitis
 A severe complication from **gas-forming bacteria**, more common in **elderly diabetics**. Gas sits in the gallbladder **lumen or wall**. Treatment is emergent cholecystectomy, or cholecystostomy if surgical risk is very high.
@@ -194,7 +194,7 @@ High pressure in the gallbladder makes the wall ischemic and necrotic, with a hi
 > Gangrenous cholecystitis with perforation: coronal (top image) and axial (bottom image) contrast-enhanced CT show gallbladder wall edema and pericholecystic fluid. There is discontinuous mucosal enhancement of the medial gallbladder wall (red arrow) from necrosis and perforation, with spillage into the right subhepatic space. <span class="fig-src">Core Radiology, p. 133</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Gangrenous cholecystitis buzzword: sloughed membranes or "cobwebs"** in the lumen. **The Murphy sign can be absent** because the nerves in the wall have died, so a nontender gallbladder doesn't reassure you.
+> **Gangrenous cholecystitis buzzword: sloughed membranes or "cobwebs"** in the lumen. **The Murphy sign can be absent** because the nerves in the wall have died.
 
 ### Gallbladder perforation
 - **Acute** perforation: generalized bile peritonitis, very high mortality.
@@ -224,7 +224,7 @@ A **calcified gallbladder wall**, thought to follow chronic cholecystitis (irrit
 >
 > Porcelain gallbladder: axial contrast-enhanced CT shows a calcified gallbladder wall and multiple peripherally calcified gallstones. <span class="fig-src">Core Radiology, p. 134</span>
 
-On ultrasound, several things make the gallbladder wall look bright, and they are easy to confuse:
+On ultrasound, several things make the gallbladder wall look bright:
 - **Porcelain gallbladder** (shadowing from the calcified wall)
 - **Gallbladder packed with stones** (wall-echo-shadow sign)
 - **Emphysematous cholecystitis** (intramural gas, dirty shadowing)
@@ -284,7 +284,7 @@ Cholesterol deposition in mural **Rokitansky-Aschoff sinuses** (outpouchings of 
 > [!pearl|margin] Pearl · Crack the Core
 > **Comet-tail artifact is highly specific for adenomyomatosis.** The **localized (fundal) form can't be distinguished from gallbladder cancer.**
 
-**Adenomyomatosis vs cholesterolosis** is a favorite "clinically meaningless" exam distinction:
+**Adenomyomatosis vs cholesterolosis:**
 
 <div class="tbl-cap"><b>Table 13.3</b></div>
 
@@ -326,7 +326,7 @@ With several high-risk features, a polyp **>10 mm** should prompt cholecystectom
 | Other | Comet tail nearby | Flow on Doppler; enhances more than adjacent wall |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Polyps do NOT move and do NOT shadow.** Once a polyp reaches **1 cm**, people start taking it out. Cholesterol polyps aren't true polyps; they are lipid-filled papillary fronds on a stalk.
+> **Polyps do NOT move and do NOT shadow.** A polyp **≥1 cm** is usually removed. Cholesterol polyps aren't true polyps; they are lipid-filled papillary fronds on a stalk.
 
 ---
 
@@ -466,7 +466,7 @@ A stone impacted in the **cystic duct** (or gallbladder neck) **compresses and i
 > Mirizzi syndrome. Top image, upper panel: coronal contrast-enhanced CT shows a peripherally calcified gallstone (yellow arrow) at the gallbladder neck pressing on the adjacent common hepatic duct (red arrows). Top image, lower panel: coronal MRCP better shows the external compression of the CHD (red arrows) by the stone (yellow arrow), with moderate intrahepatic ductal dilation. Bottom image: axial T2-weighted MRI shows the gallstone (yellow arrow) in the gallbladder neck with layering sludge. <span class="fig-src">Core Radiology, p. 141</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Mirizzi is more common with a low cystic duct insertion** (the cystic duct runs parallel and close to the CHD). Key point: **~5× higher risk of gallbladder cancer.**
+> **Mirizzi is more common with a low cystic duct insertion** (the cystic duct runs parallel and close to the CHD). **~5× higher risk of gallbladder cancer.**
 
 ### Pneumobilia vs portal venous gas
 **Pneumobilia** is gas in the bile ducts. Most often it follows **sphincterotomy or a biliary-enteric anastomosis**; rarely, a cholecystoenteric fistula or emphysematous cholecystitis.
@@ -488,7 +488,7 @@ Gas is hard to see on MRI: it is dark on T1 and T2 and **blooms on in-phase imag
 > Pneumobilia vs portal venous gas. Left image: pneumobilia, branching gas in the central bile ducts (red arrow) near the hilum. Right image: portal venous gas, branching gas extending to the liver periphery (red arrow). <span class="fig-src">Core Radiology, p. 142</span>
 
 > [!pearl] Pearl · Crack the Core
-> **How peripheral is peripheral? Within 2 cm of the liver capsule = portal venous gas.** Gas in the bile is usually from a procedure on the sphincter of Oddi; portal venous gas should make you look for **pneumatosis** and dead bowel.
+> **Within 2 cm of the liver capsule = portal venous gas.** Gas in the bile is usually from a procedure on the sphincter of Oddi; portal venous gas → look for **pneumatosis** and dead bowel.
 
 ### Biliary ductal dilation
 - **CBD:** normal is **≤6 mm before age 60**, with about **1 mm more per decade** after that (so 8 mm can be normal at 80). Some sources say age makes much less difference (mean 3.6 mm at 60 vs 4.0 mm at 85).
@@ -510,7 +510,7 @@ Biliary obstruction, most often a **CBD stone**, lets bacteria ascend. The clini
 > Ascending cholangitis: axial contrast-enhanced CT (left image) shows fat stranding and edema around a dilated common bile duct (arrows) with wall thickening, enhancement, and a little intraluminal gas (prior sphincterotomy). Coronal post-contrast T1-weighted MRI (right image) also shows CBD wall thickening and hyperenhancement. <span class="fig-src">Core Radiology, p. 143</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Charcot's triad (jaundice, fever, RUQ pain)** is the Step 1 question. Liver abscesses can develop from cholangitis, usually because of **stasis behind stones**.
+> **Charcot's triad: jaundice, fever, RUQ pain.** Liver abscesses can develop from cholangitis, usually because of **stasis behind stones**.
 
 ### Primary sclerosing cholangitis (PSC)
 Idiopathic inflammation and destruction of the bile ducts, **intra- and extrahepatic**, causing multifocal strictures. It is **more common in men** and linked to **ulcerative colitis** (less so Crohn disease): **~75% of PSC patients have UC**, but only **4–5% of UC patients get PSC** (CTC: UC 80%, Crohn 20%). Cholangiography shows a **beaded, irregular** CBD and intrahepatic ducts.
@@ -534,7 +534,7 @@ Long-term complications: **cirrhosis** (often with a big caudate lobe), **cholan
 Autoimmune destruction of the **small (and medium) intrahepatic ducts**. Unlike PSC, it affects **middle-aged women** and often presents with **pruritus**. It also ends in cirrhosis with a large caudate.
 
 > [!nextstep] Next step · Crack the Core
-> **PBC Step 1 trivia: antimitochondrial antibodies (~95%).** Early on the ducts look normal, which helps separate it from PSC; later the intrahepatic ducts dilate irregularly while the extrahepatic ducts stay normal. Treated with ursodeoxycholic acid; increased HCC risk.
+> **PBC: antimitochondrial antibodies (~95%).** Early on the ducts look normal, which helps separate it from PSC; later the intrahepatic ducts dilate irregularly while the extrahepatic ducts stay normal. Treated with ursodeoxycholic acid; increased HCC risk.
 
 ### AIDS cholangiopathy
 Biliary infection with **Cryptosporidium or CMV** in AIDS patients causes RUQ pain, fever, and high LFTs. It looks almost exactly like PSC (multiple strictures, beading), but **papillary stenosis** is the distinguishing feature.
@@ -556,7 +556,7 @@ Biliary infection with **Cryptosporidium or CMV** in AIDS patients causes RUQ pa
 | Cancer risk | Cholangiocarcinoma | — |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **AIDS cholangiopathy = PSC + papillary stenosis.** That one feature is the whole question.
+> **AIDS cholangiopathy = PSC + papillary stenosis.**
 
 ### Recurrent pyogenic cholangitis (oriental cholangiohepatitis)
 Seen in patients from **Southeast Asia**, probably from the liver fluke ***Clonorchis sinensis*** (also ascariasis, poor nutrition), which leads to **pigment stones**, stasis, and repeated cholangitis. Patients have recurrent jaundice and fever. Imaging triad:
@@ -616,7 +616,7 @@ It tends to obstruct ducts, causing **upstream ductal dilation** and **capsular 
 - **Thorium dioxide (Thorotrast)**, an old alpha-emitting contrast agent, not used since the 1950s (also linked to angiosarcoma and HCC)
 
 > [!pearl] Pearl · Crack the Core
-> **Think of cholangiocarcinoma as a scar-making cancer:** **delayed enhancement**, **peripheral ductal dilation**, **capsular retraction**, and no tumor capsule. **HCC invades the portal vein; cholangiocarcinoma encases it.**
+> **Cholangiocarcinoma (fibrotic tumor):** **delayed enhancement**, **peripheral ductal dilation**, **capsular retraction**, and no tumor capsule. **HCC invades the portal vein; cholangiocarcinoma encases it.**
 
 > [!pearl] Pearl · Crack the Core
 > **Malignant strictures are long, with shouldering; benign strictures are short and abrupt.** The Klatskin tumor is usually small but still obstructs, with **abrupt tapering/shouldering** at the hilum on MRCP. Lobar atrophy means that lobe's ducts (± vessels) are involved.
@@ -679,4 +679,4 @@ Uncommon. **HCC** can spread directly through the bile ducts, and **melanoma** s
 
 ---
 
-← [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Pancreas|2.4 Pancreas]] →
+← [[GI - Hepatic Doppler|2.2 Hepatic Doppler]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Biliary imaging - Questions|Practice questions]] · [[GI - Pancreas|2.4 Pancreas]] →

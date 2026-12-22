@@ -41,7 +41,7 @@ cssclasses: [textbook, sys-nucs]
 - **Multigland hyperplasia: ~8–12%.**
 - **Parathyroid carcinoma: ~1–3%.** It looks just like an adenoma unless there is nodal spread or invasion.
 
-There are normally **4 glands** behind the thyroid. The **superior pair comes from the 4th branchial pouch**, the **inferior pair from the 3rd**; the inferior glands are more often **ectopic** (e.g., down into the mediastinum or thymus), which is why whole-neck-and-chest imaging and SPECT/CT matter.
+There are normally **4 glands** behind the thyroid. The **superior pair comes from the 4th branchial pouch**, the **inferior pair from the 3rd**; the inferior glands are more often **ectopic** (e.g., down into the mediastinum or thymus).
 
 ### Tc-99m sestamibi
 - Localizes to **mitochondria** in **parathyroid adenomas, hyperplastic glands, normal thyroid, and thyroid adenomas**. **Thyroid activity fades over time.**
@@ -132,10 +132,10 @@ On **ultrasound** an adenoma is a **hypoechoic "bean"** behind the thyroid. **4D
 | Head and neck cancers, lymphadenopathy | — |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A negative scan with abnormal labs** should make you think **multigland hyperplasia or a small adenoma**, not "no disease."
+> **A negative scan with abnormal labs:** think **multigland hyperplasia or a small adenoma**.
 
 > [!nextstep] Next step · Crack the Core
-> **Surgical trivia:** in hyperplasia, surgeons remove 3½ glands and may **implant parathyroid tissue in the forearm** (so recurrent uptake can be in the arm). **Successful surgery = intraoperative PTH drop of 50%.**
+> In hyperplasia, surgeons remove 3½ glands and may **implant parathyroid tissue in the forearm** (so recurrent uptake can be in the arm). **Successful surgery = intraoperative PTH drop of 50%.**
 
 <div class="tbl-cap"><b>Table 50.3</b></div>
 

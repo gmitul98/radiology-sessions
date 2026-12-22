@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 2 of 9*
 
-← [[Peds - Pediatric airway|14.1 Pediatric airway]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] →
+← [[Peds - Pediatric airway|14.1 Pediatric airway]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric chest - Questions|Practice questions]] · [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Chest|Core Rad]] · [[Catalog/CTC1 - Pediatrics#5 Chest|CTC chest]] · [[Catalog/CTC1 - Pediatrics#6 Mediastinal Masses|CTC mediastinal masses]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Chest|Core Rad]] · [[Catalog/CTC1 - Pediatrics#5 Chest|CTC chest]] · [[Catalog/CTC1 - Pediatrics#6 Mediastinal Masses|CTC mediastinal masses]] · Questions: [[Peds - Pediatric chest - Questions|Question bank (34)]]
 
 > [!summary] If you remember nothing else
 > - **Sort neonatal lungs by volume first.** Low volume + granular = **surfactant deficiency** (no effusion) or **GBS pneumonia** (effusion). High volume = **TTN**, **meconium aspiration**, or non-GBS pneumonia.
@@ -43,7 +43,7 @@ cssclasses: [textbook, sys-peds]
 ## 1. Neonatal respiratory distress, the approach
 *Core Rad p. 1094 · CTC pp. 179, 182*
 
-Many things make a newborn breathe hard: lung disease, congenital heart disease, a chest mass, airway problems, skeletal and vascular anomalies. But the classic exam problem is **"medical" respiratory distress**: the baby looks anatomically normal on the film (no big heart, no mass) and the lungs are diffusely abnormal. Four entities cover most of it:
+Causes of newborn respiratory distress: lung disease, congenital heart disease, a chest mass, airway problems, skeletal and vascular anomalies. **"Medical" respiratory distress**: the baby looks anatomically normal on the film (no big heart, no mass) and the lungs are diffusely abnormal. Four entities cover most of it:
 
 - **Surfactant deficiency disease** (premature): hazy granular opacities, air bronchograms, low volumes
 - **Transient tachypnea of the newborn** (term, C-section, maternal diabetes or sedation): "wet lungs"
@@ -73,7 +73,7 @@ Crack the Core's advice is to skip "low vs normal" and just ask **hyperinflated 
 | **Low or normal** | **Granular** | **Surfactant deficiency** (no effusion), **GBS pneumonia** (effusion) |
 
 > [!pearl] Pearl · Crack the Core
-> **Buzzword matching wins points.** "Post-term" → meconium aspiration. "C-section" or "maternal sedation" → TTN. "Premature" → RDS / surfactant deficiency. A **thick minor fissure** is a hint that there is pleural fluid; confirm by looking for blunted costophrenic angles.
+> "Post-term" → meconium aspiration. "C-section" or "maternal sedation" → TTN. "Premature" → RDS / surfactant deficiency. A **thick minor fissure** is a hint that there is pleural fluid; confirm by looking for blunted costophrenic angles.
 
 ---
 
@@ -151,7 +151,7 @@ SDD (with or without PIE) normally lasts a few days to a week. Lung disease that
 A **term or post-term** baby, stressed (hypoxic) at birth, aspirates meconium, an irritating mix of shed cells, bile pigment, and pancreatic enzymes. It causes a **chemical pneumonitis**.
 
 - **Imaging:** bilateral, asymmetric **ropy** perihilar and coarse interstitial opacities with patchy **hyperinflation and atelectasis**. Meconium plugs act as **ball valves**, which is why volumes are high.
-- Stiff lungs → barotrauma: **pneumothorax in 20–40%**, and a pneumothorax means a much worse outcome. Severe cases may need ECMO (it actually works in meconium aspiration sometimes).
+- Stiff lungs → barotrauma: **pneumothorax in 20–40%**, and a pneumothorax means a much worse outcome. Severe cases may need ECMO.
 
 > [!figure] Figure 135.6
 > ![[CR p1097 fig1.jpg|520]]
@@ -159,7 +159,7 @@ A **term or post-term** baby, stressed (hypoxic) at birth, aspirates meconium, a
 > Meconium aspiration. Left image: coarse interstitial opacities with endotracheal tube, nasogastric tube, and umbilical venous catheter; this baby was extubated and did well. Right image (different patient, severe case on ECMO): large left pneumothorax and dense right lung opacification; this infant did not survive. <span class="fig-src">Core Radiology, p. 1097</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Meconium staining is common (~15% of births), but true aspiration syndrome is rare (~5% of those).** Still, if the question bothers to mention **green amniotic fluid** or meconium staining, take the hint.
+> **Meconium staining is common (~15% of births), but true aspiration syndrome is rare (~5% of those).** **Green amniotic fluid** or meconium staining in the history → meconium aspiration.
 
 ### Neonatal pneumonia
 Unlike the entities above, which cause distress right away, neonatal pneumonia takes **hours to days** to show up. Pathogens come from the birth canal: **group B strep** (most common), *S. aureus*, *E. coli*. It is really neonatal sepsis, not just a lung infection. Fever and white count are unreliable in neonates.
@@ -202,10 +202,10 @@ Abdominal contents herniate into the chest, most often through a **left posterio
 > Congenital diaphragmatic hernia: chest radiograph in a neonate shows multiple loops of air-filled bowel herniated into the left thorax, pushing the heart to the right. <span class="fig-src">Core Radiology, p. 1098</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship: an NG tube that curves up into the chest** gives away a CDH (the stomach is in the thorax).
+> **An NG tube that curves up into the chest** gives away a CDH (the stomach is in the thorax).
 
 ### Pulmonary hypoplasia
-Small, underdeveloped lungs. The secondary causes are what get tested:
+Small, underdeveloped lungs. Secondary causes:
 
 - **Something in the chest squashing the lung:** CDH (most common), neuroblastoma, a huge heart, sequestration.
 - **Something outside squeezing the chest:** a small bony thorax (short-rib dysplasias like **Jeune asphyxiating thoracic dystrophy**) or a big abdominal mass.
@@ -249,7 +249,7 @@ Lobar **air trapping** from a narrowed bronchus (intrinsic or extrinsic), with *
 > Classic CLE film series: an opacity in the left upper lobe (film 1, retained fetal fluid) clears (film 2), then the lobe gets progressively more lucent (film 3) until it pushes the heart over (film 4). <span class="fig-src">Crack the Core, p. 185</span>
 
 > [!nextstep] Next step · Crack the Core
-> **How they show CLE: a series of films** where a left upper lobe opacity clears, then becomes more and more lucent and expanded until it shifts the heart. **Treatment is lobectomy.**
+> **CLE on serial films:** a left upper lobe opacity clears, then becomes more and more lucent and expanded until it shifts the heart. **Treatment is lobectomy.**
 
 ### Bronchial atresia
 A lobar, segmental, or subsegmental bronchus is interrupted and ends blindly. Mucus builds up beyond it to form a **tubular mucocele** (finger-in-glove), and the lung beyond is aerated only through collateral channels, so it **traps air** and is hyperlucent. The **left upper lobe** is most often involved. It is usually found **incidentally in adults** and may be related to CLH.
@@ -284,7 +284,7 @@ CPAMs can cause mass effect and get infected. **Most (~90%) shrink in the third 
 > The most common CPAM look: a few large cysts surrounded by smaller cysts, replacing part of one lung. <span class="fig-src">Crack the Core, p. 185</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A "CPAM" with a systemic artery coming off the aorta isn't a CPAM, it's a sequestration** (or a hybrid lesion). Also expect the newer name **CPAM** on the exam.
+> **A "CPAM" with a systemic artery coming off the aorta isn't a CPAM, it's a sequestration** (or a hybrid lesion).
 
 ### Bronchopulmonary sequestration (BPS)
 Extra lung tissue with **no normal connection to the bronchial tree** and a **systemic arterial supply**, usually from the **thoracic aorta**. **The feeding artery is the key finding** (prenatal Doppler, or CTA/MRA after birth). Most common in the **left lower lobe**. Unlike CPAM it is usually **solid**, though hybrid CPAM–sequestration lesions exist.
@@ -345,7 +345,7 @@ The **most common primary lung malignancy of childhood**. It can look a lot like
 The **most common primary lung mass in children** overall, and it is **benign**. Solid, lobulated, often **calcified**, lower lobe predominant, and **T2 bright** because of myxoid stroma. It can mimic a sequestration or a solid PPB.
 
 > [!pearl] Pearl · Crack the Core
-> **Big chest mass in a toddler (1–2 years), intact ribs, no calcium = pleuropulmonary blastoma.** A teenager with an **eaten-up rib** = **Askin tumor** (Ewing of the chest wall). Ask about the age and look at the ribs.
+> **Big chest mass in a toddler (1–2 years), intact ribs, no calcium = pleuropulmonary blastoma.** A teenager with an **eaten-up rib** = **Askin tumor** (Ewing of the chest wall).
 
 ---
 
@@ -365,7 +365,7 @@ A lower respiratory tract infection, most often **RSV**, in children under 5. It
 > Bronchiolitis: frontal (top image) and lateral (bottom image) chest radiographs show bilateral hyperexpanded lungs with increased perihilar markings and peribronchial cuffing. <span class="fig-src">Core Radiology, p. 1102</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Viral is far more common than bacterial at every age.** Buzzword: **peribronchial thickening / dirty hila**. RSV has a testable habit of causing **lobar or segmental atelectasis, especially of the right upper lobe**.
+> **Viral is far more common than bacterial at every age.** Buzzword: **peribronchial thickening / dirty hila**. RSV can cause **lobar or segmental atelectasis, especially of the right upper lobe**.
 
 ### Round pneumonia and NAPA
 **Round pneumonia** is a well-defined round opacity that mimics a mass, usually in children **under 8**, caused by ***S. pneumoniae***. Kids get it because their collateral air channels (pores of Kohn, canals of Lambert) aren't developed. It is usually single and in the **posterior lower lobes**. **Neonatal atypical peripheral atelectasis (NAPA)** is a related, transient round pleural-based opacity at the lung **apex**.
@@ -435,14 +435,14 @@ Permanent bronchial dilation, usually from inflammation. **Signet ring sign:** t
 New lung opacities in a child with sickle cell disease. It is **more common in children** (peak ~2–4 years) and is the **leading cause of death** in sickle cell disease. It may be from rib infarcts and splinting, infection, or microvascular occlusion.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **How do they tell you it's sickle cell without saying so?** A big heart, **bone infarcts** in the humeral heads, **H-shaped vertebrae** on the lateral, or **cholecystectomy clips**.
+> **Clues to sickle cell:** a big heart, **bone infarcts** in the humeral heads, **H-shaped vertebrae** on the lateral, or **cholecystectomy clips**.
 
 ---
 
 ## 8. Unilateral hyperlucent lung
 *Core Rad p. 1104 · CTC p. 191*
 
-A common pediatric finding. The two **acute** diagnoses not to miss are an **endobronchial foreign body** and a **pneumothorax**. A practical walk-through:
+A common pediatric finding. The two **acute** diagnoses not to miss are an **endobronchial foreign body** and a **pneumothorax**.
 
 - Acute shortness of breath, and the **dependent lung stays expanded on decubitus views** → **endobronchial foreign body**
 - Acute shortness of breath, and a **pleural line** → **pneumothorax**
@@ -490,7 +490,7 @@ Red flags that a "thymus" is a tumor: too big for age (e.g., a big thymus in a 1
 **Thymoma** is very rare in children.
 
 > [!pearl] Pearl · Crack the Core
-> **Normal thymus vs lymphoma: go by age. Under 10 = thymus; over 10 = lymphoma** (check for neck nodes). For thymic rebound, the question **has** to tell you "just finished chemo" or show a growing mass with normal shape.
+> **Normal thymus vs lymphoma: go by age. Under 10 = thymus; over 10 = lymphoma** (check for neck nodes). Thymic rebound: recent chemo, or a growing mass with normal shape.
 
 > [!pearl] Pearl · Crack the Core
 > **Extragonadal (mediastinal) germ cell tumor → Klinefelter syndrome (47,XXY)**, about 300× the usual risk. Simple density rule for anterior masses: **soft tissue = lymphoma or hyperplasia; fat = germ cell tumor; water = congenital (lymphatic malformation).**
@@ -534,7 +534,7 @@ Red flags that a "thymus" is a tumor: too big for age (e.g., a big thymus in a 1
 > **Posterior mediastinal mass: age first.** Under 10 → malignant, **neuroblastoma**. Second decade → benign (ganglioneuroma, neurofibroma). Cystic + scoliosis → **neurenteric cyst**. Coarse trabeculae or anemia → **extramedullary hematopoiesis**.
 
 > [!pearl] Pearl · Crack the Core
-> **Huge chest mass in a child: two choices.** Age 10+ with an eaten-up rib → **Askin tumor**. Under ~2 with intact ribs → **pleuropulmonary blastoma**. And remember lung metastases in a child are more often **Wilms** than neuroblastoma.
+> **Huge chest mass in a child: two choices.** Age 10+ with an eaten-up rib → **Askin tumor**. Under ~2 with intact ribs → **pleuropulmonary blastoma**. Lung metastases in a child are more often **Wilms** than neuroblastoma.
 
 ---
 
@@ -612,4 +612,4 @@ A last resort for neonatal sepsis, severe SDD, and meconium aspiration.
 
 ---
 
-← [[Peds - Pediatric airway|14.1 Pediatric airway]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] →
+← [[Peds - Pediatric airway|14.1 Pediatric airway]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric chest - Questions|Practice questions]] · [[Peds - Pediatric cardiac|14.3 Pediatric cardiac]] →

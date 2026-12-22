@@ -201,11 +201,11 @@ The **most common primary tumor of the anterior mediastinum**, usually in patien
 - **Thymic hyperplasia:** **diffuse, symmetric enlargement, no focal mass.** *True* hyperplasia is a rebound after stress (radiation, burns, chemotherapy, steroids). *Lymphoid* hyperplasia goes with **myasthenia gravis**, SLE, RA, scleroderma, and Graves disease.
 
 > [!pearl] Pearl · Crack the Core
-> **Thymic rebound:** after chemotherapy, steroids, or another stress the thymus can regrow to about 1.5× normal size and **can be PET avid**. The exam has to tip you off with that history or with serial scans showing growth with normal thymic shape.
+> **Thymic rebound:** after chemotherapy, steroids, or another stress the thymus can regrow to about 1.5× normal size and **can be PET avid**. Clues: that history, or serial scans showing growth with normal thymic shape.
 
 ### Germ cell tumors (GCT)
 Arise from primitive germ cell rests in the prevascular mediastinum.
-- **Teratoma** is the **most common mediastinal GCT** (CTC: about 75%; also the most common extragonadal germ cell tumor). It is usually encapsulated and **mostly cystic, often with fat and calcification**. A **fat–fluid level is specific** but uncommon. **Teeth are a giveaway.** Rarely malignant, especially with a large soft-tissue component.
+- **Teratoma** is the **most common mediastinal GCT** (CTC: about 75%; also the most common extragonadal germ cell tumor). It is usually encapsulated and **mostly cystic, often with fat and calcification**. A **fat–fluid level is specific** but uncommon. **Teeth are diagnostic.** Rarely malignant, especially with a large soft-tissue component.
 - **Seminoma** is the **most common malignant** mediastinal GCT, almost only in **men 10–39**. Bulky, solid, lobulated, and it tends to **straddle the midline**. Pleural effusion is rare; **lung mets are fairly common**.
 - **Nonseminomatous GCT:** big, ugly, with hemorrhage and necrosis; can invade the lung.
 - **Malignant GCTs occur almost exclusively in males**, with a higher incidence in **Klinefelter syndrome**.
@@ -251,7 +251,7 @@ Both **Hodgkin and non-Hodgkin lymphoma** are key considerations for an anterior
 The most important cause of a middle mediastinal mass on radiography, from malignant and benign causes. CTC: **>2 cm short axis** is generally abnormal and raises concern for cancer. Node features narrow the differential:
 
 - **Calcification, low attenuation, or avid enhancement is unusual for (untreated) lymphoma**, so think of something else.
-- **Eggshell calcification:** silicosis and coal worker's pneumoconiosis, less often sarcoidosis. Because sarcoid is so much more common, you may actually see eggshell nodes more often in sarcoid.
+- **Eggshell calcification:** silicosis and coal worker's pneumoconiosis, less often sarcoidosis. Because sarcoid is more common, eggshell nodes may be seen more often in sarcoid.
 - **Dense calcification:** sarcoidosis or old granulomatous infection.
 - **Low-attenuation nodes:** nonspecific, but raise concern for **active TB**; also fungal infection (histoplasmosis), lymphoma, and metastases.
 - **High-attenuation (hemorrhagic) nodes:** **inhalational anthrax** (hemorrhagic lymphadenitis and mediastinitis).
@@ -287,7 +287,7 @@ A prominent epicardial fat pad can silhouette the cardiac border on a frontal ra
 A benign, probably congenital cyst, **most often at the right cardiophrenic angle**. It abuts the pericardium and **may change shape** between studies.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic location: right anterior cardiophrenic angle.** That location alone is the most likely question.
+> **Classic location: right anterior cardiophrenic angle.**
 
 ### Cardiac masses
 These can be intracavitary, valvular, intramural, or epicardial/pericardial. Composition, margins, and enhancement are the key features; they are covered in the Cardiac chapter.
@@ -335,7 +335,7 @@ This family includes **bronchogenic cysts, esophageal duplication cysts, and neu
 > Bronchogenic cyst: frontal radiograph (left image) shows a subtle opacity overlying the right heart (arrows), shown on CT (right image) to be a fluid-attenuation lesion adjacent to the esophagus. <span class="fig-src">Core Radiology, p. 80</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **For the exam, a bronchogenic cyst is subcarinal**, widens or obliterates the azygoesophageal line on the radiograph, and is **water density** on CT.
+> **A bronchogenic cyst is classically subcarinal**, widens or obliterates the azygoesophageal line on the radiograph, and is **water density** on CT.
 
 ### Paraganglioma
 Cardiac or aortopulmonary paragangliomas arise from the phrenic, vagus, and recurrent laryngeal nerves. Paraganglioma (extra-adrenal pheochromocytoma) is a **highly vascular neuroendocrine tumor** of neural crest origin. Those in the visceral compartment are usually **parasympathetic**.
@@ -361,7 +361,7 @@ Both can cause **SVC syndrome** and narrow pulmonary arteries and veins.
 > Fibrosing mediastinitis (granulomatous type): infiltrative soft tissue with coarse calcifications in the right hilum and subcarinal mediastinum (arrow), encasing the airway and vessels. <span class="fig-src">Crack the Core, p. 103</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Calcified infiltrative mediastinal soft tissue + SVC syndrome = fibrosing mediastinitis from histoplasmosis.** Testable trivia: methysergide causes the non-granulomatous form.
+> **Calcified infiltrative mediastinal soft tissue + SVC syndrome = fibrosing mediastinitis from histoplasmosis.** Methysergide causes the non-granulomatous form.
 
 ### Mediastinal lipomatosis (CTC)
 Excess **unencapsulated fat** widening the mediastinum, from **steroids, Cushing syndrome, or obesity**. It is homogeneous fat without mass effect.

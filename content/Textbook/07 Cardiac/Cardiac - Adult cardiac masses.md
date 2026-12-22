@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 8 of 9*
 
-← [[Cardiac - Pericardial disease|7.7 Pericardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] →
+← [[Cardiac - Pericardial disease|7.7 Pericardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Adult cardiac masses - Questions|Practice questions]] · [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Adult cardiac masses|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Adult cardiac masses|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Adult cardiac masses - Questions|Question bank (26)]]
 
 > [!summary] If you remember nothing else
 > - **Most common cardiac mass = thrombus.** **Thrombus does not enhance; tumor does.** Thrombus sits next to scar or an akinetic wall (LA appendage in AF, LV apex after MI).
@@ -52,7 +52,7 @@ Cardiac masses divide into **non-neoplastic** (thrombus, lipomatous hypertrophy 
 ## 2. Thrombus
 *Core Rad p. 535 · CTC pp. 143–144*
 
-Intracardiac thrombus can mimic a tumor. The two features that separate them: **thrombus does not enhance**, and it sits next to **myocardial scar and/or an akinetic wall**.
+Intracardiac thrombus can mimic a tumor. Discriminators: **thrombus does not enhance**, and it sits next to **myocardial scar and/or an akinetic wall**.
 
 > [!figure|panels] Figure 64.1
 > ![[CR p535 fig2.jpg|520]] ![[CR p535 fig1.jpg|520]]
@@ -87,7 +87,7 @@ Intracardiac thrombus can mimic a tumor. The two features that separate them: **
 ### Lipoma and lipomatous hypertrophy of the interatrial septum (LHIS)
 **Lipomas** are common benign tumors: spherical, well circumscribed, usually in the **right atrium**, arising from the endocardium and projecting into the chamber. They **follow fat on every sequence and don't enhance**.
 
-**LHIS** is **fat proliferating in the interatrial septum**, usually bulging along the lateral right heart border. **The fossa ovalis is spared, giving a dumbbell shape.** It's an **incidental finding that needs no treatment**; just don't call it a mass. Unlike a lipoma it has **no capsule**. A **liposarcoma** is an exceedingly rare fatty mass to consider.
+**LHIS** is **fat proliferating in the interatrial septum**, usually bulging along the lateral right heart border. **The fossa ovalis is spared, giving a dumbbell shape.** It's an **incidental finding that needs no treatment**. Unlike a lipoma it has **no capsule**. A **liposarcoma** is an exceedingly rare fatty mass to consider.
 
 > [!figure|panels] Figure 64.3
 > ![[CR p536 fig2.jpg|520]] ![[CR p536 fig1.jpg|520]]
@@ -169,7 +169,7 @@ Metastases reach the heart by:
 - **Hematogenous spread** (e.g., **melanoma, lymphoma**)
 
 > [!pearl] Pearl · Crack the Core
-> **Read the wording.** **Most common cardiac metastasis overall = lung cancer** (pericardium and epicardium), because lung cancer is common. **Highest percentage of patients with cardiac involvement = melanoma**, which can involve the myocardium.
+> **Most common cardiac metastasis overall = lung cancer** (pericardium and epicardium), because lung cancer is common. **Highest percentage of patients with cardiac involvement = melanoma**, which can involve the myocardium.
 
 > [!pearl|margin] Pearl · Crack the Core
 > The **pericardium is by far the most common site**, and the **most common manifestation is a pericardial effusion**. Pericardial thickening means invasion.
@@ -187,7 +187,7 @@ Metastases reach the heart by:
 | Discriminator | Prolapses through the mitral valve | Spares the leaflet free edge (vegetations don't) | Pericardial nodularity + effusion | Pericardial thickening = invasion | **Doesn't enhance** |
 
 > [!pearl] Pearl · Crack the Core
-> **Pediatric discriminators for completeness:** **rhabdomyoma** (most common fetal/infant tumor, tuberous sclerosis, ventricular myocardium, **T2 bright**, regresses) vs **fibroma** (second most common in children, septum, **dark on T1 and T2**, enhances brightly).
+> **Pediatric discriminators:** **rhabdomyoma** (most common fetal/infant tumor, tuberous sclerosis, ventricular myocardium, **T2 bright**, regresses) vs **fibroma** (second most common in children, septum, **dark on T1 and T2**, enhances brightly).
 
 ---
 
@@ -232,4 +232,4 @@ Metastases reach the heart by:
 
 ---
 
-← [[Cardiac - Pericardial disease|7.7 Pericardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] →
+← [[Cardiac - Pericardial disease|7.7 Pericardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Adult cardiac masses - Questions|Practice questions]] · [[Cardiac - Chamber morphology and normal structures|7.9 Chamber morphology and normal structures]] →

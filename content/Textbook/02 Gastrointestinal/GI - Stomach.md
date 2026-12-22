@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 7 of 11*
 
-← [[GI - Esophagus|2.6 Esophagus]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Small bowel|2.8 Small bowel]] →
+← [[GI - Esophagus|2.6 Esophagus]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Stomach - Questions|Practice questions]] · [[GI - Small bowel|2.8 Small bowel]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Stomach|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Stomach|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Stomach - Questions|Question bank (24)]]
 
 > [!summary] If you remember nothing else
 > - **Hiatal hernia type is set by where the GE junction is:** type I sliding (GEJ above, ~95%), type II paraesophageal (GEJ **below**), type III (both up), type IV (other organs too). Symptomatic types II–IV get repaired.
@@ -62,7 +62,7 @@ On double-contrast studies the normal mucosa shows a fine net of small polygonal
 *Core Rad pp. 185–186, 193 · CTC p. 265*
 
 ### Types of hiatal hernia
-A hiatal hernia is abdominal contents (usually stomach) pushing up through the esophageal hiatus into the posterior mediastinum, with **gastric folds above the diaphragm**. The four types are managed differently, so naming the type matters.
+A hiatal hernia is abdominal contents (usually stomach) pushing up through the esophageal hiatus into the posterior mediastinum, with **gastric folds above the diaphragm**.
 
 - **Type I, sliding (most common):** the **GE junction slides up** into the chest.
 - **Type II, paraesophageal (least common):** the **fundus herniates beside a normally positioned GE junction** (below the diaphragm).
@@ -112,7 +112,7 @@ A hiatal hernia is abdominal contents (usually stomach) pushing up through the e
 | Surgery | Only if reflux | If symptomatic | If symptomatic | If symptomatic |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The sliding vs paraesophageal distinction is all about the GE junction.** Small sliding hernias are often silent but go with reflux; the paraesophageal type has the **higher rate of incarceration**.
+> **Sliding vs paraesophageal is defined by the GE junction.** Small sliding hernias are often silent but go with reflux; the paraesophageal type has the **higher rate of incarceration**.
 
 ### Fundoplication
 Antireflux surgery for reflux that fails medical therapy and for symptomatic hiatal or paraesophageal hernias. The **gastric fundus is wrapped around the distal esophagus** to reinforce the lower esophageal sphincter.
@@ -133,7 +133,7 @@ Antireflux surgery for reflux that fails medical therapy and for symptomatic hia
 > Slipped fundoplication: the narrowed segment through the wrap measures more than 2 cm, with the GE junction telescoped up through the wrap. <span class="fig-src">Crack the Core, p. 265</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Early complication** (peaks around **week 2**): obstruction from edema or a too-tight wrap. **Most common cause of recurrent reflux = slipped Nissen**; most common cause of a slipped Nissen = a **short esophagus** (a fixed, non-reducible hiatal hernia >5 cm), treated with **Collis gastroplasty**. A wrapped segment **>2 cm long suggests slippage.** Trivia: patients **can't vomit** after a fundoplication.
+> **Early complication** (peaks around **week 2**): obstruction from edema or a too-tight wrap. **Most common cause of recurrent reflux = slipped Nissen**; most common cause of a slipped Nissen = a **short esophagus** (a fixed, non-reducible hiatal hernia >5 cm), treated with **Collis gastroplasty**. A wrapped segment **>2 cm long suggests slippage.** Patients **can't vomit** after a fundoplication.
 
 ---
 
@@ -165,7 +165,7 @@ The stomach twists on its mesentery by **at least 180°**, causing obstruction o
 | Danger | Less often obstructs | **Obstruction and ischemia**; needs fixing |
 
 > [!nextstep] Next step · Crack the Core
-> **Organoaxial is the common one** (old ladies with paraesophageal hernias). **Mesenteroaxial is the one that obstructs and strangles**, so it needs surgery.
+> **Organoaxial is more common** (older women with paraesophageal hernias). **Mesenteroaxial obstructs and strangles**, so it needs surgery.
 
 ### Gastric diverticulum
 Usually in the **posterior fundus**, next to the left adrenal gland.
@@ -176,7 +176,7 @@ Usually in the **posterior fundus**, next to the left adrenal gland.
 > Gastric diverticulum (arrow): an outpouching from the posterior fundus that sits right where the left adrenal would be. <span class="fig-src">Crack the Core, p. 275</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship:** they'll try to get you to call a gastric diverticulum a **left adrenal mass**. Find the normal adrenal; look for gas or oral contrast in the "mass."
+> A gastric diverticulum can mimic a **left adrenal mass**. Find the normal adrenal; look for gas or oral contrast in the "mass."
 
 ---
 
@@ -206,7 +206,7 @@ Thick folds in the **stomach and small bowel** in a patient with **atopy**.
 A **protein-losing gastropathy**, often a diagnosis of exclusion. It usually involves the **proximal stomach**. Parietal cells are replaced by hyperplastic mucous cells, so patients have **achlorhydria** and low albumin. There is a controversial link to gastric carcinoma.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Essential trivia: Ménétrier involves the fundus and spares the antrum.** It has a bimodal age distribution; the childhood form is linked to CMV.
+> **Ménétrier involves the fundus and spares the antrum.** It has a bimodal age distribution; the childhood form is linked to CMV.
 
 ### Crohn disease
 The stomach is rarely the only site. It usually affects the **distal half**: thick folds and ulcers in the **antrum**, eventually narrowing it into a tube, the **ram's horn** deformity. Ram's horn differential: **sarcoid, Crohn disease, and treated ulcer disease**.
@@ -217,13 +217,13 @@ The stomach is rarely the only site. It usually affects the **distal half**: thi
 > Ram's horn stomach: the normal stomach (left) compared with a tubular, conical, narrowed antrum (right). <span class="fig-src">Crack the Core, p. 275</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Ram's horn (pseudo-Billroth I) differential:** peptic ulcer scarring, **granulomatous disease (Crohn, sarcoid, TB, syphilis)**, and **scirrhous carcinoma**. Trivia: the **stomach (antrum)** is the most common GI site of sarcoid.
+> **Ram's horn (pseudo-Billroth I) differential:** peptic ulcer scarring, **granulomatous disease (Crohn, sarcoid, TB, syphilis)**, and **scirrhous carcinoma**. The **stomach (antrum)** is the most common GI site of sarcoid.
 
 ### Other causes of thick folds
 Non-inflammatory causes: **gastric varices** (portal hypertension), **sarcoidosis**, **lymphoma**, and **submucosal carcinoma**.
 
 > [!pearl] Pearl · Crack the Core
-> Test writers love **splenic vein thrombosis causing isolated gastric varices**. They may hide it by saying the varices came from **pancreatitis or pancreatic cancer**, which is true because those cause the splenic vein thrombosis.
+> **Splenic vein thrombosis causes isolated gastric varices**; the history may give the cause instead: **pancreatitis or pancreatic cancer**.
 
 ---
 
@@ -255,7 +255,7 @@ Non-inflammatory causes: **gastric varices** (portal hypertension), **sarcoidosi
 *Core Rad p. 189 · CTC pp. 272–274*
 
 ### Benign gastric ulcer
-Less common now with PPIs and H. pylori treatment, but the classic signs are still tested:
+Less common now with PPIs and H. pylori treatment. Signs:
 - **Smooth, symmetric folds radiating** to the edge of the crater.
 - The crater **projects beyond the expected gastric contour** (deep).
 - **Hampton line:** a thin lucent line of acid-resistant mucosa across the neck of the ulcer.
@@ -289,7 +289,7 @@ Less common now with PPIs and H. pylori treatment, but the classic signs are sti
 | Location | **Lesser curvature** | Anywhere |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Ulcer trivia:** a gastric ulcer has about a **5% chance of being cancer**; on multiple choice a **duodenal ulcer is never cancer**. Duodenal ulcers are **2–3× more common** than gastric ones and come from too much acid; gastric ulcers come from weakened mucosal resistance.
+> A gastric ulcer has about a **5% chance of being cancer**; on multiple choice a **duodenal ulcer is never cancer**. Duodenal ulcers are **2–3× more common** than gastric ones and come from too much acid; gastric ulcers come from weakened mucosal resistance.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Buzzword: "multiple gastric ulcers" = chronic aspirin (NSAID) use.** Aspirin does **not** cause duodenal ulcers.
@@ -316,7 +316,7 @@ The **most common submucosal gastric tumor**, benign or malignant. It can occur 
 > GIST (left) is smoothly marginated and exophytic; gastric adenocarcinoma (right) is an ulcerated, heterogeneous, asymmetric nodular wall thickening. <span class="fig-src">Crack the Core, p. 273</span>
 
 > [!pearl] Pearl · Crack the Core
-> **GIST trivia:** about 70% occur in the stomach, rare before 40. **Lymph nodes are not a feature**, so a big gastric mass **without adenopathy favors GIST** over adenocarcinoma or lymphoma. If it metastasizes, it goes to the **liver**. Associations: **NF1** and **Carney triad** (gastric GIST, pulmonary chondroma, extra-adrenal paraganglioma).
+> About 70% of GISTs occur in the stomach, rare before 40. **Lymph nodes are not a feature**, so a big gastric mass **without adenopathy favors GIST** over adenocarcinoma or lymphoma. If it metastasizes, it goes to the **liver**. Associations: **NF1** and **Carney triad** (gastric GIST, pulmonary chondroma, extra-adrenal paraganglioma).
 
 **Differential of a submucosal gastric mass:**
 - Mesenchymal tumors (GIST, fibroma, lipoma, neurofibroma)
@@ -362,7 +362,7 @@ Lymphatic spread runs along the **lesser curvature to the gastrohepatic ligament
 > Krukenberg tumors from gastric cancer: coronal contrast-enhanced CT shows bilateral adnexal masses (arrows), representing ovarian metastases, with moderate ascites. <span class="fig-src">Core Radiology, p. 191</span>
 
 > [!pearl] Pearl · Crack the Core
-> **H. pylori is the most tested risk factor.** Others: pernicious anemia, Ménétrier disease, and an old **Billroth gastrectomy (stump cancer, 2–6× risk)**. Usually a disease of older people (median ~70, rare before 40). Step 1 trivia: a big left supraclavicular node is **Virchow node**.
+> **H. pylori is the most tested risk factor.** Others: pernicious anemia, Ménétrier disease, and an old **Billroth gastrectomy (stump cancer, 2–6× risk)**. Usually a disease of older people (median ~70, rare before 40). A big left supraclavicular node is **Virchow node**.
 
 ### Malignant GIST
 Bigger than benign ones, often **>10 cm, with central necrosis**. Very large exophytic tumors can make it hard to tell where they started, and they can ulcerate through the mucosa.
@@ -381,7 +381,7 @@ Many appearances. A single lymphoma can mimic carcinoma or a large malignant GIS
 > Gastric lymphoma crossing the pylorus: diffuse, marked circumferential wall thickening of the antrum without gastric outlet obstruction. <span class="fig-src">Crack the Core, p. 273</span>
 
 > [!pearl] Pearl · Crack the Core
-> Lymphoma is either **MALT (primary, H. pylori-linked)** or secondary. Classic look: **diffuse wall thickening >1 cm without gastric outlet obstruction**. "Crossing the pylorus" is the classic description, though adenocarcinoma is so much more common that it actually does it more often. Trivia: lymphoma can **perforate with chemotherapy**.
+> Lymphoma is either **MALT (primary, H. pylori-linked)** or secondary. Classic look: **diffuse wall thickening >1 cm without gastric outlet obstruction**. "Crossing the pylorus" is the classic description, though adenocarcinoma, being far more common, does it more often. Lymphoma can **perforate with chemotherapy**.
 
 <div class="tbl-cap"><b>Table 17.6</b></div>
 
@@ -427,7 +427,7 @@ An inflatable silicone band around the upper stomach makes a small pouch; it is 
 > Gastric band position: the band should point toward about 2 o'clock, its long axis forming an acute angle with the spine. <span class="fig-src">Crack the Core, p. 276</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Band slippage is the most likely question** (abnormal phi angle → obstruction). **Stomal stenosis (band too tight)** is the most common complication and presents with vomiting and a dilated pouch full of food. **Band erosion**: the band is seen **inside the gastric lumen** on CT.
+> **Band slippage:** abnormal phi angle → obstruction. **Stomal stenosis (band too tight)** is the most common complication and presents with vomiting and a dilated pouch full of food. **Band erosion**: the band is seen **inside the gastric lumen** on CT.
 
 ### Billroth I and Billroth II
 Older operations for ulcers or distal gastric cancer.
@@ -447,7 +447,6 @@ Older operations for ulcers or distal gastric cancer.
 - **Stump cancer:** 3–6× risk of adenocarcinoma in the remnant, around 15 years later.
 
 ### Roux-en-Y gastric bypass (RYGB)
-Knowing the normal anatomy is the key to calling complications.
 - A **small gastric pouch (15–30 mL)** is made, and the rest of the stomach is **excluded** (it stays attached to the duodenum).
 - The jejunum is cut about **35–45 cm past the ligament of Treitz**. The distal end, the **Roux (alimentary) limb**, is brought up to the pouch through a narrow **gastrojejunostomy**.
 - The proximal end, the **biliopancreatic (afferent) limb**, carries bile and pancreatic juice from the excluded stomach and duodenum and is joined to the jejunum downstream at a side-to-side **jejunojejunostomy**.
@@ -494,7 +493,7 @@ Knowing the normal anatomy is the key to calling complications.
 Usually diagnosed **within 10 days** of surgery. Most come from the **gastric pouch/gastrojejunostomy** or the **blind end of the Roux limb**; leaks from the jejunojejunostomy are rare. **An upper GI with water-soluble contrast is the study of choice.**
 
 > [!nextstep] Next step · Crack the Core
-> Get a **scout image first**, then water-soluble contrast with the patient supine or **LPO** (about 75% of leaks drain to the left). Any contrast outside bowel, or in a drain, is a leak. **Extraluminal collections have no folds**; stomach and bowel do. Trivia: a **heart rate >120** is the single most reliable clinical sign of a leak.
+> Get a **scout image first**, then water-soluble contrast with the patient supine or **LPO** (about 75% of leaks drain to the left). Any contrast outside bowel, or in a drain, is a leak. **Extraluminal collections have no folds**; stomach and bowel do. A **heart rate >120** is the single most reliable clinical sign of a leak.
 
 ### Gastrogastric fistula
 A communication between the pouch and the **excluded stomach**, early or late. On CT or upper GI you see **gas, fluid, or oral contrast in the excluded stomach**. It causes **poor weight loss or weight regain**.
@@ -505,7 +504,7 @@ A communication between the pouch and the **excluded stomach**, early or late. O
 > Gastrogastric fistula after Roux-en-Y: single-contrast upper GI shows prompt filling of the excluded stomach (yellow arrow) through a fistula at the top of the gastric staple line (red arrow). <span class="fig-src">Core Radiology, p. 195</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Classic history: weight regain years after a Roux-en-Y.** The breakdown is chronic and usually painless.
+> **Weight regain years after a Roux-en-Y.** The breakdown is chronic and usually painless.
 
 ### Small bowel obstruction
 - **Early (just after surgery):** usually **edema or hematoma** at the gastrojejunostomy or jejunojejunostomy, or at the mesocolic defect of a retrocolic limb. Usually resolves with conservative care.
@@ -530,7 +529,7 @@ Partial or complete obstruction of the **afferent (biliopancreatic) limb**, seen
 > Afferent loop syndrome: an adhesion (or other cause) obstructs the afferent limb, which dilates with bile and pancreatic juice, backing up into the bile ducts and gallbladder. <span class="fig-src">Crack the Core, p. 277</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Look for a fluid-filled, U-shaped loop next to the pancreas**, ideally with the CBD entering it and dilated bile ducts. The back-pressure can distend the gallbladder and cause pancreatitis. Causes include adhesions, internal hernia, tumor, radiation scarring, and marginal ulcer edema.
+> **Fluid-filled, U-shaped loop next to the pancreas**, ideally with the CBD entering it and dilated bile ducts. The back-pressure can distend the gallbladder and cause pancreatitis. Causes include adhesions, internal hernia, tumor, radiation scarring, and marginal ulcer edema.
 
 ### Internal hernia
 More common after **laparoscopic** RYGB (about **2.5%** vs **0.5%** open). It usually shows up **within 2 years** and is the **most common cause of SBO after laparoscopic RYGB**. It can be hard to diagnose; sometimes there is only mesenteric and bowel edema without obstruction. Three classic sites:
@@ -559,7 +558,7 @@ CT signs: **swirling of the mesentery**, a **mushroom-shaped** mesentery, and **
 | **J-J mesenteric defect** | Antecolic or retrocolic | Near the jejunojejunostomy |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Beware hernias with French or Latin names:** Petersen is the one to remember. **Mesenteric swirl** is the sign to look for.
+> **Petersen** hernia; **mesenteric swirl** is the sign.
 
 ### Stomal stenosis
 Narrowing of the **gastrojejunostomy** in up to **10%**, dilating the pouch and distal esophagus. Treated with **endoscopic dilation**. Narrowing of the jejunojejunostomy is less common and usually needs surgery.
@@ -573,7 +572,7 @@ The jejunum next to the gastrojejunostomy isn't built for acid, so ulcers form i
 > Marginal ulcer: a discrete ulcer (arrow) in the jejunal Roux limb just past the gastrojejunal anastomosis. <span class="fig-src">Crack the Core, p. 278</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Marginal ulcers are classically solitary.** Multiple giant (≥2.5 cm) ulcers in the same area should make you think of **chronic jejunal ischemia**.
+> **Marginal ulcers are classically solitary.** Multiple giant (≥2.5 cm) ulcers in the same area suggest **chronic jejunal ischemia**.
 
 <div class="tbl-cap"><b>Table 17.9</b></div>
 
@@ -623,4 +622,4 @@ The jejunum next to the gastrojejunostomy isn't built for acid, so ulcers form i
 
 ---
 
-← [[GI - Esophagus|2.6 Esophagus]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Small bowel|2.8 Small bowel]] →
+← [[GI - Esophagus|2.6 Esophagus]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Stomach - Questions|Practice questions]] · [[GI - Small bowel|2.8 Small bowel]] →

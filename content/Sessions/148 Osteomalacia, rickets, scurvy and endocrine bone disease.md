@@ -7,183 +7,148 @@ id: M321
 system: MSK
 topics: ["Vitamin deficiencies", "Endocrine bone disease"]
 parts: [B418, B419]
-minutes: 15
+minutes: 11
 knowledge: "[[MSK - Metabolic bone disease]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Osteomalacia, rickets, scurvy and endocrine bone disease
+# MSK: Osteomalacia, rickets, scurvy, endocrine bone disease
 
-⏱ about 15 minutes · Session 148 of 398 · Fri Jul 9, 2027 · Full notes: [[MSK - Metabolic bone disease#3. Vitamin deficiencies|Vitamin deficiencies]] · [[MSK - Metabolic bone disease#4. Endocrine bone disease|Endocrine bone disease]]
+Session 148 of 398 · Fri Jul 9, 2027 · ~11 min · Notes: [[MSK - Metabolic bone disease#3. Vitamin deficiencies|Vitamin deficiencies]] · [[MSK - Metabolic bone disease#4. Endocrine bone disease|Endocrine bone disease]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 70-year-old housebound woman with diffuse bone pain and a low vitamin D level. Frontal radiograph of the hip:
+**Case 1.** Low vitamin D. Frontal hip XR.
 
 ![[CR p982 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the line at the arrow.
-2. What is it called?
-3. What disease does it point to?
-4. Where else would you look for more?
+Line at arrow? Name? Disease? Where else to look?
 
-> [!success]- Answer (tap to open)
-> **Osteomalacia with a Looser zone (pseudofracture).**
-> 1. **A thin lucent line crossing only part of the medial femoral cortex** (arrow), roughly at right angles to it.
-> 2. **Looser zone**: a cortical insufficiency crack filled with poorly mineralized osteoid.
-> 3. **Osteomalacia** (usually from vitamin D deficiency, whether dietary, renal or liver related). Looser zones are highly specific for it.
-> 4. **The other medial femur, the pubic rami, and the scapulae**, where they are often symmetric.
+> [!success]- Answer
+> **Osteomalacia, Looser zone**
+> - Thin lucent line across part of medial femoral cortex, ~90° to cortex (arrow)
+> - Looser zone = cortical insufficiency crack filled with unmineralized osteoid
+> - Highly specific for osteomalacia (vitamin D: dietary, renal, liver)
+> - Other medial femur, pubic rami, scapulae (often symmetric)
 >
-> *Image: Core Radiology 2e, p. 982*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/osteomalacia-looser-zones-1)
+> *CR 2e p982* · [Radiopaedia](https://radiopaedia.org/cases/osteomalacia-looser-zones-1)
 
-### Case 2
-
-A 55-year-old woman has kidney stones and a high serum calcium. Close-up radiograph of the fingers:
+**Case 2.** High calcium. Finger XR.
 
 ![[CR p983 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Which margin of which phalanges is abnormal?
-2. What is the process called?
-3. What is the diagnosis?
-4. Name two other places to look for the same disease.
+Abnormal margin? Process? Dx? Two other places to look?
 
-> [!success]- Answer (tap to open)
-> **Primary hyperparathyroidism.**
-> 1. **The radial margins of the proximal and middle phalanges of the index and middle fingers** (arrows) look lacy and scalloped instead of smooth.
-> 2. **Subperiosteal bone resorption**, the most specific radiographic sign of hyperparathyroidism.
-> 3. **Hyperparathyroidism**; with high calcium, an adenoma (primary) is most likely.
-> 4. Any two of: **tufts** of the fingers, **salt-and-pepper skull**, **distal clavicle**, **medial proximal tibia**, **lamina dura** around the teeth, and **brown tumors**.
+> [!success]- Answer
+> **Primary hyperparathyroidism**
+> - Radial margins of 2nd/3rd proximal and middle phalanges: lacy, scalloped (arrows)
+> - **Subperiosteal resorption** = most specific sign
+> - High calcium → adenoma (primary)
+> - Also: tufts, salt-and-pepper skull, distal clavicle, medial proximal tibia, lamina dura, brown tumors
 >
-> *Image: Core Radiology 2e, p. 983*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/acro-osteolysis-secondary-to-hyperparathyroidism)
+> *CR 2e p983* · [Radiopaedia](https://radiopaedia.org/cases/acro-osteolysis-secondary-to-hyperparathyroidism)
 
 ---
 
-## The one idea (about 1 min)
-
-Vitamins and hormones change bone in two ways: **the mineral goes missing, or the osteoclasts go into overdrive.**
-
-- **Osteoporosis is too little bone; osteomalacia is enough bone that fails to mineralize.** That is why osteomalacia looks **smudgy** rather than crisp, and why its signature is the **Looser zone**.
-- **Too much PTH means osteoclasts eat bone wherever periosteum or ligament meets it**, and the type of hyperparathyroidism decides what else you see.
-
----
-
-## Vitamin deficiencies (about 4 min)
+## Vitamin deficiencies
 
 | | Osteoporosis | Osteomalacia |
 | --- | --- | --- |
-| Problem | Too little bone, normally mineralized | Normal osteoid, **poorly mineralized** |
-| Trabeculae | Thin, sharp | **Fuzzy, ill-defined** |
+| Problem | Too little bone, normally mineralized | Normal osteoid, poorly mineralized |
+| Trabeculae | Thin, sharp | Smudgy |
 | Cortex | Thin, sharp | Blurred corticomedullary junction |
-| Signature | Insufficiency fractures | **Looser zones**, bowing |
+| Signature | Insufficiency fractures | Looser zones, bowing |
 
 > [!tip] Crack the Core
-> **Looser zones mean osteomalacia or rickets.** Suspect them when the lucent lines are **symmetric**, cross the cortex at **90 degrees**, and have a little sclerosis around them.
+> Looser zones = osteomalacia/rickets: symmetric, 90° to cortex, slight sclerosis
 
-### Scurvy in one paragraph
-
-Without vitamin C, osteoblasts can't make mature osteoid, so the whole skeleton is **osteopenic**. Vessel walls are fragile too, so patients bleed: **subperiosteal hemorrhage** (which lifts the periosteum and makes periosteal reaction), hemarthrosis, and orbital or intracranial bleeds. Most signs are around the knee.
-
-> [!tip] Crack the Core
-> **Scurvy does not appear before 6 months of age**, because maternal stores protect the baby. Look for bleeding and a **"scorbutic rosary"** at the costochondral junctions that mimics the rachitic rosary.
+- **Rickets**: fastest-growing physes (knees, wrists) → cupping, fraying, widening
+- **Scurvy**: no mature osteoid → osteopenia; fragile vessels → subperiosteal hemorrhage, hemarthrosis, orbital/intracranial bleeds; knee signs
+  - Wimberger ring, Frankel line, Trümmerfeld zone, Pelkan spur
 
 > [!tip] Crack the Core
-> **Rickets is never seen in a newborn**, since maternal vitamin D still covers them. "Rickets in a newborn" is **hypophosphatasia**.
+> No scurvy before 6 months (maternal stores); scorbutic rosary mimics rachitic rosary
+
+> [!tip] Crack the Core
+> No rickets in newborn; "rickets in newborn" = **hypophosphatasia** (low ALP)
 
 ---
 
-## Endocrine bone disease (about 4 min)
+## Endocrine bone disease
 
-Vitamin D failure in the kidney leads straight into the parathyroids.
-
-| Type | Cause | Calcium | Favors |
+| HPT | Cause | Calcium | Favors |
 | --- | --- | --- | --- |
-| **Primary** | Adenoma | **High**, phosphate low | **Brown tumors**, **CPPD** |
-| **Secondary** | Normal glands driven by **renal failure** | Usually normal | **Sclerosis** (rugger jersey), soft-tissue calcium, periosteal reaction |
-| **Tertiary** | Long-standing secondary turns autonomous | High | Mixed |
+| Primary | Adenoma | High (PO4 low) | Brown tumors, CPPD |
+| Secondary | Renal failure | Usually normal | Sclerosis (rugger jersey), soft-tissue calcs, periosteal reaction |
+| Tertiary | Autonomous after long secondary | High | Mixed |
+
+- Hallmarks: diffuse demineralization, **subperiosteal/subligamentous resorption**
+- Complications: insufficiency fractures, tendon/ligament rupture
 
 > [!tip] Crack the Core
-> **Hyperparathyroid buzzwords:** radial-side resorption of the 2nd and 3rd fingers, tuft resorption, rugger jersey spine, brown tumors, **notching of the upper and lower rib margins**, and a pelvis with **wide SI joints** and narrow femoral necks. If they show it in a renal patient, the mechanism is **phosphate retention**.
-
-### How the signs get drawn on a test
+> Radial 2nd/3rd finger resorption, tufts, rugger jersey, brown tumors, superior + inferior rib notching, wide SI joints, narrow femoral necks. Renal patient → mechanism = **phosphate retention**
 
 ![[CTC2 p117 d1.jpg|520]]
 
-From left: lacy resorption on the radial side of the middle phalanges, an eroded tuft, the striped endplates of a rugger jersey spine, and a lucent brown tumor in a long bone.
+- Radial middle phalanx resorption, tuft erosion, rugger jersey, brown tumor (*CTC2 p117*)
 
-**Renal osteodystrophy** = osteomalacia plus secondary hyperparathyroidism from chronic renal failure. Looser zones are **uncommon** here, unlike in pure osteomalacia. These patients also get osteomyelitis, AVN (if on steroids) and dialysis amyloid.
-
-### The pair people mix up: PHP vs PPHP
-
-- **Pseudohypoparathyroidism:** the **PTH receptor doesn't work**, so PTH is high but ineffective.
-- **Pseudopseudohypoparathyroidism:** hormone and receptor are **normal**, but the patient **looks the same**: short, obese, round face, short 4th (or 5th) metacarpal.
+- **Renal osteodystrophy** = osteomalacia + secondary HPT; Looser zones **uncommon**; also osteomyelitis, AVN (steroids), dialysis amyloid
+- **Hypoparathyroidism** (post-surgical): subcutaneous + **basal ganglia** calcification
+- **PHP**: defective PTH receptor (high PTH); **PPHP**: normal PTH/receptor, same look (short, obese, round face, short 4th/5th MC)
 
 > [!tip] Crack the Core
-> **A short 4th metacarpal means PHP or PPHP, or Turner syndrome.**
+> Short 4th metacarpal = PHP/PPHP or Turner
 
-**Also:** hypoparathyroidism (usually after surgery) deposits calcium in the subcutaneous tissues and **basal ganglia**. Hypothyroidism gives delayed bone age, **bullet-shaped vertebrae**, **Wormian bones** and an association with **slipped capital femoral epiphysis**.
-
----
-
-## Lookalikes (about 4 min)
-
-### Vitamin problems in bone
-
-Cover the right two columns and name the finding.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| — | **Osteomalacia** | Adult: diffuse smudgy osteopenia, bowing, and Looser zones like Case 1. |
-| ![[CTC1 p253 d1.jpg\|240]] | **Rickets** | Child's wrist: **cupped, frayed** distal radial and ulnar metaphyses with wide physes (arrows). It hits the fastest-growing physes, the knees and wrists. |
-| — | **Scurvy** | Child over 6 months: **Wimberger ring** around the epiphysis, dense **Frankel line**, lucent **Trümmerfeld zone** under it, metaphyseal corner spur (**Pelkan**). Bleeding everywhere. |
-| — | **Hypophosphatasia** | "Rickets" in a **newborn**, with **low alkaline phosphatase**. |
-
-*Image: Crack the Core Vol 1, p. 253.*
-
-### Endocrine pictures
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p983 fig1.jpg\|240]] | **Salt-and-pepper skull** | Lateral skull with a speckled, granular texture from trabecular resorption: hyperparathyroidism. |
-| ![[CR p984 fig1.jpg\|240]] | **Rugger jersey spine** | Sagittal CT: bands of sclerosis along the **top and bottom endplates** of every level. Renal osteodystrophy. |
-| ![[CR p984 fig2.jpg\|240]] | **Pseudohypoparathyroidism** | A **very short 4th metacarpal** (arrow) in a short, round-faced patient. |
-| — | **Acromegaly** | Big frontal sinuses and jaw, **beak-like metacarpal head osteophytes**, **spade tufts**, **thick heel pad**. |
-| — | **Thyroid acropachy** | Periosteal reaction along the **shafts** of the hand and foot bones, after **treated** hyperthyroidism. |
-
-*Images: Core Radiology 2e, pp. 983–984.*
+- **Hypothyroidism**: delayed bone age, bullet vertebrae, Wormian bones, SCFE
+- **Acromegaly**: big frontal sinuses/jaw, beak MC-head osteophytes, spade tufts, thick heel pad
+- **Thyroid acropachy**: diaphyseal periosteal reaction hands/feet after treated hyperthyroidism
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: vitamin problems
 
-> [!question]- Symmetric lucent lines run perpendicular to the cortex of both medial femoral necks and the pubic rami. Diagnosis?
-> **Osteomalacia** with Looser zones (pseudofractures).
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **Osteomalacia** | Adult, smudgy osteopenia, bowing, Looser zones |
+| ![[CTC1 p253 d1.jpg\|240]] | **Rickets** | Cupped frayed distal radius/ulna metaphyses, wide physes (arrows) |
+| — | **Scurvy** | >6 mo; Wimberger, Frankel, Trümmerfeld, Pelkan; bleeding |
+| — | **Hypophosphatasia** | Newborn "rickets", low ALP |
 
-> [!question]- A 3-month-old has frayed, cupped metaphyses and a very low alkaline phosphatase. Rickets?
-> **No: hypophosphatasia.** Rickets-like changes this early with low alkaline phosphatase point to hypophosphatasia.
+## Lookalikes: endocrine
 
-> [!question]- An 11-month-old has a dense metaphyseal line with a lucent band beneath it, sclerotic rims around the knee epiphyses, and periosteal reaction. Which vitamin?
-> **Vitamin C (scurvy).** Frankel line, Trümmerfeld zone, Wimberger ring, and subperiosteal bleeding.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p983 fig1.jpg\|240]] | **Salt-and-pepper skull** | Granular trabecular resorption; HPT |
+| ![[CR p984 fig1.jpg\|240]] | **Rugger jersey spine** | Endplate sclerotic bands all levels; renal osteodystrophy |
+| ![[CR p984 fig2.jpg\|240]] | **PHP** | Very short 4th MC (arrow) |
+| — | **Acromegaly** | Beak osteophytes, spade tufts, thick heel pad |
+| — | **Thyroid acropachy** | Diaphyseal periosteal reaction after treated hyperthyroidism |
 
-> [!question]- A hand film shows lace-like resorption on the radial side of the index and middle finger middle phalanges, plus a lytic lesion in the radius. What is the lytic lesion?
-> **A brown tumor** of hyperparathyroidism (more common in the primary form).
+*CTC1 p253; CR 2e pp983–984*
 
-> [!question]- A dialysis patient has sclerotic bands at the top and bottom of every lumbar vertebra and heavy vascular calcification. Diagnosis?
-> **Renal osteodystrophy** (rugger jersey spine). Paget would thicken all four sides.
+---
 
-> [!question]- A short adult with a round face has a markedly short 4th metacarpal and normal calcium and PTH. Diagnosis?
-> **Pseudopseudohypoparathyroidism.**
+## Check yourself
 
-Want more? Read the full [[MSK - Metabolic bone disease#3. Vitamin deficiencies|vitamin deficiencies]] and [[MSK - Metabolic bone disease#4. Endocrine bone disease|endocrine]] sections, or go on to [[MSK - Metabolic bone disease#5. Paget disease and other sclerosing disorders|Paget disease]].
+> [!question]- Symmetric perpendicular lucent lines both medial femoral necks + pubic rami?
+> Osteomalacia (Looser zones)
+
+> [!question]- 3-month-old, cupped frayed metaphyses, very low ALP. Rickets?
+> No; hypophosphatasia
+
+> [!question]- 11-month-old: dense metaphyseal line + lucent band, epiphyseal sclerotic rims, periosteal reaction. Vitamin?
+> C (scurvy)
+
+> [!question]- Radial-side phalangeal resorption + lytic radius lesion. Lytic lesion?
+> Brown tumor (more in primary HPT)
+
+> [!question]- Dialysis patient, endplate sclerotic bands every level, vascular calcs?
+> Renal osteodystrophy (rugger jersey); Paget = all four sides
+
+> [!question]- Short round-faced adult, short 4th MC, normal calcium/PTH?
+> PPHP

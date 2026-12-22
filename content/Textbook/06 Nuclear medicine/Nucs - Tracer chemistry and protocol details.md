@@ -56,7 +56,7 @@ Gallium-67 is made in a **cyclotron**. Protons are fired at an **enriched zinc t
 ### How it localizes
 In the blood, Ga³⁺ behaves like ferric iron and travels on **transferrin**. At a site of infection or inflammation, leaky capillaries let the transferrin-bound gallium out, and it then moves to proteins that bind iron more tightly: **lactoferrin**, which neutrophils release, and **siderophores** made by bacteria. Gallium also concentrates in rapidly dividing tumor cells through transferrin receptors.
 
-The important point is that **gallium does not need living white cells to travel to the site**. Lactoferrin left behind by neutrophils that have already died still binds it. A labeled-WBC scan, in contrast, only works if the labeled cells can migrate there. This gives gallium two classic advantages:
+**Gallium does not need living white cells to travel to the site**. Lactoferrin left behind by neutrophils that have already died still binds it. A labeled-WBC scan, in contrast, only works if the labeled cells can migrate there. This gives gallium two classic advantages:
 
 - **Chronic infection**, where the neutrophil response is weak and much of it is dead cells and debris.
 - **Spine infection**, where labeled WBCs often fail to accumulate and the infected vertebra can even look cold (a false negative).
@@ -67,7 +67,7 @@ The important point is that **gallium does not need living white cells to travel
 > Normal whole-body gallium-67 scan. The liver is the brightest organ, the marrow-filled skeleton is faintly outlined, and there is mild activity in the head and neck glands. Nothing focal stands out. <span class="fig-src">Crack the Core, p. 511</span>
 
 > [!pearl] Pearl · Crack the Core
-> If a question asks why gallium beats labeled WBCs for **vertebral osteomyelitis** or a **long-standing infection**, the answer is the mechanism: gallium binds **lactoferrin and bacterial siderophores**, which are present whether or not neutrophils are still alive and migrating.
+> Gallium beats labeled WBCs for **vertebral osteomyelitis** or a **long-standing infection** because it binds **lactoferrin and bacterial siderophores**, which are present whether or not neutrophils are still alive and migrating.
 
 > [!pitfall] Pitfall · Crack the Core
 > Gallium's uptake is **nonspecific**. Lung uptake can come from infection but also from heart failure, atelectasis, ARDS, drug toxicity or sarcoidosis. Use the pattern (lambda, panda, diffuse, lobar) and the clinical story, as in [[Nucs - Pulmonary#4. Gallium lung imaging (CTC)|Nucs - Pulmonary]].
@@ -124,7 +124,7 @@ Tc-99m sulfur colloid is cleared by the **reticuloendothelial (RE) system**: mos
 - **Bone infarcts.** An infarcted segment of marrow has no working RE cells, so it is **photopenic**. Old infarcts stay cold.
 - **Splenic status.** The spleen is often small or absent on the scan after autoinfarction (functional asplenia).
 
-A cold marrow defect by itself does not tell you whether the cause is infarct or infection, because **infected marrow also turns cold on sulfur colloid** (about a week after the infection starts). Labeled WBC uptake in a sulfur-colloid-cold area points to infection. MRI is the usual first test in practice.
+A cold marrow defect by itself does not tell you whether the cause is infarct or infection, because **infected marrow also turns cold on sulfur colloid** (about a week after the infection starts). Labeled WBC uptake in a sulfur-colloid-cold area points to infection.
 
 > [!figure] Figure 165.2
 > ![[CTC1 p506 d1.jpg|520]] ![[CTC1 p506 d2.jpg|520]]
@@ -139,7 +139,7 @@ A cold marrow defect by itself does not tell you whether the cause is infarct or
 ## 5. Gastric emptying and the menstrual cycle
 *CTC p. 530*
 
-Female sex hormones slow gastric emptying, and **progesterone** is the main culprit. Progesterone is low in the **follicular phase** and rises after ovulation. For this reason, the consensus protocol suggests scheduling **premenopausal women in the first 10 days of the cycle** (follicular phase). That way a slow study reflects the stomach, not the luteal phase. CTC is skeptical of how strong the evidence is, but the recommendation does appear in the standard guideline and can be tested.
+Female sex hormones slow gastric emptying, and **progesterone** is the main culprit. Progesterone is low in the **follicular phase** and rises after ovulation. For this reason, the consensus protocol suggests scheduling **premenopausal women in the first 10 days of the cycle** (follicular phase). CTC is skeptical of how strong the evidence is.
 
 The other preparation rules (fasting, the egg-white meal, which drugs to stop and for how long) are in [[Nucs - Gastrointestinal#2. Esophageal and gastric motility|Nucs - Gastrointestinal]].
 
@@ -154,34 +154,18 @@ The other preparation rules (fasting, the egg-white meal, which drugs to stop an
 | --- | --- | --- |
 | Luteal phase of the cycle | Progesterone relaxes gastric smooth muscle | Scan on days 1–10 |
 | Opiates, anticholinergics | Slow motility | Hold for 2 days |
-| Hyperglycemia | Slows emptying | Check glucose; ideally below about 200 mg/dL |
-| Smoking | Slows emptying | No smoking on the morning of the test |
-
-*Note: the glucose and smoking rows come from the standard consensus protocol, not from CTC.*
 
 ---
 
 ## 6. Ki-67 in question stems
 *CTC pp. 548–549*
 
-**Ki-67** is a nuclear protein found only in cells that are **actively cycling** (G1, S, G2 and mitosis); resting cells (G0) lack it. Pathologists stain for it and report the **Ki-67 index**, the percentage of tumor cells that stain. You never see it on a scan, but it may appear in a question stem, and the meaning is simple: **higher Ki-67 = faster-growing, more aggressive tumor**.
+**Ki-67** is a nuclear protein found only in cells that are **actively cycling** (G1, S, G2 and mitosis); resting cells (G0) lack it. Pathologists stain for it and report the **Ki-67 index**, the percentage of tumor cells that stain. **Higher Ki-67 = faster-growing, more aggressive tumor**.
 
-Where it matters most for nuclear medicine is **neuroendocrine tumors (NETs)**. Their WHO grade is based on Ki-67 (and mitotic count):
-
-<div class="tbl-cap"><b>Table 165.4</b> Ki-67 and NET imaging</div>
-
-| NET grade | Ki-67 index | Somatostatin receptors | Best tracer |
-| --- | --- | --- | --- |
-| G1 (well differentiated) | <3% | Usually high | **Ga-68 DOTATATE** (or In-111 octreotide) |
-| G2 (well differentiated) | 3–20% | Usually present | DOTATATE; add FDG if aggressive |
-| G3 / neuroendocrine carcinoma | >20% | Often lost | **FDG** |
-
-This is the "**flip-flop**": as a NET dedifferentiates, it loses somatostatin receptors and gains glucose metabolism. It explains the CTC pearl that **a NET that is hot on FDG is usually an aggressive one**, and why low-grade carcinoid can be cold on FDG.
-
-*Note: the WHO grade cut-offs (2019 digestive-system classification) are added from standard references; CTC only defines Ki-67.*
+**Neuroendocrine tumors (NETs):** the "**flip-flop**": as a NET dedifferentiates, it loses somatostatin receptors and gains glucose metabolism. CTC pearl: **a NET that is hot on FDG is usually an aggressive one**; low-grade carcinoid can be cold on FDG.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **More Ki-67 = more aggressive.** In a PET question, read it as "expect high FDG uptake."
+> **More Ki-67 = more aggressive** → expect high FDG uptake.
 
 ---
 

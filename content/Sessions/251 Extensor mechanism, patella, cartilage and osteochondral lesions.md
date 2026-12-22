@@ -7,195 +7,146 @@ id: M336
 system: MSK
 topics: ["Extensor mechanism and patella", "Cartilage and osteochondral lesions"]
 parts: [B412, B413]
-minutes: 15
+minutes: 11
 knowledge: "[[MSK - Knee]]"
 done: false
 tags: [radiology/session, radiology/msk]
 ---
 
-# MSK: Extensor mechanism, patella, cartilage and osteochondral lesions
+# MSK: Extensor mechanism, patella, cartilage, osteochondral lesions
 
-⏱ about 15 minutes · Session 251 of 398 · Mon Dec 6, 2027 · Full notes: [[MSK - Knee#7. Extensor mechanism and patella|Extensor mechanism and patella]] · [[MSK - Knee#8. Cartilage and osteochondral lesions|Cartilage and osteochondral lesions]]
+Session 251 of 398 · Mon Dec 6, 2027 · ~11 min · Notes: [[MSK - Knee#7. Extensor mechanism and patella|Extensor mechanism and patella]] · [[MSK - Knee#8. Cartilage and osteochondral lesions|Cartilage and osteochondral lesions]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-A 16-year-old dancer felt her knee "go out" on a turn and then pop back. Radiographs were normal. Axial fluid-sensitive MRI:
+**Case 1.** Axial fluid-sensitive knee MRI.
 
 ![[CR p1026 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where are the two areas of marrow edema?
-2. What happened?
-3. Which soft-tissue structure do you check next?
-4. Name one anatomic risk factor to look for.
+Two edema sites? Mechanism? Soft tissue to check? Risk factor?
 
-> [!success]- Answer (tap to open)
-> **Transient lateral patellar dislocation.**
-> 1. **The lateral femoral condyle** (yellow arrow) and **the medial facet of the patella** (red arrow).
-> 2. The patella slid **laterally** out of the groove, then snapped back, and its medial edge struck the front of the lateral condyle on the way in. The patella now sits normally.
-> 3. **The medial retinaculum and medial patellofemoral ligament (MPFL)**, which tear in this injury. Also look for an osteochondral fragment or loose body.
-> 4. **Trochlear dysplasia** (a shallow, flat groove). Patella alta is another.
+> [!success]- Answer
+> **Transient lateral patellar dislocation**
+> - Lateral femoral condyle (yellow) + medial patellar facet (red); patella relocated
+> - Lateral dislocation, medial facet strikes anterolateral condyle on relocation
+> - Check medial retinaculum/MPFL; osteochondral fragment, loose body
+> - Trochlear dysplasia; patella alta
 >
-> *Image: Core Radiology 2e, p. 1026*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/transient-lateral-patellar-dislocation-22)
+> *CR 2e p1026* · [Radiopaedia](https://radiopaedia.org/cases/transient-lateral-patellar-dislocation-22)
 
-### Case 2
-
-A 35-year-old has anterior knee pain on stairs. Two axial fluid-sensitive MRI images of the patellofemoral joint:
+**Case 2.** Axial fluid-sensitive MRI, patellofemoral joint.
 
 ![[CR p1027 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Grade the two trochlear lesions on the left image (yellow and red arrows).
-2. Grade the patellar lesion on the right image.
-3. What does the cartilage on the right image do besides thin out?
-4. What three things should your report state about any cartilage defect?
+Grade trochlear lesions (yellow, red)? Patellar lesion? Additional finding? Report elements?
 
-> [!success]- Answer (tap to open)
-> **Patellofemoral cartilage defects, grades 2 to 4.**
-> 1. **Yellow, grade 2:** a shallow fissure through less than half the thickness of the medial trochlear cartilage. **Red, grade 3:** a deeper cleft through more than half of the central trochlear cartilage.
-> 2. **Grade 4:** a full-thickness defect of the medial patellar facet that exposes bone.
-> 3. **Delamination:** fluid tracks under the cartilage (arrow), lifting it off the bone parallel to the surface toward the median ridge.
-> 4. **Location, depth and size.** Plain description is often more useful to the surgeon than the grade.
+> [!success]- Answer
+> **Patellofemoral cartilage defects, grades 2–4**
+> - Yellow: superficial medial trochlear fissure under 50% → grade 2
+> - Red: deep central trochlear fissure over 50% → grade 3
+> - Right: full-thickness medial facet defect → grade 4
+> - Delamination toward median ridge
+> - Report location, depth, size
 >
-> *Image: Core Radiology 2e, p. 1027*
+> *CR 2e p1027*
 
 ---
 
-## The one idea (about 1 min)
+## Extensor mechanism and patella
 
-The front of the knee and its joint surfaces. **The extensor mechanism is one chain** (quadriceps tendon, patella, patellar tendon, tibial tubercle): where the patella ends up tells you which link broke. **For any osteochondral lesion**, the question that matters is whether the surgeon's probe will lift it: say whether it is **unstable** (and whether it has moved), more than what grade it is.
-
-> [!tip] Crack the Core
-> **Quad tear gives baja; patellar tendon tear gives alta.** Patellar tendon rupture is classically linked to **SLE** (also RA and renal failure), and **rupture of both patellar tendons** suggests **long-term steroids**.
-
----
-
-## Extensor mechanism and patella (about 4 min)
-
-### Tendon tears
-
-Break a link and you lose active extension.
-
-- **Quadriceps tendon tear** (usually within 2 cm of the patella): nothing pulls the patella up, so the patellar tendon drags it down. **Patella baja.**
-- **Patellar tendon tear:** nothing holds the patella down, so the quadriceps pulls it up. **Patella alta.**
-
-### Patellar dislocation
-
-Lateral, usually transient. The medial patellar facet strikes the **front of the lateral condyle** near the trochlea; the **medial retinaculum / MPFL** tears. Risk factors: **trochlear dysplasia**, patella alta. Don't confuse its bruises with the ACL pattern (see Lookalikes).
-
-### Overuse in teens and jumpers
-
-- **Osgood-Schlatter:** a traction osteochondrosis of the **tibial tubercle** in kids who jump and kick.
-- **Sinding-Larsen-Johansson:** the same process at the **inferior pole of the patella**.
-- **Patellar tendinosis (jumper's knee):** thick, bright **upper** patellar tendon at the lower pole of the patella.
+- Quadriceps tendon → patella (sesamoid) → patellar tendon → tibial tuberosity; rectus femoris from AIIS
+- **Quadriceps tear**: loss of extension; within 2 cm of patella → **patella baja**
+- **Patellar tendon tear** → **patella alta**
+- **Jumper's knee**: thick, bright proximal patellar tendon at inferior pole
+- **Lateral patellar dislocation**: medial facet + anterolateral LFC contusions; medial retinaculum/MPFL tear; ± osteochondral fx; risk: trochlear dysplasia, alta; Rx: tibial tubercle transfer
+- **Osgood-Schlatter**: tibial tubercle osteochondrosis, jumping/kicking adolescents; fragmented tubercle + swelling; patellar tendon signal, Hoffa edema
+- **Sinding-Larsen-Johansson**: same at inferior patellar pole
 
 > [!tip] Crack the Core
-> **Osgood-Schlatter needs both a fragmented tubercle and soft-tissue swelling.** Fragmentation alone may just be a normal ossification center.
+> Quad tear = baja; patellar tendon tear = alta; patellar tendon rupture → SLE (RA, renal failure); bilateral → chronic steroids
 
-### Two more causes of anterior knee pain
+> [!tip] Crack the Core
+> Patellar dislocation: lateral, MPFL tear, trochlear dysplasia; vs ACL contusions (LFC + posterolateral tibia)
+
+> [!tip] Crack the Core
+> Osgood-Schlatter needs fragmentation + soft-tissue swelling (fragmentation alone may be normal)
 
 ![[CTC2 p56 d3 crop.jpg|520]]
 
-Left is normal. Middle: **prepatellar bursitis**, a fluid collection lying in front of the patella. Right: **Hoffa fat pad impingement**, bright T2 signal inside the fat pad just beneath the patella (arrow).
+- Normal; prepatellar bursitis (fluid anterior to patella); Hoffa fat pad impingement (T2 signal below patella)
 
----
-
-## Cartilage and osteochondral lesions (about 4 min)
-
-Behind the patella lies the cartilage the patella rides on.
-
-### Grading cartilage (Outerbridge)
-
-- **0** normal · **1** abnormal signal (soft at scope) · **2** defect or fissure **under half** the thickness · **3** **over half** · **4** **full thickness**, bone exposed
-
-Report **location, depth and size**, and mention **delamination** (fluid undercutting the cartilage).
-
-### Osteochondral lesions: stable or unstable?
-
-- **Unstable:** a line as **bright as joint fluid** running **under the fragment**, or cysts beneath it.
-- **Stable:** no bright line between fragment and parent bone.
-
-One trap (supplementary note): marrow edema around the lesion can make the interface look bright. Call it unstable only when the signal really matches fluid.
-
-> [!tip] Crack the Core
-> **OCD trivia: mostly boys under 18, on the lateral side of the medial femoral condyle.** Fluid-bright T2 signal undercutting the piece means unstable. **Enhancing granulation tissue at the interface does not prove it is stable.**
-
-### OCD vs SIF vs AVN
-
-| | OCD | Subchondral insufficiency fracture | AVN |
-| --- | --- | --- | --- |
-| Age | Kids and teens | Older, often women | Any; steroids, sickle cell |
-| Usual site | Lateral side of medial condyle | Weight-bearing medial condyle | Variable, often several |
-| Key MRI sign | Fragment, maybe fluid under it | **Thick irregular plate, huge edema** | **Serpiginous line**, plate intact early |
-| Goes with | Sports | **Meniscal tear**, often a medial root tear | Systemic risk factors |
-
-> [!tip] Crack the Core
-> **"SONK" is really "SINK": an insufficiency fracture, not spontaneous osteonecrosis.** The classic story is an **older woman with sudden pain on getting up from a chair**, medial femoral condyle, lots of edema, often with a meniscal tear.
-
----
-
-## Lookalikes (about 4 min)
-
-### The front of the knee
-
-Cover the right two columns and name the finding.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p1025 fig1.jpg\|240]] | **Quadriceps tendon tear** | Sagittal PD: the dark tendon above the patella is broken (yellow arrow), and the now-slack patellar tendon is wavy (red arrow). |
-| ![[CR p1026 fig2.jpg\|240]] | **Patellar dislocation, MPFL torn** | Axial PD: the patella is still tilted and shifted laterally, and the medial retinaculum is torn through (arrow). |
-| ![[CR p1026 fig3.jpg\|240]] | **Osgood-Schlatter disease** | Sagittal PD in a teen: an enlarged, **fragmented tibial tubercle** with soft tissue thickening in front of it (arrow). |
-| — | **Patellar tendinosis (jumper's knee)** | Thick, bright **upper** patellar tendon at the **lower pole of the patella**. |
-| — | **Sinding-Larsen-Johansson** | The Osgood-Schlatter process moved up to the **inferior pole of the patella**, also in jumping teens. |
-
-*Images: Core Radiology 2e, pp. 1025–1026.*
+*CTC2 p56*
 
 | | Lateral patellar dislocation | ACL tear |
 | --- | --- | --- |
-| Femur | Lateral condyle, **front**, near the trochlea | Lateral condyle, **terminal sulcus** (mid-condyle) |
-| Second bruise | **Medial patellar facet** | **Posterolateral tibial plateau** |
-| Torn soft tissue | **Medial retinaculum / MPFL** | ACL |
+| Femur | LFC, anterolateral near trochlea | LFC, terminal sulcus |
+| 2nd contusion | Medial patellar facet | Posterolateral tibial plateau |
+| Soft tissue | Medial retinaculum/MPFL | ACL |
 
-### Subchondral bone problems
+---
 
-| Image | Diagnosis | What gives it away |
+## Cartilage and osteochondral lesions
+
+- 3 compartments, 6 surfaces; report location, depth, size; delamination = peeling parallel to bone
+- Outerbridge: 0 normal; 1 signal (softening); 2 under 50%; 3 over 50%; 4 full thickness, bone exposed
+- Osteochondral lesion: state **instability** (fluid/cysts undercutting) and displacement
+- **OCD**: children/teens; lateral aspect medial femoral condyle
+- **Osteochondral fracture**: trauma, younger (e.g., post patellar dislocation)
+- **SIF** (old SONK): older; thick irregular subchondral plate + exuberant edema; meniscal (medial root) tear
+- **AVN**: any age (steroids, sickle cell); serpiginous line; later collapse
+
+> [!tip] Crack the Core
+> SONK → "SINK"; older woman, sudden pain rising from chair; medial femoral condyle; edema; meniscal tear
+
+> [!tip] Crack the Core
+> OCD: males under 18, lateral medial femoral condyle; unstable = T2-bright fluid undercutting; enhancing interface ≠ stable
+
+| | OCD | SIF | AVN |
+| --- | --- | --- | --- |
+| Age | Kids, teens | Older, women | Any; steroids, sickle cell |
+| Site | Lateral MFC | Weight-bearing MFC | Variable, multifocal |
+| MRI | Fragment ± fluid | Thick plate, huge edema | Serpiginous line |
+| Association | Sports | Meniscal root tear | Systemic |
+
+---
+
+## Lookalikes: anterior knee and subchondral bone
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p1028 fig1.jpg\|240]] | **Left: osteochondral fracture. Right: subchondral insufficiency fracture** | Left, a young patient: a displaced piece of the lateral trochlea, cartilage and bone together (arrow). Right, an older patient: a **thick, irregular subchondral plate** (arrow) under **a lot of marrow edema**. |
-| ![[CR p1028 fig2.jpg\|240]] | **AVN with an unstable lesion** | Lateral condyle: fluid **undercutting** the bone plate (yellow arrow), so the probe slides in (arthroscopy, right). Medial condyle: a **wavy, serpiginous** line with the plate still intact (red arrow), typical of AVN. |
-| — | **Osteochondritis dissecans** | A child or teen with a fragment on the **lateral side of the medial femoral condyle**, with or without fluid underneath. |
+| ![[CR p1025 fig1.jpg\|240]] | **Quadriceps tear** | Disrupted distal quad tendon (yellow), buckled patellar tendon (red) |
+| ![[CR p1026 fig2.jpg\|240]] | **Patellar dislocation, MPFL tear** | Persistent lateral subluxation; torn medial retinaculum (arrow) |
+| ![[CR p1026 fig3.jpg\|240]] | **Osgood-Schlatter** | Enlarged fragmented tubercle |
+| ![[CTC2 p56 d4.jpg\|240]] | **Jumper's knee** | Thick bright proximal patellar tendon (arrow) |
+| — | **SLJ** | Inferior patellar pole |
+| ![[CR p1028 fig1.jpg\|240]] | **Osteochondral fx; SIF** | Displaced lateral trochlear fragment; thick irregular plate + edema |
+| ![[CR p1028 fig2.jpg\|240]] | **AVN + unstable lesion** | Fluid undercutting LFC plate (yellow); serpiginous MFC edema (red) |
+| — | **OCD** | Teen, lateral MFC fragment |
 
-*Images: Core Radiology 2e, p. 1028.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- An older man can't extend his knee after a fall. The lateral radiograph shows the patella sitting low. Which tendon is torn?
-> **Quadriceps tendon.** Patella baja means the upward pull is gone.
-
-> [!question]- A teenager's knee gave way. MRI shows edema in the medial patella and lateral femoral condyle and a torn medial retinaculum; the patella is in normal position. Diagnosis?
-> **Transient lateral patellar dislocation.** Search for an osteochondral fragment and trochlear dysplasia.
-
-> [!question]- A 13-year-old soccer player has a tender bump below the knee. Films show a fragmented tibial tubercle with overlying soft-tissue swelling. Diagnosis?
-> **Osgood-Schlatter disease**, a traction osteochondrosis of the tubercle in kids who jump and kick.
-
-> [!question]- A 68-year-old woman stood up from a chair and felt sudden medial knee pain. MRI shows a thick irregular subchondral plate in the medial femoral condyle with extensive edema and a medial meniscal root tear. Diagnosis?
-> **Subchondral insufficiency fracture** (the old "SONK"), not primary osteonecrosis.
-
-> [!question]- A 14-year-old boy has an osteochondral fragment on the lateral side of the medial femoral condyle with a fluid-bright line behind it. Stable or unstable?
-> **Unstable OCD.** Fluid-bright signal undercutting the fragment predicts it will lift on probing.
-
-> [!question]- A cartilage fissure involves about two thirds of the cartilage thickness without exposing bone. Outerbridge grade?
-> **Grade 3**: deeper than half, but not full thickness.
+*CR 2e pp1025–1028 · CTC2 p56*
 
 ---
 
-Want more? Read the full [[MSK - Knee#7. Extensor mechanism and patella|extensor mechanism]] and [[MSK - Knee#8. Cartilage and osteochondral lesions|cartilage]] sections, or go on to [[MSK - Knee#9. Synovium|synovium]].
+## Check yourself
+
+> [!question]- Can't extend knee after fall; low patella on lateral film. Tendon?
+> Quadriceps
+
+> [!question]- Teen: medial patellar + LFC edema, torn medial retinaculum, patella in place?
+> Transient lateral patellar dislocation
+
+> [!question]- Adolescent kicker: fragmented tibial tubercle + swelling?
+> Osgood-Schlatter
+
+> [!question]- Older woman, pain on rising from chair; thick irregular MFC plate, edema, medial root tear?
+> SIF (old SONK)
+
+> [!question]- Teen boy, lateral MFC fragment with fluid-bright line behind it?
+> Unstable OCD
+
+> [!question]- Fissure two-thirds thickness, no exposed bone. Outerbridge?
+> Grade 3

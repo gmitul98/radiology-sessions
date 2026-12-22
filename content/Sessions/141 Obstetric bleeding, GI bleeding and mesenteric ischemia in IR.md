@@ -7,153 +7,131 @@ id: M209
 system: IR
 topics: ["Obstetric emergencies and mesenteric ischemia", "Angiography for GI bleeding"]
 parts: [B301, S73]
-minutes: 15
+minutes: 11
 knowledge: "[[IR - Arterial interventions]]"
 done: false
 tags: [radiology/session, radiology/ir]
 ---
 
-# IR: Obstetric bleeding, GI bleeding and mesenteric ischemia in IR
+# IR: Obstetric bleeding, GI bleeding, mesenteric ischemia
 
-⏱ about 15 minutes · Session 141 of 398 · Tue Jun 29, 2027 · Full notes: [[IR - Arterial interventions#3. Obstetric emergencies|Obstetric emergencies]] · [[IR - Arterial interventions#4. Gastrointestinal bleeding|GI bleeding]] · [[IR - Arterial interventions#5. Mesenteric ischemia|Mesenteric ischemia]]
+Session 141 of 398 · Tue Jun 29, 2027 · ~11 min · Notes: [[IR - Arterial interventions#3. Obstetric emergencies|Obstetric emergencies]] · [[IR - Arterial interventions#4. Gastrointestinal bleeding|GI bleeding]] · [[IR - Arterial interventions#5. Mesenteric ischemia|Mesenteric ischemia]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-Several weeks after delivery, a woman returns with fresh vaginal bleeding. Internal iliac angiogram (A, B), then a selective run of one branch (C, D):
+**Case 1.** Weeks postpartum, fresh vaginal bleeding. Internal iliac angiogram (A, B), selective branch run (C, D).
 
 ![[CR p609 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the round collection at the arrows, and which artery does it come from?
-2. How was it probably found before this angiogram?
-3. What is the treatment of choice, and what is the last resort?
+Collection at arrows and parent artery? How found beforehand? Treatment of choice, last resort?
 
-> [!success]- Answer (tap to open)
-> **Postpartum uterine artery pseudoaneurysm.**
-> 1. A small pool of contrast on the **left uterine artery** that fills early (A) and is still there late (B). The selective uterine runs (C, D) show contrast escaping.
-> 2. Usually by **ultrasound or CT**, typically weeks after delivery, a cesarean or a D&C.
-> 3. **Transcatheter embolization** (coils were used here). Surgical ligation is an alternative; **hysterectomy is the last resort**.
+> [!success]- Answer
+> **Postpartum uterine artery pseudoaneurysm**
+> - Pooling on **left uterine artery**, early (A) and late (B); selective runs (C, D): extravasation
+> - Usually found on **US or CT**, weeks after delivery/cesarean/D&C
+> - **Transcatheter embolization** (coils here); ligation alternative; **hysterectomy last resort**
 >
-> *Image: Core Radiology 2e, p. 609*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/uterine-artery-pseudoaneurysm)
+> *CR 2e p609* · [Radiopaedia](https://radiopaedia.org/cases/uterine-artery-pseudoaneurysm)
 
 ---
 
-## The one idea (about 1 min)
+## Obstetric emergencies
 
-Abdominal and pelvic arterial emergencies come down to **how much collateral flow protects the territory** and **whether you can see the culprit**.
-
-- **Obstetric bleeding:** before delivery, IR mainly **prepares**; after delivery, IR **finds and treats** the bleeding vessel, usually a uterine artery.
-- **GI bleeding:** **above the ligament of Treitz, collaterals forgive you; below it, they don't.**
-- **Mesenteric ischemia:** sort it as **acute or chronic**. Acute is mostly a surgical problem; chronic is an **angioplasty and stent** problem; and one acute type, **NOMI**, is treated with a drug infusion.
-
----
-
-## Obstetric emergencies (about 2 min)
-
-Before delivery, IR places **occlusion balloons in the internal iliac arteries** before a cesarean or hysterectomy for previa, abruption or rupture. After delivery, IR embolizes the bleeding vessel.
+- **Antepartum** (previa, abruption, rupture): cesarean/hysterectomy; IR → **internal iliac occlusion balloons** pre-op
+- **Postpartum** (atony, inversion, tract trauma): internal iliac angiography → embolize bleeder (often uterine artery)
 
 > [!tip] Crack the Core
-> **Postpartum hemorrhage → Gelfoam** (quick, temporary, saves the uterus). **Fibroids → particles.** The uterine artery is an **anterior division** branch of the internal iliac.
+> Postpartum hemorrhage → **Gelfoam**; fibroids → **particles**. Uterine artery = **anterior division** of internal iliac
 
 ---
 
-## Gastrointestinal bleeding (about 4 min)
+## GI bleeding
 
-The same embolization logic, applied to bowel. Upper GI bleeds go to **endoscopy first**, and IR can embolize the left gastric or GDA even **empirically** because celiac and SMA collaterals protect the stomach and duodenum. In the lower GI tract, embolize only a **seen** bleed, as **superselectively** as possible, or you infarct bowel.
+- **Upper** (above Treitz): **endoscopy first**; IR if failed/unstable
+  - Empiric embolization OK: **left gastric** (~85% of upper bleeds) or **GDA** (duodenal ulcer) — rich celiac/SMA collaterals
+- **Lower**: embolize only a **seen** bleed, superselectively → else bowel infarct
+- Stable → localize first (CTA/tagged RBC); unstable → straight to angiography
+
+| Test | Min rate (mL/min) |
+| --- | --- |
+| Tagged RBC | ~0.1–0.4 (most sensitive) |
+| CTA | ~0.35 |
+| Catheter angiography | 0.5–1.0 |
 
 > [!tip] Crack the Core
-> **Select each mesenteric vessel** (SMA, celiac, IMA); an aortic flush run is never enough. Treat with **microcoils right next to the bleed or 300–500 µm particles**, **never alcohol**. Non-selective microcoil embolization of bowel = bowel infarct.
-
-Sensitivity ladder: **tagged RBC scan about 0.1–0.4 mL/min** (most sensitive) > **CTA ~0.35** > **catheter angiography 0.5–1.0**. Stable patients get localized first; unstable patients can go straight to angiography.
-
-### After the coils: the result you want
+> Select SMA, celiac, IMA (aortic flush insufficient). **Microcoils at bleed or 300–500 µm particles; never alcohol**. Non-selective microcoils in bowel = infarct
 
 ![[CR p611 fig3.jpg|520]]
 
-> **Core Radiology, p. 611:** Same diverticular bleed after superselective coiling: the extravasation is gone, and there was no bowel ischemia afterward.
-
-### Duodenal bleeds have two doors
+- Diverticular bleed after superselective coils: extravasation gone, no ischemia (*CR 2e p611*)
 
 ![[CTC2 p413 d1.jpg|520]]
 
-> **Crack the Core, p. 413:** The GDA feeds the superior pancreaticoduodenal artery, which joins the inferior pancreaticoduodenal artery, the first branch of the SMA. **After coiling the GDA, inject the SMA** to look for back-filling.
+- GDA → superior pancreaticoduodenal ↔ inferior pancreaticoduodenal (1st SMA branch) → **inject SMA after GDA coiling** (*CTC2 p413*)
 
 > [!tip] Crack the Core
-> **Vasopressin can itself cause non-occlusive mesenteric ischemia.** Don't use it after embolization, for large-artery bleeds, or at sites with dual supply. Coils beat vasopressin (86% vs 52% success).
+> Vasopressin can cause NOMI. Avoid after embolization, large-artery bleeds, dual-supply sites. Coils > vasopressin (86% vs 52%)
 
-Angiodysplasia in an older patient with anemia can go with aortic stenosis: **Heyde syndrome**.
+- Angiodysplasia + aortic stenosis = **Heyde syndrome**
 
 ---
 
-## Mesenteric ischemia (about 3 min)
+## Mesenteric ischemia
 
-That vasopressin warning leads straight into ischemia.
-
-### Why the site of an SMA embolus matters
-
-Near its origin, the SMA's middle colic branch links to the IMA through two routes: the **arc of Riolan** and Drummond's **marginal artery**. A clot **beyond** the middle colic has lost those backup routes, so it is the most dangerous place for an embolus.
+- Acute: mostly surgery; chronic: angioplasty + stent; NOMI: papaverine
+- SMA embolus **distal to middle colic** = most dangerous (loses arc of Riolan + marginal artery of Drummond collaterals to IMA)
 
 > [!tip] Crack the Core
-> **NOMI clues:** shock, pressors, recent big bleed, MI or surgery, or stimulant use; narrowed SMA branches; slow portal venous filling; thickened bowel at **watershed** zones (splenic flexure, rectosigmoid). Answer: **papaverine**.
+> NOMI: shock, pressors, big bleed, MI, surgery, cocaine/amphetamine; narrowed SMA branches; slow portal filling; watershed bowel thickening (splenic flexure, rectosigmoid) → **papaverine**
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: contrast behavior
 
-### What's that contrast doing?
-
-Cover the right two columns and name the finding from the image, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p611 fig2.jpg\|240]] | **Active extravasation** | A puff of contrast **outside the vessel** (arrow), here from a distal middle colic branch in a diverticular bleed. It is the target for coils. |
-| — | **Pseudovein sign** | Contrast pooling in rugae or bowel folds that looks like a vein but **persists beyond the venous phase**. It means active bleeding. |
-| ![[CTC2 p412 d1 crop.jpg\|240]] | **Angiodysplasia** | **Early draining vein** (within about 45 seconds, left) and a dilated, **slowly emptying** intramural vein (right). Right colon, older patient. |
-| ![[CR p612 fig1.jpg\|240]] | **Hemorrhoidal blush** | Superselective superior rectal run: a **blush** at the hemorrhoids (arrow). Embolization preserves continence and leaves no rectal wound. |
-| — | **Meckel diverticulum** | Young patient. A **vitelline artery** runs past the mesenteric border with no side branches and a **corkscrew** tip. Best test is a pertechnetate scan. |
+| ![[CR p611 fig2.jpg\|240]] | **Active extravasation** | Contrast outside vessel (arrow), distal middle colic branch; coil target |
+| — | **Pseudovein sign** | Pooling in rugae/folds persisting beyond venous phase → active bleed |
+| ![[CTC2 p412 d1 crop.jpg\|240]] | **Angiodysplasia** | Early draining vein (~45 s), slowly emptying intramural vein; right colon, elderly |
+| ![[CR p612 fig1.jpg\|240]] | **Hemorrhoidal blush** | Superior rectal branch blush (arrow); embolization spares continence, no wound |
+| — | **Meckel** | Young; vitelline artery past mesenteric border, no branches, corkscrew tip; pertechnetate scan |
 
-*Images: Core Radiology 2e, pp. 611–612; Crack the Core Vol 2, p. 412.*
+## Lookalikes: mesenteric ischemia types
 
-### Four kinds of mesenteric ischemia
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p613 fig2.jpg\|240]] | **Acute thrombosis on chronic disease** | Heavily calcified aorta and a **proximal SMA almost completely blocked** near its origin. Here a catheter was left for overnight **tPA**. |
-| — | **Acute embolic** | Sudden pain far worse than the exam, lactic acidosis, often atrial fibrillation. The clot lodges **distally, past the middle colic**, where collaterals are scarce. Usually **surgery**; select patients get lysis or suction embolectomy. |
-| — | **NOMI** | ICU patient in shock or on **pressors** (or after cocaine). Arteries are **open but diffusely narrowed**, with no clot. → **intra-arterial papaverine**. Mortality 70–100%. |
-| — | **Chronic** | Pain after meals, **fear of food**, weight loss. **Ostial** narrowing, best seen on a **lateral aortogram**. Needs **2 of 3** mesenteric arteries diseased. → **angioplasty and stent** |
+| ![[CR p613 fig2.jpg\|240]] | **Acute thrombosis on chronic** | Calcified aorta, near-occluded proximal SMA; overnight tPA |
+| — | **Acute embolic** | Pain out of proportion, lactate, AF; distal to middle colic; surgery (select: lysis/suction) |
+| — | **NOMI** | ICU, pressors/cocaine; patent but diffusely narrowed; papaverine; mortality 70–100% |
+| — | **Chronic** | Postprandial pain, food fear, weight loss; ostial stenosis on lateral aortogram; ≥2 of 3 vessels; stent |
 
-*Image: Core Radiology 2e, p. 613.*
+*CR 2e pp611–613; CTC2 p412*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- A patient with placenta previa is booked for cesarean hysterectomy. What can IR offer beforehand?
-> **Internal iliac occlusion balloons** placed before surgery to cut blood loss and help with cell salvage.
+> [!question]- Placenta previa, planned cesarean hysterectomy. IR offer?
+> Pre-op internal iliac occlusion balloons
 
-> [!question]- An 80-year-old with bright red blood per rectum is stable, and CTA shows extravasation at the hepatic flexure. Next step?
-> **SMA angiography with superselective microcoil (or 300–500 µm particle) embolization** at the bleeding vasa recta. Avoid non-selective embolization.
+> [!question]- Stable 80-year-old, CTA extravasation at hepatic flexure. Next?
+> SMA angiography + superselective microcoils (or 300–500 µm particles)
 
-> [!question]- Upper GI bleed, endoscopy failed, and the angiogram is negative. Can you embolize anyway?
-> **Yes, empirically:** the **left gastric** (source of most upper GI bleeds) or the **GDA** for a duodenal ulcer. Never do this in the lower GI tract.
+> [!question]- Upper GI bleed, failed endoscopy, negative angiogram. Embolize?
+> Yes, empirically: left gastric or GDA (never lower GI)
 
-> [!question]- Which test detects the slowest GI bleeding rate?
-> **Tagged RBC scan** (about 0.1–0.4 mL/min). Catheter angiography needs about 0.5–1.0 mL/min.
+> [!question]- Test detecting slowest bleed?
+> Tagged RBC scan
 
-> [!question]- An angiogram in an older patient with anemia shows an early draining vein in the cecum. Diagnosis, and which heart valve lesion goes with it?
-> **Angiodysplasia.** **Heyde syndrome:** aortic stenosis with bleeding angiodysplasia.
+> [!question]- Early draining vein in cecum, elderly anemic. Dx, valve association?
+> Angiodysplasia; Heyde (aortic stenosis)
 
-> [!question]- An ICU patient on high-dose norepinephrine develops abdominal pain and acidosis. CTA shows a patent SMA with diffusely narrowed, beaded branches. Treatment?
-> **Papaverine infused into the SMA**, plus fixing the low-flow state. This is non-occlusive mesenteric ischemia.
+> [!question]- ICU on high-dose norepinephrine, patent SMA, diffusely narrowed beaded branches. Rx?
+> Intra-SMA papaverine (NOMI)
 
-> [!question]- A thin older patient eats less and less because meals hurt. Only the celiac origin is narrowed; the SMA and IMA look fine. Is this chronic mesenteric ischemia?
-> **Unlikely.** Collaterals are so good that **at least two of the three** mesenteric arteries need disease to cause symptoms.
-
-Want more? Read the full [[IR - Arterial interventions#3. Obstetric emergencies|obstetric]], [[IR - Arterial interventions#4. Gastrointestinal bleeding|GI bleeding]] and [[IR - Arterial interventions#5. Mesenteric ischemia|mesenteric ischemia]] sections, or [[IR - Arterial interventions#1. Trauma|trauma embolization]].
+> [!question]- Food fear, only celiac origin narrowed. Chronic mesenteric ischemia?
+> Unlikely; needs ≥2 of 3 vessels

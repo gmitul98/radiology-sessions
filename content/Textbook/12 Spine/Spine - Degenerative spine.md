@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 4 of 8*
 
-← [[Spine - Extradural lesions|12.3 Extradural lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine infection|12.5 Spine infection]] →
+← [[Spine - Extradural lesions|12.3 Extradural lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Degenerative spine - Questions|Practice questions]] · [[Spine - Spine infection|12.5 Spine infection]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Degenerative spine|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#18 Spine Anatomy & Degenerative|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Degenerative spine|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#18 Spine Anatomy & Degenerative|CTC]] · Questions: [[Spine - Degenerative spine - Questions|Question bank (6)]]
 
 > [!summary] If you remember nothing else
 > - **Bulge = >180° (more than half) of the disc circumference. Herniation = <90° (less than 25%).** 90–180° = asymmetric bulge. Herniation is either a **protrusion (neck wider than dome)** or an **extrusion (dome wider than neck)**; a **sequestered fragment** has broken off.
@@ -48,7 +48,7 @@ Symptoms come from two mechanisms:
 - **Neural compression**, usually giving **radicular pain**, at one of three sites: the **spinal canal**, the **lateral recess**, or the **neural foramen**.
 - **Local inflammation**, usually giving **axial back pain**, from the disc-endplate complex (endplate edema, an acute Schmorl node, an annular fissure) or the facets.
 
-Consistent vocabulary matters for surgeons, pain doctors, and insurers. Core Rad follows the **2014 lumbar disc nomenclature 2.0** (NASS, ASSR, ASNR), which describes morphology but barely touches grading. Even with standard terms, inter-observer variability is real.
+Core Rad follows the **2014 lumbar disc nomenclature 2.0** (NASS, ASSR, ASNR), which describes morphology but barely touches grading.
 
 CTC frames degeneration as two processes:
 
@@ -109,7 +109,7 @@ CTC frames degeneration as two processes:
 - **Subarticular:** the **lateral recess**, where the traversing roots separate from the cord or cauda equina.
 - **Foraminal:** within the neural foramen.
 - **Extraforaminal (far lateral):** outside the foramen.
-- In practice right central, right paracentral, and right subarticular are used loosely; that's fine as long as you say **which nerve is compressed**.
+- Right central, right paracentral, and right subarticular are used loosely; state **which nerve is compressed**.
 
 ### Which root gets hit?
 - **Central and subarticular herniations compress the descending (traversing) root**, the one that exits one level lower.
@@ -122,12 +122,12 @@ CTC frames degeneration as two processes:
 > Which nerve is compressed: at L5–S1, a foraminal disc compresses the exiting L5 nerve (scenario 1), while a central or subarticular disc compresses the descending S1 nerve (scenario 2). <span class="fig-src">Crack the Core, p. 283</span>
 
 > [!pearl] Pearl · Crack the Core
-> **More than 90% of lumbar herniations are at L4–L5 and L5–S1.** The exam version: **foraminal disc → exiting root; central/subarticular disc → descending root.** Cervical herniations are less common than lumbar ones.
+> **More than 90% of lumbar herniations are at L4–L5 and L5–S1.** **Foraminal disc → exiting root; central/subarticular disc → descending root.** Cervical herniations are less common than lumbar ones.
 
 ### Naming roots by level
 - **Thoracic and lumbar:** each root exits **below** its vertebra (L4 exits at L4–L5).
 - **Cervical:** each root exits **above** its vertebra (C7 exits at C6–C7).
-- At the cervicothoracic junction, **C8 exits below C7** (at C7–T1) and T1 exits below T1. That's why there are 8 cervical nerves but 7 cervical vertebrae.
+- At the cervicothoracic junction, **C8 exits below C7** (at C7–T1) and T1 exits below T1. Hence 8 cervical nerves but 7 cervical vertebrae.
 
 <div class="tbl-cap"><b>Table 111.1</b></div>
 
@@ -178,7 +178,7 @@ Endplate and subchondral marrow signal changes that go with degeneration.
 | Clinical | **Associated with active back pain** | Less likely symptomatic | Chronic, unclear significance |
 
 > [!pearl] Pearl · Crack the Core
-> Think of it as a progression: irritation (**edema**, type 1) → chronic inflammation with **fat** (type 2) → burned-out **scar** (type 3). **Modic 1 looks a lot like discitis-osteomyelitis**; the disc itself is usually not T2 bright and there is no paraspinal or epidural phlegmon.
+> Progression: irritation (**edema**, type 1) → chronic inflammation with **fat** (type 2) → burned-out **scar** (type 3). **Modic 1 looks a lot like discitis-osteomyelitis**; the disc itself is usually not T2 bright and there is no paraspinal or epidural phlegmon.
 
 ### Schmorl node (intravertebral herniation)
 > [!pitfall] Pitfall · Crack the Core
@@ -227,7 +227,7 @@ Endplate and subchondral marrow signal changes that go with degeneration.
 ## 6. Grading stenosis and facet arthropathy
 *Core Rad pp. 885–889*
 
-Core Rad offers a simplified scheme (built with spine surgery, neurosurgery, physiatry, and radiology). It says this is **probably not board-tested**, but it is how to report in practice. Grade or call normal: the **canal**, the **lateral recesses**, the **foramina**, and the **facets**.
+Core Rad offers a simplified scheme (built with spine surgery, neurosurgery, physiatry, and radiology). It is intended for reporting in practice. Grade or call normal: the **canal**, the **lateral recesses**, the **foramina**, and the **facets**.
 
 ### Spinal canal stenosis
 Can be silent or cause **radicular pain or neurogenic claudication**. Assess on **axial T2**.
@@ -310,7 +310,7 @@ Normal (below the conus, typically below L1–L2):
 > Sagittal T1 MRI. Left image, moderate foraminal stenosis: the exiting root is contacted on three sides (yellow arrows) with partial fat effacement; note the normal keyhole foramen at the level above (red arrows). Right image, severe foraminal stenosis: complete effacement of the epidural fat at two levels (yellow arrows). <span class="fig-src">Core Radiology, p. 887</span>
 
 ### Lateral recess stenosis
-- The lateral recess is the lateral part of the thecal sac where the **traversing roots** run just before entering the foramina. It's **often neglected in reports** but is a common site of root compression.
+- The lateral recess is the lateral part of the thecal sac where the **traversing roots** run just before entering the foramina. It is a common site of root compression.
 - Instead of mild/moderate/severe, just say **normal, abutment (contact), or compression** of the traversing root.
 - Assess on **axial T2**.
 
@@ -391,4 +391,4 @@ Facets matter because they narrow the canal, recess, and foramen, and can themse
 
 ---
 
-← [[Spine - Extradural lesions|12.3 Extradural lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine infection|12.5 Spine infection]] →
+← [[Spine - Extradural lesions|12.3 Extradural lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Degenerative spine - Questions|Practice questions]] · [[Spine - Spine infection|12.5 Spine infection]] →

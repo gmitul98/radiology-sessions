@@ -7,156 +7,149 @@ id: M004
 system: Thoracic
 topics: ["Interlobular septal thickening and crazy paving", "Multiple micronodules"]
 parts: [B727, B728]
-minutes: 15
+minutes: 10
 knowledge: "[[Thoracic - Patterns of lung disease]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Septal thickening, crazy paving and micronodules
+# Chest: Septal thickening, crazy paving, micronodules
 
-⏱ about 15 minutes · Session 48 of 398 · Tue Feb 16, 2027 · Full notes: [[Thoracic - Patterns of lung disease#3. Interlobular septal thickening and crazy paving|Septal thickening and crazy paving]] · [[Thoracic - Patterns of lung disease#4. Multiple micronodules|Multiple micronodules]]
+Session 48 of 398 · Tue Feb 16, 2027 · ~10 min · Notes: [[Thoracic - Patterns of lung disease#3. Interlobular septal thickening and crazy paving|Septal thickening and crazy paving]] · [[Thoracic - Patterns of lung disease#4. Multiple micronodules|Multiple micronodules]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 42-year-old smoker has slowly worsening shortness of breath over several months. He looks surprisingly well. Chest CT:
+**Case 1.** Chest CT.
 
 ![[CR p12 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Name the two components of the pattern.
-2. What is the pattern called?
-3. What is the "exam answer" diagnosis, and how is it treated?
+Two components? Pattern name? Exam Dx and treatment?
 
-> [!success]- Answer (tap to open)
-> **Crazy paving from pulmonary alveolar proteinosis (PAP).**
-> 1. **Ground glass** with **thickened interlobular septa** laid over it, in a geographic pattern with sharply spared lobules.
-> 2. **Crazy paving**, which looks like an irregular stone path.
-> 3. **PAP**, the disease in which the sign was first described. Proteinaceous material fills the alveoli (ground glass) and the lymphatics clearing it thicken the septa. Treatment is **whole-lung lavage**; patients are prone to **Nocardia** infection.
+> [!success]- Answer
+> **Crazy paving → pulmonary alveolar proteinosis**
+> - Ground glass + overlying interlobular septal thickening
+> - PAP: protein fills alveoli (GGO); clearing lymphatics thicken septa
+> - Rx **whole-lung lavage**; **Nocardia** risk; smoking link
 >
-> *Image: Core Radiology 2e, p. 12*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/pulmonary-alveolar-proteinosis-3)
+> *CR 2e p12* · [Radiopaedia](https://radiopaedia.org/cases/pulmonary-alveolar-proteinosis-3)
 
-### Case 2
-
-An immunosuppressed patient has fever and night sweats. Chest CT:
+**Case 2.** Chest CT.
 
 ![[CR p16 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Do the nodules reach the pleura and fissures?
-2. Is there any pattern to where they sit?
-3. Name the distribution and the leading diagnosis in this patient.
+Touch pleura/fissures? Any pattern? Distribution and leading Dx?
 
-> [!success]- Answer (tap to open)
-> **Miliary tuberculosis (random distribution).**
-> 1. **Yes**, they touch the pleural surfaces.
-> 2. **No pattern.** Countless tiny, uniform nodules are spread evenly through both lungs.
-> 3. **Random**, here in the **miliary** form (millet-seed size). Random nodules arrive through the blood, so they land everywhere. The list is **miliary TB, disseminated fungus, and hematogenous metastases**; with fever in an immunosuppressed host, infection leads.
+> [!success]- Answer
+> **Miliary TB (random)**
+> - Touch pleura; no pattern; innumerable tiny uniform nodules, both lungs
+> - Random = hematogenous; miliary = millet-seed size
+> - DDx: miliary TB, disseminated fungus, hematogenous mets
 >
-> *Image: Core Radiology 2e, p. 16*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/miliary-tuberculosis-6)
+> *CR 2e p16* · [Radiopaedia](https://radiopaedia.org/cases/miliary-tuberculosis-6)
 
 ---
 
-## The one idea (about 1 min)
+## Interlobular septal thickening and crazy paving
 
-**Read fine lung disease by where it sits in the secondary lobule.** The septa at the lobule's edge hold the **veins and lymphatics**, so a visible septum means one of them is full. Small nodules are sorted the same way: by whether they sit in the **center** of the lobule, along its **lymphatic** borders, or **anywhere** the blood drops them.
+| | Smooth | Nodular |
+| --- | --- | --- |
+| Compartment | Veins (± lymphatic fluid) | Lymphatics infiltrated |
+| Classic cause | **Edema** (Kerley B on CXR) | **Lymphangitic carcinomatosis** |
+| Symmetry | Bilateral, symmetric | Often asymmetric/unilateral |
+| Clues | Cardiomegaly, effusions | Known cancer, hilar nodes |
 
----
-
-## Interlobular septal thickening and crazy paving (about 3 min)
-
-**Fluid** in distended veins gives **smooth, symmetric** lines (edema). **Tumor** growing in the lymphatics gives **lumpy, asymmetric** lines (lymphangitic carcinomatosis). Neither distorts the lobule. Add ground glass underneath and you have **crazy paving**.
-
-> [!tip] Crack the Core
-> **On multiple choice, crazy paving = PAP.** In real life, **edema** is the most common cause. Mnemonic C-R-A-Z-Y Paving: COP, cancer or COVID; **R**espiratory distress (ARDS); **A**lveolar proteinosis; **Z**ipper (lipoid pneumonia); **Y** are you bleeding (hemorrhage); **P**CP.
-
-### The pair people mix up, edema vs lymphangitic tumor
+- Lymphangitic can be smooth; sarcoid rarely nodular septa
+- Neither distorts the lobule (vs fibrosis)
 
 ![[CTC1 p83 d1.jpg|520]]
 
-Left: smooth, even septa of edema. Right: the same septa studded with nodules, as in lymphangitic spread. Sarcoid can also cause nodular septa, but only rarely.
+- Smooth symmetric (edema) vs nodular asymmetric (lymphangitic)
+
+*CTC1 p83*
 
 > [!tip] Crack the Core
-> The most common cause of lymphangitic carcinomatosis is **lung cancer**. From outside the chest, think **breast, stomach, pancreas, prostate**.
+> Lymphangitic carcinomatosis: most common = **lung cancer**; extrathoracic = **breast, stomach, pancreas, prostate**
+
+**Crazy paving** = septal thickening **on** ground glass
+
+- DDx: **edema** (most common), hemorrhage, ARDS, **PAP** (almost always), PCP; uncommon: adenocarcinoma, lipoid pneumonia
+
+> [!tip] Crack the Core
+> MCQ crazy paving = **PAP**. **C-R-A-Z-Y Paving**: COP/cancer/COVID, ARDS, alveolar proteinosis, lipoid ("zipper"), hemorrhage, PCP
+
+> [!tip] Crack the Core
+> PAP: **Nocardia** (incl. brain abscess), **smoking**, central/symmetric sparing apices + CP angles, **whole-lung lavage**
 
 ---
 
-## Multiple micronodules (about 3 min)
+## Multiple micronodules
 
-Lymphangitic tumor makes nodules along the septa; that is one of three nodule distributions. Sort small nodules with a three-step question:
-1. **Do they touch the pleura or fissures?** No → **centrilobular**.
-2. Yes, and they **clump along fissures, septa and bronchovascular bundles** → **perilymphatic**.
-3. Yes, but **evenly scattered** with no pattern → **random**.
+1. Touch pleura/fissures? **No → centrilobular**
+2. Yes + clumped on fissures, septa, bronchovascular bundles → **perilymphatic**
+3. Yes + uniform, no pattern → **random**
 
-Tree-in-bud is a branching form of centrilobular disease.
+- **Tree-in-bud** = branching centrilobular (impacted bronchioles)
+
+| Pattern | Pleura | DDx |
+| --- | --- | --- |
+| **Centrilobular** | Never (5–10 mm away) | HP, RB-ILD, viral/mycobacterial infection, aspiration, capillary hemangiomatosis, metastatic calcification |
+| **Tree-in-bud** | No | TB, atypical mycobacteria, viral, aspiration |
+| **Perilymphatic** | Yes, clumped | **Sarcoid**, silicosis/CWP, lymphangitic tumor |
+| **Random** | Yes, uniform | **Hematogenous mets**, **miliary TB**, fungus |
 
 > [!tip] Crack the Core
-> **Perilymphatic = sarcoid** (about 90%), plus lymphangitic tumor and silicosis. **Random = miliary TB, metastases, fungus.** **Centrilobular = infection, RB-ILD, HP** (when ground glass).
-
-### The three patterns side by side
+> Perilymphatic = **sarcoid (~90%)**, lymphangitic, silicosis. Random = miliary TB, mets, fungus. Centrilobular = infection, RB-ILD, HP (if GGO)
 
 ![[CTC1 p82 d1.jpg|520]]
 
-Left: dots spread evenly, right up to the pleura (random). Middle: dots stacked along the fissure and pleura (perilymphatic). Right: dots held back from the pleura and fissure (centrilobular).
+- L: random (to pleura); middle: perilymphatic (on fissure); R: centrilobular (spares pleura)
+
+*CTC1 p82*
 
 > [!tip] Crack the Core
-> **Feeding vessel sign** (a vessel running into a nodule) means the nodules came through the blood: **metastases or septic emboli**. Hematogenous metastases favor the **lower lobes**.
+> **Feeding vessel sign** → hematogenous: **mets or septic emboli**. Hematogenous mets → **lower lobes**
+
+- GGO centrilobular: smoker upper lobes → **RB-ILD**; organic antigen → **subacute HP**; RA/Sjögren lower lobes → **follicular bronchiolitis**
+- Sarcoid: upper lobes; **galaxy sign** (also TB); **1-2-3 nodes**
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: septa and nodules
 
-### Three kinds of visible septa
-
-Cover the right two columns and name the cause, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p11 fig3.jpg\|240]] | **Pulmonary edema** | **Thin, smooth** septal lines (arrows) outlining polygons. On a radiograph these are Kerley B lines. Look for a big heart and effusions. |
-| ![[CR p12 fig1.jpg\|240]] | **Lymphangitic carcinomatosis** | **Beaded, nodular** septa (arrows). Often one-sided; known cancer or hilar nodes help. |
-| ![[CTC1 p89 d1.jpg\|240]] | **Crazy paving** | Septal lines **on top of ground glass** (CT left, cartoon right). Differential: edema, hemorrhage, ARDS, PAP, PCP, and less often adenocarcinoma or lipoid pneumonia. |
+| ![[CR p11 fig3.jpg\|240]] | **Edema** | Thin smooth septa |
+| ![[CR p12 fig1.jpg\|240]] | **Lymphangitic carcinomatosis** | Beaded nodular septa |
+| ![[CTC1 p89 d1.jpg\|240]] | **Crazy paving** | Septa on GGO (CT + schematic) |
+| ![[CR p14 fig1.jpg\|240]] | **Centrilobular** | Faint, evenly spaced, spare pleura |
+| ![[CR p15 fig1.jpg\|240]] | **Perilymphatic (sarcoid)** | Subpleural + bronchovascular |
+| ![[CR p16 fig1.jpg\|240]] | **Random (colon mets)** | Some abut pleura, no pattern |
+| ![[CR p17 fig1.jpg\|240]] | **Tree-in-bud** | Buds on branching lines (atypical mycobacteria) |
 
-### Four nodule patterns
-
-| Image | Pattern | What gives it away |
-| --- | --- | --- |
-| ![[CR p14 fig1.jpg\|240]] | **Centrilobular** | Faint, evenly spaced nodules (arrows) that **stop short of the pleura**. Think HP, RB-ILD, viral infection, aspiration. |
-| ![[CR p15 fig1.jpg\|240]] | **Perilymphatic** | Nodules **on the pleura and along the bronchovascular bundles** (arrows), patchy and upper-lobe. Sarcoid. |
-| ![[CR p16 fig1.jpg\|240]] | **Random** | Larger nodules of varied size, **some touching the pleura**, no pattern. Metastatic colon cancer here. |
-| ![[CR p17 fig1.jpg\|240]] | **Tree-in-bud** | Tiny nodules on the tips of **branching lines** (arrows), impacted small airways. Infection: TB, atypical mycobacteria, viral, aspiration. |
-
-*Images: Core Radiology 2e, pp. 11–17; Crack the Core Vol 1, p. 89.*
+*CR 2e pp11–17; CTC1 p89*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- Diffuse ground glass with smooth septal thickening in a patient with mild symptoms and no heart failure. Exam answer?
-> **Pulmonary alveolar proteinosis.** Edema is more common in practice, but PAP is the classic association.
+> [!question]- Diffuse GGO + smooth septal thickening, mild symptoms, no heart failure. Exam answer?
+> PAP (edema more common in practice)
 
-> [!question]- Nodular septal thickening in the right lung only, in a woman treated for breast cancer. Diagnosis?
-> **Lymphangitic carcinomatosis.** Asymmetric, beaded septa plus a known primary.
+> [!question]- Unilateral nodular septal thickening, treated breast cancer?
+> Lymphangitic carcinomatosis
 
-> [!question]- A PAP patient develops a brain abscess. Which organism?
-> **Nocardia.**
+> [!question]- PAP patient with brain abscess. Organism?
+> Nocardia
 
-> [!question]- A 30-year-old has upper-lobe nodules clustered on the fissures and along the bronchovascular bundles, plus bilateral hilar and right paratracheal nodes. Pattern and diagnosis?
-> **Perilymphatic, sarcoidosis.** The node pattern is the classic 1-2-3.
+> [!question]- 30-year-old, upper-lobe nodules on fissures + bronchovascular bundles, bilateral hilar + right paratracheal nodes?
+> Perilymphatic; sarcoid (1-2-3 nodes)
 
-> [!question]- An elderly woman has branching lines with tiny nodules on their tips in the right middle lobe and lingula. Pattern and likely organism?
-> **Tree-in-bud from atypical mycobacteria** (Lady Windermere pattern).
+> [!question]- Branching lines with tiny terminal nodules, RML and lingula?
+> Tree-in-bud; atypical mycobacteria
 
-> [!question]- A smoker has upper-lobe ground glass nodules that all stay away from the pleura. Likely diagnosis?
-> **Respiratory bronchiolitis (RB-ILD)**, a centrilobular process.
-
-Want more? Read the full [[Thoracic - Patterns of lung disease#3. Interlobular septal thickening and crazy paving|septal thickening]] and [[Thoracic - Patterns of lung disease#4. Multiple micronodules|micronodules]] sections, then compare [[Thoracic - Lung cancer#7. How lung cancer presents on imaging|how lung cancer presents]].
+> [!question]- Smoker, upper-lobe GGO nodules sparing pleura?
+> RB-ILD (centrilobular)

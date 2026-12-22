@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 7 of 16*
 
-← [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] →
+← [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Intraparenchymal hemorrhage - Questions|Practice questions]] · [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Intraparenchymal hemorrhage|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Intraparenchymal hemorrhage|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Intraparenchymal hemorrhage - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Acute blood is bright on CT** (unless the patient is very anemic). A **CTA spot sign** (or a **swirl sign** on noncontrast CT) means **active bleeding** and predicts hematoma growth.
@@ -47,7 +47,7 @@ cssclasses: [textbook, sys-neuro]
 Pitfall: in **severe anemia (hemoglobin <8 g/dL)** acute blood can be **nearly water density**.
 
 ### CT appearance over time
-CTC gives a simple timeline for parenchymal blood on CT:
+CTC timeline for parenchymal blood on CT:
 
 <div class="tbl-cap"><b>Table 90.1</b></div>
 
@@ -75,7 +75,7 @@ On **noncontrast** CT, active bleeding can show up as a **swirl**: low-density u
 > Blood on CT timeline table (hyperacute hypodense, acute hyperdense, subacute fading to isodense with possible rim enhancement, chronic hypodense) and an example of the swirl sign: a hematoma with a central low-density swirl of unclotted blood (arrow). <span class="fig-src">Crack the Core, p. 222</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Swirl sign = ominous sign of active bleeding.** The dark center is hyperacute, unclotted blood surrounded by clotted acute blood. It's the noncontrast cousin of the CTA spot sign.
+> **Swirl sign = ominous sign of active bleeding.** The dark center is hyperacute, unclotted blood surrounded by clotted acute blood. Noncontrast counterpart of the CTA spot sign.
 
 ---
 
@@ -89,7 +89,7 @@ As a hematoma ages, the iron in hemoglobin goes through predictable chemical sta
 
 These rules hold for **intra-axial (parenchymal) blood**, because the timeline depends on **macrophages clearing the breakdown products**. They don't apply well to **extra-axial blood** (a subdural, for example), which is generally not dated this way.
 
-**Two shortcuts:**
+**Shortcuts:**
 - **T1:** everything is iso or slightly dark **except methemoglobin, which is bright** (both intracellular and extracellular).
 - **T2:** everything after the hyperacute stage is dark **except extracellular methemoglobin, which is bright**.
 
@@ -123,10 +123,10 @@ CTC uses slightly different cutoffs: hyperacute <24 hours, acute 1–3 days, ear
 > Blood age "clock" graph with T1 on the vertical axis (dark, iso, bright) and T2 on the horizontal axis (dark, iso, bright). Follow it clockwise: oxy-Hb hyperacute (T1 iso, T2 bright) → deoxy-Hb acute (T1 iso, T2 dark) → early subacute (T1 bright, T2 dark) → late subacute (T1 bright, T2 bright) → hemosiderin chronic (dark ring). <span class="fig-src">Crack the Core, p. 223</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Blood age is maybe the highest-yield topic in neuro.** On CT, the classic question is the **subacute subdural that is isodense to brain**. On MRI, use a mnemonic. Reading from acute through subacute to chronic: **"George Washington Bridge"** for T1 (**G**ray, **W**hite, **B**lack) and **"Oreo cookie"** for T2 (Black, White, Black). Many people use **"It Be, Iddy Biddy, BaBy, Doo-Doo"** for the T1/T2 pairs: **IB, ID, BD, BB, DD**.
+> On CT: the **subacute subdural is isodense to brain**. On MRI, reading from acute through subacute to chronic: **"George Washington Bridge"** for T1 (**G**ray, **W**hite, **B**lack) and **"Oreo cookie"** for T2 (Black, White, Black). Many people use **"It Be, Iddy Biddy, BaBy, Doo-Doo"** for the T1/T2 pairs: **IB, ID, BD, BB, DD**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Paired signals to memorize:** hyperacute **T1 iso/T2 bright**, acute **iso/dark**, early subacute **bright/dark**, late subacute **bright/bright**, chronic **dark/dark**.
+> **Paired signals:** hyperacute **T1 iso/T2 bright**, acute **iso/dark**, early subacute **bright/dark**, late subacute **bright/bright**, chronic **dark/dark**.
 
 ### Slow flow can look like enhancement
 Oxygenated blood is slightly bright on T2. Normally it is hidden by the flow void, but in **slow-flow states** such as **venous hypertension** and **moyamoya**, there is no flow void, so vessels look bright. This is "unmasking" of the normal blood signal, not real enhancement.
@@ -163,7 +163,7 @@ Large hematomas can be **evacuated** when there is major mass effect or risk of 
 > Hypertensive hemorrhage: Two contiguous noncontrast CT images show a left thalamic hemorrhage (yellow arrow) with extension into the occipital horn of the left lateral ventricle (red arrows). <span class="fig-src">Core Radiology, p. 695</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **For multiple choice, the most common location of a hypertensive bleed is the basal ganglia, specifically the putamen.** Intraventricular extension is typical.
+> **The most common location of a hypertensive bleed is the basal ganglia, specifically the putamen.** Intraventricular extension is typical.
 
 ---
 
@@ -212,7 +212,7 @@ Thrombosed cortical veins or dural sinuses raise venous pressure, causing **veno
 > Hemorrhagic venous infarct: Axial noncontrast CT shows intraparenchymal hemorrhage in the left parieto-occipital lobe (top image) and an expanded, hyperdense superior sagittal sinus (middle image, arrow). Axial CTA (bottom image) shows a filling defect in the superior sagittal sinus (empty delta sign; arrow) in keeping with dural venous thrombosis. <span class="fig-src">Core Radiology, p. 697</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Venous infarcts bleed more often than arterial infarcts.** A parasagittal or bithalamic hemorrhage that doesn't fit an artery should make you look at the sinuses.
+> **Venous infarcts bleed more often than arterial infarcts.** A parasagittal or bithalamic hemorrhage that doesn't fit an artery → look at the sinuses.
 
 ### Aneurysmal hemorrhage
 Aneurysms are by far the most common cause of nontraumatic **SAH**. When an aneurysm causes a **parenchymal** hematoma, the hematoma sits **next to the aneurysm dome** (the **ACA**, then the **MCA**, are the most common locations for this). If the patient was found down, blood settles dependently and confuses localization. **CTA is the study of choice** for nontraumatic SAH. (More in [[Neuro - Subarachnoid hemorrhage and aneurysms]].)
@@ -227,7 +227,7 @@ CNS vasculitis is **primary** or **secondary** to systemic disease. It usually p
 - **Catheter angiography is the most sensitive test:** **multifocal stenoses alternating with dilation** ("beading").
 
 > [!pearl] Pearl · Crack the Core
-> **Vasculitis looks the same whatever the cause:** segmental narrowing alternating with dilation (**beaded**), sometimes with focal occlusions. Trivia: **PAN is the most common systemic vasculitis to involve the CNS**, and **SLE is the most common collagen vascular disease** to do so. Other causes: primary angiitis of the CNS, meningitis (bacterial, TB, fungal), sarcoid, temporal arteritis, Wegener, Takayasu, **cocaine**.
+> **Vasculitis looks the same whatever the cause:** segmental narrowing alternating with dilation (**beaded**), sometimes with focal occlusions. **PAN is the most common systemic vasculitis to involve the CNS**, and **SLE is the most common collagen vascular disease** to do so. Other causes: primary angiitis of the CNS, meningitis (bacterial, TB, fungal), sarcoid, temporal arteritis, Wegener, Takayasu, **cocaine**.
 
 ### Septic emboli (CTC)
 Crack the Core adds septic emboli as a bleeding cause: **IV drug users, transplant patients, cyanotic heart disease, AIDS, pulmonary AVMs**. They give **many small foci of restricted diffusion** at the **gray-white junction** and basal ganglia, tiny abscesses with edema, and **mycotic aneurysms** of the distal MCA branches.
@@ -288,7 +288,7 @@ Sometimes a tumor first shows up as an acute bleed.
 ## 8. Putting it together
 *Core Rad p. 700*
 
-Core Radiology closes with a question-driven approach. Ask these questions of any non-traumatic parenchymal bleed:
+Core Radiology's questions for any non-traumatic parenchymal bleed:
 
 <div class="tbl-cap"><b>Table 90.5</b></div>
 
@@ -336,4 +336,4 @@ Core Radiology closes with a question-driven approach. Ask these questions of an
 
 ---
 
-← [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] →
+← [[Neuro - Cerebral venous disease|10.6 Cerebral venous disease]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Intraparenchymal hemorrhage - Questions|Practice questions]] · [[Neuro - Cerebral trauma|10.8 Cerebral trauma]] →

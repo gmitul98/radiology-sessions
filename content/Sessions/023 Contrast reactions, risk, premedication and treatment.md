@@ -7,159 +7,139 @@ id: M390
 system: Physics
 topics: ["Overview and risk factors", "Contrast reactions: recognize and treat", "Premedication"]
 parts: [B640, S21, B641]
-minutes: 17
+minutes: 13
 knowledge: "[[Physics - Acute reaction to contrast media]]"
 done: false
 tags: [radiology/session, radiology/physics]
 ---
 
-# Physics: Contrast reactions, risk, premedication and treatment
+# Physics: Contrast reactions, risk, premedication, treatment
 
-⏱ about 17 minutes · Session 23 of 398 · Fri Jan 8, 2027 · Full notes: [[Physics - Acute reaction to contrast media#1. Overview and risk factors|Overview and risk]] · [[Physics - Acute reaction to contrast media#2. Classifying reactions by severity|Severity]] · [[Physics - Acute reaction to contrast media#3. Premedication|Premedication]] · [[Physics - Acute reaction to contrast media#4. Treatment of contrast reactions|Treatment]]
+Session 23 of 398 · Fri Jan 8, 2027 · ~13 min · Notes: [[Physics - Acute reaction to contrast media#1. Overview and risk factors|Overview and risk]] · [[Physics - Acute reaction to contrast media#2. Classifying reactions by severity|Severity]] · [[Physics - Acute reaction to contrast media#3. Premedication|Premedication]] · [[Physics - Acute reaction to contrast media#4. Treatment of contrast reactions|Treatment]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-This topic is taught with tables rather than images, so there is no unknown case. Start with the core idea.
+## Two axes: type and severity
 
-## The one idea (about 1 min)
-
-Sort every acute reaction to iodinated or gadolinium contrast on **two axes**, and the answers decide both what you do now and what you do next time.
-
-- **Type.**
-  - **Allergic-like (anaphylactoid):** it mimics a true allergy. Hives, angioedema, bronchospasm, anaphylaxis.
-  - **Physiologic (non-allergic):** the molecule itself, often its **high osmolality**, acts on the body. Vasovagal episodes, nausea and vomiting, hypertension, seizures, arrhythmias, pulmonary edema.
-- **Severity.** Mild = self-limited; moderate = needs treatment but vitals stable; severe = unstable vitals. Either type can be mild or life-threatening.
-
-The reason to sort by type: **premedication helps only the allergic-like kind.** And for every reaction, whatever its type: **stop the injection, monitor, oxygen by mask, and call for help early.**
+- Applies to iodinated + gadolinium contrast
+- **Allergic-like (anaphylactoid)**: hives, angioedema, bronchospasm, anaphylaxis
+- **Physiologic**: direct effect (often hyperosmolality): vasovagal, nausea/vomiting, hypertension, seizure, arrhythmia, pulmonary edema
+- Severity: mild = self-limited; moderate = needs treatment, vitals stable; severe = unstable
+- **Premedication helps allergic-like only**
+- Every reaction: stop injection, monitor, O₂ by mask, call for help early
 
 > [!tip] Crack the Core
-> Take a real history before you accept an "allergy." **Many "allergies" are really vasovagal reactions** or side effects of something else. With lidocaine, most reported reactions turn out to be vasovagal spells or effects of the added epinephrine. Ask the same question about contrast: what actually happened to the patient?
+> Many "allergies" = vasovagal (lidocaine: vasovagal or epinephrine effects) → take a real history
 
 ---
 
-## Who is really at risk (about 3 min)
+## Risk factors
 
-Cover the right column and decide whether each history changes your plan.
-
-| History | What it means |
+| History | Meaning |
 | --- | --- |
-| **Prior allergic-like reaction to contrast** | The **strongest predictor** of another one. Consider premedication or a different test. |
-| **Asthma** | Raises the chance of an allergic-like reaction. |
-| **Shellfish or seafood allergy** | **No extra risk** beyond any other allergy. "Iodine allergy" is a misnomer; iodine isn't the allergen. |
-| **Povidone-iodine (Betadine) allergy** | Same story as shellfish: **nothing special to do**. |
-| **Warmth, flushing, mild nausea last time** | **Expected physiologic effects**, not a reaction. Don't chart them as an allergy and don't premedicate. |
+| **Prior allergic-like contrast reaction** | Strongest predictor → premedicate or other test |
+| **Asthma** | ↑ allergic-like risk |
+| **Shellfish/seafood allergy** | No more than any allergy; "iodine allergy" misnomer |
+| **Povidone-iodine allergy** | Nothing special |
+| **Warmth, flushing, mild nausea** | Expected physiologic effects; not allergy; no premed |
 
 > [!tip] Crack the Core
-> A prior contrast reaction appears in IR contraindication lists, for example for **descending venography** and **percutaneous nephrostomy**. Expect it as an option in "which is a contraindication" questions.
+> Prior contrast reaction = listed contraindication for descending venography, percutaneous nephrostomy
 
 ---
 
-## Grading reactions by severity (about 2 min)
+## Severity grading
 
-Once you know who is at risk, learn to name what you're seeing. Some symptoms can come from either bucket:
+| Severity | Allergic-like | Physiologic |
+| --- | --- | --- |
+| **Mild** (no treatment) | Limited hives/itch, scratchy throat, sneezing, congestion | Limited nausea, flushing, warmth, headache, self-resolving vasovagal |
+| **Moderate** (stable vitals) | Diffuse hives, wheeze without hypoxia, facial edema/throat tightness without dyspnea | Protracted vomiting, hypertensive urgency, chest pain, treated vasovagal |
+| **Severe** (unstable) | Anaphylactic shock, laryngeal edema + stridor, bronchospasm + hypoxia | Refractory vasovagal, seizure, arrhythmia, hypertensive emergency, pulmonary edema |
 
-- **Hypotension** can be **vasovagal** (physiologic) or **anaphylaxis** (allergic-like). Look at the **heart rate**: slow points to vasovagal, fast to anaphylaxis.
-- **Bronchospasm** is allergic-like; its severity is graded by the **oxygen saturation** (wheezing without hypoxia is moderate, with hypoxia is severe).
-- **Pulmonary edema** after contrast, typically in a patient with heart failure, is a **severe physiologic** reaction.
-
-The full grid of reactions and their treatment is in the lookalikes below.
+- Hypotension: HR slow → vasovagal; HR fast → anaphylaxis
+- Bronchospasm: graded by O₂ saturation
 
 ---
 
-## Premedication (about 4 min)
+## Premedication
 
-Premedication is for one group only: patients with a **prior allergic-like reaction** who still need contrast.
-
-- A repeat reaction usually **resembles the first one**, though it can be milder or worse.
-- **Breakthrough reactions** still happen despite steroids, so stay ready to treat.
-- After a **severe** allergic-like reaction, IV contrast is generally off the table. **Pick another test.**
-- **Physiologic reactions** (vasovagal, nausea, seizure, pulmonary edema) are **not prevented** by premedication.
+- Only for prior **allergic-like** reaction needing contrast
+- Repeat reaction usually resembles prior (can be milder/worse)
+- Breakthrough reactions occur
+- Prior **severe** allergic-like → avoid IV contrast; other test
+- Physiologic reactions not prevented
 
 | Situation | Regimen |
 | --- | --- |
-| **Elective (planned)** | **Prednisone 50 mg by mouth at 13, 7 and 1 hour** before, plus **diphenhydramine 50 mg** 1 hour before. Needs a 13-hour runway. |
-| **Emergent (urgent)** | **Hydrocortisone 200 mg IV at 5 and 1 hour** before, plus diphenhydramine 50 mg 1 hour before. |
-| **Steroid less than ~4 hours ahead** | **No proven benefit.** A last-minute IV steroid is not real premedication. |
-| **Prior severe allergic-like reaction** | Don't premedicate and proceed; **avoid IV contrast** and choose a different study when you can. |
+| **Elective** | Prednisone 50 mg PO at **13, 7, 1 h** + diphenhydramine 50 mg at 1 h |
+| **Emergent** | Hydrocortisone 200 mg IV at **5, 1 h** + diphenhydramine 50 mg at 1 h |
+| **IV steroid < ~4 h before** | No proven benefit |
+| **Prior severe allergic-like** | Avoid IV contrast |
 
-**How the current ACR version differs.** The ACR's accelerated option gives **methylprednisolone 40 mg IV or hydrocortisone 200 mg IV right away and then every 4 hours** until the scan, with diphenhydramine 50 mg IV an hour before. Core Radiology's 5-hour and 1-hour schedule fits inside it.
-
-**Memory hook:**
-- **Elective = 13, 7, 1** (by mouth, prednisone).
-- **Emergent = 5, 1** (IV, hydrocortisone).
-- Both end with **diphenhydramine at 1 hour**.
+- ACR accelerated: methylprednisolone 40 mg IV or hydrocortisone 200 mg IV now, then q4h until scan, + diphenhydramine 50 mg IV at 1 h; CR 5 h/1 h schedule fits within
 
 > [!tip] Crack the Core
-> For a joint steroid injection in a patient "allergic" to iodinated contrast, confirm the needle tip with a **puff of air** instead. That trick fails for an **MR arthrogram**, because air blooms on MRI; there you **premedicate** or place the needle without fluoroscopic confirmation.
+> "Iodine-allergic" joint steroid injection → confirm needle with air; MR arthrogram → air blooms → premedicate or no fluoro confirmation
 
 ---
 
-## Treatment, and the epinephrine trap (about 2 min)
+## Treatment
 
-Prevention fails sometimes, so know the drugs cold.
-
-**Epinephrine, the classic dosing trap:**
-- **IM** into the thigh: **1 mg/mL (1:1,000), 0.3 mL = 0.3 mg.** Repeat every 5–15 min, up to 1 mg.
-- **IV** slowly: **0.1 mg/mL (1:10,000), 1 mL = 0.1 mg**, up to 1 mg total.
-- Never give the 1 mg/mL concentration IV.
-
-**Pulmonary edema:** sit the patient up, oxygen, **furosemide 20–40 mg IV**.
+- **Epinephrine IM** (thigh): 1 mg/mL (1:1,000), 0.3 mL = 0.3 mg; repeat q5–15 min, max 1 mg
+- **Epinephrine IV** (slow): 0.1 mg/mL (1:10,000), 1 mL = 0.1 mg; max 1 mg
+- Never 1 mg/mL IV
+- **Pulmonary edema**: sit up, O₂, furosemide 20–40 mg IV
+- **Seizure**: diazepam 5 mg IV or midazolam 2.5 mg IV
+- **Wheeze**: albuterol first → epinephrine if refractory
+- **Hives**: moderate → diphenhydramine 25–50 mg
 
 > [!tip] Crack the Core
-> **Know the reversal agents in the room:** **flumazenil reverses midazolam** and **naloxone reverses opioids**. Not every "reaction" in the procedure room is contrast; it may really be oversedation.
+> Flumazenil → midazolam; naloxone → opioids; procedure "reaction" may be oversedation
 
 ---
 
-## Lookalikes: the low blood pressure patient and friends (about 3 min)
+## Lookalikes: reactions
 
-There are no images for this topic; work through the rows by covering the right column.
-
-| Image | Reaction | What gives it away, and what to do |
+| Image | Reaction | Findings → management |
 | --- | --- | --- |
-| — | **Mild allergic-like** | Limited hives, itching, scratchy throat, sneezing; vitals normal. **Watch only.** Premedicate next time. |
-| — | **Moderate allergic-like** | Diffuse hives, **wheezing without hypoxia**, facial swelling or throat tightness **without shortness of breath**; vitals stable. Diphenhydramine for hives; **albuterol** first for wheezing. |
-| — | **Severe anaphylactoid** | **Hypotension with tachycardia**, stridor from laryngeal edema, or bronchospasm with hypoxia. Legs up, rapid fluid bolus, **epinephrine**. |
-| — | **Vasovagal (physiologic)** | **Hypotension with bradycardia**, pale and sweaty. Legs up, IV fluids, **atropine** if it doesn't respond. No premedication next time. |
-| — | **Pulmonary edema (physiologic)** | Short of breath with crackles, often heart failure. Sit up, oxygen, furosemide. Premedication would not have prevented it. |
-
-### The pair people mix up: vasovagal vs anaphylaxis
-
-Both drop the blood pressure; **the heart rate tells them apart.**
+| — | **Mild allergic-like** | Limited hives, itch, scratchy throat; normal vitals → observe; premed next time |
+| — | **Moderate allergic-like** | Diffuse hives, wheeze without hypoxia, facial swelling without dyspnea → diphenhydramine; albuterol |
+| — | **Severe anaphylactoid** | Hypotension + tachycardia, stridor, bronchospasm + hypoxia → legs up, rapid bolus, epinephrine |
+| — | **Vasovagal** | Hypotension + bradycardia, pale, diaphoretic → legs up, IV fluids, atropine if refractory; no premed |
+| — | **Pulmonary edema** | Dyspnea, crackles, CHF → sit up, O₂, furosemide; premed irrelevant |
 
 | | Vasovagal | Anaphylaxis |
 | --- | --- | --- |
-| Heart rate | **Slow** | **Fast** |
-| Support | Legs up, IV fluids | Legs up, rapid IV bolus |
-| Drug | **Atropine** IV (0.6–1 mg per dose in current ACR tables, up to 3 mg) | **Epinephrine** |
+| HR | Slow | Fast |
+| Support | Legs up, IV fluids | Legs up, rapid bolus |
+| Drug | Atropine (CR 0.5 mg; ACR 0.6–1 mg; max 3 mg) | Epinephrine |
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- A patient with a shellfish allergy and no prior contrast exposure is booked for a contrast CT. Premedicate?
-> **No.** Shellfish and povidone-iodine allergies raise risk no more than any other allergy, so proceed as usual.
+> [!question]- Shellfish allergy, no prior contrast. Premedicate?
+> No
 
-> [!question]- Last time the patient felt warm and flushed during the injection. Is that an allergy?
-> **No.** It's an expected physiologic effect of the contrast, not an adverse reaction, and needs no premedication.
+> [!question]- Felt warm and flushed with last injection. Allergy?
+> No; expected physiologic effect
 
-> [!question]- Which two histories genuinely raise the risk of an allergic-like reaction?
-> **A prior allergic-like contrast reaction and asthma.** The prior reaction is the stronger of the two.
+> [!question]- Two histories that raise allergic-like risk?
+> Prior allergic-like reaction (strongest), asthma
 
-> [!question]- An outpatient who broke out in hives with a CT last year is booked for an elective contrast CT next week. What regimen?
-> **Prednisone 50 mg orally at 13, 7 and 1 hour before, plus diphenhydramine 50 mg 1 hour before.** It's an allergic-like history with time to plan.
+> [!question]- Hives with prior CT; elective CT next week. Regimen?
+> Prednisone 50 mg PO 13, 7, 1 h + diphenhydramine 50 mg at 1 h
 
-> [!question]- An inpatient with a prior moderate allergic-like reaction needs a contrast CT for a possible abscess in 5 hours. What do you give?
-> **IV hydrocortisone 200 mg, 5 hours ahead and again 1 hour ahead, plus diphenhydramine at 1 hour.** That's the emergent schedule.
+> [!question]- Inpatient, prior moderate allergic-like reaction, CT in 5 h?
+> Hydrocortisone 200 mg IV at 5 + 1 h + diphenhydramine at 1 h
 
-> [!question]- A patient had a seizure after contrast last time. Will premedication prevent it?
-> **No.** A seizure is a physiologic reaction, and steroids and antihistamines only address allergic-like ones.
+> [!question]- Prior post-contrast seizure. Premedication prevents?
+> No; physiologic
 
-> [!question]- After contrast, a patient with heart failure gets short of breath with crackles. Allergic or not, and treatment?
-> **Pulmonary edema, a severe physiologic reaction.** Sit the patient up, oxygen, **furosemide 20–40 mg IV**. Premedication wouldn't have prevented it.
+> [!question]- CHF, post-contrast dyspnea + crackles. Type, treatment?
+> Pulmonary edema, severe physiologic; sit up, O₂, furosemide 20–40 mg IV
 
-> [!question]- During a contrast CT: BP 70/40, HR 130, diffuse hives. Diagnosis and first drug?
-> **Anaphylaxis.** **Epinephrine IM 0.3 mg** (1 mg/mL, 0.3 mL), plus legs up, oxygen and a rapid fluid bolus.
-
-Want more? Read the full sections on [[Physics - Acute reaction to contrast media#2. Classifying reactions by severity|classifying reactions by severity]] and [[Physics - Acute reaction to contrast media#4. Treatment of contrast reactions|treatment]], or try the [[Physics - Acute reaction to contrast media#5. Practice cases|practice cases]].
+> [!question]- BP 70/40, HR 130, diffuse hives. Dx, first drug?
+> Anaphylaxis; epinephrine IM 0.3 mg (1 mg/mL, 0.3 mL)

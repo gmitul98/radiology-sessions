@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-peds]
 ---
 *Chapter 14 · Pediatrics — section 3 of 9*
 
-← [[Peds - Pediatric chest|14.2 Pediatric chest]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] →
+← [[Peds - Pediatric chest|14.2 Pediatric chest]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric cardiac - Questions|Practice questions]] · [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Cardiac|Core Rad]] · [[Catalog/CTC1 - Cardiac#5 Congenital Heart|CTC congenital heart]] · [[Catalog/CTC1 - Cardiac#4 Great Vessels|CTC great vessels]] · [[Catalog/CTC1 - Cardiac#11 Surgeries|CTC surgeries]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Pediatrics]] · Index: [[Catalog/CR 14 - Pediatric Imaging#Pediatric Cardiac|Core Rad]] · [[Catalog/CTC1 - Cardiac#5 Congenital Heart|CTC congenital heart]] · [[Catalog/CTC1 - Cardiac#4 Great Vessels|CTC great vessels]] · [[Catalog/CTC1 - Cardiac#11 Surgeries|CTC surgeries]] · Questions: [[Peds - Pediatric cardiac - Questions|Question bank (68)]]
 
 > [!summary] If you remember nothing else
 > - **Three questions on the chest film:** cyanotic or not (they must tell you), pulmonary vascularity up or down (and venous vs arterial), heart big or normal. Then look at the **arch side**.
@@ -45,7 +45,7 @@ cssclasses: [textbook, sys-peds]
 *Core Rad pp. 1107–1108 · CTC pp. 130–132*
 
 ### Is the chest film still useful?
-Most congenital heart disease is now found **in utero** on routine fetal ultrasound. A newborn with unexpected breathing trouble and a suspected cardiac cause gets an **echocardiogram** first, with CTA or MRI in selected cases. The radiograph rarely makes the specific diagnosis, but describing the vascularity, heart size, and arch side is still useful, and the boards still love these cases.
+Most congenital heart disease is now found **in utero** on routine fetal ultrasound. A newborn with unexpected breathing trouble and a suspected cardiac cause gets an **echocardiogram** first, with CTA or MRI in selected cases. The radiograph rarely makes the specific diagnosis, but describing the vascularity, heart size, and arch side is still useful.
 
 ### The three questions
 1. **Is the patient cyanotic?** You cannot see cyanosis on a film; the question stem has to tell you.
@@ -66,9 +66,9 @@ A big heart with abnormal lungs can also come from:
 - **Bronchiolitis**, which can mimic pulmonary edema, especially in children who also have heart disease
 
 ### Crack the Core's version (arch, heart size, flow)
-CTC frames single-answer congenital cases as **(1) which side is the arch on, (2) how big is the heart, (3) what does the flow look like**. A right arch points to TOF or truncus. A massive heart in a cyanotic baby points to Ebstein or pulmonary atresia with intact septum. A massive heart in a baby who is *not* cyanotic points to a non-cardiac high-output cause. The rest of the cyanotic lesions look alike, so those questions are usually trivia or "bad distractor" questions.
+CTC frames single-answer congenital cases as **(1) which side is the arch on, (2) how big is the heart, (3) what does the flow look like**. A right arch points to TOF or truncus. A massive heart in a cyanotic baby points to Ebstein or pulmonary atresia with intact septum. A massive heart in a baby who is *not* cyanotic points to a non-cardiac high-output cause. The rest of the cyanotic lesions look alike.
 
-The Aunt Minnie silhouettes are the ones to know cold:
+Classic silhouettes:
 
 > [!figure] Figure 136.1
 > ![[CTC1 p130 d1 crop.jpg|520]]
@@ -76,10 +76,10 @@ The Aunt Minnie silhouettes are the ones to know cold:
 > Classic congenital heart silhouettes: egg on a string (transposition), snowman (supracardiac TAPVR), boot-shaped heart (tetralogy of Fallot), figure 3 sign (coarctation), box-shaped heart (Ebstein anomaly), and scimitar (PAPVR with right lung hypoplasia). <span class="fig-src">Crack the Core, p. 130</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The easiest way to throw out distractors is cyanotic vs not.** Cyanotic: TOF, TAPVR, transposition, truncus, tricuspid atresia. Not cyanotic: ASD, VSD, PDA, PAPVR, adult-type (postductal) coarctation.
+> Cyanotic: TOF, TAPVR, transposition, truncus, tricuspid atresia. Not cyanotic: ASD, VSD, PDA, PAPVR, adult-type (postductal) coarctation.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Small heart differential** (useful for "which is NOT" questions): adrenal insufficiency (Addison), cachexia, constrictive pericarditis. Congenital heart lesions don't make the heart small.
+> **Small heart differential:** adrenal insufficiency (Addison), cachexia, constrictive pericarditis. Congenital heart lesions don't make the heart small.
 
 <div class="tbl-cap"><b>Table 136.1</b></div>
 
@@ -206,12 +206,12 @@ On the film the classic picture is a **huge, box-shaped heart** from massive rig
 > Ebstein anomaly: frontal chest radiograph in a neonate shows massive cardiomegaly. Although the enlarged heart obscures most of the lungs, there are hardly any vascular markings in the visualized periphery. An endotracheal tube and umbilical artery catheter are in place. Of note, pulmonary atresia with intact ventricular septum would appear identical. <span class="fig-src">Core Radiology, p. 1113</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Box-shaped heart in a cyanotic baby = Ebstein**, an Aunt Minnie. The trivia is **maternal lithium** (though most cases are sporadic). Its ASD is the **secundum** type.
+> **Box-shaped heart in a cyanotic baby = Ebstein**, an Aunt Minnie. Association: **maternal lithium** (though most cases are sporadic). Its ASD is the **secundum** type.
 
 ### Pulmonary atresia with intact ventricular septum (big heart)
 **Looks identical to Ebstein** on the film: massive right atrium, decreased flow. With no VSD, the only route for blood to reach the lungs is a left-to-right shunt such as a **PDA**. The right ventricle is hypoplastic and the pulmonary valve is atretic.
 
-Don't confuse it with **pulmonary atresia with a VSD**, which is a totally different lesion: the severe end of the **tetralogy of Fallot** spectrum, usually with a **normal-sized heart**.
+Don't confuse it with **pulmonary atresia with a VSD**, a different lesion: the severe end of the **tetralogy of Fallot** spectrum, usually with a **normal-sized heart**.
 
 ### Tetralogy of Fallot (normal-sized heart)
 The **most common cyanotic heart disease of children and adults**. The four parts:
@@ -261,7 +261,7 @@ The tricuspid valve is **absent or dysplastic**, so there is **no flow from the 
 Cyanotic lesions with **increased** pulmonary flow survive by **mixing** systemic and pulmonary blood. Core Rad's mnemonic is the "T" lesions (excluding tetralogy): **Transposition, Truncus, Tricuspid atresia, TAPVR, and "Tingle" (single) ventricle**. The heart is usually **not** very enlarged, but this varies.
 
 > [!pearl] Pearl · Crack the Core
-> **Survival depends on admixture** in TAPVR (needs a PFO), transposition, TOF and tricuspid atresia (need a VSD), and hypoplastic left heart. "Which defect must be present for survival?" is a favorite question.
+> **Survival depends on admixture** in TAPVR (needs a PFO), transposition, TOF and tricuspid atresia (need a VSD), and hypoplastic left heart.
 
 ### Transposition of the great arteries (TGA)
 The **most common cause of cyanosis in newborns** (CTC: the most common cause of cyanosis in the **first 24 hours**). It is seen most often in **infants of diabetic mothers**. The ventricles and great arteries are wrongly paired (**ventriculoarterial discordance**): the morphologic **RV pumps to the aorta** and the morphologic **LV pumps to the pulmonary artery**. You identify the morphologic RV by its **moderator band**.
@@ -302,7 +302,7 @@ A **single great artery** leaves the base of the heart and supplies the **system
 - **Film:** cardiomegaly, a **narrow mediastinum**, and **pulmonary edema** (increased flow).
 
 > [!pearl] Pearl · Crack the Core
-> **Right arch: TOF is more common overall, truncus is more closely associated.** With a mirror-image right arch, ~90% have TOF and ~6% truncus; in truncus a right arch is present ~33% of the time (vs ~25% in TOF). Read the wording carefully.
+> **Right arch: TOF is more common overall, truncus is more closely associated.** With a mirror-image right arch, ~90% have TOF and ~6% truncus; in truncus a right arch is present ~33% of the time (vs ~25% in TOF).
 
 <div class="tbl-cap"><b>Table 136.5</b></div>
 
@@ -432,7 +432,7 @@ The **right ventricle is the most anterior chamber**; the pulmonary valve sits i
 ## 7. Aortic arch anomalies, rings and slings (CTC)
 *CTC pp. 127–129, 199*
 
-Rings and slings as causes of **stridor** (and their esophagram findings) are covered in detail in [[Peds - Pediatric airway#6. Vascular rings and sling|Pediatric airway]]. Here is the cardiac side.
+Rings and slings as causes of **stridor** (and their esophagram findings) are covered in detail in [[Peds - Pediatric airway#6. Vascular rings and sling|Pediatric airway]].
 
 ### Arch side and branching
 - The **most common branching variant** is the **bovine arch** (brachiocephalic and left common carotid arteries share an origin).
@@ -443,7 +443,7 @@ Rings and slings as causes of **stridor** (and their esophagram findings) are co
 >
 > Left (normal) vs right aortic arch, defined by which side of the trachea (T) the arch passes. <span class="fig-src">Crack the Core, p. 127</span>
 
-Of the five types of right arch, only two matter. Tell them apart by **where the left subclavian comes from**:
+Two of the five types of right arch are key. Tell them apart by **where the left subclavian comes from**:
 - **From the front of the arch = mirror-image branching.** This is the one that goes with **congenital heart disease**.
 - **From the back of the arch = aberrant left subclavian.** It's a **vascular ring** (the left ligamentum arteriosum closes the loop) but usually without heart disease.
 
@@ -500,7 +500,7 @@ A stenosis or occlusion of the **proximal subclavian artery, before the vertebra
 > Subclavian steal: occlusion of the left subclavian proximal to the left vertebral artery (circled) makes blood flow down the vertebral (arrows) into the distal subclavian. <span class="fig-src">Crack the Core, p. 129</span>
 
 > [!pearl] Pearl · Crack the Core
-> Almost always **atherosclerosis** in adults (a teenager or young adult → **Takayasu**), but the pediatric-flavored causes are testable: **preductal coarctation** and a **Blalock-Taussig shunt**, which takes over the subclavian.
+> Almost always **atherosclerosis** in adults (a teenager or young adult → **Takayasu**); other causes: **preductal coarctation** and a **Blalock-Taussig shunt**, which takes over the subclavian.
 
 ---
 
@@ -531,7 +531,7 @@ The **mirror image** of normal: left atrium, spleen, and stomach on the right; r
 > Situs inversus: gastric bubble and spleen on the right, larger part of the liver on the left, minor fissure on the left, inverted bronchial pattern. <span class="fig-src">Crack the Core, p. 218</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Only about 50% of primary ciliary dyskinesia patients have Kartagener syndrome** (situs inversus + sinusitis + bronchiectasis). That 50% is the testable number.
+> **Only about 50% of primary ciliary dyskinesia patients have Kartagener syndrome** (situs inversus + sinusitis + bronchiectasis).
 
 ### Situs ambiguous (heterotaxy)
 Neither normal nor a clean mirror image. "Isomerism" means both sides look like the same side. There are two flavors:
@@ -578,7 +578,7 @@ Neither normal nor a clean mirror image. "Isomerism" means both sides look like 
 ## 9. Syndromes and associations
 *Core Rad pp. 1109–1116, 1121–1122 · CTC pp. 126, 132–136*
 
-Many congenital heart questions are really association questions. This table pulls together the pairings from both books.
+Associations from both books:
 
 <div class="tbl-cap"><b>Table 136.11</b></div>
 
@@ -661,7 +661,7 @@ A benign vascular tumor that can arise in **any chamber**. Like teratoma, a neon
 ## 11. Surgical repairs
 *Core Rad pp. 1118–1120 · CTC pp. 126, 135, 146–149*
 
-The adult-oriented summary of these operations (plus Bentall, Ross, and heart transplant) is in [[Cardiac - Valvular disease#7. Cardiac surgeries (CTC)|Valvular disease]]. The pediatric core is below.
+The adult-oriented summary of these operations (plus Bentall, Ross, and heart transplant) is in [[Cardiac - Valvular disease#7. Cardiac surgeries (CTC)|Valvular disease]].
 
 ### Hypoplastic left heart, staged palliation
 The goal is to turn the heart into an effective **single (right) ventricle** that pumps to the whole body, while the lungs fill passively from the systemic veins. It has to be staged because **pulmonary vascular resistance is high in the newborn** and only falls over months. CTC timing: **Norwood (or Sano) within days, Glenn at 3–6 months, Fontan at 1½–5 years**.
@@ -723,7 +723,7 @@ The Glenn can cause **acquired pulmonary AVMs**, thought to be from **hepatic ve
 > Modified Fontan: the bidirectional Glenn remains, a conduit connects the IVC to the right PA, and a fenestration connects the conduit to the right atrium. <span class="fig-src">Core Radiology, p. 1119</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Fontan complications to know: right atrial enlargement with arrhythmias, and plastic bronchitis** (coughing up rubbery bronchial casts).
+> **Fontan complications: right atrial enlargement with arrhythmias, and plastic bronchitis** (coughing up rubbery bronchial casts).
 
 <div class="tbl-cap"><b>Table 136.13</b></div>
 
@@ -784,13 +784,13 @@ Designed for **D-TGA with a VSD and left ventricular outflow obstruction**; also
 - **Ross procedure:** for a diseased aortic valve in a child, the patient's **own pulmonary valve moves to the aortic position** (and grows with the child), and a homograft replaces the pulmonary valve.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **High-yield one-liner: Glenn = vein to artery, Blalock-Taussig = artery to artery.** Banding is for the overcirculated single ventricle.
+> **Glenn = vein to artery, Blalock-Taussig = artery to artery.** Banding is for the overcirculated single ventricle.
 
 ---
 
 ## 12. Practice cases
 > [!question]- A cyanotic newborn has a massive, box-shaped heart and nearly no peripheral lung vessels.
-> **Ebstein anomaly** (or pulmonary atresia with intact ventricular septum, which looks identical). Ebstein trivia: maternal lithium, atrialized RV.
+> **Ebstein anomaly** (or pulmonary atresia with intact ventricular septum, which looks identical). Ebstein: maternal lithium, atrialized RV.
 
 > [!question]- A cyanotic infant has a normal-sized heart with an upturned apex, decreased vascularity, and a right-sided arch.
 > **Tetralogy of Fallot** (boot-shaped heart; right arch in ~25%). Long-term complication after repair: pulmonary regurgitation.
@@ -818,4 +818,4 @@ Designed for **D-TGA with a VSD and left ventricular outflow obstruction**; also
 
 ---
 
-← [[Peds - Pediatric chest|14.2 Pediatric chest]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] →
+← [[Peds - Pediatric chest|14.2 Pediatric chest]] · [[Textbook/index|Contents]] · [[Textbook/14 Pediatrics/index|Chapter 14]] · [[Peds - Pediatric cardiac - Questions|Practice questions]] · [[Peds - Pediatric gastrointestinal|14.4 Pediatric gastrointestinal]] →

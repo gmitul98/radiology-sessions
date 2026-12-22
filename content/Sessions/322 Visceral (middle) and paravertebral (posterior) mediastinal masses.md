@@ -7,7 +7,7 @@ id: M024
 system: Thoracic
 topics: ["Visceral (middle) masses", "Paravertebral (posterior) masses"]
 parts: [B723, B724]
-minutes: 15
+minutes: 11
 knowledge: "[[Thoracic - Mediastinum]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
@@ -15,161 +15,158 @@ tags: [radiology/session, radiology/thoracic]
 
 # Chest: Visceral (middle) and paravertebral (posterior) mediastinal masses
 
-⏱ about 15 minutes · Session 322 of 398 · Mon Mar 20, 2028 · Full notes: [[Thoracic - Mediastinum#5. Visceral (middle) masses|Visceral masses]] · [[Thoracic - Mediastinum#6. Paravertebral (posterior) masses|Paravertebral masses]]
+Session 322 of 398 · Mon Mar 20, 2028 · ~11 min · Notes: [[Thoracic - Mediastinum#5. Visceral (middle) masses|Visceral masses]] · [[Thoracic - Mediastinum#6. Paravertebral (posterior) masses|Paravertebral masses]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 30-year-old has a chest radiograph before a job physical. A CT follows.
+**Case 1.** Frontal radiograph (left), CT (right).
 
 ![[CR p80 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the radiograph finding?
-2. What is the attenuation of the lesion on CT, and what does it sit next to?
-3. What is the diagnosis, and where is its classic exam location?
+Radiograph finding? CT attenuation and neighbor? Dx and classic location?
 
-> [!success]- Answer (tap to open)
-> **Bronchogenic cyst (foregut duplication cyst).**
-> 1. A **faint density projecting over the right heart** (arrows), easy to miss.
-> 2. A smooth, **fluid-attenuation** lesion right **beside the esophagus**, with no solid part.
-> 3. Bronchogenic cysts can appear anywhere but cluster **near the carina**; on the exam they are **subcarinal** and widen or erase the azygoesophageal line. Protein or blood can make them denser than water. An **esophageal duplication cyst** is the close cousin that hugs the esophagus.
+> [!success]- Answer
+> **Bronchogenic cyst (foregut duplication cyst)**
+> - Subtle opacity over right heart (arrows)
+> - Fluid attenuation, beside esophagus, no solid part
+> - Most often near carina (exam: **subcarinal**, widens/obliterates azygoesophageal line); can be denser (protein, hemorrhage)
+> - Esophageal duplication cyst: abuts esophagus
 >
-> *Image: Core Radiology 2e, p. 80*
+> *CR 2e p80*
 
-### Case 2
-
-A 45-year-old has a mass found on a preoperative chest radiograph. Frontal and lateral views:
+**Case 2.** Frontal and lateral radiographs.
 
 ![[CR p81 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. On the frontal view, is the mass in the hilum?
-2. Where is it on the lateral view?
-3. What is the most common mass in this compartment in an adult?
+Hilar on frontal? Lateral location? Commonest mass here in adults?
 
-> [!success]- Answer (tap to open)
-> **Schwannoma, a paravertebral nerve sheath tumor.**
-> 1. **No.** It projects over the right hilum, but the hilar vessels can still be seen through it (arrow), so it is not a visceral (hilar) mass.
-> 2. It sits **over the spine** on the lateral (arrow), in the **paravertebral** compartment.
-> 3. **Neurogenic tumor**, and in adults that means a **nerve sheath tumor, most often schwannoma**. CT and MRI from the same patient:
+> [!success]- Answer
+> **Schwannoma (paravertebral nerve sheath tumor)**
+> - Over right hilum but **hilum overlay sign** → not hilar
+> - Lateral: over spine → paravertebral
+> - Neurogenic tumor; adults → nerve sheath, schwannoma commonest
 >
 > ![[CR p81 fig2.jpg|420]]
 >
-> A round, low-density, barely enhancing mass beside the spine (CT, left) that is bright and heterogeneous on T2 (right).
+> - CT: low density, little enhancement; T2: heterogeneous bright
 >
-> *Images: Core Radiology 2e, p. 81*
+> *CR 2e p81*
 
 ---
 
-## The one idea (about 1 min)
+## Visceral (middle) masses
 
-**Each compartment has its usual suspect.** The visceral compartment holds **most of the lymph nodes**, so **adenopathy** leads there, and the node's **density and enhancement** narrow the list. The paravertebral compartment holds the nerves and sympathetic chain, so **neurogenic tumors** lead there, and **age picks the type**: adults get **nerve sheath tumors**, children get **sympathetic ganglion tumors**.
+### Nodes
 
-> [!tip] Crack the Core
-> **Eggshell-calcified hilar nodes + upper-lobe nodules = silicosis** (or coal worker's pneumoconiosis). Cavitation in that setting should make you add TB.
+- Adenopathy = most important cause; CTC: over 2 cm short axis abnormal
+- Calcified, low-density or avidly enhancing → unusual for untreated lymphoma
 
----
-
-## Visceral (middle) masses (about 4 min)
-
-### Nodes first
-
-| Node look | Think |
+| Node | Think |
 | --- | --- |
-| Eggshell calcification | Silicosis, coal worker's lung, sarcoid |
-| Dense calcification | Sarcoid, old granulomatous infection |
-| Low density (necrotic) | Active TB, fungus, lymphoma, metastases |
-| High density (hemorrhagic) | Inhalational anthrax |
-| Avid enhancement | Castleman, sarcoid, TB, hypervascular mets (RCC, melanoma, thyroid, sarcoma, lung) |
+| Eggshell calcification | Silicosis, CWP, sarcoid |
+| Dense calcification | Sarcoid, old granulomatous disease |
+| Low density | Active TB, fungus, lymphoma, mets |
+| High density | Inhalational anthrax |
+| Avid enhancement | Castleman, sarcoid, TB, RCC/melanoma/thyroid/sarcoma/lung mets |
 
-### Non-nodal masses
-
-- **Foregut duplication cysts:** bronchogenic (subcarinal) and esophageal (Case 1).
-- **Hiatal hernia** and **substernal goiter** (continuous with the thyroid).
-- **Paraganglioma:** hypervascular, between the great vessels.
-- **Fibrosing mediastinitis:** calcified infiltrative tissue wrapping airways and vessels.
-- **Pericardial cyst:** smooth fluid lesion at the **right cardiophrenic angle** that may change shape between scans.
-- **Morgagni hernia:** **anterior, right**, contains omental fat (with vessels you can follow into the abdomen) and often bowel.
+- **Castleman:** unicentric (young, resect) vs multicentric (AIDS, HHV-8, chemo)
 
 > [!tip] Crack the Core
-> **Calcified infiltrative mediastinal tissue + SVC syndrome = fibrosing mediastinitis**, usually from **histoplasmosis**. The rarer non-granulomatous form does not calcify; methysergide is the trivia cause.
+> Eggshell hilar nodes + upper-lobe nodules = silicosis/CWP; cavitation → add TB
+
+### Non-nodal
+
+- **Foregut duplication cysts:** bronchogenic (subcarinal), esophageal (abuts esophagus, right distal), neurenteric (posterior, vertebral anomalies)
+- **Substernal goiter:** continuous with thyroid; often visceral; cervicothoracic sign
+- **Hiatal hernia:** retrocardiac lucency/air-fluid level
+- **Morgagni:** anterior, right; omental fat (vessels traced into abdomen) ± bowel
+- **Pericardial cyst:** **right cardiophrenic angle**; may change shape
+- **Epicardial fat:** mimics cardiomegaly; fat necrosis → chest pain, stranding
+- **Paraganglioma:** hypervascular, big feeders, ± necrosis; T2 bright; up to 10% malignant
+- **Esophageal neoplasm:** bulges azygoesophageal recess
+- **Fibrosing mediastinitis:** granulomatous (histoplasmosis; calcified) vs non-granulomatous (autoimmune, radiation, methysergide; no calcium); SVC syndrome
+- **Lipomatosis:** steroids, Cushing, obesity
+
+> [!tip] Crack the Core
+> Calcified infiltrative mediastinal tissue + SVC syndrome = fibrosing mediastinitis (histoplasmosis); methysergide → non-granulomatous
+
+> [!tip] Crack the Core
+> Pericardial cyst: right anterior cardiophrenic angle
 
 ---
 
-## Paravertebral (posterior) masses (about 3 min)
+## Paravertebral (posterior) masses
 
-**Neurogenic tumors are the most common paravertebral mass.** Adults: **schwannoma** most often, then neurofibroma, rarely malignant nerve sheath tumor (MPNST: growth with new internal heterogeneity is the warning sign). Children: ganglioneuroma, ganglioneuroblastoma, neuroblastoma. They are smooth and round and can **widen a neural foramen** or smoothly erode a rib.
+- **Neurogenic tumors** = commonest
+  - Adults: schwannoma (commonest), neurofibroma, MPNST
+  - Children: ganglioneuroma, neuroblastoma, ganglioneuroblastoma
+  - Round, smooth; foraminal widening, pressure erosion
+  - Growth + new heterogeneity → MPNST
 
-| | Schwannoma / neurofibroma | Ganglioneuroma | Neuroblastoma |
+| | Schwannoma/NF | Ganglioneuroma | Neuroblastoma |
 | --- | --- | --- | --- |
 | Origin | Nerve sheath | Sympathetic ganglion | Sympathetic ganglion |
-| Age | Adult | Older child, teens | Under about 2–5 |
+| Age | Adult | 2nd decade | Under 2–5 |
 | Behavior | Benign | Benign | Malignant |
+| Imaging | Round, foraminal widening | Elongated, circumscribed | Calcified, invasive, rib erosion |
 
 > [!tip] Crack the Core
-> **Posterior mass in a child: age decides.** Under about 2, think **neuroblastoma**; in the second decade, think benign **ganglioneuroma** or neurofibroma. Ganglioneuromas tend to be better defined and calcify less.
+> Child: under 2 → neuroblastoma; 2nd decade → ganglioneuroma/neurofibroma; ganglioneuroma more circumscribed, less calcified
 
-Other paravertebral masses: paraganglioma of the sympathetic chain, abscess from discitis, **extramedullary hematopoiesis** and **lateral meningocele** (see the lookalikes).
+- **Paraganglioma:** sympathetic chain; hypervascular
+- **EMH:** thalassemia, sickle cell; bilateral, lobulated, below T6, ± fat
+- **Lateral meningocele:** CSF density, continuous with thecal sac; NF
+- **Paraspinal abscess:** from discitis-osteomyelitis; paraspinal line displacement may be first clue
 
 > [!tip] Crack the Core
-> **Bilateral paravertebral masses + coarse bone trabeculae or a history of anemia = extramedullary hematopoiesis. Don't biopsy it.**
+> Bilateral paravertebral masses + coarse trabeculae or anemia = EMH; don't biopsy
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: visceral non-nodal
 
-### Non-nodal visceral masses
-
-Cover the right two columns and name the mass, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p79 fig1.jpg\|240]] | **Hiatal hernia** | Lucency or air-fluid level **behind the heart** (arrows); CT shows stomach above the hiatus. |
-| ![[CR p78 fig2.jpg\|240]] | **Substernal goiter** | Heterogeneous mass with coarse calcifications **continuous with the thyroid** (arrows). On the radiograph its top fades into the neck. |
-| ![[CR p80 fig2.jpg\|240]] | **Paraganglioma** | **Hypervascular** mass (yellow arrow) with a necrotic center (red arrow) between the ascending and descending aorta. |
-| ![[CTC1 p103 d1.jpg\|240]] | **Fibrosing mediastinitis** | Infiltrative soft tissue with **coarse calcification** around the right hilum and subcarinal region (arrow), wrapping airway and vessels. |
-| ![[CR p77 fig2.jpg\|240]] | **Epicardial fat necrosis** | Hazy density at the left heart border (arrow) with chest pain; CT shows stranded, edematous epicardial fat. |
+| ![[CR p79 fig1.jpg\|240]] | **Hiatal hernia** | Retrocardiac lucency (arrows) |
+| ![[CR p78 fig2.jpg\|240]] | **Substernal goiter** | Calcified mass continuous with thyroid |
+| ![[CR p80 fig2.jpg\|240]] | **Paraganglioma** | Hypervascular (yellow), necrotic center (red), between aortas |
+| ![[CTC1 p103 d1.jpg\|240]] | **Fibrosing mediastinitis** | Calcified infiltrative tissue, right hilum/subcarinal |
+| ![[CR p77 fig2.jpg\|240]] | **Epicardial fat necrosis** | Left heart border haze; stranded fat |
 
-### Other paravertebral masses
+## Lookalikes: paravertebral
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p82 fig1.jpg\|240]] | **Paraganglioma (sympathetic chain)** | **Hypervascular** mass beside the vertebral body (arrow) with patchy necrosis. |
-| ![[CR p82 fig3.jpg\|240]] | **Paraspinal abscess or phlegmon** | **Both paraspinal lines pushed out** (arrows) by spread from discitis-osteomyelitis. The film can be the first clue. |
-| — | **Extramedullary hematopoiesis** | **Bilateral, lobulated** masses **below T6** in thalassemia or sickle cell; may contain fat. |
-| — | **Lateral meningocele** | **CSF density**, continuous with the thecal sac through a foramen; linked to **neurofibromatosis**. |
-| — | **Neuroblastoma** | Young child; **calcified, invasive**, eroding ribs. |
+| ![[CR p82 fig1.jpg\|240]] | **Paraganglioma** | Hypervascular, patchy necrosis |
+| ![[CR p82 fig3.jpg\|240]] | **Paraspinal phlegmon** | Both paraspinal lines displaced |
+| — | **EMH** | Bilateral, lobulated, below T6 |
+| — | **Lateral meningocele** | CSF density, thecal sac continuity |
+| — | **Neuroblastoma** | Young child; calcified, invasive |
 
-*Images: Core Radiology 2e, pp. 77–80, 82; Crack the Core Vol 1, p. 103.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- An HIV-positive patient with fever and anemia has enlarged mediastinal nodes that enhance avidly. Diagnosis?
-> **Multicentric Castleman disease** (HHV-8). Hypervascular metastases are the other consideration.
-
-> [!question]- A fluid-density lesion sits at the right cardiophrenic angle. Most likely diagnosis?
-> **Pericardial cyst.** That location alone is the usual exam clue.
-
-> [!question]- Mediastinal nodes have thin rims of calcification in a former sandblaster. What is the pattern called and what disease?
-> **Eggshell calcification**, from **silicosis**.
-
-> [!question]- A patient with thalassemia has bilateral lobulated paravertebral masses below T6, some with fat. Diagnosis?
-> **Extramedullary hematopoiesis.**
-
-> [!question]- A known neurofibroma has grown and become heterogeneous inside since last year. Concern?
-> **Malignant transformation (MPNST).** Growth with new internal heterogeneity is the warning sign.
-
-> [!question]- A CSF-density paravertebral lesion connects to the thecal sac in a patient with neurofibromatosis. What is it?
-> **Lateral (intrathoracic) meningocele.**
+*CR 2e pp77–82; CTC1 p103*
 
 ---
 
-Want more? Read the full [[Thoracic - Mediastinum#5. Visceral (middle) masses|visceral]] and [[Thoracic - Mediastinum#6. Paravertebral (posterior) masses|paravertebral]] sections, then try the [[Thoracic - Mediastinum#7. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- HIV, fever, anemia, avidly enhancing mediastinal nodes?
+> Multicentric Castleman (HHV-8); also hypervascular mets
+
+> [!question]- Fluid lesion at right cardiophrenic angle?
+> Pericardial cyst
+
+> [!question]- Former sandblaster, rim-calcified nodes?
+> Eggshell calcification; silicosis
+
+> [!question]- Thalassemia, bilateral lobulated paravertebral masses below T6 with fat?
+> EMH
+
+> [!question]- Known neurofibroma, grown and heterogeneous?
+> MPNST
+
+> [!question]- CSF-density paravertebral lesion connected to thecal sac, NF?
+> Lateral meningocele

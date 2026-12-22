@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-physics]
 ---
 *Chapter 15 · Physics & contrast — section 3 of 4*
 
-← [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Physics quick review|15.4 Physics quick review]] →
+← [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Gadolinium-based contrast media - Questions|Practice questions]] · [[Physics - Physics quick review|15.4 Physics quick review]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · [[DXIT/DXIT - Statistics-QA-Safety]] · Index: [[Catalog/CR 15 - Imaging Physics#Gadolinium-based contrast media|Core Rad]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Physics]] · [[DXIT/DXIT - Statistics-QA-Safety]] · Index: [[Catalog/CR 15 - Imaging Physics#Gadolinium-based contrast media|Core Rad]] · Questions: [[Physics - Gadolinium-based contrast media - Questions|Question bank (12)]]
 
 > [!summary] If you remember nothing else
 > - **Free gadolinium is toxic**, so it is always bound to a **chelate**. It works by **shortening T1** of nearby protons, so enhancing tissue gets **bright on T1**.
@@ -38,9 +38,9 @@ cssclasses: [textbook, sys-physics]
 ## 1. How gadolinium contrast works (CTC)
 *CTC pp. 141, 311*
 
-Gadolinium is **paramagnetic**. It shortens the **T1 relaxation time** of the water protons around it, and **short T1 = bright on T1-weighted images**. So unlike CT contrast, you don't "see" gadolinium itself; you see its effect on nearby water.
+Gadolinium is **paramagnetic**. It shortens the **T1 relaxation time** of the water protons around it, and **short T1 = bright on T1-weighted images**. You see its effect on nearby water, not gadolinium itself.
 
-Free gadolinium ions are toxic, so the metal is always wrapped in a **chelate**. The shape of the chelate determines the agent's class and brand name. *(Standard background: less stable chelates release more free gadolinium, which is the basis of NSF risk.)*
+Free gadolinium ions are toxic, so the metal is always wrapped in a **chelate**. The shape of the chelate determines the agent's class and brand name.
 
 ### Extracellular vs hepatocyte-specific agents
 
@@ -106,21 +106,6 @@ Different brands have very different NSF rates. Core Rad names the **Group I** a
 - **Gadopentetate dimeglumine** (Magnevist)
 - **Gadoversetamide** (OptiMARK)
 
-For context, the current ACR Manual on Contrast Media groups gadolinium agents like this *(standard background, not from Core Rad)*:
-
-<div class="tbl-cap"><b>Table 143.3</b></div>
-
-| ACR group | Meaning | Agents | Chelate structure |
-| --- | --- | --- | --- |
-| **Group I** | **Highest NSF risk**; most unconfounded cases | Gadodiamide, gadopentetate dimeglumine, gadoversetamide | **Linear** |
-| **Group II** | **Few, if any, unconfounded cases** | Gadobenate (MultiHance), gadobutrol (Gadavist), gadoterate (Dotarem, Clariscan), gadoteridol (ProHance), gadopiclenol (Elucirem, Vueway; added 2023) | Mostly **macrocyclic** (more stable); gadobenate is the linear exception |
-| **Group III** | **Limited data**, but few if any unconfounded cases reported | **Gadoxetate (Eovist)** | Linear ionic, hepatobiliary agent; dose is lower than standard agents |
-
-*Standard background: the Group II and III lists come from the ACR Manual, not from Core Rad, and the ACR places Eovist (gadoxetate) in Group III, a separate category for agents with limited NSF data. Group I agents have largely left clinical use (IV use suspended in Europe since 2017) and are contraindicated in at-risk patients. Under ACR guidance, Group II agents may be given at eGFR <30 or on dialysis when the study is needed, which is softer than Core Rad's general rule to avoid gadolinium in these patients.*
-
-> [!note] Gadolinium deposition is not NSF (standard background)
-> Trace gadolinium can be retained in the brain (T1 hyperintensity of the **dentate nucleus** and **globus pallidus** after many doses), mostly with linear agents. Unlike NSF, it occurs with **normal renal function** and has **no proven clinical harm**.
-
 ---
 
 ## 4. Pregnancy and breastfeeding
@@ -130,15 +115,13 @@ For context, the current ACR Manual on Contrast Media groups gadolinium agents l
 - **Gadolinium crosses the placenta.** It is excreted by the fetal kidneys into the amniotic fluid, where the **chelate can stay for a long time** and, in theory, **release free gadolinium**.
 - It has **never been shown to cause harm**, but Core Rad says **it should not be given during pregnancy**.
 
-*Standard background (ACR Manual) is slightly softer: gadolinium in pregnancy is avoided unless it is essential to the diagnosis and benefits clearly outweigh the risks. Non-contrast MRI is fine in any trimester.*
-
 ### Breastfeeding
 - Plasma half-life of gadolinium contrast is about **2 hours**.
 - **<0.04%** of the maternal dose enters breast milk in 24 hours, and the infant gut absorbs **~1%** of that, so the infant absorbs about **0.0004%** of the maternal dose.
 - **It is likely safe to continue breastfeeding.** There's no evidence that such a tiny oral dose is harmful.
 
 > [!pearl] Pearl · Crack the Core
-> **Breastfeeding after nuclear medicine is the more testable list:** Tc-99m, resume after **12–24 hours**; I-123, **2–3 days**; **I-131, stop** for this child. After gadolinium or iodinated contrast, **no interruption is needed**.
+> **Breastfeeding after nuclear medicine:** Tc-99m, resume after **12–24 hours**; I-123, **2–3 days**; **I-131, stop** for this child. After gadolinium or iodinated contrast, **no interruption is needed**.
 
 ---
 
@@ -161,7 +144,7 @@ For context, the current ACR Manual on Contrast Media groups gadolinium agents l
 | Thyroid | **Blocks radioiodine uptake** for weeks | No effect |
 
 > [!note] Exam trap
-> **The dialysis question is a trap in both directions.** Iodinated contrast is fine in a patient on dialysis (no kidney function left to lose), but gadolinium in the same patient is the classic setup for **NSF**.
+> Iodinated contrast is fine in a patient on dialysis (no kidney function left to lose), but gadolinium in the same patient is the classic setup for **NSF**.
 
 ---
 
@@ -187,4 +170,4 @@ For context, the current ACR Manual on Contrast Media groups gadolinium agents l
 
 ---
 
-← [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Physics quick review|15.4 Physics quick review]] →
+← [[Physics - Iodinated contrast media|15.2 Iodinated contrast media]] · [[Textbook/index|Contents]] · [[Textbook/15 Physics & contrast/index|Chapter 15]] · [[Physics - Gadolinium-based contrast media - Questions|Practice questions]] · [[Physics - Physics quick review|15.4 Physics quick review]] →

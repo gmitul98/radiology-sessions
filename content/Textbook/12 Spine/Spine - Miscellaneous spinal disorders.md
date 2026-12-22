@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 6 of 8*
 
-← [[Spine - Spine infection|12.5 Spine infection]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine trauma|12.7 Spine trauma]] →
+← [[Spine - Spine infection|12.5 Spine infection]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Miscellaneous spinal disorders - Questions|Practice questions]] · [[Spine - Spine trauma|12.7 Spine trauma]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Miscellaneous spinal disorders|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#18 Spine Anatomy & Degenerative|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Miscellaneous spinal disorders|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#18 Spine Anatomy & Degenerative|CTC]] · Questions: [[Spine - Miscellaneous spinal disorders - Questions|Question bank (6)]]
 
 > [!summary] If you remember nothing else
 > - **Epidural lipomatosis = too much epidural fat**, most often from **steroids** (also obesity, Cushing). Thoracic: fat behind the sac. Lumbar: fat all around it, giving a **Y-shaped (trefoil) thecal sac**. More than 6 mm in the mid-thoracic spine is abnormal.
@@ -39,9 +39,9 @@ cssclasses: [textbook, sys-spine]
 ## 1. Facet septic arthritis
 *Core Rad p. 893*
 
-This topic finishes the infection material (the rest is in [[Spine - Spine infection]], including tuberculous spondylitis). **Septic facet arthritis is uncommon.** Think of it when the **inflammation around a facet is out of proportion to a fairly mild degree of degeneration.** Much more common is ordinary active facet arthropathy, which looks like osteoarthritis anywhere else: subchondral irregularity, cysts, and osteophytes.
+See also [[Spine - Spine infection]] (including tuberculous spondylitis). **Septic facet arthritis is uncommon.** Think of it when the **inflammation around a facet is out of proportion to a fairly mild degree of degeneration.** Much more common is ordinary active facet arthropathy, which looks like osteoarthritis anywhere else: subchondral irregularity, cysts, and osteophytes.
 
-Fat suppression is the key. On a plain T2-weighted image, fat and fluid are both bright, so edema in the paraspinal fat can hide. STIR makes it stand out.
+On a plain T2-weighted image, fat and fluid are both bright, so edema in the paraspinal fat can hide. STIR makes it stand out.
 
 > [!figure] Figure 113.1
 > ![[CR p893 fig1.jpg|520]]
@@ -63,14 +63,14 @@ Causes:
 - Idiopathic
 
 ### How it looks
-On MRI the epidural space is expanded by tissue that **follows fat on every sequence** (bright on T1, dark on fat-suppressed images). Some epidural fat is normal; **more than 6 mm thick in the mid-thoracic spine** suggests lipomatosis. It spans **multiple levels**, and the pattern depends on where you are:
+On MRI the epidural space is expanded by tissue that **follows fat on every sequence** (bright on T1, dark on fat-suppressed images). Some epidural fat is normal; **more than 6 mm thick in the mid-thoracic spine** suggests lipomatosis. It spans **multiple levels**:
 - **Thoracic spine:** fat collects **posteriorly** and pushes the thecal sac forward.
 - **Lumbar spine:** fat collects **circumferentially** and squeezes the sac into a **trefoil or Y shape**.
 
 Normal epidural fat is not spread evenly. The cervical epidural space is mostly venous plexus, with very little fat, which is why lipomatosis is a thoracic and lumbar disease.
 
 > [!pearl] Pearl · Crack the Core
-> **"Patient on corticosteroids"** is the giveaway in the question stem. Crack the Core goes as far as saying lipomatosis basically only happens with steroids; Core Radiology adds obesity, Cushing syndrome, and idiopathic cases.
+> **Patient on corticosteroids.** Crack the Core says lipomatosis basically only happens with steroids; Core Radiology adds obesity, Cushing syndrome, and idiopathic cases.
 
 ---
 
@@ -102,7 +102,7 @@ Bone forms in the **ligamentum flavum**, the ligament joining the laminae along 
 Bone forms in the midline **nuchal ligament**, which runs from the external occipital protuberance to the C7 spinous process, outside the canal. It is generally an **incidental finding** with no clinical importance.
 
 ### Telling them apart (and from DISH)
-DISH is ossification of the **anterior** longitudinal ligament, so it belongs in the same comparison.
+DISH is ossification of the **anterior** longitudinal ligament.
 
 <div class="tbl-cap"><b>Table 113.1</b></div>
 
@@ -114,7 +114,7 @@ DISH is ossification of the **anterior** longitudinal ligament, so it belongs in
 | Clinical weight | Stenosis, myelopathy | Stenosis, myelopathy | Incidental | Stiffness; fractures in a rigid spine |
 
 > [!pearl] Pearl · Crack the Core
-> **DISH = flowing anterior ossification over at least 4 levels with preserved disc spaces and normal SI joints.** The normal SI joints are what separate it from ankylosing spondylitis. More on this in the arthritis material.
+> **DISH = flowing anterior ossification over at least 4 levels with preserved disc spaces and normal SI joints.** The normal SI joints are what separate it from ankylosing spondylitis.
 
 ---
 
@@ -153,7 +153,7 @@ On an **oblique lumbar radiograph** the posterior elements make the outline of a
 
 - **Level:** **L5 in about 90%**, L4 next.
 - **Best test: CT**, which shows the break directly. It can be hard to see on MRI.
-- **Oblique radiograph:** a lucent line through the **neck of the Scotty dog** (a "collar"). The dog becomes decapitated.
+- **Oblique radiograph:** a lucent line through the **neck of the Scotty dog** (a "collar").
 
 > [!figure] Figure 113.5
 > ![[CR p895 fig6.jpg|520]]
@@ -166,7 +166,7 @@ On an **oblique lumbar radiograph** the posterior elements make the outline of a
 > Spondylolysis in a different patient: sagittal CT shows a pars defect (arrows) with slight L5–S1 anterolisthesis. <span class="fig-src">Core Radiology, p. 895</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Collar on the Scotty dog"** on the oblique film is the way case books most often show a pars defect. On a frontal film, the clue may be a **sclerotic pedicle on the opposite side**, from stress on the intact side.
+> **"Collar on the Scotty dog"** on the oblique film. On a frontal film, the clue may be a **sclerotic pedicle on the opposite side**, from stress on the intact side.
 
 ### Spondylolisthesis from a pars defect
 A bilateral pars defect lets the vertebral body slide forward (**anterolisthesis**, graded by the position of the upper body relative to the lower). Because the posterior elements stay behind while the body slides, **the canal gets wider but the neural foramina get squeezed**. The usual symptom is an **L5 radiculopathy** from L5–S1 foraminal stenosis.
@@ -206,7 +206,7 @@ On a frontal radiograph, compare each pedicle with the one on the other side. **
 > Unilateral sclerotic pedicle: frontal radiograph (left image) shows a very subtle sclerotic left pedicle of a mid-thoracic vertebra (yellow arrow); the opposite pedicle is normal (red arrow). Sagittal T1-weighted MRI (right image) shows a marrow-replacing lesion of the whole vertebral body extending through the pedicle (arrow) into the posterior elements, with adjacent levels also involved. Metastatic breast cancer. <span class="fig-src">Core Radiology, p. 896</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Osteoid osteoma loves the posterior elements (about 75% in the spine) and is rare after age 30.** Expect a small T2-bright, enhancing nidus with surrounding sclerosis and the story of **night pain relieved by aspirin**. A lesion with the same look but **larger than 1.5 cm is an osteoblastoma**, often in the cervical posterior elements.
+> **Osteoid osteoma favors the posterior elements (about 75% in the spine) and is rare after age 30.** A small T2-bright, enhancing nidus with surrounding sclerosis and the story of **night pain relieved by aspirin**. A lesion with the same look but **larger than 1.5 cm is an osteoblastoma**, often in the cervical posterior elements.
 
 ### Unilateral lucent pedicle
 > [!figure|panels] Figure 113.8
@@ -243,4 +243,4 @@ On a frontal radiograph, compare each pedicle with the one on the other side. **
 
 ---
 
-← [[Spine - Spine infection|12.5 Spine infection]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Spine trauma|12.7 Spine trauma]] →
+← [[Spine - Spine infection|12.5 Spine infection]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Miscellaneous spinal disorders - Questions|Practice questions]] · [[Spine - Spine trauma|12.7 Spine trauma]] →

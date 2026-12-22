@@ -7,142 +7,140 @@ id: M275
 system: Head & Neck
 topics: ["The mucosal spaces and SCC staging and nasopharynx", "Oropharynx"]
 parts: [B254, B255]
-minutes: 13
+minutes: 9
 knowledge: "[[Head & Neck - Mucosal spaces]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Mucosal spaces, SCC staging, nasopharynx and oropharynx
+# H&N: Mucosal spaces, SCC staging, nasopharynx, oropharynx
 
-⏱ about 13 minutes · Session 285 of 398 · Wed Jan 26, 2028 · Full notes: [[Head & Neck - Mucosal spaces#1. The mucosal spaces and SCC staging|Mucosal spaces]] · [[Head & Neck - Mucosal spaces#2. Nasopharynx|Nasopharynx]] · [[Head & Neck - Mucosal spaces#3. Oropharynx|Oropharynx]]
+Session 285 of 398 · Wed Jan 26, 2028 · ~9 min · Notes: [[Head & Neck - Mucosal spaces#1. The mucosal spaces and SCC staging|Mucosal spaces]] · [[Head & Neck - Mucosal spaces#2. Nasopharynx|Nasopharynx]] · [[Head & Neck - Mucosal spaces#3. Oropharynx|Oropharynx]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-An adult has an MRI for an unrelated reason. Axial T1 through the nasopharynx:
+**Case 1.** Axial T1, nasopharynx.
 
 ![[CR p835 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Is the bright lesion midline or lateral?
-2. Is it smooth or infiltrating?
-3. Name the diagnosis, and say what a lateral lesion here would make you worry about.
+Midline or lateral? Smooth or infiltrative? Dx? Worry if lateral?
 
-> [!success]- Answer (tap to open)
-> **Thornwaldt cyst.**
-> 1. **Midline**, in the back wall of the nasopharynx.
-> 2. **Smooth and well defined**, with no deep spread.
-> 3. It is a **notochord remnant**, usually incidental (sometimes bad breath). This one is T1 bright and T2 dark because the fluid is protein-rich; most Thornwaldt cysts are T2 bright, so **location makes the call**, not signal. A **lateral**, infiltrating mass in the **fossa of Rosenmüller** would be nasopharyngeal carcinoma until proven otherwise.
+> [!success]- Answer
+> **Thornwaldt cyst**
+> - **Midline** posterior nasopharynx; smooth, well circumscribed; no deep spread
+> - Notochordal remnant; incidental (± halitosis)
+> - T1 bright/T2 dark here = high protein; most are T2 bright → **location** decides
+> - Lateral infiltrative mass in **fossa of Rosenmüller** → nasopharyngeal SCC
 >
-> *Image: Core Radiology 2e, p. 835*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/thornwaldt-cyst-2)
+> *CR 2e p835* · [Radiopaedia](https://radiopaedia.org/cases/thornwaldt-cyst-2)
 
 ---
 
-## The one idea (about 1 min)
+## Mucosal spaces and staging
 
-**"Head and neck cancer" means squamous cell carcinoma of the mucosa, and your job is staging, not diagnosis.** The endoscopist sees the tumor; you tell them how deep it goes, what it touches and which nodes are involved. The nasopharynx and oropharynx show the two ends of that job: in the nasopharynx **T stage is about extent**, so MRI rules; in the oropharynx **T1 to T3 are mostly about size**, and HPV status splits the disease in two.
+- **Oral cavity**: anterior 2/3 tongue, palate, floor of mouth
+- **Nasopharynx**: behind nasal cavity, skull base → soft palate
+- **Oropharynx**: palate → hyoid; tongue base (posterior 1/3)
+- **Hypopharynx**: hyoid → esophagus; piriform sinuses
+- **Larynx**
+- Mucosal SCC staged by **TNM**; T/N rules differ by site
+- H&N rule: tumors + nodes measured by **longest diameter** (not short axis)
 
 > [!tip] Crack the Core
-> A **one-sided mastoid effusion in an adult** or a **suspicious retropharyngeal node** means: look hard at the **fossa of Rosenmüller**. A bad retropharyngeal or supraclavicular node also means: check the **clivus marrow**.
+> "Head and neck cancer" = **SCC**; radiologist's job = **staging** (depth, contacts, nodes), not Dx
 
 ---
 
-## The mucosal map (about 1 min)
+## Nasopharynx
 
-**Oral cavity** (front two-thirds of the tongue) → **nasopharynx** (behind the nose) → **oropharynx** (palate to hyoid, includes the tongue base) → **hypopharynx** (hyoid to esophagus) → **larynx**. TNM rules differ by site, but one rule is universal here: **tumors and nodes are measured by their longest diameter**.
+- **NPC** arises in **fossa of Rosenmüller** (behind Eustachian tube opening) → **middle ear/mastoid effusion**
+- Small mucosal part, deep spread: **parapharyngeal** → **retropharyngeal**
+- **T stage = extent**, not size → **MRI** (skull base, intracranial)
+- Nodes: **retropharyngeal**, **level II** first
+- Treatment: chemo/radiation, not surgery
+- Clival invasion: loss of T1 marrow signal (~30% skull base erosion; MRI over CT)
+- **Lymphoma**: from **adenoid**; usually NHL; younger than SCC
 
----
-
-## Nasopharynx (about 3 min)
-
-**Nasopharyngeal carcinoma in five lines:**
-
-- Starts in the **fossa of Rosenmüller**, just behind the Eustachian tube opening, so a **middle ear and mastoid effusion** is a classic first clue.
-- The surface part is often small; it spreads deep, mostly into the **parapharyngeal**, then **retropharyngeal** space.
-- **T stage is about extent, not size**, so **MRI** stages it best (skull base, brain).
-- Nodes are common: **retropharyngeal** and **level II** first.
-- Treated with **chemoradiation**, not surgery.
-
-Other nasopharyngeal findings: the **Thornwaldt cyst** (midline, smooth, incidental; the unknown) and **lymphoma**, which arises from the **adenoid**, is usually non-Hodgkin, and affects a younger group than SCC.
+| | Thornwaldt cyst | NPC |
+| --- | --- | --- |
+| Location | Midline | Lateral (Rosenmüller) |
+| Look | Smooth cyst, no enhancement | Infiltrative, enhancing, deep |
+| Extras | ± halitosis | Mastoid effusion, RP/level II nodes, clivus |
 
 > [!tip] Crack the Core
-> Nodes are present in **about 90%**. The disease is more common in **Chinese and other Asian patients**, with two age peaks (15–30 and over 40). **Parapharyngeal spread worsens the outlook.**
+> Adult unilateral mastoid effusion or bad RP node → check **fossa of Rosenmüller**; bad RP or supraclavicular node → check **clivus marrow**
+
+> [!tip] Crack the Core
+> Nodes ~**90%**; Chinese/Asian; bimodal age (15–30, over 40); **parapharyngeal spread** → worse prognosis
 
 ---
 
-## Oropharynx (about 3 min)
+## Oropharynx
 
-Moving down, the oropharynx runs from the **soft palate to the hyoid**: the back and upper pharyngeal walls, the **tongue base** (back third of the tongue, with the lingual tonsil), the **vallecula** and the **palatine tonsils**. The **circumvallate papillae** are the front border with the mouth. **Soft palate = oropharynx; hard palate = oral cavity.**
+- Soft palate → hyoid: pharyngeal walls, **tongue base** (lingual tonsil), **vallecula**, **palatine tonsils**
+- **Circumvallate papillae** = anterior border
+- **Soft palate = oropharynx; hard palate = oral cavity**
+- SCC sites: **anterior tonsillar pillar**, **tongue base**
+- Two staging systems by **p16/HPV**; HPV+ = **better prognosis**, early nodes
+- **T1–T3 mostly size**
 
-SCC here comes in **two flavors with two staging systems**, split by **p16 / high-risk HPV** status. The HPV kind does **much better**, even though it spreads to nodes early. The commonest primary sites are the **anterior tonsillar pillar** and the **tongue base**.
-
-> [!tip] Crack the Core
-> **A young adult with a new level II neck mass = HPV-related SCC.** These patients often show up with **big cystic or necrotic level IIA nodes**. Don't call it a branchial cleft cyst. In an older patient, think tobacco and alcohol.
-
-### What your oropharynx report must answer
-
-| Finding | Why it matters |
+| Report item | Impact |
 | --- | --- |
-| **Pre-epiglottic fat** invaded | Upstages to **T3** |
-| **Mandible** invaded | Changes surgery |
-| **Prevertebral muscle** invaded | **Unresectable** |
-| **Pterygopalatine fossa** invaded | Raises **perineural spread** |
-| **Both sides of the tongue base** | Limits surgical options |
-| **Lymph nodes** | Always |
+| Pre-epiglottic fat | **T3** |
+| Mandible | Surgical change |
+| Prevertebral muscle | **Unresectable** |
+| Pterygopalatine fossa | Perineural spread |
+| Bilateral tongue base | Limits surgery |
+| Nodes | Always |
 
-Early disease gets one treatment (surgery or radiation); advanced disease gets combined therapy.
+- Early: single modality; advanced: combined
+
+| | HPV (p16+) | Smoking/alcohol |
+| --- | --- | --- |
+| Patient | Younger, nonsmoker | Older smoker/drinker |
+| Site | Tonsil, tongue base | Any mucosa |
+| Nodes | Early, **cystic** level II | Solid, necrotic |
+| Prognosis | Better | Worse |
+
+> [!tip] Crack the Core
+> Young adult + new level II mass = **HPV SCC** (large cystic/necrotic IIA nodes); not a branchial cleft cyst
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes
 
-### Nasopharyngeal findings
-
-Cover the right two columns and name the finding, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p835 fig1.jpg\|240]] | **Thornwaldt cyst** | Same patient on T2: small **midline** dark dot between the longus muscles; no enhancement, no deep spread. |
-| ![[CTC2 p269 d1 crop2.jpg\|240]] | **Early nasopharyngeal SCC** | **Fat in the fossa of Rosenmüller wiped out** on one side (arrow); the earliest sign. |
-| ![[CTC2 p269 d1 crop3.jpg\|240]] | **Clival invasion** | Normal bright clival marrow on T1 (left) **lost** where tumor invades (right); MRI beats CT here. |
-| — | **Nasopharyngeal lymphoma** | Arises from the **adenoid**; usually non-Hodgkin, in a younger group than SCC. |
+| ![[CR p835 fig1.jpg\|240]] | **Thornwaldt cyst, T2** | Midline dark lesion; proteinaceous |
+| ![[CTC2 p269 d1 crop2.jpg\|240]] | **Early NPC** | Effaced fat in fossa of Rosenmüller (arrow) |
+| ![[CTC2 p269 d1 crop3.jpg\|240]] | **Clival invasion** | Normal bright marrow (left) lost (right) |
+| — | **NP lymphoma** | Adenoid origin, NHL, younger |
+| — | **Branchial cleft cyst** | Wrong call for new cystic level II mass in adult |
 
-*Images: Core Radiology 2e, p. 835; Crack the Core Vol 2, p. 269.*
-
-### The two kinds of oropharyngeal SCC
-
-| Image | Type | What gives it away |
-| --- | --- | --- |
-| — | **HPV-associated (p16+)** | **Younger**, often a nonsmoker; **tonsil or tongue base**; early, often **cystic** level II nodes; **better** prognosis. |
-| — | **Tobacco and alcohol related** | **Older** smoker and drinker; any mucosal site; nodes solid and necrotic; worse prognosis. |
-| — | **Branchial cleft cyst (the mimic)** | The wrong call for a new cystic level II mass in an adult; treat it as a **nodal metastasis** and find the primary. |
+*CR 2e p835; CTC2 p269*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- An adult has a new one-sided middle ear and mastoid effusion. What do you look at next?
-> **The fossa of Rosenmüller** for nasopharyngeal carcinoma blocking the Eustachian tube; also the retropharyngeal nodes and clivus.
+> [!question]- Adult, new unilateral middle ear/mastoid effusion. Look where?
+> Fossa of Rosenmüller (+ RP nodes, clivus)
 
-> [!question]- Why is MRI preferred for staging nasopharyngeal carcinoma?
-> Its **T stage depends on extent** (skull base and intracranial spread), which MRI shows best.
+> [!question]- Why MRI for NPC staging?
+> T stage = extent (skull base, intracranial)
 
-> [!question]- How are nodes measured in the head and neck, compared with most of the body?
-> By their **longest diameter**, not the short axis.
+> [!question]- How are H&N nodes measured?
+> Longest diameter
 
-> [!question]- A 30-year-old nonsmoker has a cystic level IIA node. What is your leading diagnosis, and where is the primary?
-> **HPV-associated oropharyngeal SCC**; look at the **tonsil and tongue base**.
+> [!question]- Young nonsmoker, cystic level IIA node. Dx and primary site?
+> HPV oropharyngeal SCC; tonsil, tongue base
 
-> [!question]- Oropharyngeal SCC invades the prevertebral muscles. What does that mean for the surgeon?
-> The tumor is **unresectable**.
+> [!question]- Oropharyngeal SCC into prevertebral muscles?
+> Unresectable
 
-> [!question]- Is the soft palate part of the oral cavity or the oropharynx?
-> **Oropharynx**; the hard palate belongs to the oral cavity.
-
-Want more? Read the [[Head & Neck - Mucosal spaces#1. The mucosal spaces and SCC staging|mucosal spaces overview]] and the full [[Head & Neck - Mucosal spaces#2. Nasopharynx|nasopharynx]] and [[Head & Neck - Mucosal spaces#3. Oropharynx|oropharynx]] sections, or go on to the [[Head & Neck - Mucosal spaces#4. Oral cavity|oral cavity]].
+> [!question]- Soft palate: oral cavity or oropharynx?
+> Oropharynx

@@ -39,7 +39,7 @@ cssclasses: [textbook, sys-ir]
 ## 1. Venous compression syndromes
 *Core Rad pp. 620–622 · CTC pp. 324, 328, 332*
 
-Three syndromes share one story: a vein is chronically squeezed against something hard, the wall scars (intimal hyperplasia, webs, spurs), and eventually it either clots or causes venous hypertension downstream.
+In all three, a chronically compressed vein scars (intimal hyperplasia, webs, spurs) and then clots or causes venous hypertension downstream.
 
 ### Paget-Schroetter syndrome (effort thrombosis)
 Compression and **thrombosis of the subclavian vein as it enters the thorax**, usually in **muscular young men** who use their arms overhead a lot (pitchers, weightlifters). Repeated compression at the thoracic outlet causes intimal hyperplasia, and the vein eventually thromboses. Patients have **arm swelling or pain that is worse with effort**.
@@ -65,7 +65,7 @@ Compression and **thrombosis of the subclavian vein as it enters the thorax**, u
 > After 24 hours of continuous thrombolysis infusion (left image), the subclavian vein is patent with a residual stenosis at the subclavian/brachiocephalic confluence (arrow). Because the MRI showed no mechanical obstruction, an 8 mm × 4 cm angioplasty balloon was used at the stenosis (right image). <span class="fig-src">Core Radiology, p. 620</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Paget-Schroetter = thoracic outlet syndrome + subclavian vein thrombus** ("effort thrombosis"). Answer: **catheter-directed lysis, then surgical release.** A stent, if ever used, comes only *after* surgery so it doesn't get crushed.
+> **Paget-Schroetter = thoracic outlet syndrome + subclavian vein thrombus** ("effort thrombosis"). **Catheter-directed lysis, then surgical release.** A stent, if ever used, comes only *after* surgery so it doesn't get crushed.
 
 > [!pearl] Pearl · Crack the Core
 > **Thoracic outlet syndrome** is a spectrum: **nerve (~95%) ≫ subclavian vein > subclavian artery.** The anterior scalene is the most common culprit. The classic picture is **arms-up vs arms-down angiography**, with occlusion only when the arms are raised.
@@ -114,7 +114,7 @@ Thrombosis of the **left common iliac vein** caused by compression from the **cr
 > May-Thurner syndrome: axial CT through the thighs shows a markedly swollen left leg (right side of the image) compared with the right. <span class="fig-src">Crack the Core, p. 332</span>
 
 > [!nextstep] Next step · Crack the Core
-> **If they show you a swollen left leg, think May-Thurner.** Treatment is **thrombolysis and stenting**. The two named complications are **PE** and **phlegmasia cerulea dolens**.
+> **Swollen left leg → think May-Thurner.** Treatment is **thrombolysis and stenting**. The two named complications are **PE** and **phlegmasia cerulea dolens**.
 
 <div class="tbl-cap"><b>Table 78.2</b></div>
 
@@ -134,7 +134,7 @@ Thrombosis of the **left common iliac vein** caused by compression from the **cr
 
 **Most common causes:** compression by a **thoracic malignancy**, **catheter-associated thrombosis**, and **mediastinal fibrosis after histoplasmosis**.
 
-**The abdominal clue:** on cross-sectional imaging, SVC obstruction can cause **bright enhancement of hepatic segment IVa** from collateral flow through the **vein of Sappey**. This vein drains the liver near the falciform ligament and connects to the internal thoracic veins, which become collateral pathways when the SVC is blocked.
+**Abdominal sign:** on cross-sectional imaging, SVC obstruction can cause **bright enhancement of hepatic segment IVa** from collateral flow through the **vein of Sappey**. This vein drains the liver near the falciform ligament and connects to the internal thoracic veins, which become collateral pathways when the SVC is blocked.
 
 **Treatment:** combined **internal jugular and femoral** approaches may be needed to cross the occlusion, and **stenting is often necessary**.
 
@@ -147,9 +147,9 @@ Thrombosis of the **left common iliac vein** caused by compression from the **cr
 > **Acute = no collaterals = emergency. Chronic = collaterals = not an emergency.** The goal of treatment is in-line flow from at least one jugular vein down through the SVC. Remove the offending catheter if possible.
 
 > [!pearl] Pearl · Crack the Core
-> **Malignant SVC obstruction: lysis → angioplasty → stent.** Benign causes often need angioplasty alone, plus a stent only if the gradient (and collaterals) persist. Remember that the **pericardium covers the lower SVC**, so tearing it there can cause hemopericardium and tamponade.
+> **Malignant SVC obstruction: lysis → angioplasty → stent.** Benign causes often need angioplasty alone, plus a stent only if the gradient (and collaterals) persist. The **pericardium covers the lower SVC**, so tearing it there can cause hemopericardium and tamponade.
 
-*Note: Crack the Core says self-expanding stents should not be used in the SVC because they migrate; in practice both balloon-expandable and self-expanding stents are used, and Core Radiology's example is a self-expanding Gianturco-Rosch stent. Know CTC's statement as test trivia.*
+*Note: Crack the Core says self-expanding stents should not be used in the SVC because they migrate; in practice both balloon-expandable and self-expanding stents are used, and Core Radiology's example is a self-expanding Gianturco-Rosch stent.*
 
 ---
 
@@ -171,13 +171,13 @@ Filters come as **permanent** (don't come out), **retrievable** (can come out bu
 - Filters reduce PE but **increase the risk of DVT and caval thrombosis**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> For multiple choice, **about 10% of permanent filters thrombose within 5 years.** **Bacteremia is a relative contraindication** to placing a filter. **All filters are MRI compatible.**
+> **About 10% of permanent filters thrombose within 5 years.** **Bacteremia is a relative contraindication** to placing a filter. **All filters are MRI compatible.**
 
 ### The cavogram comes first
 The procedure starts with an **inferior vena cavogram through a high-flow (pigtail) catheter**. It decides the filter type and where it goes.
 
 > [!pearl] Pearl · Crack the Core
-> **The four reasons for a cavogram before a filter:** (1) confirm the IVC is **patent** (no clot), (2) **measure** its diameter, (3) confirm there is **only one IVC**, (4) document **where the renal veins** enter. On the exam the renal veins are often shown the "sneaky" way, as a **streaming inflow of unopacified blood** rather than opacified veins.
+> **The four reasons for a cavogram before a filter:** (1) confirm the IVC is **patent** (no clot), (2) **measure** its diameter, (3) confirm there is **only one IVC**, (4) document **where the renal veins** enter. The renal veins may appear only as a **streaming inflow of unopacified blood** rather than opacified veins.
 
 ### Where it goes
 **Standard position: immediately below the lowest renal vein**, with the apex of a cone-shaped filter at the level of the renals. "Lowest renal vein" includes variants: a **circumaortic or retroaortic left renal vein** can bring clot around a filter placed above it, so the filter goes below that vein.
@@ -217,12 +217,12 @@ If the IVC is duplicated, a filter in only one cava lets clot travel up the othe
 **Interrupted IVC with azygos continuation** is a rare anomaly in which blood from the lower IVC goes up the azygos and hemiazygos veins to reach the right atrium. It comes from failure of the right subcardinal vein to join the intrahepatic venous complex and is associated with **polysplenia and congenital heart disease**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Filter trivia:** the **Günther Tulip** has a hook at its upper end for retrieval. The **Simon Nitinol** has a low profile (7F) and can go in through small veins, even an arm vein.
+> **Filters:** the **Günther Tulip** has a hook at its upper end for retrieval. The **Simon Nitinol** has a low profile (7F) and can go in through small veins, even an arm vein.
 
 ### Bad deployment and removal (CTC)
 - A **tilted or unopened retrievable** filter can be snared and redone. With a permanent filter, some people place a second filter above it.
 - **Before removal, do a cavogram to look for clot.** **More than 1 cm³ of clot in the filter → the filter stays** (lyse first). Less than 1 cm³ → it can come out.
-- If the filter **resists** when pulled, the test answer is to **stop and assume it can't be retrieved**.
+- If the filter **resists** when pulled, **stop and assume it can't be retrieved**.
 - **Do a cavogram after removal** too. An IVC tear → **low-pressure balloon tamponade**, then a covered stent graft if that fails. A wall injury or dissection → systemic anticoagulation.
 
 ---
@@ -245,7 +245,7 @@ A **vascular emergency**: an acutely swollen, **blue (cyanotic), very painful li
 | Urgency | Urgent | **Emergency** |
 
 > [!pearl] Pearl · Crack the Core
-> Both phlegmasias are old physical-exam terms that make good test questions. They are described as extreme complications of May-Thurner, but can follow any big clot burden: pregnancy, malignancy, trauma, or a **clogged IVC filter**.
+> Both phlegmasias are described as extreme complications of May-Thurner, but can follow any big clot burden: pregnancy, malignancy, trauma, or a **clogged IVC filter**.
 
 ### Post-thrombotic syndrome and catheter-directed lysis
 PTS is chronic pain, swelling, and venous ulcers after a DVT, usually diagnosed **6 months to 2 years** later. Risk factors: age >65, a **more proximal DVT**, recurrent or persistent DVT, and obesity.
@@ -294,7 +294,7 @@ Varicoceles are usually **left-sided** (the left gonadal vein joins the left ren
 *Core Radiology's printed caption says the coils went into the internal iliac vein; varicocele embolization targets the gonadal (internal spermatic) vein, as the image shows.*
 
 > [!nextstep] Next step · Crack the Core
-> **Gamesmanship, the classic "next step":** an **isolated right** varicocele or a **non-decompressible** varicocele → **CT abdomen** (or MR/US) to look for a mass such as RCC invading the renal vein. An isolated left or bilateral decompressible varicocele needs no cancer search.
+> An **isolated right** varicocele or a **non-decompressible** varicocele → **CT abdomen** (or MR/US) to look for a mass such as RCC invading the renal vein. An isolated left or bilateral decompressible varicocele needs no cancer search.
 
 > [!pearl] Pearl · Crack the Core
 > **Embolization technique:** catheterize the left renal vein, show **reflux down the internal spermatic (gonadal) vein**, go deep and embolize close to the varicocele (often with foam), drop coils on the way back, and often place a plug at the origin.

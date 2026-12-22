@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 7 of 20*
 
-← [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] →
+← [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal interventions - Questions|Practice questions]] · [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Musculoskeletal interventions|Core Rad]] · [[Catalog/CTC2 - MSK#11 Procedures|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Musculoskeletal interventions|Core Rad]] · [[Catalog/CTC2 - MSK#11 Procedures|CTC]] · Questions: [[MSK - Musculoskeletal interventions - Questions|Question bank (9)]]
 
 > [!summary] If you remember nothing else
 > - **MR arthrogram gadolinium is diluted about 1:100 to 1:200** (about 0.1 mL Gd in 10 mL saline), often mixed with iodinated contrast so you can see it under fluoro.
@@ -177,7 +177,7 @@ There are three reasons to put a needle in a joint: an **arthrogram** (gets imag
 | Allergic to **iodinated contrast**, needs an **MR arthrogram** | Air would bloom on MRI and CT needs iodinated contrast, so either **premedicate** or inject without fluoroscopic confirmation |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Air is fine for confirming a therapeutic injection but ruins an MR arthrogram** (susceptibility blooming). That distinction is the whole question.
+> **Air is fine for confirming a therapeutic injection but ruins an MR arthrogram** (susceptibility blooming).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Pneumoarthrogram sign:** if you can get air into a joint, there's no significant effusion, which argues against a septic joint.
@@ -269,4 +269,4 @@ Usually done with a **coaxial spring-loaded core needle**, most often under **ul
 
 ---
 
-← [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] →
+← [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal interventions - Questions|Practice questions]] · [[MSK - Metabolic bone disease|13.8 Metabolic bone disease]] →

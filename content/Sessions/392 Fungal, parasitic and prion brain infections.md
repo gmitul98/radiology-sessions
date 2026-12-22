@@ -7,7 +7,7 @@ id: M253
 system: Neuro
 topics: ["Fungal infection", "Parasitic infection", "Prion infection"]
 parts: [B465, B466, B467]
-minutes: 18
+minutes: 12
 knowledge: "[[Neuro - Brain infection]]"
 done: false
 tags: [radiology/session, radiology/neuro]
@@ -15,226 +15,194 @@ tags: [radiology/session, radiology/neuro]
 
 # Neuro: Fungal, parasitic and prion brain infections
 
-⏱ about 18 minutes · Session 392 of 398 · Wed Jun 28, 2028 · Full notes: [[Neuro - Brain infection#3. Fungal infection|Fungal]] · [[Neuro - Brain infection#4. Parasitic infection|Parasitic]] · [[Neuro - Brain infection#5. Prion infection|Prion]]
+Session 392 of 398 · Wed Jun 28, 2028 · ~12 min · Notes: [[Neuro - Brain infection#3. Fungal infection|Fungal]] · [[Neuro - Brain infection#4. Parasitic infection|Parasitic]] · [[Neuro - Brain infection#5. Prion infection|Prion]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A patient with advanced AIDS has weeks of headache. Axial post-contrast T1 (left) and DWI (right):
+**Case 1.** Axial post-contrast T1 (left), DWI (right).
 
 ![[CR p748 fig1 crop.jpg|520]]
 
-1. Which structure is abnormal?
-2. What organism do you suspect?
-3. What is this organism's most likely appearance on a test, if not this one?
+Abnormal structure? Organism? Its most likely exam appearance?
 
-> [!success]- Answer (tap to open)
-> **Cryptococcosis with choroid plexus cryptococcomas.** Lumbar puncture confirmed cryptococcal meningitis.
-> 1. The **choroid plexus** in both lateral ventricles enhances abnormally (yellow arrows). Small cystic parts restrict on DWI (red arrows).
-> 2. ***Cryptococcus neoformans***, the commonest CNS fungus in AIDS, once the **CD4 falls under 100**. It likes the choroid plexus, where it can form ring-enhancing granulomas.
-> 3. **Gelatinous pseudocysts:** round, water-signal, non-enhancing spaces in the **basal ganglia perivascular spaces**, often with hydrocephalus.
+> [!success]- Answer
+> **Cryptococcosis, choroid plexus cryptococcomas** (LP-confirmed meningitis)
+> - Choroid plexus enhancement (yellow); restricting cystic parts (red)
+> - Commonest CNS fungus in AIDS; CD4 under 100
+> - Classic: gelatinous pseudocysts in basal ganglia PVS (water signal, no enhancement); hydrocephalus
 >
-> *Image: Core Radiology 2e, p. 748*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/cns-cryptococcosis-2)
+> *CR 2e p748* · [Radiopaedia](https://radiopaedia.org/cases/cns-cryptococcosis-2)
 
-### Case 2
-
-A young adult has a first seizure. Axial post-contrast T1 (top) and non-contrast CT (bottom):
+**Case 2.** Post-contrast T1 (top), noncontrast CT (bottom).
 
 ![[CR p750 fig1.jpg|520]]
 
-1. What do you see on each image?
-2. What single diagnosis explains both?
-3. Which stage is the enhancing lesion in?
-4. What sign would make the diagnosis certain on a cyst?
+Findings? Unifying Dx? Stage of ring lesion? Pathognomonic sign?
 
-> [!success]- Answer (tap to open)
-> **Neurocysticercosis**, from the pork tapeworm *Taenia solium*.
-> 1. MRI: a small **ring-enhancing** lesion in the left frontal lobe (arrow). CT: several scattered **punctate calcifications** in the brain and near the cortex.
-> 2. One parasite, lesions at different ages: the commonest parasitic CNS infection in people with normal immunity.
-> 3. The **colloidal** stage: the dying cyst rings and has the **most edema**. Unlike a pyogenic abscess, its fluid shows **increased diffusivity**.
-> 4. A **cyst with a dot**: the dot is the **scolex**, seen in the viable vesicular stage.
+> [!success]- Answer
+> **Neurocysticercosis** (*Taenia solium*)
+> - MRI: left frontal ring-enhancing lesion (arrow); CT: scattered punctate calcifications
+> - Commonest parasitic CNS infection (immunocompetent); seizures
+> - Colloidal stage: ring, most edema, increased diffusivity
+> - **Cyst with a dot** (scolex), vesicular stage
 >
-> *Image: Core Radiology 2e, p. 750*
+> *CR 2e p750*
 
-### Case 3
-
-A 65-year-old has a few months of rapidly worsening dementia and jerking movements. Axial FLAIR (top row) and DWI (bottom row):
+**Case 3.** Axial FLAIR (top), DWI (bottom).
 
 ![[CR p752 fig1.jpg|520]]
 
-1. Which structures are bright, and which strip of cortex looks relatively normal?
-2. Name the thalamic sign.
-3. What's the diagnosis, and which CSF test supports it?
+Bright structures; spared cortex? Thalamic sign? Dx, supporting tests?
 
-> [!success]- Answer (tap to open)
-> **Creutzfeldt-Jakob disease (CJD).**
-> 1. The **cortex** (a ribbon of FLAIR brightness and restricted diffusion), the **caudate and putamen**, and the **dorsomedial thalami**. The **motor cortex** is relatively spared (red arrows), a typical feature.
-> 2. The **hockey stick sign**: bright dorsomedial thalamus plus pulvinar, shaped like a hockey stick (yellow arrows).
-> 3. A rapidly fatal **prion** disease. CSF **14-3-3 protein** and **periodic sharp waves** on EEG support it. Nothing enhances.
+> [!success]- Answer
+> **Creutzfeldt-Jakob disease**
+> - Cortical ribboning, caudate, putamen, dorsomedial thalami; motor cortex spared (red)
+> - **Hockey stick** sign (yellow)
+> - Prion; CSF 14-3-3, EEG periodic sharp waves; no enhancement
 >
-> *Image: Core Radiology 2e, p. 752*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/creutzfeldt-jakob-disease-19)
+> *CR 2e p752* · [Radiopaedia](https://radiopaedia.org/cases/creutzfeldt-jakob-disease-19)
 
 ---
 
-## The one idea (about 1 min)
+## Fungal infection
 
-Once you leave bacteria and viruses behind, each family has **one behavior that drives its imaging**:
+- Abscess, granuloma, cerebritis, meningitis, vasculitis, mycotic aneurysm
+- Fungal vs bacterial abscess: crenated border; non-enhancing restricting intracavitary projections, non-restricting core; basilar meningitis + cranial nerve palsies
+- Immunocompetent: crypto, cocci (Southwest), histo, blasto (Ohio/Mississippi valleys)
+- Immunocompromised: aspergillus, candida, mucor
 
-- **Fungi invade vessels**, so they bleed, infarct and make aneurysms. Sort them by host immunity.
-- **Cysticercosis is one cyst dying slowly in stages**, each with its own look.
-- **Prions restrict diffusion** in cortex and deep gray matter, with no enhancement and fast atrophy.
+| Mycotic aneurysm | Fungal | Bacterial |
+| --- | --- | --- |
+| Site | Proximal | Distal |
+| Shape | Fusiform | Small saccular |
+| Number | Single | Often multiple |
 
-The host matters in all three: an AIDS patient with a ring lesion makes you think toxo, lymphoma or cryptococcus; a young immigrant with seizures makes you think cysticercosis.
-
-> [!tip] Crack the Core
-> Fungal and carcinomatous meningitis look **lumpier and thicker** than bacterial meningitis, and fungi (like TB and sarcoid) can enhance the **dura** as well.
-
----
-
-## Fungal infection (about 4 min)
-
-Angioinvasion explains the **hemorrhagic infarcts**, the **mycotic aneurysms** and the **vasculitis**. Then sort by host:
-
-- **Normal immunity:** cryptococcus, coccidioides, histoplasma, blastomyces (geography helps).
-- **Weak immunity:** **aspergillus, candida, mucor**.
-
-Hints that a cavity is **fungal rather than bacterial**: a **crenated, lobulated wall**, **non-enhancing projections into the cavity that restrict** while the core does not, and **skull base meningitis** with several cranial nerve palsies.
+- **Crypto**: commonest AIDS CNS fungus; 3rd AIDS CNS infection; basilar meningitis; hydrocephalus; pseudocysts; choroid plexus cryptococcomas; fluconazole + amphotericin
 
 > [!tip] Crack the Core
-> The likeliest way cryptococcus is shown: **dilated basal ganglia perivascular spaces full of gelatinous material that don't enhance.** The runner-up: T1-dark, T2-bright cryptococcomas that may ring enhance.
-
-### The pair people mix up: aspergillus vs mucor
+> Crypto: dilated non-enhancing gelatinous basal ganglia PVS; runner-up T1-dark/T2-bright cryptococcomas ± ring
 
 | | Aspergillus | Mucor |
 | --- | --- | --- |
-| Host | Neutropenia, transplant | **Poorly controlled diabetes**, immunosuppression |
-| Route | Lung via blood, sinuses, trauma | **Straight from the sinuses** |
-| Look | Hemorrhagic infarcts, abscess with a **T2- and GRE-dark rim** and peripheral restriction | **Bone destruction**, **cavernous sinus thrombosis**, perineural spread |
-| Treatment | **Voriconazole** or amphotericin | Amphotericin plus **surgical debridement**; voriconazole fails |
+| Host | Neutropenia, transplant | Poorly controlled diabetes, immunocompromised |
+| Route | Lung, sinuses, trauma | Sinuses (direct) |
+| Look | Hemorrhagic infarcts; abscess with T2/GRE-dark rim, peripheral restriction | Bone destruction, cavernous sinus thrombosis, perineural spread |
+| Rx | Voriconazole/amphotericin | Debridement + amphotericin (voriconazole fails) |
 
-### Mycotic aneurysms
-
-**Fungal** ones sit on **proximal** vessels, are **fusiform** and usually single. **Bacterial** ones sit on **distal** branches, are small, **saccular** and often multiple.
-
----
-
-## Parasitic infection (about 4 min)
-
-### Neurocysticercosis
-
-| Stage | What you see | Edema and enhancement |
-| --- | --- | --- |
-| **1. Vesicular** | CSF-like cyst with an eccentric **dot (scolex)** | None |
-| **2. Colloidal** | **Ring** enhancement; least specific | **Most edema** |
-| **3. Nodular-granular** | Shrinking cyst, thick wall, early calcium | Fading |
-| **4. Calcified** | Tiny **calcification**, blooms on GRE/SWI | None |
-
-**Intraventricular** cysts make up to 20% of cases, usually in the aqueduct or 4th ventricle; hydrocephalus may be the first sign. **FLAIR** shows the cyst best, because its protein-rich fluid does not null.
+- **Candida**: microabscesses; **cocci**: chronic basilar meningitis; **histo**: meningitis; **blasto**: meningitis, basal ganglia/cerebellar abscess, vertebral osteomyelitis
 
 > [!tip] Crack the Core
-> **Cyst with a dot** is the Aunt Minnie. Commonest sites, in order: the subarachnoid space over the convexities, basal cisterns, parenchyma, then ventricles. **Basal cistern disease has the worst outcome.**
+> Fungal, carcinomatous meningitis lumpier/thicker than bacterial; fungi (like TB, sarcoid) → pachymeningeal enhancement
 
-### Toxoplasmosis and its mimic
+---
 
-Toxo is the AIDS basal ganglia ring (CD4 under 100): a smooth ring with large edema that **does not restrict**. An **eccentric target** nodule is uncommon but fairly specific. Its main mimic is **CNS lymphoma**, often single.
+## Parasitic infection
 
-| | Toxoplasmosis | Lymphoma |
+| Cysticercosis stage | Imaging | Edema/enhancement |
 | --- | --- | --- |
-| DWI | No restriction | **Restricts** |
-| FDG-PET, thallium | **Cold** | **Hot** |
-| rCBV | **Low** | Higher |
-| Trial of anti-toxo drugs | **Better in 2–3 weeks** | No change |
+| Vesicular | CSF cyst + eccentric scolex | None |
+| Colloidal | Ring; dense on CT; least specific | Most edema; increased diffusivity |
+| Nodular-granular | Involutes, thick wall, early Ca | Fading |
+| Calcified | Calcification, GRE bloom | None |
 
-*Core Radiology words the rCBV point differently; the note follows standard teaching, which is low rCBV for toxo.*
+- Intraventricular up to 20% (aqueduct, 4th); hydrocephalus; best on FLAIR (protein, no nulling)
+- Racemose: grape-like, no scolex, basal cisterns
+- Rx: albendazole, steroids, antiseizure
 
 > [!tip] Crack the Core
-> **Toxo is thallium cold; lymphoma is thallium hot.** Toxo is a ring with plenty of edema that **does not restrict**.
+> Sites: convexity subarachnoid > basal cisterns > parenchyma > ventricles; basal cisterns worst. Cyst with a dot = Aunt Minnie
 
----
+- **Toxoplasmosis**: commonest AIDS mass; CD4 under 100; basal ganglia/GM-WM junction rings, much edema; eccentric target sign (specific); no restriction
 
-## Prion infection (about 2 min)
+| | Toxo | Lymphoma |
+| --- | --- | --- |
+| Number | Often multiple | Often single |
+| DWI | No restriction | Restricts |
+| FDG, thallium | Cold | Hot |
+| rCBV | Low (CTC) | High |
+| Hemorrhage | More after Rx | Less |
+| Anti-toxo trial | Improves 2–3 wk | No |
 
-CJD is a **diffusion disease**. The earliest and most reliable finding is **restricted diffusion in the cortex** ("cortical ribboning"), then the **deep gray nuclei**. Nothing enhances, and serial scans show fast atrophy.
-
-Three forms: **sporadic** (80–90%), **familial** (about 10%) and **variant**, the rare "mad cow" form.
+- CR wording on rCBV differs; CTC: toxo low
 
 > [!tip] Crack the Core
-> **DWI is the most sensitive sequence, and cortex is the commonest early site.** The **pulvinar and hockey stick signs** are classic for the **variant** type. A less obvious way they may show CJD: **serial scans with brain volume dropping fast** over a short time.
+> Toxo thallium cold, lymphoma hot; toxo ring + edema, no restriction
 
 ---
 
-## Lookalikes (about 4 min)
+## Prion infection
 
-### Fungal and parasitic lesions
+- CJD: rapid fatal dementia, myoclonus
+- Cortical ribboning (FLAIR + DWI), motor cortex spared; caudate, putamen, thalami; pulvinar, hockey stick; no enhancement
+- Sporadic 80–90%, familial ~10%, variant rare
 
-Cover the right two columns and name the cause from the clue, then check.
+> [!tip] Crack the Core
+> DWI most sensitive; cortex earliest; pulvinar/hockey stick classic for variant; 14-3-3, periodic sharp waves; rapid atrophy on serial scans
 
-| Image | Diagnosis | What gives it away |
+| | CJD | HIE | Hypoglycemia | Post-ictal |
+| --- | --- | --- | --- | --- |
+| Cortex | Ribbon, spares motor | Diffuse | Parieto-occipital, temporal | Focal |
+| Deep gray | Caudate, putamen, pulvinar, DM thalamus | BG, thalami | BG (poor prognosis) | Ipsilateral pulvinar |
+| Story | Weeks–months | Cardiac arrest | Low glucose | Seizure |
+| Course | Progressive | Static → atrophy | Can reverse | Reverses |
+
+---
+
+## Lookalikes: fungal and parasitic
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p749 fig3.jpg\|240]] | **Mucormycosis** | FLAIR: right caudate lesion with edema in a transplant patient. Classic route is **invasive sinusitis** in a **diabetic in ketoacidosis**. |
-| ![[CR p749 fig2.jpg\|240]] | **Mucor, GRE** | Same lesion: dark blooming from **hemorrhage**, typical of angioinvasion. |
-| — | **Aspergillosis** | Neutropenic or transplant patient; spreads from **lung** or sinuses. Dark-rimmed abscess. |
-| — | **Candida** | Many tiny **microabscesses**. |
-| — | **Coccidioidomycosis** | Chronic **basilar meningitis** with hydrocephalus; abscesses are uncommon. |
-| ![[CR p750 fig2.jpg\|240]] | **Neurocysticercosis, colloidal** | FLAIR: a small cyst in the left frontal lobe with a halo of edema (arrow). Young, seizures. |
-| ![[CR p751 fig1.jpg\|240]] | **Toxoplasmosis on CT and FLAIR** | Huge edema in the left basal ganglia around a subtle round mass (red arrows). AIDS. |
-| ![[CR p751 fig2.jpg\|240]] | **Toxoplasmosis, post-contrast** | Smooth **ring** in the basal ganglia; **no restriction**. |
-| — | **CNS lymphoma** | **Restricts**, **hot** on FDG and thallium, **higher rCBV**. |
-| — | **Intraventricular cysticercosis** | Aqueduct or 4th ventricle cyst with hydrocephalus; best on **FLAIR**. |
+| ![[CR p749 fig3.jpg\|240]] | **Mucor (FLAIR)** | Right caudate lesion + edema; transplant patient |
+| ![[CR p749 fig2.jpg\|240]] | **Mucor (GRE)** | Hemorrhagic blooming |
+| ![[CR p750 fig2.jpg\|240]] | **Cysticercosis, colloidal** | Left frontal cyst with edema (arrow) |
+| ![[CR p751 fig1.jpg\|240]] | **Toxo (CT, FLAIR)** | Left basal ganglia edema around round mass |
+| ![[CR p751 fig2.jpg\|240]] | **Toxo (post-contrast)** | Smooth basal ganglia ring |
+| — | **CNS lymphoma** | Restricts; FDG/thallium hot |
 
-*Images: Core Radiology 2e, pp. 749–751.*
+*CR 2e pp749–751*
 
-### Ribbons of cortical restriction
+## Lookalikes: cortical restriction
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p752 fig3 crop.jpg\|240]] | **CJD, hockey stick** | Close-up with the thalami outlined: bright dorsomedial thalamus and pulvinar. Relentless dementia and myoclonus, **motor strip spared**. |
-| — | **Hypoxic-ischemic injury** | **Cardiac arrest** story; diffuse cortex plus basal ganglia and thalami. A clear event, then static, then atrophy. |
-| — | **Hypoglycemia** | Low glucose; **parieto-occipital and temporal** cortex; basal ganglia involvement is a bad sign. Can reverse. |
-| — | **Post-ictal change** | Known seizure; cortex near the focus, sometimes the **same-side pulvinar**. Focal and **reverses**. |
+| ![[CR p752 fig3 crop.jpg\|240]] | **CJD hockey stick** | DM thalamus + pulvinar bright |
+| — | **HIE** | Cardiac arrest; diffuse |
+| — | **Hypoglycemia** | Parieto-occipital; reversible |
+| — | **Post-ictal** | Focal; reverses |
 
-*Image: Core Radiology 2e, p. 752.*
-
----
-
-## Check yourself (about 3 min)
-
-> [!question]- A diabetic in ketoacidosis has sinusitis with bone destruction, cavernous sinus thrombosis and a restricting inferior frontal lesion. Organism and treatment?
-> **Mucormycosis.** It needs **aggressive debridement** plus high-dose amphotericin B.
-
-> [!question]- An AIDS patient has hydrocephalus and several round, water-signal, non-enhancing cysts in the basal ganglia. What is it?
-> **Cryptococcosis** with gelatinous pseudocysts in the perivascular spaces.
-
-> [!question]- Angiography shows a long fusiform aneurysm of a proximal intracranial artery in an immunocompromised patient. Fungal or bacterial?
-> **Fungal.** Bacterial mycotic aneurysms are small, saccular, distal and often multiple.
-
-> [!question]- An immigrant with a first seizure has a small non-enhancing cyst containing an eccentric dot, plus punctate calcifications on CT. Diagnosis and stages?
-> **Neurocysticercosis**, vesicular (the cyst with its scolex) and calcified stages.
-
-> [!question]- An AIDS patient with CD4 of 40 has several ring-enhancing basal ganglia lesions with marked edema; they don't restrict and are thallium cold. What now?
-> **Toxoplasmosis.** Treat empirically and re-image in **2–3 weeks**.
-
-> [!question]- A patient with hydrocephalus has a 4th ventricular cyst that is hard to see on T2 but stands out on FLAIR. Why?
-> **Intraventricular cysticercosis.** The cyst's protein-rich fluid does not null on FLAIR.
-
-> [!question]- Rapid dementia, myoclonus, cortical ribbon restriction that spares the motor strip, and bright dorsomedial thalami. Diagnosis?
-> **Creutzfeldt-Jakob disease** with the hockey stick sign.
-
-> [!question]- Which MRI sequence is most sensitive for CJD?
-> **DWI.** Cortical restriction is usually the first finding.
-
-> [!question]- A patient has cortical restriction and a bright same-side pulvinar the day after a prolonged seizure. On repeat MRI two weeks later, it is gone. Diagnosis?
-> **Post-ictal change.** It reverses; CJD keeps progressing.
+*CR 2e p752*
 
 ---
 
-Want more? Read the full [[Neuro - Brain infection#3. Fungal infection|fungal infection section]], compare with [[Neuro - Brain tumors#7. CNS lymphoma|CNS lymphoma]], or review the [[Neuro - Brain infection#6. Practice cases|infection practice cases]].
+## Check yourself
+
+> [!question]- DKA, sinusitis with bone destruction, cavernous sinus thrombosis, restricting frontal lesion?
+> Mucor; debridement + amphotericin
+
+> [!question]- AIDS, hydrocephalus, non-enhancing water-signal basal ganglia cysts?
+> Cryptococcal pseudocysts
+
+> [!question]- Long fusiform proximal aneurysm, immunocompromised?
+> Fungal
+
+> [!question]- Seizure; cyst with eccentric dot + punctate calcs?
+> Neurocysticercosis (vesicular + calcified)
+
+> [!question]- AIDS, CD4 40, ring BG lesions, edema, no restriction, thallium cold?
+> Toxo; treat, re-image 2–3 wk
+
+> [!question]- 4th ventricular cyst seen best on FLAIR?
+> Intraventricular cysticercosis
+
+> [!question]- Rapid dementia, myoclonus, cortical ribbon sparing motor strip, bright DM thalami?
+> CJD
+
+> [!question]- Most sensitive sequence for CJD?
+> DWI
+
+> [!question]- Cortical restriction + ipsilateral pulvinar after seizure, gone at 2 wk?
+> Post-ictal change

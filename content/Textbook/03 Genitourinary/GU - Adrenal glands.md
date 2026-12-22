@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 2 of 18*
 
-← [[GU - Retroperitoneum|3.1 Retroperitoneum]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Kidneys|3.3 Kidneys]] →
+← [[GU - Retroperitoneum|3.1 Retroperitoneum]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Adrenal glands - Questions|Practice questions]] · [[GU - Kidneys|3.3 Kidneys]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Adrenal glands|Core Rad]] · [[Catalog/CTC1 - Endocrine#1 Adrenal|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Adrenal glands|Core Rad]] · [[Catalog/CTC1 - Endocrine#1 Adrenal|CTC]] · Questions: [[GU - Adrenal glands - Questions|Question bank (20)]]
 
 > [!summary] If you remember nothing else
 > - **Non-contrast ≤10 HU = adenoma.** Stop there.
@@ -45,7 +45,7 @@ The adrenals are inverted-Y glands sitting on top of each kidney in the perirena
 
 Each gland has **three arteries** (superior from the inferior phrenic, middle from the aorta, inferior from the renal artery) but **one vein**: the right drains straight into the IVC and the left into the left renal vein. That single vein is what gets catheterized in adrenal venous sampling.
 
-The gland has two parts with different embryologic origins, and they get different diseases:
+Two parts with different embryologic origins and different diseases:
 
 <div class="tbl-cap"><b>Table 22.1</b></div>
 
@@ -72,7 +72,7 @@ The gland has two parts with different embryologic origins, and they get differe
 ## 2. Hormones and clinical syndromes
 *Core Rad pp. 233–234 · CTC pp. 474–475, 478*
 
-Most adrenal masses found by accident make no hormones at all. When a lesion does make hormones, the syndrome points to the part of the gland.
+Most incidental adrenal masses make no hormones. When a lesion does, the syndrome points to the part of the gland.
 
 ### Too much hormone
 - **Cushing syndrome (too much cortisol).** The term covers any cause: steroid medication, a pituitary adenoma making ACTH (**Cushing disease**), an ectopic ACTH source such as **small cell lung cancer**, adrenal hyperplasia, or an adrenal adenoma.
@@ -97,7 +97,7 @@ Most adrenal masses found by accident make no hormones at all. When a lesion doe
 > **Conn syndrome is most often caused by a benign adenoma (about 70%).** Cortical carcinoma can do it too but is rare and usually also makes cortisol.
 
 ### Too little hormone
-You have to destroy most of both glands before the patient becomes adrenally insufficient, so imaging is rarely how this is diagnosed.
+Most of both glands must be destroyed before adrenal insufficiency, so imaging rarely makes the diagnosis.
 - **Addison disease:** chronic adrenal insufficiency from autoimmune destruction or old infection (TB, histoplasmosis).
 - **Waterhouse-Friderichsen syndrome:** bilateral adrenal hemorrhage and failure from **Neisseria meningitidis** sepsis.
 - Idiopathic adrenal hemorrhage is usually one-sided, so it rarely causes insufficiency.
@@ -132,7 +132,7 @@ The protocol has three phases: **unenhanced, 60 seconds, and 15 minutes**. If th
 > Adrenal adenoma on washout CT. Unenhanced and 60-second enhanced images (top) and 15-minute delayed image (bottom) show an adrenal nodule measuring 16 HU, 112 HU, and 46 HU. Absolute washout = (112 − 46) / (112 − 16) = 69%; >60% is diagnostic of adenoma. Two large simple cysts of the left kidney are incidentally noted. <span class="fig-src">Core Radiology, p. 235</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **The hyperenhancement trap:** hypervascular metastases (usually RCC, less often HCC) and pheochromocytomas can also wash out fast. **If the mass measures >120 HU on the arterial or portal venous phase, you can't call it an adenoma**, no matter what the washout numbers say.
+> **Hyperenhancement:** hypervascular metastases (usually RCC, less often HCC) and pheochromocytomas can also wash out fast. **If the mass measures >120 HU on the arterial or portal venous phase, you can't call it an adenoma**, no matter what the washout numbers say.
 
 ### What if it fails?
 A nodule that doesn't meet either rule is **indeterminate**. In a patient with no known cancer, it is still most likely a lipid-poor adenoma and usually needs nothing more. In a patient with cancer, where the answer changes staging (for example, lung cancer with no other metastases), the next steps depend on size, history, and old imaging: **FDG PET/CT** or **biopsy** can help. A lesion that fails the washout rules in a cancer patient is suspicious for metastasis but not diagnostic.
@@ -141,7 +141,7 @@ A nodule that doesn't meet either rule is **indeterminate**. In a patient with n
 > **Size matters.** Adenomas are usually <3 cm and homogeneous. A mass **>4 cm has about a 70% chance of being cancer, and >6 cm about 85%**. The exceptions: a big mass with **bulk fat** (myelolipoma) or **catecholamines in the history** (pheo). Bilateral small masses are probably adenomas; bilateral large masses are pheos or metastases (think lung cancer).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Real life: mass in the adrenal = adenoma. Exam: mass in the adrenal = maybe a trick.** Hemorrhage (without trauma), calcification, or necrosis should push you away from adenoma.
+> Hemorrhage (without trauma), calcification, or necrosis should push you away from adenoma.
 
 ### Chemical shift MRI (in- and out-of-phase)
 Fat and water protons spin at slightly different frequencies. On paired gradient-echo images taken at two echo times, fat and water in the same voxel add together on the **in-phase** image and cancel on the **out-of-phase** image. Lipid-rich adenomas therefore **lose signal on out-of-phase images**; metastases usually don't. MRI can pick up smaller amounts of intracellular lipid than CT.
@@ -187,7 +187,7 @@ Percutaneous adrenal biopsy, usually CT-guided, is safe and accurate. It is for 
 *Core Rad p. 237 · CTC p. 480*
 
 ### Myelolipoma
-A benign tumor of **fat and bone-marrow (myeloid) cells**, meaning blood-cell precursors, not muscle. **Macroscopic fat in an adrenal mass is virtually diagnostic.** They are usually incidental and often large (>4 cm) when found. Rarely they occur outside the adrenal, where they look identical under the microscope to extramedullary hematopoiesis.
+A benign tumor of **fat and bone-marrow (myeloid) cells**. **Macroscopic fat in an adrenal mass is virtually diagnostic.** They are usually incidental and often large (>4 cm) when found. Rarely they occur outside the adrenal, where they look identical under the microscope to extramedullary hematopoiesis.
 
 > [!figure] Figure 22.7
 > ![[CR p237 fig1.jpg|520]]
@@ -196,7 +196,7 @@ A benign tumor of **fat and bone-marrow (myeloid) cells**, meaning blood-cell pr
 
 Mimics:
 - **Retroperitoneal liposarcoma:** usually huge and pushes the adrenal aside rather than arising from it.
-- **Renal AML:** unrelated, despite the similar name, the neighboring organ, and the shared macroscopic fat. Confirm which organ the mass comes from.
+- **Renal AML:** unrelated despite the shared macroscopic fat. Confirm which organ the mass comes from.
 - Adrenal cortical carcinoma or metastasis containing fat: reported but very rare.
 
 <div class="tbl-cap"><b>Table 22.3</b></div>
@@ -211,7 +211,7 @@ Mimics:
 > **Myelolipomas don't make hormones**, but 5–10% occur in patients with endocrine disorders (Cushing, congenital adrenal hyperplasia, Conn). About a quarter calcify, and **large ones (>4 cm) can bleed** into the retroperitoneum.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Ultrasound gamesmanship:** sound travels more slowly in fat, so a fatty adrenal mass can make the diaphragm behind it look broken (**speed displacement artifact**).
+> Sound travels more slowly in fat, so a fatty adrenal mass can make the diaphragm behind it look broken (**speed displacement artifact**).
 
 > [!figure] Figure 22.8
 > ![[CTC1 p480 d1.jpg|520]]
@@ -254,9 +254,9 @@ Imaging:
 > Pheochromocytoma in a different patient: non-contrast and contrast-enhanced coronal CT (top images) show an avidly enhancing left adrenal mass (arrows). Coronal T2-weighted MRI (bottom image) shows heterogeneous T2 hyperintensity (light bulb sign). <span class="fig-src">Core Radiology, p. 239</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Washout trap again:** they can show you a pheo as an "adenoma washout study" where the numbers look benign. **Enhancement >120 HU means you can't call it an adenoma.** Pheos are rare in real life and common on tests.
+> A pheo can show benign-looking washout numbers. **Enhancement >120 HU means you can't call it an adenoma.**
 
-**Diagnosis.** In theory it's made biochemically (urine or plasma **catecholamines and metanephrines**), with imaging only for localization and staging. In practice, CT is often the first test in refractory hypertension. For **extra-adrenal or metastatic disease**, use **I-123 MIBG**, In-111 pentetreotide (octreotide), **Ga-68 DOTATATE PET/CT**, or MRI.
+**Diagnosis.** Biochemical (urine or plasma **catecholamines and metanephrines**), with imaging for localization and staging. CT is often the first test in refractory hypertension. For **extra-adrenal or metastatic disease**, use **I-123 MIBG**, In-111 pentetreotide (octreotide), **Ga-68 DOTATATE PET/CT**, or MRI.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **MIBG beats octreotide** for pheochromocytoma because octreotide is also taken up by the kidneys, right next door.
@@ -272,14 +272,14 @@ Imaging:
 > **Associated syndromes: think VHL first, then MEN 2A and 2B.** In MEN 2, pheos are usually multiple and bilateral, so **MEN 2 + adrenal mass = pheo**. Don't confuse **Carney triad** (paraganglioma, GIST, pulmonary chondroma) with **Carney complex** (cardiac myxoma, skin pigmentation).
 
 > [!pearl] Pearl · Crack the Core
-> **MEN memory aid.** MEN 1 = the 3 Ps: pituitary, parathyroid, pancreas. MEN 2A = medullary thyroid cancer, pheo, parathyroid. MEN 2B = medullary thyroid cancer, pheo, mucosal neuromas and a marfanoid habitus (no parathyroid).
+> **MEN.** MEN 1 = the 3 Ps: pituitary, parathyroid, pancreas. MEN 2A = medullary thyroid cancer, pheo, parathyroid. MEN 2B = medullary thyroid cancer, pheo, mucosal neuromas and a marfanoid habitus (no parathyroid).
 
 > [!pearl] Pearl · Crack the Core
-> **"Rule of 10s":** 10% extra-adrenal, 10% bilateral, 10% in children, 10% hereditary, 10% hormonally silent. *Note: genetic testing now finds a hereditary cause in roughly a third of patients, so the "10% hereditary" part is out of date, but the rule is still how the trivia is asked.*
+> **"Rule of 10s":** 10% extra-adrenal, 10% bilateral, 10% in children, 10% hereditary, 10% hormonally silent. *Note: genetic testing now finds a hereditary cause in roughly a third of patients, so the "10% hereditary" part is out of date.*
 
 ### Extra-adrenal paraganglioma
 - The most common extra-adrenal site is the **organ of Zuckerkandl**, along the aorta from about the IMA origin down to the bifurcation.
-- In the **bladder wall**, a paraganglioma causes a famous symptom: **syncope or a headache right after urinating** (post-micturition syncope).
+- In the **bladder wall**, a paraganglioma causes **syncope or a headache right after urinating** (post-micturition syncope).
 - In the head and neck they are called **glomus tumors**: glomus tympanicum (middle ear), glomus jugulare (jugular foramen), carotid body tumor, and glomus vagale.
 
 > [!figure] Figure 22.11
@@ -347,14 +347,14 @@ Common, and rarely enough to cause adrenal insufficiency. Causes: **old hemorrha
 > Axial contrast-enhanced CT shows a coarse calcification in the left adrenal gland (arrow), likely from remote hemorrhage or prior granulomatous disease. <span class="fig-src">Core Radiology, p. 240</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Wolman disease** is an Aunt Minnie zebra: **bilateral enlarged, calcified adrenals in an infant**, from a fatal inborn error of lipid metabolism.
+> **Wolman disease:** **bilateral enlarged, calcified adrenals in an infant**, from a fatal inborn error of lipid metabolism.
 
 ---
 
 ## 7. The pediatric adrenal (CTC)
 *CTC pp. 472–475*
 
-Core Radiology covers neuroblastoma in the pediatric section, but Crack the Core gives a short ultrasound framework for any baby with an "adrenal case": **normal, congenital, neuroblastoma, hemorrhage, or hyperplasia**.
+Crack the Core's neonatal adrenal ultrasound categories: **normal, congenital, neuroblastoma, hemorrhage, or hyperplasia**.
 
 ### Normal neonatal adrenal
 In infants the cortex is dark and the medulla is bright, giving a **triple stripe**: dark cortex, bright medulla, dark cortex.
@@ -369,7 +369,7 @@ In infants the cortex is dark and the medulla is bright, giving a **triple strip
 - **Horseshoe adrenal:** the limbs fuse across the midline. Associated with **asplenia (right isomerism)**: bilateral trilobed lungs, a midline liver, malrotation, and congenital heart disease (most often TAPVR).
 
 > [!pearl|margin] Pearl · Crack the Core
-> The most likely way a **horseshoe adrenal** gets asked: they show you bilateral trilobed lungs or other signs of asplenia and ask what the adrenals look like.
+> **Horseshoe adrenal** goes with bilateral trilobed lungs and other signs of asplenia.
 
 ### Neuroblastoma vs hemorrhage
 Both can be an enlarged gland with a mass in it, and both can be partly cystic.
@@ -387,7 +387,7 @@ Both can be an enlarged gland with a mass in it, and both can be partly cystic.
 > Neonatal adrenal hemorrhage: enlarged adrenal with a central anechoic component. <span class="fig-src">Crack the Core, p. 474</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Classic next step: serial ultrasound.** A hemorrhage gets smaller over time; a neuroblastoma doesn't. If asked to choose between serial ultrasound and MRI, pick ultrasound: it's cheaper and needs no sedation.
+> **Serial ultrasound.** A hemorrhage gets smaller over time; a neuroblastoma doesn't. Ultrasound over MRI: cheaper, no sedation.
 
 <div class="tbl-cap"><b>Table 22.5</b></div>
 
@@ -410,7 +410,7 @@ Over 90% are **21-hydroxylase deficiency**. Girls present with **ambiguous genit
 > **"Genital ambiguity" in a newborn = 21-hydroxylase deficiency** until proven otherwise.
 
 ### Adrenal mass mimic
-**Infradiaphragmatic extralobar sequestration** looks like a suprarenal mass on ultrasound. The hints are the history (a newborn boy with respiratory distress) or a CT showing a feeding artery straight off the aorta.
+**Infradiaphragmatic extralobar sequestration** looks like a suprarenal mass on ultrasound. Clues: the history (a newborn boy with respiratory distress) or a CT showing a feeding artery straight off the aorta.
 
 > [!figure] Figure 22.19
 > ![[CTC1 p475 d1.jpg|520]]
@@ -446,4 +446,4 @@ Over 90% are **21-hydroxylase deficiency**. Girls present with **ambiguous genit
 
 ---
 
-← [[GU - Retroperitoneum|3.1 Retroperitoneum]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Kidneys|3.3 Kidneys]] →
+← [[GU - Retroperitoneum|3.1 Retroperitoneum]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Adrenal glands - Questions|Practice questions]] · [[GU - Kidneys|3.3 Kidneys]] →

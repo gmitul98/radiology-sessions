@@ -38,7 +38,7 @@ cssclasses: [textbook, sys-breast]
 ## 1. Radiology-pathology correlation
 *Core Rad p. 439*
 
-Whatever the guidance method, the radiologist has to check that the **pathology result makes sense for the imaging finding** (concordance).
+The radiologist must check that the **pathology result makes sense for the imaging finding** (concordance).
 - **Concordant benign:** e.g., fibroadenoma from an oval circumscribed mass → routine follow-up.
 - **Discordant:** e.g., **fibroadenoma fragments from a spiculated mass**. The needle probably missed. **Repeat biopsy** (core or surgical excision).
 - **High-risk lesions** (atypia, radial scar, papilloma, etc.) are usually sent for excision (see [[Breast - Introduction to breast cancer]]).
@@ -68,7 +68,7 @@ Whatever the guidance method, the radiologist has to check that the **pathology 
 > Ultrasound-guided core biopsy: pre-procedure image (left) shows a shadowing, spiculated, taller-than-wide mass (calipers). Post-fire image (right) shows the core needle traversing the lesion at an appropriately shallow angle. <span class="fig-src">Core Radiology, p. 439</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Line up four things: the lesion, the transducer, the skin nick, and the needle.** Keep the needle **parallel to the chest wall** (pneumothorax is the embarrassing complication). Put the target on the **far side of the screen** so you see the whole needle.
+> **Line up four things: the lesion, the transducer, the skin nick, and the needle.** Keep the needle **parallel to the chest wall** (risk: pneumothorax). Put the target on the **far side of the screen** so you see the whole needle.
 
 > [!nextstep] Next step · Crack the Core
 > **Order matters:** sample the **deep part** of a lesion first, and when there are two lesions, **biopsy the smaller one first**, so bleeding doesn't hide your target. Inject anesthetic **up to, not into**, a small lesion. In a complex cystic and solid mass, **target the solid part**.
@@ -132,7 +132,7 @@ Same technique, but with a syringe on an **18- or 20-gauge** needle instead of a
 > **Negative stroke margin:** if the breast compresses too thin, the needle can fire through the far side of the breast into the detector. **Breast compresses to <20 mm → wire localization and surgical excision** instead.
 
 > [!pearl] Pearl · Crack the Core
-> **Clip migration ("accordion effect")** happens when compression is released, which is why you get an **orthogonal mammogram** after placing the clip. Gauge trivia: **10–11 gauge ≈ 12 samples; 7–9 gauge ≈ 4 samples.** The stereotactic **localization accuracy test** is a **daily** QC test.
+> **Clip migration ("accordion effect")** happens when compression is released, which is why you get an **orthogonal mammogram** after placing the clip. **10–11 gauge ≈ 12 samples; 7–9 gauge ≈ 4 samples.** The stereotactic **localization accuracy test** is a **daily** QC test.
 
 ### Tomosynthesis-guided biopsy
 Same as 2D stereo but **no paired stereo views** are needed.
@@ -155,7 +155,7 @@ Same as 2D stereo but **no paired stereo views** are needed.
 
 Used for lesions **seen only on MRI**. Because it is costly and uncomfortable, first do a **second-look ultrasound**: a correlate is found in about **56–57%** of cases, more often for **masses and larger lesions** than for NME and small lesions.
 
-**Grid-coordinate technique** (like a grid-based CT biopsy):
+**Grid-coordinate technique:**
 1. Patient **prone**; a **grid compresses the breast from the medial or lateral side**. **Lateral is preferred** (better access to posterior tissue).
 2. **IV gadolinium** is nearly always needed. **Work fast**: the lesion must be targeted before it **washes out** or is hidden by **delayed background enhancement**.
 3. Find the lesion on the grid; local anesthetic without imaging guidance.
@@ -183,7 +183,7 @@ An **iodine-125 seed** is placed in or next to the target under **mammographic o
 **Advantages over wires:**
 - Can be placed **up to 5 days before surgery** (wires are day-of only).
 - More flexibility in the approach for the radiologist and the **incision for the surgeon** (better cosmesis).
-- **No external wire**: happier patients, no wire migration or dislodgement.
+- **No external wire**: no wire migration or dislodgement.
 
 **Drawbacks:**
 - Heavy **radiation safety requirements**.

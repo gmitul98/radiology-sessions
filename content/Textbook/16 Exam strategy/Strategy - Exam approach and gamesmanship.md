@@ -63,7 +63,7 @@ What still holds from the book:
 
 - **Clinical sections pool into one score**, so a strong area can carry a weak one. Easy points matter as much as hard ones.
 - **Noninterpretive skills (NIS), safety and biostatistics are low-hanging fruit.** Few residents get formal teaching on them, so a few weeks with the ABR's NIS study guide pays off.
-- **Do not judge yourself by past exams.** Earlier exams pooled you with all of medicine; this one pools you with motivated radiology residents. Respect the test, then prepare for it.
+- **Do not judge yourself by past exams.** Earlier exams pooled you with all of medicine; this one pools you with motivated radiology residents.
 
 > [!pearl] Pearl · Crack the Core
 > Physics is the largest single body of content because it is scattered across every section. Treat it as a subject you study on purpose, not one you hope to absorb from clinical reading.
@@ -73,7 +73,7 @@ What still holds from the book:
 ## 2. Three kinds of questions and pacing
 *CTC Vol 2 pp. 524–525*
 
-Every question falls into one of three groups. Your behavior should differ for each.
+Every question falls into one of three groups.
 
 <div class="tbl-cap"><b>Table 190.2</b> The three-bin system</div>
 
@@ -89,7 +89,7 @@ Why finish the block first:
 - **Later items can jog your memory**, and sometimes another stem or image gives the answer away outright.
 
 ### Aim for a safe pass
-Most of us trained to chase the top grade. Here there is no reward above the pass line. If a fifth to a third of the items feel uncertain, you are having a normal exam. Anxiety about "honors" leads to the classic disaster: assuming you are failing mid-exam and stopping trying.
+There is no reward above the pass line. If a fifth to a third of the items feel uncertain, you are having a normal exam. Anxiety about "honors" leads to the classic disaster: assuming you are failing mid-exam and stopping trying.
 
 > [!pitfall] Pitfall · Crack the Core
 > Most people come out of the first day convinced they failed. Day one feelings are a poor predictor. Keep going; a strong later day can carry the result.
@@ -169,7 +169,7 @@ The stem often carries enough to answer before you study the picture.
 | About 3 months | Only for strong test takers with good recall |
 | Under 3 months | Risky |
 
-Think of knowledge as water in a leaky bucket: you want it fullest on the morning of the exam. How much time you need depends on your test-taking skill, how much you studied earlier in residency, and your program's teaching.
+Aim for peak knowledge on the morning of the exam. How much time you need depends on your test-taking skill, how much you studied earlier in residency, and your program's teaching.
 
 ### What you need before you start
 1. A quiet place free of distractions.
@@ -249,9 +249,9 @@ The book suggests at least 2–3 hours on weekdays and 8–12 on weekend days, i
 The book reframes test anxiety as fear, and specifically fear for your self-image: looking foolish in front of peers, or being exposed as not good enough (impostor syndrome). The aim is not to remove fear but to act well despite it.
 
 - **Purpose generates courage.** Keep the reason you are doing this in view.
-- **Play the game as a game.** A video game played as if a fall meant real death would be played terribly. Treat questions as problems to enjoy rather than threats; you think more clearly and procrastinate less.
+- **Play the game as a game.** Treat questions as problems to enjoy rather than threats; you think more clearly and procrastinate less.
 - **Stop "negative imagination."** Rehearsing future disasters does nothing for today's work. Notice it and return to the task.
-- **Keep the stakes in proportion.** Failing is a setback, not a catastrophe; the exam can be retaken, and the plank feels harder only when you imagine the height.
+- **Keep the stakes in proportion.** Failing is a setback, not a catastrophe; the exam can be retaken.
 
 ### Self-observation
 Step back and notice which "you" is talking: the one who wants to study or the one who wants to scroll. Treat your habits like a machine you can debug. A few minutes a day of deliberately noticing your breathing, your body and your surroundings builds the ability to stay on task for longer.
@@ -281,13 +281,13 @@ The book frames dopamine as the driver of effort rather than pleasure. Two pract
 | Area | Book's advice | Comment |
 | --- | --- | --- |
 | **Sleep amount** | Train down to about 4.5 h by timing sleep cycles | *Correction: chronic sleep restriction impairs attention and memory consolidation. Most adults need about 7–9 h; use cycle timing to wake at a good point, not to cut sleep.* |
-| **Falling asleep** | Warm shower then a cool bedroom (about 15–19 °C); no phone in bed | Reasonable sleep hygiene |
+| **Falling asleep** | Warm shower then a cool bedroom (about 15–19 °C); no phone in bed | — |
 | **Sleep aids** | Lists chamomile/apigenin, magnesium glycinate, melatonin, L-theanine, 5-HTP, GABA, an acupressure mat, a hypnosis app | Evidence is thin. 5-HTP interacts with serotonergic drugs; ask your own physician before starting anything. |
-| **Morning** | Lay out tomorrow the night before; bright light (about 900 lux or real daylight); brief movement; study before breakfast | Morning light helps set the body clock |
-| **Sunlight / vitamin D** | A few minutes outside daily; otherwise consider vitamin D | Reasonable |
-| **Movement** | At least about 15 minutes a day; sleep more after hard training sessions | Exercise helps mood and memory |
-| **Food** | Avoid sugar swings; protein; water; the book likes ketogenic-style eating | Keep it steady and predictable; diet fads are optional |
-| **Snooze button** | Never | Fair enough |
+| **Morning** | Lay out tomorrow the night before; bright light (about 900 lux or real daylight); brief movement; study before breakfast | — |
+| **Sunlight / vitamin D** | A few minutes outside daily; otherwise consider vitamin D | — |
+| **Movement** | At least about 15 minutes a day; sleep more after hard training sessions | — |
+| **Food** | Avoid sugar swings; protein; water; the book likes ketogenic-style eating | — |
+| **Snooze button** | Never | — |
 
 ---
 

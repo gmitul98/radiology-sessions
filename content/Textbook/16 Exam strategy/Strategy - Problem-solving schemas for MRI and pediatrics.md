@@ -16,7 +16,7 @@ cssclasses: [textbook, sys-physics]
 [[Core Curriculum Home|Curriculum home]]
 
 > [!summary] If you remember nothing else
-> - **Know four MRI lists cold: T1 bright, T2 bright, dark on both, and restricted diffusion.** Then walk an unknown lesion through each sequence (fat suppresses, pus restricts, water is T1 dark, blood changes with age).
+> - **Four MRI lists: T1 bright, T2 bright, dark on both, and restricted diffusion.** Run an unknown lesion through each sequence (fat suppresses, pus restricts, water is T1 dark, blood changes with age).
 > - **Pediatric neck mass: cyst or solid first, then location, then which modality the question chose.** Midline = thyroglossal duct cyst; anterior to the SCM = second branchial cleft cyst; a "branchial cyst" in an older teen or adult = cystic nodal metastasis (papillary thyroid or HPV oropharyngeal cancer).
 > - **Congenital heart on a chest film: cyanotic or not (the stem must say), then arch side, heart size, pulmonary flow.** Right arch = TOF or truncus; a huge heart = Ebstein (or a non-cardiac high-output cause).
 > - **Neonatal chest: lung volume first.** High = TTN, meconium aspiration, non-GBS pneumonia. Low = surfactant deficiency (no effusion) or GBS pneumonia (effusions in about a quarter).
@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-physics]
 ## 1. MRI signal lists for problem solving
 *CTC p. 530*
 
-If you are less comfortable with MRI, the fastest fix is a short list for each sequence. When a case shows several sequences, run the lesion through each list and keep only diagnoses that survive all of them.
+When a case shows several sequences, run the lesion through each list and keep only diagnoses that survive all of them.
 
 <div class="tbl-cap"><b>Table 191.1</b> Four lists to know</div>
 
@@ -100,7 +100,7 @@ Approach: cystic or solid; then location; then the modality chosen (the question
 ## 3. Congenital heart disease on a chest film
 *CTC p. 533*
 
-The stem has to tell you whether the baby is cyanotic if it wants one answer. Look for that word first, then delete the wrong group.
+The stem must say whether the baby is cyanotic; use it to exclude the wrong group.
 
 <div class="tbl-cap"><b>Table 191.4</b> Cyanotic and acyanotic lesions</div>
 
@@ -144,12 +144,12 @@ Review in [[Peds - Pediatric chest]].
 *CTC p. 535*
 
 ### Is this baby premature?
-Questions may not tell you the gestational age. Two radiographic clues help:
+Two radiographic clues to prematurity:
 
 - **Unossified humeral heads.** The proximal humeral epiphysis usually starts to ossify near term (about 38–42 weeks). On a newborn film with no humeral head ossification, assume prematurity.
 - **Little subcutaneous fat.** Preterm infants are thin. This is a soft sign that helps most when it is *absent* (a well-padded baby is probably term).
 
-Why it matters: prematurity raises the odds of **surfactant deficiency** and, on an abdominal film, **NEC**, and it makes **meconium aspiration** (a term and post-term problem) unlikely.
+Prematurity raises the odds of **surfactant deficiency** and, on an abdominal film, **NEC**, and it makes **meconium aspiration** (a term and post-term problem) unlikely.
 
 > [!pearl] Pearl · Crack the Core
 > A chubby newborn with ossified humeral heads is a term baby: lean toward TTN, meconium aspiration or pneumonia rather than surfactant deficiency.
@@ -173,8 +173,6 @@ Review in [[Peds - Pediatric chest]].
 *CTC p. 536*
 
 ### Enteric tube tricks
-A tube that stops or curls where it should not is the question.
-
 - **Tube coiled in the upper thoracic esophagus:** esophageal atresia; then look for VACTERL associations.
 - **Tube curling into the chest:** either in the lung (misplaced through the airway) or in the stomach within a diaphragmatic hernia. When unclear, left side favors hernia and right side favors lung, by frequency.
 

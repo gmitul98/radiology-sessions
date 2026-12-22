@@ -7,160 +7,135 @@ id: M018
 system: Thoracic
 topics: ["Organizing pneumonia and eosinophilic pneumonia", "Smoking-related and acute interstitial pneumonias"]
 parts: [B700, B701]
-minutes: 14
+minutes: 10
 knowledge: "[[Thoracic - Diffuse lung disease]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Organizing, eosinophilic, smoking-related and acute pneumonias
+# Chest: Organizing, eosinophilic, smoking-related, acute pneumonias
 
-⏱ about 14 minutes · Session 239 of 398 · Tue Nov 16, 2027 · Full notes: [[Thoracic - Diffuse lung disease#3. Organizing pneumonia and eosinophilic pneumonia|OP and eosinophilic pneumonia]] · [[Thoracic - Diffuse lung disease#4. Smoking-related and acute interstitial pneumonias|Smoking-related and acute ILD]]
+Session 239 of 398 · Tue Nov 16, 2027 · ~10 min · Notes: [[Thoracic - Diffuse lung disease#3. Organizing pneumonia and eosinophilic pneumonia|OP and eosinophilic pneumonia]] · [[Thoracic - Diffuse lung disease#4. Smoking-related and acute interstitial pneumonias|Smoking-related and acute ILD]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-An adult with asthma has had cough and low fever for months. Blood count shows eosinophilia. Frontal radiograph:
+**Case 1.** Frontal CXR.
 
 ![[CR p61 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where are the opacities?
-2. What phrase describes this distribution?
-3. What is the diagnosis?
-4. How will it respond to steroids?
+Distribution? Descriptive phrase? Dx? Steroid response?
 
-> [!success]- Answer (tap to open)
-> **Chronic eosinophilic pneumonia.**
-> 1. **Peripheral** consolidation in both lungs, heaviest in the **upper zones**, with the central lung relatively clear.
-> 2. The **"photographic negative" of pulmonary edema** (a reverse batwing): edema hugs the hila, this hugs the chest wall.
-> 3. Asthma plus blood eosinophilia plus peripheral upper-lobe consolidation is classic. The opacities can cross fissures.
-> 4. **Rapid improvement**, but it often **comes back** when steroids stop.
+> [!success]- Answer
+> **Chronic eosinophilic pneumonia**
+> - Peripheral, upper-zone consolidation; central lung clear
+> - "Reverse batwing" = photographic negative of edema
+> - Clues: blood eosinophilia, asthma (~50%); can cross fissures
+> - Fast steroid response; relapse on stopping
 >
-> *Image: Core Radiology 2e, p. 61*
+> *CR 2e p61*
 
-### Case 2
-
-A current smoker has a dry cough and mild dyspnea. Axial CT through the upper lobe:
+**Case 2.** Axial CT, upper lobe.
 
 ![[CR p57 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the nodules.
-2. What is their distribution, and how can you tell?
-3. What is the diagnosis?
-4. What is the more severe disease on the same spectrum?
+Nodules? Distribution and how you know? Dx? Severe end of spectrum?
 
-> [!success]- Answer (tap to open)
-> **Respiratory bronchiolitis-interstitial lung disease (RB-ILD).**
-> 1. Countless tiny, faint **ground glass nodules** (arrows), all under a centimeter.
-> 2. **Centrilobular:** none of them touch the pleura or fissure; they sit evenly spaced in the middle of the lobules.
-> 3. Pigmented macrophages clog the respiratory bronchioles of smokers. Without symptoms it is just RB; with cough and dyspnea it becomes RB-ILD.
-> 4. **DIP**, where the macrophages spill into the alveoli and the ground glass becomes confluent and basal.
+> [!success]- Answer
+> **RB-ILD**
+> - Innumerable subcentimeter centrilobular GG nodules (arrows)
+> - None reach pleura → centrilobular
+> - Smokers' pigmented macrophages in respiratory bronchioles; RB if silent, RB-ILD if symptomatic
+> - Severe end = **DIP** (alveoli filled; basal GG)
 >
-> *Image: Core Radiology 2e, p. 57*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/respiratory-bronchiolitis-interstitial-lung-disease-rb-ild-4)
+> *CR 2e p57* · [Radiopaedia](https://radiopaedia.org/cases/respiratory-bronchiolitis-interstitial-lung-disease-rb-ild-4)
 
 ---
 
-## The one idea (about 1 min)
+## Organizing and eosinophilic pneumonia
 
-These four are the **non-fibrotic idiopathic interstitial pneumonias**, and each has a signature place in the lung. **Chronic peripheral consolidation** means organizing pneumonia or chronic eosinophilic pneumonia, so name both every time. **Smoking-related ground glass** (RB-ILD to DIP) moves **down and out** as it worsens. And **AIP** is the one **acute** member: diffuse alveolar damage with the worst prognosis.
+- **OP**: granulation-tissue plugs in small airways/alveoli; reaction to infection, drugs (amiodarone), inhalation, CTD, or idiopathic (**COP**, formerly BOOP)
+  - Peripheral + peribronchovascular, migratory, perilobular; fibrosis usually absent
+  - **Reverse halo (atoll)**: GG center, consolidative rim
+  - Steroid-responsive, recurs
+- **Halo** (solid nodule + GG rim) = invasive aspergillosis; don't confuse
+- **Löffler**: transient migratory consolidation + blood eosinophilia; parasites, drugs mimic
+- **CEP**: peripheral upper-lobe consolidation (reverse batwing); crosses fissures; eosinophilia; rarer than COP
 
 > [!tip] Crack the Core
-> The OP story is a **"pneumonia" that won't clear on antibiotics**, with months of cough, low fever and malaise. The reverse halo appears in about 30% of COP, but also in COVID, TB, infarcts, invasive fungus and GPA.
-
----
-
-## Organizing pneumonia and eosinophilic pneumonia (about 3 min)
-
-- **Organizing pneumonia (OP):** granulation-tissue plugs fill the small airways and alveoli. **Peripheral and peribronchovascular**, often lower lobe, sometimes migratory; the **reverse halo (atoll)** sign. The idiopathic form is **COP** (old name BOOP). OP is a reaction pattern, so look for a trigger: infection, drugs such as amiodarone, inhalation, or connective tissue disease.
-- **Chronic eosinophilic pneumonia (CEP):** **upper-lobe, peripheral**, **blood eosinophils**, asthma in about half; may **cross fissures**. On the radiograph it is the **photographic negative of edema**. Responds fast to steroids, often relapses.
-- **Löffler syndrome** is the transient cousin: fleeting, migrating patches with blood eosinophilia, often from parasites or drugs.
-
-| | Organizing pneumonia | Chronic eosinophilic pneumonia |
-| --- | --- | --- |
-| Where | Peripheral **and** peribronchovascular, often lower | Peripheral, **upper** |
-| Fissures | Usually respected | Can be crossed |
-| Clue | Reverse halo | Eosinophilia, asthma |
-
----
-
-## Smoking-related and acute interstitial pneumonias (about 3 min)
-
-From consolidation to ground glass. **RB, RB-ILD and DIP are one continuum** of smoking injury driven by macrophages:
-
-- **RB-ILD (mild end):** **upper-lobe centrilobular** ground glass nodules. Without symptoms it's plain RB.
-- **DIP (severe end):** **lower-lobe, peripheral** ground glass, sometimes small cysts. The name is wrong: the cells in the alveoli are macrophages, not shed epithelium.
+> OP: "pneumonia" not clearing on antibiotics; months of cough, low fever; reverse halo in ~30% COP; also COVID, TB, infarct, invasive fungus, GPA
 
 > [!tip] Crack the Core
-> **RB-ILD: upper-lobe centrilobular ground glass nodules. DIP: lower-lobe peripheral ground glass with small cysts**, classically a heavy smoker around 50. Fibrosis in DIP is rare.
+> Say COP → also say CEP; CEP clues: eosinophilia, asthma ~50%, upper lobes
 
-Smokers can also have **emphysema, LCH and lung cancer**, and several can coexist in the same patient.
-
-### AIP over time
-
-**AIP** is idiopathic diffuse alveolar damage, the same pathology as ARDS.
-
-- **Exudative phase:** hyaline membranes and leaky-capillary edema; CT shows ground glass.
-- **Organizing phase**, from about **one week:** opacities merge, with **architectural distortion and bronchial dilation**. These may resolve, sometimes leaving fibrosis.
-
----
-
-## Lookalikes (about 4 min)
-
-### Rings and peripheral opacities
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
+| | OP | CEP |
 | --- | --- | --- |
-| ![[CR p57 fig1.jpg\|240]] | **Organizing pneumonia** | Patchy **peribronchovascular** consolidation and ground glass; a **ring of opacity around a lucent center** in the right lower lobe (arrow). |
-| ![[CR p61 fig1.jpg\|240]] | **Chronic eosinophilic pneumonia (CT)** | Patchy consolidation in the **outer lung** on both sides. |
-| ![[CTC1 p92 d2.jpg\|240]] | **Reverse halo (atoll)** | **Ground glass center, solid rim.** Classic for OP. |
-| ![[CTC1 p92 d1.jpg\|240]] | **Halo** | **Solid center, ground glass rim** (bleeding or invasion). Classic for **invasive aspergillosis** in a neutropenic patient. |
+| Distribution | Peripheral + peribronchovascular, often lower | Peripheral, upper |
+| Fissures | Respected | Crossed |
+| Lab/history | Persistent "pneumonia" | Eosinophilia, asthma |
+| Sign | Reverse halo | Negative of edema |
+| Steroids | Good, recurs | Fast, relapses |
 
-*Images: Core Radiology 2e, pp. 57, 61; Crack the Core Vol 1, p. 92.*
+---
 
-### Ground glass in a breathless adult
+## Smoking-related and acute interstitial pneumonias
 
-| Image | Diagnosis | What gives it away |
+- **RB → RB-ILD → DIP** = one spectrum
+- RB-ILD: **upper** centrilobular GG nodules
+- DIP: macrophages fill alveoli (misnomer); **lower**, peripheral GG ± small cysts
+- Other smoking diseases: emphysema, LCH, lung cancer; can coexist
+- **AIP** = idiopathic DAD (= ARDS pathology); only acute IIP; **worst prognosis**
+  - Exudative: hyaline membranes, edema → geographic GG (nonspecific)
+  - Organizing (~1 wk on): coalescence, architectural distortion, bronchial dilation; may resolve or fibrose
+
+> [!tip] Crack the Core
+> RB-ILD = upper centrilobular GG nodules (mild); DIP = lower peripheral GG + small cysts (severe), heavy smoker ~50; DIP fibrosis rare
+
+| | RB-ILD | DIP | Subacute HP |
+| --- | --- | --- | --- |
+| Exposure | Smoking | Smoking | Organic antigen (nonsmokers) |
+| Finding | Centrilobular GG nodules | Confluent GG ± cysts | Centrilobular nodules + GG |
+| Zone | Upper | Lower, peripheral | Diffuse or mid/upper |
+| Air trapping | Mild | — | Prominent |
+
+---
+
+## Lookalikes: rings, peripheral opacities, ground glass
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p57 fig2.jpg\|240]] | **RB-ILD** | **Centrilobular** ground glass nodules sparing the pleura; **upper** lobes; smoker. |
-| ![[CR p58 fig1.jpg\|240]] | **DIP** | **Widespread ground glass**, basal-predominant; smoker. On its own the pattern is nonspecific. |
-| ![[CR p58 fig2.jpg\|240]] | **AIP, early (exudative) phase** | **Extensive geographic ground glass** with an **acute** onset; can't be told from edema, bleeding or infection on CT alone. |
-| ![[CR p59 fig1.jpg\|240]] | **Subacute HP** | Centrilobular nodules **plus mosaic attenuation**; usually a **nonsmoker** with an organic exposure. |
+| ![[CR p57 fig1.jpg\|240]] | **OP** | Peribronchovascular consolidation/GG; RLL reverse halo (arrow) |
+| ![[CR p61 fig1.jpg\|240]] | **CEP (CT)** | Bilateral patchy peripheral consolidation |
+| ![[CTC1 p92 d2.jpg\|240]] | **Reverse halo** | GG center, solid rim → OP |
+| ![[CTC1 p92 d1.jpg\|240]] | **Halo** | Solid center, GG rim → invasive aspergillosis |
+| ![[CR p57 fig2.jpg\|240]] | **RB-ILD** | Centrilobular GG nodules, upper, smoker |
+| ![[CR p58 fig1.jpg\|240]] | **DIP** | Extensive GG, basal; nonspecific |
+| ![[CR p58 fig2.jpg\|240]] | **AIP, exudative** | Extensive geographic GG, acute |
+| ![[CR p59 fig1.jpg\|240]] | **Subacute HP** | Centrilobular nodules + mosaic; nonsmoker |
 
-*Images: Core Radiology 2e, pp. 57–59.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A nodule surrounded by ground glass in a neutropenic patient. Which sign, and what's the classic cause?
-> **Halo sign**, classic for **invasive aspergillosis**; don't confuse it with the reverse halo of OP.
-
-> [!question]- An asthmatic with blood eosinophilia has peripheral upper-lobe consolidation crossing a fissure. Diagnosis?
-> **Chronic eosinophilic pneumonia**; it responds fast to steroids but relapses are common.
-
-> [!question]- A patient on amiodarone has peripheral and peribronchovascular consolidation that has not improved with antibiotics. What pattern should you suggest?
-> **Organizing pneumonia**, a nonspecific reaction that drugs like amiodarone can provoke.
-
-> [!question]- Which idiopathic interstitial pneumonia has an acute onset and the worst prognosis?
-> **AIP**, which is idiopathic diffuse alveolar damage, the same lesion as ARDS.
-
-> [!question]- A heavy smoker around 50 has lower-lobe peripheral ground glass with a few small cysts. Diagnosis?
-> **DIP**, the severe, basal end of the smoking-related spectrum.
-
-> [!question]- Upper-lobe centrilobular ground glass nodules with prominent air trapping in a nonsmoker. RB-ILD or HP?
-> **Subacute hypersensitivity pneumonitis**; smoking history and marked air trapping separate the two.
+*CR 2e pp57–61 · CTC1 p92*
 
 ---
 
-Want more? Read the full [[Thoracic - Diffuse lung disease#3. Organizing pneumonia and eosinophilic pneumonia|OP and eosinophilic pneumonia]] and [[Thoracic - Diffuse lung disease#4. Smoking-related and acute interstitial pneumonias|smoking-related and acute ILD]] sections, or go on to [[Thoracic - Diffuse lung disease#5. Hypersensitivity pneumonitis|hypersensitivity pneumonitis]].
+## Check yourself
+
+> [!question]- Neutropenic: nodule with GG rim. Sign; cause?
+> Halo; invasive aspergillosis
+
+> [!question]- Asthma, eosinophilia, peripheral upper-lobe consolidation crossing fissure?
+> CEP
+
+> [!question]- On amiodarone, peripheral/peribronchovascular consolidation not clearing on antibiotics?
+> Organizing pneumonia
+
+> [!question]- Acute IIP with worst prognosis?
+> AIP (idiopathic DAD)
+
+> [!question]- Heavy smoker ~50, lower peripheral GG + small cysts?
+> DIP
+
+> [!question]- Nonsmoker, centrilobular GG nodules + prominent air trapping?
+> Subacute HP

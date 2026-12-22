@@ -7,197 +7,160 @@ id: M236
 system: Neuro
 topics: ["Cavernous malformation", "Developmental venous anomaly and capillary telangiectasia"]
 parts: [B511, B512]
-minutes: 13
+minutes: 9
 knowledge: "[[Neuro - Vascular malformations]]"
 done: false
 tags: [radiology/session, radiology/neuro]
 ---
 
-# Neuro: Cavernous malformation, DVA and capillary telangiectasia
+# Neuro: Cavernous malformation, DVA, capillary telangiectasia
 
-⏱ about 13 minutes · Session 160 of 398 · Tue Jul 27, 2027 · Full notes: [[Neuro - Vascular malformations#4. Cavernous malformation|Cavernous malformation]] · [[Neuro - Vascular malformations#5. Developmental venous anomaly|DVA]] · [[Neuro - Vascular malformations#6. Capillary telangiectasia|Capillary telangiectasia]]
+Session 160 of 398 · Tue Jul 27, 2027 · ~9 min · Notes: [[Neuro - Vascular malformations#4. Cavernous malformation|Cavernous malformation]] · [[Neuro - Vascular malformations#5. Developmental venous anomaly|DVA]] · [[Neuro - Vascular malformations#6. Capillary telangiectasia|Capillary telangiectasia]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 34-year-old has had two seizures. Axial post-contrast T1-weighted MRI through the posterior fossa:
+**Case 1.** Axial post-contrast T1, posterior fossa.
 
 ![[CR p688 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the lesion at the arrow, and does it enhance?
-2. Which sequence would make it most obvious, and what would you expect to see?
-3. What should you look for right next to it?
-4. If the surgeon removes the lesion, what must be left alone?
+Lesion at arrow; enhances? Best sequence? What lies next to it? What must surgery spare?
 
-> [!success]- Answer (tap to open)
-> **Cavernous malformation of the left cerebellar hemisphere, with a neighboring developmental venous anomaly.**
-> 1. A small round lesion, **dark at the rim with a brighter center**, that **does not enhance**: a **cavernoma**.
-> 2. **GRE or SWI**, where the **hemosiderin rim blooms**. On T2 it would show the "popcorn" of mixed signal with a complete dark ring.
-> 3. A **DVA**. One slice higher, an enhancing **caput medusa** of small veins draining into a collector sits just above the cavernoma:
+> [!success]- Answer
+> **Cavernous malformation, L cerebellum, + adjacent DVA**
+> - Dark rim, brighter center, **no enhancement** (yellow arrow)
+> - **GRE/SWI**: hemosiderin rim blooms; T2 = popcorn with complete dark ring
+> - Slice above: enhancing **caput medusa** = DVA (red arrow):
 >
 > ![[CR p688 fig2.jpg|420]]
 >
-> 4. **The DVA.** It drains normal brain, so cutting it causes a **venous infarct**.
+> - Spare the **DVA** (drains normal brain → venous infarct if cut)
 >
-> *Images: Core Radiology 2e, p. 688*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/developmental-venous-anomaly-and-cerebral-cavernous-malformation)
+> *CR 2e p688* · [Radiopaedia](https://radiopaedia.org/cases/developmental-venous-anomaly-and-cerebral-cavernous-malformation)
 
-### Case 2
-
-An MRI done for headache shows something in the brainstem. Axial post-contrast T1-weighted image:
+**Case 2.** Axial post-contrast T1.
 
 ![[CR p690 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the finding at the arrow.
-2. What would T2, FLAIR and SWI show?
-3. What is it, and what should you recommend?
+Finding? T2/FLAIR/SWI? Dx and recommendation?
 
-> [!success]- Answer (tap to open)
-> **Capillary telangiectasia of the dorsal pons.**
-> 1. A **faint, fuzzy focus of enhancement** in the pons, with **no mass effect** and no edema.
-> 2. **Nothing on T2 or FLAIR**; **dark on SWI or GRE** (slow flow with deoxyhemoglobin), as on this patient's SWI:
+> [!success]- Answer
+> **Capillary telangiectasia, dorsal pons**
+> - Faint focal enhancement; no mass effect, no edema
+> - T2/FLAIR: invisible; SWI: dark (slow flow, deoxyHb):
 >
 > ![[CR p690 fig1.jpg|420]]
 >
-> 3. A **capillary telangiectasia**, an incidental **"do not touch"** lesion. Don't call it a tumor.
+> - Incidental, **do not touch**; not tumor
 >
-> *Images: Core Radiology 2e, p. 690*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/pontine-capillary-telangiectasia)
+> *CR 2e p690* · [Radiopaedia](https://radiopaedia.org/cases/pontine-capillary-telangiectasia)
 
 ---
 
-## The one idea (about 1 min)
+## Cavernous malformation
 
-These are the three **low-flow** malformations: no shunt, and none of them fills early on an angiogram. Tell them apart by **what they contain** and **how they look on SWI**. A **cavernoma** is blood-filled spaces **with no brain inside**, a "popcorn" ball with a **complete black hemosiderin ring**. A **DVA** is a **normal-functioning vein** with an odd shape, the **caput medusa**. A **capillary telangiectasia** is dilated capillaries **with normal brain in between**, so it is **invisible on T2 and FLAIR** and only shows as faint enhancement and a little darkening on SWI. Two of the three (DVA, telangiectasia) are **"do not touch"** lesions.
+- Vascular hamartoma: blood-filled sinusoids, **no intervening brain**
+- Small real bleeding risk; oozes; **seizures**
+- Often beside **DVA** → DVA ↑ cavernoma bleed risk; DVA itself doesn't bleed
+- Multiple → **familial cerebral cavernous malformation syndrome**
+- **Radiation**-induced
+- CT: round, **hyperdense** (microcalcification)
+- MRI: **popcorn** mixed T1/T2 + **complete hemosiderin rim**, blooms on GRE/SWI; usually no enhancement (± very delayed)
+- Size: single susceptibility dot → giant cystic mass
+- **Occult on CTA and catheter angiography**
+- Giant cavernoma vs hemorrhagic tumor: complete ring + no enhancement
 
 > [!tip] Crack the Core
-> **The classic test trick is a cavernoma with a DVA right beside it.** And if a DVA shows blooming from old blood, there is probably a cavernoma next to it.
+> Popcorn + hemosiderin rim, best on GRE. **Fluid-fluid level** = recent intralesional bleed. Multiple → more common in **Hispanic** families
+
+> [!tip] Crack the Core
+> Classic exam setup: cavernoma + adjacent DVA. Blooming DVA → look for cavernoma beside it
+
+> [!tip] Crack the Core
+> Radiation-induced: cavernomas + capillary telangiectasias. Child with **whole-brain RT for ALL** → new blooming foci on GRE/SWI
 
 ---
 
-## Cavernous malformation (about 4 min)
+## Developmental venous anomaly
 
-### What it is
-
-A **cavernoma** (cavernous angioma) is a **vascular hamartoma** of blood-filled sinusoidal spaces **without normal brain between them**. Its bleeding risk is **small but real**, its course is unpredictable, and it can cause **seizures** without a large bleed.
-
-- **Often next to a DVA.** The nearby DVA **raises the cavernoma's bleeding risk**, but the DVA itself does not bleed.
-- **Multiple cavernomas** mean **familial cerebral cavernous malformation syndrome**.
-- **Radiation** to the brain can induce them.
-
-### Imaging
-
-- **CT:** a round, well-defined, **dense** lesion; the density comes from **microcalcification**.
-- **MRI:** **"popcorn"** with lobulated mixed T1 and T2 signal from blood of different ages, wrapped in a **complete hemosiderin rim** that is dark on T2 and **blooms on GRE/SWI**. Usually **no enhancement**, though very delayed images may show some.
-- Size runs from a **single dot of susceptibility** to a **giant** cystic mass.
-- **Invisible on CTA and catheter angiography.**
-
-A **giant cavernoma** can pass for a bleeding tumor. The **complete hemosiderin ring** and **lack of enhancement** give it away.
-
-> [!tip] Crack the Core
-> **Popcorn with a hemosiderin rim, best on gradient echo.** A **fluid-fluid level** inside means a recent bleed into the lesion. They ooze rather than bleed catastrophically. Multiple lesions are more common in **Hispanic** families.
-
-> [!tip] Crack the Core
-> **Radiation-induced vascular malformations** are cavernomas and capillary telangiectasias. Classic story: a child who had **whole-brain radiation for ALL** now has new **blooming dots on GRE/SWI**.
-
----
-
-## Developmental venous anomaly (about 2 min)
-
-A **DVA** (venous angioma) is an **unusual vein that does the normal job of draining normal brain**. It is a **variant, not a disease**.
-
-- Usually seen only on **post-contrast** or **susceptibility** images.
-- **Small veins converge radially onto one larger collecting vein:** the **caput medusa**.
-- **Do not touch.** Resecting it (or thrombosis of it) gives a **venous infarct**. When a neighboring cavernoma is removed, the **DVA must be spared**.
+- Abnormal vein draining **normal brain**; variant, not disease
+- Seen on post-contrast or SWI
+- Radial small veins → one collector = **caput medusa**
+- **Do not touch**: resection/thrombosis → **venous infarct**; spare during cavernoma resection
 
 ![[CR p689 fig1.jpg|520]]
 
-*Post-contrast T1: a faint curving enhancing vessel in the right frontal white matter (arrows), a DVA. Image: Core Radiology 2e, p. 689.*
+- Post-contrast T1: subtle curvilinear enhancing vessel, R frontal WM (arrows) = DVA
 
 ![[CR p689 fig2.jpg|520]]
 
-*SWI at the same level: a small black dot (arrow) beside it, suggesting a tiny cavernoma next to the DVA. Image: Core Radiology 2e, p. 689.*
+- SWI: susceptibility focus (arrow) → adjacent tiny cavernoma
+
+*CR 2e p689*
 
 > [!tip] Crack the Core
-> **DVA buzzwords: "caput medusa" or "a big tree with many small branches,"** seen in the **venous phase only**. It may have a halo of T2-bright gliosis. **DVAs almost never bleed by themselves**, and resection is a mistake.
+> DVA = **caput medusa** / "tree with many small branches"; **venous phase only**; ± T2-bright gliosis halo; almost never bleeds alone; don't resect
 
 > [!tip] Crack the Core
-> **"Mixed" vascular malformation** is a catch-all, most often a DVA with AV shunting or a DVA with telangiectasia.
+> "Mixed" malformation = catch-all; usually DVA + AV shunting or DVA + telangiectasia
 
 ---
 
-## Capillary telangiectasia (about 1 min)
+## Capillary telangiectasia
 
-An **asymptomatic** lesion of **dilated capillaries with normal brain in between**. Another **"do not touch"** lesion.
-
-- **Post-contrast:** faint, **brush-stroke** enhancement, most often in the **pons**, **no mass effect, no edema**.
-- **GRE/SWI:** often **darkens** (slow flow, deoxyhemoglobin).
-- **T2 and FLAIR:** **invisible**, which separates it from an enhancing tumor.
-- **Angiographically occult**, like a cavernoma.
+- Dilated capillaries **with normal brain between**; asymptomatic; **do not touch**
+- Post-contrast: faint **brush-stroke** enhancement, usually **pons**; no mass effect/edema
+- GRE/SWI: darkens (slow flow, deoxyHb)
+- **T2/FLAIR invisible** → not tumor
+- Angiographically occult
 
 > [!tip] Crack the Core
-> **A single faint, brush-like or stippled enhancing spot in the pons** that darkens on gradient and vanishes on T2/FLAIR is an incidental telangiectasia. Don't call it tumor.
-
----
-
-## Lookalikes (about 2 min)
-
-### The low-flow malformations
-
-Cover the right two columns and name it, then check.
-
-| Image | Diagnosis | What gives it away |
-| --- | --- | --- |
-| ![[CR p688 fig1.jpg\|240]] | **Cavernoma** | Round lesion, **dark rim**, **no enhancement**; popcorn on T2, **blooming rim** on SWI. Occult on angiography. |
-| ![[CR p688 fig2.jpg\|240]] | **DVA** | Enhancing **caput medusa** draining into one collector (arrow). Drains normal brain; leave it alone. |
-| ![[CR p689 fig2.jpg\|240]] | **Tiny cavernoma beside a DVA** | A **single black dot** on SWI (arrow) next to the vein. |
-| ![[CR p690 fig2.jpg\|240]] | **Capillary telangiectasia** | **Faint enhancing focus in the pons**, no mass effect, normal T2/FLAIR. |
-| — | **Radiation-induced cavernomas** | **Many blooming dots** on SWI years after **whole-brain radiation** in childhood. |
-
-*Images: Core Radiology 2e, pp. 688–690.*
-
-### The pair people mix up: cavernoma, telangiectasia or tumor?
+> Single faint brush-like/stippled pontine enhancing spot, dark on GRE, gone on T2/FLAIR = incidental; don't call tumor
 
 | | Cavernoma | Capillary telangiectasia | Enhancing tumor |
 | --- | --- | --- | --- |
-| Normal brain inside | No | **Yes** | — |
-| T2 and FLAIR | Popcorn, mixed signal, dark rim | **Normal (invisible)** | Bright, with edema |
+| Brain inside | No | **Yes** | — |
+| T2/FLAIR | Popcorn, dark rim | **Invisible** | Bright, edema |
 | GRE/SWI | **Strong blooming rim** | Mild darkening | Usually none |
-| Enhancement | None (or very delayed) | **Faint, brush-like** | Solid or ring |
-| Mass effect | Minimal unless it bled | **None** | Yes |
-| Bleeding | Small risk, oozes | Usually not | Depends |
+| Enhancement | None (± very delayed) | **Faint, brush-like** | Solid/ring |
+| Mass effect | Minimal unless bled | **None** | Yes |
+| Bleeding | Small, oozes | Usually not | Variable |
 
 ---
 
-## Check yourself (about 2 min)
+## Lookalikes: low-flow malformations
 
-> [!question]- A popcorn lesion with a complete dark hemosiderin rim on SWI, and an enhancing caput medusa beside it. What is the surgical rule?
-> **Cavernoma with an adjacent DVA.** If the cavernoma comes out, the **DVA must be left alone**.
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| ![[CR p688 fig1.jpg\|240]] | **Cavernoma** | Dark rim, no enhancement; popcorn T2; blooming rim |
+| ![[CR p688 fig2.jpg\|240]] | **DVA** | Enhancing caput medusa → one collector |
+| ![[CR p689 fig2.jpg\|240]] | **Tiny cavernoma beside DVA** | Single black SWI dot next to vein |
+| ![[CR p690 fig2.jpg\|240]] | **Capillary telangiectasia** | Faint pontine enhancement; normal T2/FLAIR |
+| — | **Radiation-induced cavernomas** | Many blooming dots after childhood whole-brain RT |
 
-> [!question]- A faint brush-like enhancing spot in the pons, dark on SWI, invisible on T2 and FLAIR.
-> **Capillary telangiectasia.** Incidental, do not touch, not a tumor.
-
-> [!question]- A teenager treated with whole-brain radiation for leukemia as a child now has many scattered blooming dots on SWI.
-> **Radiation-induced cavernous malformations** (or capillary telangiectasias).
-
-> [!question]- A cavernoma contains a fluid-fluid level. What does that mean?
-> **A recent bleed inside the lesion.**
-
-> [!question]- Several cavernomas in a young adult with a family history of seizures.
-> **Familial cerebral cavernous malformation syndrome.**
-
-> [!question]- Why does a cavernoma look dense on CT?
-> **Microcalcification.**
+*CR 2e pp688–690*
 
 ---
 
-Want more? Read the full [[Neuro - Vascular malformations#4. Cavernous malformation|cavernous malformation]], [[Neuro - Vascular malformations#5. Developmental venous anomaly|DVA]] and [[Neuro - Vascular malformations#6. Capillary telangiectasia|capillary telangiectasia]] sections, or try the [[Neuro - Vascular malformations#7. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Popcorn lesion, complete dark rim on SWI, adjacent caput medusa. Surgical rule?
+> Cavernoma + DVA; preserve the DVA
+
+> [!question]- Faint brush-like pontine enhancement, dark on SWI, invisible on T2/FLAIR?
+> Capillary telangiectasia; leave alone
+
+> [!question]- Teen, childhood whole-brain RT for leukemia, many blooming SWI dots?
+> Radiation-induced cavernomas (± telangiectasias)
+
+> [!question]- Fluid-fluid level in a cavernoma?
+> Recent intralesional bleed
+
+> [!question]- Multiple cavernomas, family history?
+> Familial cerebral cavernous malformation syndrome
+
+> [!question]- Why is a cavernoma dense on CT?
+> Microcalcification

@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-spine]
 ---
 *Chapter 12 · Spine — section 2 of 8*
 
-← [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Extradural lesions|12.3 Extradural lesions]] →
+← [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Intradural extramedullary lesions - Questions|Practice questions]] · [[Spine - Extradural lesions|12.3 Extradural lesions]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Intradural extramedullary lesions|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#21 Cord Pathology|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Spine]] · Index: [[Catalog/CR 12 - Spine Imaging#Intradural extramedullary lesions|Core Rad]] · [[Catalog/CTC2 - Neuro Spine#21 Cord Pathology|CTC]] · Questions: [[Spine - Intradural extramedullary lesions - Questions|Question bank (14)]]
 
 > [!summary] If you remember nothing else
 > - **Intradural extramedullary = CSF cap above and below the mass, and a CSF cleft between the mass and the cord.** Nerve sheath tumors + meningiomas = 90%.
@@ -42,11 +42,11 @@ cssclasses: [textbook, sys-spine]
 
 An **intradural extramedullary** lesion is inside the dura but outside the cord. It usually comes from the nerve roots or the meninges and grows into the subarachnoid space. A subset lives at the **conus, cauda equina, and filum terminale**, which has its own differential.
 
-How to tell you're in this compartment:
+Signs of this compartment:
 - The lesion **pushes the cord away** (displaces or compresses it) instead of expanding it.
 - **CSF widens above and below the lesion** (a "meniscus" or cap), and a **cleft of CSF** may separate the lesion from the cord.
 
-What's here:
+Contents:
 - **Nerve sheath tumors (schwannoma, neurofibroma) and meningioma = 90%** of tumors in this compartment. Which one is "most common" depends on the source.
 - **Leptomeningeal metastases** are less common.
 - In the cauda equina region: **myxopapillary ependymoma** is the most common tumor; paraganglioma is rare but almost always here.
@@ -113,7 +113,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 > Myxopapillary ependymoma: Sagittal T2 (left image), T1 (middle image), and post-contrast T1-weighted (right image) MRI demonstrate a heterogeneously T2 hyperintense, lobulated mass (red arrows) with areas of T2 hypointensity, at the conus medullaris, which avidly enhances. There is enhancing leptomeningeal dissemination along the surface of the more proximal cord (yellow arrows) and along the cauda equina roots (blue arrow). Case courtesy Gregory Wrubel, MD, Brigham and Women's Hospital. <span class="fig-src">Core Radiology, p. 872</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Myxopapillary ependymoma = conus/filum, lumbar spine.** Think of it for any enhancing mass at the conus or filum, especially with hemorrhage and bony scalloping.
+> **Myxopapillary ependymoma = conus/filum, lumbar spine.** Consider it for any enhancing mass at the conus or filum, especially with hemorrhage and bony scalloping.
 
 ### Paraganglioma
 - Rare, and almost exclusively in the **filum terminale / cauda equina**.
@@ -149,7 +149,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 - Repaired soon after birth. A common later complication is **tethered cord**.
 
 > [!pearl] Pearl · Crack the Core
-> **Myelomeningocele (98%)** has the placode protruding above the skin; **myelocele** (rare) has it flush with the skin. Classic distractor: **myelomeningocele is associated with Chiari II; lipomyelomeningocele is NOT.** Lipomyelocele/lipomyelomeningocele (a fatty mass above the gluteal crease) are essentially **always tethered**.
+> **Myelomeningocele (98%)** has the placode protruding above the skin; **myelocele** (rare) has it flush with the skin. **Myelomeningocele is associated with Chiari II; lipomyelomeningocele is NOT.** Lipomyelocele/lipomyelomeningocele (a fatty mass above the gluteal crease) are essentially **always tethered**.
 
 ### Split cord malformation (diastematomyelia)
 - A segment of cord is split in two.
@@ -172,7 +172,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 - **Infants of diabetic mothers** are at higher risk.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Caudal regression: maternal diabetes, a blunt high-terminating cord, and a "shield sign" from the iliac bones meeting without a sacrum.** Associations: **VACTERL** and the **Currarino triad** (anterior sacral meningocele, anorectal malformation, sacrococcygeal defect with a scimitar sacrum). The Currarino meningocele is **anterior**, not posterior; that's the trap.
+> **Caudal regression: maternal diabetes, a blunt high-terminating cord, and a "shield sign" from the iliac bones meeting without a sacrum.** Associations: **VACTERL** and the **Currarino triad** (anterior sacral meningocele, anorectal malformation, sacrococcygeal defect with a scimitar sacrum). The Currarino meningocele is **anterior**, not posterior.
 
 ### Tethered cord syndrome
 - A **clinical** syndrome (back and leg pain, spasticity, decreased leg sensation, bladder dysfunction) from traction on the caudal cord.
@@ -185,7 +185,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 > Tethered cord with a lipoma: sagittal and axial T2 MRI show a low-lying cord attached to a fat-signal mass (arrows), the classic picture. <span class="fig-src">Crack the Core, p. 256</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Screening trivia:** anal atresia means high risk of occult cord problems, so screen. **High dimples (above the gluteal crease) get screened; low dimples (below it) don't**, since they never reach the canal. The likely question: "Which of the following does NOT get screened?" → the low dimple. The conus normally ends around **L1**.
+> **Screening:** anal atresia means high risk of occult cord problems, so screen. **High dimples (above the gluteal crease) get screened; low dimples (below it) don't**, since they never reach the canal. The conus normally ends around **L1**.
 
 ### Spinal lipomas
 - Congenital, non-neoplastic fat along the **dorsal midline canal**, usually intradural, sometimes with extradural parts.
@@ -233,7 +233,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 - In the spine, **more often acquired than congenital**: skin cells implanted in the subarachnoid space during a **lumbar puncture**.
 - Usually intradural extramedullary, rarely intramedullary.
 - Looks like a simple cyst on routine sequences (T1 dark, T2 bright), maybe a faint rim of enhancement; occasionally T1 bright if proteinaceous.
-- **Restricted diffusion** gives it away, as with epidermoids anywhere.
+- **Restricted diffusion**, as with epidermoids anywhere.
 
 > [!figure|panels] Figure 109.7
 > ![[CR p876 fig2.jpg|520]] ![[CR p876 fig1 crop.jpg|520]]
@@ -251,7 +251,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 
 ### Arachnoid cyst
 - A CSF collection, usually intradural (occasionally extradural). Congenital or secondary to trauma, surgery, or inflammation.
-- **Follows CSF on every sequence**, so the walls are hard to see. **Displacement of the cord or a broad impression on it** should make you look for cyst walls.
+- **Follows CSF on every sequence**, so the walls are hard to see. **Displacement of the cord or a broad impression on it** → look for cyst walls.
 - Like webs, most are **dorsal to the thoracic cord**.
 
 > [!figure|panels] Figure 109.8
@@ -273,7 +273,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 ### Neurenteric cyst
 - Rare; heterotopic **endodermal (gut) tissue**. Most often **cervical, ventral to the cord**.
 - Non-enhancing; T1 iso to slightly bright (protein), T2 bright.
-- **Vertebral body anomalies at the same level** are common and are the clue.
+- **Vertebral body anomalies at the same level** are common.
 
 ### Spinal cord herniation
 - The cord **plugs through a dural defect**, almost always **ventrally in the thoracic spine**, causing myelopathy.
@@ -323,7 +323,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 - MRI: **smooth enhancement and thickening of the cauda equina roots.**
 
 > [!nextstep] Next step · Crack the Core
-> **Know: enhancing cauda equina roots.** Less likely trivia: the **anterior (motor) roots enhance more than the posterior ones**, and the **facial nerve** is the most commonly affected cranial nerve. GBS can also follow surgery or occur with lymphoma or lupus.
+> **Enhancing cauda equina roots.** Also: the **anterior (motor) roots enhance more than the posterior ones**, and the **facial nerve** is the most commonly affected cranial nerve. GBS can also follow surgery or occur with lymphoma or lupus.
 
 ### Chronic inflammatory demyelinating polyneuropathy (CIDP)
 - Acquired, immune-mediated; **symmetric proximal and distal sensorimotor** deficits that progress or relapse over **months**.
@@ -375,4 +375,4 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 
 ---
 
-← [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Extradural lesions|12.3 Extradural lesions]] →
+← [[Spine - Intramedullary lesions|12.1 Intramedullary lesions]] · [[Textbook/index|Contents]] · [[Textbook/12 Spine/index|Chapter 12]] · [[Spine - Intradural extramedullary lesions - Questions|Practice questions]] · [[Spine - Extradural lesions|12.3 Extradural lesions]] →

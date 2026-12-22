@@ -7,127 +7,123 @@ id: M263
 system: Head & Neck
 topics: ["Approach to facial fractures", "Frontal sinus fractures and orbital fractures"]
 parts: [B250, B251]
-minutes: 12
+minutes: 8
 knowledge: "[[Head & Neck - Face]]"
 done: false
 tags: [radiology/session, radiology/head-neck]
 ---
 
-# Head & Neck: Facial fracture patterns, frontal sinus, and orbital fractures
+# Head & Neck: Facial fracture patterns, frontal sinus, orbital fractures
 
-⏱ about 12 minutes · Session 125 of 398 · Fri Jun 4, 2027 · Full notes: [[Head & Neck - Face#1. Approach to facial fractures|Approach to facial fractures]] · [[Head & Neck - Face#2. Frontal sinus fractures|Frontal sinus fractures]] · [[Head & Neck - Face#3. Orbital fractures|Orbital fractures]]
+Session 125 of 398 · Fri Jun 4, 2027 · ~8 min · Notes: [[Head & Neck - Face#1. Approach to facial fractures|Approach to facial fractures]] · [[Head & Neck - Face#2. Frontal sinus fractures|Frontal sinus fractures]] · [[Head & Neck - Face#3. Orbital fractures|Orbital fractures]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-## The one idea (about 2 min)
-
-**Report patterns, not a shopping list of bones**, and remember that **each wall you break has its own consequence**. A face CT with a dozen broken walls is easier to read, and far more useful to the surgeon, when you sort the breaks into a few **regional patterns**. The surgeon is thinking about **form** (width, projection, height of the face) and **function** (bite, eye position, sinus drainage, keeping CSF in).
-
-For every pattern, say:
-- How **displaced** it is
-- How **comminuted** it is
-- Whether there is **bone loss**
-- The pattern's special worry: the **medial canthal tendon** (NOE), the **frontal recess** (frontal sinus), the **bite** (Le Fort, mandible)
-
-> [!tip] Crack the Core
-> **The nasal bones are the most commonly broken facial bones**, but the **most common fracture pattern is the ZMC ("tripod")**: zygoma, inferior orbit and lateral orbit.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Approach to facial fractures (about 3 min)
+## Approach to facial fractures
 
-Use **multiplanar reformats plus 3D volume rendering**. A fracture touching all three thirds of the face (frontal bone, midface and mandible) is **panfacial**.
+- Report **regional patterns**, not lists of bones
+- Surgeon cares about form (width, projection, height) + function (occlusion, eye position, sinus drainage, CSF containment)
+- Per pattern: displacement, comminution, bone loss, region-specific concern
+  - NOE → medial canthal tendon
+  - Frontal sinus → frontal recess
+  - Le Fort, mandible → occlusion
+- **MPR + 3D volume rendering** = best for diagnosis and planning
+- **Panfacial** = all three thirds (frontal bone, midface, mandible)
 
 ![[CR p785 fig1.jpg|520]]
 
-One skull, six colors: frontal sinus (blue), nasoseptal (purple), NOE (red), ZMC (yellow, on the image's right), Le Fort lines (green), mandible (pink).
+- Frontal sinus (blue), nasoseptal (purple), NOE (red), ZMC (yellow), Le Fort (green), mandible (pink)
 
-### The six patterns
+*CR 2e p785*
 
-Cover the right column and recall the key worry for each, then check.
+| Pattern | Key report items |
+| --- | --- |
+| **Frontal sinus** | Anterior vs posterior table; frontal recess |
+| **Nasoseptal** | Nasal bones, septum; septal hematoma → saddle nose |
+| **NOE** | Central fragment (medial canthal tendon); telecanthus |
+| **ZMC** | Four zygoma sutures; zygomaticosphenoid = alignment landmark |
+| **Le Fort** | Pterygoid plates always broken |
+| **Mandible** | Ring → look for second fracture |
 
-| Image | Pattern | What to look for and report |
+> [!tip] Crack the Core
+> Most common facial fracture = **nasal bone**; most common pattern = **ZMC (tripod)**: zygoma, inferior orbit, lateral orbit
+
+> [!tip] Crack the Core
+> Intact pterygoid plates → not Le Fort
+
+---
+
+## Frontal sinus fractures
+
+- Management: which part broken (anterior table, posterior table, frontal recess), displacement, comminution
+- **Anterior table** → cosmetic (forehead contour)
+- **Posterior table** → almost always with anterior; opens to anterior cranial fossa → **CSF leak, meningitis, abscess**
+- **Frontal recess** disrupted → no drainage → **mucocele/mucopyocele** (may be years later)
+
+> [!tip] Crack the Core
+> Post-traumatic mucocele: scarred outflow tract (usually NOE); "airless, expanded sinus"; T1 bright, thin rim enhancement (tumor = solid enhancement); frontal sinus most common site
+
+> [!tip] Crack the Core
+> CSF leak most common from **anterior skull base**; recurrent bacterial meningitis → occult leak
+
+---
+
+## Orbital fractures
+
+- Rim fracture → part of a larger pattern (NOE, ZMC, Le Fort II/III)
+- **Blowout**: wall broken, **rim spared**, wall displaced outward, orbital volume ↑
+  - Floor > medial wall (lamina papyracea)
+  - Large (> ~2 cm² defect or > 1.5 mL herniated) → late enophthalmos → favors repair
+- **Trapdoor**: child (elastic bone); fragment hinges down and snaps back → pinches fat/**inferior rectus** → necrosis risk; can look tiny on CT
+- **Entrapment = clinical** (limited upgaze, pain, oculocardiac reflex); CT: describe herniated tissue
+
+| | Blowout | Trapdoor |
 | --- | --- | --- |
-| — | **Frontal sinus** | Which **table** (anterior = cosmetic, posterior = CSF leak and infection) and whether the **frontal recess** is disrupted (mucocele later). |
-| — | **Nasoseptal** | Nasal bones, frontal processes of the maxillae, septum; watch for **septal hematoma**. |
-| — | **NOE** | Medial orbital walls plus nose; the **central fragment** holding the medial canthal tendon; telecanthus. |
-| — | **ZMC** | All four zygoma attachments; check the **zygomaticosphenoid suture** for alignment. |
-| — | **Le Fort** | **Pterygoid plates always broken**; type by the unique front landmark. |
-
-The sixth pattern, the **mandible**, is a ring: find one break and **look for a second**.
+| Patient | Usually adult | Usually child |
+| Fragment | Displaced, stays out | Hinges, snaps back |
+| CT | Obvious defect, fat herniation | Subtle; tissue in narrow gap |
+| Worry | Late enophthalmos | IR entrapment/necrosis (urgent) |
 
 > [!tip] Crack the Core
-> If the pterygoid plates are intact, **it isn't a Le Fort fracture**.
+> Inferior rim + floor + plates → Le Fort II; bilateral lateral orbital wall + arch + plates → Le Fort III; unilateral detached zygoma → ZMC
 
 ---
 
-## Frontal sinus fractures (about 2 min)
+## Lookalikes: orbital floor
 
-The first pattern on the list, wall by wall:
-
-- **Anterior table:** a forehead contour (cosmetic) problem.
-- **Posterior table:** nearly always with an anterior table break; it opens the sinus to the anterior cranial fossa, so think **CSF leak, meningitis and abscess**.
-- **Frontal recess** (frontonasal outflow): if it is disrupted, the sinus can't drain, setting up a **mucocele or mucopyocele**, sometimes years later.
-
-> [!tip] Crack the Core
-> A **post-traumatic mucocele** follows scarring of the frontal sinus outflow tract, usually from an NOE fracture. The buzzword is an **airless, expanded sinus**. Mucoceles are typically **T1 bright with thin rim enhancement**; tumors enhance solidly.
-
-> [!tip] Crack the Core
-> **CSF leaks** can come from any facial, sinus or skull base fracture, but the **anterior skull base** is the commonest source. **Recurrent bacterial meningitis** in a stem should make you hunt for an occult leak.
-
----
-
-## Orbital fractures (about 2 min)
-
-- A broken **rim** usually belongs to a bigger pattern (NOE, ZMC, Le Fort II or III).
-- A **blowout** breaks a wall but **spares the rim**, pushing the wall outward. The **floor** is the commonest wall, then the **medial wall** (lamina papyracea).
-
-### Entrapment is a clinical call
-
-A trapped inferior rectus can **necrose**, so a trapdoor fracture is urgent. But **entrapment is diagnosed at the bedside** (limited upgaze, pain, sometimes an oculocardiac reflex). On CT, **describe the tissue caught in the gap** rather than declaring entrapment.
-
----
-
-## Lookalikes (about 2 min)
-
-### Two floor fractures
-
-Cover the right two columns and name the fracture, then check.
-
-| Image | Fracture | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Blowout** | Usually an adult. The fragment is pushed out and **stays out**; obvious defect with herniated fat. Worry about **late enophthalmos** if large. |
-| — | **Trapdoor** | Usually a **child** (springy bone). The fragment hinges down and **snaps back**, pinching fat or the **inferior rectus**. Can look tiny on CT. |
-| — | **Large blowout** | Defect **over about 2 cm²** or **more than 1.5 mL** of orbital contents herniated: predicts visible enophthalmos once swelling settles, which pushes toward repair. |
+| — | **Blowout** | Adult; fragment stays out; obvious defect |
+| — | **Trapdoor** | Child; snaps back; inferior rectus pinched |
+| — | **Large blowout** | > 2 cm² or > 1.5 mL herniated → enophthalmos |
 
-### The pair people mix up, ZMC vs Le Fort III
+## Lookalikes: ZMC vs Le Fort III
 
-Both break the **zygomatic arch and lateral orbital wall**. A ZMC is usually **one-sided** and does **not need the pterygoid plates**. Le Fort III is usually **bilateral**, crosses the **nasal bridge and medial orbits**, and always breaks the **plates**.
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- What is the most common facial fracture, and what is the most common fracture pattern?
-> **Nasal bone fracture**; **ZMC (tripod)** is the most common pattern.
-
-> [!question]- What makes a facial fracture "panfacial"?
-> It involves **all three thirds**: the frontal bone, the midface and the mandible.
-
-> [!question]- Which CT displays help most for diagnosis and surgical planning?
-> **Multiplanar reformats together with 3D volume-rendered images.**
-
-> [!question]- A frontal sinus fracture involves both tables and the frontal recess. Which two complications do you mention?
-> **CSF leak with intracranial infection** (posterior table) and **mucocele or mucopyocele** (blocked recess).
-
-> [!question]- A 9-year-old hit by a ball can't look up. CT shows a small, barely displaced floor fracture with a sliver of inferior rectus caught in it. Name it, and is it urgent?
-> **Trapdoor fracture**, and **yes**: the trapped muscle can die. Describe the trapped tissue; entrapment itself is clinical.
-
-> [!question]- What size of orbital floor defect predicts noticeable late enophthalmos?
-> **More than about 2 cm²** (or over 1.5 mL of herniated contents).
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **ZMC** | Usually unilateral; pterygoid plates not required |
+| — | **Le Fort III** | Usually bilateral; pterygoid plates always broken |
 
 ---
 
-Want more? Read the full [[Head & Neck - Face#1. Approach to facial fractures|approach]], [[Head & Neck - Face#2. Frontal sinus fractures|frontal sinus]] and [[Head & Neck - Face#3. Orbital fractures|orbital fractures]] sections, or go on to [[Head & Neck - Face#4. Naso-orbito-ethmoid and nasoseptal fractures|NOE and nasoseptal fractures]].
+## Check yourself
+
+> [!question]- Most common facial fracture vs most common pattern?
+> Nasal bone; ZMC (tripod)
+
+> [!question]- Panfacial definition?
+> All three thirds: frontal bone, midface, mandible
+
+> [!question]- Most helpful CT displays?
+> MPR + 3D volume rendering
+
+> [!question]- Both tables + frontal recess broken: two complications?
+> CSF leak/intracranial infection; mucocele/mucopyocele
+
+> [!question]- 9-year-old, can't look up; small floor fracture with sliver of IR caught?
+> Trapdoor fracture; urgent (describe trapped tissue; entrapment is clinical)
+
+> [!question]- Floor defect size predicting enophthalmos?
+> Over ~2 cm² (or over 1.5 mL herniated)

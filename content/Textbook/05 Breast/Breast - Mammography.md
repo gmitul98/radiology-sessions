@@ -83,14 +83,12 @@ The technologist can add views to get all the fibroglandular tissue in:
 - **Cleavage view (CV):** the medial tissue of both breasts.
 - **Exaggerated CC (XCC):** pulls lateral (XCCL) or medial (XCCM) tissue onto the detector.
 
-Each view has a blind spot. The medial breast can fall off the MLO, and the inferior posterior breast can fall off the CC:
+The medial breast can fall off the MLO, and the inferior posterior breast can fall off the CC:
 
 > [!figure] Figure 37.1
 > ![[CTC2 p464 d1 crop.jpg|520]]
 >
 > Areas that may be seen on only one view: the inferior posterior breast can be excluded from the CC view, and the medial breast can be excluded from the MLO view. <span class="fig-src">Crack the Core, p. 464</span>
-
-Cancers also like to hide where there is normally no dense tissue to draw the eye:
 
 > [!figure] Figure 37.2
 > ![[CTC2 p454 d1.jpg|520]]
@@ -117,7 +115,7 @@ Cancers also like to hide where there is normally no dense tissue to draw the ey
 > Adequate CC: the nipple must be in profile and pointing straight ahead (medial or lateral pointing is unacceptable). The PNL on the CC must be within 1 cm of the PNL on the MLO (e.g., MLO 10 cm → CC at least 9 cm). <span class="fig-src">Crack the Core, p. 460</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Camel nose** is the buzzword for an MLO where the breast wasn't pulled "up and out" and sags. The inframammary fold should be visible, and a **relaxed, convex pectoralis** shows more tissue than a tense, concave one. If posterior lateral coverage on the CC is inadequate, the next step is an **XCCL**.
+> **Camel nose:** an MLO where the breast wasn't pulled "up and out" and sags. The inframammary fold should be visible, and a **relaxed, convex pectoralis** shows more tissue than a tense, concave one. If posterior lateral coverage on the CC is inadequate, the next step is an **XCCL**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **LMO instead of MLO** for women with **kyphosis, pectus excavatum, or a medial pacemaker or central line**.
@@ -323,7 +321,7 @@ Caused by **secretory disease (plasma cell mastitis)**, a benign inflammatory pr
 > Secretory calcifications: large, rod-like, sometimes lucent-centered calcifications oriented toward the nipple (arrows). <span class="fig-src">Crack the Core, p. 474</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Secretory calcification buzzwords:** "**cigar-shaped with a lucent center**," "**dashes but no dots**," usually **bilateral**, appearing **10–20 years after menopause**. Don't call them in a premenopausal woman.
+> **Secretory calcifications:** "**cigar-shaped with a lucent center**," "**dashes but no dots**," usually **bilateral**, appearing **10–20 years after menopause**. Don't call them in a premenopausal woman.
 
 ### Coarse "popcorn" calcifications
 From an **involuting (hyalinizing) fibroadenoma**. Not every fibroadenoma calcifies; when one does, the calcification **starts at the periphery** and coalesces into chunky popcorn. Early on, the small calcifications can look suspicious and lead to biopsy; classic popcorn is diagnostic.
@@ -347,7 +345,7 @@ From an **involuting (hyalinizing) fibroadenoma**. Not every fibroadenoma calcif
 > Milk of calcium: round smudgy dots on the CC become a flat, curved-bottom line ("teacup") on the ML view. <span class="fig-src">Crack the Core, p. 475</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Milk of calcium shows up on a test only two ways:** "what is it?" (CC then ML) or "what is it due to?" (**fibrocystic change**, fluid in a lobule). **Trick: "no calcifications on the biopsy"**: the crystals may only show up when the pathologist looks under **polarized light** (birefringence).
+> **Milk of calcium** is due to **fibrocystic change** (fluid in a lobule). **"No calcifications on the biopsy"**: the crystals may only show up when the pathologist looks under **polarized light** (birefringence).
 
 ### Suture calcifications
 Calcium on suture material, usually **after radiation**. Uncommon now because of modern surgical technique.
@@ -409,7 +407,7 @@ Too small or hazy to see their shape ("powdered sugar"; you can't count them).
 **Highly suspicious.** The branching pattern means calcium filling the lumen of a duct involved by **DCIS** ("casting"). **Fine linear branching in a segmental distribution = BI-RADS 5.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Highest suspicion" question:** if **fine linear branching** is a choice, pick it. If it isn't, pick **fine pleomorphic** over coarse heterogeneous or amorphous.
+> **Highest suspicion:** **fine linear branching**, then **fine pleomorphic**, over coarse heterogeneous or amorphous.
 
 <div class="tbl-cap"><b>Table 37.3</b></div>
 
@@ -440,8 +438,6 @@ Distribution can matter as much as morphology. A suspicious morphology in a "ben
 > ![[CTC2 p473 d1.jpg|520]]
 >
 > Calcification distributions, from most to least worrying: segmental, linear, grouped, regional, scattered/diffuse. <span class="fig-src">Crack the Core, p. 473</span>
-
-The whole lexicon on one page:
 
 > [!figure] Figure 37.26
 > ![[CR p389 fig1.jpg|520]]
@@ -507,7 +503,7 @@ A focal asymmetry that is **new or bigger**. It is **suspicious**: cancer in abo
 > Developing asymmetry: the current CC view (first image) shows a subtle new focal asymmetry (circle) in the lower inner breast, best appreciated against the prior year's CC (second image). The current MLO (third image) shows the same new asymmetry (circle) compared with the prior year's MLO (fourth image). Ultrasound (not shown) found an irregular shadowing mass. <span class="fig-src">Core Radiology, p. 392</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A new or enlarging asymmetry can't be BI-RADS 3.** And remember: **ILC** often appears as a one-view asymmetry that grows slowly.
+> **A new or enlarging asymmetry can't be BI-RADS 3.** **ILC** often appears as a one-view asymmetry that grows slowly.
 
 ### Architectural distortion
 **Lines radiating to a central point with no visible mass**, tethering and pulling in the tissue. **Suspicious for cancer.** Differential:
@@ -528,7 +524,7 @@ With no history of surgery or trauma, **biopsy**.
 >
 > Patient B: a single tomosynthesis slice shows architectural distortion (circle); biopsy showed invasive ductal carcinoma. <span class="fig-src">Core Radiology, p. 393</span>
 
-The main thing to separate distortion from is summation of normal structures. True distortion converges on a point; summation lines just cross:
+Distortion vs summation of normal structures: true distortion converges on a point; summation lines just cross:
 
 > [!figure] Figure 37.34
 > ![[CTC2 p489 d1.jpg|520]]

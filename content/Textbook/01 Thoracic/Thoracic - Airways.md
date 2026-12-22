@@ -52,7 +52,7 @@ Because cartilage lives only in the front and sides, **diseases of cartilage spa
 - **Hilar/mediastinal nodes or perilymphatic nodules** → **sarcoidosis**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Three questions for any tracheal disease: (1) Is the posterior membrane involved? (2) Is it focal or diffuse? (3) Is there calcification?** Those three answers sort almost every exam case.
+> **Three questions for any tracheal disease: (1) Is the posterior membrane involved? (2) Is it focal or diffuse? (3) Is there calcification?**
 
 ### Relapsing polychondritis
 A multisystem disease of **recurrent cartilage inflammation**: nose, ears, joints, larynx, trachea, and bronchi. The airway is involved in about **50%**, most often the **larynx and subglottic trachea**. Typically **middle-aged women**.
@@ -61,7 +61,7 @@ A multisystem disease of **recurrent cartilage inflammation**: nose, ears, joint
 - **Tracheomalacia** (expiratory collapse) is common.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Recurrent pneumonia is the most common cause of death** in relapsing polychondritis. Expect a stem mentioning ear or nose cartilage inflammation (cauliflower ear, saddle nose).
+> **Recurrent pneumonia is the most common cause of death** in relapsing polychondritis. Look for ear or nose cartilage inflammation (cauliflower ear, saddle nose).
 
 ### Tracheobronchopathia osteochondroplastica (TPO)
 A benign condition with **multiple submucosal osteocartilaginous nodules** along the tracheal walls. They look like **coarse calcified nodules**, and, because they come from cartilage, they **spare the posterior membrane**. CTC: typically **men over 50**.
@@ -161,7 +161,7 @@ Tracheal sarcoid is rare and usually seen in advanced disease. Appearance ranges
 **Primary ciliary dyskinesia.** Cilia don't beat, so secretions aren't cleared: **lower-lobe bronchiectasis**, chronic sinusitis from early childhood, mastoid effusions with conductive hearing loss, and infertility.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Only about 50% of primary ciliary dyskinesia patients have Kartagener syndrome** (situs inversus + sinusitis + bronchiectasis). That number is a favorite trivia question.
+> **Only about 50% of primary ciliary dyskinesia patients have Kartagener syndrome** (situs inversus + sinusitis + bronchiectasis).
 
 <div class="tbl-cap"><b>Table 9.2</b></div>
 
@@ -245,7 +245,7 @@ A relatively **low-grade** malignancy, usually in patients in their **40s** (a d
 > Endobronchial carcinoid: chest radiograph (left image) shows right lower lobe atelectasis and volume loss (arrows). Axial contrast-enhanced CT (right image) shows a mildly enhancing, well-circumscribed endobronchial mass (arrow) in the right mainstem bronchus just distal to the carina. <span class="fig-src">Core Radiology, p. 88</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Carcinoid: no smoking link (for multiple choice), hemoptysis because it is vascular, and up to ~25% are cold on FDG PET.** Typical carcinoids are central and within the airway; atypical ones are bigger and more peripheral.
+> **Carcinoid: no smoking link, hemoptysis because it is vascular, and up to ~25% are cold on FDG PET.** Typical carcinoids are central and within the airway; atypical ones are bigger and more peripheral.
 
 ### Mucoepidermoid carcinoma
 A rare tumor of the small **salivary-type glands** lining the tracheobronchial tree, in **younger patients than ACC**. It is a **round or oval endobronchial mass indistinguishable from carcinoid**.
@@ -274,7 +274,7 @@ The most common primaries to metastasize to the central airways are **breast, re
 | | SCC | Adenoid cystic | Carcinoid | Mucoepidermoid |
 | --- | --- | --- | --- | --- |
 | Age | Older (60s) | **40s** | Younger to middle age | **Youngest** |
-| Smoking | **Yes** | No | No (for the exam) | No |
+| Smoking | **Yes** | No | No | No |
 | Location | Trachea (lower), proximal bronchi | Trachea (upper), main bronchi | **Beyond the carina** | Bronchi |
 | Look | Polypoid intraluminal mass | **Submucosal**, circumferential, long segment | Enhancing endobronchial mass, ± calcium, iceberg | Round endobronchial mass, like carcinoid |
 
@@ -344,7 +344,7 @@ The full centrilobular / panlobular / paraseptal / cyst comparison table is in t
 
 Core Radiology covers small-airway patterns (tree-in-bud, mosaic attenuation) in Patterns of lung disease; CTC groups them with the airways. The essentials:
 - **Bronchiolitis** is small-airway inflammation: infectious (viral, kids) or inflammatory (RB-ILD in smokers, asthma).
-- **Air trapping** (lobules that stay lucent on expiration) can only be called on an **expiratory** scan. For the exam think **bronchiolitis obliterans after lung transplant** or **asthma/bronchiolitis**.
+- **Air trapping** (lobules that stay lucent on expiration) can only be called on an **expiratory** scan. Think **bronchiolitis obliterans after lung transplant** or **asthma/bronchiolitis**.
 - **Tree-in-bud** = dilated, impacted centrilobular airways **5–10 mm from the pleura**; usually infection.
 - **Follicular bronchiolitis:** lymphoid hyperplasia in **RA and Sjögren**; centrilobular ground glass nodules with some bronchial dilation, lower lobes.
 - **Constrictive bronchiolitis:** granulation tissue plugs the bronchioles after viral illness, transplant, drugs, or inhalation injury; also seen with **DIPNECH**. **Air trapping** on expiration. It underlies **Swyer-James** hyperlucent lung.
@@ -381,7 +381,7 @@ Core Radiology covers small-airway patterns (tree-in-bud, mosaic attenuation) in
 > **Mounier-Kuhn (tracheobronchomegaly).**
 
 > [!question]- A woman with breast cancer develops an enhancing mass in the right mainstem bronchus.
-> **Endobronchial metastasis** ("BReTh Lung": breast, renal, thyroid, lung). Remember that direct invasion from an adjacent tumor is more common.
+> **Endobronchial metastasis** ("BReTh Lung": breast, renal, thyroid, lung). Direct invasion from an adjacent tumor is more common.
 
 > [!question]- A 40-year-old never-smoker has basal-predominant panlobular emphysema.
 > **Alpha-1 antitrypsin deficiency.**

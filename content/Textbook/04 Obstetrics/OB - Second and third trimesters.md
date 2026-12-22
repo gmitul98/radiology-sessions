@@ -146,7 +146,7 @@ Used to look for acute and chronic hypoxia. Five components, 2 points each (norm
 ### Macrosomia (CTC)
 A fetus above the **90th percentile**. The most common cause is **maternal diabetes** (usually gestational). Risks are **shoulder dystocia and brachial plexus injury** at delivery, and neonatal hypoglycemia and meconium aspiration afterward. Mothers with long-standing type 1 diabetes can instead have **small** babies, from placental microvascular disease.
 
-**Erb palsy** is an upper brachial plexus (C5–C6) injury, classically from shoulder dystocia. Years later, a **hypoplastic humeral head and glenoid** in a child should make you think of it.
+**Erb palsy** is an upper brachial plexus (C5–C6) injury, classically from shoulder dystocia. Years later, a **hypoplastic humeral head and glenoid** in a child suggests it.
 
 > [!figure] Figure 34.5
 > ![[CTC1 p453 d1.jpg|520]]
@@ -200,7 +200,7 @@ Always assess fluid subjectively first. The options are: subjective only, the **
 - **Crack the Core** uses fixed numbers: **normal AFI 5–20; oligohydramnios <5 cm; polyhydramnios >20 cm or a single pocket >8 cm.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Oligo = "not peeing enough" (bad kidneys). Poly = "not drinking enough" (bad swallowing or GI tract).** A common real-world cause of too much fluid is **gestational diabetes**.
+> **Oligo = "not peeing enough" (bad kidneys). Poly = "not drinking enough" (bad swallowing or GI tract).** A common cause of polyhydramnios is **gestational diabetes**.
 
 ### Oligohydramnios
 - Most often from **IUGR (placental insufficiency) with a structurally normal fetus**.
@@ -248,7 +248,7 @@ A **short cervix is a risk factor for preterm delivery**. Measure it transvagina
 > Short cervix: transvaginal grayscale ultrasound (top image) shows a shortened cervix (calipers) measuring 2.2 cm with U-shaped funneling (yellow arrows). The bottom image, taken at a different time during the same scan, shows false elongation of the cervix due to uterine contraction. Note the cerclage wire with posterior acoustic shadowing (red arrows). <span class="fig-src">Core Radiology, p. 341</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Incompetent cervix"** = a shortened cervix with a high risk of preterm delivery; CTC's number is **<2.5 cm**. Remember to look with an **empty bladder**, since a full bladder makes the cervix look longer than it is.
+> **"Incompetent cervix"** = a shortened cervix with a high risk of preterm delivery; CTC's number is **<2.5 cm**. Look with an **empty bladder**, since a full bladder makes the cervix look longer than it is.
 
 ---
 
@@ -280,7 +280,7 @@ Seen in about **1%** of pregnancies, usually with the **left artery missing**. I
 > Two-vessel cord: on color Doppler only one artery runs alongside the fetal bladder (normally there is one on each side). <span class="fig-src">Crack the Core, p. 454</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Two ways they'll show a two-vessel cord:** a single vessel running beside the bladder on Doppler, or a cross-section of the cord with only two vessels.
+> **Two-vessel cord appearances:** a single vessel running beside the bladder on Doppler, or a cross-section of the cord with only two vessels.
 
 ### Marginal and velamentous cord insertion
 - **Marginal insertion:** the cord inserts at the **edge** of the placenta (CTC: within 2 cm of the margin).
@@ -304,7 +304,7 @@ The grayscale image can look normal, so put **color Doppler over the cervix**, t
 > Vasa previa: grayscale ultrasound (top image) in the region of the fetal head and cervix shows the endocervical canal (yellow arrows) and looks normal. Color Doppler (bottom image) shows a placental vessel (red arrow) crossing the internal cervical os. Spectral Doppler (not shown) confirmed a fetal arterial vessel. <span class="fig-src">Core Radiology, p. 343</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Vasa previa is more common with twins, velamentous insertion, and bilobed or succenturiate placentas.** The test-taking move is to look at the os with color Doppler.
+> **Vasa previa is more common with twins, velamentous insertion, and bilobed or succenturiate placentas.**
 
 ### Other cord findings (CTC)
 - **Nuchal cord:** cord wrapped around the fetal neck; matters at delivery.
@@ -460,7 +460,7 @@ Singleton growth charts work in the first and second trimester but not the third
 - This imbalance is called **TOPS** (twin oligohydramnios–polyhydramnios sequence).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword: "stuck twin" = TTTS.** Somewhat counterintuitively, the big recipient twin often does worse (hydrops) than the small donor.
+> **Buzzword: "stuck twin" = TTTS.** The big recipient twin often does worse (hydrops) than the small donor.
 
 ### Twin reversed arterial perfusion (TRAP)
 An extreme form: the **acardiac twin** (usually a malformed mass of lower body and legs with no heart or upper body) is perfused backward through the cord by the normal **pump twin**. Doppler shows **umbilical arterial flow going toward the acardiac twin**. The acardiac twin always dies; the pump twin can fail from the workload, especially if the acardiac twin is large (>70% of the pump twin's weight).
@@ -498,7 +498,7 @@ A fluid-overload state defined by **at least two** of: **ascites, pleural effusi
 > Hydrops: body wall edema (left), pleural effusions surrounding the heart (middle), and ascites (right). <span class="fig-src">Crack the Core, p. 461</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> A sneaky way to show hydrops is a **thick placenta (>4–5 cm, "placentomegaly")** rather than the fluid collections themselves.
+> Hydrops can present as a **thick placenta (>4–5 cm, "placentomegaly")** rather than the fluid collections themselves.
 
 ### Immune hydrops
 Fetal **hemolytic anemia** from maternal antibodies against fetal red cell antigens, by far most often **Rh**. **Good prognosis** with intrauterine or peripartum transfusion. The **MCA peak systolic velocity rises** with fetal anemia.
@@ -607,7 +607,7 @@ The differential includes two lesions with an **excellent prognosis when isolate
 > Normal comparison: a bilobed cerebellum, a normal cavum septum pellucidum, and normally curved frontal bones. <span class="fig-src">Crack the Core, p. 463</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The lemon sign only lasts through the second trimester** (the brain grows enough to round out the skull). **The banana sign persists into the third trimester** and is more sensitive and specific. Hydrocephalus in Chiari II shows up later and only when severe. Step 1 link: **not enough folate**.
+> **The lemon sign only lasts through the second trimester** (the brain grows enough to round out the skull). **The banana sign persists into the third trimester** and is more sensitive and specific. Hydrocephalus in Chiari II shows up later and only when severe. Linked to **folate deficiency**.
 
 <div class="tbl-cap"><b>Table 34.12</b></div>
 
@@ -682,7 +682,7 @@ The **CSP should always be seen** in a normal second-trimester fetus. If it isn'
 > Choroid plexus cyst (arrow): round anechoic cyst within the echogenic choroid. <span class="fig-src">Crack the Core, p. 464</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Isolated choroid plexus cyst = means nothing.** It is seen more often in **trisomy 18** (also trisomy 21, Turner, and Klinefelter), so it should trigger a careful search for other findings.
+> **Isolated choroid plexus cyst = incidental.** It is seen more often in **trisomy 18** (also trisomy 21, Turner, and Klinefelter), so it should trigger a careful search for other findings.
 
 ### Vein of Galen malformation
 A dilated **vein of Galen (median prosencephalic vein) in the pineal region**, fed by an arteriovenous fistula. On color Doppler: a large, **midline, vascular** structure behind the third ventricle. It is a **shunt**, so it can cause **high-output heart failure and hydrops**.
@@ -767,7 +767,7 @@ A **small mandible (small chin)**. It can be isolated or part of a syndrome (e.g
 A congenital **lymphatic malformation**, the **most common fetal neck mass**: a septated cystic mass at the back of the neck. A very thick nuchal fold may really be a hygroma. It is strongly associated with **Turner syndrome** (and also Down syndrome) and with hydrops. The main differential behind the head is an **occipital cephalocele** (look for a skull defect).
 
 > [!nextstep] Next step · Crack the Core
-> **A complex cystic mass at the back of the fetal neck = cystic hygroma.** The follow-up question is the association: **Turner** (first) and Down.
+> **A complex cystic mass at the back of the fetal neck = cystic hygroma.** Associations: **Turner** (first) and Down.
 
 ---
 
@@ -791,7 +791,7 @@ Abdominal contents (most often bowel) herniate into the chest through a diaphrag
 > Congenital diaphragmatic hernia: transverse ultrasound through the fetal thorax shows the heart pushed to the right (yellow arrows) by abdominal contents, including the stomach (red arrow), in the left hemithorax. <span class="fig-src">Core Radiology, p. 354</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Things to know about CDH:** about 85% are left-sided; mortality is driven by **pulmonary hypoplasia**; and **essentially all are malrotated**. On the exam it is shown as a newborn chest radiograph or a third-trimester MRI.
+> **CDH:** about 85% are left-sided; mortality is driven by **pulmonary hypoplasia**; and **essentially all are malrotated**. On the exam it is shown as a newborn chest radiograph or a third-trimester MRI.
 
 ### Bronchopulmonary foregut malformations
 A spectrum of congenital lung and foregut lesions.
@@ -882,7 +882,7 @@ The **morphologic right ventricle** is identified by the **moderator band** and 
 > **Fetal heart rate: tachycardia >180 bpm, bradycardia <100 bpm.** More than half of Down syndrome fetuses have heart disease, most often **AV canal defects and VSDs**.
 
 ### Echogenic intracardiac focus (EIF)
-A bright spot (calcified papillary muscle), usually in the **left ventricle**. Common and usually meaningless, but seen more often in **trisomy 21** (and 13), so look for other markers.
+A bright spot (calcified papillary muscle), usually in the **left ventricle**. Common and usually insignificant, but seen more often in **trisomy 21** (and 13), so look for other markers.
 
 > [!figure] Figure 34.48
 > ![[CTC1 p465 d2.jpg|520]]
@@ -890,7 +890,7 @@ A bright spot (calcified papillary muscle), usually in the **left ventricle**. C
 > Echogenic intracardiac focus: a bright focus in the ventricle at the papillary muscle (arrows) on two four-chamber views. <span class="fig-src">Crack the Core, p. 465</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Highest-yield EIF numbers:** seen in about **5% of normal fetuses** and about **12% of Down syndrome fetuses**. Alone it is not an indication for anything but a careful look.
+> **EIF:** seen in about **5% of normal fetuses** and about **12% of Down syndrome fetuses**. Alone it is not an indication for anything but a careful look.
 
 ### Ventricular septal defect (VSD)
 The **most common congenital heart defect**. Isolated or with other cardiac anomalies. Seen as a gap in the interventricular septum on the four-chamber view, with **bidirectional flow** across it on color Doppler (fetal ventricular pressures are similar).
@@ -915,7 +915,7 @@ Also called endocardial cushion or AV canal defect. **Strongly associated with D
 - The aorta comes off the **right ventricle** and the pulmonary artery off the left.
 - On outflow views the **aorta and pulmonary trunk run parallel**, instead of crossing at 90° as they normally do.
 - The **three-vessel view shows only two vessels** (aorta and SVC).
-- The **four-chamber view can be normal**, which is why TGA is easy to miss. It may or may not have a VSD.
+- The **four-chamber view can be normal**. It may or may not have a VSD.
 
 > [!figure|panels] Figure 34.51
 > ![[CR p358 fig3.jpg|520]] ![[CR p358 fig2.jpg|520]]
@@ -986,7 +986,7 @@ Nonspecific, and associated with **Down syndrome, cystic fibrosis, TORCH infecti
 The **most common anterior abdominal wall defect**: a **midline** defect at the cord insertion from failure of the physiologic herniation to return.
 - The bowel is **covered by a membrane** (peritoneum and amnion).
 - **The cord inserts on the sac**; this is the key distinction from gastroschisis.
-- Small ones contain only bowel; larger ones contain **liver**. Somewhat counterintuitively, **liver-containing omphaloceles have a better prognosis**, and associated anomalies and aneuploidy are **more likely when there is no liver** in the sac.
+- Small ones contain only bowel; larger ones contain **liver**. **Liver-containing omphaloceles have a better prognosis**, and associated anomalies and aneuploidy are **more likely when there is no liver** in the sac.
 - **Associated anomalies in 50–75%:** heart defects, **trisomies (18 most often, also 13)**, **Beckwith-Wiedemann**, pentalogy of Cantrell.
 
 > [!figure] Figure 34.54
@@ -1126,7 +1126,7 @@ Thought to be the **end result of severe early fetal obstruction**. **Multiple n
 > Clubfoot: the top image shows a normal foot–ankle relationship. The bottom image shows a plantar-flexed right foot with the sole in the same plane as the lower leg, consistent with clubfoot. <span class="fig-src">Core Radiology, p. 364</span>
 
 ### Short femur
-A short femur is a soft marker for Down syndrome and, when severe, should make you think of a **skeletal dysplasia**.
+A short femur is a soft marker for Down syndrome and, when severe, suggests a **skeletal dysplasia**.
 
 ### Osteogenesis imperfecta (OI)
 Abnormal **type I collagen** → brittle bones with multiple fractures. Several types; **type 2 is lethal** and can be diagnosed in the **second trimester**. Types 1, 3, and 4 usually aren't seen until the third trimester.
@@ -1251,7 +1251,7 @@ An **overgrowth syndrome** with an increased risk of childhood cancer. Mostly sp
 - Higher risk of **Wilms tumor** (the most common tumor in BWS), **hepatoblastoma**, and other childhood tumors. **Screen with abdominal ultrasound every 3 months until about age 8.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"I say Beckwith-Wiedemann, you say Wilms, omphalocele, hepatoblastoma."** Macroglossia is the most common finding.
+> **Beckwith-Wiedemann → Wilms, omphalocele, hepatoblastoma.** Macroglossia is the most common finding.
 
 ### Meckel-Gruber syndrome
 **Autosomal recessive**, multiorgan, lethal. Classic triad:
@@ -1282,7 +1282,7 @@ Covered in [[#15. Fetal musculoskeletal]].
 - **Hydronephrosis of pregnancy:** in about **80%** of pregnancies, from ureteral compression; **right worse than left** because the pregnant uterus rotates to the right.
 - **Things that grow in pregnancy:** the baby, **splenic artery aneurysms**, **renal AMLs**, and **fibroids** (fibroids grow early from estrogen and can infarct or degenerate as the uterus stretches).
 - **Uterine rupture:** most often in the **third trimester at a prior C-section scar**. Other risks: unicornuate uterus, prior curettage, a trapped retroflexed uterus, interstitial implantation.
-- **HELLP syndrome** (hemolysis, elevated liver enzymes, low platelets): the most severe form of pre-eclampsia; 20–40% develop DIC. **On imaging, think of it when you see a subcapsular liver hematoma in a pregnant or recently pregnant woman.**
+- **HELLP syndrome** (hemolysis, elevated liver enzymes, low platelets): the most severe form of pre-eclampsia; 20–40% develop DIC. **Imaging: subcapsular liver hematoma in a pregnant or recently pregnant woman.**
 - **Peripartum cardiomyopathy:** dilated cardiomyopathy from the last month of pregnancy to 5 months postpartum; MRI shows global dysfunction and **non-vascular-territory subepicardial late enhancement**.
 - **Sheehan syndrome:** **pituitary infarction/apoplexy after major postpartum hemorrhage** (the pituitary enlarges in pregnancy and is vulnerable to hypotension). Acutely it can be T1 bright; late, an empty sella.
 - **Ovarian vein thrombophlebitis:** a cause of **postpartum fever**, after C-section or endometritis. **Right side about 5× more often** than left. Look for a thrombosed, enlarged ovarian vein next to an enlarged ovary.

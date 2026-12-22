@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 10 of 12*
 
-← [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] →
+← [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Neck infections and inflammation - Questions|Practice questions]] · [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Neck infections and inflammation|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#15 Suprahyoid Neck|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Neck infections and inflammation|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#15 Suprahyoid Neck|CTC]] · Questions: [[Head & Neck - Neck infections and inflammation - Questions|Question bank (3)]]
 
 > [!summary] If you remember nothing else
 > - **Ludwig angina** = aggressive cellulitis of the **floor of the mouth** (sublingual, submandibular, submental spaces), usually **from a tooth**. The tongue can be pushed back: **airway first**.
@@ -39,7 +39,7 @@ cssclasses: [textbook, sys-head-neck]
 
 ### Ludwig angina
 - **Cellulitis of the floor of the mouth.** It can involve the **submental, sublingual, and submandibular spaces**, often on both sides.
-- The swollen floor of mouth can **push the tongue backward**, so **securing the airway is the clinical priority.**
+- The swollen floor of mouth can **push the tongue backward**, so **secure the airway.**
 - **Imaging:** stranding and swelling of the floor of the mouth, sometimes with gas or abscess.
 
 > [!figure] Figure 106.1
@@ -115,7 +115,7 @@ cssclasses: [textbook, sys-head-neck]
 - **Imaging:** the affected veins are **enlarged, thrombosed, with enhancing walls**. Look in the lungs for **septic emboli** (peripheral nodules, often cavitating).
 
 > [!nextstep] Next step · Crack the Core
-> **Lemierre = jugular thrombophlebitis + septic lung emboli after a sore throat.** **Next step after finding the jugular clot: look at the lungs for septic emboli.** It works in reverse too: septic emboli + recent pharyngitis → ultrasound or CT of the neck veins. The buzzword bug is ***Fusobacterium necrophorum***.
+> **Lemierre = jugular thrombophlebitis + septic lung emboli after a sore throat.** **Next step after finding the jugular clot: look at the lungs for septic emboli.** Septic emboli + recent pharyngitis → ultrasound or CT of the neck veins. Bug: ***Fusobacterium necrophorum***.
 
 ---
 
@@ -161,4 +161,4 @@ cssclasses: [textbook, sys-head-neck]
 
 ---
 
-← [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] →
+← [[Head & Neck - Cervical lymph nodes|11.9 Cervical lymph nodes]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Neck infections and inflammation - Questions|Practice questions]] · [[Head & Neck - Thyroid and parathyroid|11.11 Thyroid and parathyroid]] →

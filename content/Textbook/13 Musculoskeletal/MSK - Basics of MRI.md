@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 12 of 20*
 
-← [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Foot and ankle|13.13 Foot and ankle]] →
+← [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of MRI - Questions|Practice questions]] · [[MSK - Foot and ankle|13.13 Foot and ankle]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Basics of MRI|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Basics of MRI|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Basics of MRI - Questions|Question bank (3)]]
 
 > [!summary] If you remember nothing else
 > - **A normal tendon is dark on every MRI sequence.**
@@ -142,7 +142,7 @@ Aging and overuse cause **myxoid degeneration** of the tendon. Clinically this i
 - These findings are **nonspecific**: a **partial tear** looks the same, the two often coexist, and imaging can't reliably separate them.
 
 > [!pearl] Pearl · Crack the Core
-> **Mucoid degeneration of the ACL** is the ligament version: a thick, ill-defined ACL with intermediate signal ("celery stalk" on T2, "drumstick" on T1) that mimics a partial tear. The clue is that **there are no secondary signs of injury** (no bone contusions), and it predisposes to ACL ganglion cysts.
+> **Mucoid degeneration of the ACL** is the ligament version: a thick, ill-defined ACL with intermediate signal ("celery stalk" on T2, "drumstick" on T1) that mimics a partial tear. **No secondary signs of injury** (no bone contusions), and it predisposes to ACL ganglion cysts.
 
 ---
 
@@ -164,7 +164,7 @@ A **complete discontinuity** of the tendon across its full thickness and width. 
 > Achilles tendon tear on extended-field-of-view ultrasound: intact fibers near the calcaneus, a segment of torn fibers, and the retracted proximal tendon stump. <span class="fig-src">Crack the Core, p. 124</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **On ultrasound, focal hypoechoic areas in a normally hyperechoic tendon are tears.** Telling a partial tear from a complete one can be hard on ultrasound; that's where MRI helps.
+> **On ultrasound, focal hypoechoic areas in a normally hyperechoic tendon are tears.** Telling a partial tear from a complete one can be hard on ultrasound; MRI helps.
 
 ### Putting tendon signal together
 
@@ -201,4 +201,4 @@ A **complete discontinuity** of the tendon across its full thickness and width. 
 
 ---
 
-← [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Foot and ankle|13.13 Foot and ankle]] →
+← [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of MRI - Questions|Practice questions]] · [[MSK - Foot and ankle|13.13 Foot and ankle]] →

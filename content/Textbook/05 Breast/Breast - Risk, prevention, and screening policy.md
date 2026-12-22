@@ -19,7 +19,7 @@ cssclasses: [textbook, sys-breast]
 > [!summary] If you remember nothing else
 > - **PTEN syndromes** (Cowden and **Bannayan-Riley-Ruvalcaba**) carry high breast cancer risk; **NF1** is a **moderate** risk.
 > - **Exercise and staying lean lower risk. SERMs** (tamoxifen, raloxifene) cut **ER/PR-positive** cancers, but a **mortality** benefit is not proven.
-> - **The screening debate** (Bleyer and Welch 2012; the Canadian trial 2014) is real, but on the exam **screening saves lives**.
+> - **The screening debate** (Bleyer and Welch 2012; the Canadian trial 2014) exists, but **screening saves lives** (radiology society position).
 > - **ACR screening by risk:** high risk gets mammography/DBT **and** MRI (all rated 9); medium risk MRI 7 (CTC's version); average risk MRI 3, **not appropriate**.
 > - **Asymptomatic stage I cancer:** **no imaging to look for distant metastases.** Surveillance is **diagnostic mammography (9)**.
 > - **Read the pathway, not just the finding:** screening abnormal → **BI-RADS 0** → diagnostic workup → final category → biopsy → **concordant or discordant**.
@@ -37,7 +37,7 @@ cssclasses: [textbook, sys-breast]
 ## 1. More hereditary and moderate-risk conditions
 *CTC pp. 506–508*
 
-BRCA1, BRCA2, Li-Fraumeni, the core Cowden facts, and hereditary diffuse gastric cancer are in [[Breast - Introduction to breast cancer]]. CTC adds a few more names that tend to appear as distractors or one-line facts.
+BRCA1, BRCA2, Li-Fraumeni, the core Cowden facts, and hereditary diffuse gastric cancer are in [[Breast - Introduction to breast cancer]]. CTC adds a few more:
 
 <div class="tbl-cap"><b>Table 186.1</b> Extra syndromes and moderate risks</div>
 
@@ -47,12 +47,10 @@ BRCA1, BRCA2, Li-Fraumeni, the core Cowden facts, and hereditary diffuse gastric
 | **Bannayan-Riley-Ruvalcaba syndrome** | PTEN (same spectrum as Cowden) | Managed with the same high-risk breast plan as Cowden | Shows up **in childhood**: big head, **developmental delay**, lipomas, intestinal hamartomatous polyps, pigmented genital macules |
 | **Neurofibromatosis type 1** | NF1 | **Moderate** risk (roughly a few times average, mainly before 50) | Countless skin neurofibromas that clutter the mammogram (see [[Breast - Breast masses]]) |
 
-*Update beyond the book: current genetics guidelines (NCCN) suggest women with NF1 start annual mammography at 30 and consider breast MRI from 30 to 50, largely because the skin nodules make mammograms hard to read.*
-
 > [!pearl|margin] Pearl · Crack the Core
 > **Cowden = breast cancer + follicular thyroid cancer + Lhermitte-Duclos + bowel hamartomas.** If the patient is a child with a large head and delay, the PTEN name to pick is **Bannayan-Riley-Ruvalcaba**.
 
-Two other CTC numbers worth holding:
+Two other CTC facts:
 - **Men with BRCA2** get more breast cancer than men with BRCA1, while in women **BRCA1** is the more common mutation.
 - **All of the risk models underestimate** true lifetime risk; Tyrer-Cuzick is the most comprehensive (details in [[Breast - Introduction to breast cancer]]).
 
@@ -61,15 +59,13 @@ Two other CTC numbers worth holding:
 ## 2. Lowering risk
 *CTC p. 508*
 
-Since most risk factors come down to **estrogen exposure**, the modifiable ones mirror that:
+Most risk factors come down to **estrogen exposure**; modifiable ones:
 - **Exercise and avoiding obesity** lower risk. Fat tissue makes estrogen through aromatase, so much of the exercise effect is probably the weight effect.
 - **Limiting alcohol** helps, because alcohol slows the liver's clearance of estrogen.
 - **Selective estrogen receptor modulators (SERMs):** **tamoxifen** and **raloxifene** lower the number of **ER/PR-positive** cancers in high-risk women. They don't prevent receptor-negative cancers, and a drop in **breast cancer deaths has not been shown**.
 
-*Added context: aromatase inhibitors (anastrozole, exemestane) are another option for prevention in postmenopausal women. Tamoxifen raises the risk of endometrial cancer and venous thrombosis, which matters if you see a thick endometrium on a pelvic study in a woman taking it.*
-
 > [!pitfall] Pitfall · Crack the Core
-> **"Reduces incidence" is not "reduces mortality."** If an answer claims SERMs lower breast cancer deaths, be suspicious.
+> **"Reduces incidence" is not "reduces mortality."** SERMs have not been shown to lower breast cancer deaths.
 
 Tamoxifen also **lowers background enhancement on breast MRI**, which can rebound after it is stopped ([[Breast - Breast MRI]]).
 
@@ -78,21 +74,21 @@ Tamoxifen also **lowers background enhancement on breast MRI**, which can reboun
 ## 3. The screening debate
 *CTC p. 509*
 
-Two large studies are cited whenever screening mammography is questioned:
+Two studies cited against screening mammography:
 - **Bleyer and Welch, NEJM 2012** ("Effect of three decades of screening mammography on breast-cancer incidence"). After screening began in the US, diagnoses of **early-stage** cancer roughly doubled, but **late-stage** cancer fell only slightly. The authors argued that much of the extra early disease was **overdiagnosis**: cancers that would never have caused harm.
 - **Miller et al., BMJ 2014** (the **Canadian National Breast Screening Study**, 25-year follow-up). Women aged 40–59 who had yearly mammograms had **no fewer breast cancer deaths** than women who had physical examination alone, and about a fifth of the screen-detected invasive cancers were judged overdiagnosed.
 
-Both are argued over. Critics of the Canadian trial point to old equipment, limited technologist and reader training, and concerns about how women were randomized. Supporters of screening cite the many other randomized trials and observational data showing a mortality reduction (see [[Breast - Mammography]]).
+Critics of the Canadian trial point to old equipment, limited technologist and reader training, and concerns about how women were randomized (see [[Breast - Mammography]]).
 
 > [!pearl] Pearl · Crack the Core
-> **For the exam, take the radiology society position:** screening mammography reduces breast cancer deaths, and a cancer found on imaging gets worked up and treated. Know the names of the critical papers, but don't choose answers built on them.
+> **Radiology society position:** screening mammography reduces breast cancer deaths, and a cancer found on imaging gets worked up and treated. Don't choose answers built on the critical papers.
 
 ---
 
 ## 4. ACR Appropriateness ratings
 *CTC pp. 510–513*
 
-ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be appropriate**, **1–3 usually not appropriate**. They are a rich source of "best next test" questions. The ratings below are the ones CTC quotes; the criteria are revised every few years, so notes on newer versions are added where they differ.
+ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be appropriate**, **1–3 usually not appropriate**. Ratings below are CTC's; notes on newer versions are added where they differ.
 
 ### Screening by risk
 
@@ -103,8 +99,6 @@ ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be a
 | **High** | BRCA carrier (or untested first-degree relative of one), chest radiation when young, model lifetime risk **≥20%** | **9**, starting at **25–30**, or **10 years before** the youngest affected first-degree relative; after chest radiation, **8 years after treatment but not before 25** | **9**. Mammography and MRI **complement** each other; do both |
 | **Medium** | Personal history of breast cancer, **ALH/LCIS** or **ADH** on biopsy, model lifetime risk **15–20%** | **9** | **7**. MRI adds to mammography and **never replaces** it |
 | **Average** | Lifetime risk **<15%** | **9** | **3** (not appropriate) |
-
-*Update beyond the book: the ACR's 2023 supplemental screening guidance recommends yearly MRI starting at 25–30 for high-risk women, with mammography usually added from 30. It also recommends MRI for women with a personal history of breast cancer who have dense breasts or were diagnosed before 50, and for women with extremely dense breasts. So MRI is no longer "not appropriate" for every average-risk woman.*
 
 ### Transgender patients
 - **Transgender women:** screening mammography is reasonable after **at least 5 years of past or current estrogen/progestin therapy**. CTC gives age **50 or older** and adds that **BMI over 35** raises risk.
@@ -129,7 +123,7 @@ ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be a
 - **Surveillance after treatment, looking for local recurrence:** **diagnostic mammography or DBT is 9**; ultrasound **5** and MRI **5** may be appropriate.
 
 > [!nextstep] Next step · Crack the Core
-> **Newly diagnosed stage I cancer, patient feels fine. What staging scan?** **None.** Systemic staging imaging is for stage III, symptoms, or abnormal labs.
+> **Newly diagnosed asymptomatic stage I cancer: staging scan = none.** Systemic staging imaging is for stage III, symptoms, or abnormal labs.
 
 ### Palpable lumps: the ratings behind the pathway
 The pathway itself (ultrasound first under 30, mammography first from 40) is taught in [[Breast - Approach to the symptomatic breast]]. CTC attaches these ratings:
@@ -155,7 +149,7 @@ Male breast ratings are in [[Breast - Male breast disease]].
 ## 5. Worked pathways from screen to diagnosis
 *CTC pp. 452–453, 519–521*
 
-CTC opens and closes its breast chapter with linked scenarios. They are worth rehearsing because many questions ask for the **next step** in the middle of one. The building blocks (BI-RADS, spot views, concordance) live in [[Breast - Introduction to BI-RADS]], [[Breast - Mammography]], and [[Breast - Breast interventions]]; this section strings them together.
+CTC's linked scenarios. Building blocks (BI-RADS, spot views, concordance): [[Breast - Introduction to BI-RADS]], [[Breast - Mammography]], [[Breast - Breast interventions]].
 
 <div class="tbl-cap"><b>Table 186.5</b> Five typical pathways</div>
 
@@ -174,7 +168,7 @@ CTC opens and closes its breast chapter with linked scenarios. They are worth re
 > **Any woman with a palpable finding gets an ultrasound**, even if the mammogram explains the lump with calcifications. The ultrasound is for the lump, not for the calcifications.
 
 > [!nextstep] Next step · Crack the Core
-> **Before you walk into the ultrasound room, predict the clock position** from the mammogram (e.g., right breast, superior and medial → about 2 o'clock). It makes the targeted scan quick.
+> **Predict the clock position from the mammogram before the targeted ultrasound** (e.g., right breast, superior and medial → about 2 o'clock).
 
 A sixth CTC pathway is about recurrence. A woman had lumpectomy but **declined radiation**. Four years later the scar is **denser** than before (BI-RADS 0, spot views). The spot views show new small pointed calcifications in the bed (magnification: fine pleomorphic), and ultrasound shows a small mass. That is **BI-RADS 5, local recurrence**. Without radiation, local recurrence runs about **35%** (versus 6–8% with it), and a scar that gets **denser** instead of fading is never normal ([[Breast - Postsurgical imaging]]).
 

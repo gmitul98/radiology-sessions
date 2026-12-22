@@ -7,123 +7,114 @@ id: M162
 system: Cardiac
 topics: ["Why we image perfusion and viability", "Radiotracers"]
 parts: [B066, B067]
-minutes: 13
+minutes: 10
 knowledge: "[[Cardiac - Nuclear cardiology]]"
 done: false
 tags: [radiology/session, radiology/cardiac]
 ---
 
-# Cardiac: Nuclear cardiology, why we image and which tracer
+# Cardiac: Nuclear cardiology, indications and tracers
 
-⏱ about 13 minutes · Session 10 of 398 · Fri Dec 18, 2026 · Full notes: [[Cardiac - Nuclear cardiology#1. Why we image perfusion and viability|Why we image perfusion and viability]] · [[Cardiac - Nuclear cardiology#2. Radiotracers|Radiotracers]]
+Session 10 of 398 · Fri Dec 18, 2026 · ~10 min · Notes: [[Cardiac - Nuclear cardiology#1. Why we image perfusion and viability|Why we image perfusion and viability]] · [[Cardiac - Nuclear cardiology#2. Radiotracers|Radiotracers]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections explain the purpose of the test and the agents themselves rather than showing a case, so there is no unknown today.
-
-## The one idea (about 1 min)
-
-A perfusion study shows how much blood reaches the **LV myocardium**. Muscle gets less tracer for one of two reasons:
-
-- A **significant stenosis** limits flow, but only when demand rises: a defect **at stress**.
-- The muscle is **dead**: a defect **even at rest**.
-
-The tracer you choose decides what you can see and when: two questions sort every agent, **how does it get into the cell, and does it stay?**
-
-> [!tip] Crack the Core
-> **Under stress, a stenosis of about 50% can cause a defect; at rest it takes about 90%.** That gap is why we stress the heart.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Why we image perfusion and viability (about 3 min)
+## Perfusion and viability
 
-Every test has **two parts**: a **stress** (treadmill, a vasodilator such as regadenoson, or dobutamine) and an **imaging method** (SPECT with Tc-99m agents or thallium; PET with rubidium-82 or N-13 ammonia), both ECG-gated.
-
-**Viability** is a separate question: before a bypass or stent, is the poorly perfused muscle still alive? **FDG PET is the gold standard**; rest-redistribution thallium is the alternative.
-
-### When it's ordered
-
-- **Acute chest pain** with negative ECG and troponins: a normal study allows safe discharge.
-- **Is a known stenosis significant?** A normal study means low risk even with a stenosis on CT or catheterization.
-- **Risk after MI.** High-risk features: large, severe defects; inducible or peri-infarct ischemia; defects in **several territories**; **increased lung uptake**; LV aneurysm; **EF below 40%**.
-- **Before intermediate- or high-risk noncardiac surgery.**
-- **Viability** before revascularization, and **after CABG** if symptoms return or after 5 years.
-
-Gated EF uses counts: **EF = (end-diastolic counts − end-systolic counts) / end-diastolic counts**.
+- Perfusion study = flow to **LV myocardium**
+- Less tracer: significant stenosis (defect **at stress**) or infarct (defect **at rest** too)
+- Two parts: **stress** (treadmill; vasodilator, e.g., regadenoson; dobutamine) + **imaging** (SPECT: Tc-99m agents, Tl-201; PET: Rb-82, N-13 ammonia); ECG-gated
+- **Viability** (alive before CABG/stent?): **FDG PET = gold standard** (no perfusion info); rest-redistribution Tl-201 = alternative
 
 > [!tip] Crack the Core
-> Pattern shorthand: **fixed = scar**, **reversible = ischemia**, and a **fixed defect with a reversible rim = an old infarct with ischemia around it**.
+> Stress: ~50% stenosis → defect; rest: ~90% needed
+
+**Indications**
+
+- Acute chest pain, negative ECG + troponins → normal study = safe discharge
+- Known stenosis: significant? Normal study = low risk
+- Post-MI risk stratification
+- Pre-op, intermediate/high-risk noncardiac surgery
+- Viability before revascularization
+- Post-CABG: symptoms or > 5 y
+
+**High-risk post-MI findings**
+
+- Large, severe defects
+- Stress-induced or peri-infarct ischemia
+- Multiple territories
+- **Increased lung uptake** (LV dysfunction)
+- LV aneurysm
+- **EF < 40%**
+
+- Gated EF = (EDC − ESC) / EDC
+
+> [!tip] Crack the Core
+> Fixed = scar; reversible = ischemia; fixed + reversible rim = infarct with peri-infarct ischemia
 
 ---
 
-## Radiotracers: how they get in, and whether they stay (about 2 min)
+## Radiotracers
 
-- **Thallium-201** behaves like **potassium**, entering through the **ATP-driven Na/K pump**. It keeps washing out and being re-extracted, so it **redistributes**. Only living cells can pull it back in, which makes it a **viability** agent too.
-- **Tc-99m sestamibi and tetrofosmin** cross the membrane by **passive diffusion** and stick to **mitochondria**. They **don't redistribute**, so the image shows perfusion at the moment of injection, and you can scan later at leisure.
-
-> [!tip] Crack the Core
-> **Thallium: Na/K pump, redistributes, scan right away. Sestamibi/tetrofosmin: passive diffusion into mitochondria, fixed, scan 30 to 90 minutes later.** Tetrofosmin's trivia point is **faster liver clearance**, so fewer hepatic artifacts.
-
-### The pair people mix up, Rb-82 vs N-13 ammonia
-
-Both are PET perfusion agents used with pharmacologic stress. **Rb-82** comes from a **generator**, so any site can run it, but its ultra-short half-life makes images a little noisier. **N-13 ammonia** gives better images because its positrons travel a short distance before annihilating, but you need a **cyclotron on site**.
+- **Tl-201**: K⁺ analog; ATP-dependent **Na/K pump**; washes out + re-extracted → **redistributes**; only viable cells re-extract → viability
+- **Tc-99m sestamibi/tetrofosmin**: **passive diffusion**, bind **mitochondria**; **no redistribution** → image delayed
 
 > [!tip] Crack the Core
-> **Rubidium-82 is the only generator-produced PET agent.** "Generator" on a test means **Tc-99m or Rb-82**.
+> Tl: Na/K pump, redistributes, image immediately. Sestamibi/tetrofosmin: diffusion → mitochondria, fixed, image 30–90 min. Tetrofosmin: faster hepatobiliary clearance → fewer liver artifacts
 
----
-
-## Lookalikes (about 4 min)
-
-### What the test can tell you
-
-The images come from later sections of the same note. Each panel shows **stress above rest**. Cover the right two columns and name the result, then check.
-
-| Image | Result | What it means |
+| | Rb-82 | N-13 ammonia |
 | --- | --- | --- |
-| ![[CR p495 fig1.jpg\|240]] | **Normal** | Stress and rest identical. Annual cardiac event rate only about **0.6%**, even with a high pretest likelihood. |
-| ![[CR p495 fig3.jpg\|240]] | **Reversible defect** | Present at stress, better at rest: **ischemia**. Two territories here (anterior and lateral) = high risk. |
-| ![[CR p495 fig2.jpg\|240]] | **Fixed defect** | Same at stress and rest: scar, hibernating muscle, or artifact. Gated wall motion and viability tests sort it out. |
-| ![[CR p492 fig1.jpg\|240]] | **Increased lung uptake** | Stress-induced **LV dysfunction**, a high-risk finding. |
+| Source | Sr-82 **generator** | **On-site cyclotron** |
+| Half-life | ~76 s | 10 min |
+| Stress | Pharmacologic only | Usually pharmacologic |
+| Images | Somewhat noisier | Best (short positron range) |
 
-*Images: Core Radiology 2e, pp. 492, 495.*
+> [!tip] Crack the Core
+> Rb-82 = only generator-made PET agent; "generator" → Tc-99m or Rb-82
 
-### The tracers side by side
+---
 
-The note has no tracer images, so every row is text only. Cover the right two columns and name the agent from its properties.
+## Lookalikes: results
 
-| Image | Tracer | What gives it away |
+| Image | Result | Meaning |
 | --- | --- | --- |
-| — | **Thallium-201** | **Cyclotron**; half-life **73 h**; low-energy **69 to 81 keV** mercury x-rays, so **more attenuation**. Low dose, low counts, long scans. Now mainly for **viability** where PET isn't available. |
-| — | **Tc-99m sestamibi / tetrofosmin** | **Generator**; half-life **6 h**; **140 keV**. Larger injected doses with lower radiation to the patient, and better images. Routine perfusion SPECT. |
-| — | **Rubidium-82** | PET; made from a **strontium-82 generator**; half-life about **76 seconds**, so **pharmacologic stress only**. Potassium analog. |
-| — | **N-13 ammonia** | PET; half-life **10 minutes**; needs an **on-site cyclotron**. Short positron range = **sharpest images**. |
-| — | **F-18 FDG** | PET; half-life **110 minutes**. **Viability, not perfusion**: living muscle takes it up, scar doesn't. |
+| ![[CR p495 fig1.jpg\|240]] | **Normal** | Stress (top) = rest (bottom); annual event rate ~0.6% |
+| ![[CR p495 fig3.jpg\|240]] | **Reversible defect** | Stress defect improves at rest = ischemia; LAD + LCx territories = high risk |
+| ![[CR p495 fig2.jpg\|240]] | **Fixed defect** | Stress = rest: scar, hibernation, or artifact; gated wall motion/viability sort out |
+| ![[CR p492 fig1.jpg\|240]] | **Increased lung uptake** | Stress-induced LV dysfunction; high risk |
+
+*CR 2e pp492, 495*
+
+## Lookalikes: tracers
+
+| Image | Tracer | Discriminator |
+| --- | --- | --- |
+| — | **Tl-201** | Cyclotron; 73 h; 69–81 keV Hg x-rays → more attenuation; low dose/counts, long scans; now viability if no PET |
+| — | **Tc-99m sestamibi/tetrofosmin** | Generator; 6 h; 140 keV; larger dose, lower patient dose, better images; routine SPECT |
+| — | **Rb-82** | PET; Sr-82 generator; ~76 s → pharmacologic only; K⁺ analog |
+| — | **N-13 ammonia** | PET; 10 min; on-site cyclotron; sharpest images |
+| — | **F-18 FDG** | PET; 110 min; viability, not perfusion |
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A chest pain patient with negative troponins has a normal perfusion study. What's the annual cardiac event rate?
-> About **0.6%**, low enough for safe discharge.
+> [!question]- Chest pain, negative troponins, normal perfusion study. Annual event rate?
+> ~0.6% → safe discharge
 
-> [!question]- Which test is the gold standard for myocardial viability?
-> **F-18 FDG PET**; it shows living muscle but not perfusion.
+> [!question]- Gold standard for myocardial viability?
+> F-18 FDG PET
 
-> [!question]- Name three high-risk findings on a post-MI perfusion study.
-> Any three of: **large severe defects, inducible or peri-infarct ischemia, multiple territories, increased lung uptake, LV aneurysm, EF below 40%.**
+> [!question]- Three high-risk post-MI findings?
+> Any 3: large severe defects, inducible/peri-infarct ischemia, multiple territories, lung uptake, LV aneurysm, EF < 40%
 
-> [!question]- Which cardiac tracer enters the cell through the Na/K ATPase and redistributes over time?
-> **Thallium-201**, a potassium analog; redistribution means living cells.
+> [!question]- Tracer entering via Na/K ATPase, redistributes?
+> Tl-201
 
-> [!question]- Why can't you do a treadmill study with rubidium-82?
-> Its half-life is about **76 seconds**, too short for exercise; use **pharmacologic stress**.
+> [!question]- Why no treadmill with Rb-82?
+> t½ ~76 s → pharmacologic stress
 
-> [!question]- Why do Tc-99m agents give better images than thallium?
-> **140 keV photons** (less attenuation) and a **6-hour half-life** that allows larger doses and more counts.
-
----
-
-Want more? Read the full [[Cardiac - Nuclear cardiology#1. Why we image perfusion and viability|perfusion and viability]] and [[Cardiac - Nuclear cardiology#2. Radiotracers|radiotracers]] sections, or go on to [[Cardiac - Nuclear cardiology#3. Stress testing|stress testing]].
+> [!question]- Why Tc-99m images better than Tl?
+> 140 keV (less attenuation) + 6 h t½ → larger dose, more counts

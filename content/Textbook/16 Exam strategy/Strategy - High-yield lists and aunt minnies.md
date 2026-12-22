@@ -16,7 +16,6 @@ cssclasses: [textbook, sys-physics]
 [[Core Curriculum Home|Curriculum home]]
 
 > [!summary] If you remember nothing else
-> - **A buzzword is a shortcut, not a diagnosis.** Use it to generate the first answer, then check that the image and stem agree. Each row below links to the chapter that explains *why* the association holds.
 > - **Pediatric bowel:** double bubble = duodenal atresia (trisomy 21); bilious vomiting in an infant = midgut volvulus until proven otherwise; short microcolon = colonic atresia; long microcolon = meconium ileus or distal ileal atresia.
 > - **Chest:** halo = angioinvasive aspergillosis; reverse halo = organizing pneumonia; finger-in-glove = ABPA (asthma); honeycombing = UIP; ground glass with subpleural sparing = NSIP; bizarre upper zone cysts = LCH; cysts in tuberous sclerosis = LAM.
 > - **Heart and vessels:** septal bounce = constriction; hard-to-null myocardium = amyloid; tulip-bulb root = Marfan; tortuous arteries = Loeys-Dietz; corkscrew ulnar artery = hypothenar hammer.
@@ -37,7 +36,7 @@ cssclasses: [textbook, sys-physics]
 > - [[#10. Practice cases|10. Practice cases]]
 
 > [!pearl] Pearl · Crack the Core
-> Use these tables as flashcards: cover the answer column and say it out loud. When a cue does not trigger an answer in under two seconds, open the linked chapter instead of rereading the row.
+> Use these tables as flashcards: cover the answer column.
 
 *How to read the tables: the cue is what the question shows or says; the answer is the first thing to say. Rows have been reworded and in places corrected; corrections are noted in italics at the end of Section 8.*
 
@@ -595,10 +594,10 @@ An idiopathic inflammatory disease of the respiratory bronchioles, seen mainly i
 - **Differential:** cystic fibrosis and primary ciliary dyskinesia (also sinusitis plus bronchiectasis), infectious bronchiolitis, aspiration.
 
 ### Bronchorrhea: invasive mucinous adenocarcinoma
-Bronchorrhea is coughing up large volumes (more than about 100 mL/day) of watery sputum. In a test stem it points to **invasive mucinous adenocarcinoma** (the old "mucinous BAC"). Imaging shows lobar or multilobar **consolidation that does not clear with antibiotics**, often of low attenuation, with vessels standing out after contrast (CT angiogram sign), or multiple nodules and ground glass. FDG uptake is often low, so PET can be falsely reassuring.
+Bronchorrhea is coughing up large volumes (more than about 100 mL/day) of watery sputum. It points to **invasive mucinous adenocarcinoma** (the old "mucinous BAC"). Imaging shows lobar or multilobar **consolidation that does not clear with antibiotics**, often of low attenuation, with vessels standing out after contrast (CT angiogram sign), or multiple nodules and ground glass. FDG uptake is often low, so PET can be falsely reassuring.
 
 ### Papillary necrosis: the causes
-Diabetes is the commonest cause in exam stems. Others are usually remembered with **POSTCARDS**: pyelonephritis, obstruction, sickle cell disease (and trait), tuberculosis, cirrhosis/alcohol, analgesics (NSAIDs), renal vein thrombosis and transplant rejection, diabetes, systemic vasculitis. On urography or CT urography look for contrast tracking into the papilla (ball-on-tee, lobster claw), a ring shadow around a sloughed papilla, filling defects from sloughed tissue, and blunted calyces; necrotic papillae can calcify. See [[GU - Kidneys]] for the urographic patterns.
+Diabetes is the commonest cause. Mnemonic **POSTCARDS**: pyelonephritis, obstruction, sickle cell disease (and trait), tuberculosis, cirrhosis/alcohol, analgesics (NSAIDs), renal vein thrombosis and transplant rejection, diabetes, systemic vasculitis. On urography or CT urography look for contrast tracking into the papilla (ball-on-tee, lobster claw), a ring shadow around a sloughed papilla, filling defects from sloughed tissue, and blunted calyces; necrotic papillae can calcify. See [[GU - Kidneys]] for the urographic patterns.
 
 ### Pulmonary vein stenosis after AF ablation
 Ablation near the pulmonary vein ostia can scar the veins weeks to months afterward (now uncommon with modern technique). Patients have dyspnea, cough, hemoptysis or recurrent pneumonia in one lobe.
@@ -620,7 +619,7 @@ Ablation near the pulmonary vein ostia can scar the veins weeks to months afterw
 If the specimen radiograph shows the target calcifications but the pathologist reports none, ask for deeper sections and **examination under polarized light**. **Calcium oxalate** crystals (typical of benign apocrine cysts, the same setting as milk of calcium) are nearly invisible on routine H&E. Only after that step is the biopsy called discordant.
 
 ### Axillary surgical clips on a chest film
-Clips in the axilla mean a previous node dissection or sentinel node biopsy. In a woman the usual reason is **breast cancer**; in a man the commonest reason is **melanoma** (male breast cancer is much rarer). Treat the clips as history you would otherwise not have.
+Clips in the axilla mean a previous node dissection or sentinel node biopsy. In a woman the usual reason is **breast cancer**; in a man the commonest reason is **melanoma** (male breast cancer is much rarer).
 
 ### FDG rim around a pulmonary infarct
 A subacute pulmonary infarct is a peripheral wedge-shaped opacity whose center is necrotic. On PET it can show a **rim of uptake around a cold center** from the inflammation at the edge. Combined with a wedge shape, a pleural base and a known or likely embolus, this should not be called cancer; infarcts shrink from the outside in over weeks ("melting ice cube"). See [[Thoracic - Pulmonary vascular disease]].

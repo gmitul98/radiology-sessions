@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-gi]
 ---
 *Chapter 2 · Gastrointestinal — section 2 of 11*
 
-← [[GI - Liver|2.1 Liver]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Biliary imaging|2.3 Biliary imaging]] →
+← [[GI - Liver|2.1 Liver]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Hepatic Doppler - Questions|Practice questions]] · [[GI - Biliary imaging|2.3 Biliary imaging]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Hepatic Doppler|Core Rad]] · [[Catalog/CTC1 - GI|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GI]] · Index: [[Catalog/CR 02 - Gastrointestinal Imaging#Hepatic Doppler|Core Rad]] · [[Catalog/CTC1 - GI|CTC]] · Questions: [[GI - Hepatic Doppler - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Normal:** hepatic artery and portal vein both flow **toward the liver (hepatopetal)**. Hepatic artery RI **0.55–0.7**; portal vein **gently undulating, ~16–40 cm/s**; hepatic veins **triphasic (A, S, V, D waves)**.
@@ -91,7 +91,7 @@ The Doppler shift depends on the **cosine of the angle** between the beam and th
 > Doppler angle: the measurable signal falls with the cosine of the insonation angle and disappears at 90°, so keep it ≤60°. <span class="fig-src">Crack the Core, p. 334</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"What should the Doppler angle be?"** is an ultra-common quiz question. Answer: **less than 60 degrees.**
+> **Doppler angle: less than 60 degrees.**
 
 ---
 
@@ -99,7 +99,7 @@ The Doppler shift depends on the **cosine of the angle** between the beam and th
 *Core Rad pp. 123–124 · CTC pp. 321, 333–334*
 
 ### Direction of flow
-Normally the **hepatic artery and portal vein both flow into the liver**, in the same direction. This is **hepatopetal** flow ("-petal" = seeking, toward). The hepatic veins carry blood out of the liver to the IVC and right atrium.
+Normally the **hepatic artery and portal vein both flow into the liver**, in the same direction. This is **hepatopetal** flow. The hepatic veins carry blood out of the liver to the IVC and right atrium.
 
 ### Hepatic artery
 The normal hepatic artery waveform is **pulsatile, above the baseline (hepatopetal), and low resistance**, with continuous diastolic flow. The peak is the peak systolic velocity and the trough is the end-diastolic velocity. **Normal RI is about 0.55–0.7.**
@@ -220,7 +220,7 @@ Portal hypertension is increased pressure in the portal system. Core Rad defines
 | **Post-sinusoidal** (after the liver) | **Budd-Chiari** (hepatic vein thrombosis), IVC thrombosis |
 
 ### Doppler findings
-When portal pressure exceeds forward pressure, portal flow **slows below 16 cm/s or reverses**. **Reversed (hepatofugal) flow** ("-fugal" = fleeing, as in fugitive) is **diagnostic of portal hypertension.** The artery and portal vein then flow in **opposite directions.** As portal flow falls, **hepatic artery velocity rises** (the hepatic arterial buffer response), and in hepatofugal flow the blood in the portal vein actually comes from the hepatic artery through arterioportal shunts.
+When portal pressure exceeds forward pressure, portal flow **slows below 16 cm/s or reverses**. **Reversed (hepatofugal) flow** is **diagnostic of portal hypertension.** The artery and portal vein then flow in **opposite directions.** As portal flow falls, **hepatic artery velocity rises** (the hepatic arterial buffer response), and in hepatofugal flow the blood in the portal vein actually comes from the hepatic artery through arterioportal shunts.
 
 ### Secondary signs
 - **Dilated portal vein: >13 mm** in quiet respiration (CTC: >13–15 mm; splenic vein >12 mm)
@@ -319,7 +319,7 @@ Caused by a **right heart problem**: **tricuspid regurgitation or right-sided he
 > Tricuspid regurgitation vs right-sided CHF: in TR (top) the D wave is deeper than the S wave; in right heart failure (bottom) the S wave is deeper than the D wave. Both show tall A and V waves. <span class="fig-src">Crack the Core, p. 333</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> If this low-yield topic is asked, it is the **S-to-D relationship:** **TR → D deeper than S. Right heart failure → S deeper than D.**
+> **S-to-D relationship:** **TR → D deeper than S. Right heart failure → S deeper than D.**
 
 <div class="tbl-cap"><b>Table 12.5</b></div>
 
@@ -379,4 +379,4 @@ A **flattened (monophasic) hepatic vein waveform** means the veins are being nar
 
 ---
 
-← [[GI - Liver|2.1 Liver]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Biliary imaging|2.3 Biliary imaging]] →
+← [[GI - Liver|2.1 Liver]] · [[Textbook/index|Contents]] · [[Textbook/02 Gastrointestinal/index|Chapter 2]] · [[GI - Hepatic Doppler - Questions|Practice questions]] · [[GI - Biliary imaging|2.3 Biliary imaging]] →

@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-neuro]
 ---
 *Chapter 10 · Neuro – brain — section 4 of 16*
 
-← [[Neuro - Stroke|10.3 Stroke]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Vascular malformations|10.5 Vascular malformations]] →
+← [[Neuro - Stroke|10.3 Stroke]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Subarachnoid hemorrhage and aneurysms - Questions|Practice questions]] · [[Neuro - Vascular malformations|10.5 Vascular malformations]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Subarachnoid hemorrhage and aneurysms|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Brain]] · Index: [[Catalog/CR 10 - Neuroimaging - Brain#Subarachnoid hemorrhage and aneurysms|Core Rad]] · [[Catalog/CTC2 - Neuro Brain|CTC]] · Questions: [[Neuro - Subarachnoid hemorrhage and aneurysms - Questions|Question bank (5)]]
 
 > [!summary] If you remember nothing else
 > - **Trauma is the most common cause of SAH overall; a ruptured aneurysm is the most common cause of non-traumatic SAH.**
@@ -48,7 +48,7 @@ cssclasses: [textbook, sys-neuro]
 ### Imaging on CT
 **Noncontrast CT is the first test.** Subarachnoid blood is high attenuation inside the sulci, fissures, and basal cisterns. CT is **>95% sensitive in the first 6 hours**, and sensitivity slowly drops to about **50% by day 5** as the blood is diluted and cleared. If suspicion stays high and the CT is negative, the standard of care is a **lumbar puncture looking for xanthochromia**.
 
-Once SAH is confirmed (on CT or by LP), the next job is finding the aneurysm. **Catheter angiography is the gold standard**, although recent studies show **CTA performs as well** as catheter angiography in finding the culprit aneurysm.
+Once SAH is confirmed (on CT or by LP), find the aneurysm. **Catheter angiography is the gold standard**, although recent studies show **CTA performs as well** as catheter angiography in finding the culprit aneurysm.
 
 > [!figure|panels] Figure 87.1
 > ![[CR p679 fig1.jpg|520]] ![[CR p679 fig2.jpg|520]]
@@ -65,10 +65,10 @@ Once SAH is confirmed (on CT or by LP), the next job is finding the aneurysm. **
 Acute SAH is **bright on FLAIR** (the CSF signal no longer suppresses) and shows **susceptibility (blooming) on gradient-echo/SWI**. The differential for bright subarachnoid FLAIR signal is the same as on CT (blood, meningitis, leptomeningeal tumor, residual contrast), plus **recent supplemental oxygen or propofol**. Meningitis and metastases usually also show **leptomeningeal enhancement**; blood alone does not.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **FLAIR is the most sensitive MRI sequence for acute SAH.** The classic fake-out is **supplemental oxygen (50–100%)**, which makes the sulci bright on FLAIR without any blood.
+> **FLAIR is the most sensitive MRI sequence for acute SAH.** Mimic: **supplemental oxygen (50–100%)**, which makes the sulci bright on FLAIR without any blood.
 
 ### Pseudo-subarachnoid hemorrhage
-This mimic comes from Crack the Core. In **diffuse cerebral edema**, most often **anoxic brain injury**, the brain turns darker while the compressed subarachnoid spaces look relatively dense. Together these suggest blood in the sulci, fissures, and cisterns when none is there.
+From Crack the Core. In **diffuse cerebral edema**, most often **anoxic brain injury**, the brain turns darker while the compressed subarachnoid spaces look relatively dense. Together these suggest blood in the sulci, fissures, and cisterns when none is there.
 
 > [!figure] Figure 87.2
 > ![[CTC2 p225 d1.jpg|520]]
@@ -104,7 +104,7 @@ The pattern of SAH gives a clue to the location of the ruptured aneurysm. Two ca
 | **Perimesencephalic / interpeduncular cistern** | **Basilar tip** aneurysm (high morbidity) *or* benign perimesencephalic SAH | ~5% |
 | **4th ventricle, posterior fossa** | **PICA** aneurysm | — |
 
-Crack the Core gives slightly different percentages (A-comm/ACA ~35%, ICA/P-comm junction ~30%, basilar tip ~3%, PICA ~2%), but the ranking is the same. The figure is the one to picture:
+Crack the Core gives slightly different percentages (A-comm/ACA ~35%, ICA/P-comm junction ~30%, basilar tip ~3%, PICA ~2%); the ranking is the same.
 
 > [!figure] Figure 87.3
 > ![[CTC2 p230 d2.jpg|520]]
@@ -115,7 +115,7 @@ Crack the Core gives slightly different percentages (A-comm/ACA ~35%, ICA/P-comm
 > **Which one bled?** With multiple aneurysms, use the **location of the clot**, the **location of vasospasm**, the **largest size**, and the **most irregular shape** (a focal outpouching or "nipple" on the dome).
 
 > [!pearl] Pearl · Crack the Core
-> **Aneurysm gamesmanship:** a basilar tip aneurysm may be shown only by its **pulsation (ghosting) artifact** on MRI, smeared out in the **phase-encoding direction** (usually left–right on axial brain images).
+> A basilar tip aneurysm may be shown only by its **pulsation (ghosting) artifact** on MRI, smeared out in the **phase-encoding direction** (usually left–right on axial brain images).
 
 ---
 
@@ -134,10 +134,10 @@ Crack the Core gives slightly different percentages (A-comm/ACA ~35%, ICA/P-comm
 | **Thick SAH (≥1 mm)** | Grade 3 | Grade 4 |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The gist of the Fisher score:** SAH **thicker than 1 mm** or with **intraventricular or parenchymal extension** carries the highest vasospasm risk. More blood = more spasm.
+> **Fisher score:** SAH **thicker than 1 mm** or with **intraventricular or parenchymal extension** carries the highest vasospasm risk. More blood = more spasm.
 
 ### Sequelae in time order
-Crack the Core's three-step timeline is easy to keep:
+Crack the Core's timeline:
 1. **Hydrocephalus** — early
 2. **Vasospasm** — 7–10 days
 3. **Superficial siderosis** — late
@@ -161,7 +161,7 @@ Crack the Core's three-step timeline is easy to keep:
 - Severe or refractory spasm: **intra-arterial vasodilators** (calcium channel blockers preferred) and **transluminal balloon angioplasty**.
 
 > [!pearl] Pearl · Crack the Core
-> **Vasospasm is delayed. It does NOT happen right after the bleed.** CTC quotes a window of **4–14 days**; Core Rad gives a peak at 7–10 days. If a question shows narrowed vessels on day 1, think of something else. Non-SAH causes of vasospasm: **meningitis, PRES, migraine**.
+> **Vasospasm is delayed. It does NOT happen right after the bleed.** CTC quotes a window of **4–14 days**; Core Rad gives a peak at 7–10 days. Narrowed vessels on day 1 → something else. Non-SAH causes of vasospasm: **meningitis, PRES, migraine**.
 
 ### Hydrocephalus
 Acute hydrocephalus is common after aneurysmal SAH (**15–87%**) and is treated with an **external ventricular drain** or lumbar drain. Chronic hydrocephalus (**~9–48%**) needs a **ventricular shunt**.
@@ -180,7 +180,7 @@ Iron overload of the **pial membranes** from **chronic or repeated** subarachnoi
 > Superficial siderosis on gradient echo: curvilinear dark hemosiderin staining coating the cerebellar folia and the surface of the midbrain (arrows). <span class="fig-src">Crack the Core, p. 224</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword pairing:** **sensorineural hearing loss + ataxia** with dark lines coating the brain surface on gradient = **superficial siderosis** ("staining the surface of the brain with hemosiderin").
+> **Sensorineural hearing loss + ataxia** with dark lines coating the brain surface on gradient = **superficial siderosis** ("staining the surface of the brain with hemosiderin").
 
 ---
 
@@ -205,7 +205,7 @@ Because the pattern is reliable, the workup can be **less aggressive**: CTA alon
 > Benign perimesencephalic hemorrhage: blood confined to the cistern directly anterior to the midbrain (arrow), without spread into the Sylvian or interhemispheric fissures. <span class="fig-src">Crack the Core, p. 224</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Perimesencephalic SAH is not aneurysmal about 95% of the time, but you still have to prove it with a negative CTA.** Rebleeding and ischemia are rare and patients do extremely well. "Just think anterior to the brainstem."
+> **Perimesencephalic SAH is not aneurysmal about 95% of the time, but you still have to prove it with a negative CTA.** Rebleeding and ischemia are rare and patients do extremely well.
 
 <div class="tbl-cap"><b>Table 87.4</b></div>
 
@@ -267,7 +267,7 @@ The **neck** is the opening into the parent artery and the **body** is the sac. 
 > **CN III palsy → think P-comm aneurysm. CN VI palsy → think raised intracranial pressure** (the brainstem herniates down and stretches CN VI).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Infundibular widening is not an aneurysm.** It is a funnel-shaped dilation at the **P-comm origin** from the ICA. The number to know: **no larger than 3 mm**, with the P-comm coming off its apex.
+> **Infundibular widening is not an aneurysm.** It is a funnel-shaped dilation at the **P-comm origin** from the ICA. **No larger than 3 mm**, with the P-comm coming off its apex.
 
 ---
 
@@ -293,7 +293,7 @@ Only **2–4%** of intracranial aneurysms. They come from **septic emboli**, mos
 > Mycotic aneurysm and cerebritis in a patient with known fungal endocarditis: Axial MRA source image (top image, upper panel) demonstrates a small irregular outpouching arising from a left M2 branch in the Sylvian fissure, better depicted on the MIP image (top image, lower panel), concerning for mycotic aneurysm (arrows). Axial FLAIR (bottom image) shows surrounding T2 prolongation in the left medial temporal lobe abutting the posterior aspect of the Sylvian fissure, likely focal cerebritis. <span class="fig-src">Core Radiology, p. 685</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Mycotic aneurysm = distal MCA branch + endocarditis** (or meningitis, thrombophlebitis). Classic set-up: IV drug user or septic patient with a peripheral parenchymal bleed.
+> **Mycotic aneurysm = distal MCA branch + endocarditis** (or meningitis, thrombophlebitis). Classic: IV drug user or septic patient with a peripheral parenchymal bleed.
 
 ### Oncotic aneurysm
 An aneurysm caused by a **tumor**. The classic example: a benign **left atrial myxoma** embolizing distally and making a peripheral oncotic aneurysm.
@@ -349,4 +349,4 @@ Traumatic aneurysms are usually **pseudoaneurysms**, lacking the three normal wa
 
 ---
 
-← [[Neuro - Stroke|10.3 Stroke]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Vascular malformations|10.5 Vascular malformations]] →
+← [[Neuro - Stroke|10.3 Stroke]] · [[Textbook/index|Contents]] · [[Textbook/10 Neuro – brain/index|Chapter 10]] · [[Neuro - Subarachnoid hemorrhage and aneurysms - Questions|Practice questions]] · [[Neuro - Vascular malformations|10.5 Vascular malformations]] →

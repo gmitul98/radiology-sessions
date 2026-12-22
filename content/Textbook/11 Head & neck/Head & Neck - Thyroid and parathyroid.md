@@ -51,7 +51,7 @@ cssclasses: [textbook, sys-head-neck]
 > **Two classic Hashimoto ultrasound findings: "giraffe skin"** (heterogeneous bands) and **"white knights"** (uniform hyperechoic nodules, which are benign regenerative nodules). It often goes hyper then hypo as the gland burns out, and it raises the risk of **primary thyroid lymphoma**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Level VI (Delphian) nodes** are commonly enlarged with Hashimoto. But on a test, a sick-looking Delphian node is a **laryngeal cancer** metastasis.
+> **Level VI (Delphian) nodes** are commonly enlarged with Hashimoto. But a sick-looking Delphian node is a **laryngeal cancer** metastasis.
 
 ### Graves disease
 - **Autoimmune stimulation of the TSH receptor** → thyrotoxicosis. **The most common cause of hyperthyroidism.**
@@ -79,7 +79,7 @@ cssclasses: [textbook, sys-head-neck]
 > Subacute (de Quervain) thyroiditis: sagittal grayscale ultrasound (top image) shows patchy areas of decreased echogenicity with no discrete nodule. Color Doppler (bottom image) shows no increase in vascularity, in contrast to Graves disease. <span class="fig-src">Core Radiology, p. 857</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Classic scenario: a woman with a painful thyroid after an upper respiratory infection.** Radiotracer **uptake is low** in the acute (hyperthyroid) phase, which separates it from Graves. A painless version occurs **postpartum**.
+> **Woman with a painful thyroid after an upper respiratory infection.** Radiotracer **uptake is low** in the acute (hyperthyroid) phase, which separates it from Graves. A painless version occurs **postpartum**.
 
 ### Other thyroiditis and goiter (CTC)
 - **Multinodular gland:** an enlarged gland with innumerable mixed cystic and solid nodules. Core Rad prefers "multinodular gland" to "multinodular goiter," since goiter just means "big thyroid." In North America a goiter is usually multinodular or Graves; worldwide, iodine deficiency.
@@ -176,7 +176,7 @@ Following the ACR white paper, if a nodule found on CT or MRI has **no suspiciou
 - **Ectopic sites:** the **upper mediastinum**, the **tracheoesophageal groove**, and the **thoracic inlet** (also retroesophageal, intrathymic, or carotid sheath).
 
 > [!pearl] Pearl · Crack the Core
-> **Embryology trivia:** the **superior** glands come from the **4th** branchial pouch; the **inferior** glands come from the **3rd** pouch (with the thymus) and travel farther, so the **inferior glands are the ones more likely to be ectopic**.
+> **Embryology:** the **superior** glands come from the **4th** branchial pouch; the **inferior** glands come from the **3rd** pouch (with the thymus) and travel farther, so the **inferior glands are the ones more likely to be ectopic**.
 
 ### Why we image
 - The main indication is **hypercalcemia / primary hyperparathyroidism**, to find an **adenoma** or **hyperplasia**.

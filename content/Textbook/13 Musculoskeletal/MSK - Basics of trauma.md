@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 10 of 20*
 
-← [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] →
+← [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of trauma - Questions|Practice questions]] · [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Basics of trauma|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Basics of trauma|Core Rad]] · [[Catalog/CTC2 - MSK#1 Trauma & Overuse|CTC]] · Questions: [[MSK - Basics of trauma - Questions|Question bank (2)]]
 
 > [!summary] If you remember nothing else
 > - **Describe every long-bone fracture the same way:** location (proximal, mid-shaft, distal), direction of the fracture line, angulation, position of the distal fragment, and **whether it reaches the articular surface**.
@@ -36,7 +36,7 @@ cssclasses: [textbook, sys-msk]
 *Core Rad p. 991 · CTC p. 10*
 
 ### What to say in the report
-A good fracture description lets the surgeon picture the injury without opening the images. For a long-bone fracture, describe:
+For a long-bone fracture, describe:
 - **Location:** proximal, mid-shaft, or distal.
 - **Direction of the fracture line.**
 - **Angulation** of the distal fragment.
@@ -77,10 +77,10 @@ Angulation is described by **which way the distal fragment points** relative to 
 | Classic examples | Coxa vara, genu varum (bowlegs), tibia vara (Blount) | Hallux valgus, genu valgum (knock-knees) |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Always name the direction of the distal fragment, not the apex.** It is easy to flip varus and valgus on a test; anchor on "vaLgus = distal part goes Lateral."
+> **Always name the direction of the distal fragment, not the apex.** "vaLgus = distal part goes Lateral."
 
 > [!pearl] Pearl · Crack the Core
-> **Fracture vocabulary is testable:** a **stress fracture** comes in two flavors, **fatigue** (abnormal stress on normal bone) and **insufficiency** (normal stress on abnormal bone). A **pathologic fracture** goes through a lytic lesion. These are covered in [[MSK - Atraumatic fractures]].
+> A **stress fracture** comes in two types, **fatigue** (abnormal stress on normal bone) and **insufficiency** (normal stress on abnormal bone). A **pathologic fracture** goes through a lytic lesion. These are covered in [[MSK - Atraumatic fractures]].
 
 ---
 
@@ -98,7 +98,7 @@ An **open (compound) fracture** is a fracture with an overlying wound, so the bo
 *CTC pp. 10–11*
 
 ### The radiologist's view of healing
-Healing passes through inflammatory, reparative, and remodeling phases. What matters on imaging is that around **7–14 days**, granulation tissue forms between the fragments and the fracture edges are **resorbed**, so the fracture line becomes **more lucent and easier to see** before callus fills it in.
+Healing passes through inflammatory, reparative, and remodeling phases. Around **7–14 days**, granulation tissue forms between the fragments and the fracture edges are **resorbed**, so the fracture line becomes **more lucent and easier to see** before callus fills it in.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A healing fracture is MORE lucent at 7–14 days.** That is the logic behind "consider a repeat radiograph in 7–10 days" when a fracture is suspected but not seen (for example a scaphoid).
@@ -111,7 +111,7 @@ Healing passes through inflammatory, reparative, and remodeling phases. What mat
 Healing needs **stability, a good blood supply, and good nutrition**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Healing times to memorize:** phalanges heal fast (~3 weeks), the tibia heals slowly (~10 weeks), and everything else takes 6–8 weeks.
+> **Healing times:** phalanges heal fast (~3 weeks), the tibia heals slowly (~10 weeks), and everything else takes 6–8 weeks.
 
 ### When healing goes wrong
 
@@ -126,7 +126,7 @@ Healing needs **stability, a good blood supply, and good nutrition**.
 > **Classic nonunion sites:** **scaphoid** (proximal pole, retrograde blood supply), **anterior tibial shaft** (tensile side), and the **lateral femoral neck** (tensile side).
 
 > [!pearl] Pearl · Crack the Core
-> **Testable risk factors for delayed union and nonunion:** **vitamin D deficiency**, **gastric bypass** (poor calcium absorption with secondary hyperparathyroidism), **smoking or chewing tobacco**, **NSAIDs**, and **steroids**.
+> **Risk factors for delayed union and nonunion:** **vitamin D deficiency**, **gastric bypass** (poor calcium absorption with secondary hyperparathyroidism), **smoking or chewing tobacco**, **NSAIDs**, and **steroids**.
 
 ---
 
@@ -139,7 +139,7 @@ Healing needs **stability, a good blood supply, and good nutrition**.
 > **Comminuted fracture with a butterfly fragment** (more than two fragments).
 
 > [!question]- A patient with snuffbox tenderness has normal wrist radiographs. Why repeat the radiograph in 7–10 days?
-> Because the **fracture line becomes more lucent at 7–14 days** as the fracture edges resorb, an occult scaphoid fracture may then become visible. MRI is the alternative if an answer is needed sooner.
+> The **fracture line becomes more lucent at 7–14 days** as the fracture edges resorb, so an occult scaphoid fracture may then become visible. MRI is the alternative if an answer is needed sooner.
 
 > [!question]- A smoker on chronic NSAIDs has a tibial shaft fracture that shows no bridging bone after 9 months.
 > **Nonunion.** Tobacco and NSAIDs are risk factors; the tibia is among the slowest bones to heal.
@@ -149,4 +149,4 @@ Healing needs **stability, a good blood supply, and good nutrition**.
 
 ---
 
-← [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] →
+← [[MSK - Differential diagnosis of common bone lesions|13.9 Differential diagnosis of common bone lesions]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Basics of trauma - Questions|Practice questions]] · [[MSK - Atraumatic fractures|13.11 Atraumatic fractures]] →

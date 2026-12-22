@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-breast]
 ### Nipple and areola
 The nipple is a small ring of **smooth muscle** sitting over an intercostal space. Several collecting ducts open on its surface; CTC counts about **5 to 10 openings**. The **areola darkens** during puberty and again with pregnancy, which is normal.
 
-Two nipple facts carry straight into image interpretation:
+Two nipple facts:
 - **Put the nipple in profile** on the mammogram, so it isn't mistaken for a subareolar mass (see [[Breast - Mammography]]).
 - **A nipple that enhances on breast MRI is normal.** Enhancement alone is not Paget disease.
 
@@ -65,7 +65,7 @@ Fibroglandular tissue is concentrated in the **upper outer quadrant** and the **
 **Cooper ligaments** are the thin fibrous sheets that support the breast. They are the fine white lines on mammography and the echogenic lines on ultrasound. When something pulls them straight or tethers them, the result is **architectural distortion**: think surgical scar, radial scar, or invasive carcinoma.
 
 ### Breasts that differ in size
-Two breasts of different size are common and usually normal, as long as nothing else is abnormal (no lump, distortion, or skin change). Two things make it suspicious: the size difference is **new**, or the smaller-looking side is **asymmetrically dense**. On a test, an apparently smaller, denser breast should bring **invasive lobular carcinoma** to mind (the "shrinking breast", which really compresses less rather than shrinking; see [[Breast - Introduction to breast cancer]]).
+Two breasts of different size are common and usually normal, as long as nothing else is abnormal (no lump, distortion, or skin change). Two things make it suspicious: the size difference is **new**, or the smaller-looking side is **asymmetrically dense**. An apparently smaller, denser breast suggests **invasive lobular carcinoma** (the "shrinking breast", which really compresses less rather than shrinking; see [[Breast - Introduction to breast cancer]]).
 
 ---
 
@@ -136,7 +136,7 @@ Metastasis to the breast from another organ is uncommon. CTC names **lymphoma an
 ## 5. Hormones across the cycle and the lifespan
 *CTC pp. 458–459*
 
-Glandular breast tissue responds to **estrogen** (which lengthens and branches ducts) and **progesterone** (which builds lobules). Most "hormonal" imaging findings make sense once you know which hormone is in charge.
+Glandular breast tissue responds to **estrogen** (which lengthens and branches ducts) and **progesterone** (which builds lobules). 
 
 <div class="tbl-cap"><b>Table 185.3</b> The breast at each hormonal stage</div>
 
@@ -176,7 +176,7 @@ Other causes of bilaterally increased density (prolactinoma, antipsychotics, ede
 > **Hormone replacement effect:** increased density, new cysts or enlarging fibroadenomas, and first-year pain. Still **work up** the new masses (ultrasound), since HRT doesn't make a new mass automatically benign.
 
 > [!question]- A 38-year-old has thick, rod-shaped calcifications pointing toward the nipple. Do you call them secretory?
-> **Be careful.** Secretory calcifications are a **postmenopausal** finding, usually a decade or more after menopause. In a premenopausal woman, look harder at the morphology and distribution before calling them benign.
+> Secretory calcifications are a **postmenopausal** finding, usually a decade or more after menopause. In a premenopausal woman, look harder at the morphology and distribution before calling them benign.
 
 > [!question]- A pathologist asks where most breast cancers begin and where they most often occur. Your answer?
 > **In the terminal duct lobular unit (TDLU)**, and most often in the **upper outer quadrant**, where most of the glandular tissue lies.

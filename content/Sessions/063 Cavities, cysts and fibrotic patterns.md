@@ -7,206 +7,195 @@ id: M005
 system: Thoracic
 topics: ["Cavities", "Cysts", "Fibrotic patterns"]
 parts: [B729, B730, B731]
-minutes: 18
+minutes: 13
 knowledge: "[[Thoracic - Patterns of lung disease]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Cavities, cysts and fibrotic patterns
+# Chest: Cavities, cysts, fibrotic patterns
 
-⏱ about 18 minutes · Session 63 of 398 · Tue Mar 9, 2027 · Full notes: [[Thoracic - Patterns of lung disease#5. Cavities|Cavities]] · [[Thoracic - Patterns of lung disease#6. Cysts|Cysts]] · [[Thoracic - Patterns of lung disease#7. Fibrotic patterns|Fibrotic patterns]]
+Session 63 of 398 · Tue Mar 9, 2027 · ~13 min · Notes: [[Thoracic - Patterns of lung disease#5. Cavities|Cavities]] · [[Thoracic - Patterns of lung disease#6. Cysts|Cysts]] · [[Thoracic - Patterns of lung disease#7. Fibrotic patterns|Fibrotic patterns]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 29-year-old who injects drugs has fever and a new murmur. Chest CT:
+**Case 1.** IV drug user. Chest CT.
 
 ![[CR p18 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Describe the lesions: how many, where, and what is inside some of them?
-2. What is the diagnosis?
-3. What is the usual source, and what sign links the nodules to the bloodstream?
+Number, location, contents? Dx? Source and linking sign?
 
-> [!success]- Answer (tap to open)
-> **Septic pulmonary emboli.**
-> 1. **Many** nodules and wedge-like opacities in both lungs, scattered with no pattern and mostly **peripheral**. Several have **air inside (cavitation)**.
-> 2. Multiple **peripheral, cavitating** nodules in a drug user are septic emboli until proven otherwise.
-> 3. **Tricuspid valve endocarditis** (or an infected line). The **feeding vessel sign**, a vessel running into a nodule, shows the nodules came through the blood.
+> [!success]- Answer
+> **Septic pulmonary emboli**
+> - Many bilateral, random, mostly **peripheral** nodules/wedges; several **cavitate**
+> - Source: **tricuspid endocarditis** or infected line
+> - **Feeding vessel sign** → hematogenous
 >
-> *Image: Core Radiology 2e, p. 18*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/septic-pulmonary-emboli-9)
+> *CR 2e p18* · [Radiopaedia](https://radiopaedia.org/cases/septic-pulmonary-emboli-9)
 
-### Case 2
-
-A 34-year-old woman who has never smoked has worsening breathlessness and a left pleural effusion. Chest CT:
+**Case 2.** Woman, left effusion. Chest CT.
 
 ![[CR p19 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Cysts or emphysema? What feature decides it?
-2. Describe their shape and distribution.
-3. What is the diagnosis, and what is the effusion likely to be?
+Cysts or emphysema? Shape and distribution? Dx and effusion type?
 
-> [!success]- Answer (tap to open)
-> **Lymphangioleiomyomatosis (LAM).**
-> 1. **Cysts.** Each has a **thin, definite wall** and nothing inside it. Emphysema has no wall and often shows a central dot (the centrilobular artery).
-> 2. Many **round, regular, thin-walled** cysts of varying size, spread **evenly through both lungs**.
-> 3. **LAM**, a smooth muscle proliferation around the small airways, in **women of childbearing age** and in **tuberous sclerosis**. The effusion is likely **chylous**. Look for renal angiomyolipomas.
+> [!success]- Answer
+> **Lymphangioleiomyomatosis (LAM)**
+> - **Cysts**: thin definite wall, empty (emphysema: no wall, central dot)
+> - Round, regular, thin-walled, varying size, **diffuse uniform**
+> - Women of childbearing age, **tuberous sclerosis**; effusion **chylous**; look for renal AMLs
 >
-> *Image: Core Radiology 2e, p. 19*
+> *CR 2e p19*
 
-### Case 3
-
-A 72-year-old man has two years of dry cough and progressive breathlessness; on exam he has fine basal crackles. Coronal CT:
+**Case 3.** Coronal CT.
 
 ![[CR p20 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the fibrosis: upper or lower lungs?
-2. What are the clustered lucencies at the bases (arrows)?
-3. What is the pattern and the most likely diagnosis?
-4. Does he need a lung biopsy?
+Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
 
-> [!success]- Answer (tap to open)
-> **UIP pattern, idiopathic pulmonary fibrosis.**
-> 1. **Lower lungs.** The fibrosis is worst at the bases and the upper lobes are relatively spared.
-> 2. **Honeycombing**: clustered subpleural cysts stacked in rows.
-> 3. **Basal, subpleural fibrosis with honeycombing = UIP.** When no cause is found, the clinical diagnosis is **IPF**, the most common cause of basal fibrosis.
-> 4. **No.** A definite UIP pattern on CT (subpleural, basal, honeycombing with or without traction bronchiectasis, nothing inconsistent) doesn't need tissue.
+> [!success]- Answer
+> **UIP pattern, IPF**
+> - **Basal**, subpleural; upper lobes relatively spared
+> - **Honeycombing** (stacked subpleural cysts)
+> - No cause → **IPF** (commonest basal fibrosis)
+> - **No biopsy** if definite UIP on CT
 >
-> *Image: Core Radiology 2e, p. 20*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/idiopathic-pulmonary-fibrosis-3)
+> *CR 2e p20* · [Radiopaedia](https://radiopaedia.org/cases/idiopathic-pulmonary-fibrosis-3)
 
 ---
 
-## The one idea (about 1 min)
+## Cavities
 
-Three kinds of abnormal air or scar, each sorted by a different first question. A **cavity** is air that forms **inside an existing lesion**, so ask about the **wall**. A **cyst** is air with a **thin, definite wall**, so ask **who, what shape, and where**. **Fibrosis** is scar, so ask **where** first: basal or upper.
+- Air forming **inside existing lesion**; usually thick irregular wall
+- Single cavity wall: **≤4 mm → benign**; **>15 mm → malignant**; spiculation → cancer
+- Single: cancer (**squamous** most; adeno), TB (upper lobe), fungal, bacterial
+- **Small cell essentially never cavitates**
+- Multiple: **septic emboli, vasculitis (GPA), metastases** (classically squamous)
+
+> [!tip] Crack the Core
+> **CAVITY**: Cancer (squamous), Autoimmune (GPA, rheumatoid nodules), Vascular (septic/bland emboli), Infection (TB), Trauma (pneumatocele), Young (CPAM, sequestration)
+
+> [!tip] Crack the Core
+> Septic emboli: **peripheral, lower lobe**, wedge-shaped, cavitate; **Lemierre** = post-pharyngitis jugular thrombosis → septic emboli, **Fusobacterium necrophorum**
 
 ---
 
-## Cavities (about 3 min)
+## Cysts
 
-Because a cavity forms inside a lesion, its wall is usually thick and irregular. For a **single** cavity, wall thickness sorts benign from malignant: **4 mm or less** is usually benign, and **more than 15 mm** is usually malignant. **Spiculation** also points to cancer. For **multiple** cavities, think **emboli, vasculitis, or metastases**.
+- Thin definite wall, empty; vs emphysema (no wall, central dot)
+- Name it by **who, shape, where**
+
+| | LCH | LAM | BHD | LIP |
+| --- | --- | --- | --- | --- |
+| Who | Young **smoker** | **Woman**, childbearing age; TS | AD inherited | **Sjögren**; HIV (kids) |
+| Shape | **Bizarre**; nodules early | **Round**, uniform | Oval | **Perivascular** |
+| Where | **Upper/mid**, spares CP angles | **Diffuse** | **Lower, paramediastinal** | Deep, lower |
+| Clue | Improves off smoking | **Chylothorax**, AMLs | **Renal tumors** | Ground glass |
 
 > [!tip] Crack the Core
-> Mnemonic **CAVITY**: **C**ancer (squamous), **A**utoimmune (GPA, rheumatoid nodules), **V**ascular (septic or bland emboli), **I**nfection (TB), **T**rauma (pneumatocele), **Y**oung (congenital, such as CPAM or sequestration).
+> **LCH**: 20s–30s smoker, upper/mid, nodules → bizarre cysts, spares CP angles, regresses off smoking; **LAM**: women/TS, round diffuse, chylothorax; **BHD**: lower paramediastinal oval + renal tumors
+
+**Single air space**
+- **Bulla**: >1 cm; giant ≥1/3 hemithorax
+- **Bleb**: <1 cm, subpleural; rupture = **commonest spontaneous PTX cause**
+- **Pneumatocele**: post-trauma/infection
 
 > [!tip] Crack the Core
-> **Septic emboli are peripheral and lower-lobe**, can be wedge-shaped, and on a test CT they cavitate. **Lemierre syndrome** is septic emboli from jugular vein thrombosis after a throat infection, usually **Fusobacterium necrophorum**.
+> **AIDS + PTX = PCP** (cystic); **LIP in a child = HIV**
 
 ---
 
-## Cysts (about 4 min)
+## Fibrotic patterns
 
-Once you know it is a true cyst (a wall, nothing inside), three questions name the disease: **who is the patient, what shape are the cysts, and where are they?** A young smoker with odd-shaped upper cysts, a young woman with round cysts everywhere, and a patient with renal tumors and lower paramediastinal cysts are three different diseases.
+- **Where first**: basal vs upper
+- **Basal**: **UIP/IPF** until proven otherwise; RA, asbestosis, NSIP
+- **Upper**: end-stage **sarcoid**, **chronic HP**, **silicosis**
 
-> [!tip] Crack the Core
-> **LCH:** smoker in their 20s–30s, upper and mid zones, nodules that turn into **bizarre** cysts, **spares the costophrenic angles**, and often improves after quitting. **LAM:** women or tuberous sclerosis, round cysts everywhere, **chylothorax**. **BHD:** lower, paramediastinal oval cysts with **renal tumors**.
+| | UIP | NSIP |
+| --- | --- | --- |
+| Gradient | Strong apical → basal | Lower, weaker gradient |
+| Key | **Honeycombing**, traction bronchiectasis | **Ground glass**, reticulation; minimal honeycombing |
+| Subpleura | Involved | **Subpleural sparing** |
+| Associations | IPF, RA, asbestosis | **Scleroderma**, CVD, drugs |
+| Prognosis | Poor | Better |
 
-### Single air spaces
-
-- **Bulla:** emphysematous space **over 1 cm**; a giant bulla fills at least a third of a hemithorax.
-- **Bleb:** **under 1 cm**, touching the pleura. Rupture is the **most common cause of spontaneous pneumothorax**.
-- **Pneumatocele:** an air space left after trauma or infection.
-
-> [!tip] Crack the Core
-> **AIDS + pneumothorax = PCP** (cystic form). And **LIP in a child = HIV**.
-
----
-
-## Fibrotic patterns (about 3 min)
-
-Where the scar sits matters most. **Basal** fibrosis is **UIP/IPF until proven otherwise**, with RA, asbestosis and NSIP as the alternatives. **Upper-lobe** fibrosis points away from IPF, toward **end-stage sarcoid, chronic hypersensitivity pneumonitis, and silicosis**.
+- Definite UIP on CT (subpleural, basal, honeycombing, nothing inconsistent) → **no biopsy**
 
 > [!tip] Crack the Core
-> **Chronic HP vs UIP:** air trapping in **three or more lobes** and **mid-to-upper** predominance favor chronic HP. End-stage sarcoid cavities often grow **aspergillomas**.
-
-### The pair people mix up, honeycombing vs paraseptal emphysema
+> **Chronic HP vs UIP**: air trapping **≥3 lobes**, **mid-upper** predominance → HP; end-stage sarcoid cavities → **aspergillomas**
 
 ![[CTC1 p83 d2.jpg|520]]
 
-Honeycombing: subpleural cysts piled **two to three rows deep**.
+- Honeycombing: subpleural cysts **2–3 rows** deep
 
 ![[CTC1 p83 d3.jpg|520]]
 
-Paraseptal emphysema: a **single row** of subpleural lucencies.
+- Paraseptal emphysema: **single row**
+
+*CTC1 p83*
 
 > [!tip] Crack the Core
-> **One row of bubbles = paraseptal emphysema. Two or three rows = honeycombing.** Also watch fibrotic lungs for cancer: a **growing nodule** at the edge of the fibrosis is suspicious.
+> **One row = paraseptal emphysema; 2–3 rows = honeycombing**; growing nodule at fibrosis edge → suspect cancer
 
 ---
 
-## Lookalikes (about 6 min)
+## Lookalikes: cavities and cysts
 
-Cover the right two columns and name the cause, then check.
-
-### Air in the lung: cavities and cysts
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p18 fig1.jpg\|240]] | **Squamous cell carcinoma** | **One** spiculated left upper lobe lesion with a thick, irregular wall (arrow). Squamous is the lung cancer that cavitates most. |
-| — | **Tuberculosis** | Cavitary consolidation in an **upper lobe**. |
-| — | **Granulomatosis with polyangiitis** | **Multiple** cavitating nodules in a patient with vasculitis features. |
-| — | **Cavitating metastases** | Multiple nodules, classically from **squamous** primaries, though any metastasis can cavitate. |
-| — | **Small cell carcinoma** | The trap answer: it **essentially never cavitates**. |
-| — | **Langerhans cell histiocytosis** | Young **smoker**; upper-lobe nodules and **irregular, bizarre** cysts; the lung bases are spared. |
-| ![[CTC1 p75 d2.jpg\|240]] | **Birt-Hogg-Dubé** | **Oval** cysts in the **lower, paramediastinal** lungs plus **both kidneys with masses** (chromophobe RCC, oncocytoma). Pneumothorax risk. |
-| ![[CTC1 p76 d2.jpg\|240]] | **LIP** | Thin cysts with **vessels running along their edges** ("perivascular" cysts). **Sjögren**, or HIV in a child. |
-| ![[CTC1 p76 d3.jpg\|240]] | **PCP, cystic form** | **Apical** thin-walled cysts (arrow), classically after aerosolized pentamidine. High pneumothorax risk. |
-| ![[CTC1 p78 d1.jpg\|240]] | **Centrilobular emphysema (mimic)** | Upper-lobe lucencies **without walls**, many with a **central dot** (arrows). A smoker's disease, not a cyst. |
+| ![[CR p18 fig1.jpg\|240]] | **Squamous cell carcinoma** | Single spiculated thick-walled LUL cavity |
+| — | **TB** | Upper-lobe cavitary consolidation |
+| — | **GPA** | Multiple cavitating nodules, vasculitis |
+| — | **Cavitating mets** | Multiple; classically squamous |
+| — | **Small cell** | Trap: essentially never cavitates |
+| — | **LCH** | Young smoker; upper nodules + bizarre cysts; bases spared |
+| ![[CTC1 p75 d2.jpg\|240]] | **BHD** | Oval lower paramediastinal cysts + bilateral renal masses (chromophobe, oncocytoma) |
+| ![[CTC1 p76 d2.jpg\|240]] | **LIP** | Cysts with vessels along edges; Sjögren; HIV child |
+| ![[CTC1 p76 d3.jpg\|240]] | **PCP, cystic** | Apical thin cysts; post aerosolized pentamidine; PTX risk |
+| ![[CTC1 p78 d1.jpg\|240]] | **Centrilobular emphysema** | Upper lucencies, no wall, central dot; smoker |
 
-*Images: Core Radiology 2e, p. 18; Crack the Core Vol 1, pp. 75–76, 78.*
+## Lookalikes: fibrosis
 
-### Fibrosis patterns
-
-| Image | Pattern | What gives it away |
+| Image | Pattern | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p84 d1.jpg\|240]] | **UIP** | Subpleural honeycombing and traction bronchiectasis, **worse toward the bases** (apical-to-basal gradient). Poor prognosis. |
-| — | **NSIP** | Lower-lobe **ground glass** and reticulation, little or no honeycombing, often **sparing the lung right under the pleura**. Scleroderma, other collagen vascular disease, drugs. Better prognosis. |
-| ![[CR p20 fig2.jpg\|240]] | **Upper-lobe fibrosis** | Fibrosis and traction bronchiectasis **concentrated at the top**. Think sarcoid, chronic HP, silicosis. |
-| — | **Chronic hypersensitivity pneumonitis** | Mid-to-upper fibrosis plus **air trapping in three or more lobes**. |
+| ![[CTC1 p84 d1.jpg\|240]] | **UIP** | Subpleural honeycombing, traction bronchiectasis, basal gradient |
+| — | **NSIP** | Lower GGO + reticulation, little honeycombing, subpleural sparing |
+| ![[CR p20 fig2.jpg\|240]] | **Upper-lobe fibrosis** | Top-predominant; sarcoid, chronic HP, silicosis |
+| — | **Chronic HP** | Mid-upper fibrosis + air trapping ≥3 lobes |
 
-*Images: Crack the Core Vol 1, p. 84; Core Radiology 2e, p. 20.*
+*CR 2e pp18, 20; CTC1 pp75–76, 78, 84*
 
 ---
 
-## Check yourself (about 3 min)
+## Check yourself
 
-> [!question]- A solitary cavitary lesion has a maximum wall thickness of 2 mm. Benign or malignant more likely?
-> **Benign.** A wall of 4 mm or less usually means a benign process.
+> [!question]- Solitary cavity, max wall 2 mm?
+> Likely benign (≤4 mm)
 
-> [!question]- A teenager with a recent sore throat has a swollen neck vein and multiple peripheral cavitating nodules. Diagnosis and organism?
-> **Lemierre syndrome**, usually **Fusobacterium necrophorum**.
+> [!question]- Teen, recent sore throat, swollen neck vein, peripheral cavitating nodules?
+> Lemierre; Fusobacterium necrophorum
 
-> [!question]- A heavy smoker has a cavitating hilar mass. Which cell type, and which one would you not expect to cavitate?
-> **Squamous cell** cavitates most; **small cell** essentially never does.
+> [!question]- Smoker, cavitating hilar mass: likely cell type? Which won't cavitate?
+> Squamous; small cell
 
-> [!question]- A 25-year-old smoker has upper-lobe nodules and bizarre cysts; the costophrenic angles are clear. Diagnosis?
-> **Pulmonary Langerhans cell histiocytosis.** Stopping smoking can make it regress.
+> [!question]- 25 y smoker, upper nodules + bizarre cysts, CP angles clear?
+> Pulmonary LCH (may regress off smoking)
 
-> [!question]- A patient with Sjögren syndrome has thin-walled cysts with vessels along their margins. Diagnosis?
-> **Lymphoid (lymphocytic) interstitial pneumonia.**
+> [!question]- Sjögren, thin cysts with vessels on margins?
+> LIP
 
-> [!question]- Lung cysts and a pneumothorax in a patient with bilateral renal masses. Diagnosis?
-> **Birt-Hogg-Dubé syndrome.** Lower, paramediastinal cysts plus chromophobe RCC or oncocytoma.
+> [!question]- Cysts + PTX + bilateral renal masses?
+> Birt-Hogg-Dubé
 
-> [!question]- A patient with scleroderma has lower-lobe ground glass and reticulation with a thin rim of spared lung right under the pleura. Pattern?
-> **NSIP.** Subpleural sparing is highly suggestive, and NSIP is the most common interstitial lung disease in scleroderma.
+> [!question]- Scleroderma, lower GGO + reticulation, subpleural sparing?
+> NSIP
 
-> [!question]- Upper-lobe fibrosis with calcified hilar nodes in a former sandblaster. Diagnosis?
-> **End-stage silicosis.**
+> [!question]- Upper-lobe fibrosis, calcified hilar nodes, ex-sandblaster?
+> End-stage silicosis
 
-> [!question]- A row of subpleural lucencies sits in a single layer along the upper lobes. Honeycombing?
-> **No, paraseptal emphysema.** Honeycombing stacks in several rows.
-
-Want more? Read the full [[Thoracic - Patterns of lung disease#5. Cavities|cavities]], [[Thoracic - Patterns of lung disease#6. Cysts|cysts]] (including the cysts vs emphysema table) and [[Thoracic - Patterns of lung disease#7. Fibrotic patterns|fibrotic patterns]] (including the UIP vs NSIP table) sections.
+> [!question]- Single layer of subpleural lucencies, upper lobes. Honeycombing?
+> No: paraseptal emphysema

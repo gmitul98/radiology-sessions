@@ -7,185 +7,146 @@ id: M381
 system: Peds
 topics: ["Avulsion and traction injuries", "Non-accidental trauma"]
 parts: [B622, S27]
-minutes: 13
+minutes: 10
 knowledge: "[[Peds - Pediatric musculoskeletal]]"
 done: false
 tags: [radiology/session, radiology/peds]
 ---
 
-# Peds: Avulsion injuries and non-accidental trauma in children
+# Peds: Avulsion injuries and non-accidental trauma
 
-⏱ about 13 minutes · Session 295 of 398 · Wed Feb 9, 2028 · Full notes: [[Peds - Pediatric musculoskeletal#3. Avulsion and traction injuries|Avulsion and traction]] · [[Peds - Pediatric musculoskeletal#4. Non-accidental trauma|Non-accidental trauma]]
+Session 295 of 398 · Wed Feb 9, 2028 · ~10 min · Notes: [[Peds - Pediatric musculoskeletal#3. Avulsion and traction injuries|Avulsion and traction]] · [[Peds - Pediatric musculoskeletal#4. Non-accidental trauma|Non-accidental trauma]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 1 min)
+## Unknowns
 
-A 13-year-old boy felt sudden pain in the front of his knee as he landed from a jump, and now can't straighten it. Drawing of his lateral knee radiograph:
+**Case 1.** Lateral knee (drawing).
 
 ![[CTC1 p240 d1.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the bone fragment (arrow)?
-2. Is this an acute or a chronic injury?
-3. What's the diagnosis, and why is the injury bigger than it looks?
-4. Which two chronic conditions sit at nearby spots?
+Fragment location? Acute or chronic? Dx and why bigger than it looks? Nearby chronic entities?
 
-> [!success]- Answer (tap to open)
-> **Patellar sleeve avulsion.**
-> 1. A thin fleck of bone has come off the **lower pole of the patella**, with swelling in front.
-> 2. **Acute**: a single jump with sudden pain.
-> 3. The fleck is attached to a large **sleeve of cartilage** that radiographs can't show, so the true fragment is much bigger.
-> 4. **Sinding-Larsen-Johansson** (same lower patellar pole, but chronic) and **Osgood-Schlatter** (chronic, at the tibial tubercle).
+> [!success]- Answer
+> **Patellar sleeve avulsion**
+> - Small bone fleck, **inferior patellar pole** (arrow), soft tissue swelling
+> - **Acute** (classic: ~13-yr-old boy, pain after a jump)
+> - Large **cartilage sleeve** invisible on radiograph
+> - Same site chronic = **SLJ**; tibial tubercle chronic = **Osgood-Schlatter**
 >
-> *Image: Crack the Core Vol 1, p. 240*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/patella-sleeve-avulsion-fracture-1)
+> *CTC1 p240* · [Radiopaedia](https://radiopaedia.org/cases/patella-sleeve-avulsion-fracture-1)
 
 ---
 
-## The one idea (about 1 min)
+## Avulsion and traction injuries
 
-**In a child, the pattern and the story decide whether a bony injury is innocent.** A teenage athlete's tendon pulls its apophysis off rather than tearing, and the healing site can look frighteningly aggressive, so knowing the attachment sites saves a biopsy. At the other end of childhood, **some fractures say "abuse" almost on their own, and the commonest fractures say very little.** The highly specific ones are the **classic metaphyseal lesion** (CML), **posterior rib fractures**, and **scapula, sternum and spinous process** fractures. Then rule out the mimics: **OI and rickets** both cause multiple fractures, but both come with **abnormal bone density** (and OI with wormian bones). Normal density argues for abuse.
+- **Apophysis** = ossification center at tendon attachment; no length growth
+- Pelvic apophyses appear at puberty, fuse in 3rd decade → **weakest link** in athletic teens
+- Acute: displaced fragment (SH I equivalent; may be minimal)
+- Healing: mixed lytic/sclerotic, **looks aggressive** → don't biopsy
 
-> [!tip] Crack the Core
-> **A CML in a non-ambulatory infant is highly specific; the only real exception is birth trauma.** After about age 1 it becomes less specific. **Posterior medial rib fractures under age 3** are similarly reliable.
-
----
-
-## Avulsion and traction injuries (about 3 min)
-
-### Pelvic apophyses
-
-An **apophysis** is an ossification center where a tendon attaches; it is a growth plate that adds no length. The pelvic ones appear at puberty and stay open into the third decade, so in a strong adolescent they are the **weakest point** of the muscle, tendon and bone chain.
-
-- **Acute:** a displaced fragment. These behave like Salter-Harris I injuries, so the shift may be tiny.
-- **Healing:** the donor site turns a mix of lytic and sclerotic and **can look like a tumor**. Don't biopsy a healing avulsion.
+| Apophysis | Muscle |
+| --- | --- |
+| Iliac crest | Abdominal muscles |
+| ASIS | **Sartorius** (+ TFL) |
+| AIIS | **Rectus femoris** (straight head) |
+| Ischial tuberosity | **Hamstrings** |
+| Pubic ramus/symphysis | Adductors, gracilis |
+| Greater trochanter | Gluteus medius/minimus |
+| Lesser trochanter | **Iliopsoas** |
 
 ![[CR p1164 fig1.jpg|520]]
 
-> **Core Radiology, p. 1164:** A pelvis with each apophysis that commonly avulses colored in. Before you check the table, try to name the muscle that pulls on each one.
+- Pelvic and proximal femoral apophyses with muscles; blue = origins, red = insertions
 
-| Apophysis | Muscle that pulls it off |
-| --- | --- |
-| Iliac crest | Abdominal wall muscles |
-| ASIS | **Sartorius** (and tensor fascia lata) |
-| AIIS | **Rectus femoris** (straight head) |
-| Ischial tuberosity | **Hamstrings** |
-| Pubic ramus and symphysis | Adductors and gracilis |
-| Greater trochanter | Gluteus medius and minimus |
-| Lesser trochanter | **Iliopsoas** |
+*CR 2e p1164*
 
 > [!tip] Crack the Core
-> **A lesser trochanter avulsion is an iliopsoas injury in a sporty teenager, but in an adult an isolated lesser trochanter fracture is a metastasis until proven otherwise.**
+> Lesser trochanter: teen = iliopsoas avulsion; **adult isolated = metastasis** until proven otherwise
 
-### Around the patella
-
-| | Patellar sleeve avulsion | Sinding-Larsen-Johansson | Osgood-Schlatter |
+| | Sleeve avulsion | SLJ | Osgood-Schlatter |
 | --- | --- | --- | --- |
-| Timing | **Acute** (a jump, sudden pain) | **Chronic** | **Chronic** |
-| Site | Lower pole of patella | Lower pole of patella | **Tibial tubercle** |
-| Who | About 13, often a boy | Active 10–14-year-olds; also cerebral palsy | More boys; both knees in a quarter |
-| Look | Small fleck plus swelling; cartilage sleeve hidden | Fragmented patellar tip | Fragmented tubercle plus soft tissue swelling |
+| Timing | **Acute** | Chronic | Chronic |
+| Site | Inferior patella | Inferior patella | **Tibial tubercle** |
+| Who | ~13, boy | 10–14 active; cerebral palsy | Boys; bilateral 25% |
+| Look | Fleck + swelling | Fragmented tip | Fragmented tubercle + swelling |
 
 > [!tip] Crack the Core
-> **Sleeve avulsion is acute, SLJ is chronic.** Same spot, different story.
+> Sleeve avulsion = acute; SLJ = chronic; same spot
 
 ---
 
-## Non-accidental trauma (about 4 min)
+## Non-accidental trauma
 
-From the teenager whose injury is innocent to the infant whose injury may not be.
+**Workup**
+- Concern, **under 2 yr** → full **skeletal survey**: all long bones, chest + **oblique ribs**, skull, pelvis, hands, feet, spine; checked before child leaves; no "babygram"
+- **Follow-up survey ~2 wk** → callus reveals occult fractures
+- **Bone scan**: more sensitive for posterior ribs; more radiation, misses skull, no morphology/age
+- Dating: no callus → under ~2 wk; callus → at least ~1 wk; faster in young, slower with malnutrition
 
-### The workup
-
-- **Any concern in a child under 2 means a full skeletal survey** with bone technique: all long bones, chest with **oblique rib views**, skull, pelvis, hands, feet and spine. A single "babygram" doesn't count, and the radiologist checks the images before the child leaves.
-- **Repeat the survey about 2 weeks later** to catch fractures that only show once callus forms.
-- **Bone scan** is more sensitive for posterior rib fractures, but it gives more radiation, misses skull fractures, and can't show fracture shape or age.
-- **Dating:** no callus suggests under about 2 weeks; callus means at least about a week. Young children heal faster, and malnutrition, which may come with neglect, slows healing.
-
-### How specific is the fracture?
-
-| Level | Fractures |
+| Specificity | Fractures |
 | --- | --- |
-| **Highly specific** (but not the commonest) | **CML** (corner or bucket-handle fracture), **posterior rib fractures**, **scapula, sternum, spinous process** |
-| **Moderately suspicious** | Several fractures, especially of different ages; a fracture that doesn't fit the story; finger fractures in infants; a long bone fracture in a child who **can't walk**; complex skull fractures (depressed, multiple, both sides, or crossing sutures) |
-| **Common but nonspecific** | A simple linear skull fracture (the parietal bone is the usual accidental site); a long bone fracture in a child who walks |
+| **High** | **CML** (corner/bucket-handle), **posterior rib**, **scapula, sternum, spinous process** |
+| Moderate | Multiple/different ages; mismatched history; infant digits; long bone in **non-ambulatory** child; complex skull |
+| Low | Linear parietal skull; long bone in walking child |
 
-- **CML:** a flat break through immature metaphyseal bone, usually around the **knee or ankle**, from shaking or yanking. It **heals in about 10 days with no callus**, so it has to be found early.
-- **Posterior rib fractures** come from squeezing the chest and are hard to see at first; callus shows up about a week later. **CPR rarely breaks a child's ribs**, and when it does they're anterior or lateral.
+- **CML**: planar metaphyseal fracture, **knee/ankle**, shaking/pulling; heals ~**10 d without callus**
+- **Posterior rib**: chest squeezing; callus ~1 wk later; **CPR rarely breaks peds ribs** (anterior/lateral if so)
 
 > [!tip] Crack the Core
-> **Don't forget the belly.** A duodenal hematoma or traumatic pancreatitis in a child too young to fall on bicycle handlebars should make you say NAT.
+> CML in non-ambulatory infant = highly specific (except birth trauma); less specific after ~1 yr; **posterior medial rib fractures under 3** similarly reliable
 
-### The mimics
+> [!tip] Crack the Core
+> Belly: duodenal hematoma or traumatic pancreatitis in a child too young for handlebar injury → NAT
 
-| | Osteogenesis imperfecta | Rickets | NAT |
+| | OI | Rickets | NAT |
 | --- | --- | --- | --- |
-| Fractures | Yes, many | Possible | Yes |
-| Low density | **Yes** | **Yes** | **No** |
-| Fractures before birth | **Yes** (only OI) | No | No |
-| Other clues | Wormian bones, blue sclera, bowing | Frayed, cupped metaphyses | CMLs, posterior rib fractures |
+| Fractures | Many | Possible | Yes |
+| Osteopenia | **Yes** | **Yes** | **No** |
+| Antenatal fractures | **Yes** (only OI) | No | No |
+| Clues | Wormian bones, blue sclera, bowing | Frayed cupped metaphyses | CML, posterior ribs |
 
-On the exam they will show you the mimic's clue: **wormian bones or abnormal density**.
+- Exam shows mimic clue: **wormian bones** or **abnormal density**
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes
 
-### Abuse or something else?
-
-There are no CML or rib fracture images to use, so those rows are text; the image rows are mimics. Cover the right two columns and name each, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Classic metaphyseal lesion** | Corner or bucket-handle fracture through the metaphysis, usually **knee or ankle**, from shaking or pulling. **Heals in about 10 days without callus**, so find it early. |
-| — | **Posterior rib fracture** | From squeezing the chest. Hard to see acutely; callus shows up about a week later. **CPR rarely breaks children's ribs**, and when it does they're anterior or lateral. |
-| ![[CR p1181 fig1.jpg\|240]] | **Prostaglandin periosteal reaction** | **Smooth, symmetric** new bone along the diaphysis (arrows) in a neonate on prostaglandins for heart disease. Look for sternotomy wires. |
-| — | **Physiologic periosteal new bone** | Thin, smooth, symmetric, along the **diaphyses** at about **1–4 months**, femur before tibia. Not physiologic before 1 month. |
-| ![[CR p1176 fig2.jpg\|240]] | **Rickets** | **Frayed, cupped metaphyses** (arrows) with low bone density. Never in newborns (maternal stores). |
+| — | **CML** | Corner/bucket-handle, knee/ankle, no callus |
+| — | **Posterior rib fracture** | Squeeze; callus at ~1 wk |
+| ![[CR p1181 fig1.jpg\|240]] | **Prostaglandin periostitis** | Symmetric femoral diaphyseal periosteal reaction (arrows); CHD on prostaglandins |
+| — | **Physiologic periosteal new bone** | Thin smooth symmetric diaphyses, 1–4 mo, femur first; never before 1 mo |
+| ![[CR p1176 fig2.jpg\|240]] | **Rickets** | Frayed cupped metaphyses (red arrows); never newborns |
+| ![[CTC1 p157 d3.jpg\|240]] | **Wormian bones (OI)** | Many small lambdoid intrasutural bones |
+| — | **Healing avulsion** | Aggressive-looking bone at tendon attachment (e.g., ischial tuberosity) |
 
-*Images: Core Radiology 2e, pp. 1176, 1181.*
-
-### The pair people mix up: OI vs NAT
-
-![[CTC1 p157 d3.jpg|520]]
-
-> **Crack the Core, p. 157:** Wormian bones, many small extra bones along the lambdoid sutures. In a child with multiple fractures, they point to OI rather than abuse.
-
-**OI** has osteopenia, wormian bones, bowing, blue sclera and is the only one with **fractures before birth**. **NAT** has normal density, CMLs and posterior rib fractures.
-
-### Healing avulsion or tumor?
-
-A teenage sprinter's ischial tuberosity looks lytic and sclerotic, irregular and frightening. Before you call it a tumor, check whether it sits on a **tendon attachment** and whether there was a sudden pull weeks earlier. A healing avulsion can look aggressive; leave it alone.
+*CR 2e pp1176, 1181; CTC1 p157*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 4-month-old has corner fractures of both distal femoral metaphyses and healing posterior rib fractures. Bone density is normal.
-> **Non-accidental trauma.** CMLs and posterior rib fractures are highly specific; normal density argues against OI or rickets.
+> [!question]- 4-month-old: bilateral distal femoral corner fractures, healing posterior rib fractures, normal density?
+> NAT
 
-> [!question]- Which is more sensitive for posterior rib fractures, a skeletal survey or bone scan, and why isn't the bone scan the default?
-> **Bone scan is more sensitive**, but it gives more radiation, misses skull fractures, and can't show fracture shape or age.
+> [!question]- Skeletal survey vs bone scan for posterior ribs; why not default to bone scan?
+> Bone scan more sensitive; more radiation, misses skull, no morphology/age
 
-> [!question]- A fracture shows callus. Roughly how old is it at least?
-> **About 1 week or more.** No callus suggests under 2 weeks, though healing is faster in young children.
+> [!question]- Fracture with callus. Minimum age?
+> ~1 wk
 
-> [!question]- Rib fractures in an infant after CPR are anterior. Posterior medial rib fractures in a 6-month-old suggest what?
-> **Non-accidental trauma** (squeezing). CPR rarely fractures ribs in children, and not posteriorly.
+> [!question]- Posterior medial rib fractures, 6-month-old?
+> NAT (CPR rarely, and not posterior)
 
-> [!question]- A 15-year-old soccer player kicked hard and felt a pop at the front of the hip. A fragment has come off the anterior inferior iliac spine. Which muscle?
-> **Rectus femoris** (straight head). The ASIS would be sartorius.
+> [!question]- Teen soccer kick, AIIS fragment. Muscle?
+> Rectus femoris (ASIS = sartorius)
 
-> [!question]- A 55-year-old has an isolated avulsion of the lesser trochanter after a minor stumble. What should you suspect?
-> **A pathologic fracture through a metastasis.** In a teenager it would be an iliopsoas avulsion; in an adult it isn't.
+> [!question]- 55-year-old, isolated lesser trochanter avulsion after minor stumble?
+> Pathologic fracture (metastasis)
 
-> [!question]- A 12-year-old has months of pain below the kneecap with a fragmented, swollen tibial tubercle. Diagnosis?
-> **Osgood-Schlatter disease**, a chronic traction injury at the patellar tendon insertion.
-
----
-
-Want more? Read the full [[Peds - Pediatric musculoskeletal#3. Avulsion and traction injuries|avulsion and traction injuries]] and [[Peds - Pediatric musculoskeletal#4. Non-accidental trauma|non-accidental trauma]] sections, or [[Peds - Pediatric musculoskeletal#12. Periosteal reaction in an infant|periosteal reaction in an infant]].
+> [!question]- 12-year-old, chronic infrapatellar pain, fragmented swollen tibial tubercle?
+> Osgood-Schlatter

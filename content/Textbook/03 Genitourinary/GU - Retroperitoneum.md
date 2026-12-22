@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 1 of 18*
 
-← [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Adrenal glands|3.2 Adrenal glands]] →
+← [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Retroperitoneum - Questions|Practice questions]] · [[GU - Adrenal glands|3.2 Adrenal glands]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Retroperitoneum|Core Rad]] · [[Catalog/CTC1 - GU|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Retroperitoneum|Core Rad]] · [[Catalog/CTC1 - GU|CTC]] · Questions: [[GU - Retroperitoneum - Questions|Question bank (20)]]
 
 > [!summary] If you remember nothing else
 > - **Three compartments:** anterior pararenal (pancreas, 2nd–3rd duodenum, ascending and descending colon), perirenal (kidneys, adrenals, proximal ureters, fat), posterior pararenal (fat only).
@@ -43,14 +43,12 @@ The retroperitoneum is everything behind the posterior parietal peritoneum and i
 - **Perirenal space:** inside the renal fasciae, around each kidney. Contains the **kidneys, adrenals, proximal ureters**, and a lot of fat.
 - **Posterior pararenal space:** between Zuckerkandl's fascia and the transversalis fascia. A potential space that **contains only fat**, and gets involved only secondarily by inflammation or bleeding from neighbors.
 
-Crack the Core draws the three spaces shaded, which is exactly how an "arrow on a space" question looks:
-
 > [!figure] Figure 21.1
 > ![[CTC1 p354 d1 crop.jpg|520]]
 >
 > The three retroperitoneal compartments shaded on axial drawings: posterior pararenal space (fat only), perirenal space (kidneys, adrenals, proximal ureters), and anterior pararenal space (pancreas, duodenum, ascending and descending colon). <span class="fig-src">Crack the Core, p. 354</span>
 
-And the fascial borders, front to back:
+Fascial borders, front to back:
 
 > [!figure] Figure 21.2
 > ![[CTC1 p354 d2 crop.jpg|520]]
@@ -58,7 +56,7 @@ And the fascial borders, front to back:
 > The named fasciae, each highlighted in turn: posterior parietal peritoneum, lateroconal fascia, anterior renal fascia (Gerota), posterior renal fascia (Zuckerkandl), and transversalis fascia. <span class="fig-src">Crack the Core, p. 354</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"What space is this?" with an arrow is the laziest possible GU question, so expect it.** Know which organs live in each space and the eponym for each renal fascia: **G**erota is in front, **Z**uckerkandl is behind.
+> Organs in each space and the eponym for each renal fascia: **G**erota is in front, **Z**uckerkandl is behind.
 
 ### Potential spaces and how disease spreads
 The renal fasciae are layered, so fluid can dissect between them. Crack the Core names two potential spaces: the **retromesenteric plane** between the anterior pararenal and perirenal spaces, and the **retrorenal plane** between the perirenal and posterior pararenal spaces. Below the kidneys the fasciae blend together, which lets disease travel between the retroperitoneum and the pelvis.
@@ -84,10 +82,10 @@ The space tells you the likely source of a collection:
 | Posterior pararenal | Rarely primary; secondary spread of blood or inflammation |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Peri"renal vs "para"renal is critical multiple-choice vocabulary.** Pancreatitis fluid is anterior *para*renal; a kidney bleed or urine leak is *peri*renal.
+> **"Peri"renal vs "para"renal:** pancreatitis fluid is anterior *para*renal; a kidney bleed or urine leak is *peri*renal.
 
 > [!pearl] Pearl · Crack the Core
-> **Retroperitoneal organ trivia:** the RP holds the lower esophagus, most of the duodenum, the ascending and descending colon, kidneys, ureters, adrenals, aorta, IVC, the upper part of the rectum, and the pancreas **except the tail**. The two classic traps: the **pancreatic tail is not retroperitoneal**, and the **lowest third of the rectum is subperitoneal**, not retroperitoneal.
+> The RP holds the lower esophagus, most of the duodenum, the ascending and descending colon, kidneys, ureters, adrenals, aorta, IVC, the upper part of the rectum, and the pancreas **except the tail**. Note: the **pancreatic tail is not retroperitoneal**, and the **lowest third of the rectum is subperitoneal**, not retroperitoneal.
 
 ---
 
@@ -127,14 +125,14 @@ Both are big fatty masses near the kidney. The question is whether the mass come
 > **A giant fatty mass that might be an AML but you can't prove comes from the kidney, AND it has calcification = liposarcoma.**
 
 ### Other retroperitoneal masses
-Crack the Core adds a few more that show up on tests:
+Crack the Core adds:
 - **Lymphoma:** the **most common retroperitoneal malignancy overall** (liposarcoma is the most common *primary* one). Lots of big nodes or one confluent mass. Non-Hodgkin nodes tend to be larger, discontinuous, and involve the mesentery; Hodgkin nodes tend to be para-aortic and contiguous. PET/CT separates active disease from residual scar.
-- **Extramedullary hematopoiesis:** nonspecific paravertebral soft-tissue masses. They have to give you the history (hemoglobinopathy such as thalassemia, myelofibrosis).
+- **Extramedullary hematopoiesis:** nonspecific paravertebral soft-tissue masses. Needs the history (hemoglobinopathy such as thalassemia, myelofibrosis).
 - **Pelvic lipomatosis:** overgrowth of benign fat around the rectum and bladder in obese patients, which squeezes the bladder into a **pear (inverted teardrop) shape**.
 - **Rhabdomyosarcoma:** the most common soft-tissue sarcoma in children; a soft-tissue mass around the bladder or testis in a child.
 
 > [!pearl] Pearl · Crack the Core
-> **Mantle of soft tissue around the aorta, IVC, or ureters: lymphoma, retroperitoneal fibrosis, or Erdheim-Chester.** Erdheim-Chester is the zebra; the giveaway is symmetric sclerosis of the diaphyses and metaphyses of the long bones (sparing the epiphyses) on leg radiographs.
+> **Mantle of soft tissue around the aorta, IVC, or ureters: lymphoma, retroperitoneal fibrosis, or Erdheim-Chester.** Erdheim-Chester clue: symmetric sclerosis of the diaphyses and metaphyses of the long bones (sparing the epiphyses) on leg radiographs.
 
 ---
 
@@ -166,7 +164,7 @@ A rare inflammatory disorder in which fibrous tissue is laid down in the retrope
 | PET | Hot when active, cold when burned out | Hot |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **RP fibrosis is classically shown with medial deviation ("waisting") of the ureters.** Lateral deviation means something is pushing outward: adenopathy or an aneurysm.
+> **RP fibrosis classically shows medial deviation ("waisting") of the ureters.** Lateral deviation means something is pushing outward: adenopathy or an aneurysm.
 
 > [!figure] Figure 21.7
 > ![[CTC1 p385 d1.jpg|520]]
@@ -234,4 +232,4 @@ On MRI, blood products are bright on T1 because of methemoglobin. **Don't mistak
 
 ---
 
-← [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Adrenal glands|3.2 Adrenal glands]] →
+← [[GI - Duodenum and bowel odds and ends|2.11 Duodenum and bowel odds and ends]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Retroperitoneum - Questions|Practice questions]] · [[GU - Adrenal glands|3.2 Adrenal glands]] →

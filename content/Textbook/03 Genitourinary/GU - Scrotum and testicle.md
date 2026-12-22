@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 8 of 18*
 
-← [[GU - MRI of the prostate|3.7 MRI of the prostate]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female genitourinary system|3.9 Female genitourinary system]] →
+← [[GU - MRI of the prostate|3.7 MRI of the prostate]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Scrotum and testicle - Questions|Practice questions]] · [[GU - Female genitourinary system|3.9 Female genitourinary system]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Scrotum and testicle|Core Rad]] · [[Catalog/CTC1 - Reproductive#9 Misc Male / Scrotum|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Scrotum and testicle|Core Rad]] · [[Catalog/CTC1 - Reproductive#9 Misc Male / Scrotum|CTC]] · Questions: [[GU - Scrotum and testicle - Questions|Question bank (14)]]
 
 > [!summary] If you remember nothing else
 > - **Torsion = surgical emergency.** De-torsion within 6 hours has an excellent prognosis; after 24 hours, poor. **Arterial flow does not have to be absent**: high-resistance, reversed-diastolic, or monophasic testicular artery waveforms also count.
@@ -47,7 +47,7 @@ cssclasses: [textbook, sys-gu]
 The testes make sperm and androgens. On ultrasound the testicle is an **oval structure with homogeneous, medium-level echogenicity**. The fibrous capsule wrapped tightly around it is the **tunica albuginea**, and outside that is the **tunica vaginalis**, the serosal sac in which hydroceles collect.
 
 ### Epididymis
-The epididymis carries sperm from the testicle to the vas deferens. It has a **head, body, and tail**; the head sits at the upper pole and can measure **up to 10 mm**. Normally it is **hypoechoic to slightly isoechoic and has less blood flow than the testicle**, which is why "more flow in the epididymis than the testis" is abnormal.
+The epididymis carries sperm from the testicle to the vas deferens. It has a **head, body, and tail**; the head sits at the upper pole and can measure **up to 10 mm**. Normally it is **hypoechoic to slightly isoechoic and has less blood flow than the testicle**.
 
 ### Rete testis and mediastinum testis
 - The **rete testis** is a network of tubules that collects sperm from the seminiferous tubules and carries it toward the epididymis, concentrating it along the way.
@@ -68,7 +68,7 @@ Torsion is twisting of the testicle around the spermatic cord and its vascular p
 - **De-torsion within 6 hours:** excellent prognosis.
 - **De-torsion after 24 hours:** poor chance of saving the testis.
 
-**Why it happens: the bell-clapper deformity.** Normally the testis is fixed to the scrotal wall along a broad **bare area** where the tunica vaginalis doesn't cover it. In the bell-clapper deformity the tunica vaginalis attaches abnormally high, the bare area is tiny, and the testicle hangs free like the clapper of a bell and can spin.
+**Why it happens: the bell-clapper deformity.** Normally the testis is fixed to the scrotal wall along a broad **bare area** where the tunica vaginalis doesn't cover it. In the bell-clapper deformity the tunica vaginalis attaches abnormally high, the bare area is tiny, and the testicle hangs free and can spin.
 
 The ultrasound picture changes with time:
 - **Hyperacute (first few hours):** a **hyperechoic, shadowing "torsion knot"** of twisted cord and epididymis, and **no flow in the testis**. The testis may still look normal on grayscale.
@@ -80,7 +80,7 @@ The ultrasound picture changes with time:
 >
 > Testicular torsion: Transverse grayscale ultrasound (top image) shows slight enlargement of the left testis relative to the right. There is an absence of arterial or venous flow within the left testis on color Doppler (bottom image), consistent with testicular torsion. <span class="fig-src">Core Radiology, p. 286</span>
 
-Crack the Core's big warning is that **torsion does not always mean zero arterial flow**. Partial or intermittent torsion can leave some arterial flow, so you have to look at the **waveform**. Think of the testicle like the brain: it's a low-resistance organ that should always have continuous forward flow in diastole. Torsion shows up as one of three patterns:
+**Torsion does not always mean zero arterial flow**. Partial or intermittent torsion can leave some arterial flow, so look at the **waveform**. The testicle is a low-resistance organ that should always have continuous forward flow in diastole. Torsion shows up as one of three patterns:
 1. **Absent arterial flow** (the classic picture)
 2. **High-resistance arterial flow**, with **decreased or reversed diastolic flow**
 3. **Monophasic (tardus-like, blunted) arterial waveform**
@@ -97,7 +97,7 @@ Crack the Core's big warning is that **torsion does not always mean zero arteria
 > **The bell-clapper deformity is usually bilateral**, so the surgeon pexies the other testicle too. Surgeons aim to get these patients to the OR **within 6 hours**; viability depends on both the duration and the number of twists.
 
 ### Increased flow: the flip side of torsion
-If torsion means decreased flow, two things cause the opposite (low resistance, more diastolic flow): **epididymo-orchitis** and **spontaneous detorsion**. Ultrasound can look the same; the history tells them apart. **Orchitis hurts; detorsion is pain-free** (the pain suddenly resolved).
+Two things cause increased flow (low resistance, more diastolic flow): **epididymo-orchitis** and **spontaneous detorsion**. Ultrasound can look the same; the history tells them apart. **Orchitis hurts; detorsion is pain-free** (the pain suddenly resolved).
 
 ### Torsion of the testicular appendage (CTC)
 The testicular appendage (appendix testis) is a small embryologic remnant at the upper pole. **Torsion of the appendage is the most common cause of acute scrotal pain at age 7–14.** Clinically there may be a **"blue dot sign"** on the skin. On ultrasound, an **appendage >5 mm** is a useful sign that it is torsed. It is treated conservatively.
@@ -124,7 +124,7 @@ A focal infarct of part of the testis, from **microvascular thrombosis** due to 
 *Core Rad p. 287 · CTC pp. 438, 442*
 
 ### Scrotal hematoma (extratesticular)
-An acute scrotal hematoma is an **echogenic extratesticular mass with no Doppler flow**. A big one can compress the testicle. As it ages it becomes a complex, multiseptated collection, and then it can be hard to tell where the hematoma ends and the testicle begins. Separate the two carefully so you don't call the hematoma a testicular mass.
+An acute scrotal hematoma is an **echogenic extratesticular mass with no Doppler flow**. A big one can compress the testicle. As it ages it becomes a complex, multiseptated collection, and then it can be hard to tell where the hematoma ends and the testicle begins.
 
 ### Testicular hematoma
 A hematoma inside the testis is a **hypoechoic, often peripheral lesion** that can mimic a tumor. **Even with a trauma history, a suspicious testicular lesion needs follow-up** (usually a short-term ultrasound) to make sure it shrinks and isn't a cancer that the trauma simply brought to attention.
@@ -175,13 +175,13 @@ The bug depends on the patient. In young, sexually active men it is usually **ch
 > Epididymitis: Sagittal grayscale ultrasound (left image) of the testicle and epididymis shows a markedly enlarged epididymis measuring 1.7 cm (calipers). Incidental note is made of an epididymal cyst (arrow). The testicle has a normal sonographic appearance. Transverse color Doppler of the epididymis (right image) demonstrates markedly increased flow. Case courtesy Julie Ritner, MD, Brigham and Women's Hospital. <span class="fig-src">Core Radiology, p. 287</span>
 
 > [!pearl] Pearl · Crack the Core
-> Infection typically spreads **tail → body → head**, so if asked "where does it *start*," the answer is the **tail**. The head is often described as the part that looks most involved, so read the wording carefully.
+> Infection typically spreads **tail → body → head**, so it *starts* in the **tail**. The head is often described as the part that looks most involved.
 
 ### Epididymo-orchitis
 When infection spreads from the epididymis into the testicle, the testicle also becomes **hyperemic** (asymmetric increased flow) and may swell. Isolated orchitis is rare.
 - **Mumps** goes straight to orchitis without epididymitis.
 - **TB** can also start in the testis.
-- The swelling can get so bad that it cuts off venous outflow. Infection-related **venous hypertension** is a risk factor for **focal testicular ischemia**.
+- Swelling can cut off venous outflow. Infection-related **venous hypertension** is a risk factor for **focal testicular ischemia**.
 
 > [!nextstep] Next step · Crack the Core
 > **Impending infarct:** in severe orchitis, the testicular artery loses or reverses its diastolic flow (the same waveform as partial torsion) because the swollen testis is choking its own venous drainage. Report it as impending infarction.
@@ -215,7 +215,7 @@ When infection spreads from the epididymis into the testicle, the testicle also 
 
 
 > [!nextstep] Next step · Crack the Core
-> **Classic sneaky question:** a man aged 18–35 with "mystery" retroperitoneal adenopathy at the level of the renal hilum. **Next step: scrotal ultrasound.** Testicular cancer drains to the para-aortic and paracaval nodes because the testis descended from there in the embryo.
+> A man aged 18–35 with "mystery" retroperitoneal adenopathy at the level of the renal hilum. **Next step: scrotal ultrasound.** Testicular cancer drains to the para-aortic and paracaval nodes because the testis descended from there in the embryo.
 
 > [!nextstep] Next step · Crack the Core
 > **Staging pearl:** spread to **pelvic, external iliac, or inguinal nodes is non-regional (M1)**, not N disease, unless the patient had prior scrotal or inguinal surgery.
@@ -223,7 +223,7 @@ When infection spreads from the epididymis into the testicle, the testicle also 
 **Risk factors** (CTC): **cryptorchidism** (raises risk in *both* testicles, and orchiopexy doesn't remove the risk), gonadal dysgenesis, Klinefelter syndrome, prior cancer, and possibly microlithiasis.
 
 > [!pearl] Pearl · Crack the Core
-> For multiple choice, a **"non-palpable testicle" = undescended testicle.** A young man with a pelvic mass whose draining vein goes to the IVC (right) or left renal vein (left) and only one testicle in the scrotum = **cancer in an undescended testis**.
+> A **"non-palpable testicle" = undescended testicle.** A young man with a pelvic mass whose draining vein goes to the IVC (right) or left renal vein (left) and only one testicle in the scrotum = **cancer in an undescended testis**.
 
 ### Seminoma
 **The most common testicular malignancy**, about half of all germ cell tumors, with the **best prognosis** because it is very **radiosensitive**. It occurs in somewhat older men than NSGCT (Core Rad: middle age; CTC: classic age ~25–35, and the "most classic" history is a man aged 18–35 with an undescended testis).
@@ -293,16 +293,16 @@ Multiple tiny, non-shadowing echogenic foci in the testis.
 > Testicular microlithiasis: Transverse grayscale ultrasound shows numerous echogenic foci within both testes. <span class="fig-src">Core Radiology, p. 290</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Tiny (micro) calcifications → seminoma; big (macro) calcifications → NSGCT.** Microlithiasis follow-up is so controversial that it is unlikely to be asked directly.
+> **Tiny (micro) calcifications → seminoma; big (macro) calcifications → NSGCT.**
 
 ### Lymphoma, leukemia, and metastases
 **Leukemia and lymphoma** are the most common metastases to the testis because chemotherapy doesn't cross the **blood–testis barrier**, so the testis acts as a sanctuary. They occur in **older patients**, are often **bilateral**, and can infiltrate diffusely and enlarge the whole testis, or form multiple hypoechoic masses.
 
 > [!pearl] Pearl · Crack the Core
-> **Lymphoma is the most common testicular tumor over age 60** and the **most common bilateral testicular tumor**, yet most cases (~60%) are still unilateral. Watch the wording. Usually diffuse large B-cell. Buzzword: **multiple hypoechoic masses**. Older man + bilateral masses + fever and weight loss = lymphoma.
+> **Lymphoma is the most common testicular tumor over age 60** and the **most common bilateral testicular tumor**, yet most cases (~60%) are still unilateral. Usually diffuse large B-cell. Buzzword: **multiple hypoechoic masses**. Older man + bilateral masses + fever and weight loss = lymphoma.
 
 ### Benign testicular tumors
-**Epidermoid cyst.** A keratin-filled cyst with a distinctive **onion skin** look: concentric alternating hypo- and hyperechoic rings. It has no internal flow and **no malignant potential**. If you suggest it confidently, the urologist can do a **local excision (testis-sparing)** instead of an orchiectomy.
+**Epidermoid cyst.** A keratin-filled cyst with a distinctive **onion skin** look: concentric alternating hypo- and hyperechoic rings. It has no internal flow and **no malignant potential**. Allows a **local excision (testis-sparing)** instead of an orchiectomy.
 
 > [!figure|panels] Figure 28.14
 > ![[CR p290 fig3.jpg|520]] ![[CR p290 fig2.jpg|520]]
@@ -327,7 +327,7 @@ Multiple tiny, non-shadowing echogenic foci in the testis.
 > If they show you **Peutz–Jeghers lips (perioral pigmentation) plus bilateral testicular masses**, the answer is **Sertoli cell tumor**.
 
 ### Sarcoidosis
-Sarcoid can involve the testis, the epididymis, or both, and presents as **painless scrotal enlargement**. It is rare. On ultrasound it **looks exactly like a solid malignancy**, so even in a patient with known sarcoid, **a testicular mass must be biopsied**. Don't assume it's sarcoid without tissue.
+Sarcoid can involve the testis, the epididymis, or both, and presents as **painless scrotal enlargement**. It is rare. On ultrasound it **looks exactly like a solid malignancy**, so even in a patient with known sarcoid, **a testicular mass must be biopsied**.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Bilateral testicular *and* epididymal masses** in a patient with lung disease and uveitis = **sarcoid**. Epididymal involvement is more common than testicular, and the lesions don't change over time.
@@ -442,7 +442,7 @@ An undescended testis, usually found in the **inguinal canal**. It is seen in ab
 - **Bowel incarceration**, from the associated indirect inguinal hernia
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Orchitis is NOT a complication of cryptorchidism**, and it is a favorite distractor. The real list is cancer (both sides), infertility, torsion, and hernia with bowel incarceration.
+> **Orchitis is NOT a complication of cryptorchidism**. The real list is cancer (both sides), infertility, torsion, and hernia with bowel incarceration.
 
 > [!pearl] Pearl · Crack the Core
 > **Syndromes with male infertility:** prolactinoma, **Kallmann** (can't smell + infertile), **Klinefelter** (tall + gynecomastia + infertile), and **Zinner** (renal agenesis + ipsilateral seminal vesicle cyst).
@@ -476,4 +476,4 @@ An undescended testis, usually found in the **inguinal canal**. It is seen in ab
 
 ---
 
-← [[GU - MRI of the prostate|3.7 MRI of the prostate]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Female genitourinary system|3.9 Female genitourinary system]] →
+← [[GU - MRI of the prostate|3.7 MRI of the prostate]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Scrotum and testicle - Questions|Practice questions]] · [[GU - Female genitourinary system|3.9 Female genitourinary system]] →

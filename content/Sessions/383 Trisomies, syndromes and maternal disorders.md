@@ -7,196 +7,139 @@ id: M118
 system: OB
 topics: ["Trisomies and syndromes", "Maternal disorders (CTC)"]
 parts: [B576, B577]
-minutes: 13
+minutes: 9
 knowledge: "[[OB - Second and third trimesters]]"
 done: false
 tags: [radiology/session, radiology/ob]
 ---
 
-# OB: Trisomies, syndromes and maternal disorders
+# OB: Trisomies, syndromes, maternal disorders
 
-⏱ about 13 minutes · Session 383 of 398 · Wed Jun 14, 2028 · Full notes: [[OB - Second and third trimesters#16. Trisomies and syndromes|Trisomies and syndromes]] · [[OB - Second and third trimesters#17. Maternal disorders (CTC)|Maternal disorders]]
+Session 383 of 398 · Wed Jun 14, 2028 · ~9 min · Notes: [[OB - Second and third trimesters#16. Trisomies and syndromes|Trisomies and syndromes]] · [[OB - Second and third trimesters#17. Maternal disorders (CTC)|Maternal disorders]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-A fetus with severe growth restriction and polyhydramnios. Two views of the hand, held the same way through the whole scan:
+**Case 1.** Fetus with severe IUGR and polyhydramnios; hand views.
 
 ![[CR p365 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the hand doing?
-2. Which trisomy does it point to?
-3. Name four other findings you'd look for to complete the pattern.
+Hand? Trisomy? Other findings?
 
-> [!success]- Answer (tap to open)
-> **Trisomy 18 (Edwards).**
-> 1. It's a **clenched fist with overlapping fingers** that never opens during the exam.
-> 2. **Trisomy 18**, especially with **IUGR plus polyhydramnios**.
-> 3. A **strawberry skull**, **choroid plexus cysts**, **micrognathia**, heart defects, **omphalocele** or CDH, horseshoe kidney or hydronephrosis, **rocker-bottom feet**, and a **single umbilical artery**.
+> [!success]- Answer
+> **Trisomy 18 (Edwards)**
+> - Clenched fist, overlapping fingers, never opens
+> - IUGR + polyhydramnios
+> - Look for: strawberry skull, choroid plexus cysts, micrognathia, heart defects, omphalocele/CDH, horseshoe kidney/hydronephrosis, rocker-bottom feet, single umbilical artery
 >
-> *Image: Core Radiology 2e, p. 365*
+> *CR 2e p365*
 
 ---
 
-## The one idea (about 1 min)
+## Trisomies and syndromes
 
-**One finding is a sentinel; a pattern is a diagnosis.** When you see a marker (an omphalocele, a choroid plexus cyst, a cleft), run the **head-to-toe list** for the trisomy it suggests. The maternal side works the same way in reverse: a single image finding in a pregnant or postpartum woman (a **subcapsular liver hematoma**, a **clotted right ovarian vein**) should bring a specific syndrome to mind.
+- Sentinel finding (e.g., omphalocele → T13, T18, BWS) → search for the pattern
 
-> [!tip] Crack the Core
-> **Down syndrome markers ranked by CTC:** heart disease in more than half (AV canal, VSD); duodenal atresia is the commonest abdominal finding; NT over 3 mm (first trimester) and nuchal fold over 6 mm (second); EIF raises the risk about 4×; short femur, echogenic bowel and choroid plexus cysts are nonspecific.
-
----
-
-## Trisomies, head to toe (about 4 min)
-
-### Trisomy 13 (Patau)
-
-- **IUGR**
-- **Holoprosencephaly** with **midline face defects** (median cleft lip, cyclopia)
-- **Encephalocele**
-- Heart disease
-- **Omphalocele**
-- Horseshoe kidney, **echogenic or polycystic kidneys**
-- **Polydactyly**
-
-### Trisomy 18 (Edwards)
-
-- **IUGR, especially with polyhydramnios**
-- **Strawberry skull:** frontal bones bowed in, so the skull comes to a point in front
-- **Choroid plexus cysts** (commoner in 18 than in 21)
-- **Micrognathia**
-- Heart defects
-- **Omphalocele**, **CDH**
-- Horseshoe kidney, hydronephrosis
-- **Clenched hands with overlapping fingers** that never open
-- **Rocker-bottom feet**
-- Single umbilical artery
-
-### Trisomy 21 (Down)
-
-- **Thick nuchal fold (6 mm or more at 15–21 weeks):** the **single most sensitive and specific** marker; NT at 11–14 weeks is less specific
-- **Absent or small nasal bone**
-- **Cystic hygroma** (more typical of Turner)
-- **Heart:** **AVSD**, VSD, TOF; also a bright **intracardiac focus**
-- Gut: **duodenal atresia** and **bright (echogenic) bowel**
-- Mild **dilation of the urinary tract**
-- **Short femur and humerus**
-- **Clinodactyly** and a **small middle phalanx of the fifth finger**
-- **Sandal gap** between the first and second toes
-
----
-
-## Other syndromes (about 2 min)
-
-### VACTERL association
-
-A cluster that turns up together: **V**ertebral segmentation anomalies, **A**nal atresia, **C**ardiac defects (often VSD), **T**racheo**e**sophageal fistula with **E**sophageal atresia, **R**enal anomalies, **L**imb defects (especially **radial ray**).
-
-### Beckwith-Wiedemann syndrome
-
-An **overgrowth** syndrome with a raised childhood cancer risk; mostly sporadic, 10–15% autosomal dominant.
-
-- **Hemihypertrophy and big organs**
-- **Macroglossia** (the commonest finding)
-- **Omphalocele**
-- **Low blood sugar** around birth
-- **Wilms tumor** (its commonest tumor), **hepatoblastoma** and others. **Screen with abdominal ultrasound every 3 months until about age 8.**
-
-> [!tip] Crack the Core
-> **"Beckwith-Wiedemann" should trigger "Wilms, omphalocele, hepatoblastoma."** Macroglossia is the commonest finding.
-
-### Meckel-Gruber syndrome
-
-**Autosomal recessive**, multi-organ and **lethal**. Triad: **occipital encephalocele**, **big bright kidneys** (tiny cysts, like ARPKD), and **polydactyly**. The **severe oligohydramnios** from the kidneys can hide the other two.
-
-### Amniotic band syndrome
-
-Covered with the [[OB - Second and third trimesters#15. Fetal musculoskeletal|skeleton]]: asymmetric defects and amputations.
-
----
-
-## Maternal disorders (about 3 min)
-
-From the fetus to the mother: conditions of pregnancy you'll meet on body imaging.
-
-- **Hydronephrosis of pregnancy:** in about **80%**, from ureteral compression; **right worse than left** because the uterus rotates right.
-- **Things that grow in pregnancy:** the baby, **splenic artery aneurysms**, **renal AMLs** and **fibroids** (they grow early under estrogen and can infarct or degenerate as the uterus stretches).
-- **Uterine rupture:** usually in the **third trimester at an old C-section scar**. Other risks: unicornuate uterus, prior curettage, a trapped retroflexed uterus, interstitial implantation.
-- **HELLP** (hemolysis, raised liver enzymes, low platelets): the most severe pre-eclampsia; 20–40% get DIC. **A subcapsular liver hematoma in a pregnant or recently pregnant woman should make you think of it.**
-- **Peripartum cardiomyopathy:** dilated cardiomyopathy from the last month of pregnancy to 5 months after; MRI shows global dysfunction and **subepicardial late enhancement that doesn't follow a vascular territory**.
-- **Sheehan syndrome:** **pituitary infarction after a major postpartum bleed** (the enlarged pituitary of pregnancy is vulnerable to low pressure). Can be T1 bright early; an empty sella later.
-- **Ovarian vein thrombophlebitis:** **postpartum fever** after C-section or endometritis; **right side about 5×** more often. A clotted, enlarged ovarian vein beside an enlarged ovary.
-- **Endometritis:** **fever and a tender uterus** after C-section or long labor; thick, mixed endometrium ± fluid or gas.
-- **Retained products:** bleeding that continues after delivery or abortion; most often an **echogenic mass in the cavity**, with flow anywhere from none to a lot. Also suspect it with an endometrium **over 10 mm** with bright shadowing material, or **over 5 mm after D&C**. Linked to medical termination, second-trimester loss and **placenta accreta**.
-
-> [!tip] Crack the Core
-> **Postpartum fever + a tubular clotted structure in the right adnexa = ovarian vein thrombophlebitis.** **Subcapsular liver hematoma in a peripartum woman = HELLP.**
-
----
-
-## Lookalikes (about 2 min)
-
-### Four aneuploidies side by side
-
-| | Trisomy 21 | Trisomy 18 | Trisomy 13 | Turner (45,X) |
+| | T21 | T18 | T13 | Turner (45,X) |
 | --- | --- | --- | --- | --- |
-| Head and brain | Mild ventriculomegaly | **Strawberry skull, choroid plexus cysts** | **Holoprosencephaly**, encephalocele | — |
-| Face and neck | **Thick nuchal fold, absent nasal bone** | **Micrognathia** | **Midline cleft, cyclopia** | **Cystic hygroma** |
-| Heart | **AVSD**, VSD, TOF, EIF | VSD and others | Various, EIF | Coarctation, hypoplastic left heart |
-| Abdomen | **Duodenal atresia**, echogenic bowel | **Omphalocele**, CDH | Omphalocele | — |
-| Kidneys | Pyelectasis | Horseshoe, hydronephrosis | **Echogenic or polycystic**, horseshoe | Horseshoe |
-| Limbs | Short femur and humerus, clinodactyly, sandal gap | **Clenched hands, rocker-bottom feet** | **Polydactyly** | — |
-| Growth | Usually normal | **IUGR + polyhydramnios** | IUGR | Hydrops |
+| Head/brain | Mild ventriculomegaly | Strawberry skull, CPCs | Holoprosencephaly, encephalocele | — |
+| Face/neck | Thick nuchal fold, absent nasal bone | Micrognathia | Midline cleft, cyclopia | Cystic hygroma |
+| Heart | AVSD, VSD, TOF, EIF | VSD etc. | Various, EIF | Coarctation, HLHS |
+| Abdomen | Duodenal atresia, echogenic bowel | Omphalocele, CDH | Omphalocele | — |
+| Kidneys | Pyelectasis | Horseshoe, hydronephrosis | Echogenic/polycystic, horseshoe | Horseshoe |
+| Limbs | Short femur/humerus, clinodactyly, sandal gap | Clenched hands, rocker-bottom feet | Polydactyly | — |
+| Growth | Usually normal | IUGR + polyhydramnios | IUGR | Hydrops |
 
-### Big bright kidneys plus extras
+- **T21**: nuchal fold ≥6 mm (15–21 wk) = most sensitive and specific marker; NT (11–14 wk) less specific; hypoplastic 5th middle phalanx
+- **T18**: strawberry skull = frontal bones bowed in, point forward
 
-| | Meckel-Gruber | Trisomy 13 | ARPKD alone |
+> [!tip] Crack the Core
+> CPCs commoner in T18 than T21; clenched hands, strawberry skull, IUGR + polyhydramnios complete T18
+
+> [!tip] Crack the Core
+> T21: heart disease over half (AV canal, VSD); duodenal atresia commonest abdominal finding; NT over 3 mm, fold over 6 mm; EIF ~4× risk; short femur, echogenic bowel, CPC nonspecific
+
+**VACTERL**: vertebral, anal atresia, cardiac (VSD), TE fistula/esophageal atresia, renal, limb (radial ray)
+
+**Beckwith-Wiedemann**
+- Overgrowth; mostly sporadic, 10–15% AD
+- Hemihypertrophy, organomegaly, **macroglossia** (commonest), omphalocele, perinatal hypoglycemia
+- Wilms (commonest), hepatoblastoma → US every 3 mo to ~8 yr
+
+> [!tip] Crack the Core
+> BWS → Wilms, omphalocele, hepatoblastoma; macroglossia commonest
+
+**Meckel-Gruber**: AR, lethal; occipital encephalocele + big echogenic kidneys + polydactyly; severe oligohydramnios hides findings
+
+| | Meckel-Gruber | T13 | ARPKD |
 | --- | --- | --- | --- |
-| Kidneys | Big, bright | Bright or polycystic | **Big, bright** |
-| Encephalocele | **Yes (occipital)** | Sometimes | No |
-| Polydactyly | **Yes** | **Yes** | No |
-| Holoprosencephaly | Sometimes | **Common** | No |
-| Inheritance | **Autosomal recessive** | Trisomy | Autosomal recessive |
+| Kidneys | Big, echogenic | Echogenic/polycystic | Big, echogenic |
+| Encephalocele | Yes (occipital) | Sometimes | No |
+| Polydactyly | Yes | Yes | No |
+| HPE | Sometimes | Common | No |
+| Inheritance | AR | Trisomy | AR |
 
-### The postpartum uterus
+---
 
-| Image | Diagnosis | What gives it away |
+## Maternal disorders
+
+- **Hydronephrosis of pregnancy**: ~80%; right > left (uterine rotation)
+- **Grow in pregnancy**: splenic artery aneurysms, renal AMLs, fibroids (may infarct/degenerate)
+- **Uterine rupture**: 3rd trimester, prior C-section scar; also unicornuate, prior curettage, trapped retroflexed uterus, interstitial implantation
+- **HELLP**: most severe pre-eclampsia; DIC 20–40%; subcapsular liver hematoma
+- **Peripartum cardiomyopathy**: last month to 5 mo postpartum; global dysfunction, non-vascular subepicardial LGE
+- **Sheehan**: pituitary infarction after postpartum hemorrhage; T1 bright acutely, empty sella late
+- **Ovarian vein thrombophlebitis**: postpartum fever after C-section/endometritis; right ~5×; enlarged thrombosed vein beside enlarged ovary
+- **Endometritis**: fever, tenderness; thick heterogeneous endometrium ± fluid/gas
+- **RPOC**: persistent bleeding; echogenic cavity mass ± flow; over 10 mm with echogenic shadowing material or over 5 mm post-D&C; medical termination, 2nd-trimester loss, accreta
+
+> [!tip] Crack the Core
+> Postpartum fever + right adnexal tubular thrombus = ovarian vein thrombophlebitis; peripartum subcapsular liver hematoma = HELLP
+
+---
+
+## Lookalikes: postpartum uterus
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p467 d1 crop.jpg\|240]] | **Retained products** | **Bright focus in the cavity** (arrow) with continued bleeding; flow optional. |
-| — | **Endometritis** | **Fever and tenderness**; thick, mixed endometrium ± gas or fluid. |
-| — | **Normal postpartum uterus** | No symptoms; a thin stripe, maybe a little fluid or gas. |
+| ![[CTC1 p467 d1 crop.jpg\|240]] | **RPOC** | Echogenic cavity focus (arrow); bleeding |
+| — | **Endometritis** | Fever, tenderness; thick endometrium ± gas |
+| — | **Normal postpartum** | Asymptomatic; thin stripe ± little fluid/gas |
 
-*Image: Crack the Core Vol 1, p. 467. More on RPOC in the [[OB - First trimester pregnancy#7. Retained products of conception|first-trimester note]].*
+*CTC1 p467*
 
----
+## Lookalikes: omphalocele as sentinel
 
-## Check yourself (about 2 min)
-
-> [!question]- Fetal survey: clenched hands with overlapping fingers, bilateral choroid plexus cysts, micrognathia, IUGR, and polyhydramnios.
-> **Trisomy 18.** Also look for a strawberry skull, omphalocele, heart defects, rocker-bottom feet and a single umbilical artery.
-
-> [!question]- A fetus has alobar holoprosencephaly, a median cleft lip and extra digits. Which trisomy?
-> **Trisomy 13.**
-
-> [!question]- A 20-week fetus has a 7 mm nuchal fold and a double bubble.
-> **Trisomy 21 until proven otherwise.** Look at the heart for an AVSD and offer genetic testing.
-
-> [!question]- Big bright kidneys, an occipital encephalocele and polydactyly, with severe oligohydramnios.
-> **Meckel-Gruber syndrome** (autosomal recessive, lethal).
-
-> [!question]- A child with Beckwith-Wiedemann. What screening, and for which tumors?
-> **Abdominal ultrasound every 3 months until about age 8**, for **Wilms tumor** and **hepatoblastoma**.
-
-> [!question]- Three days after a C-section, a woman has fever and a tubular, clotted structure in the right adnexa.
-> **Ovarian vein thrombophlebitis.**
-
-> [!question]- A woman at 35 weeks with high blood pressure has right upper quadrant pain; CT shows a subcapsular liver hematoma.
-> **HELLP syndrome.**
+| Image | Dx | Discriminator |
+| --- | --- | --- |
+| — | **T13** | HPE, midline cleft, polydactyly |
+| — | **T18** | Clenched hands, strawberry skull, IUGR + polyhydramnios |
+| — | **BWS** | Macroglossia, organomegaly |
 
 ---
 
-Want more? Read the full [[OB - Second and third trimesters#16. Trisomies and syndromes|trisomies]] and [[OB - Second and third trimesters#17. Maternal disorders (CTC)|maternal disorders]] sections, or the [[OB - Second and third trimesters#18. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Clenched hands, bilateral CPCs, micrognathia, IUGR, polyhydramnios?
+> Trisomy 18
+
+> [!question]- Alobar HPE, median cleft lip, polydactyly?
+> Trisomy 13
+
+> [!question]- 20 wk: 7 mm nuchal fold, double bubble?
+> Trisomy 21 until proven otherwise; check for AVSD
+
+> [!question]- Big bright kidneys, occipital encephalocele, polydactyly, oligohydramnios?
+> Meckel-Gruber
+
+> [!question]- BWS: screening, tumors?
+> Abdominal US every 3 mo to ~8 yr; Wilms, hepatoblastoma
+
+> [!question]- Post-C-section fever, right adnexal tubular clot?
+> Ovarian vein thrombophlebitis
+
+> [!question]- 35 wk, hypertensive, RUQ pain, subcapsular liver hematoma?
+> HELLP

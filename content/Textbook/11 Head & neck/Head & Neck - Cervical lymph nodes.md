@@ -14,9 +14,9 @@ cssclasses: [textbook, sys-head-neck]
 ---
 *Chapter 11 · Head & neck — section 9 of 12*
 
-← [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Neck infections and inflammation|11.10 Neck infections and inflammation]] →
+← [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Cervical lymph nodes - Questions|Practice questions]] · [[Head & Neck - Neck infections and inflammation|11.10 Neck infections and inflammation]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Cervical lymph nodes|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#16 SCCa & Infrahyoid Neck|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Neuro-Head&Neck]] · Index: [[Catalog/CR 11 - Neuroimaging - Head & Neck#Cervical lymph nodes|Core Rad]] · [[Catalog/CTC2 - Neuro Head & Neck#16 SCCa & Infrahyoid Neck|CTC]] · Questions: [[Head & Neck - Cervical lymph nodes - Questions|Question bank (4)]]
 
 > [!summary] If you remember nothing else
 > - **Seven AJCC levels, defined by landmarks (not fascia).** The key horizontal lines are the **hyoid (II/III)** and the **cricoid (III/IV and VA/VB)**.
@@ -35,7 +35,7 @@ cssclasses: [textbook, sys-head-neck]
 ## 1. Why the nodes matter
 *Core Rad p. 854 · CTC pp. 258, 268–269, 487*
 
-- **About 90% of adult head and neck cancers are SCC.** The radiologist's main job is not a differential but **staging**, and nodal status is one of the strongest predictors of outcome. **A single metastatic node lowers SCC survival by about 50%.**
+- **About 90% of adult head and neck cancers are SCC.** The radiologist's main job is **staging**, and nodal status is one of the strongest predictors of outcome. **A single metastatic node lowers SCC survival by about 50%.**
 - The cervical nodes are divided into **seven levels** (AJCC), used the same way by surgeons, oncologists, and radiologists. The levels are **defined by landmarks you can see on CT**, not by fascial planes, and they follow the routes of lymphatic spread.
 - **Cystic lymph nodes** occur with **papillary thyroid cancer** and **head and neck SCC** (especially HPV-related oropharyngeal SCC).
 
@@ -91,13 +91,13 @@ Below level VI and medial to the carotid sheaths, from the **top of the manubriu
 > Lymph node levels on a lateral drawing: 1A/1B beneath the mandible (submandibular gland marked), 2A/2B at the jugular fossa, 3 and 4 along the SCM, 5A/5B behind it, 6 in front of the airway, and 7 in the upper mediastinum. Dashed lines mark the lower border of the hyoid (2/3) and the lower border of the cricoid (3/4). <span class="fig-src">Crack the Core, p. 268</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The testable borders:** the **anterior belly of the digastric** separates IA from IB; the **stylohyoid / posterior submandibular gland** separates IB from IIA; the **jugular vein (with the spinal accessory nerve)** separates IIA from IIB. Vertical borders: **II/III = lower hyoid, III/IV = lower cricoid.**
+> **Borders:** the **anterior belly of the digastric** separates IA from IB; the **stylohyoid / posterior submandibular gland** separates IB from IIA; the **jugular vein (with the spinal accessory nerve)** separates IIA from IIB. Vertical borders: **II/III = lower hyoid, III/IV = lower cricoid.**
 
 > [!pearl|margin] Pearl · Crack the Core
 > **IIA vs IIB:** a node in front of, beside, or touching the back of the IJV is **IIA**. **IIB** is behind the IJV **with a clear fat plane** between them.
 
 > [!pearl] Pearl · Crack the Core
-> **Level VI "Delphian" nodes** sit in front of the larynx and thyroid. They are commonly enlarged in **Hashimoto thyroiditis**, but on a test a sick-looking Delphian node is a **laryngeal cancer metastasis**.
+> **Level VI "Delphian" nodes** sit in front of the larynx and thyroid. They are commonly enlarged in **Hashimoto thyroiditis**, but a sick-looking Delphian node suggests a **laryngeal cancer metastasis**.
 
 <div class="tbl-cap"><b>Table 105.1</b></div>
 
@@ -138,8 +138,8 @@ Below level VI and medial to the carotid sheaths, from the **top of the manubriu
 > **Papillary thyroid cancer metastasis** (microcalcifications in a node). Look at the thyroid. Without the calcifications, HPV oropharyngeal SCC is the other big consideration.
 
 > [!question]- A firm enlarged node sits in the midline just in front of the cricothyroid membrane.
-> **Level VI (Delphian) node.** On a test, think **laryngeal cancer** metastasis (Hashimoto is the benign cause).
+> **Level VI (Delphian) node.** Think **laryngeal cancer** metastasis (Hashimoto is the benign cause).
 
 ---
 
-← [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Neck infections and inflammation|11.10 Neck infections and inflammation]] →
+← [[Head & Neck - Extra-mucosal neck spaces|11.8 Extra-mucosal neck spaces]] · [[Textbook/index|Contents]] · [[Textbook/11 Head & neck/index|Chapter 11]] · [[Head & Neck - Cervical lymph nodes - Questions|Practice questions]] · [[Head & Neck - Neck infections and inflammation|11.10 Neck infections and inflammation]] →

@@ -40,7 +40,6 @@ cssclasses: [textbook, sys-nucs]
 *Core Rad p. 457 · CTC pp. 495, 514*
 
 ### Trapping vs organification
-This distinction is the most common thyroid nucs question.
 - **Trapping:** the tracer is pumped into the follicular cell by the **sodium-iodide symporter (NIS)** on the basolateral membrane. **I-123, I-131 and Tc-99m pertechnetate are all trapped.**
 - **Organification:** thyroid peroxidase oxidizes iodide and binds it to tyrosine to make hormone. **Only I-123 and I-131 are organified.** Pertechnetate is not, so it **washes out** of the gland.
 
@@ -83,7 +82,7 @@ This distinction is the most common thyroid nucs question.
 | Main use | **Imaging + uptake** | **Therapy**, post-therapy scans | Quick imaging, after IV contrast |
 
 > [!pearl] Pearl · Crack the Core
-> **Gamesmanship, iodine vs Tc:** a gland that takes up **Tc but not iodine at 24 h** has an **organification defect**: a congenital enzyme deficiency, or a drug like **propylthiouracil** that blocks organification. A gland with **low iodine uptake at 24 h** on its own = **de Quervain thyroiditis or burned-out Hashimoto**.
+> **Iodine vs Tc:** a gland that takes up **Tc but not iodine at 24 h** has an **organification defect**: a congenital enzyme deficiency, or a drug like **propylthiouracil** that blocks organification. A gland with **low iodine uptake at 24 h** on its own = **de Quervain thyroiditis or burned-out Hashimoto**.
 
 ---
 
@@ -101,7 +100,7 @@ This distinction is the most common thyroid nucs question.
 - **Tc-99m:** resume after **12–24 hours**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Breastfeeding trivia:** Tc-99m 12–24 h; I-123 2–3 days; I-131 no breastfeeding (for this child). After I-131 therapy, **avoid pregnancy for 6–12 months**.
+> **Breastfeeding:** Tc-99m 12–24 h; I-123 2–3 days; I-131 no breastfeeding (for this child). After I-131 therapy, **avoid pregnancy for 6–12 months**.
 
 ### The iodine uptake test (%RAIU)
 - Reported at about **4–6 hours and 24 hours**.
@@ -119,7 +118,7 @@ This distinction is the most common thyroid nucs question.
 | Dietary iodine deficiency | Dietary iodine excess |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Things that lower uptake:** **IV contrast** (the sneaky one), **amiodarone**, thyroid hormone, antithyroid drugs, **renal failure**, and iodine-rich diet.
+> **Things that lower uptake:** **IV contrast**, **amiodarone**, thyroid hormone, antithyroid drugs, **renal failure**, and iodine-rich diet.
 
 ---
 
@@ -216,7 +215,7 @@ This distinction is the most common thyroid nucs question.
 > Subacute thyroiditis on I-123 scan (0.22 mCi): diffusely low thyroid uptake with a very low thyroid-to-background ratio. 24-hour uptake was only 4.9%. <span class="fig-src">Core Radiology, p. 459</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **The trap: labs look like Graves (low TSH, high T3/T4), but the %RAIU is low.** Viral prodrome + thyrotoxicosis + low uptake = **de Quervain**. The gland leaks stored hormone; it then may go hypothyroid before recovering.
+> **Labs look like Graves (low TSH, high T3/T4), but the %RAIU is low.** Viral prodrome + thyrotoxicosis + low uptake = **de Quervain**. The gland leaks stored hormone; it then may go hypothyroid before recovering.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Riedel thyroiditis** is IgG4-related fibrosis: a hard, enlarged gland compressing the airway and esophagus, with **decreased uptake** and **dark on all MRI sequences**.

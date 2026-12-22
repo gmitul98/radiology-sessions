@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-ir]
 ---
 *Chapter 9 · Interventional — section 9 of 14*
 
-← [[IR - Oncologic interventions|9.8 Oncologic interventions]] · [[Textbook/index|Contents]] · [[Textbook/09 Interventional/index|Chapter 9]] · [[IR - Lines, tubes and drains|9.10 Lines, tubes and drains]] →
+← [[IR - Oncologic interventions|9.8 Oncologic interventions]] · [[Textbook/index|Contents]] · [[Textbook/09 Interventional/index|Chapter 9]] · [[IR - Genitourinary interventions - Questions|Practice questions]] · [[IR - Lines, tubes and drains|9.10 Lines, tubes and drains]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Interventional]] · Index: [[Catalog/CR 09 - Interventional Radiology#Genitourinary interventions|Core Rad]] · [[Catalog/CTC2 - Interventional|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Interventional]] · Index: [[Catalog/CR 09 - Interventional Radiology#Genitourinary interventions|Core Rad]] · [[Catalog/CTC2 - Interventional|CTC]] · Questions: [[IR - Genitourinary interventions - Questions|Question bank (11)]]
 
 > [!summary] If you remember nothing else
 > - **PCN is most often for an obstructed kidney; pyonephrosis is the emergency indication.** Patient prone, **posterolateral approach into a posterior (lower-pole) calyx through Brödel's avascular zone**.
@@ -47,7 +47,7 @@ cssclasses: [textbook, sys-ir]
 > **Three reasons for a PCN:** (1) **relieve obstruction**, (2) **divert urine** (urine leak, fistula from pelvic cancer or inflammation, severe hemorrhagic cystitis), and (3) **access** for procedures (stone removal/PCNL, stricture dilation or stenting). **Absolute contraindications:** severe coagulopathy (**INR should be <1.5, platelets >50K**) and no safe path (colon, spleen, or liver in the way). Correct potassium above ~7 first, and hold antiplatelet drugs for 5 days.
 
 ### Technique
-- **You have to see the collecting system.** Obstruction usually causes hydronephrosis, so **ultrasound** guides the puncture. If the system isn't dilated, **IV contrast** can opacify it for fluoroscopic guidance.
+- **The collecting system must be visible.** Obstruction usually causes hydronephrosis, so **ultrasound** guides the puncture. If the system isn't dilated, **IV contrast** can opacify it for fluoroscopic guidance.
 - **Patient prone**; a **22-gauge needle** for direct posterior access.
 - Enter through **Brödel's avascular zone**, the plane between the ventral and dorsal branches of the renal artery. So the ideal entry is the **posterolateral kidney, aimed at a posterior calyx**.
 
@@ -114,8 +114,6 @@ A **nephroureteral stent (NUS)** crosses the obstruction and drains both externa
 >
 > Internal double-J stent crossing a ureteral obstruction, coiled in the renal pelvis above and in the bladder below: the ultimate goal for patients who can get one. <span class="fig-src">Crack the Core, p. 423</span>
 
-**Three scenarios to know:**
-
 > [!figure] Figure 82.8
 > ![[CTC2 p425 d6.jpg|520]]
 >
@@ -132,7 +130,7 @@ A **nephroureteral stent (NUS)** crosses the obstruction and drains both externa
 > Scenario 3: bladder outlet obstruction (for example prostate cancer) with a normal ureter → **suprapubic cystostomy**. <span class="fig-src">Crack the Core, p. 425</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"The safety":** after a double-J is placed, a **safety PCN** is left and **capped**. Bring the patient back in 24–48 hours for a nephrostogram; if the stent drains, pull the safety; if not, uncap it and keep it as a PCN. You can convert straight from PCN to NUS unless the patient is bleeding or uroseptic, in which case let things cool down first.
+> **"The safety":** after a double-J is placed, a **safety PCN** is left and **capped**. Bring the patient back in 24–48 hours for a nephrostogram; if the stent drains, pull the safety; if not, uncap it and keep it as a PCN. You can convert straight from PCN to NUS unless the patient is bleeding or uroseptic, in which case wait.
 
 > [!nextstep] Next step · Crack the Core
 > **Suprapubic cystostomy target: midline, just above the pubic symphysis, at the junction of the middle and lower thirds of the anterior bladder wall.** Low avoids bowel and the peritoneum; above the lower third avoids the **trigone** (bladder spasm); midline avoids the **inferior epigastric arteries**. A 16F Foley is ideal for long-term drainage. Contraindications: extensive pelvic surgery, obesity, coagulopathy, a bladder that can't be distended, and bowel that can't be displaced.
@@ -157,7 +155,7 @@ The two main indications are **symptomatic fibroids** and **postpartum hemorrhag
 
 **Goal for fibroids:** **hemorrhagic infarction of the hypervascular fibroids** while keeping enough perfusion to the endometrium and myometrium to preserve future fertility.
 
-**Complications.** Serious complications occur in about **1.25%**, which matters because these are usually healthy young women: **abscess, endometritis, and ovarian insufficiency** from non-target embolization (transient amenorrhea or **premature menopause**).
+**Complications.** Serious complications occur in about **1.25%**: **abscess, endometritis, and ovarian insufficiency** from non-target embolization (transient amenorrhea or **premature menopause**).
 
 > [!figure] Figure 82.11
 > ![[CR p644 fig1.jpg|520]]
@@ -263,7 +261,7 @@ A **pre-procedure MRI/MRA** characterizes the fibroids and the vessels.
 - A **renal double curve (RDC) catheter** is helpful for selecting the adrenal vein.
 
 > [!pearl] Pearl · Crack the Core
-> **Venous anatomy trivia: the left adrenal vein drains into the left renal vein; the right adrenal vein drains directly into the IVC.** That's why a **left** adrenal hemorrhage in a neonate should make you think of **left renal vein thrombosis**.
+> **The left adrenal vein drains into the left renal vein; the right adrenal vein drains directly into the IVC.** A **left** adrenal hemorrhage in a neonate → think **left renal vein thrombosis**.
 
 <div class="tbl-cap"><b>Table 82.5</b></div>
 
@@ -301,4 +299,4 @@ A **pre-procedure MRI/MRA** characterizes the fibroids and the vessels.
 
 ---
 
-← [[IR - Oncologic interventions|9.8 Oncologic interventions]] · [[Textbook/index|Contents]] · [[Textbook/09 Interventional/index|Chapter 9]] · [[IR - Lines, tubes and drains|9.10 Lines, tubes and drains]] →
+← [[IR - Oncologic interventions|9.8 Oncologic interventions]] · [[Textbook/index|Contents]] · [[Textbook/09 Interventional/index|Chapter 9]] · [[IR - Genitourinary interventions - Questions|Practice questions]] · [[IR - Lines, tubes and drains|9.10 Lines, tubes and drains]] →

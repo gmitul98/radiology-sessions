@@ -11,7 +11,9 @@ tags: [radiology/knowledge, radiology/cardiac, radiology/supplement]
 ---
 *Chapter 7 · Cardiac — section 9 of 9*
 
-← [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] →
+← [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Chamber morphology and normal structures - Questions|Practice questions]] · [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] →
+
+Questions: [[Cardiac - Chamber morphology and normal structures - Questions|Question bank (29)]]
 
 > [!summary] If you remember nothing else
 > - **The morphologic right atrium is the one the IVC enters.** It has a broad, triangular appendage and pectinate muscles spreading off the crista terminalis.
@@ -32,7 +34,7 @@ tags: [radiology/knowledge, radiology/cardiac, radiology/supplement]
 ## 1. Right atrium vs left atrium
 *CTC p. 116*
 
-In a normal heart, position alone tells you which atrium is which: the right atrium forms the right heart border and sits anterior and to the right, and the left atrium is the most posterior chamber of the heart, right in front of the esophagus and descending aorta. Position stops working in congenital heart disease, where chambers can be on the wrong side. Then you go by **morphology**, the internal features that belong to each chamber wherever it ends up.
+In a normal heart, position alone tells you which atrium is which: the right atrium forms the right heart border and sits anterior and to the right, and the left atrium is the most posterior chamber of the heart, right in front of the esophagus and descending aorta. In congenital heart disease, where chambers can be on the wrong side, use **morphology**: the internal features that belong to each chamber wherever it ends up.
 
 <div class="tbl-cap"><b>Table 146.1</b> Telling the atria apart</div>
 
@@ -52,7 +54,7 @@ In a normal heart, position alone tells you which atrium is which: the right atr
 ## 2. Normal right atrial structures that mimic a mass
 *CTC p. 116*
 
-The right atrium has several ridges and flaps left over from development. On CT, MRI or echo they can look like a filling defect, and the exam likes to show them as "not a clot."
+The right atrium has several ridges and flaps left over from development. On CT, MRI or echo they can look like a filling defect.
 
 ### Crista terminalis
 A **muscular ridge** along the posterolateral wall of the right atrium, running from the **SVC opening down to the IVC opening**. It marks the border between the smooth part of the atrium (which came from the sinus venosus) and the trabeculated part. On axial images it is a small nodular bump on the back wall of the RA, isointense to myocardium and continuous with it.
@@ -84,17 +86,15 @@ When that tissue is **fenestrated and net-like** instead of a solid flap, it is 
 | Tumor | Anywhere | **Enhances**; myxoma usually on the septum in the LA |
 
 > [!pitfall] Pitfall · Crack the Core
-> A small bump on the back wall of the right atrium, in line with the SVC and IVC, is the crista terminalis. Calling it thrombus or tumor is the trap.
+> A small bump on the back wall of the right atrium, in line with the SVC and IVC, is the crista terminalis. Not thrombus or tumor.
 
 ## 3. The coronary sinus
 *CTC pp. 116–117*
 
 The coronary sinus is the **main vein that drains the heart muscle**. It runs in the **atrioventricular groove on the back of the heart**, between the left atrium and left ventricle, and empties into the **right atrium next to the tricuspid valve**.
 
-Three reasons radiologists care about it:
-
 - **Pacemakers:** the left ventricular lead of a biventricular (CRT) device reaches the LV by going **through the coronary sinus into a posterior or lateral cardiac vein**. On the lateral radiograph that lead points posteriorly. It is a planned route, not a malposition (see [[Cardiac - Plain film imaging of heart disease]]).
-- **Cardiac MRI planes:** on the **2-chamber (vertical long axis) view**, the coronary sinus is the round vessel seen end-on in the AV groove just behind the mitral annulus. "Identify the coronary sinus on this 2-chamber view" is a classic anatomy question.
+- **Cardiac MRI planes:** on the **2-chamber (vertical long axis) view**, the coronary sinus is the round vessel seen end-on in the AV groove just behind the mitral annulus.
 - **A dilated coronary sinus** has a short differential. **Persistent left SVC** draining into it is the most common cause (see [[Vascular - Thoracic aorta]]). Raised right atrial pressure, anomalous pulmonary venous drainage into the sinus and an unroofed coronary sinus are the others (see [[Peds - Pediatric cardiac]]).
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -121,7 +121,7 @@ As with the atria, position works in a normal heart: the **right ventricle is th
 | Inlet valve (it always goes with its ventricle) | Tricuspid: three leaflets, chordae attach to the septum, inserts slightly closer to the apex | Mitral: two leaflets, two papillary muscles, no septal chordae |
 
 ### The moderator band
-The moderator band (septomarginal trabecula) is a **muscle bundle that crosses the RV cavity** from the lower septum to the base of the anterior papillary muscle. It carries part of the **right bundle branch**, which is why it exists. It is a constant feature of the morphologic RV, so when you are unsure which ventricle is which in a complex congenital heart, the one with the moderator band is the RV.
+The moderator band (septomarginal trabecula) is a **muscle bundle that crosses the RV cavity** from the lower septum to the base of the anterior papillary muscle. It carries part of the **right bundle branch**. It is a constant feature of the morphologic RV, so in a complex congenital heart the ventricle with the moderator band is the RV.
 
 > [!pitfall] Pitfall · Crack the Core
 > On CT or MRI the moderator band is a linear filling defect across the apical RV. It is normal muscle, matching the myocardium. Don't call it a clot.
@@ -156,4 +156,4 @@ The moderator band (septomarginal trabecula) is a **muscle bundle that crosses t
 
 ---
 
-← [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] →
+← [[Cardiac - Adult cardiac masses|7.8 Adult cardiac masses]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Chamber morphology and normal structures - Questions|Practice questions]] · [[Vascular - Aortic anatomy and variants|8.1 Aortic anatomy and variants]] →

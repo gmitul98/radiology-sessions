@@ -7,173 +7,146 @@ id: M043
 system: GI
 topics: ["Acute pancreatitis", "Chronic, groove, and autoimmune pancreatitis"]
 parts: [S30, B137]
-minutes: 14
+minutes: 11
 knowledge: "[[GI - Pancreas]]"
 done: false
 tags: [radiology/session, radiology/gi]
 ---
 
-# GI: Acute pancreatitis and chronic, groove, and autoimmune pancreatitis
+# GI: Acute, chronic, groove and autoimmune pancreatitis
 
-⏱ about 14 minutes · Session 127 of 398 · Tue Jun 8, 2027 · Full notes: [[GI - Pancreas#3. Acute pancreatitis|Acute pancreatitis]] · [[GI - Pancreas#4. Chronic, groove, and autoimmune pancreatitis|Chronic pancreatitis]]
+Session 127 of 398 · Tue Jun 8, 2027 · ~11 min · Notes: [[GI - Pancreas#3. Acute pancreatitis|Acute pancreatitis]] · [[GI - Pancreas#4. Chronic, groove, and autoimmune pancreatitis|Chronic pancreatitis]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 45-year-old with severe epigastric pain radiating to the back and a high lipase. Contrast CT (left) and transverse ultrasound (right):
+**Case 1.** CT (left), US (right).
 
 ![[CR p151 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What's happened to the size and outline of the pancreas?
-2. Does all of the gland enhance?
-3. Which of the two morphologic types is this?
-4. What is ultrasound mainly for in this disease?
+Gland size/outline? Uniform enhancement? Which type? Role of US?
 
-> [!success]- Answer (tap to open)
-> **Acute interstitial edematous pancreatitis.**
-> 1. The gland is **diffusely enlarged**, with **peripancreatic edema** blurring its edges. On ultrasound it's big and heterogeneous (arrows); an inflamed pancreas turns hypoechoic.
-> 2. **Yes, uniformly.** There's no non-enhancing parenchyma, so **no necrosis**.
-> 3. **Interstitial edematous** (the other type is necrotizing).
-> 4. **Finding the cause:** gallstones, CBD stones, biliary obstruction. It's poor at showing necrosis or collections.
+> [!success]- Answer
+> **Acute interstitial edematous pancreatitis**
+> - Diffusely enlarged gland, peripancreatic edema; US: big, heterogeneous (arrows)
+> - Uniform enhancement → no necrosis
+> - Two types: interstitial edematous vs necrotizing
+> - US = find the cause (gallstones, CBD stones, obstruction); poor for necrosis/collections
 >
-> *Image: Core Radiology 2e, p. 151*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/acute-pancreatitis-37)
+> *CR 2e p151* · [Radiopaedia](https://radiopaedia.org/cases/acute-pancreatitis-37)
 
-### Case 2
-
-A 52-year-old with years of heavy drinking has chronic epigastric pain and fatty stools. Abdominal radiograph and contrast-enhanced CT:
+**Case 2.** Heavy drinker. Radiograph + CT.
 
 ![[CR p152 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What are the densities on the radiograph (arrows), and where do they sit on CT?
-2. What is the diagnosis?
-3. What lookalike calcification should you rule out in this area?
-4. What does the duct usually look like in this disease?
+Densities and location? Dx? Lookalike calcification? Duct appearance?
 
-> [!success]- Answer (tap to open)
-> **Chronic pancreatitis.**
-> 1. **Many coarse calcifications** in the left upper quadrant on the film, which CT places **throughout the pancreas**.
-> 2. Irreversible damage, here from long-term alcohol. Calcification **along the line of the duct** is diagnostic.
-> 3. **Splenic artery calcification** runs through the same region; check whether the calcium tracks a vessel.
-> 4. **Dilated and beaded** ("chain of lakes"), with stones inside, in an **atrophic** gland.
+> [!success]- Answer
+> **Chronic pancreatitis**
+> - Many coarse LUQ calcifications → CT: throughout pancreas
+> - Calcification in line of the duct = pathognomonic
+> - Exclude splenic artery calcification (does calcium follow a vessel?)
+> - Duct dilated, beaded ("chain of lakes"), stones; gland atrophic
 >
-> *Image: Core Radiology 2e, p. 152*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/23132)
+> *CR 2e p152* · [Radiopaedia](https://radiopaedia.org/cases/23132)
 
 ---
 
-## The one idea (about 1 min)
+## Acute pancreatitis
 
-In **acute** pancreatitis, **necrosis drives the outcome**; in the **chronic** forms, **the gland and the duct** tell them apart. Scan acute disease in the **pancreatic phase (about 40 s)**, when the normal gland enhances most, so dead tissue stands out. Don't scan mild pancreatitis that is getting better.
-
----
-
-## Acute pancreatitis (about 4 min)
-
-Alcohol and gallstones cause about **80%** of adult cases; in **children**, the most common cause is **trauma**.
+- Causes: alcohol + gallstones ≈ **80%** (adults); **children → trauma**
+- Types: interstitial edematous (enhances) vs **necrotizing** (non-enhancing parenchyma)
+- Outcome tracks **necrosis**
+- CT in **pancreatic phase (~40 s)** → necrosis conspicuous
+- No CT needed for mild, improving disease
+- Inflamed pancreas **hypoechoic** on US
 
 > [!tip] Crack the Core
-> **Necrotizing pancreatitis turns deadly once it's infected** (mortality about 50–70%). Infection usually arrives in **weeks 3–4**. For "most important finding," **infected necrosis beats necrosis, which beats hemorrhage or fluid**.
+> Infected necrosis: mortality ~50–70%; infection weeks 3–4. Priority: infected necrosis > necrosis > hemorrhage/fluid
 
-### Naming the collections
+**Collections (revised Atlanta)**: necrosis? >4 wk (wall)?
 
-Two questions: **is there necrosis**, and **has it been more than 4 weeks** (time for a wall to form)?
-
-| | **Under 4 weeks** | **Over 4 weeks** |
+| | <4 wk | >4 wk |
 | --- | --- | --- |
-| **No necrosis** | Acute peripancreatic fluid collection | Pseudocyst |
-| **Necrosis** | Acute necrotic collection | Walled-off necrosis |
+| No necrosis | Acute peripancreatic fluid collection | Pseudocyst |
+| Necrosis | Acute necrotic collection | Walled-off necrosis |
 
-Any of the four can be **sterile or infected**. **Gas suggests infection, but no gas doesn't exclude it.**
+- Any can be sterile or infected
+- Gas → suggests infection; no gas ≠ sterile
 
 > [!tip] Crack the Core
-> **Gas** shows up in only about **20%** of infected collections. And **splenic vein thrombosis leads to isolated gastric varices**; pseudoaneurysms classically hit the **GDA and splenic artery**.
+> Gas in only ~20% of infected collections. Splenic vein thrombosis → isolated gastric varices. Pseudoaneurysm: **GDA, splenic artery**
 
 ---
 
-## Chronic, groove, and autoimmune pancreatitis (about 3 min)
+## Chronic, groove, autoimmune pancreatitis
 
-**Three "chronic" pancreatitides, told apart by the gland and the duct:**
-
-- **Chronic**: **small** gland, **wide beaded duct**, **calcium**.
-- **Groove**: scar tissue in the **groove** between pancreatic head, duodenum and CBD.
-- **Autoimmune**: **fat, smooth "sausage"** gland, duct **narrowed, not dilated**, **no calcium**.
-
-> [!tip] Crack the Core
-> **Early chronic pancreatitis** shows loss of the normal T1 brightness, slow (delayed) enhancement and dilated side branches. **Late** disease adds atrophy, pseudocysts and a dilated, beaded, calcified duct.
+| | Gland | Duct | Calcium |
+| --- | --- | --- | --- |
+| **Chronic** | Small, atrophic | Wide, beaded | Yes |
+| **Groove** | Fibrosis in groove (head/D2/CBD) | Little biliary obstruction | — |
+| **Autoimmune** | Smooth "sausage" | Narrowed, not dilated | None |
 
 > [!tip] Crack the Core
-> **Autoimmune pancreatitis means IgG4.** Then look for its relatives: **retroperitoneal fibrosis, IgG4 sclerosing cholangitis, inflammatory pseudotumor, Riedel thyroiditis**. Steroids can make the pancreas look normal again.
+> Early chronic: T1 brightness lost, delayed enhancement, dilated side branches. Late: atrophy, pseudocysts, dilated beaded calcified duct
 
-Groove pancreatitis mimics a **head cancer** but causes **little biliary obstruction**. Other rare types: **tropical** (big stones, young malnourished patients), **hereditary** (SPINK1), and **Ascaris**.
+> [!tip] Crack the Core
+> Autoimmune pancreatitis = **IgG4** → look for RP fibrosis, IgG4 sclerosing cholangitis, inflammatory pseudotumor, Riedel thyroiditis. Steroids → gland can normalize
 
-### The pair people mix up: chronic pancreatitis vs cancer
+- Groove: mimics **head cancer**, little biliary obstruction
+- Rare types: **tropical** (large stones, young malnourished), **hereditary** (SPINK1), **Ascaris**
 
-A fibrotic lump in chronic pancreatitis can look just like a tumor, and the disease itself raises cancer risk (about **6% at 20 years**). Use the duct:
+**Chronic pancreatitis vs cancer** (cancer risk ~6% at 20 yr; fibrotic mass mimics tumor)
 
 | | Chronic pancreatitis | Cancer |
 | --- | --- | --- |
-| Duct shape | **Irregular, beaded** | **Smooth, uniform** |
-| Duct width vs gland | **Under half** the gland's AP width | **Over half** (gland thinned) |
-| Stones in duct | **Yes** | Usually no |
+| Duct | Irregular, beaded | Smooth, uniform |
+| Duct : gland AP | <50% | >50% (gland thinned) |
+| Duct stones | Yes | Usually no |
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: acute collections
 
-### The four acute collections
-
-There are no images of the collections to use, so this is a naming drill. Cover the right column.
-
-| Image | Collection | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Acute peripancreatic fluid collection** | **Under 4 weeks**, **no necrosis**, plain fluid with **no wall**. |
-| — | **Pseudocyst** | **Over 4 weeks**, **no necrosis**, fluid with a **fibrous wall** (no epithelial lining; it takes about 4–6 weeks to mature). The most common cystic pancreatic lesion. |
-| — | **Acute necrotic collection** | **Under 4 weeks**, **necrosis**, **heterogeneous** contents, no wall. |
-| — | **Walled-off necrosis** | **Over 4 weeks**, **necrosis**, **thick wall** around heterogeneous, non-liquefied debris. |
+| — | **Acute peripancreatic fluid collection** | <4 wk, no necrosis, fluid, no wall |
+| — | **Pseudocyst** | >4 wk, no necrosis, fibrous wall (no epithelium; 4–6 wk to mature); most common cystic pancreatic lesion |
+| — | **Acute necrotic collection** | <4 wk, necrosis, heterogeneous, no wall |
+| — | **Walled-off necrosis** | >4 wk, necrosis, thick wall, non-liquefied debris |
 
-### The chronic forms and their mimic
+## Lookalikes: chronic forms and mimic
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p339 d1.jpg\|240]] | **Chronic pancreatitis** | **"Chain of lakes"**: dilated, beaded duct with stones inside. |
-| ![[CR p152 fig2.jpg\|240]] | **Groove (paraduodenal) pancreatitis** | Stranding and soft tissue **between D2 and the pancreatic head** (arrows). **Young men who drink heavily**; duodenal wall thickening and **cysts in the duodenal wall** on MRI. |
-| ![[CR p153 fig1.jpg\|240]] | **Autoimmune pancreatitis** | **Enlarged, low-density** body and tail with lost lobulation (arrows); T1 brightness lost on MRI; **no duct dilation**. |
-| — | **Pancreatic adenocarcinoma** | Hypoenhancing mass, **smooth** duct dilation with an **abrupt cutoff**, upstream atrophy. |
+| ![[CTC1 p339 d1.jpg\|240]] | **Chronic pancreatitis** | Chain of lakes: dilated beaded duct + stones |
+| ![[CR p152 fig2.jpg\|240]] | **Groove pancreatitis** | Stranding/soft tissue between D2 and head (arrows); young heavy-drinking men; duodenal wall cysts on MRI |
+| ![[CR p153 fig1.jpg\|240]] | **Autoimmune pancreatitis** | Enlarged low-density body/tail, lobulation lost; T1 brightness lost; no duct dilation |
+| — | **Adenocarcinoma** | Hypoenhancing mass, smooth duct dilation, abrupt cutoff, upstream atrophy |
 
-*Images: Crack the Core Vol 1, p. 339; Core Radiology 2e, pp. 152–153.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Five weeks after necrotizing pancreatitis, CT shows an encapsulated, heterogeneous collection with non-liquefied debris. Name it.
-> **Walled-off necrosis.** Without necrosis it would be a pseudocyst.
-
-> [!question]- What is the most common cause of pancreatitis in children?
-> **Trauma.** In adults, alcohol and gallstones cause about 80%.
-
-> [!question]- A peripancreatic collection three weeks into necrotizing pancreatitis has no gas, but the patient is septic. Can it still be infected?
-> **Yes.** Gas appears in only about 20% of infected collections, so its absence doesn't exclude infection.
-
-> [!question]- Sausage-shaped pancreas with a low-density rim, no duct dilation, no calcium, and retroperitoneal fibrosis. Diagnosis and treatment?
-> **Autoimmune (IgG4) pancreatitis.** Treat with **steroids**.
-
-> [!question]- A young man who drinks heavily has soft tissue between the duodenum and pancreatic head with small cysts in the duodenal wall. Main differential?
-> **Groove pancreatitis**; the key mimic is **pancreatic head adenocarcinoma**.
-
-> [!question]- Dilated pancreatic duct: beaded and irregular, or smooth and uniform. Which pattern favors cancer?
-> **Smooth, uniform** dilation favors **cancer**; beaded and irregular favors chronic pancreatitis.
+*CTC1 p339; CR 2e pp152–153*
 
 ---
 
-Want more? Read the full [[GI - Pancreas#3. Acute pancreatitis|acute pancreatitis]] and [[GI - Pancreas#4. Chronic, groove, and autoimmune pancreatitis|chronic pancreatitis]] sections, or go on to [[GI - Pancreas#5. Overview of pancreatic neoplasms|pancreatic neoplasms]].
+## Check yourself
+
+> [!question]- 5 wk after necrotizing pancreatitis: encapsulated heterogeneous collection, non-liquefied debris?
+> Walled-off necrosis (no necrosis → pseudocyst)
+
+> [!question]- Most common cause of pancreatitis in children?
+> Trauma (adults: alcohol + gallstones ~80%)
+
+> [!question]- Week 3 necrotizing pancreatitis, collection without gas, septic patient. Infected possible?
+> Yes; gas in only ~20% of infected collections
+
+> [!question]- Sausage pancreas, capsule-like rim, no duct dilation, no calcium, RP fibrosis. Dx and Rx?
+> Autoimmune (IgG4) pancreatitis → steroids
+
+> [!question]- Young heavy drinker, soft tissue between duodenum and head, duodenal wall cysts. Main differential?
+> Groove pancreatitis vs pancreatic head adenocarcinoma
+
+> [!question]- Beaded irregular vs smooth uniform duct dilation: which favors cancer?
+> Smooth, uniform → cancer; beaded → chronic pancreatitis

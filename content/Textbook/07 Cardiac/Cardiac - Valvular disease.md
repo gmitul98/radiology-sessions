@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-cardiac]
 ---
 *Chapter 7 · Cardiac — section 6 of 9*
 
-← [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Pericardial disease|7.7 Pericardial disease]] →
+← [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Valvular disease - Questions|Practice questions]] · [[Cardiac - Pericardial disease|7.7 Pericardial disease]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Valvular disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Cardiac]] · Index: [[Catalog/CR 07 - Cardiac Imaging#Valvular disease|Core Rad]] · [[Catalog/CTC1 - Cardiac|CTC]] · Questions: [[Cardiac - Valvular disease - Questions|Question bank (40)]]
 
 > [!summary] If you remember nothing else
 > - **Bicuspid aortic valve is the most common congenital cardiovascular anomaly** (pick it if listed; otherwise VSD). Fishmouth opening; associated with **coarctation, Turner syndrome, aortopathy/aneurysm**.
@@ -41,7 +41,7 @@ cssclasses: [textbook, sys-cardiac]
 ## 1. Imaging the valves
 *CTC pp. 124–125*
 
-**Echo is almost always the best first test for valves**, but MRI trivia is more likely on the exam:
+**Echo is almost always the best first test for valves.** MRI:
 
 - **Transverse (en face) images through the valve** show morphology, such as the number of aortic cusps.
 - **Orthogonal long-axis views** show **flow voids (dephasing jets)** on one side of a stenotic or regurgitant valve.
@@ -113,7 +113,7 @@ The open valve has a characteristic **fishmouth** appearance.
 > Normal tri-leaflet aortic valve vs bicuspid valve as usually drawn (two equal cusps) vs the most common real-world bicuspid valve (fused cusps with a raphe, "type 1"). <span class="fig-src">Crack the Core, p. 125</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Most common congenital heart disease?"** If bicuspid aortic valve is a choice, pick it; if not, pick **VSD**. BAV is in roughly 2% of people.
+> **Most common congenital heart disease: bicuspid aortic valve**; excluding BAV, **VSD**. BAV is in roughly 2% of people.
 
 > [!pearl] Pearl · Crack the Core
 > **BAV is an independent risk factor for aortic aneurysm even without stenosis**, and the severity of valve dysfunction doesn't predict aneurysm. Associations: **cystic medial necrosis, Turner syndrome, coarctation, ADPKD**. **"Bicuspid valve + coarctation" = Turner.**
@@ -159,7 +159,7 @@ From disease of the **valve, annulus, or ascending aorta**: bicuspid valve, endo
 > MS may be shown as LA enlargement on a CXR: **double density, splayed carina, posterior esophageal displacement, "walking man."** **Ortner syndrome** = hoarseness from a huge LA compressing the left recurrent laryngeal nerve.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship: rheumatic disease favors the mitral and aortic valves. Any multivalve disease → think rheumatic fever** (an immune response to group A beta-hemolytic strep).
+> **Rheumatic disease favors the mitral and aortic valves. Any multivalve disease → think rheumatic fever** (an immune response to group A beta-hemolytic strep).
 
 ### Mitral regurgitation
 Causes: degenerative disease, **mitral valve prolapse**, rheumatic disease, endocarditis, ischemia, annular calcification, and cardiomyopathy.
@@ -289,10 +289,10 @@ Not curative; done in **three stages** to protect the lungs and avoid right hear
 | --- | --- | --- | --- |
 | Connection | **Vein to artery** (SVC → PA) | **Artery to artery** (subclavian → PA) | Systemic veins → PAs, bypassing the right heart |
 | Purpose | Send systemic venous blood straight to the lungs | **Increase pulmonary blood flow** | Bypass the RV entirely |
-| Testable complications | **SVC syndrome, PA aneurysm** | **Stenosis at the PA insertion** | **Big RA → arrhythmia; plastic bronchitis** |
+| Complications | **SVC syndrome, PA aneurysm** | **Stenosis at the PA insertion** | **Big RA → arrhythmia; plastic bronchitis** |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **High-yield point: Glenn = vein to artery; Blalock-Taussig = artery to artery.**
+> **Glenn = vein to artery; Blalock-Taussig = artery to artery.**
 
 ### Heart transplant
 <div class="tbl-cap"><b>Table 62.4</b></div>
@@ -332,4 +332,4 @@ Not curative; done in **three stages** to protect the lungs and avoid right hear
 
 ---
 
-← [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Pericardial disease|7.7 Pericardial disease]] →
+← [[Cardiac - Non-ischemic myocardial disease|7.5 Non-ischemic myocardial disease]] · [[Textbook/index|Contents]] · [[Textbook/07 Cardiac/index|Chapter 7]] · [[Cardiac - Valvular disease - Questions|Practice questions]] · [[Cardiac - Pericardial disease|7.7 Pericardial disease]] →

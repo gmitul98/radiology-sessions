@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-msk]
 ---
 *Chapter 13 · Musculoskeletal — section 5 of 20*
 
-← [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] →
+← [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Soft tissue tumors - Questions|Practice questions]] · [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Soft tissue tumors|Core Rad]] · [[Catalog/CTC2 - MSK#7 Soft Tissue Masses|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - MSK]] · Index: [[Catalog/CR 13 - Musculoskeletal Imaging#Soft tissue tumors|Core Rad]] · [[Catalog/CTC2 - MSK#7 Soft Tissue Masses|CTC]] · Questions: [[MSK - Soft tissue tumors - Questions|Question bank (22)]]
 
 > [!summary] If you remember nothing else
 > - **Most soft-tissue tumors are T2 bright and enhance**, so only a minority can be named on MRI. Learn the ones with a **specific look**: lipoma, ALT, fibrolipomatous hamartoma, nerve sheath tumor (split fat, target sign), Morton neuroma, elastofibroma dorsi, hemangioma.
@@ -41,10 +41,10 @@ cssclasses: [textbook, sys-msk]
 ## 1. How to think about soft-tissue masses
 *Core Rad p. 972 · CTC pp. 104, 107*
 
-Almost every soft-tissue tumor is **T2 bright and enhances**, which is why only about 20–30% can be confidently named on MRI. Practically, you sort a mass into one of a few buckets: does it have a **specific appearance** (fat, a nerve, a typical location)? Is it **small and circumscribed** or **large and aggressive**? Is it **T2 bright, or unusually T2 dark**? Then age and location narrow it further.
+Almost every soft-tissue tumor is **T2 bright and enhances**, which is why only about 20–30% can be confidently named on MRI. Sort a mass by: **specific appearance** (fat, a nerve, a typical location); **small and circumscribed** vs **large and aggressive**; **T2 bright vs unusually T2 dark**. Then age and location narrow it further.
 
 > [!pitfall] Pitfall · Crack the Core
-> **For the exam, learn the masses that don't behave like everything else** (T2 dark, fat-containing, flow voids) or that are overwhelmingly likely from the epidemiology they give you ("65-year-old" vs "25-year-old"; arthritis on the film = older patient). CTC's short list: **MFH (UPS), synovial sarcoma, lipoma/ALT/liposarcoma, hemangioma, myxoma.**
+> **Key masses: those that don't behave like everything else** (T2 dark, fat-containing, flow voids) or that are overwhelmingly likely from the epidemiology they give you ("65-year-old" vs "25-year-old"; arthritis on the film = older patient). CTC's short list: **MFH (UPS), synovial sarcoma, lipoma/ALT/liposarcoma, hemangioma, myxoma.**
 
 > [!nextstep] Next step · Crack the Core
 > **CT vs MRI:** CT is better for **matrix, mineralization, and subtle bone destruction**. MRI is better for **local staging** (extent, compartments) and **follow-up of treatment response**.
@@ -80,7 +80,7 @@ A **low-grade** adipocytic neoplasm that **rarely metastasizes** but can be **lo
 > Well-differentiated liposarcoma / atypical lipomatous tumor: axial T1-weighted MRI (top left) shows a relatively small oval mass (yellow arrows) in the subcutaneous lateral distal thigh, largely fat signal but heterogeneous. Axial post-contrast T1-weighted fat-suppressed MRI (top right) shows heterogeneous enhancement (red arrows), and axial T2-weighted fat-suppressed MRI (bottom left) shows multifocal high signal (blue arrow). The ultrasound-guided biopsy image (bottom right) shows a circumscribed, slightly echogenic mass, typical of lipoma or ALT. Pathology: ALT. <span class="fig-src">Core Radiology, p. 962</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Atypical lipoma and low-grade liposarcoma are the same thing** histologically and on imaging, so the realistic test question is **lipoma vs liposarcoma**. Liposarcomas tend to be **deep (retroperitoneum) and big**; lipomas tend to be **superficial**. "Fat-containing tumor in the retroperitoneum" = liposarcoma.
+> **Atypical lipoma and low-grade liposarcoma are the same thing** histologically and on imaging, so the distinction is **lipoma vs liposarcoma**. Liposarcomas tend to be **deep (retroperitoneum) and big**; lipomas tend to be **superficial**. "Fat-containing tumor in the retroperitoneum" = liposarcoma.
 
 ### High-grade liposarcoma (pleomorphic and dedifferentiated)
 Pleomorphic and dedifferentiated liposarcomas can't usually be told apart on imaging, so they are grouped as **"high-grade liposarcoma."** They are **large masses with heterogeneous enhancement and central necrosis**. **Fat may or may not be visible**, depending on how differentiated the tumor is.
@@ -140,10 +140,10 @@ Historically called **malignant fibrous histiocytoma (MFH)**. A **large mass wit
 > Undifferentiated pleomorphic sarcoma: sagittal T2-weighted fat-suppressed (top image) and coronal post-contrast T1-weighted fat-suppressed (bottom image) MRI show a dominant mass in the right anterior thigh with heterogeneous enhancement and central necrosis. The same appearance occurs with rhabdomyosarcoma, leiomyosarcoma, and pleomorphic or dedifferentiated liposarcoma. <span class="fig-src">Core Radiology, p. 965</span>
 
 > [!pearl] Pearl · Crack the Core
-> **MFH/UPS: old patient, central location (proximal thigh, upper arm), thigh most common.** About half are **dark to intermediate on T2** (think "fibrous" = scar = dark), unusual for a soft-tissue tumor.
+> **MFH/UPS: old patient, central location (proximal thigh, upper arm), thigh most common.** About half are **dark to intermediate on T2**, unusual for a soft-tissue tumor.
 
 > [!nextstep] Next step · Crack the Core
-> **Classic story: an older woman stands up from a chair and develops a big proximal muscle hematoma; the UPS is hiding under the hematoma** (these tumors bleed spontaneously). Any "spontaneous" hematoma without a clear cause needs follow-up or contrast imaging.
+> **An older woman stands up from a chair and develops a big proximal muscle hematoma; the UPS is hiding under the hematoma** (these tumors bleed spontaneously). Any "spontaneous" hematoma without a clear cause needs follow-up or contrast imaging.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Sarcomatous transformation of a bone infarct = MFH.** Radiation is also a risk factor.
@@ -203,7 +203,7 @@ A **benign but locally aggressive** neoplasm. The **abdominal wall** is the most
 > **"Desmoid tumors + bowel polyps" = Gardner syndrome.** Gardner patients also get osteomas, and have a higher rate of **ampullary carcinoma** (within 2 cm of the major papilla). In the mesentery, desmoids are a classic cause of a distorting, infiltrative mass.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Name trap:** a **cortical desmoid** of the distal femur is **not** a desmoid tumor; it is a tug lesion at the medial gastrocnemius/adductor magnus attachment and a don't-touch lesion.
+> A **cortical desmoid** of the distal femur is **not** a desmoid tumor; it is a tug lesion at the medial gastrocnemius/adductor magnus attachment and a don't-touch lesion.
 
 ### Dermatofibrosarcoma protuberans (DFSP)
 A slow-growing, **intermediate-grade cutaneous malignancy** presenting as a skin nodule or mass. On MRI it is T2 hyperintense and enhances.
@@ -272,12 +272,12 @@ A benign tumor with a myxoid matrix, so it is **near fluid signal** (very bright
 > Myxoma: axial STIR (top image) shows a homogeneously hyperintense, near fluid-signal intramuscular mass (yellow arrows) in the vastus medialis. Axial post-contrast T1-weighted fat-suppressed MRI (bottom image) shows only faint wispy enhancement (red arrow). <span class="fig-src">Core Radiology, p. 970</span>
 
 > [!pearl] Pearl · Crack the Core
-> **If myxoma shows up on the exam, it will be with Mazabraud syndrome** (polyostotic fibrous dysplasia + multiple soft-tissue myxomas). Myxomas are T2 bright like everything else but **darker than muscle on T1**, which is a little unusual.
+> **Myxoma: Mazabraud syndrome** (polyostotic fibrous dysplasia + multiple soft-tissue myxomas). Myxomas are T2 bright like everything else but **darker than muscle on T1**, which is a little unusual.
 
 ### Synovial sarcoma
-A **high-grade** mesenchymal tumor of **adolescents and young adults (20–40)**. The name is misleading: it has **nothing to do with synovium**, but it likes to sit **near joints**, especially in the **lower extremity**.
+A **high-grade** mesenchymal tumor of **adolescents and young adults (20–40)**. It has **nothing to do with synovium**, but it likes to sit **near joints**, especially in the **lower extremity**.
 
-- MRI: relatively **homogeneous and near fluid signal on T2**, but usually with some **internal complexity** (whorls, septa) if you window carefully.
+- MRI: relatively **homogeneous and near fluid signal on T2**, but usually with some **internal complexity** (whorls, septa).
 - Classic teaching: **a fluid-signal mass in a young patient that does not communicate with a joint could be synovial sarcoma, so give contrast.**
 - A small, circumscribed, T2 bright, enhancing mass also raises a nerve sheath tumor.
 
@@ -290,10 +290,10 @@ A **high-grade** mesenchymal tumor of **adolescents and young adults (20–40)**
 > **"Not every popliteal cyst is a Baker's cyst."** A true Baker's cyst must sit **between the medial head of gastrocnemius and semimembranosus**. A popliteal "cyst" in the wrong place, too complex, or **with internal flow** = think synovial sarcoma; **next step MRI with contrast**.
 
 > [!pearl] Pearl · Crack the Core
-> **Other ways it's shown:** the **triple sign** (high, intermediate, and low T2 signal in one mass), the **bowl of grapes** (many fluid–fluid levels), or a radiograph with a soft-tissue mass plus **calcifications and bone erosion**. Unlike most sarcomas it **hurts** and can **invade bone**; it is slow-growing and small, so it often gets called benign. **90% carry the X;18 translocation.**
+> The **triple sign** (high, intermediate, and low T2 signal in one mass), the **bowl of grapes** (many fluid–fluid levels), or a radiograph with a soft-tissue mass plus **calcifications and bone erosion**. Unlike most sarcomas it **hurts** and can **invade bone**; it is slow-growing and small, so it often gets called benign. **90% carry the X;18 translocation.**
 
 > [!pitfall] Pitfall · Crack the Core
-> **"Soft-tissue tumor in the foot of a young adult" or "ball-like tumor in the extremity of a young adult" = synovial sarcoma.** For the exam, it "never involves the joint" (about 10% invade secondarily in real life).
+> **"Soft-tissue tumor in the foot of a young adult" or "ball-like tumor in the extremity of a young adult" = synovial sarcoma.** It "never involves the joint" (about 10% invade secondarily).
 
 <div class="tbl-cap"><b>Table 120.3</b></div>
 
@@ -336,7 +336,7 @@ Not a true neuroma (a neuroma is nerve proliferation); it is **perineural fibros
 ## 7. Other CTC soft-tissue favorites
 *CTC pp. 107–110*
 
-These are not in this Core Radiology section, but Crack the Core treats them as high-yield soft-tissue masses.
+From Crack the Core (not in this Core Radiology section).
 
 ### Soft-tissue hemangioma
 Common. **T2 bright**, **enhances intensely**, shows **flow voids**, often **contains fat**, and **doesn't respect fascial boundaries** (it infiltrates across planes).
@@ -359,7 +359,7 @@ Frond-like fatty proliferation of the synovium, usually in the **suprapatellar b
 > Lipoma arborescens: sagittal knee MRI with frond-like fat-signal synovial proliferation in the suprapatellar recess surrounded by effusion (arrows). <span class="fig-src">Crack the Core, p. 109</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Buzzword: "frond-like."** A sneaky way to show it is a gradient echo image with **chemical shift artifact** at the fat–fluid interface, or an ultrasound with a frond-like echogenic mass in an effusion.
+> **Buzzword: "frond-like."** Can be shown as a gradient echo image with **chemical shift artifact** at the fat–fluid interface, or an ultrasound with a frond-like echogenic mass in an effusion.
 
 ### Diabetic myonecrosis and tumoral calcinosis
 - **Diabetic myonecrosis:** muscle infarction in poorly controlled diabetics, **thigh (80%) or calf**; marked edema, enhancement, and areas of necrosis. **Do not biopsy** (delays recovery, high complication rate).
@@ -412,4 +412,4 @@ Frond-like fatty proliferation of the synovium, usually in the **suprapatellar b
 
 ---
 
-← [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] →
+← [[MSK - Bone lesions organized by cell of origin|13.4 Bone lesions organized by cell of origin]] · [[Textbook/index|Contents]] · [[Textbook/13 Musculoskeletal/index|Chapter 13]] · [[MSK - Soft tissue tumors - Questions|Practice questions]] · [[MSK - Musculoskeletal infection|13.6 Musculoskeletal infection]] →

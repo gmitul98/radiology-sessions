@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-vascular]
 ---
 *Chapter 8 · Vascular — section 7 of 9*
 
-← [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Lower extremity vessels|8.8 Lower extremity vessels]] →
+← [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Upper extremity vessels - Questions|Practice questions]] · [[Vascular - Lower extremity vessels|8.8 Lower extremity vessels]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Upper extremity vessels|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Upper extremity vessels|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Upper extremity vessels - Questions|Question bank (1)]]
 
 > [!summary] If you remember nothing else
 > - **Name changes:** subclavian → **axillary at the lateral border of the first rib** → **brachial at the lower (lateral) border of teres major** → radial + ulnar at the radial head.
@@ -47,7 +47,7 @@ The anterior scalene, the middle scalene, and the first rib make a triangle at t
 > Sagittal drawing of the interscalene triangle: the brachial plexus and subclavian artery run between the anterior and middle scalene muscles; the subclavian vein lies in front of the anterior scalene, on the first rib. <span class="fig-src">Crack the Core, p. 308</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Testable relationship:** the subclavian **vein is anterior** to the anterior scalene; the subclavian **artery is posterior** to it (inside the triangle with the plexus). So the artery runs **behind** the vein. The sagittal plane is the best place to start when reading a brachial plexus MRI.
+> The subclavian **vein is anterior** to the anterior scalene; the subclavian **artery is posterior** to it (inside the triangle with the plexus). The sagittal plane is the best place to start when reading a brachial plexus MRI.
 
 ### Subclavian artery
 - The **right subclavian** arises from the **brachiocephalic trunk**; the **left subclavian** comes **directly off the arch**.
@@ -62,7 +62,7 @@ The anterior scalene, the middle scalene, and the first rib make a triangle at t
 > Arterial anatomy of the upper extremity: subclavian artery (with thyrocervical trunk and internal thoracic artery), axillary artery, brachial artery and deep brachial artery, ulnar recurrent and common interosseous arteries, and the radial and ulnar arteries continuing into the hand. <span class="fig-src">Core Radiology, p. 574</span>
 
 ### Axillary artery
-The axillary artery starts at the **lateral border of the first rib** and runs under the **pectoralis minor**, which divides it into three parts. A handy memory aid is that each part has as many branches as its number (1, 2, 3).
+The axillary artery starts at the **lateral border of the first rib** and runs under the **pectoralis minor**, which divides it into three parts. Each part has as many branches as its number (1, 2, 3).
 
 <div class="tbl-cap"><b>Table 71.1</b></div>
 
@@ -87,7 +87,7 @@ The axillary artery starts at the **lateral border of the first rib** and runs u
 > Where the names change: subclavian until the first rib, axillary from the first rib to the lower border of teres major, then brachial. <span class="fig-src">Crack the Core, p. 308</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"When does stuff become stuff" is the highest-yield upper extremity anatomy question.** Axillary begins at the **first rib**. Brachial begins at the lower border of **teres MAJOR** (not minor). Brachial bifurcates into radial and ulnar.
+> Axillary begins at the **first rib**. Brachial begins at the lower border of **teres MAJOR** (not minor). Brachial bifurcates into radial and ulnar.
 
 ### Telling the radial from the ulnar artery
 <div class="tbl-cap"><b>Table 71.2</b></div>
@@ -116,7 +116,7 @@ The **superficial palmar arch** (mostly ulnar) gives the common digital arteries
 > High origin of the radial artery from the upper arm; note the radial artery feeding the deep arch and the ulnar artery feeding the superficial arch. <span class="fig-src">Crack the Core, p. 309</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Superficial arch = ulnar, deep arch = radial**, and the **interosseous usually comes off the ulnar.** These three facts let you name the vessels on an arm angiogram.
+> **Superficial arch = ulnar, deep arch = radial**, and the **interosseous usually comes off the ulnar.**
 
 ---
 
@@ -130,7 +130,7 @@ The **superficial palmar arch** (mostly ulnar) gives the common digital arteries
 - **Deep veins** are paired **radial and ulnar veins** that run with the arteries and merge at the antecubital fossa into the **brachial veins**. The brachial vein becomes the **axillary vein** at the axilla, then the subclavian and brachiocephalic veins.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Cephalic = lateral (thumb side); basilic = medial.** Remember "the cephalic runs up the outside of the arm to the shoulder." This matters for fistula and PICC questions.
+> **Cephalic = lateral (thumb side); basilic = medial.**
 
 ---
 
@@ -208,8 +208,6 @@ The **most common form**, from mechanical compression of the brachial plexus.
 >
 > Hypothenar hammer syndrome: patient with cyanotic fingers. CTA 3D volume-rendered image shows a corkscrew ulnar artery at the hook of the hamate (yellow arrow) with abrupt cutoff of a digital artery (red arrow). <span class="fig-src">Core Radiology, p. 578</span>
 
-Crack the Core draws the three looks of the ulnar artery side by side:
-
 > [!figure] Figure 71.9
 > ![[CTC2 p334 d2.jpg|520]]
 >
@@ -226,14 +224,14 @@ Crack the Core draws the three looks of the ulnar artery side by side:
 > Hypothenar hammer: fusiform pseudoaneurysm of the ulnar artery at the hamate. <span class="fig-src">Crack the Core, p. 334</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Hand angiogram = HHS or Buerger.** Check the **ulnar artery first.** An ulnar artery **pseudoaneurysm is a slam dunk for HHS.** If the ulnar artery looks fine and the fingers are cut off, go with **Buerger**, especially with corkscrew collaterals. Careful: HHS can also occlude fingers (distal emboli), but the ulnar artery will be abnormal.
+> **Hand angiogram = HHS or Buerger.** Check the **ulnar artery first.** An ulnar artery **pseudoaneurysm = HHS.** If the ulnar artery looks fine and the fingers are cut off, go with **Buerger**, especially with corkscrew collaterals. HHS can also occlude fingers (distal emboli), but the ulnar artery will be abnormal.
 
 ### Buerger disease (thromboangiitis obliterans)
 A chronic **inflammatory, thrombotic arteritis** of **adult male smokers**. It hits the **legs most often** and the hands less often. Suspect it in a middle-aged man with claudication. **Treatment is stopping smoking.**
 - Angiography: **small-vessel occlusions** with distal **corkscrew collaterals**.
 
 > [!pearl] Pearl · Crack the Core
-> Buerger is more common in the legs but is **more often tested with a hand angiogram**: multiple digital occlusions with corkscrew collaterals, usually in more than one limb. **Buzzword: auto-amputation.**
+> Buerger is more common in the legs but is **classically shown on a hand angiogram**: multiple digital occlusions with corkscrew collaterals, usually in more than one limb. **Buzzword: auto-amputation.**
 
 ### Raynaud disease
 **Vasospasm of small arteries triggered by cold**, associated with **scleroderma** and other connective tissue diseases. Imaging shows decreased flow to the distal digital arteries that **improves with warming or a vasodilator**.
@@ -265,7 +263,7 @@ A chronic **inflammatory, thrombotic arteritis** of **adult male smokers**. It h
 ## 5. Vasculitis overview (CTC)
 *CTC pp. 335–339*
 
-All vasculitides look about the same on imaging: wall thickening, occlusions, dilations, and aneurysms. You tell them apart by **the patient's age and sex, and which vessels are hit**. They are grouped as large vessel, medium vessel, small vessel ANCA-positive, and small vessel ANCA-negative.
+All vasculitides look about the same on imaging: wall thickening, occlusions, dilations, and aneurysms. Distinguished by **the patient's age and sex, and which vessels are hit**. They are grouped as large vessel, medium vessel, small vessel ANCA-positive, and small vessel ANCA-negative.
 
 ### Large vessel
 The two big ones, **Takayasu arteritis** (young women, often Asian; the aorta and its branch origins, pulmonary arteries) and **giant cell arteritis** (older adults; the subclavian, axillary, and brachial "armpit" vessels and the temporal artery), are covered in full, with images and tips, in [[Vascular - Thoracic aorta#2. Inflammatory and infectious aortitis|Thoracic aorta]]. In the arm, location is the clue:
@@ -276,7 +274,7 @@ The two big ones, **Takayasu arteritis** (young women, often Asian; the aorta an
 > Location strategy for upper-chest vessel disease: central (aortic arch and great vessel origins) = Takayasu; mid-clavicle (thoracic outlet) = TOS; armpit (axillary/brachial) = giant cell arteritis. <span class="fig-src">Crack the Core, p. 336</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship by location:** **central = Takayasu, mid-clavicle = thoracic outlet syndrome, armpit = giant cell.** Think of the armpit as the area that crutches press on.
+> **By location:** **central = Takayasu, mid-clavicle = thoracic outlet syndrome, armpit = giant cell.**
 
 **Cogan syndrome.** A rare large vessel vasculitis of children and young adults with **eye and ear symptoms** (optic neuritis, uveitis, Ménière-like hearing and balance problems) ± aortitis. Those with aortitis do worse.
 
@@ -292,13 +290,13 @@ The two big ones, **Takayasu arteritis** (young women, often Asian; the aorta an
 
 ### Small vessel, ANCA negative
 - **Henoch-Schönlein purpura (HSP):** the **most common vasculitis in children** (ages 4–11). GI symptoms are most common; it is a lead point for **intussusception**. Shown as an ultrasound **target/doughnut sign** or **massive scrotal skin edema**; less often multifocal bowel wall thickening or thumbprinting.
-- **Behçet disease:** **oral and genital ulcers**, classically Turkish descent. Expect the question to be a **pulmonary artery aneurysm**.
+- **Behçet disease:** **oral and genital ulcers**, classically Turkish descent. Classic finding: **pulmonary artery aneurysm**.
 - **Buerger disease:** see above.
 
 ### Summary table
 <div class="tbl-cap"><b>Table 71.6</b></div>
 
-| Vasculitis | Vessel size | Classic patient | How they'll show it |
+| Vasculitis | Vessel size | Classic patient | Classic imaging |
 | --- | --- | --- | --- |
 | **Takayasu** | Large | **Young Asian woman** | Thick-walled aorta, branch occlusions, pulmonary artery pruning |
 | **Giant cell** | Large | Older adult (70–80) | **Armpit vessels** (subclavian/axillary/brachial); thick temporal artery on US |
@@ -340,4 +338,4 @@ Infectious aortitis and mycotic aneurysm are covered in [[Vascular - Thoracic ao
 
 ---
 
-← [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Lower extremity vessels|8.8 Lower extremity vessels]] →
+← [[Vascular - Mesenteric and pelvic vessels|8.6 Mesenteric and pelvic vessels]] · [[Textbook/index|Contents]] · [[Textbook/08 Vascular/index|Chapter 8]] · [[Vascular - Upper extremity vessels - Questions|Practice questions]] · [[Vascular - Lower extremity vessels|8.8 Lower extremity vessels]] →

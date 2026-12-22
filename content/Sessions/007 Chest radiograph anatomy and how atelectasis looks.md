@@ -7,134 +7,113 @@ id: M001
 system: Thoracic
 topics: ["Lung anatomy on the chest radiograph", "Atelectasis mechanisms and signs"]
 parts: [B709, B710]
-minutes: 14
+minutes: 11
 knowledge: "[[Thoracic - Introductory concepts]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Chest radiograph anatomy and how atelectasis looks
+# Chest: Radiograph anatomy, atelectasis
 
-⏱ about 14 minutes · Session 7 of 398 · Tue Dec 15, 2026 · Full notes: [[Thoracic - Introductory concepts#1. Lung anatomy on the chest radiograph|Lung anatomy]] · [[Thoracic - Introductory concepts#2. Atelectasis mechanisms and signs|Atelectasis mechanisms]]
+Session 7 of 398 · Tue Dec 15, 2026 · ~11 min · Notes: [[Thoracic - Introductory concepts#1. Lung anatomy on the chest radiograph|Lung anatomy]] · [[Thoracic - Introductory concepts#2. Atelectasis mechanisms and signs|Atelectasis mechanisms]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
-
----
-
-These sections teach anatomy and mechanisms with diagrams rather than a single case, so there is no unknown today.
-
-## The one idea (about 1 min)
-
-**Know what normally sits where, then notice what has moved.** Most plain-film anatomy questions are about spotting the one landmark out of place. Atelectasis is the commonest reason landmarks move: it is **lost volume**, so fissures, hila and the diaphragm are pulled **toward** the shrinking lung, the opposite of what a pneumonia does.
-
-> [!tip] Crack the Core
-> **"Left in the back."** The right pulmonary artery passes in front of the right main bronchus; the left one hooks up and over the left main bronchus. A classic question is simply to point to the left upper lobe bronchus on the lateral.
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Lung anatomy on the chest radiograph (about 3 min)
+## Lung anatomy on the radiograph
 
-Anchor four facts:
-
-- **Segments:** right **10** (3-2-5), left **8** (4-4). The left loses two by fusion: **apicoposterior** in the upper lobe and **anteromedial** in the lower lobe.
-- **Fissures:** the **minor** fissure shows on both views; the **major** fissures only on the lateral, where the **right one lies in front of the left**.
-- **Hila:** the **left hilum sits about 1 cm higher** than the right, because the left pulmonary artery arches over the left main bronchus.
-- **Lateral view:** the round **"dark hole"** is the **left upper lobe bronchus** seen end-on.
+- Segments: right **10** (3-2-5), left **8** (4-4)
+- Left fusions: **apicoposterior** (LUL), **anteromedial** basal (LLL)
+- Minor fissure: frontal + lateral; major fissures: lateral only; **right major anterior to left**
+- **Left hilum ~1 cm higher** (left PA arches over left main bronchus)
+- Lateral: **"dark hole"** = LUL bronchus end-on
 
 > [!tip] Crack the Core
-> On the frontal film, **"the horizon is in the back"**: the horizontal ribs are the posterior ones; the sloping, fainter ones are anterior.
+> "Left in the back": right PA anterior to right main bronchus; left PA over and behind left main bronchus; point to LUL bronchus on lateral = classic question
 
-### Variants worth knowing
+> [!tip] Crack the Core
+> "Horizon is in the back": horizontal ribs = posterior; sloping, fainter = anterior
 
-- **Tracheal ("pig") bronchus:** a right upper lobe bronchus coming straight off the trachea above the carina; can cause **recurrent RUL pneumonia in a child**.
-- **Cardiac bronchus:** comes off the medial bronchus intermedius; the **only true supernumerary** bronchus.
-- **Azygos fissure:** cuts off part of the apical right upper lobe; it has **four pleural layers** (two parietal, two visceral).
-- **Pulmonary veins:** the commonest extra vein drains the **right middle lobe**; a **common left ostium** must be reported before lobectomy.
+**Variants**
+
+- **Tracheal (pig) bronchus**: RUL bronchus off trachea above carina → recurrent RUL pneumonia in child
+- **Cardiac bronchus**: off medial bronchus intermedius; only true supernumerary bronchus
+- **Azygos fissure**: cuts off part of apical RUL; **4 pleural layers** (2 parietal, 2 visceral)
+- Pulmonary veins: commonest supernumerary = **RML vein**; **common left ostium** → report pre-lobectomy
 
 ---
 
-## Atelectasis: mechanisms and signs (about 3 min)
+## Atelectasis: mechanisms and signs
 
-When a lobe loses volume, those landmarks shift.
-
-**Direct signs** (from the collapsed lung itself):
-- **Displaced fissure**, the most dependable sign.
-- **Crowded vessels and bronchi**, one of the earliest.
-- The plate-like or triangular opacity.
-
-**Indirect signs** (the neighbors adjusting): a raised hemidiaphragm, hilar shift, mediastinal shift toward the collapse, crowded ribs, and overinflation of the remaining lobes.
+- Atelectasis = volume loss → landmarks pulled toward it
+- **Direct**: displaced fissure (most reliable); crowded vessels/bronchi (early); plate/triangular opacity
+- **Indirect**: raised hemidiaphragm, hilar shift, mediastinal shift toward, rib crowding, compensatory overinflation
 
 > [!tip] Crack the Core
-> **Pneumonia pushes, atelectasis pulls.** Also testable: **acute** collapse favors **diaphragm and mediastinal shift**, whereas **chronic** collapse favors **compensatory overinflation** of the rest of the lung.
+> Pneumonia pushes, atelectasis pulls; acute → diaphragm/mediastinal shift; chronic → compensatory overinflation
 
-Obstructive collapse points to remember:
-- It happens **faster on supplemental oxygen**, which is absorbed more quickly than nitrogen.
-- In a **child** with an aspirated foreign body, the side is often **hyperexpanded** (ball-valve), not collapsed.
-- Plate-like subsegmental bands are small-airway mucus plugs, common after surgery.
+**Obstructive collapse**
 
-### The pair people mix up, atelectasis vs pneumonia
+- Faster on supplemental O₂ (absorbed faster than N₂)
+- Child + aspirated FB → often **hyperexpanded** (ball-valve)
+- Plate-like subsegmental = small-airway mucus; common post-op
 
 ![[CTC1 p52 d1.jpg|520]]
 
-Left: the collapsed lung is the white shadow. Middle: pneumonia fills the lobe without losing volume and can push structures away. Right: collapse pulls the hilum up and tents the diaphragm. *Image: Crack the Core Vol 1, p. 52.*
+- Left: collapsed lung = shadow; middle: pneumonia pushes; right: collapse pulls (hilum up, diaphragm tents)
+
+*CTC1 p52*
 
 | | Atelectasis | Pneumonia |
 | --- | --- | --- |
-| Volume | Lost | Normal or increased |
-| Fissures | Pulled toward the opacity | Normal or bowed out |
+| Volume | Lost | Normal/increased |
+| Fissures | Toward opacity | Normal/bowed away |
 | Air bronchograms | Absent with central obstruction | Common |
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: lateral film landmarks
 
-Cover the right two columns and name it, then check.
-
-### Landmarks on the lateral film
-
-| Image | Landmark | What gives it away |
+| Image | Landmark | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p47 d1.jpg\|240]] | **Left upper lobe bronchus ("dark hole")** | A round lucency at the hilum; right PA in front (R), left PA arching behind (L). |
-| ![[CTC1 p47 d2.jpg\|240]] | **Retrotracheal (Raider) triangle** | Dark triangle behind the trachea and above the arch, in front of the spine. It should be black. |
-| ![[CTC1 p47 d3.jpg\|240]] | **Aberrant right subclavian artery** | Last branch off the arch, crossing **behind** the esophagus and trachea; fills the Raider triangle. |
-| ![[CTC1 p46 d1.jpg\|240]] | **Right vs left hemidiaphragm** | The **left** has the **stomach bubble** under it and **fades out in front** where the heart sits; the right runs all the way forward and is usually higher. |
-| ![[CTC1 p46 d3.jpg\|240]] | **Right vs left ribs** | The **right ribs look bigger** and more posterior, because they are farther from the detector and magnified. |
+| ![[CTC1 p47 d1.jpg\|240]] | **LUL bronchus ("dark hole")** | Round hilar lucency; right PA anterior (R), left PA behind (L) |
+| ![[CTC1 p47 d2.jpg\|240]] | **Raider (retrotracheal) triangle** | Behind trachea, above arch, anterior to spine; should be black |
+| ![[CTC1 p47 d3.jpg\|240]] | **Aberrant right subclavian** | Last arch branch, behind esophagus/trachea → fills Raider triangle |
+| ![[CTC1 p46 d1.jpg\|240]] | **Right vs left hemidiaphragm** | Left: stomach bubble, lost anteriorly under heart; right: seen to front, usually higher |
+| ![[CTC1 p46 d3.jpg\|240]] | **Right vs left ribs** | Right larger, more posterior (farther from detector, magnified) |
 
-*Images: Crack the Core Vol 1, pp. 46–47.*
+*CTC1 pp46–47*
 
-### Four mechanisms of atelectasis
+## Lookalikes: atelectasis mechanisms
 
-| Image | Mechanism | What gives it away |
+| Image | Mechanism | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p51 d1.jpg\|240]] | **Obstructive (resorptive)** | A blocked bronchus: a **peripheral** plug gives a small plate, a **central** one collapses the whole lung. Tumor, mucus plug, foreign body. |
-| — | **Relaxation (passive)** | Lung relaxes beside something taking up room: **pleural effusion** (classic), pneumothorax, mass, bleb, hiatal hernia. |
-| — | **Adhesive** | **Surfactant** is missing, so alveoli collapse: neonatal RDS, ARDS, pulmonary embolism. |
-| — | **Cicatricial** | **Scar** shrinks the lung: **TB** (classic), radiation, any fibrosis. |
+| ![[CTC1 p51 d1.jpg\|240]] | **Obstructive (resorptive)** | Peripheral plug → plate; central → whole lung; tumor, mucus, FB |
+| — | **Relaxation (passive)** | Adjacent space-occupier: effusion (classic), PTX, mass, bleb, hiatal hernia |
+| — | **Adhesive** | Surfactant deficiency: neonatal RDS, ARDS, PE |
+| — | **Cicatricial** | Fibrosis: TB (classic), radiation |
 
-*Image: Crack the Core Vol 1, p. 51.*
+*CTC1 p51*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- On the lateral radiograph, the space behind the trachea and above the arch is filled with soft tissue. What is the multiple-choice answer?
-> **Aberrant right subclavian artery**, which runs behind the esophagus and trachea (in practice, goiter and Zenker diverticulum also do this).
+> [!question]- Soft tissue fills retrotracheal space above arch on lateral. MCQ answer?
+> Aberrant right subclavian (real life: also goiter, Zenker)
 
-> [!question]- A child keeps getting right upper lobe pneumonia, and CT shows a bronchus arising from the trachea above the carina. What is it?
-> **Tracheal (pig) bronchus** feeding the right upper lobe.
+> [!question]- Child, recurrent RUL pneumonia, bronchus off trachea above carina?
+> Tracheal (pig) bronchus
 
-> [!question]- How many segments does each lung have, and why does the left have fewer?
-> **Right 10, left 8**; the left upper lobe has a fused apicoposterior segment and the left lower lobe a fused anteromedial basal segment.
+> [!question]- Segments per lung; why fewer on left?
+> R 10, L 8; fused apicoposterior (LUL) + anteromedial basal (LLL)
 
-> [!question]- Which atelectasis mechanism is linked to surfactant deficiency?
-> **Adhesive**, as in neonatal RDS, ARDS and PE.
+> [!question]- Atelectasis mechanism tied to surfactant deficiency?
+> Adhesive (RDS, ARDS, PE)
 
-> [!question]- A lobe is dense with no air bronchograms, and the fissure and hilum are pulled toward it. Central obstruction or compression?
-> **Central obstruction**; filled bronchi hide air bronchograms, whereas compressive collapse can keep them.
+> [!question]- Dense lobe, no air bronchograms, fissure/hilum pulled toward. Obstruction or compression?
+> Central obstruction (compressive can keep air bronchograms)
 
-> [!question]- A toddler inhaled a peanut. Why might the affected lung look bigger rather than smaller?
-> **Ball-valve air trapping**: air gets in past the foreign body but can't get out.
-
----
-
-Want more? Read the full [[Thoracic - Introductory concepts#1. Lung anatomy on the chest radiograph|anatomy section]], including the [[Thoracic - Introductory concepts#Mediastinal compartments|mediastinal compartments]], and the [[Thoracic - Introductory concepts#2. Atelectasis mechanisms and signs|mechanisms section]], then go on to [[Thoracic - Introductory concepts#3. Lobar atelectasis|lobar atelectasis]].
+> [!question]- Toddler inhaled peanut; why might lung look bigger?
+> Ball-valve air trapping

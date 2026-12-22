@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 7 of 18*
 
-← [[GU - Male genitourinary system|3.6 Male genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] →
+← [[GU - Male genitourinary system|3.6 Male genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - MRI of the prostate - Questions|Practice questions]] · [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#MRI of the prostate|Core Rad]] · [[Catalog/CTC1 - Reproductive#8 Prostate|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#MRI of the prostate|Core Rad]] · [[Catalog/CTC1 - Reproductive#8 Prostate|CTC]] · Questions: [[GU - MRI of the prostate - Questions|Question bank (12)]]
 
 > [!summary] If you remember nothing else
 > - **Peripheral zone = bright on T2 and where most cancer lives (~70%). Transition zone = where BPH lives.**
@@ -58,7 +58,7 @@ The TZ and CZ together are called the **central gland**. In young men the centra
 > Axial T2 prostate: the dark, nodular central gland (where BPH lives) in front of the bright peripheral zone (where cancer lives). <span class="fig-src">Crack the Core, p. 431</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Where adenocarcinoma arises: peripheral zone ~70%, transition zone ~20%, central zone ~10%.** Don't confuse "zones" with "glands": swapping those words is a classic multiple-choice trick.
+> **Where adenocarcinoma arises: peripheral zone ~70%, transition zone ~20%, central zone ~10%.** Don't confuse "zones" with "glands."
 
 *The books disagree on the number: Core Radiology's text says 90% of cancers arise in the peripheral zone, but its own anatomy diagram and Crack the Core both say 70%. About 70% is the standard teaching.*
 
@@ -149,7 +149,7 @@ On MRI, BPH nodules are in the **transition zone** and are **heterogeneous on T2
 - **The main job of MRI is to separate surgical from non-surgical disease.** Cancer confined to the gland (**T2**) can be treated with **radical prostatectomy**. Cancer outside the gland is usually treated with **androgen deprivation and radiation**.
 
 > [!pearl] Pearl · Crack the Core
-> **Grade, score, and group are different, and the difference is fair game.** Grade = one pattern (1–5). Score = the sum of the two most common patterns, most common first (3+4 = 7). **Grade group** (1–5) fixes the "which 7?" problem: **3+4 = group 2, 4+3 = group 3** (more of the bad pattern).
+> **Grade, score, and group are different.** Grade = one pattern (1–5). Score = the sum of the two most common patterns, most common first (3+4 = 7). **Grade group** (1–5) fixes the "which 7?" problem: **3+4 = group 2, 4+3 = group 3** (more of the bad pattern).
 
 > [!nextstep] Next step · Crack the Core
 > **PSA numbers:** normal <4; low risk <10; high risk >20. After prostatectomy it should be zero, and **0.2 means recurrence**; after radiation, a rise of 2.0 above the post-treatment nadir signals recurrence. **A PSA under 20 makes bone metastases unlikely.** Bone scan is the test for (blastic, vertebral) bone metastases.
@@ -168,7 +168,7 @@ DWI is usually read by eye rather than by ADC number. **MR spectroscopy** shows 
 > Peripheral zone cancer on three sequences: dark on T2 (left, arrow), restricted diffusion (middle; the book labels it "dark on ADC," but the panel shown is bright, so it is the high b-value DWI image), and early enhancement on the dynamic post-contrast image (right). <span class="fig-src">Crack the Core, p. 432</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Prostate cancer is dark on T2, dark on ADC, and enhances early then washes out** (a type 3 curve, just like a breast cancer).
+> **Prostate cancer is dark on T2, dark on ADC, and enhances early then washes out** (a type 3 curve).
 
 ### Why MRI misses some cancers
 - **Low-grade cancers (Gleason <7)** often don't show.
@@ -208,7 +208,7 @@ Crack the Core's working definition: **Gleason score ≥7**, tumor volume **>0.5
 - **4:** likely
 - **5:** highly likely
 
-It uses three sequences: **T2**, **DWI/ADC**, and **dynamic contrast enhancement (DCE)**. Which one is "in charge" depends on the zone:
+It uses three sequences: **T2**, **DWI/ADC**, and **dynamic contrast enhancement (DCE)**. The dominant sequence depends on the zone:
 
 - **Peripheral zone: DWI/ADC is dominant**, checked against T2. Measure PZ lesions on **ADC**.
 - **Transition zone: T2 is dominant**, checked against DWI. Measure TZ lesions on **T2**.
@@ -248,7 +248,7 @@ Prostate cancer uses **TNM**:
 MRI can help with N and M, but **CT or PET/CT** is more commonly used for nodes. With a high PSA or suspected metastases, a **bone scan** looks for blastic bone metastases.
 
 > [!nextstep] Next step · Crack the Core
-> **The main thing to know is T2 vs T3**: tumor **touching the capsule without a bulge** is still confined (T2); **a bulging capsule or frank extension** is T3a. Extracapsular extension is the single most important factor for treatment, and urologists especially want to know about seminal vesicle and neurovascular bundle invasion.
+> **T2 vs T3:** tumor **touching the capsule without a bulge** is still confined (T2); **a bulging capsule or frank extension** is T3a. Extracapsular extension is the single most important factor for treatment, and urologists especially want to know about seminal vesicle and neurovascular bundle invasion.
 
 <div class="tbl-cap"><b>Table 27.5</b></div>
 
@@ -313,4 +313,4 @@ Here the tumor has replaced most of the peripheral zone, grown out of the gland,
 
 ---
 
-← [[GU - Male genitourinary system|3.6 Male genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] →
+← [[GU - Male genitourinary system|3.6 Male genitourinary system]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - MRI of the prostate - Questions|Practice questions]] · [[GU - Scrotum and testicle|3.8 Scrotum and testicle]] →

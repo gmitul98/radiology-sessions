@@ -7,169 +7,143 @@ id: M013
 system: Thoracic
 topics: ["Pulmonary lymphoma and other mimics", "How lung cancer presents on imaging"]
 parts: [B716, B717]
-minutes: 13
+minutes: 9
 knowledge: "[[Thoracic - Lung cancer]]"
 done: false
 tags: [radiology/session, radiology/thoracic]
 ---
 
-# Chest: Pulmonary lymphoma, cancer mimics and how lung cancer presents
+# Chest: Pulmonary lymphoma, mimics, presentations of lung cancer
 
-⏱ about 13 minutes · Session 173 of 398 · Fri Aug 13, 2027 · Full notes: [[Thoracic - Lung cancer#6. Pulmonary lymphoma and other mimics|Lymphoma and mimics]] · [[Thoracic - Lung cancer#7. How lung cancer presents on imaging|Presentations of lung cancer]]
+Session 173 of 398 · Fri Aug 13, 2027 · ~9 min · Notes: [[Thoracic - Lung cancer#6. Pulmonary lymphoma and other mimics|Lymphoma and mimics]] · [[Thoracic - Lung cancer#7. How lung cancer presents on imaging|Presentations of lung cancer]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case
+## Unknowns
 
-### Case 1
-
-Seven months after a bilateral lung transplant, a routine surveillance CT is performed. The patient feels well.
+**Case 1.** Axial CT, 7 months after bilateral lung transplant.
 
 ![[CR p40 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the finding?
-2. What is the leading diagnosis in this setting?
-3. What virus is it linked to?
+Finding? Leading Dx? Linked virus?
 
-> [!success]- Answer (tap to open)
-> **Post-transplant lymphoproliferative disorder (PTLD).**
-> 1. A **new, smooth, round nodule** in the right lower lobe (arrow).
-> 2. **PTLD.** A new lung nodule in the first year after a transplant is PTLD until you prove otherwise. Biopsy confirmed it here.
-> 3. **EBV.** PTLD is an EBV-driven B-cell lymphoma. Besides nodules (sometimes with a halo), it can give patchy consolidation, septal thickening, and enlarged nodes.
+> [!success]- Answer
+> **PTLD**
+> - New well-defined RLL nodule (arrow); biopsy-proven
+> - New nodule in first year post transplant = PTLD until proven otherwise
+> - **EBV**-related B-cell lymphoma
+> - Other looks: halo nodules, patchy consolidation, septal thickening, nodes
 >
-> *Image: Core Radiology 2e, p. 40*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/diffuse-large-b-cell-lymphoma-post-lung-transplant)
+> *CR 2e p40* · [Radiopaedia](https://radiopaedia.org/cases/diffuse-large-b-cell-lymphoma-post-lung-transplant)
 
-### Case 2
-
-A 60-year-old smoker has right shoulder pain that radiates down the inner arm, and a droopy right eyelid. Frontal radiograph:
+**Case 2.** Frontal chest radiograph.
 
 ![[CR p42 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. Where is the abnormality?
-2. What is the diagnosis, and what syndrome explains the eyelid?
-3. Which test best shows whether it is resectable?
+Where? Dx and associated syndrome? Best staging test?
 
-> [!success]- Answer (tap to open)
-> **Superior sulcus (Pancoast) tumor of the right apex.**
-> 1. The **right apex** is just slightly whiter than the left (arrow). That subtle density, or uneven apical pleural thickening, may be all you get on a radiograph.
-> 2. A lung cancer at the apex that involves the **sympathetic chain** gives **Horner syndrome** (ptosis, miosis, anhidrosis), plus shoulder pain and C8–T2 nerve root symptoms. CT makes it obvious:
+> [!success]- Answer
+> **Superior sulcus (Pancoast) tumor, R apex**
+> - Barely perceptible R apical opacity (arrow); ± asymmetric apical pleural thickening
+> - CT: apical mass encasing vessels, effacing superior mediastinal fat (arrows):
 >
 > ![[CR p42 fig1.jpg|420]]
 >
-> The apical mass (arrows) surrounds the vessels and fills the fat at the top of the mediastinum.
-> 3. **MRI**, because it shows the **brachial plexus**. Involvement at C8 or above, more than half of a vertebral body, the spinal canal, the phrenic nerve, or distant metastases usually rule out surgery.
+> - Sympathetic chain → **Horner** (ptosis, miosis, anhidrosis); shoulder pain; C8–T2 radiculopathy
+> - Staging: **MRI** (brachial plexus)
+> - Unresectable: plexus at **C8 or above**, >50% vertebral body, canal, phrenic nerve, distant mets
 >
-> *Images: Core Radiology 2e, p. 42*
+> *CR 2e p42*
 
 ---
 
-## The one idea (about 1 min)
+## Pulmonary lymphoma and other mimics
 
-Lung cancer is often **not a nice round nodule**, and not every chest "cancer" is a carcinoma. It can show up as lobar collapse, a pneumonia that never clears, a hilar mass, apical thickening, lymphangitic spread, or an effusion; and **lymphoma** can produce the same chronic consolidation or nodules. Train yourself to ask "could this be cancer?" whenever a pattern **persists** or **doesn't fit**, and for lymphoma ask whether the **mediastinal nodes** come along.
-
-> [!tip] Crack the Core
-> Non-Hodgkin lymphoma is far more common, but a patient who has **Hodgkin** is **more likely to have lung involvement**, and it arrives together with mediastinal nodes.
-
----
-
-## Pulmonary lymphoma and other mimics (about 3 min)
-
-Lymphoma in the lung usually looks like **consolidation or nodules that don't behave like infection**.
-
-- **Primary** pulmonary lymphoma (mostly **MALT**) stays in the lung with **no nodes**: dense, mass-like consolidation with air bronchograms.
-- **Secondary Hodgkin** almost always brings chest nodes with it, since it spreads from node to node.
-- **Secondary non-Hodgkin** can involve the lung alone.
-- **PTLD:** a new nodule in the first year after a transplant (Case 1).
-
-### In AIDS
-
-- **Kaposi sarcoma (CD4 under 200):** **flame-shaped perihilar** opacities, bronchial wall thickening, bloody effusions. Patients often look clinically better than their films.
-- **AIDS-related lymphoma (CD4 under 100):** **multiple peripheral nodules** 1–5 cm, with effusions and nodes.
-
-The nuclear medicine trick separates them. Both take up **thallium**. Only **lymphoma** takes up **gallium**. Infection flips it: gallium positive and thallium negative.
+- **Primary** (mostly **MALT**): mass-like consolidation + air bronchograms, lung only, **no mediastinal nodes**
+- **Secondary** much more common
+  - **Hodgkin**: lung almost always **with** chest nodes (contiguous spread); can cavitate
+  - **NHL**: lung can be involved alone
+- **PTLD**: new nodule(s) within 1st year post transplant; late (>1 y) more aggressive
 
 > [!tip] Crack the Core
-> **Thallium yes, gallium no = Kaposi. Both yes = lymphoma.** And Kaposi patients often look clinically better than their films.
+> NHL far more common, but Hodgkin pt more likely to have lung involvement, with mediastinal nodes
 
----
-
-## How lung cancer presents on imaging (about 3 min)
-
-Now the many faces of carcinoma itself.
-
-- **Hilar mass:** typical of squamous and small cell, or nodal spread.
-- **Lobar or segmental collapse:** a central tumor blocks the bronchus, often with **obstructive pneumonia** behind it.
-- **Consolidation:** adenocarcinoma that looks exactly like pneumonia but persists with a normal white count.
-- **Superior sulcus tumor:** apical density or pleural thickening, shoulder pain and Horner syndrome (Case 2).
-- **Lymphangitic carcinomatosis:** septal thickening, often **one-sided**; lung cancer itself is the most common cause of one-sided disease.
-- **Hematogenous metastases:** many smooth nodules, **random** and **lower-lobe** predominant, often with a **feeding vessel**. Cannonballs suggest renal cell or choriocarcinoma.
-
-> [!tip] Crack the Core
-> **Shoulder pain in the question stem is the giveaway for a superior sulcus tumor.** Then the answer to "best staging test" is **MRI**.
-
-> [!tip] Crack the Core
-> **Two separate collapsed areas that one endobronchial lesion can't explain** make a benign cause much more likely. A **single** collapsed lobe in an adult smoker needs a look for a central tumor.
-
-### Not every effusion is malignant
-
-An effusion in a lung cancer patient may come from blocked lymphatics, not tumor cells. Only a **malignant** effusion counts as **M1a** and ends the hope of curative surgery, so the fluid needs **cytology**.
-
----
-
-## Lookalikes (about 3 min)
-
-### Chronic consolidation and nodules
-
-Cover the right two columns and name the entity, then check.
-
-| Image | Diagnosis | What gives it away |
+| | Kaposi sarcoma | AIDS lymphoma |
 | --- | --- | --- |
-| ![[CR p40 fig1.jpg\|240]] | **Primary pulmonary (MALT) lymphoma** | Dense, mass-like consolidation with air bronchograms (arrow), **confined to the lung, no mediastinal nodes**. |
-| ![[CR p37 fig2.jpg\|240]] | **Consolidative adenocarcinoma** | Looks almost the same: persistent consolidation with air bronchograms. Both sit on the "pneumonia that won't clear" list. |
-| — | **Kaposi sarcoma (AIDS, CD4 <200)** | **Flame-shaped perihilar** opacities, bronchial wall thickening, bloody effusions. |
-| — | **AIDS-related lymphoma (CD4 <100)** | **Multiple peripheral nodules** 1–5 cm, with effusions and nodes. |
+| CD4 | <200 | <100 |
+| Look | **Flame-shaped perihilar**, bronchial wall thickening, bloody effusions | **Multiple peripheral nodules** 1–5 cm, effusion, nodes |
+| Thallium | + | + |
+| **Gallium** | **−** | **+** |
 
-*Images: Core Radiology 2e, pp. 37, 40.*
+- Infection: gallium +, thallium −
 
-### Other faces of lung cancer
+> [!tip] Crack the Core
+> Thallium +, gallium − = **Kaposi**; both + = **lymphoma**. Kaposi pts look clinically better than their films
 
-| Image | Presentation | What gives it away |
+---
+
+## How lung cancer presents on imaging
+
+- **Hilar mass**: squamous, small cell, or nodal spread
+- **Lobar/segmental collapse**: central obstruction ± **obstructive pneumonia**
+- **Consolidation**: adenocarcinoma; persists, normal WBC
+- **Superior sulcus tumor**: apical density/pleural thickening, shoulder pain, Horner
+- **Lymphangitic carcinomatosis**: smooth/nodular septal thickening, often **unilateral**; lung cancer = most common cause of unilateral; lobule not distorted
+- **Hematogenous mets**: multiple smooth nodules, **random**, **lower lobe**; cannonballs → RCC, choriocarcinoma; **feeding vessel** → mets or septic emboli
+- **Effusion**: only **malignant** (cytology +) = **M1a** → no curative surgery
+
+> [!tip] Crack the Core
+> "Shoulder pain" in stem → superior sulcus tumor → stage with **MRI**
+
+> [!tip] Crack the Core
+> Two collapses not explained by one endobronchial lesion → benign more likely. Single collapsed lobe in adult smoker → look for central tumor
+
+- CR: superior sulcus tumor = T3; CTC: T3 if T1–T2 roots, T4 if C8+ / vertebral body / canal / subclavian vessels
+
+---
+
+## Lookalikes: chronic consolidation and nodules
+
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p41 fig1.jpg\|240]] | **Hilar mass** | Right paramediastinal opacity that keeps the right heart border sharp (left); CT shows a large right infrahilar mass. |
-| ![[CR p42 fig3.jpg\|240]] | **Lymphangitic carcinomatosis** | **Nodular, asymmetric septal thickening** on one side only; the other lung is clear. |
-| — | **Lobar or segmental collapse** | A central tumor blocks the bronchus, often with obstructive pneumonia. |
-| — | **Hematogenous metastases** | Many smooth nodules, **random** and **lower-lobe** predominant. |
+| ![[CR p40 fig1.jpg\|240]] | **Primary MALT lymphoma** | Dense consolidation + air bronchograms (arrow); no mediastinal nodes |
+| ![[CR p37 fig2.jpg\|240]] | **Consolidative adenocarcinoma** | Nearly identical; persistent consolidation, air bronchograms |
+| — | **Kaposi (CD4 <200)** | Flame-shaped perihilar, bloody effusion |
+| — | **AIDS lymphoma (CD4 <100)** | Multiple peripheral nodules 1–5 cm |
 
-*Images: Core Radiology 2e, pp. 41–42.*
+*CR 2e pp37, 40*
 
----
+## Lookalikes: faces of lung cancer
 
-## Check yourself (about 2 min)
+| Image | Presentation | Discriminator |
+| --- | --- | --- |
+| ![[CR p41 fig1.jpg\|240]] | **Hilar mass** | R paramediastinal opacity, R heart border preserved; CT large R infrahilar mass |
+| ![[CR p42 fig3.jpg\|240]] | **Lymphangitic carcinomatosis** | Nodular asymmetric septal thickening, one lung; other clear |
+| — | **Lobar collapse** | Central obstruction ± obstructive pneumonia |
+| — | **Hematogenous mets** | Random, lower-lobe smooth nodules |
 
-> [!question]- An AIDS patient (CD4 120) has flame-shaped perihilar opacities and a bloody pleural effusion. Thallium is positive, gallium negative. Diagnosis?
-> **Kaposi sarcoma.** Lymphoma would light up on gallium as well.
-
-> [!question]- Mass-like consolidation with air bronchograms has persisted for 6 months; there are no enlarged mediastinal nodes. Name two neoplastic causes.
-> **MALT lymphoma and invasive mucinous adenocarcinoma.** Both cause chronic consolidation that mimics pneumonia.
-
-> [!question]- Lung nodules in a lymphoma patient, but the mediastinum is clear. Hodgkin or non-Hodgkin is more likely?
-> **Non-Hodgkin.** Hodgkin in the lung almost always comes with chest nodes, since it spreads from node to node.
-
-> [!question]- A patient with head and neck squamous cell carcinoma has a new solitary lung nodule. Metastasis or new primary is more likely?
-> **New lung primary.** The two cancers share risk factors, so a second primary beats a metastasis.
-
-> [!question]- A CT question shows a vessel running straight into each of several nodules. What two diagnoses does that suggest?
-> **Hematogenous metastases or septic emboli** (feeding vessel sign).
-
-> [!question]- Smooth septal thickening in one lung only, in a patient with known lung cancer. Edema or tumor?
-> **Lymphangitic carcinomatosis.** One-sided septal thickening without distortion of the lobules points to tumor in the lymphatics.
+*CR 2e pp41–42*
 
 ---
 
-Want more? Read the full [[Thoracic - Lung cancer#6. Pulmonary lymphoma and other mimics|lymphoma and mimics section]], including the NHL vs Hodgkin table, and the [[Thoracic - Lung cancer#7. How lung cancer presents on imaging|presentations section]], then compare with [[Thoracic - Patterns of lung disease#3. Interlobular septal thickening and crazy paving|septal thickening patterns]].
+## Check yourself
+
+> [!question]- AIDS (CD4 120): flame-shaped perihilar opacities, bloody effusion; thallium +, gallium −?
+> Kaposi sarcoma
+
+> [!question]- 6-month mass-like consolidation with air bronchograms, no nodes. Two neoplasms?
+> MALT lymphoma, invasive mucinous adenocarcinoma
+
+> [!question]- Lymphoma pt, lung nodules, clear mediastinum. Hodgkin or NHL?
+> NHL
+
+> [!question]- H&N SCC pt, new solitary lung nodule. Met or new primary?
+> New lung primary (shared risk factors)
+
+> [!question]- Vessel leading into each of several nodules?
+> Hematogenous mets or septic emboli
+
+> [!question]- Known lung cancer, one-sided septal thickening, lobules not distorted?
+> Lymphangitic carcinomatosis

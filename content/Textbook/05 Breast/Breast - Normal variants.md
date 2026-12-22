@@ -51,7 +51,7 @@ The main differential is a **medial breast mass**. The characteristic shape plus
 > Sternalis: a small posteromedial density at the chest wall on the CC view (arrow, first image) that is not seen on the MLO (second image). Axial CT (third image) confirms a muscle anterior to the pectoralis beside the sternum (arrow). <span class="fig-src">Crack the Core, p. 457</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Sternalis = Aunt Minnie. Only on the CC, never on the MLO.** The point of the question is to recognize it and **not biopsy it**. In real life, find it on old priors or on a chest CT.
+> **Sternalis: only on the CC, never on the MLO.** **Don't biopsy it.** Confirm on old priors or chest CT.
 
 <div class="tbl-cap"><b>Table 42.1</b></div>
 
@@ -101,7 +101,7 @@ Present in **2–6% of women**, unilateral or bilateral, **most commonly in the 
 A congenital disorder with **unilateral absence of the pectoralis major**, often with **absent breast tissue on the same side** and **ipsilateral syndactyly**. On a chest radiograph it causes a **hyperlucent hemithorax** on the affected side; on mammography or CT, the pectoralis is missing.
 
 > [!pearl] Pearl · Crack the Core
-> **Breast asymmetry in size is common and usually normal.** A *new* size difference, or asymmetric density, should make you think of cancer, especially the **"shrinking breast" of invasive lobular carcinoma**.
+> **Breast asymmetry in size is common and usually normal.** A *new* size difference, or asymmetric density, suggests cancer, especially the **"shrinking breast" of invasive lobular carcinoma**.
 
 ---
 

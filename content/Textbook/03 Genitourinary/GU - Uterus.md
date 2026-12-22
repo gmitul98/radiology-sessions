@@ -13,9 +13,9 @@ cssclasses: [textbook, sys-gu]
 ---
 *Chapter 3 · Genitourinary — section 11 of 18*
 
-← [[GU - Female pelvis|3.10 Female pelvis]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] →
+← [[GU - Female pelvis|3.10 Female pelvis]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Uterus - Questions|Practice questions]] · [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] →
 
-[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Uterus|Core Rad]] · [[Catalog/CTC1 - Reproductive#1 Congenital (uterus)|CTC]]
+[[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Uterus|Core Rad]] · [[Catalog/CTC1 - Reproductive#1 Congenital (uterus)|CTC]] · Questions: [[GU - Uterus - Questions|Question bank (18)]]
 
 > [!summary] If you remember nothing else
 > - **T2 zonal anatomy:** bright endometrium, **dark junctional zone (normal ≤8 mm; 8–12 mm indeterminate)**, intermediate outer myometrium. **Junctional zone >12 mm = adenomyosis.**
@@ -74,7 +74,7 @@ T2-weighted MRI separates the uterus into three layers (T1 can't):
 > Uterine zones on sagittal T2: 1 = endometrium (bright), 2 = junctional zone (dark), 3 = myometrium (intermediate). <span class="fig-src">Crack the Core, p. 410</span>
 
 > [!pearl] Pearl · Crack the Core
-> **When is it normal NOT to see three zones?** Before menarche, after menopause, during pregnancy (the junctional zone brightens), and for about **6 months postpartum**. Uterine anatomy questions are almost always shown on a **sagittal T2**; bright urine in the bladder is your clue it's T2.
+> **When is it normal NOT to see three zones?** Before menarche, after menopause, during pregnancy (the junctional zone brightens), and for about **6 months postpartum**. Bright urine in the bladder marks a **T2** image.
 
 > [!pearl] Pearl · Crack the Core
 > **Embryology:** the **Müllerian ducts** form the uterus, fallopian tubes, and **upper two-thirds of the vagina**. The **urogenital sinus** forms the **lower third of the vagina**. The **Wolffian ducts** should regress in girls (leftovers = Gartner duct cysts).
@@ -181,7 +181,7 @@ Tamoxifen is a SERM: it blocks estrogen in the breast but **acts like estrogen i
 > Tamoxifen changes: thickened, heterogeneous endometrium with small subendometrial cysts. <span class="fig-src">Crack the Core, p. 413</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Gamesmanship:** they show you a thick endometrium with tiny subendometrial cysts and ask for the history. Answer: **breast cancer on tamoxifen**.
+> Thick endometrium with tiny subendometrial cysts → **breast cancer on tamoxifen**.
 
 ---
 
@@ -202,10 +202,10 @@ Tamoxifen is a SERM: it blocks estrogen in the breast but **acts like estrogen i
 > Endometrial cancer: Grayscale ultrasound of the uterus (top image) shows a mildly echogenic, irregular endometrial mass (arrows). Fluid in the endometrial canal has likely accumulated due to cervical stenosis. Color Doppler (bottom image) shows vascularity within the mass. Case courtesy Julie Ritner, MD, Brigham and Women's Hospital. <span class="fig-src">Core Radiology, p. 304</span>
 
 ### MRI staging
-MRI is used **after the diagnosis is made by biopsy**. Staging follows **FIGO**, which looks at the cervix, vagina, serosa, adnexa, bladder or bowel, nodes, and distant metastases. The two things you're really being asked about are **depth of myometrial invasion** and **cervical stromal invasion**.
+MRI is used **after the diagnosis is made by biopsy**. Staging follows **FIGO**, which looks at the cervix, vagina, serosa, adnexa, bladder or bowel, nodes, and distant metastases. The two key questions are **depth of myometrial invasion** and **cervical stromal invasion**.
 - **Myometrial invasion is the key.** Its depth correlates closely with **lymph node metastases**. In a premenopausal woman, an **intact junctional zone excludes myometrial invasion**; after menopause the junctional zone often can't be seen.
 - **T2:** tumor is **intermediate signal**, brighter than the dark junctional zone.
-- **Post-contrast T1 is the most conspicuous sequence: the tumor enhances LESS than the myometrium** (the opposite of what you'd expect from a cancer).
+- **Post-contrast T1 is the most conspicuous sequence: the tumor enhances LESS than the myometrium**.
 - **DWI:** tumor restricts (low ADC). Good for finding nodes and vaginal drop metastases.
 
 <div class="tbl-cap"><b>Table 31.3</b></div>
@@ -239,7 +239,7 @@ MRI is used **after the diagnosis is made by biopsy**. Staging follows **FIGO**,
 > Endometrial cancer and the cervix on post-contrast T1: stage 1, the normal dark cervical stroma (star) is intact and the cervical mucosa enhances (arrows), excluding invasion; stage 2, tumor invades the cervix. <span class="fig-src">Crack the Core, p. 413</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Most likely MRI questions for endometrial cancer:** (1) is myometrial invasion **less or more than half**? (2) is there **cervical stromal invasion**? Older patients tend to have more aggressive tumors.
+> **Key MRI questions for endometrial cancer:** (1) is myometrial invasion **less or more than half**? (2) is there **cervical stromal invasion**? Older patients tend to have more aggressive tumors.
 
 ---
 
@@ -247,7 +247,7 @@ MRI is used **after the diagnosis is made by biopsy**. Staging follows **FIGO**,
 *Core Rad p. 305 · CTC pp. 407, 414*
 
 ### Endometrial fluid
-A **trace** of fluid can be normal before menopause (for example during menses). A **larger** amount is always abnormal and can mean a spontaneous abortion. **In a postmenopausal woman, fluid usually means cervical stenosis**, but you have to look carefully for an **obstructing cervical cancer**.
+A **trace** of fluid can be normal before menopause (for example during menses). A **larger** amount is always abnormal and can mean a spontaneous abortion. **In a postmenopausal woman, fluid usually means cervical stenosis**, but exclude an **obstructing cervical cancer**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Endometrial fluid:** premenopausal = common and usually fine. Postmenopausal = **cervical stenosis or an obstructing mass** (usually stenosis).
@@ -366,7 +366,7 @@ Uterine leiomyosarcoma is **very rare**. It can arise de novo or, very rarely, f
 - **Tamoxifen** raises the risk of leiomyosarcoma as well as endometrial cancer.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Leiomyosarcoma looks like a giant fibroid that grows fast**, often with necrosis. It's the one exception to "all uterine cancers are adenocarcinoma" for multiple choice.
+> **Leiomyosarcoma looks like a giant fibroid that grows fast**, often with necrosis. It's the one exception to "all uterine cancers are adenocarcinoma."
 
 ---
 
@@ -375,7 +375,7 @@ Uterine leiomyosarcoma is **very rare**. It can arise de novo or, very rarely, f
 
 Uterine malformations come from abnormal development of the **paired Müllerian ducts**, which should **form, fuse, and then resorb** the septum between them. They raise the risk of **infertility and recurrent pregnancy loss** because the cavity is too small, divided, or poorly perfused. They are associated with **urinary tract anomalies** (renal agenesis or ectopia). **Septate uterus is the most common, then bicornuate.**
 
-CTC's way to remember the three failure modes:
+Three failure modes (CTC):
 1. **Failure to form** (one duct doesn't develop): agenesis/hypoplasia and **unicornuate** uterus.
 2. **Failure to fuse:** **didelphys** (complete) and **bicornuate** (partial).
 3. **Failure to resorb (cleave):** **septate**, and the mild end of the spectrum, **arcuate**.
@@ -432,7 +432,7 @@ A small, smooth indentation of the **fundal endometrial cavity**, **<10 mm deep 
 > Septate uterus (top: two cavities with a normal convex outer fundus, arrows) and arcuate uterus (bottom: only a shallow, smooth fundal indentation of the cavity). <span class="fig-src">Crack the Core, p. 405</span>
 
 ### Class VII: DES uterus
-In utero exposure to **diethylstilbestrol** gives a small, hypoplastic uterus with a **T-shaped cavity**, and raises the risk of **clear cell carcinoma of the vagina**. DES hasn't been used since the 1970s, so it's historical trivia, which makes it a favorite exam question.
+In utero exposure to **diethylstilbestrol** gives a small, hypoplastic uterus with a **T-shaped cavity**, and raises the risk of **clear cell carcinoma of the vagina**. DES hasn't been used since the 1970s.
 
 > [!pearl] Pearl · Crack the Core
 > **Bicornuate vs septate: look at the outside of the fundus.** Draw a line between the tubal ostia. **Septate:** outer fundus is normal, more than 5 mm above that line; real infertility problems; resection helps. **Bicornuate:** "heart-shaped," fundus less than 5 mm above the line (or dipping below it); few fertility problems; resecting the "septum" does badly. **HSG can't tell them apart: you need MRI or 3D ultrasound.**
@@ -493,7 +493,7 @@ An abnormal connection between uterine artery branches and the myometrial venous
 > IUD with its right arm embedded within the myometrium (arrows). <span class="fig-src">Core Radiology, p. 311</span>
 
 ### Post-Caesarean section complications
-Two rare hematomas after a **low transverse C-section**, which you need to tell apart because they are repaired by different approaches:
+Two rare hematomas after a **low transverse C-section**, repaired by different approaches:
 
 <div class="tbl-cap"><b>Table 31.7</b></div>
 
@@ -603,4 +603,4 @@ A rare, **well-differentiated mucinous adenocarcinoma** of the cervix (minimal d
 
 ---
 
-← [[GU - Female pelvis|3.10 Female pelvis]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] →
+← [[GU - Female pelvis|3.10 Female pelvis]] · [[Textbook/index|Contents]] · [[Textbook/03 Genitourinary/index|Chapter 3]] · [[GU - Uterus - Questions|Practice questions]] · [[GU - Ovaries and adnexa|3.12 Ovaries and adnexa]] →

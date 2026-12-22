@@ -36,12 +36,10 @@ cssclasses: [textbook, sys-ir]
 ## 1. Naming the oblique projections
 *CTC p. 443*
 
-In plain radiography we describe a view by the direction the beam travels. The angiography suite uses a different habit: an oblique is named by **where the image intensifier (the detector) is**, relative to the front of the patient lying supine.
+In angiography, an oblique is named by **where the image intensifier (the detector) is**, relative to the front of the patient lying supine.
 
 - **RAO:** the detector swings up and over the **patient's right** side, and the tube sits low on the left.
 - **LAO:** the detector is over the **patient's left** side, and the tube is low on the right.
-
-A beam running from the left back of the patient to the right front could tempt you to call the RAO setup "LPO". In the angio suite that is wrong, and that is exactly the trap a question will set.
 
 > [!figure] Figure 180.1
 > ![[CTC2 p443 d2.jpg|520]]
@@ -76,14 +74,14 @@ Each origin or bifurcation hides behind its parent vessel in a straight AP view.
 *CTC gives about 70° LAO for the arch. In practice the angle is tailored to the arch type, and many labs start around 30–60° LAO.*
 
 > [!pearl] Pearl · Crack the Core
-> Two rules handle most leg questions: **iliac bifurcation = opposite oblique; femoral bifurcation = same-side oblique.** For the renals, LAO is the safe default.
+> **Iliac bifurcation = opposite oblique; femoral bifurcation = same-side oblique.** For the renals, LAO is the safe default.
 
 ---
 
 ## 3. Superficial or deep, by tilting the C-arm
 *CTC p. 444*
 
-A single AP fluoro image flattens depth. The needle tip and the target can line up on screen even when one is well above the other. To check, tilt the image intensifier along the patient's long axis. Objects at different depths shift by different amounts when the beam angle changes (parallax), so the needle's projected length changes in a way that tells you where it sits relative to the target.
+AP fluoro flattens depth. To check needle depth, tilt the image intensifier along the patient's long axis. Objects at different depths shift by different amounts when the beam angle changes (parallax), so the needle's projected length changes in a way that tells you where it sits relative to the target.
 
 CTC's rule of thumb:
 
@@ -94,14 +92,12 @@ CTC's rule of thumb:
 | The patient's **head** | Looks **shorter** | Looks **longer** |
 | The patient's **feet** | Looks **longer** | Looks **shorter** |
 
-The two directions give opposite answers, so learn one row and flip it for the other.
-
 ---
 
 ## 4. Standing waves versus FMD
 *CTC p. 442*
 
-**Standing waves** (also called stationary arterial waves) are a flow artifact on angiography. They give a regular, rippled outline to a vessel, and they are a classic mimic of fibromuscular dysplasia. The way to tell them apart:
+**Standing waves** (also called stationary arterial waves) are a flow artifact on angiography. They give a regular, rippled outline to a vessel, and mimic fibromuscular dysplasia:
 
 - **Standing waves** are **evenly spaced and symmetric** on both walls. They usually **disappear on a repeat run**, or move up or down the vessel between runs.
 - **FMD** is a real wall abnormality. The beading is **irregular and asymmetric**, and it looks **the same on every run**.
@@ -119,8 +115,6 @@ The two directions give opposite answers, so learn one row and flip it for the o
 ## 5. Shop talk
 *CTC p. 442*
 
-Questions sometimes use the working shorthand of the angio suite.
-
 - **Balloon size, "10 × 6":** the first number is the **diameter in mm** and the second is the **length in cm** (a 10 mm wide, 6 cm long balloon).
 - **Injection, "20 for 30":** inject at **20 mL/s** until **30 mL** in total has been given. The injection-rate tables are in [[IR - General considerations for angiography]].
 - **"Squirt" a patient:** do an angiogram (often to embolize a bleed). **"Thrash":** a long, difficult case.
@@ -130,7 +124,7 @@ Questions sometimes use the working shorthand of the angio suite.
 ## 6. Aneurysms near the renal arteries
 *CTC p. 369*
 
-A standard infrarenal EVAR needs a healthy neck below the renals to seal against (the criteria are in [[IR - Arterial interventions]]). When the aneurysm reaches up toward the renal arteries, the words used to describe it matter:
+A standard infrarenal EVAR needs a healthy neck below the renals to seal against (the criteria are in [[IR - Arterial interventions]]).
 
 <div class="tbl-cap"><b>Table 180.3</b> Vocabulary for aneurysms close to the renals</div>
 
@@ -141,7 +135,7 @@ A standard infrarenal EVAR needs a healthy neck below the renals to seal against
 | **Suprarenal** | Involves the **renal artery origins** and extends up toward the mesenteric vessels |
 | **Crawford type IV thoracoabdominal** | Starts at the diaphragm (about the 12th intercostal level) and runs down to the aortic bifurcation, so the **celiac, SMA and renal origins** are all inside it |
 
-These aneurysms can still be treated endovascularly, but only with special devices: **fenestrated or branched endografts**, or parallel stents in the visceral branches alongside the main graft (**chimney** or **snorkel** techniques). The details are beyond the core exam. Know that a short or absent neck rules out a standard EVAR.
+These aneurysms can still be treated endovascularly, but only with special devices: **fenestrated or branched endografts**, or parallel stents in the visceral branches alongside the main graft (**chimney** or **snorkel** techniques). A short or absent neck rules out a standard EVAR.
 
 > [!nextstep] Next step · Crack the Core
 > New leg weakness after a long thoracic or thoracoabdominal stent graft: think cord ischemia from loss of the Adamkiewicz supply (usually T9–T12) and **drain CSF**.
@@ -151,10 +145,10 @@ These aneurysms can still be treated endovascularly, but only with special devic
 ## 7. Air embolism and the Durant maneuver
 *CTC p. 444*
 
-The management of venous air embolism is in [[IR - General considerations for angiography]]. CTC adds the vocabulary a question may use:
+The management of venous air embolism is in [[IR - General considerations for angiography]]. CTC:
 
 - **Clues:** sudden shortness of breath, or a hissing or sucking sound while a central line or a peel-away sheath is open to air.
-- **Durant maneuver:** put the patient **left side down** (left lateral decubitus) and **head down** (Trendelenburg). Air rises to the non-dependent right atrium and stays away from the right ventricular outflow tract. Questions may say "right side up" or "left side down" instead.
+- **Durant maneuver:** put the patient **left side down** (left lateral decubitus) and **head down** (Trendelenburg). Air rises to the non-dependent right atrium and stays away from the right ventricular outflow tract. Also phrased "right side up."
 - **Then 100% oxygen**, which speeds up absorption of the nitrogen bubble.
 
 ---

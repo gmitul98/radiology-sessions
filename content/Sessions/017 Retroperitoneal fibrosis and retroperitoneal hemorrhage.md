@@ -7,165 +7,140 @@ id: M073
 system: GU
 topics: ["Retroperitoneal fibrosis", "Retroperitoneal hemorrhage"]
 parts: [B216, B217]
-minutes: 14
+minutes: 11
 knowledge: "[[GU - Retroperitoneum]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Retroperitoneal fibrosis and retroperitoneal hemorrhage
+# GU: Retroperitoneal fibrosis and hemorrhage
 
-⏱ about 14 minutes · Session 17 of 398 · Wed Dec 30, 2026 · Full notes: [[GU - Retroperitoneum#3. Retroperitoneal fibrosis|Retroperitoneal fibrosis]] · [[GU - Retroperitoneum#4. Retroperitoneal hemorrhage|Retroperitoneal hemorrhage]]
+Session 17 of 398 · Wed Dec 30, 2026 · ~11 min · Notes: [[GU - Retroperitoneum#3. Retroperitoneal fibrosis|Retroperitoneal fibrosis]] · [[GU - Retroperitoneum#4. Retroperitoneal hemorrhage|Retroperitoneal hemorrhage]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 60-year-old man with rising creatinine and back pain. He already has stents in both ureters. Axial contrast CT of the lower abdomen:
+**Case 1.** Bilateral ureteral stents; axial contrast CT lower abdomen.
 
 ![[CR p231 fig3.jpg|520]]
 
-Before you open the answer, decide:
-1. What surrounds the common iliac arteries (arrows)?
-2. Are the vessels narrowed or pushed forward?
-3. What is the diagnosis, and why does he need stents?
+Tissue around iliacs (arrows)? Vessels narrowed or displaced? Dx; why stents?
 
-> [!success]- Answer (tap to open)
-> **Retroperitoneal fibrosis.**
-> 1. A **rind of soft tissue** wrapped around both common iliac arteries (arrows).
-> 2. **Neither.** The vessels are cuffed but keep their caliber, and the mass does not lift them off the spine. That favors fibrosis over lymphoma.
-> 3. **RP fibrosis** traps the ureters and obstructs them; higher up, this patient had left hydronephrosis despite the stents:
+> [!success]- Answer
+> **Retroperitoneal fibrosis**
+> - Soft-tissue rind around both common iliac arteries
+> - Caliber preserved; not lifted off spine → favors RPF over lymphoma
+> - Ureters encased → obstruction; left hydronephrosis despite stents:
 >
 > ![[CR p231 fig2.jpg|420]]
 >
-> *Image: Core Radiology 2e, p. 231*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/retroperitoneal-fibrosis-with-ureteric-obstruction-2)
+> *CR 2e p231* · [Radiopaedia](https://radiopaedia.org/cases/retroperitoneal-fibrosis-with-ureteric-obstruction-2)
 
-### Case 2
-
-An inpatient on anticoagulation has a hemoglobin drop with no visible source of bleeding. Axial contrast CT:
+**Case 2.** Anticoagulated, Hb drop, no visible source; axial contrast CT.
 
 ![[CR p232 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the mass beside the left psoas?
-2. What is the tiny bright dot inside it (arrow)?
-3. What would you look for on delayed images?
-4. What is the most likely cause?
+Mass by left psoas? Bright dot (arrow)? Delayed-phase finding? Cause?
 
-> [!success]- Answer (tap to open)
-> **Spontaneous retroperitoneal hematoma with active bleeding.**
-> 1. A **heterogeneous hematoma** in the left paravertebral region, blending with the psoas and spreading forward along the left perirenal space.
-> 2. A **focus of contrast**, a possible bleeding point.
-> 3. **Growth or change in shape of the blush**, which confirms active extravasation. Here it grew (yellow arrow), and a faint **fluid–fluid level** (red arrow) appeared, the hematocrit effect:
+> [!success]- Answer
+> **Spontaneous RP hematoma, active bleeding**
+> - Heterogeneous left paravertebral hematoma, merges with psoas, extends along left perirenal space
+> - Dot = contrast focus (possible bleeding point)
+> - Delayed: blush **grows** (yellow) = active extravasation; **fluid–fluid level** (red) = hematocrit effect
+> - Cause: over-anticoagulation (commonest)
 >
 > ![[CR p232 fig1.jpg|420]]
 >
-> 4. **Over-anticoagulation**, the most common cause of retroperitoneal hemorrhage.
->
-> *Image: Core Radiology 2e, p. 232*
+> *CR 2e p232*
 
 ---
 
-## The one idea (about 1 min)
+## Retroperitoneal fibrosis
 
-**Two non-tumor things fill the retroperitoneum: scar and blood.** Fibrosis **tethers** (it cuffs vessels and pulls the ureters in), while tumor pushes. Blood is the classic hidden source when the **hemoglobin falls and the exam finds nothing**, and the job is to show whether it is still bleeding.
+- Fibrous rind around **aorta, IVC, iliacs**, usually **below renal arteries**
+- Presents with ureteral obstruction; ureters pulled **medially**
+- Rarely lifts aorta off spine; little vessel narrowing
+- Lymphoma: lifts aorta forward, pushes ureters out
+- **~75% idiopathic** (Ormond); **IgG4-related** family (autoimmune pancreatitis, Riedel thyroiditis)
+- Other: drugs (**methysergide**, ergotamine, methyldopa), radiation, adjacent inflammation (pancreatitis, inflammatory aneurysm), malignancy (~10%)
+- M > F
 
 > [!tip] Crack the Core
-> On a test, RP fibrosis is usually shown as **medial deviation ("waisting") of the ureters**. If the ureters bow outward, something is pushing them: nodes or an aneurysm.
-
----
-
-## Retroperitoneal fibrosis (about 2 min)
-
-RP fibrosis lays down scar around the **aorta, IVC and iliac vessels**, usually **below the renal arteries**. It holds structures in place and **pulls the ureters toward the midline**. It rarely lifts the aorta off the spine or narrows the vessels much. Lymphoma and other nodal masses do the opposite: they **push** the aorta forward and the ureters outward.
-
-Causes:
-- **Idiopathic in about 75%** (Ormond disease), now counted in the **IgG4-related disease** family with autoimmune pancreatitis and Riedel thyroiditis.
-- Drugs (**methysergide**, ergotamine, methyldopa), prior radiation, nearby inflammation (pancreatitis, inflammatory aneurysm), and malignancy (about 10%).
-- More common in men.
-
-### Which way do the ureters go?
+> RPF on tests = medial ureteral deviation ("waisting"); lateral deviation = pushing (nodes, aneurysm)
 
 ![[CTC1 p385 d1.jpg|520]]
 
-> **Crack the Core, p. 385:** ureters bowed **out** suggest nodes, an aortic aneurysm, or a big psoas (upper ureter). Ureters drawn **in** suggest RP fibrosis, a retrocaval ureter (right side only), pelvic lipomatosis, or a big psoas (lower ureter).
+- Lateral: adenopathy, AAA, psoas hypertrophy (proximal ureter)
+- Medial: RPF, retrocaval ureter (right only), pelvic lipomatosis, psoas hypertrophy (distal ureter)
+
+*CTC1 p385*
 
 > [!tip] Crack the Core
-> RP fibrosis is **gallium and FDG avid while inflamed** and **cold once it has burned out**. PET activity does not tell benign from malignant causes.
+> RPF gallium/FDG avid when inflammatory, cold when burned out; PET doesn't separate benign vs malignant
 
 ---
 
-## Retroperitoneal hemorrhage (about 2 min)
+## Retroperitoneal hemorrhage
 
-Causes in rough order:
-1. **Over-anticoagulation** (spontaneous bleed)
-2. **Ruptured or leaking aortic aneurysm**
-3. **Bleeding renal mass**: angiomyolipoma, RCC, hemorrhagic cyst
-
-Also: trauma, and a **femoral puncture placed too high**, which bleeds upward into the retroperitoneum.
-
-**Imaging:** non-contrast CT is a quick first look for dense blood. Add **IV contrast** to find **active extravasation**, a blush that grows or changes on delayed images. A **hematocrit level** points to a clotting problem.
+- Classic cause of unexplained Hb drop with no source on exam
+- Causes: over-anticoagulation, ruptured/leaking AAA, bleeding renal mass (AML, RCC, hemorrhagic cyst), trauma, **high femoral puncture**
+- Noncon CT: fast, shows dense blood
+- IV contrast: **active extravasation** = blush grows/changes on delays
+- **Hematocrit level** → anticoagulation
 
 > [!tip] Crack the Core
-> **Order of causes to memorize:** over-anticoagulation first, then a ruptured or leaking aorta, then a bleeding RCC or AML.
+> Order: over-anticoagulation → ruptured/leaking aorta → bleeding RCC/AML
 
-### The MRI trap
+**MRI pitfall**
 
-Methemoglobin is **bright on T1 with or without contrast**. If you only look at the post-contrast images, a bleed can masquerade as an enhancing tumor or as active extravasation. **Always compare the pre-contrast T1, or use subtraction images.** In the cyst case below, subtraction showed no enhancement at all.
+- Methemoglobin bright on T1 pre- and post-contrast
+- Post-contrast only → mimics enhancement/extravasation
+- Compare pre-contrast T1 or subtraction
 
 > [!tip] Crack the Core
-> **"Peri" vs "para" matters.** A kidney bleed or urine leak sits in the **peri**renal space; pancreatitis fluid sits in the anterior **para**renal space. Naming the space points you to the source.
+> Renal bleed/urine leak = **peri**renal; pancreatitis = anterior **para**renal
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: cuffing vs pushing
 
-### Cuffing vs pushing
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p231 fig3.jpg\|240]] | **RP fibrosis** | Rind around the vessels, **aorta stays on the spine**, below the renal arteries, ureters **pulled in**. |
-| — | **Lymphoma** | **Aorta lifted forward**, can extend above the renal arteries, pushes things aside, PET hot. |
-| — | **Erdheim-Chester** | A perivascular and perirenal mantle plus **symmetric long-bone sclerosis** that spares the epiphyses. |
+| ![[CR p231 fig3.jpg\|240]] | **RP fibrosis** | Rind, aorta on spine, infrarenal, ureters medial, tethers |
+| — | **Lymphoma** | Aorta lifted, may extend suprarenal, pushes, PET hot |
+| — | **Erdheim-Chester** | Periaortic/perirenal mantle + symmetric long-bone sclerosis sparing epiphyses |
 
-### Bright on CT or MRI, but is it bleeding?
+## Lookalikes: bright blood
 
-| Image | Finding | What gives it away |
+| Image | Finding | Discriminator |
 | --- | --- | --- |
-| ![[CR p232 fig1.jpg\|240]] | **Active extravasation** | Contrast blush that **gets bigger on the delayed phase** (yellow arrow); hematocrit level (red arrow). |
-| ![[CR p232 fig5.jpg\|240]] | **Hemorrhagic renal cyst, pre-contrast T1** | Upper-pole cyst (yellow arrows) with foci that are **already bright before contrast** (red arrow), from methemoglobin. That is blood, not enhancement. |
-| ![[CR p232 fig3.jpg\|240]] | **Ruptured hemorrhagic cyst with hematoma** | Coronal T2: a complex upper-pole cyst (yellow arrows) and a large hematoma below the kidney (blue arrows). |
+| ![[CR p232 fig1.jpg\|240]] | **Active extravasation** | Blush enlarges on delay (yellow); hematocrit level (red) |
+| ![[CR p232 fig5.jpg\|240]] | **Hemorrhagic cyst, pre-contrast T1** | Upper-pole cyst (yellow); T1-bright foci before contrast (red) = methemoglobin |
+| ![[CR p232 fig3.jpg\|240]] | **Ruptured hemorrhagic cyst** | Coronal T2: complex cyst (yellow), large hematoma below kidney (blue) |
 
-*Images: Core Radiology 2e, pp. 231–232.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- Bilateral hydronephrosis and a soft-tissue rind around the infrarenal aorta; the aorta is not lifted off the spine and the ureters are pulled medially. Diagnosis?
-> **Retroperitoneal fibrosis.** Lymphoma would tend to push the aorta forward.
-
-> [!question]- Which migraine drug is the classic medication cause?
-> **Methysergide** (ergotamine too).
-
-> [!question]- A urogram shows only the right ureter swinging medially over the spine. What congenital cause fits?
-> **Retrocaval ureter**, which only happens on the right.
-
-> [!question]- An anticoagulated patient's CT shows a psoas hematoma with a blush that grows on delayed images and a fluid–fluid level. Diagnosis?
-> **Spontaneous retroperitoneal hemorrhage with active extravasation.** The fluid–fluid level is the hematocrit effect of coagulopathy.
-
-> [!question]- A perinephric hematoma looks bright on post-contrast T1. Is it actively bleeding?
-> **Not necessarily.** Methemoglobin is bright before contrast too; compare pre-contrast images or subtraction first.
-
-> [!question]- After a cardiac catheterization, the patient becomes hypotensive with a falling hemoglobin and a normal-looking groin. What should you suspect?
-> **Retroperitoneal bleed from a high femoral puncture.**
+*CR 2e pp231–232*
 
 ---
 
-Want more? Read the full [[GU - Retroperitoneum#3. Retroperitoneal fibrosis|retroperitoneal fibrosis]] section, including [[GU - Retroperitoneum#RP fibrosis vs lymphoma|RP fibrosis vs lymphoma]], and the [[GU - Retroperitoneum#4. Retroperitoneal hemorrhage|retroperitoneal hemorrhage]] section, then test yourself on the [[GU - Retroperitoneum#5. Practice cases|practice cases]].
+## Check yourself
+
+> [!question]- Bilateral hydro, rind around infrarenal aorta, aorta on spine, ureters medial?
+> RP fibrosis (lymphoma lifts aorta)
+
+> [!question]- Classic migraine drug cause?
+> Methysergide (also ergotamine)
+
+> [!question]- Only right ureter swings medially over spine. Congenital cause?
+> Retrocaval ureter
+
+> [!question]- Anticoagulated, psoas hematoma, growing blush, fluid–fluid level?
+> Spontaneous RP hemorrhage, active extravasation (hematocrit effect)
+
+> [!question]- Perinephric hematoma bright on post-contrast T1. Actively bleeding?
+> Not necessarily; methemoglobin → compare pre-contrast/subtraction
+
+> [!question]- Post-cath hypotension, falling Hb, normal groin?
+> RP bleed from high femoral puncture

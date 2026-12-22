@@ -7,161 +7,166 @@ id: M198
 system: Vascular
 topics: ["Popliteal aneurysm and non-atherosclerotic arterial disease", "Venous disease and vascular malformations (CTC)"]
 parts: [B763, B764]
-minutes: 15
+minutes: 10
 knowledge: "[[Vascular - Lower extremity vessels]]"
 done: false
 tags: [radiology/session, radiology/vascular]
 ---
 
-# Vascular: Popliteal aneurysm, entrapment, venous disease and malformations
+# Vascular: Popliteal aneurysm, entrapment, venous disease, malformations
 
-⏱ about 15 minutes · Session 344 of 398 · Wed Apr 19, 2028 · Full notes: [[Vascular - Lower extremity vessels#6. Popliteal aneurysm|Popliteal aneurysm]] · [[Vascular - Lower extremity vessels#7. Non-atherosclerotic arterial disease|Non-atherosclerotic disease]] · [[Vascular - Lower extremity vessels#8. Venous disease and vascular malformations (CTC)|Venous disease and malformations]]
+Session 344 of 398 · Wed Apr 19, 2028 · ~10 min · Notes: [[Vascular - Lower extremity vessels#6. Popliteal aneurysm|Popliteal aneurysm]] · [[Vascular - Lower extremity vessels#7. Non-atherosclerotic arterial disease|Non-atherosclerotic disease]] · [[Vascular - Lower extremity vessels#8. Venous disease and vascular malformations (CTC)|Venous disease and malformations]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 3 min)
+## Unknowns
 
-### Case 1
-
-A 24-year-old runner gets calf cramps when he runs. His MRA at rest was normal. This is the MRA repeated with his feet pointed down (plantar flexion):
+**Case 1.** MRA during plantar flexion (rest MRA below).
 
 ![[CR p583 fig2.jpg|520]]
 
-Before you open the answer, decide:
-1. What happens at the arrow?
-2. What is the diagnosis, and what usually causes it?
-3. Should you look at the other leg?
-4. How is it treated?
+Arrow? Dx, cause? Other leg? Treatment?
 
-> [!success]- Answer (tap to open)
-> **Popliteal artery entrapment syndrome.**
-> 1. The **right popliteal artery cuts off** in the popliteal fossa during plantar flexion. At rest both arteries looked normal:
+> [!success]- Answer
+> **Popliteal artery entrapment syndrome**
+> - Right popliteal artery cutoff at popliteal fossa with plantar flexion; normal at rest:
 >
 > ![[CR p583 fig1.jpg|520]]
 >
-> 2. A muscle or fibrous band squeezes the artery, most often an **abnormal or bulky medial head of gastrocnemius**. The common types have the artery **pushed medially (type I)** or **in normal position (type II)**.
-> 3. **Yes**; it is often **bilateral**.
-> 4. **Surgical release** of the offending muscle. Angiography is only for diagnosis.
+> - Muscle/fibrous band, usually aberrant/hypertrophied medial gastrocnemius head; type I (medial deviation), type II (no deviation)
+> - Often bilateral → check other leg
+> - Surgical release; angiography diagnostic only
 >
-> *Images: Core Radiology 2e, p. 583*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/popliteal-artery-entrapment-syndrome-1)
+> *CR 2e p583* · [Radiopaedia](https://radiopaedia.org/cases/popliteal-artery-entrapment-syndrome-1)
 
-### Case 2
-
-A 25-year-old woman has a painful, swollen leg. Axial CT through both thighs:
+**Case 2.** Axial CT of the thighs.
 
 ![[CTC2 p332 d1 crop.jpg|520]]
 
-Before you open the answer, decide:
-1. Which leg is abnormal?
-2. Which vein is compressed, and by what?
-3. Name the syndrome.
-4. What is the usual treatment?
+Abnormal leg? Compressed vein, by what? Syndrome? Treatment?
 
-> [!success]- Answer (tap to open)
-> **May-Thurner syndrome with left leg DVT.**
-> 1. The **left** thigh (on the right of the image) is much bigger than the right.
-> 2. The **left common iliac vein** is pinned against the spine by the **right common iliac artery**. Years of compression leave a fibrous spur in the vein, which sets up clot.
-> 3. May-Thurner. Possible complications include PE and phlegmasia cerulea dolens.
-> 4. **Catheter-directed thrombolysis, then a stent.**
+> [!success]- Answer
+> **May-Thurner syndrome**
+> - Left thigh markedly swollen
+> - Left common iliac vein compressed by right common iliac artery against spine → fibrous spur → left DVT
+> - Complications: PE, phlegmasia cerulea dolens
+> - Catheter-directed thrombolysis → stent
 >
-> *Image: Crack the Core Vol 2, p. 332*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/4373)
+> *CTC2 p332* · [Radiopaedia](https://radiopaedia.org/cases/4373)
 
 ---
 
-## The one idea (about 1 min)
+## Popliteal aneurysm
 
-**A sick leg in a young patient is usually not atherosclerosis; sort it by age, by what the vessel does, and by flow.** For popliteal arteries, ask who the patient is and what the artery does at rest. For veins, ask **what is still draining the leg**: with the deep veins blocked but **collaterals open**, the leg is white and swollen; when the **collaterals clot too**, outflow stops, arterial inflow suffers, and the leg turns blue and ischemic. For malformations, ask about **flow**: low (venous) or high (arteriovenous).
+- Popliteal artery **8 mm or more**
+- Most common peripheral aneurysm (2nd overall after aorta); almost always atherosclerotic
+- CR: ~20% AAA, up to half bilateral; CTC: 30–50% AAA, 10% of AAA have popliteal aneurysm, 50–70% bilateral
+- Presents with distal emboli/thrombosis; rupture rare
+- Mural thrombus → angiographic lumen looks normal → measure on CTA/MRA
+- Treat symptomatic or over 2 cm (stent graft or bypass)
+
+> [!tip] Crack the Core
+> Popliteal aneurysm → check other knee + aorta; dreaded = acute limb (thrombosis, emboli)
 
 ---
 
-## Popliteal aneurysm and non-atherosclerotic disease (about 3 min)
+## Non-atherosclerotic arterial disease
 
-- **Young athletic man, normal at rest, closes with flexion** → entrapment.
-- **Man (young to middle-aged), fixed smooth narrowing, cysts in the wall** → cystic adventitial disease.
-- **Older atherosclerotic patient, dilated artery ≥8 mm** → popliteal aneurysm.
-
-> [!tip] Crack the Core
-> **Popliteal aneurysms travel in company.** About **30 to 50% of patients also have an AAA**, and **half or more are bilateral**. When you find one, **look at the other knee and the aorta**. The feared outcome is an acute limb from thrombosis and distal emboli.
-
-**Measure the outer wall.** Mural clot can make an aneurysm's lumen look normal on angiography. Use **CTA or MRA** to measure the true size. Treat if symptomatic or **over 2 cm** (stent graft or bypass).
-
-**Popliteal entrapment** is best shown with **dynamic MRA**, at rest and during plantar flexion or dorsiflexion.
+**Buerger (thromboangiitis obliterans)**
+- Male smokers; legs more than hands
+- Segmental stenoses, medium/small arteries; corkscrew collaterals (vasa vasorum)
+- Large arteries spared ([[Vascular - Upper extremity vessels#4. Hand pathology|Upper extremity vessels]])
 
 > [!tip] Crack the Core
-> **Buerger disease and PAN are the vasculitides that favor men.** Buerger buzzwords: **smoker, corkscrew collaterals, auto-amputation**.
+> Buerger + PAN = vasculitides favoring men; smoker, corkscrew collaterals, auto-amputation
+
+**Popliteal entrapment**
+- Dynamic MRA: rest vs plantar flexion/dorsiflexion
+
+> [!tip] Crack the Core
+> Young man under 30, calf claudication, pulses drop with plantar/dorsiflexion; medial deviation said to be diagnostic
+
+**Cystic adventitial disease**
+- Rare; mucoid adventitial cysts, popliteal artery
+- CR: middle-aged men; CTC: young men
+- MRI best: T2-bright cysts; MRA smooth narrowing, lateral displacement = **scimitar sign**
+- Resection or bypass; aspirated cysts recur
+
+| | Entrapment | Cystic adventitial | Aneurysm |
+| --- | --- | --- | --- |
+| Patient | Young man, athletic | Man, young–middle-aged | Older, atherosclerotic |
+| Imaging | Occludes on plantar flexion | T2-bright cysts, scimitar | 8 mm or more, thrombus, bilateral + AAA |
+| At rest | Normal | Fixed narrowing | Dilated |
+| Treatment | Release | Resection/bypass | Stent graft/bypass if symptomatic or over 2 cm |
 
 ---
 
-## Venous disease and vascular malformations (about 3 min)
-
-Moving from the arteries to the veins.
+## Venous disease and malformations
 
 > [!tip] Crack the Core
-> **Show a swollen left leg and the answer is probably May-Thurner.**
+> Swollen left leg → May-Thurner
+
+- Paraplegics: higher VTE risk than tetraplegics; motor-complete higher than incomplete
+- **Phlegmasia alba**: massive DVT, collaterals open, white, no ischemia
+- **Phlegmasia cerulea**: deep + collateral veins clotted, blue, limb-threatening
+- **Post-thrombotic syndrome**: pain, swelling, ulcers 6 mo–2 y after DVT; risk: age over 65, proximal, recurrent, obesity; iliofemoral lysis to prevent
 
 > [!tip] Crack the Core
-> **Alba = white, collaterals open. Cerulea = blue, collaterals blocked, ischemia.** Both can follow May-Thurner, pregnancy, cancer, or a clotted IVC filter.
+> Alba = white, collaterals open; cerulea = blue, collaterals clotted; causes: May-Thurner, pregnancy, malignancy, clotted IVC filter
 
-**VTE trivia worth one line each:**
-- **Paraplegics have a higher VTE risk than tetraplegics**, and complete injuries more than incomplete ones. It is counterintuitive, which is why it gets tested.
-- Post-thrombotic risk factors: age over 65, proximal or recurrent DVT, obesity.
+**Malformations**
+- ~40% extremities (40% H&N, 20% trunk); grow with child (unlike hemangioma)
+- Low flow: venous, lymphatic, capillary, mixed; high flow: arterial component
+- **KTS**: port-wine stain + limb overgrowth + low-flow venous malformation; persistent sciatic vein; lateral marginal vein of Servelle pathognomonic; GI bleeding ~20%; Kasabach-Merritt
+- **Parkes Weber**: same + AV fistulas (high flow)
 
-**Malformations in two lines.** About **40%** of vascular malformations are in the limbs, and unlike hemangiomas they **grow in step with the child**. Low-flow types are venous, lymphatic, capillary or mixed; anything with an arterial component is high flow.
+> [!tip] Crack the Core
+> KTS = low flow; Parkes Weber = high flow; "Klippel-Trénaunay-Weber" vague → choose by flow
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: the calf
 
-### The young (or old) calf
-
-Cover the right two columns and name each one, then check.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p583 fig2.jpg\|240]] | **Popliteal entrapment** | **Under 30**, athletic; artery **occludes with plantar flexion or dorsiflexion**; medial deviation of the artery. Surgical release. |
-| ![[CTC2 p332 d2 crop.jpg\|240]] | **Cystic adventitial disease, CTA** | **Smooth** narrowing pressed in from one side (arrowhead): the **scimitar sign**. |
-| ![[CTC2 p332 d3 crop.jpg\|240]] | **Cystic adventitial disease, MRI** | A cluster of **T2-bright cysts** wrapped around the artery (arrow). Resect or bypass; aspirated cysts come back. |
-| — | **Popliteal aneurysm** | Artery **≥8 mm**, often with clot; older, **AAA and contralateral** aneurysms. Treat if symptomatic or **over 2 cm**. |
-| — | **Buerger disease** | **Male smoker**; segmental stenoses of **small and medium** arteries with **corkscrew collaterals**; big arteries spared. |
+| ![[CR p583 fig2.jpg\|240]] | **Popliteal entrapment** | Young; occlusion with plantar flexion |
+| ![[CTC2 p332 d2 crop.jpg\|240]] | **Cystic adventitial (CTA)** | Smooth extrinsic narrowing (scimitar) |
+| ![[CTC2 p332 d3 crop.jpg\|240]] | **Cystic adventitial (MRI)** | Bright cysts around artery |
+| — | **Popliteal aneurysm** | Older; 8 mm+, thrombus, AAA |
+| — | **Buerger** | Male smoker; small/medium arteries, corkscrews |
 
-### The swollen leg
+## Lookalikes: swollen leg
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC2 p332 d1 crop.jpg\|240]] | **May-Thurner syndrome** | **Left** leg swelling and DVT from the crossing right common iliac artery. |
-| — | **Phlegmasia alba dolens** | Massive DVT, **white** painful leg, **collaterals open**, no ischemia. |
-| — | **Phlegmasia cerulea dolens** | Massive DVT with **collaterals clotted too**: **blue**, threatened limb. |
-| — | **Post-thrombotic syndrome** | Pain, swelling and venous ulcers **6 months to 2 years** after a DVT. Lysis of iliofemoral clot aims to prevent it. |
-| — | **Klippel-Trénaunay vs Parkes Weber** | Both: port-wine stain and limb overgrowth. **KTS is low flow** (venous; **lateral marginal vein of Servelle**, persistent sciatic vein). **Parkes Weber is high flow** (AV fistulas). |
+| ![[CTC2 p332 d1 crop.jpg\|240]] | **May-Thurner** | Left leg, crossing right CIA |
+| — | **Phlegmasia alba** | White, collaterals open |
+| — | **Phlegmasia cerulea** | Blue, collaterals clotted |
+| — | **Post-thrombotic** | 6 mo–2 y after DVT |
+| — | **KTS vs Parkes Weber** | Low flow (vein of Servelle) vs high flow (AVFs) |
 
-*Images: Core Radiology 2e, p. 583; Crack the Core Vol 2, p. 332.*
+*CR 2e p583; CTC2 p332*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 70-year-old has a pulsatile mass behind the knee; ultrasound shows a 2.4 cm popliteal artery with clot. What else should you image, and does it need repair?
-> **The other knee and the abdominal aorta; yes**, because it is over 2 cm (stent graft or bypass).
+> [!question]- 2.4 cm popliteal aneurysm with clot. What else to image? Repair?
+> Other knee + aorta; yes (over 2 cm)
 
-> [!question]- A 45-year-old man with claudication has T2-bright cysts in the popliteal artery wall and smooth narrowing on MRA. Diagnosis?
-> **Cystic adventitial disease** (scimitar sign).
+> [!question]- Man, claudication; T2-bright cysts in popliteal wall, smooth MRA narrowing?
+> Cystic adventitial disease (scimitar)
 
-> [!question]- What is the best imaging test for suspected popliteal entrapment?
-> **Dynamic MRA**, at rest and during plantar flexion or dorsiflexion.
+> [!question]- Best test for popliteal entrapment?
+> Dynamic MRA (rest + plantar/dorsiflexion)
 
-> [!question]- A child has a port-wine stain and an overgrown leg; MRV shows a large lateral superficial vein up the calf and thigh with poor deep drainage. Diagnosis?
-> **Klippel-Trénaunay syndrome**; the lateral marginal vein of Servelle is the giveaway of this low-flow malformation.
+> [!question]- Port-wine stain, overgrown leg, large lateral superficial vein, poor deep drainage?
+> KTS (vein of Servelle)
 
-> [!question]- A patient with massive iliofemoral DVT has a blue, cold, painful leg. Name it and explain the color.
-> **Phlegmasia cerulea dolens**; the collateral veins have clotted as well, so the limb becomes ischemic.
+> [!question]- Massive iliofemoral DVT, blue cold leg. Name, why?
+> Phlegmasia cerulea dolens; collaterals clotted → ischemia
 
-> [!question]- Same overgrown limb and port-wine stain, but with arteriovenous fistulas. Diagnosis?
-> **Parkes Weber syndrome** (high flow).
-
-Want more? Read the full [[Vascular - Lower extremity vessels#6. Popliteal aneurysm|popliteal aneurysm]], [[Vascular - Lower extremity vessels#7. Non-atherosclerotic arterial disease|non-atherosclerotic disease]] and [[Vascular - Lower extremity vessels#8. Venous disease and vascular malformations (CTC)|venous disease]] sections, or see [[Vascular - Mesenteric and pelvic vessels#May-Thurner syndrome|May-Thurner in the pelvic vessels chapter]].
+> [!question]- Port-wine stain + overgrowth + AV fistulas?
+> Parkes Weber

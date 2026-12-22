@@ -7,158 +7,152 @@ id: M089
 system: GU
 topics: ["Prostatitis and BPH", "Prostate cancer on MRI"]
 parts: [B197, B198]
-minutes: 14
+minutes: 10
 knowledge: "[[GU - MRI of the prostate]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Prostatitis, BPH and prostate cancer on MRI
+# GU: Prostatitis, BPH, prostate cancer on MRI
 
-⏱ about 14 minutes · Session 198 of 398 · Mon Sep 20, 2027 · Full notes: [[GU - MRI of the prostate#3. Prostatitis and BPH|Prostatitis and BPH]] · [[GU - MRI of the prostate#4. Prostate cancer on MRI|Prostate cancer on MRI]]
+Session 198 of 398 · Mon Sep 20, 2027 · ~10 min · Notes: [[GU - MRI of the prostate#3. Prostatitis and BPH|Prostatitis and BPH]] · [[GU - MRI of the prostate#4. Prostate cancer on MRI|Prostate cancer on MRI]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-### Case 1
-
-A 70-year-old with a weak stream and nocturia. Sagittal (left) and axial (right) T2 MRI, with the abnormal areas outlined:
+**Case 1.** Sagittal (left) and axial (right) T2 MRI.
 
 ![[CTC1 p434 d1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is pushing up into the bladder base on the sagittal image?
-2. Which zone holds the outlined nodule on the axial image, and what does its margin look like?
-3. What is the diagnosis?
-4. Why does this make transition zone cancer hard to find?
+What bulges into bladder? Zone and margin of nodule? Dx? Why TZ cancer is hard?
 
-> [!success]- Answer (tap to open)
-> **Benign prostatic hyperplasia.**
-> 1. An **enlarged central gland**, including the **median lobe**, bulging into the bladder base.
-> 2. The **transition zone**. The nodule is **round, well circumscribed and heterogeneous**, with a dark rim (capsule).
-> 3. **BPH**, very common in older men; one definition is a gland **over 30 cc**. It causes outlet obstruction, a thick trabeculated bladder, and diverticula.
-> 4. BPH nodules **can restrict diffusion and can enhance**, just like cancer.
+> [!success]- Answer
+> **BPH**
+> - Enlarged central gland/median lobe into bladder base
+> - **TZ** nodule: round, circumscribed, heterogeneous, dark capsule
+> - >30 cc; outlet obstruction, trabeculated bladder, diverticula
+> - BPH nodules can restrict and enhance like cancer
 >
-> *Image: Crack the Core Vol 1, p. 434*
+> *CTC1 p434*
 
-### Case 2
-
-A man had a prostate biopsy three weeks ago and now has a staging MRI. Axial fat-suppressed T1:
+**Case 2.** Post-biopsy fat-suppressed T1 MRI.
 
 ![[CR p281 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is the bright signal on each side (yellow arrows)?
-2. Why is the central dark area (red arrows) suspicious?
-3. Name the sign.
-4. What should you always do before calling a T2-dark spot cancer after a biopsy?
+Bright signal (yellow)? Dark area (red)? Sign? Rule before calling T2-dark cancer post-biopsy?
 
-> [!success]- Answer (tap to open)
-> **Hemorrhage exclusion sign, pointing to cancer.**
-> 1. **Subacute blood** from the biopsy in the normal peripheral zone (yellow arrows), bright on T1.
-> 2. Normal prostate is rich in **citrate**, a natural anticoagulant, so it bleeds after biopsy. Cancer makes **less citrate**, bleeds less, and **stays dark** (red arrows).
-> 3. **Hemorrhage exclusion sign:** a dark area that the post-biopsy blood avoids.
-> 4. **Check the T1 images** (blood is T2 dark too), or wait several weeks after biopsy before scanning.
+> [!success]- Answer
+> **Hemorrhage exclusion sign**
+> - Yellow: T1-bright post-biopsy blood in normal PZ
+> - Normal tissue rich in **citrate** (anticoagulant) → bleeds; cancer less citrate → stays dark (red)
+> - Check **T1** before calling a T2-dark spot cancer, or wait several weeks
 >
-> *Image: Core Radiology 2e, p. 281*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/50691)
+> *CR 2e p281* · [Radiopaedia](https://radiopaedia.org/cases/50691)
 
 ---
 
-## The one idea (about 1 min)
+## Prostatitis
 
-Prostate cancer has a three-part signature: **dark on T2, dark on ADC (restricted diffusion, bright on high b-value DWI), and early enhancement.** Diffusion is usually judged by eye. The trouble is that its two main **mimics** share parts of that signature, and each lives in its own zone: **prostatitis** in the peripheral zone and **BPH** in the transition zone. Once you've found a real cancer, the main job of MRI is to separate disease **confined to the gland** (surgery) from disease **outside it** (radiation and hormones).
+- ~10% of men; PSA fluctuates or ↓ with antibiotics
+- Acute: young, fever, urinary symptoms; reflux or instrumentation
+- Chronic: older, recurrent/undertreated or obstruction; local symptoms
+- Granulomatous: idiopathic, self-limited
+- MRI: PZ; T2 dark, mild–moderate restriction, early enhancement; band/wedge
+
+| | PZ cancer | Prostatitis |
+| --- | --- | --- |
+| T2 | Focal round dark | Diffuse/band/wedge |
+| ADC | Markedly dark | Mild–moderate |
+| DCE | Early | Early |
+| PSA | Rising | Fluctuates/falls on antibiotics |
+
+---
+
+## BPH
+
+- >30 cc; **TZ**; median lobe into bladder base
+- Nodules heterogeneous T2, circumscribed, dark capsule; can restrict/enhance
 
 > [!tip] Crack the Core
-> **Cancer and BPH nodules can both restrict diffusion and both enhance.** In the transition zone, the **T2 margin** decides: a capsule means BPH; a smudgy lens with no capsule means cancer.
+> IVP: J-shaped / fishhook / hockey stick distal ureter
+
+| | TZ cancer | BPH nodule |
+| --- | --- | --- |
+| T2 | Homogeneous dark, "erased charcoal", no capsule, lenticular | Heterogeneous, round, encapsulated |
+| ADC | Dark | Less dark |
+| Enhancement | Early, washout | Can enhance |
 
 ---
 
-## Prostatitis and BPH, the mimics (about 3 min)
+## Prostate cancer on MRI
 
-- **Prostatitis** sits in the **peripheral zone**: T2 dark, some restricted diffusion, early enhancement. It is usually **band-like or wedge-shaped**, and it restricts **less** than cancer. The PSA may wobble or drop on antibiotics.
-- **BPH** sits in the **transition zone**: round, **encapsulated**, heterogeneous nodules. Cancer there is **smudgy and has no capsule**.
-
-### Bacterial prostatitis in brief
-
-- About 1 in 10 men get it.
-- **Acute:** young men, fever and urinary symptoms; infected urine refluxing into the gland or instrumentation such as biopsy.
-- **Chronic:** older men with undertreated or recurrent infection or outlet obstruction; local symptoms only.
-- **Granulomatous:** usually idiopathic and settles on its own.
-
-> [!tip] Crack the Core
-> On an **IVP**, BPH shows up as a distal ureter that curls up around the big prostate: the **"J-shaped," "fishhook"** or **"hockey stick"** ureter.
-
----
-
-## Prostate cancer on MRI (about 3 min)
+- Most in PZ
+- Gleason pattern 1–5; score = most common + second
+- MRI goal: organ-confined (T2 → prostatectomy) vs outside (ADT + RT)
+- Cancer: **DWI bright / ADC dark**, **T2 dark**, **early enhancement**; DWI read visually
+- MRS: high choline, low citrate (rarely done)
 
 ![[CTC1 p432 d1.jpg|520]]
 
-*Peripheral zone cancer: a focal T2-dark lesion (left, arrow), restricted diffusion (middle, arrow) and early enhancement (right). Image: Crack the Core Vol 1, p. 432.*
+- T2 dark (left), restricted diffusion (middle; high-b DWI, bright), early enhancement (right)
+- CTC labels middle "dark on ADC" but panel is bright (DWI)
+
+*CTC1 p432*
 
 > [!tip] Crack the Core
-> **Grade, score and group are not the same.** A grade is one pattern (1–5). The score adds the two most common patterns, most common first (3+4 = 7). The **grade group** settles which 7: **3+4 is group 2, 4+3 is group 3**.
-
-### Why MRI misses some cancers
-
-- **Low-grade** tumors (Gleason under 7) often don't show.
-- Some cancers **aren't dark on T2**.
-- **Central zone** cancers are hard to see on T2.
-- A peripheral zone already darkened by **chronic prostatitis** hides cancer.
-
-### What "clinically significant" means
-
-Crack the Core's working definition: **Gleason 7 or more**, volume **over 0.5 cc**, or **extension through the capsule**. Clues to extension: lost T2 signal in a seminal vesicle, a bulging or broken capsule, lost fat between prostate and rectum, asymmetric neurovascular bundles.
+> T2 dark, ADC dark, early enhancement with washout (type 3)
 
 > [!tip] Crack the Core
-> **PSA numbers:** normal under 4; low risk under 10; high risk over 20. After prostatectomy it should be zero, and **0.2 means recurrence**. A **PSA under 20 makes bone metastases unlikely**.
+> Grade (1 pattern) ≠ score (sum) ≠ group; 3+4 = group 2, 4+3 = group 3
+
+> [!tip] Crack the Core
+> PSA: normal <4; low risk <10; high >20; post-prostatectomy 0.2 = recurrence; post-RT nadir + 2.0; PSA <20 → bone mets unlikely; bone scan for blastic mets
+
+**Misses**: Gleason <7, non-T2-dark cancers, CZ, dark PZ (chronic prostatitis)
+**Mimics**: prostatitis, ADT (whole gland dark), post-biopsy blood (T2 dark, T1 bright)
+
+> [!tip] Crack the Core
+> Post-biopsy subacute blood T1 bright; check T1 or wait weeks
+
+- **Clinically significant** (CTC): Gleason ≥7, >0.5 cc, or ECE
+- ECE: lost SV T2 signal, bulging/broken capsule, lost rectoprostatic fat, asymmetric NV bundles
 
 ---
 
-## Lookalikes (about 4 min)
+## Lookalikes: cancer vs mimics
 
-### Cancer and its mimics, zone by zone
-
-Cover the right two columns and name each lesion.
-
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p432 d1.jpg\|240]] | **Peripheral zone cancer** | **Focal, round** T2-dark lesion, **markedly** dark on ADC, early enhancement, rising PSA. |
-| — | **Chronic prostatitis** | **Diffuse, band-like or wedge-shaped** T2-dark area, only mild to moderate ADC darkening, early enhancement. PSA that **wobbles or drops on antibiotics**. |
-| — | **Transition zone cancer** | Homogeneous, smudgy dark area ("**erased charcoal**"), **lens-shaped**, **no capsule**, dark on ADC, enhances early and washes out. |
-| — | **BPH nodule** | **Round, encapsulated**, heterogeneous on T2; less dark on ADC; may enhance (Case 1). |
-| — | **Post-biopsy hemorrhage** | Dark on T2 but **bright on T1**. Cancer is the spot the blood skips (Case 2). |
-| — | **Androgen-deprivation therapy** | The **whole gland** shrinks and turns dark on T2. |
+| ![[CTC1 p432 d1.jpg\|240]] | **PZ cancer** | Focal round, markedly ADC dark |
+| — | **Chronic prostatitis** | Band/wedge, mild ADC, PSA falls on antibiotics |
+| — | **TZ cancer** | Erased charcoal, lenticular, no capsule |
+| — | **BPH nodule** | Round, encapsulated |
+| — | **Post-biopsy blood** | T1 bright |
+| — | **ADT** | Whole gland T2 dark |
 
-*Image: Crack the Core Vol 1, p. 432.*
-
----
-
-## Check yourself (about 2 min)
-
-> [!question]- A man's PSA dropped after a course of antibiotics. MRI shows a band of T2-dark signal in the peripheral zone with mild restricted diffusion. Most likely?
-> **Chronic prostatitis.** Cancer is usually focal and round and restricts more.
-
-> [!question]- A transition zone lesion is lens-shaped, homogeneously dark on T2 and has no capsule. BPH or cancer?
-> **Cancer** (the "erased charcoal" look). BPH nodules are round and encapsulated.
-
-> [!question]- Which feature does NOT help separate prostatitis from cancer: T2 shape, degree of ADC darkening, or early enhancement?
-> **Early enhancement.** Both enhance early.
-
-> [!question]- What three MRI features together suggest prostate cancer?
-> **Dark on T2, dark on ADC (restricted diffusion), and early enhancement.**
-
-> [!question]- Which is worse, Gleason 3+4 or 4+3, and what grade groups are they?
-> **4+3** (grade group 3) is worse than **3+4** (grade group 2), because more of the tumor is the worse pattern.
-
-> [!question]- After prostatectomy, a man's PSA has risen to 0.2. What does that mean?
-> **Biochemical recurrence.** It should be undetectable after the gland is removed.
+*CTC1 p432*
 
 ---
 
-Want more? Read the full [[GU - MRI of the prostate#3. Prostatitis and BPH|prostatitis and BPH]] and [[GU - MRI of the prostate#4. Prostate cancer on MRI|prostate cancer on MRI]] sections, or go on to [[GU - MRI of the prostate#5. PI-RADS|PI-RADS]].
+## Check yourself
+
+> [!question]- PSA fell on antibiotics; PZ band of T2 dark, mild restriction?
+> Chronic prostatitis
+
+> [!question]- TZ lens-shaped, homogeneous dark, no capsule?
+> Cancer (erased charcoal)
+
+> [!question]- Feature not separating prostatitis from cancer?
+> Early enhancement
+
+> [!question]- Three MRI features of cancer?
+> T2 dark, ADC dark, early enhancement
+
+> [!question]- 3+4 vs 4+3: worse, groups?
+> 4+3 (group 3) > 3+4 (group 2)
+
+> [!question]- Post-prostatectomy PSA 0.2?
+> Recurrence

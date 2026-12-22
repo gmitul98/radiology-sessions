@@ -7,156 +7,156 @@ id: M103
 system: GU
 topics: ["Anatomy and the normal cycle", "Adnexal torsion"]
 parts: [B206, S33]
-minutes: 13
+minutes: 10
 knowledge: "[[GU - Ovaries and adnexa]]"
 done: false
 tags: [radiology/session, radiology/gu]
 ---
 
-# GU: Ovarian anatomy, the normal cycle and adnexal torsion
+# GU: Ovarian anatomy, normal cycle, adnexal torsion
 
-⏱ about 13 minutes · Session 359 of 398 · Wed May 10, 2028 · Full notes: [[GU - Ovaries and adnexa#1. Anatomy and the normal cycle|Ovarian anatomy and cycle]] · [[GU - Ovaries and adnexa#2. Adnexal torsion|Adnexal torsion]]
+Session 359 of 398 · Wed May 10, 2028 · ~10 min · Notes: [[GU - Ovaries and adnexa#1. Anatomy and the normal cycle|Ovarian anatomy and cycle]] · [[GU - Ovaries and adnexa#2. Adnexal torsion|Adnexal torsion]]
 
-> When you finish, tick **done** in the properties at the top. It feeds the [[Core Curriculum Home|session log]].
+> Tick **done** in the properties when finished ([[Core Curriculum Home|session log]]).
 
 ---
 
-## Unknown case (about 2 min)
+## Unknowns
 
-A 28-year-old woman has sudden right pelvic pain that comes and goes. Axial T2-weighted MRI:
+**Case 1.** Axial T2 MRI pelvis.
 
 ![[CR p315 fig1.jpg|520]]
 
-Before you open the answer, decide:
-1. What is wrong with the right ovary?
-2. What's the diagnosis?
-3. Why is the bright lesion inside the ovary important?
-4. If Doppler had shown flow, would that change your answer?
+Right ovary? Dx? Significance of the intraovarian lesion? Would Doppler flow change it?
 
-> [!success]- Answer (tap to open)
-> **Right ovarian torsion.**
-> 1. **The right ovary is big and out of place**, sitting back in the pouch of Douglas. Its central stroma is swollen (yellow arrow) and the small follicles are pushed to the rim (red arrows). The normal left ovary is partly seen (blue arrow).
-> 2. **Torsion.** An enlarged ovary is the most common finding on US, CT and MRI; peripheral follicles and an odd position support it.
-> 3. **It may be the lead point.** A mass, most often a dermoid, makes the ovary more likely to twist.
-> 4. **No.** The ovary has a dual blood supply and may twist and untwist, so flow does not exclude torsion.
+> [!success]- Answer
+> **Right ovarian torsion**
+> - Enlarged right ovary displaced into pouch of Douglas
+> - Edematous central stroma (yellow), peripheral follicles (red); normal left ovary (blue)
+> - T2-bright intraovarian lesion = possible **lead point** (commonest: dermoid)
+> - Flow does not exclude: dual supply, intermittent twisting
 >
-> *Image: Core Radiology 2e, p. 315*
->
-> [See a full case on Radiopaedia](https://radiopaedia.org/cases/ovarian-torsion-63)
+> *CR 2e p315* · [Radiopaedia](https://radiopaedia.org/cases/ovarian-torsion-63)
 
 ---
 
-## The one idea (about 1 min)
+## Anatomy and the normal cycle
 
-**Know the normal ovary well enough that the abnormal one stands out.** A premenopausal ovary is **supposed to have cysts**, and their size tells you where she is in the cycle. A **torsed ovary is big**: a swollen ovary over 4 cm with peripheral follicles in a woman with acute pain is torsion until proven otherwise, **whatever the Doppler shows**, because the ovary has a **dual blood supply** and can twist intermittently.
-
----
-
-## Anatomy and the normal cycle (about 3 min)
-
-Learn the size words and most "masses" turn out to be normal:
-- **Under 1 cm:** follicle.
-- **1–2 cm:** dominant follicle (about 2 cm by mid cycle).
-- **Over 3 cm:** now it's called a cyst.
+- **Supply**: ovarian artery (aorta, lateral) + uterine artery branch (internal iliac, medial) → **dual**
+- **Tube**: interstitial (narrowest) → isthmus → ampulla → infundibulum/fimbriae
+- **Size words**: under 1 cm follicle; 1–2 cm dominant follicle (~2 cm mid cycle); over 3 cm cyst
 
 ![[CTC1 p417 d1 crop.jpg|520]]
 
-The cycle in one strip: many small follicles early, one dominant follicle growing until the LH surge, release of the egg at ovulation, then a crumpled corpus luteum in the second half.
-*Image: Crack the Core Vol 1, p. 417*
+- Follicular phase small follicles → dominant follicle → LH surge, ovulation → corpus luteum
 
-> [!tip] Crack the Core
-> If a question never says whether she's pre- or postmenopausal, **treat age 50 as the dividing line**.
+*CTC1 p417*
 
-**Day by day:**
-- **Days 5–7:** several small follicles, all under 3 cm.
-- **Days 8–13:** a **dominant follicle** pulls ahead.
-- **Day 14, ovulation:** a little bleeding into the emptied follicle (corpus hemorrhagicum), which becomes the **corpus luteum**.
-- **Days 15–20:** the corpus luteum fills with fluid, up to about 3 cm.
-- **Days 20–28:** with no pregnancy it shrinks to the **corpus albicans**, which ultrasound can't see.
-- **If she's pregnant:** the corpus luteum persists and makes **progesterone**. The hCG that keeps it going comes from the trophoblast, not from the corpus luteum. A large corpus luteum can be mistaken for an ectopic, but ovarian ectopics are very rare.
+| Days | Ovary |
+| --- | --- |
+| 5–7 | Several follicles, all under 3 cm |
+| 8–13 | Dominant follicle |
+| 14 | Ovulation; corpus hemorrhagicum → corpus luteum |
+| 15–20 | CL fills with fluid, up to ~3 cm |
+| 20–28 | No pregnancy → corpus albicans (not seen on US) |
 
-A small amount of cul-de-sac fluid after ovulation is normal.
-
-**Blood supply**, the key to torsion: the **ovarian artery** straight off the aorta, plus a branch of the **uterine artery** from the internal iliac. **Fallopian tube** from the uterus outward: interstitial (narrowest), isthmus, ampulla, infundibulum with fimbriae.
+- Pregnancy: CL persists, secretes progesterone
+- CR says CL secretes β-hCG; hCG actually from trophoblast (sustains CL)
+- Prominent CL can mimic ectopic; ovarian ectopic very rare
+- Small post-ovulatory cul-de-sac fluid = normal
+- **Cumulus oophorus**: tiny bump in mature follicle → ovulation soon; absence meaningless
 
 | | Normal volume |
 | --- | --- |
-| Adult, premenopausal | Up to about **15 mL** (some say 20) |
-| Postmenopausal | About **6 mL** at most; it keeps shrinking with age |
-| Child | Small until about age 8–9 |
+| Premenopausal | Up to ~15 mL (some: 20) |
+| Postmenopausal | ≤ ~6 mL (~8 mL at 40 → ~1 mL at 70) |
+| Child | Small until ~8–9 yr |
+
+- Postmenopausal ovary abnormal if enlarged or **2× the other**, even without mass
+- PET: premenopausal can be hot (cycle) → scan in first week; postmenopausal should not be hot
+- Clomiphene etc. → many bilateral follicles, often over 20 mm mid cycle
 
 > [!tip] Crack the Core
-> Three house rules for the ovary: **don't biopsy it** (or suggest a biopsy), **follow the gonadal vein** on CT when you can't find it, and **blood inside a cystic mass usually points to something benign**.
+> Pre/postmenopausal not stated → cutoff age 50
+
+> [!tip] Crack the Core
+> Never biopsy an ovary; CT: follow gonadal vein to find it; blood in a cystic mass → usually benign
 
 ---
 
-## Adnexal torsion (about 2 min)
+## Adnexal torsion
 
-A twisted, swirling pedicle (whirlpool sign) clinches it but is uncommon.
+- Twisted ovarian vascular pedicle; pain, may be episodic
+- Reproductive age; common in pregnancy
+- **Right** more often (sigmoid restricts left); mimics appendicitis
+- Lead point: **dermoid** commonest
+- **Whirlpool sign**: very specific, uncommon
+- Common, less specific: ovary **over 4 cm**, odd position (even contralateral), **peripheral follicles**, free fluid
+- Doppler variable: absent flow usually = infarction; flow may be normal, intermittent, or absent/reversed diastolic
+- CT/MRI: enlarged ovary commonest; twisted pedicle pathognomonic
+
+| | Ovarian torsion | Testicular torsion |
+| --- | --- | --- |
+| Supply | Dual | Single |
+| Flow present | Does not exclude | Absent flow is key |
+| Best sign | Ovary over 4 cm, peripheral follicles | Absent flow, twisted cord |
+| Cause | Lead point (dermoid) | Bell-clapper |
 
 > [!tip] Crack the Core
-> **The ovary is not a testicle.** The most constant finding in torsion is a **big ovary**; flow does not rule it out. **Big ovary + pain = torsion** until proven otherwise.
-
-It's **more common on the right** (the sigmoid limits the left adnexa, and right torsion can mimic appendicitis) and in **pregnancy**. **Absent flow**, when you do see it, usually means the ovary is already infarcted.
-
-**Hemorrhagic cyst vs solid nodule**, the pair people mix up:
+> Ovary is not a testicle: big ovary + pain = torsion until proven otherwise; flow does not exclude
 
 ![[CTC1 p422 d1 crop.jpg|520]]
 
-> **Crack the Core, p. 422:** Hemorrhagic cyst, the classic lacy "fishnet" pattern of internal echoes with through-transmission.
+- Hemorrhagic cyst: lacy fishnet echoes, through-transmission
 
-The trap is mistaking clot for a mural nodule. Retracting clot has a **concave** edge and **no flow**; a true **solid nodule** is **convex** with **internal flow**, and a solid nodule with flow is malignant until proven otherwise.
+*CTC1 p422*
+
+- Retracting clot: **concave**, no flow; solid nodule: **convex**, internal flow
 
 > [!tip] Crack the Core
-> **Corpus luteum vs ectopic:** both can have a ring of fire. The corpus luteum is **in** the ovary and **moves with it** when you push; a tubal ectopic **moves separately** and its ring is usually **brighter** than ovary.
+> CL vs ectopic: both ring of fire; CL in ovary, moves with it on probe push; tubal ectopic moves separately, ring usually brighter than ovary
 
 ---
 
-## Lookalikes (about 3 min)
+## Lookalikes: normal or not
 
-### Normal or not?
-
-Cover the right two columns and decide.
-
-| Image | Finding | What gives it away |
+| Image | Finding | Discriminator |
 | --- | --- | --- |
-| ![[CTC1 p418 d1.jpg\|240]] | **Cumulus oophorus (normal)** | Tiny bright bump (arrow) on the wall of a mature dominant follicle. Ovulation is close. Not seeing one means nothing. |
-| — | **Fertility-drug ovaries (expected)** | Clomiphene and similar drugs make **many follicles in both ovaries**, often over 2 cm by mid cycle. |
-| — | **Hot ovary on PET, age 30 (can be normal)** | Premenopausal ovaries can take up FDG with the cycle. Scan in the **first week** of the cycle if possible. |
-| — | **Hot ovary on PET, age 65 (abnormal)** | A postmenopausal ovary **should not be hot**. |
-| — | **Postmenopausal ovary twice the size of the other (abnormal)** | Even without a visible mass. Postmenopausal volume should stay around **6 mL or less**. |
+| ![[CTC1 p418 d1.jpg\|240]] | **Cumulus oophorus** (normal) | Tiny echogenic bump (arrow) in mature follicle |
+| — | **Fertility-drug ovaries** (expected) | Many bilateral follicles, over 20 mm mid cycle |
+| — | **Hot ovary, age 30** | Can be normal (cycle) |
+| — | **Hot ovary, age 65** | Abnormal |
+| — | **Postmenopausal ovary 2× other** | Abnormal even without mass |
 
-### Acute adnexal pain
+## Lookalikes: acute adnexal pain
 
-| Image | Diagnosis | What gives it away |
+| Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Ovarian torsion** | **Enlarged ovary** with edematous central stroma, **peripheral follicles**, odd position, free fluid. Doppler is variable. (See the unknown.) |
-| ![[CR p316 fig3.jpg\|240]] | **Hemorrhagic cyst** | **Lacy, web-like "fishnet" echoes** with **no internal flow** (here the color sits outside the cyst); retracting clot has **concave** edges. Should be gone in 6–12 weeks. |
-| — | **Corpus luteum** | Hypoechoic, solid-looking structure **inside** the ovary with a **"ring of fire"** of peripheral flow; it moves with the ovary when you push. |
-| — | **Tubo-ovarian abscess** | The end of the PID spectrum: look for a **hydro- or pyosalpinx** and an ill-defined uterine margin ("indefinite uterus") in the setting of infection. |
+| — | **Torsion** | Enlarged ovary, central edema, peripheral follicles, free fluid; Doppler variable |
+| ![[CR p316 fig3.jpg\|240]] | **Hemorrhagic cyst** | Fishnet echoes, no internal flow, concave clot; resolves 6–12 wk |
+| — | **Corpus luteum** | Intraovarian, ring of fire; moves with ovary |
+| — | **TOA** | PID: hydro/pyosalpinx, "indefinite uterus" |
 
-*Images: Crack the Core Vol 1, p. 418; Core Radiology 2e, p. 316.*
+*CTC1 p418 · CR 2e p316*
 
 ---
 
-## Check yourself (about 2 min)
+## Check yourself
 
-> [!question]- A 28-year-old has a 2 cm anechoic structure in one ovary on day 12. What is it?
-> **A dominant follicle.** Normal; it's under 3 cm, so not a cyst.
+> [!question]- 2 cm anechoic ovarian structure, day 12?
+> Dominant follicle (normal)
 
-> [!question]- On CT you can't find the left ovary. What's the trick?
-> **Trace the left gonadal vein** down to it.
+> [!question]- Cannot find left ovary on CT?
+> Follow left gonadal vein
 
-> [!question]- A 70-year-old's right ovary measures twice the left, with no discrete mass. Normal?
-> **No.** A postmenopausal ovary twice the size of its partner is abnormal and needs workup.
+> [!question]- 70-year-old, right ovary 2× left, no mass?
+> Abnormal → workup
 
-> [!question]- A 25-year-old with sudden right pelvic pain has a 7 cm right ovary with peripheral follicles and a central dermoid. Arterial and venous flow are present. Diagnosis?
-> **Ovarian torsion** with a dermoid lead point. Flow doesn't exclude it because of the dual blood supply and intermittent twisting.
+> [!question]- Sudden right pain, 7 cm ovary, peripheral follicles, dermoid, flow present?
+> Torsion with dermoid lead point; flow does not exclude
 
-> [!question]- A complex cyst has lacy internal echoes and a clot with concave margins and no flow. What next?
-> **Hemorrhagic cyst; follow-up US in 6–12 weeks** to confirm it resolves. If it persists, think endometrioma.
+> [!question]- Lacy echoes, concave clot, no flow. Next?
+> Hemorrhagic cyst; US in 6–12 wk (persistent → endometrioma)
 
-> [!question]- Which ovary twists more often, and why does that matter clinically?
-> **The right.** The sigmoid restricts the left adnexa, and right torsion can mimic appendicitis.
-
-Want more? Read the full [[GU - Ovaries and adnexa#1. Anatomy and the normal cycle|anatomy and cycle]] and [[GU - Ovaries and adnexa#2. Adnexal torsion|adnexal torsion]] sections, or go on to [[GU - Ovaries and adnexa#3. Functional ovarian cysts|functional ovarian cysts]].
+> [!question]- Which side twists more; why relevant?
+> Right; mimics appendicitis
