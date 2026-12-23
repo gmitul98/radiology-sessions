@@ -12,7 +12,7 @@ questions: 9
 **9 questions** · Neuroradiology: A Core Review (Dubey, 2018), Pediatric Imaging: A Core Review (Blumer, Biko & Halabi, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 9
 > - **C.** Arteriovenous malformation
 > - **D.** Cavernous hemangioma
 
-> [!success]- Answer: A. Lymphatic malformation
+> [!success]- Show answer
+> **Answer: A. Lymphatic malformation**
+>
 > Lymphatic malformation.
 >
 > ![[CR NEURO 15-13 ans.jpg]]
@@ -62,7 +64,9 @@ questions: 9
 > - **C.** Retinopathy of prematurity
 > - **D.** Orbital toxocariasis
 
-> [!success]- Answer: B. Retinoblastoma
+> [!success]- Show answer
+> **Answer: B. Retinoblastoma**
+>
 > There are mildly enhancing mineralized T2 hypointense masses present within the bilateral globes, which are fairly symmetric in appearance. There is no extension into the surrounding intraorbital structures. Retinoblastomas are the most common intraocular neoplasm found in childhood. Presentation is most frequently with leukocoria or loss of red-eye reflex. Overall, approximately 30% to 40% are bilateral and often synchronous. The bilateral occurrence is even higher in inherited forms and tends to occur at a younger age. They are generally characterized by a heterogeneous retinal mass with calcifications, necrotic components, and increased vascularization on Doppler ultrasound/enhancement on CT/MRI. MRI is the modality of choice for pretreatment staging on retinoblastoma. Prognosis depends on the stage. Overall, the cure rate has risen to over 90% in first world nations.
 >
 > > [!quote]- References
@@ -90,7 +94,9 @@ questions: 9
 > - **C.** Papillary thyroid carcinoma
 > - **D.** Thyroglossal duct cyst
 
-> [!success]- Answer: B. Ectopic thymus
+> [!success]- Show answer
+> **Answer: B. Ectopic thymus**
+>
 > In the left neck, there is a slightly lobulated, oblong slightly T2 hyperintense, minimally enhancing lesion in the left paracervical, submandibular, and carotid spaces.
 >
 > Also notable, there is a slightly asymmetric morphology of the thymic gland with prominence on the right. Signal characteristics of this gland are similar to the lesion in the left neck.
@@ -120,7 +126,9 @@ questions: 9
 > - **C.** Sublingual
 > - **D.** Minor
 
-> [!success]- Answer: A. Parotid
+> [!success]- Show answer
+> **Answer: A. Parotid**
+>
 > In the region of the right parotid gland, there is a rounded fluid density. There is surrounding thick enhancement with overlying soft tissue swelling. Given the patient's age, differential considerations include an infected or inflamed branchial cleft cyst. Acute inflammation of parotid gland in a child can be cause by:
 >
 > Top differential considerations:
@@ -150,7 +158,9 @@ questions: 9
 > - **C.** Ectopic thymus
 > - **D.** Branchial apparatus cyst
 
-> [!success]- Answer: A. Thyroglossal duct cyst
+> [!success]- Show answer
+> **Answer: A. Thyroglossal duct cyst**
+>
 > On US, in the midline at the suprasternal region, just below level of thyroid, is a hypoechoic rounded mass with posterior acoustic enhancement and internal echogenic debris. On MRI, there is a T2 hyperintense cystic neck lesion with rim enhancement extending between the hyoid bone and laryngeal prominence.
 >
 > ![[PEDS Blumer1e-ch005-unimage042.jpg]]
@@ -190,7 +200,9 @@ questions: 9
 > - **C.** Thyroglossal duct cyst
 > - **D.** Second branchial cleft cyst
 
-> [!success]- Answer: B. Venolymphatic malformation
+> [!success]- Show answer
+> **Answer: B. Venolymphatic malformation**
+>
 > Extensive multiloculated bilateral transspatial mixed venolymphatic malformation demonstrating innumerable small fluid-filled cysts involving the face and neck with extension inferiorly to the anterior chest wall and superior mediastinum. Percutaneous sclerotherapy for treatment of bilateral neck lymphatic malformation was performed. The neck radiograph demonstrates retained contrast from the procedure.
 >
 > Lymphatic malformations are benign vascular lesions that arise from embryological disturbances in the development of the lymphatic system. They encompass a wide spectrum of related abnormalities, including cystic lymphatic lesions, angiokeratoma, destructive lymphatic malformations that occur in bones (Gorham-Stout syndrome), lymphatic and chylous leak conditions, and lymphedema. Symptoms of lymphatic malformations are related to the anatomical location of these lesions, as well as to the extent of involvement of the local anatomical structures.
@@ -224,7 +236,9 @@ questions: 9
 > - **C.** Fibromatosis colli
 > - **D.** Lymphadenitis
 
-> [!success]- Answer: C. Fibromatosis colli
+> [!success]- Show answer
+> **Answer: C. Fibromatosis colli**
+>
 > There is a round hypoechoic heterogeneous fusiform lesion within the right sternocleidomastoid muscle. The lesion has internal vascularity similar to the adjacent musculature. Fibromatosis colli is a rare form of infantile fibromatosis that occurs within the sternocleidomastoid muscle (SCM). Presentation is usually with torticollis and is most frequently related to birth trauma (e.g., forceps delivery) or malposition in the womb. Ultrasound is the imaging modality of choice. The SCM is diffusely enlarged in a fusiform manner, with resultant shortening when the head is turned away from the affected side (mastoid process drawn inferiorly toward the ipsilateral head of clavicle). Echogenicity of the SCM may vary. Color Doppler may reveal a high-resistance waveform. The enlarged area often moves synchronously with the rest of the SCM muscle on real-time sonography. It is a self-limiting condition and usually resolves within 4 to 8 months and is treated conservatively with physiotherapy.
 >
 > > [!quote]- References
@@ -248,7 +262,9 @@ questions: 9
 > - **C.** Patau
 > - **D.** Edward
 
-> [!success]- Answer: B. Turner
+> [!success]- Show answer
+> **Answer: B. Turner**
+>
 > US demonstrates an echogenic soft tissue mass at the posterior neck. MR was performed to assess for pulmonary lymphangiectasia in the setting of genetically proven Turner syndrome. The cystic hygroma is demonstrated (white arrows).
 >
 > ![[PEDS Blumer1e-ch008-unimage017.jpg]]
@@ -282,7 +298,9 @@ questions: 9
 > - **C.** Beckwith-Wiedemann
 > - **D.** Maffucci
 
-> [!success]- Answer: A. Klippel-Trenaunay-Weber
+> [!success]- Show answer
+> **Answer: A. Klippel-Trenaunay-Weber**
+>
 > MRI demonstrates an extensive venous vascular malformation of the right lower extremity, which extends from the level of the groin to the distal tibiotalar joint and involves both the subcutaneous and intramuscular compartments. Klippel-Trenaunay syndrome (KTS) is a complex congenital disorder characterized by the classic triad of capillary malformation, venous malformation, and limb overgrowth, with or without lymphatic malformation. In KTS, the persistence of embryonic avalvular venous structures, most notably the lateral vein of the thigh (lateral marginal vein of Servelle) and sciatic vein, can result in dilated tortuous varicosities, with superficial ones being more often located over the anterolateral thigh and leg.
 >
 > MRI with and without gadolinium contrast is the imaging study of choice to define the nature and extent of vascular anomalies in patients with KTS. MRI provides the highest diagnostic accuracy in the evaluation of the underlying venous and lymphatic abnormalities, as well as soft tissue and bony overgrowth. Venous malformations show uniform enhancement, whereas lymphatic malformations demonstrate rim or septal enhancement of cyst walls. Fluid–fluid levels and high T2 signal intensity are characteristic of lymphatic malformations. The presence of phleboliths as signal voids is characteristic of venous malformations.

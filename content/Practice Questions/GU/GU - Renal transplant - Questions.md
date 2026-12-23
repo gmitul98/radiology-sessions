@@ -12,7 +12,7 @@ questions: 5
 **5 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 5
 > - **C.** Renal vein thrombosis
 > - **D.** Normal superimposed waveforms
 
-> [!success]- Answer: C. Renal vein thrombosis
+> [!success]- Show answer
+> **Answer: C. Renal vein thrombosis**
+>
 > The images demonstrate holodiastolic reversal of flow within the intrarenal arcuate arteries. This indicates that higher-velocity systolic flow can enter the kidney, but lower-velocity diastolic flow must return retrograde out of the kidney via the arteries (as opposed to the veins). Note the absence of flow below the baseline during systole. This is an important feature to differentiate this clinically significant waveform from superimposition of simultaneously acquired arterial and venous waveforms (which is common and not inherently pathologic, Answer D).
 >
 > Holodiastolic reversal of flow within the intrarenal arcuate arteries of a renal transplant can be seen in the setting of renal vein thrombosis, acute tubular necrosis, or acute rejection. In all cases, presence of this waveform portends a poor prognosis for the graft. Holodiastolic reversal of flow combined with absent venous flow is highly suggestive of renal vein thrombosis, which has a high rate of graft failure and can lead to transplant nephrectomy. Some grafts can be salvaged with urgent thrombectomy and/or urgent thrombolysis. The role of catheter-directed thrombolysis and percutaneous thrombectomy for the management of this condition is evolving.
@@ -55,7 +57,9 @@ questions: 5
 > - **D.** Renal artery thrombosis
 > - **E.** Acute tubular necrosis
 
-> [!success]- Answer: B. Iatrogenic injury
+> [!success]- Show answer
+> **Answer: B. Iatrogenic injury**
+>
 > The images demonstrate a tangle of vessels within the lower pole of the renal transplant. Spectral analysis is consistent with a high-velocity low-resistance waveform characteristic of an arteriovenous fistula. In this setting, blood travels from the high-velocity arteries directly into the low-resistance veins without an intervening capillary bed. The lack of significant flow impedance results in a low-resistance pattern. Renal arteriovenous fistulae are most commonly caused by renal biopsy, in which the biopsy needle creates an aberrant communication between an intrarenal artery and an intrarenal vein. Renal arteriovenous fistulae are not often congenital (Answer C).
 >
 > Polyarteritis nodosa (Answer A) is a vasculitis characterized by numerous small intrarenal aneurysms. Renal artery thrombosis (Answer D) and acute tubular necrosis (Answer E) are both high-resistance conditions in which arterial flow has a difficult time passing through to the vein(s); that is the opposite of what is shown here.
@@ -77,7 +81,9 @@ questions: 5
 > - **C.** Low velocity, high resistance
 > - **D.** Low velocity, low resistance
 
-> [!success]- Answer: B. High velocity, low resistance
+> [!success]- Show answer
+> **Answer: B. High velocity, low resistance**
+>
 > The typical spectral Doppler waveform of a renal arteriovenous fistula is high velocity and low resistance. This is because high velocity arterial flow directly enters the vein(s) without an intervening capillary bed, allowing it to immediately exit without resistance. The measured resistive index in this setting is typically <0.5.
 >
 > > [!quote]- References
@@ -97,7 +103,9 @@ questions: 5
 > - **C.** Resistive index = 0.4 and blunted systolic upstroke
 > - **D.** Resistive index = 0.2 and elevated arterial velocity
 
-> [!success]- Answer: A. Resistive index = 1.0 and minimal diastolic flow
+> [!success]- Show answer
+> **Answer: A. Resistive index = 1.0 and minimal diastolic flow**
+>
 > Acute tubular necrosis (ATN) typically manifests as a high-resistance spectral waveform with minimal, absent, or reversed diastolic flow. ATN is caused by hypotension, which leads to global compromise of the kidney, diffuse ischemia, and vasoconstriction. A normal renal resistive index is 0.5 to 0.7 in the general population (Answer B) and 0.5 to 0.8 in the elderly. An elevated resistive index (0.8 to 1.0) is nonspecific and indicates acute or chronic renal, renovascular, or obstructive pathology. A low resistive index (0.1 to 0.4) indicates renal artery stenosis when low velocity (Answer C, with or without a blunted systolic upstroke; almost exclusively in transplant renal artery stenosis) or an arteriovenous fistula when high velocity (Answer D). In general, the resistive index is not a specific or sensitive marker for renal disease.
 >
 > > [!quote]- References
@@ -123,7 +131,9 @@ questions: 5
 > - **G.** End-diastolic velocity/Peak diastolic velocity
 > - **H.** End systolic velocity/Peak systolic velocity
 
-> [!success]- Answer: A. (Peak systolic velocity − End-diastolic velocity)/Peak systolic velocity
+> [!success]- Show answer
+> **Answer: A. (Peak systolic velocity − End-diastolic velocity)/Peak systolic velocity**
+>
 > The formula for calculating the renal arterial resistive index is
 >
 > ![[CR GU 4-6 ans.jpg]]

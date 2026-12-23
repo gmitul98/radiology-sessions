@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 2
 > - **C.** Tc-99m bone scan
 > - **D.** MRI
 
-> [!success]- Answer A: D. MRI
+> [!success]- Show answer (part A)
+> **Answer: D. MRI**
+>
 > A frontal radiograph of the left ankle demonstrates a 4-mm talar dome osteochondral lesion. This lesion often occurs as the result of inversion injury and may involve the medial or lateral talar dome. MRI is the modality of choice for characterizing these lesions, including estimating stability.
 >
 > > [!quote]- References
@@ -44,7 +46,9 @@ questions: 2
 > - **C.** absence of adjacent cyst-like change.
 > - **D.** overlying cartilage fissure.
 
-> [!success]- Answer B: A. fluid signal interface with the donor bone.
+> [!success]- Show answer (part B)
+> **Answer: A. fluid signal interface with the donor bone.**
+>
 > Findings indicating instability include fluid signal surrounding the fragment, cystic change underneath the fragment, and frank displacement. The addition of intra-articular contrast may help to differentiate granulation tissue surrounding a healing injury from actual fluid, which would indicate instability.
 >
 > > [!quote]- References
@@ -66,7 +70,9 @@ questions: 2
 > - **C.** Lateral weight-bearing aspect of the lateral femoral condyle
 > - **D.** Medial weight-bearing aspect of the lateral femoral condyle
 
-> [!success]- Answer: A. Lateral weight-bearing aspect of the medial femoral condyle
+> [!success]- Show answer
+> **Answer: A. Lateral weight-bearing aspect of the medial femoral condyle**
+>
 > The sagittal T2*-weighted gradient echo MR image of the knee shows a 13-mm femoral condyle osteochondritis dissecans. In this particular patient, the abnormality involves the lateral weight-bearing surface of the medial femoral condyle, the most common location in the adolescent knee. Osteochondritis dissecans is a term used in adolescents to describe a fracture extending through the articular cartilage and a portion of the underlying bone. Management of these lesions ranges from conservative to surgical and depends upon stability. It should be noted that the imaging criteria for instability differ among skeletally mature and skeletally immature individuals.
 >
 > > [!quote]- References

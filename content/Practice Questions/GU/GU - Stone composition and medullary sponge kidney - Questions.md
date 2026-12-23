@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 2
 > - **C.** Medullary nephrocalcinosis alone
 > - **D.** Medullary nephrocalcinosis and renal tubular ectasia
 
-> [!success]- Answer: D. Medullary nephrocalcinosis and renal tubular ectasia
+> [!success]- Show answer
+> **Answer: D. Medullary nephrocalcinosis and renal tubular ectasia**
+>
 > Medullary sponge kidney is characterized by medullary nephrocalcinosis and renal tubular ectasia. Renal tubular ectasia is characterized by radiating parallel linear contrast arrays at the medullary tips (two examples shown below); it should be distinguished from the normal “papillary blush,” which is homogeneous, vague, and nonlinear. The underlying abnormality in renal tubular ectasia is a defect in the renal tubules that results in tiny sac-like cysts that impair urine transit and predispose to stone formation. Many patients with renal tubular ectasia do not have calculi or systemic signs of renal disease; in these patients, the ectatic ducts are often thought to be an incidental finding.
 >
 > ![[CR GU 4-2 ans.jpg]]
@@ -61,7 +63,9 @@ questions: 2
 > - **D.** Cystine
 > - **E.** Uric acid
 
-> [!success]- Answer: C. Struvite
+> [!success]- Show answer
+> **Answer: C. Struvite**
+>
 > Staghorn calculi usually are composed of struvite, a mineral (magnesium ammonium phosphate) that forms in alkaline urine, though they may often be admixed with variable amounts of calcium or other minerals. Staghorn calculi are strongly associated with urease-producing bacteria such as Proteus mirabilis. Urease splits uric acid and alkalinizes the urine. The following table details the basic characteristics of common minerals found in renal calculi. Note that many stones are formed from a combination of these minerals, and that the raw attenuation of many stones overlap (prohibiting classification by simple CT attenuation measurements alone).
 >
 > ![[CR GU 4-28 ans.jpg]]

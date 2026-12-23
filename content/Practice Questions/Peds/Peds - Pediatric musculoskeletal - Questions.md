@@ -12,7 +12,7 @@ questions: 65
 **65 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Pediatric Imaging: A Core Review (Blumer, Biko & Halabi, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 65
 > - **C.** Transverse growth lines
 > - **D.** Metaphyseal lines
 
-> [!success]- Answer: C. Transverse growth lines
+> [!success]- Show answer
+> **Answer: C. Transverse growth lines**
+>
 > The lines are thin, sclerotic bands in the proximal metaphysis of the tibia. They are transverse growth lines and typically reflect prior osteoblastic activity during the recovery phase after an illness. Metaphyseal lines, on the other hand, are dense lines at the zone of provisional calcification immediately adjacent to the physis and do not extend into the proximal metaphysis. Stress fractures are seen as a lucency in the cortex of the bone, while lead lines are dense metaphyseal lines, often seen in the knee and wrist.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 65
 > - **C.** Type III
 > - **D.** Type IV
 
-> [!success]- Answer: C. Type III
+> [!success]- Show answer
+> **Answer: C. Type III**
+>
 > The radiograph is of a 10-year-old female with osteogenesis imperfecta. There are four types. Type I is the least severe and has gracile, thin tubular bones and osteopenia. Type II is the most severe and is typically lethal at the time of or shortly after birth. Type III is the most severe form that survives into childhood and adulthood. It is the most likely form to be radiographed for fractures. In this form the bones are short and thick and often have multiple fractures with hypertrophic callus, the fractures are subject to nonunion or malunion, and the bones may suffer bowing deformities. Type IV is similar to Type I, except Type IV is more likely to have basilar skull impression. Type I is the most common, Type II is the second most common, Type III is the third most common, and finally Type IV is the least common. Osteogenesis imperfecta is the result of a genetic defect in collagen.
 >
 > > [!quote]- References
@@ -72,7 +76,9 @@ questions: 65
 > - **C.** Leg length discrepancy
 > - **D.** Congenital
 
-> [!success]- Answer: A. Idiopathic
+> [!success]- Show answer
+> **Answer: A. Idiopathic**
+>
 > The most common cause of scoliosis is idiopathic, accounting for approximately 85% of cases. Other causes of scoliosis include leg length discrepancy, congenital causes, neuromuscular causes, neurofibromatosis, connective tissue disorders, trauma, tumors, and radiation therapy.
 >
 > > [!quote]- References
@@ -92,7 +98,9 @@ questions: 65
 > - **C.** greater involvement of diaphysis of the long bones when compared to metaphysis.
 > - **D.** bilateral, symmetric epiphyseal involvement.
 
-> [!success]- Answer: B. predominantly unilateral or asymmetric.
+> [!success]- Show answer
+> **Answer: B. predominantly unilateral or asymmetric.**
+>
 > Ollier disease is a nonhereditary dysplasia characterized by the presence of multiple enchondromas. These lesions commonly involve the metaphyseal regions of the long bones and are characteristically unilateral or asymmetric. The skull and spine are spared. Lesions usually regress or stabilize after skeletal maturation. The enchondromas can result in growth disturbance, bowing deformities, and increased risk of sarcomatous degeneration (due primarily to their multiplicity). MR features of these chondroid lesions include lobular margins and internal hyperintensity on T2-weighted MRI.
 >
 > > [!quote]- References
@@ -116,7 +124,9 @@ questions: 65
 > - **C.** Legg-Calvé-Perthes Disease
 > - **D.** Osteomyelitis
 
-> [!success]- Answer: C. Legg-Calvé-Perthes Disease
+> [!success]- Show answer
+> **Answer: C. Legg-Calvé-Perthes Disease**
+>
 > Legg-Calvé-Perthes (LCP) disease is the result of idiopathic, avascular necrosis of the developing proximal femoral epiphysis that often presents between 4 and 8 years of age. There are four stages of pathogenesis with radiographic correlation: avascularity, revascularization, healing, and residual deformity.
 >
 > The radiographic pattern of a dense, flattened femoral epiphysis (arrow) with normal acetabular morphology are the imaging hallmarks of LCP, thus excluding hip dysplasia as a diagnosis. Slipped capital femoral epiphysis typically occurs in older children (mean age of 13 years), and radiographs reveal an irregularity of the physis, versus the epiphysis, that is more pronounced on frog-leg lateral projections. Osteomyelitis of the hip may result in a dense irregular epiphysis. However, there is typically an aggressive, osteolytic appearance to the proximal femur with involvement of the entire hip joint and rapid destruction if not treated urgently.
@@ -140,7 +150,9 @@ questions: 65
 > - **C.** Stage 3
 > - **D.** Stage 4
 
-> [!success]- Answer: C. Stage 3
+> [!success]- Show answer
+> **Answer: C. Stage 3**
+>
 > This case represents a late healing stage of Perthes disease with dense bone replacing trabecular bone at the middle pillar of the epiphysis. The initial, stage 1 of avascularity is radiographically occult. A symptomatic child with normal radiographs may be further evaluated by MRI with a high sensitivity for detecting osteonecrosis, marrow edema, and hip effusion. The figure below represents the different stages of Perthes disease. The earliest radiographic finding of a relatively dense epiphysis represents stage 2, revascularization. At this time, children are often asymptomatic. The “crescent sign” that is sometimes seen at stage 2 results from a pathologic, subchondral fracture of the anterosuperior epiphysis (see arrow in A ). Stage 4 reveals a chronic, residual deformity of the femoral head, often with collapse, fragmentation, and lateral subluxation. Additional findings during disease progression may include a cystic lucency of the subphyseal, femoral neck (see arrow in B ) and coxa magna with a short and widened femoral metaphysis.
 >
 > ![[PEDS Blumer1e-ch003-unimage025.jpg]]
@@ -170,7 +182,9 @@ questions: 65
 > - **C.** Osteoid osteoma
 > - **D.** OCD
 
-> [!success]- Answer: B. Osteomyelitis
+> [!success]- Show answer
+> **Answer: B. Osteomyelitis**
+>
 > The radiograph reveals a geographic, lytic lesion without sclerotic margins (arrows) involving the epiphysis of the knee, the differential diagnosis of which includes both chondroblastoma and osteomyelitis. However, most chondroblastomas demonstrate a thin sclerotic margin radiographically.
 >
 > ![[PEDS Blumer1e-ch003-unimage026.jpg]]
@@ -198,7 +212,9 @@ questions: 65
 > - **C.** Epiphysis
 > - **D.** Intra-articular
 
-> [!success]- Answer: A. Metaphysis
+> [!success]- Show answer
+> **Answer: A. Metaphysis**
+>
 > The metaphyses of long bones are the most common sites of hematogenous osteomyelitis in children owing to the unique changes in metaphyseal and epiphyseal vascularity with age. In neonates, the epiphysis is at an increased risk of infection as nutrient vessels cross the physis. However, transphyseal extension of metaphyseal osteomyelitis may still occur in children older than 2 years of age despite the theoretic protection of an avascular physis.
 >
 > > [!quote]- References
@@ -218,7 +234,9 @@ questions: 65
 > - **C.** Kingella kingae
 > - **D.** Pseudomonas
 
-> [!success]- Answer: C. Kingella kingae
+> [!success]- Show answer
+> **Answer: C. Kingella kingae**
+>
 > The gram-positive cocci (GPC), S. aureus followed by Streptococcus, are considered the most common pathogens for acute hematogenous osteomyelitis. However, the gram-negative bacillus, K. kingae, has an increased prevalence in children younger than 4 years of age.
 >
 > MRI is highly sensitive for distinguishing K. kingae from GPC in young children when there is focal epiphyseal (and equivalent) cartilage involvement. There is also a diminished inflammatory response and bone marrow/soft tissue reaction with K. kingae compared to GPC. Pseudomonas and Escherichia coli are often associated with osteomyelitis from penetrating trauma, typically within the foot, but this is rare in the intra-articular epiphysis.
@@ -245,7 +263,9 @@ questions: 65
 > - **D.** Lateral epicondylar fracture
 > - **E.** Medical epicondylar fracture
 
-> [!success]- Answer: A. Lateral condylar fracture
+> [!success]- Show answer
+> **Answer: A. Lateral condylar fracture**
+>
 > The crescentic fracture fragment (arrow) arising from the lateral condyle is the typical location of a lateral condylar fracture. This often results from a varus injury to an extended supinated forearm. The more common supracondylar fracture is a horizontal fracture located at the distal humeral metaphysis, often involving the coronoid fossa without involvement of the physis.
 >
 > ![[PEDS Blumer1e-ch003-unimage027.jpg]]
@@ -267,7 +287,9 @@ questions: 65
 > - **C.** 5 to 10 years
 > - **D.** 10 to 15 years
 
-> [!success]- Answer: C. 5 to 10 years
+> [!success]- Show answer
+> **Answer: C. 5 to 10 years**
+>
 > Lateral condylar fractures most commonly occur between the ages of 5 and 10 years.
 >
 > > [!quote]- References
@@ -287,7 +309,9 @@ questions: 65
 > - **C.** Salter-Harris IV
 > - **D.** Salter-Harris V
 
-> [!success]- Answer: C. Salter-Harris IV
+> [!success]- Show answer
+> **Answer: C. Salter-Harris IV**
+>
 > Lateral condylar fractures of the elbow are most commonly Salter-Harris IV fractures.
 >
 > The Milch classification groups lateral condylar fractures into types I and II based on fracture involvement lateral or medial to the capitello-trochlear groove, respectively. A Milch I fracture is lateral to the trochlea and extends through the capitellum. As the capitellum is usually ossified in this age group, it clearly represents a Salter-Harris IV fracture on elbow radiographs. However, the elbow remains stable as the humeroulnar joint is spared.
@@ -317,7 +341,9 @@ questions: 65
 > - **C.** Rickets
 > - **D.** Epiphyseal dysplasia
 
-> [!success]- Answer: B. Blount disease
+> [!success]- Show answer
+> **Answer: B. Blount disease**
+>
 > Blount disease (tibia vara) is secondary to pathologic stress upon the posteromedial physis of the proximal tibia that results in medial growth suppression and associated tibia vara. As the name tibia vara implies, the lower extremity bowing (varus) is centered at the proximal tibia. The metaphyseal–diaphyseal angle is >11 degrees (~20 degrees in this case). This angle is drawn from the metaphyseal beak to a line at the physis that is perpendicular to the lateral cortex of the tibial diaphysis (see angle). Although bilateral in this case, Blount disease is often unilateral or asymmetric and has infantile, juvenile, and adolescent presentations. The Langenskiold classification describes six stages of progressive metaphyseal depression, beaking, and fragmentation.
 >
 > Developmental (physiologic) genu varus (bowing) normally resolves within 6 months of walking or by the age two. Congenital bowing classically presents as convex posterior and medial bowing of the tibial diaphysis and may be due to intrauterine positioning or skeletal dysplasia. In both cases, there is a normal medial metaphysis of the tibia. As rickets represents deficient mineralization of the growing physis, radiographs should display symmetric widening, cupping, and fraying of the growth plates of the distal femur and proximal and distal tibia (not present in this case).
@@ -341,7 +367,9 @@ questions: 65
 > - **C.** Tibial hemimelia
 > - **D.** Hypertrophy of the medial meniscus
 
-> [!success]- Answer: D. Hypertrophy of the medial meniscus
+> [!success]- Show answer
+> **Answer: D. Hypertrophy of the medial meniscus**
+>
 > Imaging findings of Blount disease include radiographical findings of depression of the medial tibial metaphysis. Additional MRI can better evaluate the growth plate demonstrating bony bridging, delayed ossification of the medial tibial epiphysis, widening of the tibial growth plate, and hypertrophy of the medial meniscus. The hypertrophy of the medial meniscus is likely compensatory hypertrophy due to abnormal forces within the knee.
 >
 > > [!quote]- References
@@ -367,7 +395,9 @@ questions: 65
 > - **C.** Idiopathic chondrolysis
 > - **D.** Bone contusion
 
-> [!success]- Answer: C. Idiopathic chondrolysis
+> [!success]- Show answer
+> **Answer: C. Idiopathic chondrolysis**
+>
 > Idiopathic chondrolysis (ICH) is a disease of unknown etiology that results in progressive articular cartilage destruction. ICH is often unilateral and presents with spontaneous hip or knee pain with worsening joint stiffness. There are neither systemic symptoms nor abnormal inflammatory biomarkers present. Early radiographs are often normal and performed to exclude more common acute causes of hip pain such as slipped capital femoral epiphysis. Later radiographs 10 to 12 months from symptom onset often reveal degenerative changes of concentric joint space loss, protrusio acetabuli, subchondral cysts, and sclerosis. It is important to distinguish ICH from secondary causes of cartilage loss from JIA or infection. The MRI findings in this case reveal a geographic pattern of T1/T2 signal prolongation confined to the middle third of the subchondral femoral head to the physis (arrows). This pattern is characteristic of early MRI findings of ICH. Synovial enhancement is less commonly reported with ICH compared to JIA. However, this negative finding is not specific. Additional findings of muscle wasting and atrophy are reported with follow-up imaging usually with associated joint contractures. Synovial biopsy is often performed for pathologic confirmation and to exclude infection. The prognosis is variable from spontaneous resolution to significant joint contracture and ankylosis.
 >
 > ![[PEDS Blumer1e-ch003-unimage029a.jpg]]
@@ -397,7 +427,9 @@ questions: 65
 > - **C.** Metastasis
 > - **D.** Chronic recurrent multifocal osteomyelitis
 
-> [!success]- Answer: D. Chronic recurrent multifocal osteomyelitis
+> [!success]- Show answer
+> **Answer: D. Chronic recurrent multifocal osteomyelitis**
+>
 > The imaging findings are most suggestive of chronic recurrent multifocal osteomyelitis (CRMO). CRMO is an idiopathic inflammatory disorder most commonly seen in children and adolescents. This disorder is characterized by multiple inflammatory bone lesions that demonstrate a relapsing/remitting pattern. On imaging, these lesions are most often lytic on plain radiographs initially followed by sclerosis in the chronic course. On MR imaging, the lesions demonstrate bone marrow edema and periostitis. CRMO commonly occurs in the long tubular bone and clavicle but can occur anywhere throughout the skeleton.
 >
 > > [!quote]- References
@@ -416,7 +448,9 @@ questions: 65
 > - **B.** Metaphysis
 > - **C.** Diaphysis
 
-> [!success]- Answer: B. Metaphysis
+> [!success]- Show answer
+> **Answer: B. Metaphysis**
+>
 > Chronic recurrent multifocal osteomyelitis (CRMO) most commonly involves the metaphysis and metaphyseal equivalents. This is similar to the distribution of hematogenous spread of osteomyelitis, but CRMO may involve the clavicle.
 >
 > > [!quote]- References
@@ -436,7 +470,9 @@ questions: 65
 > - **C.** Truncus arteriosus
 > - **D.** Chondroblastoma
 
-> [!success]- Answer: B. Wegener granulomatosis
+> [!success]- Show answer
+> **Answer: B. Wegener granulomatosis**
+>
 > Multiple conditions are associated with chronic recurrent multifocal osteomyelitis (CRMO). These include dermatologic conditions such as psoriasis and pyoderma gangrenosum, autoinflammatory disorders such as Takayasu arteritis and Wegener granulomatosis, gastrointestinal syndromes such as inflammatory bowel disease, and genetic syndromes such as Majeed syndrome. CRMO is also associated with SAPHO syndrome (synovitis, acne, pustulosis, hyperostosis, osteitis) and spondyloarthropathies.
 >
 > > [!quote]- References
@@ -460,7 +496,9 @@ questions: 65
 > - **C.** Neurofibromatosis
 > - **D.** Hemihypertrophy
 
-> [!success]- Answer: B. Macrodystrophia lipomatosa
+> [!success]- Show answer
+> **Answer: B. Macrodystrophia lipomatosa**
+>
 > Lipomatosis of a nerve with macrodactyly is referred to as macrodystrophia lipomatosa. In this disorder, the affected nerve is enlarged by fibrofatty tissue. This can occur without macrodactyly or with macrodactyly (macrodystrophia lipomatosa). Clinically, this disorder is characterized by a slow-growing mass most frequently within the upper extremity. Most cases involve the median nerve in the upper extremity and the medial plantar nerve in the lower extremity. Radiographs of this disorder demonstrate both soft tissue and bony overgrowth in the distribution of a sclerotome (arrows). MRI demonstrates a diffusely enlarged thickened nerve surrounded by adipose tissue.
 >
 > ![[PEDS Blumer1e-ch003-unimage030.jpg]]
@@ -486,7 +524,9 @@ questions: 65
 > - **C.** Thanatophoric dysplasia
 > - **D.** Osteogenesis imperfecta
 
-> [!success]- Answer: C. Thanatophoric dysplasia
+> [!success]- Show answer
+> **Answer: C. Thanatophoric dysplasia**
+>
 > Thanatophoric dysplasia is a short-limbed dwarfism caused by a mutation of fibroblast growth factor receptor 3 gene (FGFR3). It is the most common lethal neonatal skeletal dysplasia. In this disorder, the long bones are short and may have a curved “telephone receiver” appearance (arrowheads). The ribs are shortened. Additionally, the vertebral bodies are flattened and may appear H shaped (arrows). This feature can be used to differentiate thanatophoric dysplasia from the short rib polydactyly syndromes such as Jeune syndrome.
 >
 > ![[PEDS Blumer1e-ch003-unimage031.jpg]]
@@ -508,7 +548,9 @@ questions: 65
 > - **C.** Megalencephaly
 > - **D.** Basal ganglia calcification
 
-> [!success]- Answer: C. Megalencephaly
+> [!success]- Show answer
+> **Answer: C. Megalencephaly**
+>
 > The most common central nervous system manifestations of thanatophoric dysplasia are the cloverleaf skull deformity and megalencephaly. Additional central nervous system abnormalities are deep fissures and abnormal sulcation of the temporal lobes, a dysplastic hippocampus, and polymicrogyria.
 >
 > > [!quote]- References
@@ -534,7 +576,9 @@ questions: 65
 > - **C.** Osteoid osteoma
 > - **D.** Osteochondritis dissecans
 
-> [!success]- Answer: D. Osteochondritis dissecans
+> [!success]- Show answer
+> **Answer: D. Osteochondritis dissecans**
+>
 > Osteochondritis dissecans (OCD) of the capitellum is a focal injury of the articular cartilage and subchondral bone within the humeral capitellum. It is most commonly seen in this location in throwing athletes and is typically seen in patients between 12 and 17 years old. The suggested etiology of this lesion is repetitive microtrauma. OCD is most commonly seen within the knee.
 >
 > On plain radiographs, there is most often a subchondral lucent focus (arrow), but there may be fragmentation or sclerosis. MRI best depicts the OCD where the subchondral abnormality is readily visible (arrowhead).
@@ -560,7 +604,9 @@ questions: 65
 > - **C.** Olecranon bursitis
 > - **D.** Lateral epicondylitis
 
-> [!success]- Answer: A. Radial head subluxation
+> [!success]- Show answer
+> **Answer: A. Radial head subluxation**
+>
 > The prevalence of capitellar osteochondritis dissecans (OCD) is increased in children with radial head subluxation. Capitellar OCD is seen in 32% to 33% of children with chronic radial head subluxation likely because of abnormal radiocapitellar mechanics.
 >
 > > [!quote]- References
@@ -580,7 +626,9 @@ questions: 65
 > - **C.** Small cystic focus of 5 mm or greater in the articular surface of the lesion
 > - **D.** Low signal extending through the articular cartilage
 
-> [!success]- Answer: C. Small cystic focus of 5 mm or greater in the articular surface of the lesion
+> [!success]- Show answer
+> **Answer: C. Small cystic focus of 5 mm or greater in the articular surface of the lesion**
+>
 > The criteria for unstable osteochondritis dissecans (OCD) on MRI are the following:
 >
 > a. Thin line of high signal intensity 5 mm or greater between the OCD and bone b. Discrete cystic focus 5 mm or greater in diameter beneath the OCD c. Focal defect with a width of 5 mm or greater in the articular surface of the OCD d. High signal intensity line extending through the articular cartilage and subchondral bone into the OCD
@@ -607,7 +655,9 @@ questions: 65
 > - **D.** Fracture of the anterior column of the acetabulum
 > - **E.** Fracture of the posterior column of the acetabulum
 
-> [!success]- Answer: B. Avulsion of the anterior superior iliac spine
+> [!success]- Show answer
+> **Answer: B. Avulsion of the anterior superior iliac spine**
+>
 > The image demonstrates a small osseous fragment adjacent to the pelvis consistent with an avulsion fracture of the anterior superior iliac spine (arrow). The anterior superior iliac spine is the attachment point of the sartorius muscle and tensor muscle of the fascia lata. This injury occurs during forceful extension of the hip and is commonly seen in sprinters. Treatment is activity restriction.
 >
 > ![[PEDS Blumer1e-ch003-unimage033.jpg]]
@@ -629,7 +679,9 @@ questions: 65
 > - **C.** Avulsion of the greater trochanter is related to the rectus femoris.
 > - **D.** Avulsion of the lesser trochanter is related to the iliopsoas muscle.
 
-> [!success]- Answer: D. Avulsion of the lesser trochanter is related to the iliopsoas muscle.
+> [!success]- Show answer
+> **Answer: D. Avulsion of the lesser trochanter is related to the iliopsoas muscle.**
+>
 > The table below lists the common sites for avulsion injuries of the pelvis and the associated muscular attachments.
 >
 > ![[PEDS Blumer-ch003-untbl001.jpg]]
@@ -657,7 +709,9 @@ questions: 65
 > - **C.** Buckle fracture
 > - **D.** Triplane fracture
 
-> [!success]- Answer: B. Metaphyseal corner fracture
+> [!success]- Show answer
+> **Answer: B. Metaphyseal corner fracture**
+>
 > The image demonstrates a metaphyseal corner fracture of the proximal tibia (arrow). This is a disc-shaped fracture though the metaphysis where the fracture line is nearly parallel to the physis. The fracture has been described a corner fracture or bucket handle fracture depending on the orientation of the radiographic projection. This fracture has been called a classic metaphyseal lesion (CML) and is common in abused infants particularly <18 months of age. CMLs are considered highly specific for infant child abuse.
 >
 > ![[PEDS Blumer1e-ch003-unimage034a.jpg]]
@@ -681,7 +735,9 @@ questions: 65
 > - **C.** Insufficiency fracture
 > - **D.** Bending injury
 
-> [!success]- Answer: B. Shearing injury
+> [!success]- Show answer
+> **Answer: B. Shearing injury**
+>
 > A metaphyseal corner fracture or classic metaphyseal lesion (CML) occurs because of shearing injury, which causes differential horizontal motion across the metaphysis. This shearing force is caused by to-and-fro movement such as seen in shaking an infant by holding the infant from the feet or hands or shaking an infant while holding the chest and whiplashing their extremities.
 >
 > > [!quote]- References
@@ -701,7 +757,9 @@ questions: 65
 > - **C.** Medial epicondyle avulsion fracture
 > - **D.** Posterior rib fractures
 
-> [!success]- Answer: D. Posterior rib fractures
+> [!success]- Show answer
+> **Answer: D. Posterior rib fractures**
+>
 > Although skeletal injuries without an explanation may be concerning for abuse, skeletal imaging findings that are associated with infant nonaccidental injury are metaphyseal corner fractures, rib fractures, sternal fractures, vertebral spinous process fractures, and acromion fractures of the scapula. Metaphyseal corner fractures or classic metaphyseal lesions (CML) are due to shear injury that can be seen with shaking. Rib fractures in infants are rare injuries given the plasticity of the bones. Given this, rib fractures require substantial force but can be seen with squeezing of the chest. Given the rarity of sternal fractures, vertebral spinous fractures, and acromion fractures of the scapula in infants, these fractures are also concerning for abuse. Skull fracture patterns such as multiple fractures, fractures crossing sutures, and bilateral fractures have also been associated with abusive injury.
 >
 > > [!quote]- References
@@ -721,7 +779,9 @@ questions: 65
 > - **C.** Whole-body MRI examination
 > - **D.** Sonographic skeletal survey
 
-> [!success]- Answer: A. Radiographical skeletal survey
+> [!success]- Show answer
+> **Answer: A. Radiographical skeletal survey**
+>
 > All infants with suspected abusive injury should undergo a skeletal survey. Additionally, a repeat skeletal survey 10 to 14 days following may identify additional injuries that could not be seen on the initial skeletal survey. The recommended views for a skeletal survey of suspected infant abuse are the following:
 >
 > ![[PEDS Mattu2e-ch001-untbl001.jpg]]
@@ -747,7 +807,9 @@ questions: 65
 > - **C.** Development of the radius occurs between the 10th and 12th week of gestation.
 > - **D.** Bilateral radial dysplasia occurs in <10% of affected children.
 
-> [!success]- Answer: A. It is associated with hypoplasia of the thumb.
+> [!success]- Show answer
+> **Answer: A. It is associated with hypoplasia of the thumb.**
+>
 > Radial deficiency or dysplasia is also referred to as clubhand due to failure of development of the radius occurring between the 5th and 6th week of gestation. In this disorder, there are varying degrees of dysplasia, but complete absence of the radius is most common. The trapezium, scaphoid, and thumb are usually absent or deformed. The remainder of the carpal bones and the 2nd through 5th ray are most often normal. Radial dysplasia occurs bilaterally in 50% of affected children.
 >
 > On physical examination, there is commonly radial and ulnar deviation of the hand due to the unopposed flexor carpi ulnaris and brachioradialis.
@@ -771,7 +833,9 @@ questions: 65
 > - **C.** Achondroplasia
 > - **D.** Ehlers-Danlos syndrome
 
-> [!success]- Answer: A. Holt-Oram syndrome
+> [!success]- Show answer
+> **Answer: A. Holt-Oram syndrome**
+>
 > The table below lists syndromes associated with radial dysplasia.
 >
 > ![[PEDS Blumer-ch003-untbl002.jpg]]
@@ -798,7 +862,9 @@ questions: 65
 > - **D.** Rhabdomyosarcoma
 > - **E.** Osteosarcoma
 
-> [!success]- Answer: E. Osteosarcoma
+> [!success]- Show answer
+> **Answer: E. Osteosarcoma**
+>
 > Osteosarcoma is the most common primary malignant bone tumor of childhood. Osteoblastic osteosarcomas are intramedullary and most commonly occur adjacent to the metaphysis of the long bone. Given that there is osteoid, the osteoblastic osteosarcoma is most often sclerotic on plain radiographs (arrow). If the osteosarcoma invades the cortex, it can produce periosteal reaction along with Codman triangles and a “sunburst” appearance of the cortex.
 >
 > ![[PEDS Blumer1e-ch003-unimage036.jpg]]
@@ -820,7 +886,9 @@ questions: 65
 > - **C.** Articular dislocations are common and should be evaluated.
 > - **D.** Invasion of the ligaments of the joint are common and should be evaluated.
 
-> [!success]- Answer: B. Skip metastases can be seen in this lesion and should be evaluated.
+> [!success]- Show answer
+> **Answer: B. Skip metastases can be seen in this lesion and should be evaluated.**
+>
 > In osteosarcoma, skip metastases, which are foci of tumor separate from the primary lesion, can be seen. Because of this, when imaging osteosarcomas, it is important to define the extent of the disease by imaging from the proximal to the distal joint.
 >
 > Although the physis is sometimes considered a barrier to extension of tumors, 75% to 88% of metaphyseal osteosarcomas extend across the physis to the epiphysis. Joint involvement is seen in nearly 25% of osteosarcomas, but the synovium is not often infiltrated. Malignant joint effusions do occur when the joint is invaded, but this is not the reason that both the proximal and distal joints need to be imaged.
@@ -842,7 +910,9 @@ questions: 65
 > - **C.** Liver
 > - **D.** Lymph nodes
 
-> [!success]- Answer: B. Lung parenchyma
+> [!success]- Show answer
+> **Answer: B. Lung parenchyma**
+>
 > Approximately 30% to 40% of patients with localized osteosarcoma will develop recurrence. The most common location for recurrence is within the lung (90%), usually occurring within the first 2 to 3 years. After 5 years, relapse of osteosarcoma is rare, occurring in about 2%. Lung metastases may be calcified.
 >
 > > [!quote]- References
@@ -862,7 +932,9 @@ questions: 65
 > - **C.** Ultrasound of the hips
 > - **E.** CT of the hips
 
-> [!success]- Answer: C. Ultrasound of the hips
+> [!success]- Show answer
+> **Answer: C. Ultrasound of the hips**
+>
 > For the evaluation of the hip in patients up to at least 4 months of age, sonographic examination is recommended. After 4 months, an ultrasound may be attempted, but some advocate a radiograph.
 >
 > Additionally, sonographic evaluation of an infant with risk factor for hip dysplasia should be delayed until 4 to 6 weeks of life to avoid normal instability of the hip present during the first 2 weeks of life.
@@ -888,7 +960,9 @@ questions: 65
 > - **C.** Traumatic dislocation
 > - **D.** Transient synovitis
 
-> [!success]- Answer: B. Developmental hip dysplasia
+> [!success]- Show answer
+> **Answer: B. Developmental hip dysplasia**
+>
 > In this infant, the femoral head (*) is subluxed and the acetabulum is shallow consistent with developmental dysplasia of the hip. The slope of the acetabulum with respect to the ilium can be evaluated sonographically (lines). The angle (arrow) formed by these two lines is the alpha angle. An alpha angle of >60 degrees is normal. An alpha angle between 50 and 60 degrees may be physiologic during the first 3 months of age and should be followed up. An alpha angle <50 degrees is abnormal.
 >
 > ![[PEDS Blumer1e-ch003-unimage037.jpg]]
@@ -910,7 +984,9 @@ questions: 65
 > - **C.** Posterior urethral valves
 > - **D.** Foot deformity
 
-> [!success]- Answer: D. Foot deformity
+> [!success]- Show answer
+> **Answer: D. Foot deformity**
+>
 > The main risk factors for developmental dysplasia of the hip are breech presentation at birth, family history of hip dysplasia, and postural deformities such as torticollis or a foot deformity. Additionally, physical examination findings of hip instability, limited range of motion, or a hip click may indicate underlying hip dysplasia.
 >
 > > [!quote]- References
@@ -934,7 +1010,9 @@ questions: 65
 > - **C.** Dextroscoliosis of the thoracolumbar spine WITHOUT a vertebral anomaly
 > - **D.** Dextroscoliosis of the thoracolumbar spine WITH a vertebral anomaly
 
-> [!success]- Answer: D. Dextroscoliosis of the thoracolumbar spine WITH a vertebral anomaly
+> [!success]- Show answer
+> **Answer: D. Dextroscoliosis of the thoracolumbar spine WITH a vertebral anomaly**
+>
 > This frontal radiograph of the thoracolumbar spine demonstrates a dextroscoliosis centered at the level of T12–L1. In a dextroscoliosis, there is a rightward curvature of the spine. In a levoscoliosis, there is a leftward curvature of the spine.
 >
 > Additionally, there is a vertebral segmentation anomaly at L1 (arrow). This bifid vertebral body should be identified with this curve and would be an indication for further imaging with MRI.
@@ -958,7 +1036,9 @@ questions: 65
 > - **C.** A nonstructural curve never progresses to a structural curve.
 > - **D.** A Cobb angle of 15 degrees or more on ipsilateral side-bending views differentiates a structural curve from a nonstructural curve.
 
-> [!success]- Answer: B. A structural curve has vertebral morphologic changes such as wedging and rotation.
+> [!success]- Show answer
+> **Answer: B. A structural curve has vertebral morphologic changes such as wedging and rotation.**
+>
 > In a structural scoliotic curve, there are vertebral morphologic changes such as wedging and rotation. The structural curve is not correctable with ipsilateral bending. In a nonstructural curve, there are no vertebral morphologic changes. Given this, a nonstructural curve is correctable with ipsilateral bending. Although a nonstructural curve does not usually progress, it can progress to a structural curve because of ligament shortening from decreased growth on the concave side of the curve. Differentiation of a structural from nonstructural scoliotic curvature is a Cobb angle of 25 degrees or more on ipsilateral side-bending.
 >
 > > [!quote]- References
@@ -978,7 +1058,9 @@ questions: 65
 > - **C.** 30 to 55 degrees
 > - **D.** 40 to 65 degrees
 
-> [!success]- Answer: B. 20 to 45 degrees
+> [!success]- Show answer
+> **Answer: B. 20 to 45 degrees**
+>
 > The Cobb angle is the measurement of the angle between two lines, one of which is at the superior end plate of the superior end vertebral body and the other at the inferior end plate of the inferior end vertebral body. In adolescent idiopathic scoliosis, observation is recommended for a Cobb angle <20 degrees, bracing is recommended when the Cobb angle is between 20 and 45 degrees, and surgery is recommended when the Cobb angle is >45 degrees. The greatest factors suggesting the probability of progression of an adolescent idiopathic scoliosis are spinal growth velocity and the degree of curvature at presentation.
 >
 > > [!quote]- References
@@ -1004,7 +1086,9 @@ questions: 65
 > - **C.** Buckle fracture of the distal tibia
 > - **D.** Avulsion fracture of the medial malleolus of the distal tibia
 
-> [!success]- Answer: A. Toddler's fracture of the tibia
+> [!success]- Show answer
+> **Answer: A. Toddler's fracture of the tibia**
+>
 > The radiograph demonstrates a lucency extending through the tibial diaphysis (arrow) consistent with a toddler's fracture. This is a nondisplaced fracture of the tibia, which can be radiographically occult. The fracture typical occurs between 9 months and 3 years of age. The most common presenting symptom is refusal to walk or refusal to bear weight on the affected leg. These fractures most often heal without treatment.
 >
 > ![[PEDS Blumer1e-ch003-unimage039.jpg]]
@@ -1030,7 +1114,9 @@ questions: 65
 > - **C.** Rhabdomyosarcoma
 > - **D.** Proximal focal femoral deficiency disorder
 
-> [!success]- Answer: D. Proximal focal femoral deficiency disorder
+> [!success]- Show answer
+> **Answer: D. Proximal focal femoral deficiency disorder**
+>
 > In the provided image, there is shortening of the femur with tapering of the proximal femur (arrow) and absence of the femoral head. There is also associated dysplasia of the acetabulum. These findings are consistent with the diagnosis of proximal focal femoral deficiency disorder (PFFD).
 >
 > PFFD is a rare disorder, which is characterized by failure of development of the proximal femur. In this disorder, there is deficiency of the iliofemoral articulation, limb malrotation, and a leg length discrepancy.
@@ -1058,7 +1144,9 @@ questions: 65
 > - **C.** Coxa valgus deformity
 > - **D.** Absent cruciate ligaments
 
-> [!success]- Answer: D. Absent cruciate ligaments
+> [!success]- Show answer
+> **Answer: D. Absent cruciate ligaments**
+>
 > In proximal focal femoral deficiency disorder (PFFD), there is maldevelopment of the proximal femur. The femoral head may be present or absent. A coxa vara deformity is often present. The acetabulum may be normal, dysplastic, or absent. In the knee, there may be flattening of the distal femoral epiphysis, underdevelopment of the intercondylar notch, and absent cruciates.
 >
 > > [!quote]- References
@@ -1085,7 +1173,9 @@ questions: 65
 > - **D.** Plantar fasciitis
 > - **E.** Septic arthritis
 
-> [!success]- Answer: B. Tarsal coalition
+> [!success]- Show answer
+> **Answer: B. Tarsal coalition**
+>
 > A tarsal coalition is an abnormality of the foot where two or more tarsal bones are joined by bone, cartilage, or fibrous tissue. In this case, there is irregular sclerosis at the calcaneonavicular joint with decrease in the calcaneonavicular gap (arrow) consistent with a calcaneonavicular tarsal coalition. In approximately 10% of cases, there is an osseous bridge between the calcaneus and the navicular. Additional findings of this disorder are an elongated lateral navicular as it approaches the anterior calcaneus on the lateral view and hypoplasia of the lateral talar head.
 >
 > ![[PEDS Blumer1e-ch003-unimage041.jpg]]
@@ -1107,7 +1197,9 @@ questions: 65
 > - **C.** 70%
 > - **D.** 90%
 
-> [!success]- Answer: B. 50%
+> [!success]- Show answer
+> **Answer: B. 50%**
+>
 > Tarsal coalitions are bilateral in approximately 50% of affected individuals. The prevalence of tarsal coalitions is approximately 1% to 2% of the population. Ninety percent of tarsal coalitions involve the talocalcaneal or calcaneonavicular joints.
 >
 > > [!quote]- References
@@ -1131,7 +1223,9 @@ questions: 65
 > - **C.** Chronic recurrent multifocal osteomyelitis
 > - **D.** Osteogenesis imperfecta
 
-> [!success]- Answer: D. Osteogenesis imperfecta
+> [!success]- Show answer
+> **Answer: D. Osteogenesis imperfecta**
+>
 > Osteogenesis imperfecta (OI) is a genetic disorder commonly referred to as brittle bone disease. In this autosomal dominant inherited disorder, there are abnormalities in type 1 collagen, which leads to fragile, and osteopenic bones.
 >
 > The severity of this disorder is variable depending on the classification (see answer to Question 44 below). The disorder is suspected clinically in children who present with repeated or unexplained fractures or fractures with minor trauma.
@@ -1158,7 +1252,9 @@ questions: 65
 > - **D.** Type IV
 > - **E.** Type V
 
-> [!success]- Answer: B. Type II
+> [!success]- Show answer
+> **Answer: B. Type II**
+>
 > The table describes the four main types of osteogenesis imperfecta.
 >
 > ![[PEDS Blumer-ch003-untbl004.jpg]]
@@ -1182,7 +1278,9 @@ questions: 65
 > - **C.** Calcium therapy
 > - **D.** Bisphosphonate therapy
 
-> [!success]- Answer: D. Bisphosphonate therapy
+> [!success]- Show answer
+> **Answer: D. Bisphosphonate therapy**
+>
 > Bisphosphonate therapy is the most common medical treatment for children with osteogenesis imperfecta (OI). Bisphosphonate therapy consists of cyclic intravenous infusion. The result of this therapy on imaging is dense metaphyseal lines in the long bones which are parallel to the growth plate (arrow). Each line will correspond to the administration of the intravenous bisphosphonate. In the spine and long bones, bisphosphonate therapy results in a “bone within a bone” appearance.
 >
 > ![[PEDS Blumer1e-ch003-unimage043.jpg]]
@@ -1208,7 +1306,9 @@ questions: 65
 > - **C.** Fibrous dysplasia
 > - **D.** Chondroblastoma
 
-> [!success]- Answer: D. Chondroblastoma
+> [!success]- Show answer
+> **Answer: D. Chondroblastoma**
+>
 > The image demonstrates a well-circumscribed epiphyseal tumor within the distal femur (arrows). Given the age of the patient and the epiphyseal location, the diagnosis is most likely a chondroblastoma.
 >
 > A chondroblastoma is an uncommon benign cartilaginous tumor most often occurring in the epiphysis or apophysis of long bones. It is most commonly seen in the femur. On plain film evaluation, the tumor is a well-defined oval or round lytic lesion located within the epiphysis or apophysis. On MRI, the tumor is lobulated and heterogenous with associated bone marrow edema. It may have a characteristic thin hypointense rim corresponding to siderosis within the tumor.
@@ -1234,7 +1334,9 @@ questions: 65
 > - **C.** Curettage and bone grafting
 > - **D.** Chemotherapy only
 
-> [!success]- Answer: C. Curettage and bone grafting
+> [!success]- Show answer
+> **Answer: C. Curettage and bone grafting**
+>
 > Curettage and bone grafting is the recommended treatment for a chondroblastoma. Tumors sometimes may be widely excised when in bones such as the ribs or fibula. Recurrence rates of chondroblastoma are variable within the literature ranging from 5% to 40%.
 >
 > > [!quote]- References
@@ -1258,7 +1360,9 @@ questions: 65
 > - **C.** Slipped capital femoral epiphysis (SCFE)
 > - **D.** Osteoid osteoma
 
-> [!success]- Answer: A. Transient synovitis
+> [!success]- Show answer
+> **Answer: A. Transient synovitis**
+>
 > The image demonstrates an effusion of the right hip (arrow). In a patient of this age with hip pain and a hip effusion, the most likely diagnosis is transient synovitis. Transient synovitis of the hip is an acute but transient inflammation of the synovium of the hip. It typically occurs in patients 3 to 8 years old who present with hip pain, poor joint mobility, and a limp.
 >
 > ![[PEDS Blumer1e-ch003-unimage045.jpg]]
@@ -1286,7 +1390,9 @@ questions: 65
 > - **C.** Patellar sleeve avulsion fracture
 > - **D.** Bipartite patella
 
-> [!success]- Answer: A. Sinding-Larsen-Johansson syndrome
+> [!success]- Show answer
+> **Answer: A. Sinding-Larsen-Johansson syndrome**
+>
 > Sinding-Larsen-Johansson syndrome is an osteochondrosis of the inferior pole of the patella commonly seen between the ages of 10 and 14 years of age. It is similar to Osgood-Schlatter disease given that it is a result of repetitive microtrauma due to stress at the insertion of the patellar tendon on the lower pole of the patella. Imaging findings include fragmentation of the inferior pole of the patella (arrow) along with inflammation in Hoffa fat pad (arrowhead). It can be distinguished from patellar sleeve avulsion given the clinical history of chronic knee pain.
 >
 > ![[PEDS Blumer1e-ch003-unimage046.jpg]]
@@ -1308,7 +1414,9 @@ questions: 65
 > - **C.** On MRI evaluation, bone marrow edema may be seen in the anterior tibial tubercle.
 > - **D.** Initial treatment is rest and nonsteroidal anti-inflammatory drugs (NSAIDs).
 
-> [!success]- Answer: D. Initial treatment is rest and nonsteroidal anti-inflammatory drugs (NSAIDs).
+> [!success]- Show answer
+> **Answer: D. Initial treatment is rest and nonsteroidal anti-inflammatory drugs (NSAIDs).**
+>
 > As noted in Answer 49, Sinding-Larsen-Johansson syndrome is an osteochondrosis of the inferior pole of the patella due to traction of the patellar ligament resulting in microtrauma. It is most commonly seen between the ages of 10 and 14 years. On MRI, there is edema of the inferior pole of the patella and proximal patellar tendon. Initial treatment is rest and anti-inflammatory medication such as NSAIDs.
 >
 > > [!quote]- References
@@ -1336,7 +1444,9 @@ questions: 65
 > - **C.** Pelvic
 > - **D.** Clavicle
 
-> [!success]- Answer: B. Scapula
+> [!success]- Show answer
+> **Answer: B. Scapula**
+>
 > In addition to the left humerus fracture, there are nondisplaced fractures of the left fifth, sixth, and seventh lateral ribs without associated callus formation. The high-specificity skeletal fractures for nonaccidental trauma (NAT) include:
 >
 > The classical metaphyseal corner or bucket-handle fracture is virtually pathognomonic for NAT. Rib fractures are very common and highly specific for NAT in children <2 years old. Fractures of the acromion, sternum, and spinous processes are so rare in other conditions and therefore are considered a high specificity for NAT.
@@ -1368,7 +1478,9 @@ questions: 65
 > - **C.** Neuroblastoma metastatic disease
 > - **D.** Cephalohematoma
 
-> [!success]- Answer: B. Langerhans cell histiocytosis
+> [!success]- Show answer
+> **Answer: B. Langerhans cell histiocytosis**
+>
 > Images demonstrate two lytic lesions in the left parietal region and one at the apical parietal region. The skeleton is the most commonly involved organ system in Langerhans cell histiocytosis (LCH) and is by far the most common location for single-lesion LCH, often referred to as eosinophilic granuloma (EG). Patients may have one or, less commonly, many lesions. The most common locations are the skull and long bones:
 >
 > Skull radiographic imaging findings include:
@@ -1402,7 +1514,9 @@ questions: 65
 > - **C.** Thanatophoric dwarfism
 > - **D.** Ollier disease
 
-> [!success]- Answer: B. Achondroplasia
+> [!success]- Show answer
+> **Answer: B. Achondroplasia**
+>
 > Radiographs demonstrate relative shortening of the long bones, including the femurs, shortening of the ribs, flaring of the physis of the long bones, brachydactyly, narrowing of the lumbar interpeduncular distance, bullet-shaped vertebral bodies, widening of the intervertebral disc spaces, and disproportionate length of the fibula relative to the tibia. There is rounding of the bilateral iliac wings. There is a trident appearance of the iliac spines. Lack of ossification in the bilateral femoral heads is consistent with hypertrophy of the cartilages. MR evaluation of the brain demonstrates a somewhat horizontal orientation of the clivus suggesting skull base dysplasia, which can be seen in achondroplasia. There is narrowing of the foramen magnum at the cervicomedullary junction.
 >
 > Achondroplasia is a congenital genetic disorder resulting in rhizomelic dwarfism and is the most common skeletal dysplasia. There are numerous classical radiographic signs. The skull and spine findings include:
@@ -1438,7 +1552,9 @@ questions: 65
 > - **C.** Vertebral hemangioma
 > - **D.** Scheuermann disease
 
-> [!success]- Answer: D. Scheuermann disease
+> [!success]- Show answer
+> **Answer: D. Scheuermann disease**
+>
 > There is moderate thoracic kyphosis measuring approximately 60 degrees. There is exaggeration of the normal lumbar lordosis. There is mild anterior wedging and loss of height of multiple contiguous thoracic vertebral bodies. Scheuermann disease, also known as juvenile kyphosis, juvenile discogenic disease, or vertebral epiphysitis, is a common condition, which results in kyphosis of the thoracic or thoracolumbar spine. There is a strong hereditary predisposition (perhaps autosomal dominant) with a high degree of penetrance and variable expressivity and occurs in the thoracic spine in up to 75% of cases, followed by the thoracolumbar spine combined and occasionally lumbar and rarely cervical spine.
 >
 > To apply the label of classical Scheuermann disease, one needs to meet a number of criteria (Sorensen classification):
@@ -1472,7 +1588,9 @@ questions: 65
 > - **C.** Gorham disease
 > - **D.** Osteogenesis imperfecta
 
-> [!success]- Answer: A. Klippel-Feil syndrome
+> [!success]- Show answer
+> **Answer: A. Klippel-Feil syndrome**
+>
 > There are multiple cervical spine anomalies with fusion at multiple levels as well as markedly abnormal morphology throughout the spine. There is elevation of the left scapula. Klippel-Feil syndrome (KFS) is a complex heterogeneous entity that results in cervical vertebral fusion. Two or more nonsegmented cervical vertebrae are usually sufficient for diagnosis. There is a recognized female predilection. The classic clinical triad of a short neck, low hairline, and restricted neck motion is considered to be present in <50% of patients with this syndrome.
 >
 > Associations and imaging findings
@@ -1512,7 +1630,9 @@ questions: 65
 > - **C.** Ewing sarcoma
 > - **D.** Ependymoma
 
-> [!success]- Answer: C. Ewing sarcoma
+> [!success]- Show answer
+> **Answer: C. Ewing sarcoma**
+>
 > There is a large cellular appearing left paraspinal soft tissue mass, which extends into the posterior paraspinal musculature and into the left lower pelvis displacing the and extending into the iliac vessels and psoas muscles. The lesion extends through the neural foramina on the left from L5 through S2–S3 and into the left lateral and ventral epidural space filling the spinal canal and effacing the CSF with displacement of the nerve roots posteriorly into the right from the level of L4–L5 through S3. There is also involvement of the right neural foramen at L5–S1.
 >
 > Ewing sarcoma is a small, round cell tumor, which accounts for one-quarter of all primary bone tumors during childhood. It has a peak incidence during the second decade and is very rare after 30 years of age. Typical complaints of patients with Ewing sarcoma are pain and swelling of the affected bone. The most commonly affected bones are the femur, pelvis, and other long bones of the extremities. Vertebrae are affected in <5% of the cases and may present with nerve root or spinal cord compression. The prognosis is usually poor.
@@ -1554,7 +1674,9 @@ questions: 65
 > - **C.** Osteoblastoma
 > - **D.** Metastatic neuroblastoma
 
-> [!success]- Answer: C. Osteoblastoma
+> [!success]- Show answer
+> **Answer: C. Osteoblastoma**
+>
 > There is an expansile, mixed lytic/sclerotic lesion involving the right C3 lamina. Osteoblastomas are rare and benign primary bone tumors. They may be locally aggressive and tend to affect the axial skeleton more often than their histologic relative, osteoid osteoma. Patients typically present around the second to third decades of life. With spinal lesions, a painful scoliosis is a common presenting symptom. Otherwise, it presents with an insidious onset of dull pain, worse at night, with minimal response to salicylates in only 7% of patients (unlike osteoid osteoma). The area will characteristically be swollen and tender with a decreased range of motion.
 >
 > Osteoblastoma is histologically similar to an osteoid osteoma except that it is much larger. The tumor is bone and osteoid forming and is comprised of osteoblasts. There is high associated vascularity.
@@ -1580,7 +1702,9 @@ questions: 65
 > - **C.** Decreasing the pixel size
 > - **D.** Gradient moment nulling
 
-> [!success]- Answer: A. Radial k-space filling
+> [!success]- Show answer
+> **Answer: A. Radial k-space filling**
+>
 > There are several techniques to correct of ghosting or smearing of an MR image from either voluntary or involuntary patient motion. The use of radial k-space filling as opposed to rectilinear k-space filling is one of these techniques. Using this technique, data are acquired in radial sections which vary the phase-encoding direction. This disperses the patient motion over radial sections rather than rectilinear sections, which improve image quality. The table below summarizes a few techniques to correct several common MR artifacts caused by motion.
 >
 > ![[PEDS Blumer1e-ch007-untbl003.jpg]]
@@ -1608,7 +1732,9 @@ questions: 65
 > - **C.** Ehlers-Danlos syndrome
 > - **D.** Gaucher disease
 
-> [!success]- Answer: C. Ehlers-Danlos syndrome
+> [!success]- Show answer
+> **Answer: C. Ehlers-Danlos syndrome**
+>
 > The right and left glenohumeral joints appear subluxed or dislocated. This patient with known Ehlers-Danlos syndrome (EDS) belongs to a group of collagen disorders or hereditary connective tissue disease. There are at least 10 subtypes with variable inheritance patterns. The majority are autosomal dominant. EDS clinically manifests by skin hyperelasticity and fragility, joint hypermobility, and blood vessel fragility with bleeding diathesis. Skeletal findings include hemarthrosis (especially knees), recurrent joint dislocation including spontaneous dislocation of the temporomandibular joint, precocious osteoarthritis, kyphoscoliosis, and spondylolisthesis.
 >
 > > [!quote]- References
@@ -1628,7 +1754,9 @@ questions: 65
 > - **C.** MR imaging has been shown to detect approximately twice as many erosions as radiographs or ultrasound.
 > - **D.** Temporomandibular joints are only affected in one of the subtypes of JIA.
 
-> [!success]- Answer: C. MR imaging has been shown to detect approximately twice as many erosions as radiographs or ultrasound.
+> [!success]- Show answer
+> **Answer: C. MR imaging has been shown to detect approximately twice as many erosions as radiographs or ultrasound.**
+>
 > Juvenile idiopathic arthritis (JIA) includes all forms of arthritis that develop before the age of 16 years, persist for at least 6 weeks, and have no identifiable cause. JIA is the most common rheumatic disease in children, with a reported prevalence of 16 to 150 per 100,000 children. JIA is a clinical diagnosis with varied manifestations and is influenced by genetic and environmental factors. In the past, imaging evaluation for known or suspected JIA had relied primarily on radiography. However, radiographic findings such as bone erosions, joint space narrowing from cartilage destruction, and growth disturbances are irreversible findings that occur late in the course of disease. The development of improved therapeutic agents whose use can prevent joint destruction, especially when treatment is initiated early, highlights the importance of early (preradiographic) detection of inflammation. The potentially serious side effects of these newer therapeutic agents in the pediatric population underscore the importance of accurately assessing disease activity, disease progression, and treatment response. As a result, management of JIA has evolved to include greater utilization of advanced imaging techniques such as contrast-enhanced magnetic resonance (MR) imaging and Doppler ultrasonography (US). Both of these modalities can help in detecting inflammatory lesions before permanent joint destruction occurs and can monitor disease progression and treatment response to more effectively guide therapy.
 >
 > Unlike the systematic protocols for monitoring adult patients with rheumatoid arthritis, there are no defined imaging protocols for JIA. The timing and utilization of imaging in JIA must be tailored to the individual patient, with consideration given to the strengths and weaknesses of each available modality in evaluating the joints in question and directing therapeutic decision making.
@@ -1656,7 +1784,9 @@ questions: 65
 > - **C.** The most common manifestation of LCH in the central nervous system is diabetes insipidus.
 > - **D.** The multifocal multisystem form is the most common subtype.
 
-> [!success]- Answer: C. The most common manifestation of LCH in the central nervous system is diabetes insipidus.
+> [!success]- Show answer
+> **Answer: C. The most common manifestation of LCH in the central nervous system is diabetes insipidus.**
+>
 > Histiocytic disorders are a group of diseases derived from macrophages and dendritic cells. Langerhans cell histiocytosis (LCH) is the most common dendritic cell disorder and is named because of its similarity to the Langerhans cells found in the skin and mucosa. However, it was later discovered that the abnormal cells in LCH are actually derived from myeloid dendritic cells that exhibit the same antigens (CD1a, S100, and CD207) and exhibit the same unique intracytoplasmic organelles as in Langerhans cells. These intracytoplasmic organelles, known as Birbeck granules, appear racquet shaped at electron microscopy and help differentiate LCH from other histiocytic disorders and xanthogranulomatous diseases. The proliferation and accumulation of LCH cells in various organs results in the clinical disease.
 >
 > LCH is divided into three groups on the basis of the number of lesions and systems involved. The unifocal (localized) form is seen in approximately 70% of LCH cases, is limited to a single bone or a few bones, and may involve the lung. Patients usually present between 5 and 15 years of age. The multifocal unisystem (chronic recurring) form comprises approximately 20% of cases and involves multiple bones as well as the reticuloendothelial system (liver, spleen, lymph nodes, and skin). It often is accompanied by diabetes insipidus when the pituitary gland is involved. Patients with this form of disease present earlier than those with unifocal disease, typically between 1 and 5 years of age. The multifocal multisystem (fulminant) form constitutes approximately 10% of LCH cases and often is fatal. It typically is diagnosed in the first 2 years of life and is characterized by disseminated involvement of the reticuloendothelial system, anemia, and thrombocytopenia.

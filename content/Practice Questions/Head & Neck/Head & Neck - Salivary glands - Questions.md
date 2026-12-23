@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 4
 > - **C.** Warthin tumor
 > - **D.** Pleomorphic adenoma
 
-> [!success]- Answer: B. Adenoid cystic carcinoma
+> [!success]- Show answer
+> **Answer: B. Adenoid cystic carcinoma**
+>
 > Adenoid cystic carcinoma.
 >
 > ![[CR NEURO 13-10 ans.jpg]]
@@ -62,7 +64,9 @@ questions: 4
 > - **C.** The affected gland typically enlarges in late stage.
 > - **D.** It is rarely associated with interstitial lung disease.
 
-> [!success]- Answer: B. There is an increased risk for developing lymphoma.
+> [!success]- Show answer
+> **Answer: B. There is an increased risk for developing lymphoma.**
+>
 > There is an increased risk for developing lymphoma.
 >
 > ![[CR NEURO 13-11 ans.jpg]]
@@ -90,7 +94,9 @@ questions: 4
 > - **C.** Adenoid cystic carcinoma
 > - **D.** Ranula
 
-> [!success]- Answer: D. Ranula
+> [!success]- Show answer
+> **Answer: D. Ranula**
+>
 > Ranula.
 >
 > ![[CR NEURO 13-13 ans.jpg]]
@@ -124,7 +130,9 @@ questions: 4
 > - **C.** Metastasis
 > - **D.** Skull base osteomyelitis
 
-> [!success]- Answer: D. Skull base osteomyelitis
+> [!success]- Show answer
+> **Answer: D. Skull base osteomyelitis**
+>
 > Skull base osteomyelitis. Images depict extensive infection of the right skull base compatible with osteomyelitis (choice D). The other choices are in the differential but less likely. A soft tissue mass that locally invades the adjacent bony structures would be expected for non-Hodgkin lymphoma. Nasopharyngeal carcinoma is a good thought, but there are no provided images that demonstrate a dominant mass within the nasopharyngeal mucosal space. Metastasis generally occurs in the setting of known primary tumor with multiple lesions more frequently seen.
 
 - [ ] Done

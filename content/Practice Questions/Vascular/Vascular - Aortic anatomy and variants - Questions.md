@@ -12,7 +12,7 @@ questions: 3
 **3 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 3
 > - **C.** Between the sinotubular junction and aortic isthmus
 > - **D.** Between the aortic isthmus and diaphragmatic hiatus
 
-> [!success]- Answer: A. Between the annulus and sinotubular junction
+> [!success]- Show answer
+> **Answer: A. Between the annulus and sinotubular junction**
+>
 > The aortic root is defined as the segment between the aortic annulus (basal ring of the annulus and the sinotubular junction. It includes the basal ring of the annulus (aortic cusp insertion), the aortic valve cusps, and the sinuses of valsalva.
 >
 > > [!quote]- References
@@ -47,7 +49,9 @@ questions: 3
 > - **B.** Right arch with mirror image branching C Double aortic arch with dominant right arch
 > - **D.** Double aortic arch with dominant left arch
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Axial maximal intensity projection (MIP) image shows a double arch with a dominant right arch. A right arch with aberrant left subclavian artery can have a similar appearance but would not have the connecting vessel on the left. A right arch with mirror image branching would not have the posterior vessel to the trachea and esophagus. In a double aortic arch with a dominant left arch, the caliber of the left arch would be larger.
 >
 > > [!quote]- References
@@ -66,7 +70,9 @@ questions: 3
 > - **C.** Separate trunk of right middle pulmonary vein
 > - **D.** Separate trunk of lingular pulmonary vein
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The most common variant of pulmonary venous anatomy is common left trunk.
 >
 > > [!quote]- References

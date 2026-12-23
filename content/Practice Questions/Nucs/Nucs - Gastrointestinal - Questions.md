@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -43,7 +43,9 @@ questions: 1
 > - **D.** Acute cholecystitis
 > - **E.** Chronic cholecystitis
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: D. Acute cholecystitis Patient 2: A. Within normal limits Patient 3: B. Acute high-grade bile duct obstruction Patient 4: C. Bile leak Patient 5: D. Acute cholecystitis Patient 2 has an HIDA scan within acceptable normal limits. Findings expected in patients without the pathology listed in the choices include prompt uptake of radiotracer by the liver, followed by excretion into the common bile duct at about 10 minutes, into the gallbladder at 15 minutes, and into the small bowel at 20 minutes after injection of 99mTc hepatobiliary iminodiacetic acid. On this image obtained at less than half an hour, all the structures are visualized. The interpretation of HIDA scans requires correlation with the clinical symptoms and scenario. Patient 1 has findings compatible with acute cholecystitis with nonvisualization of the gallbladder after 4 hours, implying obstruction of the cystic duct. Patient 5 underwent a morphine-augmented HIDA scan and also has findings compatible with acute cholecystitis. At 60 minutes, the gallbladder in patient 5 was not visualized. At that point, alternatives to delayed imaging include intravenous administration of 0.04 mg/kg morphine over 1 to 3 minutes or 0.02 μg/kg of cholecystokinin (CCK) in normal saline infused over 15 to 30 minutes. Morphine induces contraction of the sphincter of Oddi to facilitate gallbladder filling in the setting of patent cystic duct. If gallbladder is still not seen 30 minutes after morphine injection, findings are compatible with acute cholecystitis, as the case with patient 5. CCK injection would cause gallbladder contraction and emptying, also facilitating gallbladder filling with radiotracer in the setting of a patent cystic duct. In patient 5, an additional finding is the rim of increased activity (arrows) at the right inferior margin of the liver at the gallbladder fossa. This rim sign suggests spread of inflammation to the liver and is highly specific for complicated cholecystitis. This patient was taken to the operating room and was found to have perforated gangrenous cholecystitis. Also incidentally noted on the postmorphine image is activity below the left lobe of the liver (arrowhead). This represents reflux of bile from the duodenum into the stomach, which can be a normal finding in small quantities of 15% or less.
 >
 > ![[CR GI 8-21 ans.jpg]]

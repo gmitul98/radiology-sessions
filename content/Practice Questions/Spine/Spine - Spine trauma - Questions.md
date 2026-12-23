@@ -12,7 +12,7 @@ questions: 11
 **11 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 11
 > - **C.** It moves with the atlas on flexion and extension.
 > - **D.** It moves with the axis on flexion and extension.
 
-> [!success]- Answer: C. It moves with the atlas on flexion and extension.
+> [!success]- Show answer
+> **Answer: C. It moves with the atlas on flexion and extension.**
+>
 > The os odontoideum is a large ossicle that lies in the space normally occupied by the odontoid process. It is separated from the hypoplastic odontoid by a gap. Its appearance may simulate a fracture. The os odontoideum is fixed to the arch of the atlas and moves with it on flexion and extension views.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 11
 > - **C.** Categorized with the Anderson-D’Alonzo classification system.
 > - **D.** The injury is mechanically stable.
 
-> [!success]- Answer: D. The injury is mechanically stable.
+> [!success]- Show answer
+> **Answer: D. The injury is mechanically stable.**
+>
 > The lateral upright radiograph of the cervical spine shows an avulsion fracture of the C7 spinous process, called a clay shoveler’s fracture. This injury occurs as a result of abrupt flexion of the head. The tensed interspinous ligaments of the posterior neck result in avulsion of the spinous process. The clay shoveler’s fracture can occur at C6, C7, and T1. This fracture is mechanically and neurologically stable. Of note, the Anderson-D’Alonzo classification system describes fractures of the dens.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 11
 > - **C.** Unilateral perched facet
 > - **D.** Cervical burst fracture
 
-> [!success]- Answer: B. Bilateral interfacetal dislocation
+> [!success]- Show answer
+> **Answer: B. Bilateral interfacetal dislocation**
+>
 > The axial CT image demonstrates the classic reverse hamburger bun sign, in which the normally nonarticulating convex surfaces of the facets articulate with one another. This unstable injury results from hyperflexion, causing anterior and superior displacement of the inferior articulating process over the superior articulating process of the subjacent vertebra. This finding is best appreciated on sagittal reformats. Bilateral interfacetal dislocation is associated with extensive ligamentous injury and anterolisthesis of the more superior vertebral body, producing compromise of the spinal canal. MRI should be performed to evaluate the extent of ligamentous and spinal cord injury. Some discourage the use of the phrase “bilateral locked facets” in this injury, as the word “locked” implies a stable injury.
 >
 > > [!quote]- References
@@ -94,7 +100,9 @@ questions: 11
 > - **C.** Flexion teardrop fracture
 > - **D.** Hangman fracture
 
-> [!success]- Answer: A. Craniocervical dissociation
+> [!success]- Show answer
+> **Answer: A. Craniocervical dissociation**
+>
 > Craniocervical disassociation. Craniocervical dissociation (CCD) with disruption of atlantoaxial and atlanto-occipital articulation. The discontinuity seen in the clivus is the normal unossified sphenooccipital synchondrosis. No bony fractures are seen.
 >
 > ![[CR NEURO 4-16 ans.jpg]]
@@ -140,7 +148,9 @@ questions: 11
 > - **C.** Burst fracture
 > - **D.** Avulsion fracture
 
-> [!success]- Answer A: A. Chance fracture
+> [!success]- Show answer (part A)
+> **Answer: A. Chance fracture**
+>
 > Chance fracture.
 
 > [!question] Part B
@@ -151,7 +161,9 @@ questions: 11
 > - **C.** Commonly associated with visceral injuries
 > - **D.** Extreme hyperextension resulting in dorsal soft tissue injury
 
-> [!success]- Answer B: C. Commonly associated with visceral injuries
+> [!success]- Show answer (part B)
+> **Answer: C. Commonly associated with visceral injuries**
+>
 > Commonly associated with visceral injuries.
 >
 > ![[CR NEURO 9-1b ans.jpg]]
@@ -189,7 +201,9 @@ questions: 11
 > - **C.** Clay shoveler’s fracture
 > - **D.** Normal study
 
-> [!success]- Answer: C. Clay shoveler’s fracture
+> [!success]- Show answer
+> **Answer: C. Clay shoveler’s fracture**
+>
 > Clay shoveler’s fracture. There is a fracture of C7 spinous process. The facets are intact.
 >
 > ![[CR NEURO 9-3 ans.jpg]]
@@ -217,7 +231,9 @@ questions: 11
 > - **C.** Anterior disc ossification
 > - **F.** Lytic endplate metastasis
 
-> [!success]- Answer: A. Flexion teardrop fracture
+> [!success]- Show answer
+> **Answer: A. Flexion teardrop fracture**
+>
 > Flexion teardrop fracture.
 >
 > ![[CR NEURO 9-5 ans.jpg]]
@@ -259,7 +275,9 @@ questions: 11
 > - **C.** Atlanto-occipital disassociation
 > - **D.** Bilateral perched facets
 
-> [!success]- Answer A: A. Bilateral C2 pars interarticularis fractures
+> [!success]- Show answer (part A)
+> **Answer: A. Bilateral C2 pars interarticularis fractures**
+>
 > Bilateral C2 pars interarticularis fractures. Bilateral C2 pars interarticularis fractures, often described as “hangman’s fracture.”
 
 > [!question] Part B
@@ -270,7 +288,9 @@ questions: 11
 > - **C.** MRI brain without contrast
 > - **D.** CT neck soft tissues with contrast
 
-> [!success]- Answer B: A. CT angiogram of the neck
+> [!success]- Show answer (part B)
+> **Answer: A. CT angiogram of the neck**
+>
 > CT angiogram of the neck. Extension through bilateral transverse foramen is seen, indicating need for CTA or MRA neck for assessment of potential vertebral artery injury.
 >
 > ![[CR NEURO 9-6b ans.jpg]]
@@ -310,7 +330,9 @@ questions: 11
 > - **C.** Rotation
 > - **D.** Axial loading
 
-> [!success]- Answer A: D. Axial loading
+> [!success]- Show answer (part A)
+> **Answer: D. Axial loading**
+>
 > Axial loading.
 
 > [!question] Part B
@@ -321,7 +343,9 @@ questions: 11
 > - **C.** Burst fracture with intact transverse ligament
 > - **D.** Burst fracture with disruption of transverse ligament
 
-> [!success]- Answer B: D. Burst fracture with disruption of transverse ligament
+> [!success]- Show answer (part B)
+> **Answer: D. Burst fracture with disruption of transverse ligament**
+>
 > Burst fracture with disruption of transverse ligament.
 >
 > ![[CR NEURO 9-7b ans.jpg]]
@@ -355,7 +379,9 @@ questions: 11
 > - **C.** Type 2 odontoid fracture
 > - **D.** Type 3 odontoid fracture
 
-> [!success]- Answer: C. Type 2 odontoid fracture
+> [!success]- Show answer
+> **Answer: C. Type 2 odontoid fracture**
+>
 > Type 2 odontoid fracture. There is a fracture at the base of the dens without extension of the fracture line into the body of C2, compatible with a type 2 odontoid fracture.
 >
 > ![[CR NEURO 9-8 ans.jpg]]
@@ -397,7 +423,9 @@ questions: 11
 > - **C.** Juvenile idiopathic arthritis
 > - **D.** Ankylosing spondylitis
 
-> [!success]- Answer A: B. Rheumatoid arthritis
+> [!success]- Show answer (part A)
+> **Answer: B. Rheumatoid arthritis**
+>
 > Rheumatoid arthritis. Rheumatoid disease in the axial skeleton typically manifests in the atlantoaxial joint (C1–C2). Osteoarthritis is a degenerative, rather than primary, inflammatory process that often affects the uncovertebral and facet joints at multiple levels. Juvenile idiopathic arthritis and ankylosing spondylitis are associated with bony overgrowth and fusion at multiple levels.
 
 > [!question] Part B
@@ -408,7 +436,9 @@ questions: 11
 > - **C.** C1–C2 subluxation
 > - **D.** Calcification
 
-> [!success]- Answer B: C. C1–C2 subluxation
+> [!success]- Show answer (part B)
+> **Answer: C. C1–C2 subluxation**
+>
 > C1–C2 subluxation. Rheumatoid arthritis is a purely erosive inflammatory arthropathy. In advanced cases, erosive changes at the atlantoaxial joint and ligamentous laxity from chronic inflammation result in atlantoaxial subluxation and impaction.
 >
 > ![[CR NEURO 10-9b ans.jpg]]

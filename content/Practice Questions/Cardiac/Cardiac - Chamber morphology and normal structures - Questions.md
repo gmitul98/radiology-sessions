@@ -12,7 +12,7 @@ questions: 29
 **29 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 29
 > - **C.** Codominant
 > - **D.** Nondominant
 
-> [!success]- Answer A: C. Codominant
+> [!success]- Show answer (part A)
+> **Answer: C. Codominant**
+>
 > Volume-rendered image shows both RCA and LCX supplying the PDA. This is consistent with a codominant anatomy.
 >
 > ![[CR CARDIAC 2-1a ans.jpg]]
@@ -42,7 +44,9 @@ questions: 29
 > - **B.** 40% to 50%
 > - **C.** 80% to 90%
 
-> [!success]- Answer B: A. 10% to 20%
+> [!success]- Show answer (part B)
+> **Answer: A. 10% to 20%**
+>
 > Codominant anatomy occurs in roughly 10% to 20% of patients.
 >
 > > [!quote]- References
@@ -61,7 +65,9 @@ questions: 29
 > - **B.** Tricuspid valve is more apically located than the mitral valve.
 > - **C.** Mitral valve is more apically located than the tricuspid valve.
 
-> [!success]- Answer: B. Tricuspid valve is more apically located than the mitral valve.
+> [!success]- Show answer
+> **Answer: B. Tricuspid valve is more apically located than the mitral valve.**
+>
 > The tricuspid valve is more apically located than the mitral valve. This can be helpful in identifying the valves/ventricles in patients with ventricular inversion. The AV valves (tricuspid and mitral) will go with their respective morphologic ventricles (tricuspid with morphologic RV, mitral with morphologic LV).
 >
 > > [!quote]- References
@@ -80,7 +86,9 @@ questions: 29
 > - **B.** Eparterial
 > - **C.** Isoarterial
 
-> [!success]- Answer: A. Hyparterial
+> [!success]- Show answer
+> **Answer: A. Hyparterial**
+>
 > Normal relationship of the left pulmonary artery to the left mainstem and left lobar bronchi is hyparterial (the bronchi is inferior to the bronchi). The normal relationship of the right pulmonary artery to the right main stem bronchus is eparterial (artery is superior to the bronchus). This can be used when evaluating patients with situs anomalies to determine the right and left side.
 >
 > > [!quote]- References
@@ -100,7 +108,9 @@ questions: 29
 > - **C.** Pulmonic
 > - **D.** Tricuspid
 
-> [!success]- Answer: B. Mitral
+> [!success]- Show answer
+> **Answer: B. Mitral**
+>
 > The most posteriorly located valve is the mitral valve. The pulmonic valve is located anterior and superior to the aortic valve. The mitral valve is located posterior to the aortic valve. The tricuspid valve is the most lateral right-sided valve (typically right of the spine).
 >
 > > [!quote]- References
@@ -120,7 +130,9 @@ questions: 29
 > - **C.** Pulmonic
 > - **D.** Tricuspid
 
-> [!success]- Answer: C. Pulmonic
+> [!success]- Show answer
+> **Answer: C. Pulmonic**
+>
 > The most superiorly located valve is the pulmonary valve. One mnemonic for remembering the pulmonary valve position is “my Pal Sal.” The pulmonic valve (PAL) is superior and anterior and to the left (SAL) relative to the aortic valve in normal anatomy.
 >
 > > [!quote]- References
@@ -140,7 +152,9 @@ questions: 29
 > - **C.** Vieussens
 > - **D.** Marshall
 
-> [!success]- Answer: B. Thebesian
+> [!success]- Show answer
+> **Answer: B. Thebesian**
+>
 > The valve at the ostium of the coronary sinus is the Thebesian valve. The eustachian valve is at the inferior vena cava. The Vieussens valve is at the junction of the coronary sinus and the great cardiac vein. The ligament of Marshall is the developmental remnant of the left superior vena cava.
 >
 > > [!quote]- References
@@ -162,7 +176,9 @@ questions: 29
 > - **C.** Myxoma
 > - **D.** Central line
 
-> [!success]- Answer: A. Crista terminalis
+> [!success]- Show answer
+> **Answer: A. Crista terminalis**
+>
 > This posterior right atrial structure is the crista terminalis, which is a muscular ridge separating the muscular and smooth portion of the right atrium. It can often be mistaken for a right atrial mass/thrombus but is a normal structure. While thrombus can be associated with the crista terminalis, it would typically be larger and associated with history of central line placement. Right atrial myxoma can occur in the posterior right atrial wall but are typically larger and along the interatrial septum.
 >
 > > [!quote]- References
@@ -183,7 +199,9 @@ questions: 29
 > - **B.** Right inferior pulmonary vein
 > - **C.** Scimitar vein
 
-> [!success]- Answer: B. Right inferior pulmonary vein
+> [!success]- Show answer
+> **Answer: B. Right inferior pulmonary vein**
+>
 > The vein seen draining into the left atrium is the right inferior pulmonary vein. This can be determined due to the fact that inferior pulmonary veins drain the lower lobe, which is posteriorly located. Therefore, any vein that is approaching from the posterior lung will be draining the lower lobe and thus inferiorly located. Any vein draining anteriorly would be the superior pulmonary veins. The scimitar vein typically will drain into the right atrium/IVC.
 >
 > ![[CR CARDIAC 2-8 ans.jpg]]
@@ -207,7 +225,9 @@ questions: 29
 > - **C.** Pulmonary vein
 > - **D.** Right atrium
 
-> [!success]- Answer: B. Left atrial appendage
+> [!success]- Show answer
+> **Answer: B. Left atrial appendage**
+>
 > The left atrium is enlarged and within the left atrial appendage is a thrombus. Thrombus can develop in the left atrial appendage in patients with recurrent atrial fibrillation and can undergo systemic embolization.
 >
 > ![[CR CARDIAC 2-10 ans.jpg]]
@@ -230,7 +250,9 @@ questions: 29
 > - **C.** Left upper lobe pulmonary vein
 > - **D.** Superior vena cava
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Patient has left upper lobe anomalous pulmonary venous return (arrow on the right). The anomalous vein drains into the left brachiocephalic vein and subsequently to the SVC and right atrium. The pattern of drainage creates a left-to-right shunt.
 >
 > ![[CR CARDIAC 2-11 ans.jpg]]
@@ -254,7 +276,9 @@ questions: 29
 > - **C.** Left atrium
 > - **D.** Sinoatrial node
 
-> [!success]- Answer: D. Sinoatrial node
+> [!success]- Show answer
+> **Answer: D. Sinoatrial node**
+>
 > The sinoatrial nodal artery most commonly arises from the RCA and courses toward the interatrial septum. The artery can also arise from the left circumflex coronary artery.
 >
 > > [!quote]- References
@@ -276,7 +300,9 @@ questions: 29
 > - **C.** Left main coronary artery
 > - **D.** Right coronary artery
 
-> [!success]- Answer: D. Right coronary artery
+> [!success]- Show answer
+> **Answer: D. Right coronary artery**
+>
 > There are two papillary muscles in the left ventricle, the anterolateral and posteromedial papillary muscles. The anterolateral papillary muscle has a shared blood supply from the left anterior descending and left circumflex coronary artery. The posteromedial papillary muscle is supplied by the right coronary artery (in right dominant patients) and is more prone to rupture following myocardial infarction given its single vascular supply.
 >
 > > [!quote]- References
@@ -298,7 +324,9 @@ questions: 29
 > - **C.** Two-chamber plane
 > - **D.** Short-axis plane
 
-> [!success]- Answer: A. Four-chamber plane
+> [!success]- Show answer
+> **Answer: A. Four-chamber plane**
+>
 > This is a four-chamber plane, which shows the right atrium, right ventricle, left atrium, and left ventricle. The plane allows for evaluation of the mitral and tricuspid valves and to evaluate the right ventricular free wall, interventricular septum, and lateral wall of the left ventricle.
 >
 > ![[CR CARDIAC 2-15 ans.jpg]]
@@ -322,7 +350,9 @@ questions: 29
 > - **C.** Right atrial appendage
 > - **D.** Superior vena cava
 
-> [!success]- Answer: C. Right atrial appendage
+> [!success]- Show answer
+> **Answer: C. Right atrial appendage**
+>
 > The structure represents the right atrial appendage. The right atrial appendage extends anteriorly from the right atrium and contains multiple pectinate muscles. It is adjacent to the ascending aorta to the right of the midline and will maintain a broad conical shape. The right atrial appendage can be associated as a nidus of arrhythmia and can serve as a target for pacing.
 >
 > > [!quote]- References
@@ -343,7 +373,9 @@ questions: 29
 > - **C.** Normal tricuspid valve
 > - **D.** Tricuspid valve prolapse
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The image shows prolapse of the mitral valve, which extends beyond 2 mm posterior the plane of the mitral valve. The mitral valve divides the left atrium from the left ventricle.
 >
 > ![[CR CARDIAC 2-17 ans.jpg]]
@@ -368,7 +400,9 @@ questions: 29
 > - **C.** Aortic leaflet of the mitral valve
 > - **D.** Septal leaflet of the mitral valve
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The mitral valve is a bileaflet structure (anterior and posterior leaflet), which has a “D”-like shape. The anterior leaflet is smaller than the posterior leaflet and is typically thin measuring less than 2 mm in thickness. The mitral valve leaflets are connected to the papillary muscle by thin fibrous bands known as the chordae tendineae. There is no aortic or septal leaflets of the mitral valve.
 >
 > > [!quote]- References
@@ -391,7 +425,9 @@ questions: 29
 > - **C.** Superior vena cava
 > - **D.** Tricuspid valve
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The image shows a coronary artery bypass graft aneurysm in the right atrioventricular groove. The aneurysm causes mild mass effect on the right atrium and right ventricle.
 >
 > > [!quote]- References
@@ -413,7 +449,9 @@ questions: 29
 > - **C.** Pericardium
 > - **D.** Endocardium
 
-> [!success]- Answer: C. Pericardium
+> [!success]- Show answer
+> **Answer: C. Pericardium**
+>
 > The patient has calcifications of the pericardium. Pericardial calcifications are most commonly secondary to prior infection. Other causes include hemorrhage, uremia, neoplasm, or autoimmune syndrome.
 >
 > > [!quote]- References
@@ -434,7 +472,9 @@ questions: 29
 > - **C.** Posterolateral vein
 > - **D.** Vein of Marshall
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The arrow points to the middle cardiac vein. The middle cardiac vein can also be referred to as the posterior interventricular vein and courses with the posterior descending artery in the posterior interventricular groove. The coronary sinus drains into the right atrium.
 >
 > > [!quote]- References
@@ -455,7 +495,9 @@ questions: 29
 > - **C.** Mitral valve
 > - **D.** Chordae tendineae
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The interventricular septum contains two components, a membranous segment and a muscular segment. The majority of the septum is the muscular segment, which separates the right and left ventricle from each other. The most superior and posterior segment of the septum is the membranous portion, which is at the base of the heart between the inlet and outlet components of the muscular septum and inferior to the right and noncoronary cusps of the aortic valve.
 >
 > > [!quote]- References
@@ -476,7 +518,9 @@ questions: 29
 > - **B.** Diagonal
 > - **C.** Left anterior descending D Obtuse marginal
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The image shows the left main coronary artery with a normal bifurcation into the left anterior descending (LAD) and left circumflex coronary artery (LCx). The first obtuse margin division is shown to arise from the LCx. The obtuse marginal divisions typically supply the inferolateral wall.
 >
 > > [!quote]- References
@@ -499,7 +543,9 @@ questions: 29
 > - **C.** Left circumflex
 > - **D.** Ramus intermedius
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The coronary artery is the right coronary artery and gives rise to the PDA and PLV divisions (blue and red arrows) and the conus branch (yellow arrow). The view above is a “c” view of the right coronary artery, which can be obtained from CTA datasets through using multiplanar reformatting to mimic the angiographic left anterior oblique (LAO) view.
 >
 > ![[CR CARDIAC 2-25 ans.jpg]]
@@ -522,7 +568,9 @@ questions: 29
 > - **B.** Left atrial appendage C Ligament of Marshall
 > - **D.** Fossa ovalis
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > This structure represents the ligament of Marshall. The ligament of Marshall is a normal structure which is positioned between the left atrial appendage ostium and the left superior pulmonary vein. It is the embryonic residua of the left-sided SVC and if enlarged can mimic a mass or thrombus.
 >
 > > [!quote]- References
@@ -543,7 +591,9 @@ questions: 29
 > - **B.** Left anterior descending C Left circumflex
 > - **D.** Ramus intermedius
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > This RAO caudal position shows the left main bifurcating into the left circumflex and left anterior descending coronary artery. The blue arrow shows the left circumflex coronary artery, while the green arrow shows the LAD. The obtuse marginal and diagonal divisions are highlighted in yellow and red, respectively.
 >
 > ![[CR CARDIAC 2-27 ans.jpg]]
@@ -565,7 +615,9 @@ questions: 29
 > - **C.** Lateral wall
 > - **D.** Moderator band
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The left ventricle has two papillary muscles, the anterolateral and posteromedial papillary muscles. The arrow points to the anterolateral papillary muscle. The mitral valve attaches to the papillary muscle via the thin fibrous chordae tendineae.
 >
 > > [!quote]- References
@@ -588,7 +640,9 @@ questions: 29
 > - **B.** Left circumflex coronary artery
 > - **C.** Right atrium
 
-> [!success]- Answer A: A. Left atrium
+> [!success]- Show answer (part A)
+> **Answer: A. Left atrium**
+>
 > The image shows an unroofed coronary sinus with abnormal connection between the left atrium and the coronary sinus. This results in a left to right shunt with a connection between the left and right atrium via the coronary sinus defect. An unroofed coronary sinus can be associated with a left SVC.
 >
 > > [!quote]- References
@@ -602,7 +656,9 @@ questions: 29
 > - **C.** Surgical treatment
 > - **D.** Stress echocardiogram
 
-> [!success]- Answer B: A. No further treatment
+> [!success]- Show answer (part B)
+> **Answer: A. No further treatment**
+>
 > The Qp/Qs is the ratio of the flow in the pulmonary circulation to the flow in the systemic circulation. It is obtained by using phase contrast sequence to measure the flow in the pulmonary artery and the aorta. A Qp/Qs value of 1.5 or greater suggests the shunt is significant and may trigger an intervention.
 >
 > > [!quote]- References
@@ -622,7 +678,9 @@ questions: 29
 > - **C.** Purkinje fibers
 > - **D.** Sinoatrial node
 
-> [!success]- Answer: D. Sinoatrial node
+> [!success]- Show answer
+> **Answer: D. Sinoatrial node**
+>
 > Atrial fibrillation is the most common sustained arrhythmia, and its incidence is increasing with the progressively aging population. Atrial fibrillation can be associated with stroke, and up to 20% to 25% of strokes are caused by atrial fibrillation. In atrial fibrillation, the atria are constantly being activated in a chaotic manner by arrhythmogenic foci at the pulmonary vein ostia, the coronary sinus, or along the atria. The electrical impulses bypass the normal electrical coordinated conduction process that begins in the SA node. This results in too many signals reaching the AV node and ventricles resulting in the ventricles beating too fast (>100 beats/min).
 >
 > > [!quote]- References
@@ -642,7 +700,9 @@ questions: 29
 > - **C.** Increase in cavity size and decrease in wall thickness
 > - **D.** No change in cavity size and wall thickness
 
-> [!success]- Answer: B. Increase in cavity size and wall thickness
+> [!success]- Show answer
+> **Answer: B. Increase in cavity size and wall thickness**
+>
 > The heart of competitive athletes can undergo a series of changes secondary to the cardiovascular activity. In most cases, the left atrium, left ventricle, and right ventricle will dilate and the myocardial mass will increase.
 >
 > > [!quote]- References
@@ -665,7 +725,9 @@ questions: 29
 > - **C.** Atrial pacing device
 > - **D.** Left atrial appendage closure
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The radiograph demonstrates the radiopaque septal occlude in parallel to the interatrial septum. Patent foramen ovale (PFO) is the most frequent congenital defect of the atrial septum found in approximately 20% to 30% of adults. Anatomically, the foramen ovale corresponds to an opening between the embryologic septum primum and septum secundum interatrial membranes. In some individuals, there is failure to fuse of primum and secundum septa, and there is significant variability in the resultant anatomy. In combination with predisposing morphologic and hemodynamic conditions, this remnant interatrial communication promotes thromboembolic events, which have been linked to cryptogenic stroke, systemic hypoxemia, and migraine headaches. Transcatheter closure of PFO has proven to be a very safe and effective technique with high success and low complication rates. More than a dozen device designs have been used to percutaneous close PFOs. Complications though infrequent are serious and include cardiac perforation or air embolization during implantation, induced atrial fibrillation, nonspecific malaise attributed to nickel allergy, and puncture site problems.
 >
 > > [!quote]- References

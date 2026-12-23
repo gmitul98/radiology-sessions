@@ -12,7 +12,7 @@ questions: 3
 **3 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 3
 > - **C.** T2w axial with fat saturation
 > - **D.** T2w axial with contrast and blood suppression
 
-> [!success]- Answer A: B. T1w axial with fat saturation
+> [!success]- Show answer (part A)
+> **Answer: B. T1w axial with fat saturation**
+>
 > T1w axial with fat saturation. The axial image shows T1 weighting (note low signal from CSF in cervical canal and intermediate signal from mucosal surface). There is also suppressed signal from subcutaneous fat. There is no contrast or blood suppression.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 3
 > - **C.** Intimal hematoma
 > - **D.** Pseudoaneurysm
 
-> [!success]- Answer B: A. Arterial stenosis
+> [!success]- Show answer (part B)
+> **Answer: A. Arterial stenosis**
+>
 > Arterial stenosis. The diagnosis here is vertebral artery dissection. Often on imaging, it manifests as an abrupt change in vessel caliber or tapering stenosis not accounted by atherosclerotic disease.
 >
 > ![[CR NEURO 7-2b ans.jpg]]
@@ -81,7 +85,9 @@ questions: 3
 > - **C.** Septic thrombophlebitis
 > - **D.** Takayasu arteritis
 
-> [!success]- Answer A: D. Takayasu arteritis
+> [!success]- Show answer (part A)
+> **Answer: D. Takayasu arteritis**
+>
 > Takayasu arteritis. There is a soft tissue collar surrounding the left carotid artery and near complete occlusion of the right carotid artery with marked circumferential soft tissue thickening. This is most compatible with Takayasu arteritis (TA).
 
 > [!question] Part B
@@ -92,7 +98,9 @@ questions: 3
 > - **C.** Adventitia
 > - **D.** Panarteritis
 
-> [!success]- Answer B: D. Panarteritis
+> [!success]- Show answer (part B)
+> **Answer: D. Panarteritis**
+>
 > Panarteritis. TA is a panarteritis involving all three layers of vessel wall, typically beginning with adventitia with subsequent extension into media and intima.
 >
 > ![[CR NEURO 11-11b ans.jpg]]
@@ -126,7 +134,9 @@ questions: 3
 > - **C.** Fibromuscular Dysplasia
 > - **D.** Subclavian steal syndrome
 
-> [!success]- Answer: D. Subclavian steal syndrome
+> [!success]- Show answer
+> **Answer: D. Subclavian steal syndrome**
+>
 > Subclavian steal syndrome. There is evidence of subclavian steal with occluded proximal left subclavian artery and flow in the postvertebral segment via a patent left vertebral artery. Note that this will result in retrograde flow in the ipsilateral vertebral artery on US. The vertebral artery itself is patent without evidence of dissection or severe stenosis.
 >
 > ![[CR NEURO 11-17 ans.jpg]]

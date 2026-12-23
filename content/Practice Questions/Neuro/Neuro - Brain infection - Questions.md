@@ -12,7 +12,7 @@ questions: 8
 **8 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 8
 > - **C.** Isolated oculomotor palsy
 > - **D.** Horner syndrome
 
-> [!success]- Answer A: B. Multiple cranial neuropathies
+> [!success]- Show answer (part A)
+> **Answer: B. Multiple cranial neuropathies**
+>
 > Multiple cranial neuropathies. There is enhancement of the basilar cisterns, R>L, including extension within the right Meckel cave, (image a) and right along the right 7th/8th nerve cisternal segments, predisposing the patient to cranial polyneuropathy. Cranial polyneuropathies may be seen with variety of other dura–arachnoid (pachymeningeal) or pia–arachnoid, (leptomeningeal) disease processes.
 
 > [!question] Part B
@@ -39,7 +41,9 @@ questions: 8
 > - **C.** Intracranial hypotension
 > - **D.** CNS lymphoma
 
-> [!success]- Answer B: A. Tuberculous meningitis
+> [!success]- Show answer (part B)
+> **Answer: A. Tuberculous meningitis**
+>
 > Tuberculous meningitis. TB meningitis is commonly associated with basilar exudates and enhancement of basal meninges. The other entities, options B to D, can also have meningeal enhancement, but no specific predilection for basal meninges is reported.
 
 > [!question] Part C
@@ -50,7 +54,9 @@ questions: 8
 > - **C.** CNS lymphoma
 > - **D.** Neurosarcoidosis
 
-> [!success]- Answer C: D. Neurosarcoidosis
+> [!success]- Show answer (part C)
+> **Answer: D. Neurosarcoidosis**
+>
 > Neurosarcoidosis. This is the most appropriate choice, because as stated above, the other entities may have meningeal enhancement but no specific predilection for basal meninges. The other diagnoses associated with basal meningeal enhancement include Wegener granulomatosis and fungal infections.
 
 - [ ] Done
@@ -73,7 +79,9 @@ questions: 8
 > - **C.** Metastatic disease
 > - **D.** Tumefactive multiple sclerosis
 
-> [!success]- Answer A: B. Neurocysticercosis
+> [!success]- Show answer (part A)
+> **Answer: B. Neurocysticercosis**
+>
 > Neurocysticercosis. In a young patient with travel history, seizures, and multiple peripherally enhancing cystic lesions, neurocysticercosis is the most likely diagnosis. Also, there is a suggestion of enhancing nodules at the posterior aspect of the lesions, likely representing the scolex.
 
 > [!question] Part B
@@ -84,7 +92,9 @@ questions: 8
 > - **C.** Granular nodular
 > - **D.** Nodular calcified
 
-> [!success]- Answer B: B. Colloidal vesicular
+> [!success]- Show answer (part B)
+> **Answer: B. Colloidal vesicular**
+>
 > Colloidal vesicular. There are four stages of neurocysticercosis: vesicular, colloidal vesicular, granular nodular, and nodular calcified. Surrounding edema is greatest in the colloidal vesicular phase.
 >
 > ![[CR NEURO 5-1b ans.jpg]]
@@ -120,7 +130,9 @@ questions: 8
 > - **C.** Extra-axial
 > - **D.** Parenchymal and extra-axial
 
-> [!success]- Answer A: D. Parenchymal and extra-axial
+> [!success]- Show answer (part A)
+> **Answer: D. Parenchymal and extra-axial**
+>
 > Parenchymal and extra-axial. The prioritization of differential diagnosis considerations in the evaluation of a neuroimaging study depends on the anatomic location of the findings, whether intra-axial/parenchymal, extra-axial, or both. The images provided clearly identify parenchymal and extra-axial signal abnormalities and enhancement (option D).
 
 > [!question] Part B
@@ -131,7 +143,9 @@ questions: 8
 > - **C.** Subdural empyema
 > - **D.** Gangliocytoma
 
-> [!success]- Answer B: C. Subdural empyema
+> [!success]- Show answer (part B)
+> **Answer: C. Subdural empyema**
+>
 > Subdural empyema. The extra-axial loculated enhancing collection with associated restricted diffusion and adjacent parenchymal edema favors a subdural empyema with cerebritis.
 >
 > ![[CR NEURO 5-2b ans.jpg]]
@@ -171,7 +185,9 @@ questions: 8
 > - **C.** Hematogenous metastases
 > - **D.** Multiple small abscesses
 
-> [!success]- Answer A: D. Multiple small abscesses
+> [!success]- Show answer (part A)
+> **Answer: D. Multiple small abscesses**
+>
 > Multiple small abscesses. The best explanation is multiple small abscesses in an immunocompromised patient.
 
 > [!question] Part B
@@ -182,7 +198,9 @@ questions: 8
 > - **C.** Acute stroke
 > - **D.** Multiple sclerosis
 
-> [!success]- Answer B: A. CNS cryptococcal infection
+> [!success]- Show answer (part B)
+> **Answer: A. CNS cryptococcal infection**
+>
 > CNS cryptococcal infection. The most likely diagnosis in an immunocompromised patient with enhancing cystic lesions and restricted diffusion at the base of the brain is CNS cryptococcal infection (option A).
 >
 > ![[CR NEURO 5-3b ans.jpg]]
@@ -224,7 +242,9 @@ questions: 8
 > - **C.** Lymphoma
 > - **D.** Active demyelinating disease
 
-> [!success]- Answer A: B. Toxoplasmosis
+> [!success]- Show answer (part A)
+> **Answer: B. Toxoplasmosis**
+>
 > Toxoplasmosis. Given that there are multiple lesions with distribution including the basal ganglia, corticomedullary junction, and cerebellum, the diagnosis favors toxoplasmosis over lymphoma. Metastatic disease can have a similar imaging appearance, but given the provided history of a young patient with HIV, toxoplasmosis is the most likely diagnosis.
 
 > [!question] Part B
@@ -235,7 +255,9 @@ questions: 8
 > - **C.** Toxoplasmosis is hypermetabolic and lymphoma is hypometabolic.
 > - **D.** Toxoplasmosis and lymphoma are both hypermetabolic.
 
-> [!success]- Answer B: B. Toxoplasmosis is hypometabolic and lymphoma is hypermetabolic.
+> [!success]- Show answer (part B)
+> **Answer: B. Toxoplasmosis is hypometabolic and lymphoma is hypermetabolic.**
+>
 > Toxoplasmosis is hypometabolic and lymphoma is hypermetabolic. Similarly, lymphoma is hypermetabolic on 18F-FDG PET and demonstrates increased relative cerebral blood flow on MR perfusion. An easy way to remember this is that lymphoma is an active tumor, so no matter how you image it, it should be “hot!”
 >
 > ![[CR NEURO 5-4b ans.jpg]]
@@ -271,7 +293,9 @@ questions: 8
 > - **C.** Basilar leptomeningeal enhancement with hydrocephalus
 > - **D.** Basilar leptomeningeal enhancement without hydrocephalus
 
-> [!success]- Answer A: C. Basilar leptomeningeal enhancement with hydrocephalus
+> [!success]- Show answer (part A)
+> **Answer: C. Basilar leptomeningeal enhancement with hydrocephalus**
+>
 > Basilar leptomeningeal enhancement with hydrocephalus. Pachymeningeal enhancement refers to dura–arachnoid enhancement adjacent to the inner table of the skull, in the falx, and in the tentorium. On the other hand, leptomeningeal enhancement refers to pia–arachnoid enhancement, which follows the pial surface of the brain in the subarachnoid spaces of the sulci and cisterns. As a result of the basilar leptomeningeal meningitis, hydrocephalus has developed with dilated temporal horns for the patient’s age.
 
 > [!question] Part B
@@ -286,7 +310,9 @@ questions: 8
 > - **C.** CNS lymphoma
 > - **D.** Subarachnoid hemorrhage
 
-> [!success]- Answer B: B. TB meningitis
+> [!success]- Show answer (part B)
+> **Answer: B. TB meningitis**
+>
 > TB meningitis. Given the diffuse miliary nodules on the chest x-ray in a sick child with fever, the most likely diagnosis for the brain imaging findings is TB meningitis.
 >
 > ![[CR NEURO 5-5b ans.jpg]]
@@ -326,7 +352,9 @@ questions: 8
 > - **C.** Right parietal lobe abscess with intraventricular extension
 > - **D.** Glioblastoma multiforme with intraventricular spread
 
-> [!success]- Answer A: C. Right parietal lobe abscess with intraventricular extension
+> [!success]- Show answer (part A)
+> **Answer: C. Right parietal lobe abscess with intraventricular extension**
+>
 > Right parietal lobe abscess with intraventricular extension. These MRI findings are diagnostic of a cerebral abscess.
 >
 > ![[CR NEURO 5-6a ans.jpg]]
@@ -366,7 +394,9 @@ questions: 8
 > - **C.** Leigh syndrome
 > - **D.** Wernicke encephalopathy
 
-> [!success]- Answer A: A. Creutzfeldt-Jakob disease (CJD)
+> [!success]- Show answer (part A)
+> **Answer: A. Creutzfeldt-Jakob disease (CJD)**
+>
 > Creutzfeldt-Jakob disease (CJD). The distribution of signal abnormality within the bilateral thalami suggests CJD. The associated basal ganglia and right insula cortical hyperintensity in a patient with progressing dementia and abnormal movements (myoclonic jerks) makes CJD the most likely diagnosis.
 
 > [!question] Part B
@@ -377,7 +407,9 @@ questions: 8
 > - **C.** DWI
 > - **D.** Postcontrast T1
 
-> [!success]- Answer B: C. DWI
+> [!success]- Show answer (part B)
+> **Answer: C. DWI**
+>
 > DWI. Diffusion-weighted imaging has been shown to be the most sensitive imaging sequence in diagnosing CJD. DWI abnormality may be the only imaging finding early in the disease before T2/FLAIR signal abnormality develops.
 >
 > ![[CR NEURO 5-8b ans.jpg]]

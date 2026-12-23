@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 4
 > - **C.** Dyke-Davidoff-Masson syndrome
 > - **D.** Focal cortical dysplasia
 
-> [!success]- Answer A: B. Rasmussen encephalitis
+> [!success]- Show answer (part A)
+> **Answer: B. Rasmussen encephalitis**
+>
 > Rasmussen encephalitis. Profound atrophy in the right insulotemporal region in the setting of previous reported encephalitis is most compatible with Rasmussen encephalitis.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 4
 > - **C.** Cortical restricted diffusion
 > - **D.** Parenchymal petechial microhemorrhages
 
-> [!success]- Answer B: A. Normal brain MRI
+> [!success]- Show answer (part B)
+> **Answer: A. Normal brain MRI**
+>
 > Normal brain MRI. In the prodromal phase of illness, the MRI and CT are usually normal.
 >
 > ![[CR NEURO 2-3b ans.jpg]]
@@ -83,7 +87,9 @@ questions: 4
 > - **C.** Focal cortical dysplasia
 > - **D.** Gray matter heterotopia
 
-> [!success]- Answer A: C. Focal cortical dysplasia
+> [!success]- Show answer (part A)
+> **Answer: C. Focal cortical dysplasia**
+>
 > Focal cortical dysplasia. The images demonstrate findings most consistent with focal cortical dysplasia (FCD) type IIB.
 
 > [!question] Part B
@@ -94,7 +100,9 @@ questions: 4
 > - **C.** Mass effect and vasogenic edema
 > - **D.** Cortical thinning
 
-> [!success]- Answer B: A. Blurring of the gray–white matter junction
+> [!success]- Show answer (part B)
+> **Answer: A. Blurring of the gray–white matter junction**
+>
 > Blurring of the gray–white matter junction. Blurring of gray and white matter junction is seen with this entity.
 >
 > ![[CR NEURO 3-13b ans.jpg]]
@@ -134,7 +142,9 @@ questions: 4
 > - **C.** Atrophied and hypointense left hippocampus
 > - **D.** Atrophied and hyperintense left hippocampus
 
-> [!success]- Answer A: D. Atrophied and hyperintense left hippocampus
+> [!success]- Show answer (part A)
+> **Answer: D. Atrophied and hyperintense left hippocampus**
+>
 > Atrophied and hyperintense left hippocampus.
 
 > [!question] Part B
@@ -145,7 +155,9 @@ questions: 4
 > - **C.** Astrocytoma
 > - **D.** Choroidal fissure cyst
 
-> [!success]- Answer B: A. Mesial temporal sclerosis
+> [!success]- Show answer (part B)
+> **Answer: A. Mesial temporal sclerosis**
+>
 > Mesial temporal sclerosis.
 >
 > ![[CR NEURO 6-14b ans.jpg]]
@@ -179,7 +191,9 @@ questions: 4
 > - **C.** Only patient B has Chiari 1.
 > - **D.** Patient A has Chiari 1 and patient B has Chiari 2 malformation.
 
-> [!success]- Answer A: A. Both patients have Chiari 1 malformation.
+> [!success]- Show answer (part A)
+> **Answer: A. Both patients have Chiari 1 malformation.**
+>
 > Both patients have Chiari I malformation. Both patients have tonsillar ectopia with downward positioning of the cerebellar tonsils measuring at least 5 mm beyond the foramen magnum. There is an associated syrinx with patient B. These findings are compatible with Chiari 1 malformation.
 
 > [!question] Part B
@@ -192,7 +206,9 @@ questions: 4
 > - **C.** Phase-contrast sequence CSF flow
 > - **D.** 3D volumetric fast spin echo T1w
 
-> [!success]- Answer B: C. Phase-contrast sequence CSF flow
+> [!success]- Show answer (part B)
+> **Answer: C. Phase-contrast sequence CSF flow**
+>
 > Phase-contrast sequence CSF flow. The image shown below (C) is a sagittal plane phase-contrast CSF flow sequence. The arrow points to the lack of flow-related signal in the dorsal subarachnoid CSF space at the cervicomedullary junction.
 >
 > ![[CR NEURO 12-1b ans.jpg]]

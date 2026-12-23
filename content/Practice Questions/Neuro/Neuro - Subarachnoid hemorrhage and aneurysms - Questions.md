@@ -12,7 +12,7 @@ questions: 5
 **5 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 5
 > - **C.** Painful visual loss
 > - **D.** Gait disturbances
 
-> [!success]- Answer A: A. Thunderclap headache
+> [!success]- Show answer (part A)
+> **Answer: A. Thunderclap headache**
+>
 > Thunderclap headache. A classical symptom associated with RCVS. Note that this symptom is also seen with aneurysm rupture making it a challenging diagnosis based on clinical picture alone.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 5
 > - **C.** Treatment by magnesium is crucial
 > - **D.** Complete resolution of symptoms and imaging findings within 3 months
 
-> [!success]- Answer B: D. Complete resolution of symptoms and imaging findings within 3 months
+> [!success]- Show answer (part B)
+> **Answer: D. Complete resolution of symptoms and imaging findings within 3 months**
+>
 > Complete resolution of symptoms and imaging findings within 3 months.
 >
 > ![[CR NEURO 7-4b ans.jpg]]
@@ -83,7 +87,9 @@ questions: 5
 > - **C.** Aneurysmal subarachnoid hemorrhage
 > - **D.** Benign perimesencephalic hemorrhage
 
-> [!success]- Answer: D. Benign perimesencephalic hemorrhage
+> [!success]- Show answer
+> **Answer: D. Benign perimesencephalic hemorrhage**
+>
 > Benign perimesencephalic hemorrhage. There is subarachnoid hemorrhage in the basilar cisterns. In the absence of angiographic evidence of aneurysm, this is likely a benign nonaneurysmal perimesencephalic hemorrhage.
 >
 > ![[CR NEURO 7-9 ans.jpg]]
@@ -115,7 +121,9 @@ questions: 5
 > - **C.** Associated dissection
 > - **D.** Hydrocephalus
 
-> [!success]- Answer A: A. Cerebral vasospasm
+> [!success]- Show answer (part A)
+> **Answer: A. Cerebral vasospasm**
+>
 > Cerebral vasospasm. There is subarachnoid hemorrhage from a ruptured vertebral artery aneurysm. One of the risks in patients with diffuse subarachnoid hemorrhage that complicates the management course is vasospasm leading to significant mortality and morbidity.
 
 > [!question] Part B
@@ -130,7 +138,9 @@ questions: 5
 > - **C.** Basilar stenosis
 > - **D.** Basilar thrombosis
 
-> [!success]- Answer B: A. Cerebral vasospasm
+> [!success]- Show answer (part B)
+> **Answer: A. Cerebral vasospasm**
+>
 > Cerebral vasospasm. There is evidence of profound vasospasm seen in the LMCA and ACA vessels shown on CTA.
 >
 > ![[CR NEURO 7-10b ans.jpg]]
@@ -178,7 +188,9 @@ questions: 5
 > - **C.** The risk steadily declines after the first 4 days.
 > - **D.** May result in ischemia
 
-> [!success]- Answer A: D. May result in ischemia
+> [!success]- Show answer (part A)
+> **Answer: D. May result in ischemia**
+>
 > May result in ischemia.
 
 > [!question] Part B
@@ -189,7 +201,9 @@ questions: 5
 > - **C.** Calcium channel blocker
 > - **D.** Tissue plasminogen activator (tPA)
 
-> [!success]- Answer B: C. Calcium channel blocker
+> [!success]- Show answer (part B)
+> **Answer: C. Calcium channel blocker**
+>
 > Calcium channel blocker (verapamil)
 >
 > ![[CR NEURO 19-5b ans.jpg]]
@@ -225,7 +239,9 @@ questions: 5
 > - **C.** Flow artifact
 > - **D.** Flow void
 
-> [!success]- Answer: A. Inplane saturation
+> [!success]- Show answer
+> **Answer: A. Inplane saturation**
+>
 > Inplane saturation.
 >
 > ![[CR NEURO 20-15 ans.jpg]]

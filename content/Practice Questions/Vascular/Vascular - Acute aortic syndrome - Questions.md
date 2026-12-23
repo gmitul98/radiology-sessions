@@ -12,7 +12,7 @@ questions: 8
 **8 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -29,7 +29,9 @@ questions: 8
 > - **C.** Immediate surgery
 > - **D.** Endovascular treatment
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > Single-axial image shows a type B dissection in the descending thoracic aorta. There is suggestion of wall thickening at the aortic root, but this may be due to motion artifacts. The best next step would be a gated CTA chest to assess the aortic root better. Medical treatment would be fine if this were only an isolated descending thoracic dissection. Immediate surgery would be indicated if a type A dissection is confirmed (difficult to be certain given this may be motion artifacts on a nongated image). Endovascular treatment is not indicated given that there is no evidence for aneurysm and there is no role for endovascular treatment in type A dissections.
 
 > [!question] Part B
@@ -41,7 +43,9 @@ questions: 8
 > - **B.** Another cardiac phase in the gated CTA C Noncontrast images
 > - **D.** Delayed images
 
-> [!success]- Answer B: C
+> [!success]- Show answer (part B)
+> **Answer: C**
+>
 > Gated CTA confirms wall thickening/fluid surrounding the ascending aorta. This is concerning for a type A dissection/intramural hematoma. Blood can be confirmed with a noncontrast sequence, which should show high attenuating fluid in the aortic wall. Left anterior oblique reformat can visualize the aorta in its entirety but would not be helpful to determine the attenuation value of the wall. Another phase in the cardiac cycle will also not help determine if there is blood. Delay images can potentially be helpful by showing the wall better with less luminal contrast but will not be as good as the noncontrast images.
 
 > [!question] Part C
@@ -53,7 +57,9 @@ questions: 8
 > - **C.** Endovascular
 > - **D.** Additional imaging
 
-> [!success]- Answer C: B
+> [!success]- Show answer (part C)
+> **Answer: B**
+>
 > The noncontrast image confirms high density surrounding the ascending aorta, which makes this a type A dissection equivalent with intramural hematoma versus retrograde extension of the dissection down the ascending thoracic aorta. The best next step is immediate surgery.
 >
 > > [!quote]- References
@@ -72,7 +78,9 @@ questions: 8
 > - **C.** Adventitia
 > - **D.** Vasa vasorum
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Aortic dissection is defined by the disruption of the aortic intima with blood dissecting into the media of the aortic wall. The most diseased portion is therefore the media, which is disrupted. The intima can be mostly intact with an entry tear. If the adventitia is disrupted, there would be aortic rupture. The vasa vasorum is involved in intramural hematoma.
 >
 > > [!quote]- References
@@ -90,7 +98,9 @@ questions: 8
 > - **A.** Type A B Type B
 > - **C.** Type C
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Dissection at the arch is considered a type B Stanford dissection. Type A involves the ascending aorta. Type B is any other type of dissection that does not involve the ascending aorta. There is no Stanford type C dissection.
 >
 > > [!quote]- References
@@ -109,7 +119,9 @@ questions: 8
 > - **C.** Marfan syndrome
 > - **D.** Aortic aneurysm
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Hypertension is the most common risk factor for aortic dissection, occurring in a majority of patients with dissection. All of the other answer choices are less common risk factors for dissection.
 >
 > > [!quote]- References
@@ -131,7 +143,9 @@ questions: 8
 > - **A.** Intima
 > - **B.** Media C Adventitia
 
-> [!success]- Answer A: C
+> [!success]- Show answer (part A)
+> **Answer: C**
+>
 > An outpouching is seen in the descending thoracic aorta, which is consistent with a penetrating aortic ulcer (PAU). In a penetrating aortic ulcer, there is disruption of the inner layer (intima) by the penetrating ulcer with subsequent bleed in the medial layer. In this case, there is focal dilation of the aorta at the site of PAU. The adventitial/outer layer is intact or else there would be aortic rupture.
 >
 > > [!quote]- References
@@ -143,7 +157,9 @@ questions: 8
 > - **B.** Surgery
 > - **C.** Endovascular stenting
 
-> [!success]- Answer B: A
+> [!success]- Show answer (part B)
+> **Answer: A**
+>
 > Penetrating aortic ulcers typically occur in the descending aorta and is considered a type B aortic dissection equivalent. The most appropriate treatment in an asymptomatic patient is medical therapy (control blood pressure). It is only in patients who have aortic rupture/hemodynamic instability that surgery is considered. Endovascular treatment can be performed particularly given the high risk of surgical repair. Indications for treatment include symptomatic patients or if there is rapid enlargement of the ulcerating aneurysm.
 >
 > > [!quote]- References
@@ -166,7 +182,9 @@ questions: 8
 > - **C.** Limited intimal tear
 > - **D.** Graft infection
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Axial and oblique sagittal views of the aorta show flaps at the arch. This is consistent with an elephant trunk type repair with the arch graft projecting into the aortic lumen in anticipation of future aortic procedure. This patient subsequently received a thoracic endograft connecting to the arch graft to exclude the arch aneurysm. While residual dissection flaps can be present, the appearance of the flaps in continuity with the ascending graft is diagnostic of a normal postoperative appearance of an elephant trunk procedure. This is not a limited intimal tear. There are no findings here to suggest graft infection.
 >
 > > [!quote]- References
@@ -186,7 +204,9 @@ questions: 8
 > - **D.** Inner wall calcification
 > - **E.** Cobweb sign
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The false lumen is often the larger diameter lumen and shows the beak sign. In cases where there is the appearance of the lumen being wrapped by another lumen, the true lumen is the one wrapped by the false lumen. Inner wall calcification is not helpful. However, in acute dissection, the outer wall calcification is indicative of the true lumen. This would not be as helpful in chronic dissection since the false lumen can calcify. Cobweb sign indicates false lumen; it is a specific sign but is not always seen.
 >
 > > [!quote]- References
@@ -205,7 +225,9 @@ questions: 8
 > - **C.** Stanford type C
 > - **D.** Equal in prevalence
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Stanford type A dissections are more common (60% to 70% of dissections). There is no such thing as Stanford type C dissection.
 >
 > > [!quote]- References

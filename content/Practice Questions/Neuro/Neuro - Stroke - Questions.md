@@ -12,7 +12,7 @@ questions: 3
 **3 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 3
 > - **C.** Brain MRI and MRI perfusion
 > - **D.** No additional workup needed, only treatment
 
-> [!success]- Answer A: B. CT angiography and CT perfusion
+> [!success]- Show answer (part A)
+> **Answer: B. CT angiography and CT perfusion**
+>
 > CT angiography and CT perfusion. There is hypoattenuation in the left basal ganglia region with loss of definition of left caudate and putamen (Fig. A). There is also a hyperdense vessel in the LMCA region, concerning for a thrombus (Fig. B). This is compatible with acute stroke and B is therefore the next step in workup.
 
 > [!question] Part B
@@ -45,7 +47,9 @@ questions: 3
 > - **C.** Left ICA paraclinoid/terminus occlusion with chronic LMCA infarction
 > - **D.** Left ICA paraclinoid/terminus occlusion without perfusion deficits
 
-> [!success]- Answer B: A. Left ICA paraclinoid/terminus occlusion with LMCA ischemic penumbra
+> [!success]- Show answer (part B)
+> **Answer: A. Left ICA paraclinoid/terminus occlusion with LMCA ischemic penumbra**
+>
 > Left ICA paraclinoid/terminus occlusion with LMCA ischemic penumbra. The MTT and CBF maps show ischemic region in the LMCA distribution and low CBV in the basal ganglia region, suggesting a small core infarct with a mismatch perfusion defect compatible with an ischemic penumbra.
 >
 > ![[CR NEURO 7-3b ans.jpg]]
@@ -83,7 +87,9 @@ questions: 3
 > - **C.** Moyamoya disease
 > - **D.** Reversible cerebral vasoconstriction syndrome
 
-> [!success]- Answer: C. Moyamoya disease
+> [!success]- Show answer
+> **Answer: C. Moyamoya disease**
+>
 > Moyamoya disease
 
 - [ ] Done
@@ -100,7 +106,9 @@ questions: 3
 > - **C.** Posterior circulation more commonly involved relative to anterior circulation
 > - **D.** Rarely presents with hemorrhage in adults
 
-> [!success]- Answer: A. Bimodal age distribution
+> [!success]- Show answer
+> **Answer: A. Bimodal age distribution**
+>
 > Bimodal age distribution
 >
 > ![[CR NEURO 19-9 ans.jpg]]

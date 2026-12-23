@@ -12,7 +12,7 @@ questions: 6
 **6 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 6
 > - **C.** Decreased AP diameter of the vertebral bodies
 > - **D.** Schmorl nodes
 
-> [!success]- Answer: D. Schmorl nodes
+> [!success]- Show answer
+> **Answer: D. Schmorl nodes**
+>
 > The image demonstrates the classic findings of Scheuermann disease. These findings include decreased disc space heights, increased AP diameter of the involved vertebral bodies, anterior wedging of at least 5 degrees involving three or more consecutive vertebral bodies, and Schmorl nodes. A Schmorl node most commonly results from intraosseous disc herniation through a weakened vertebral endplate.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 6
 > - **C.** Gibbus deformity
 > - **D.** Limbus vertebra
 
-> [!success]- Answer: D. Limbus vertebra
+> [!success]- Show answer
+> **Answer: D. Limbus vertebra**
+>
 > The finding at L4 is a limbus vertebra. This typically results from an intraosseous herniation in the growing spine that may separate the ring apophysis from the vertebral body. It is seen on a lateral radiograph as a triangular ossicle, most commonly located at the anterior– superior border of the vertebral body. Limbus vertebra can be confused with vertebral body fractures; however, their characteristic appearance should allow for differentiation from a fracture. A gibbus deformity is an acute kyphosis seen in association with Pott disease, which is related to tuberculosis infection of the spine. Syndesmophytes are thin vertical ossifications in the annulus fibrosis at the discovertebral junction. These are commonly seen in association with ankylosing spondylitis.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 6
 > - **C.** Ligamentum flavum
 > - **D.** Superior articulating process
 
-> [!success]- Answer: D. Superior articulating process
+> [!success]- Show answer
+> **Answer: D. Superior articulating process**
+>
 > The intervertebral joint is a combination of three joints consisting of the anterior column, disc, and the two facet joints of the posterior column supported by ligaments and muscle groups. As degenerative disc disease progresses, this degeneration stresses the facet joints and leads to facet arthropathy. The degenerative process of the facet may lead to ligamentum flavum hypertrophy and is an important component of lumbar stenosis. In combination with the ligamentum flavum hypertrophy, facet arthropathy, and facet ganglion cysts, the degeneration can result in a significant narrowing of the central canal, lateral recesses, and neural foramina.
 >
 > > [!quote]- References
@@ -92,7 +98,9 @@ questions: 6
 > - **C.** Compression fracture
 > - **D.** Spondylolysis
 
-> [!success]- Answer: B. Degenerative disc disease
+> [!success]- Show answer
+> **Answer: B. Degenerative disc disease**
+>
 > In this patient, the disc disease above the fusion has significantly progressed. The discs above and below the fusion undergo more stress due to restricted motion. Flexion and extension views are obtained to evaluate motion and disc height loss. The sequelae of degenerative disc disease are among the leading causes of functional incapacity. Degenerative disc disease is a multifactorial process that includes mechanical, traumatic, nutritional, and genetic factors that combine to variable degrees in different individuals. Disc disease is not an arthritis but combines with the facet arthropathy as spondylosis. The term disc degeneration includes disc desiccation, fibrosis, narrowing of the disc space, diffuse bulging of the annulus beyond the disc space, extensive fissuring, tears and mucinous degeneration of the annulus, endplate sclerosis, and osteophytes.
 >
 > > [!quote]- References
@@ -118,7 +126,9 @@ questions: 6
 > - **C.** Disc metastasis
 > - **D.** Intraosseous hemangioma
 
-> [!success]- Answer A: A. Acute Schmorl node
+> [!success]- Show answer (part A)
+> **Answer: A. Acute Schmorl node**
+>
 > Acute Schmorl node. This study shows endplate edema involving the central and posterior aspect with corresponding enhancement. Note relatively rounded nodular morphology invaginating along the endplates on the pre- and postcontrast T1w sequences, typical for Schmorl node formation. Often, the appearance can be indistinguishable on imaging from discitis/osteomyelitis especially early in the disease course, and therefore, interpretation in the clinical context is very important.
 
 > [!question] Part B
@@ -129,7 +139,9 @@ questions: 6
 > - **C.** Scheuermann disease
 > - **D.** Renal osteodystrophy
 
-> [!success]- Answer B: C. Scheuermann disease
+> [!success]- Show answer (part B)
+> **Answer: C. Scheuermann disease**
+>
 > Scheuermann disease. A condition of abnormal kyphosis typically seen in the thoracic spine in the prepubertal age group, it has been associated with multiple endplate Schmorl node formation. The other conditions also have skeletal manifestations, but none of them have a specific predisposition toward Schmorl node formation.
 >
 > ![[CR NEURO 9-2b ans.jpg]]
@@ -163,7 +175,9 @@ questions: 6
 > - **C.** Right L3
 > - **D.** Right L4
 
-> [!success]- Answer A: A. Left L3
+> [!success]- Show answer (part A)
+> **Answer: A. Left L3**
+>
 > Left L3. The images show soft tissue density in the left L3–L4 extraforaminal zone. This is compatible with an extraforaminal disc protrusion encroaching on the exiting left L3 nerve root.
 
 > [!question] Part B
@@ -174,7 +188,9 @@ questions: 6
 > - **C.** Left L3 extraforaminal zone
 > - **D.** Left L4 extraforaminal zone
 
-> [!success]- Answer B: C. Left L3 extraforaminal zone
+> [!success]- Show answer (part B)
+> **Answer: C. Left L3 extraforaminal zone**
+>
 > Left L3 extraforaminal zone. The disc protrusion involves the proximal extraforaminal zone abutting the exiting left L3 nerve root. Note that the traversing left L4 nerve root in the lateral recess or subarticular zone is not involved in this case.
 >
 > ![[CR NEURO 9-12b ans.jpg]]

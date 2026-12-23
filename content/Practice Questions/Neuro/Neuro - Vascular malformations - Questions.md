@@ -12,7 +12,7 @@ questions: 8
 **8 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 8
 > - **C.** Postinflammatory changes
 > - **D.** Related to radiation therapy
 
-> [!success]- Answer A: B. Posttraumatic etiology
+> [!success]- Show answer (part A)
+> **Answer: B. Posttraumatic etiology**
+>
 > Posttraumatic etiology. A carotid cavernous fistula (CC fistula) is seen with aneurysmal dilation of the left supraclinoid ICA, engorged left cavernous ICA, and left superior ophthalmic vein. Trauma is a common etiologic factor leading to this condition.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 8
 > - **C.** Engorgement of the superior ophthalmic vein
 > - **D.** Retrobulbar hemorrhage
 
-> [!success]- Answer B: C. Engorgement of the superior ophthalmic vein
+> [!success]- Show answer (part B)
+> **Answer: C. Engorgement of the superior ophthalmic vein**
+>
 > Engorgement of the superior ophthalmic vein.
 
 > [!question] Part C
@@ -56,7 +60,9 @@ questions: 8
 > - **C.** Tolosa-Hunt syndrome
 > - **D.** Arterialized cavernous sinus
 
-> [!success]- Answer C: D. Arterialized cavernous sinus
+> [!success]- Show answer (part C)
+> **Answer: D. Arterialized cavernous sinus**
+>
 > Arterialized cavernous sinus. A distended arterially enhancing left cavernous sinus is seen in the setting of a dilated left superior ophthalmic vein compatible with a CC fistula.
 >
 > ![[CR NEURO 7-5c ans.jpg]]
@@ -100,7 +106,9 @@ questions: 8
 > - **C.** Arteriovenous malformation (AVM)
 > - **D.** Dural arteriovenous fistula (DAVF)
 
-> [!success]- Answer A: C. Arteriovenous malformation (AVM)
+> [!success]- Show answer (part A)
+> **Answer: C. Arteriovenous malformation (AVM)**
+>
 > Arteriovenous malformation (AVM). There is large tangle of vessels with distended vein of Galen and a proliferative nidus seen on axial T2w MR image.
 
 > [!question] Part B
@@ -111,7 +119,9 @@ questions: 8
 > - **C.** Deep venous drainage
 > - **D.** Size
 
-> [!success]- Answer B: A. Presence of intraparenchymal nidus
+> [!success]- Show answer (part B)
+> **Answer: A. Presence of intraparenchymal nidus**
+>
 > Presence of intraparenchymal nidus. This is the key feature seen with AVM but not with DAVF. Both have arterial feeders shunting into the venous system. Extent of abnormality can be variable depending on the severity of the shunt.
 >
 > ![[CR NEURO 7-6b ans.jpg]]
@@ -147,7 +157,9 @@ questions: 8
 > - **C.** Arteriovenous malformation
 > - **D.** Oligodendroglioma
 
-> [!success]- Answer: A. Cavernoma
+> [!success]- Show answer
+> **Answer: A. Cavernoma**
+>
 > Cavernoma.
 >
 > ![[CR NEURO 7-13 ans.jpg]]
@@ -177,7 +189,9 @@ questions: 8
 > - **C.** Hereditary hemorrhagic telangiectasia
 > - **D.** Subcortical arteriosclerotic encephalopathy
 
-> [!success]- Answer: C. Hereditary hemorrhagic telangiectasia
+> [!success]- Show answer
+> **Answer: C. Hereditary hemorrhagic telangiectasia**
+>
 > Hereditary hemorrhagic telangiectasia (also known as Osler-Weber-Rendu).
 >
 > ![[CR NEURO 19-6 ans.jpg]]
@@ -198,7 +212,9 @@ questions: 8
 > - **C.** Nasal mucosa
 > - **D.** Pulmonary
 
-> [!success]- Answer: C. Nasal mucosa
+> [!success]- Show answer
+> **Answer: C. Nasal mucosa**
+>
 > Nasal mucosa
 >
 > Imaging Findings: AP and lateral DSA images from a right internal carotid artery injection demonstrate cerebral arteriovenous malformation. Corresponding chest CT demonstrates a pulmonary AVM.
@@ -228,7 +244,9 @@ questions: 8
 > - **C.** Developmental venous anomaly
 > - **D.** Dural arteriovenous fistula
 
-> [!success]- Answer: D. Dural arteriovenous fistula
+> [!success]- Show answer
+> **Answer: D. Dural arteriovenous fistula**
+>
 > Dural arteriovenous fistula
 
 - [ ] Done
@@ -245,7 +263,9 @@ questions: 8
 > - **C.** Enlarged dural sinus
 > - **D.** Infratentorial location
 
-> [!success]- Answer: B. Cortical venous reflux
+> [!success]- Show answer
+> **Answer: B. Cortical venous reflux**
+>
 > Cortical venous reflux
 >
 > ![[CR NEURO 19-13 ans.jpg]]
@@ -277,7 +297,9 @@ questions: 8
 > - **C.** Developmental venous anomaly
 > - **D.** Meningioma
 
-> [!success]- Answer A: B. Cerebral arteriovenous malformation
+> [!success]- Show answer (part A)
+> **Answer: B. Cerebral arteriovenous malformation**
+>
 > Cerebral arteriovenous malformation
 
 > [!question] Part B
@@ -288,7 +310,9 @@ questions: 8
 > - **C.** Superficial versus deep venous drainage
 > - **D.** Supratentorial versus infratentorial location
 
-> [!success]- Answer B: C. Superficial versus deep venous drainage
+> [!success]- Show answer (part B)
+> **Answer: C. Superficial versus deep venous drainage**
+>
 > Superficial versus deep venous drainage
 >
 > ![[CR NEURO 19-14b ans.jpg]]

@@ -12,7 +12,7 @@ questions: 7
 **7 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 7
 > - **C.** Higher likelihood of hypertensive crisis
 > - **D.** Higher likelihood of thyroid storm
 
-> [!success]- Answer: A. No increased risk above the general population
+> [!success]- Show answer
+> **Answer: A. No increased risk above the general population**
+>
 > Patients with MEN 2B syndrome are at risk for medullary thyroid cancer and pheochromocytoma. Prophylactic thyroidectomy is often performed to prevent the development of medullary thyroid cancer. In a patient with MEN 2B syndrome and early-onset hypertension, pheochromocytoma should be strongly suspected. There has been historic concern that administration of iodinated contrast media to a patient with pheochromocytoma might induce a hypertensive crisis if the patient is not provided preprocedural alpha-adrenergic blockade. However, data have shown that the risk of this occurring in patients administered intravascular nonionic low-osmolality iodinated contrast material is negligible, and no special precautions are needed in this patient population.
 >
 > > [!quote]- References
@@ -47,7 +49,9 @@ questions: 7
 > - **D.** Bones
 > - **E.** Colon
 
-> [!success]- Answer: D. Bones
+> [!success]- Show answer
+> **Answer: D. Bones**
+>
 > I123-MIBG uptake in the bones is always abnormal; when present, this indicates metastases from an adrenergic and/or catecholamine-expressing neoplasm (e.g., pheochromocytoma). The normal biodistribution of I123-MIBG includes the liver, spleen, myocardium, salivary glands, and adrenal glands. Normal adrenal gland uptake should be mild and symmetric. Variable low-level uptake can be seen in the skeletal muscle, nasal mucosa, lungs, urinary tract, colon, gallbladder, and thyroid. Radioactive free iodine (i.e., iodine dissociated from the I123-MIBG tracer) can be taken up into the normal thyroid gland, exposing it to unnecessary and potentially dangerous radiation; this action should be blocked with inert iodine (potassium iodide) tablets or perchlorate administered prior to the study.
 >
 > > [!quote]- References
@@ -69,7 +73,9 @@ questions: 7
 > - **C.** Normal study
 > - **D.** Nodal metastatic disease (neck)
 
-> [!success]- Answer: C. Normal study
+> [!success]- Show answer
+> **Answer: C. Normal study**
+>
 > The images demonstrate the normal biodistribution of I123-MIBG. It is important to know the normal distribution of nuclear medicine tracers so that abnormal uptake can be differentiated from normal uptake. The normal biodistribution of I123-MIBG includes the liver, spleen, myocardium, salivary glands, and adrenal glands. Normal adrenal gland uptake should be mild and symmetric. Variable low-level uptake can be seen in the skeletal muscle, nasal mucosa, lungs, urinary tract, colon, gallbladder, and thyroid.
 >
 > > [!quote]- References
@@ -89,7 +95,9 @@ questions: 7
 > - **C.** Neurofibromatosis type I
 > - **D.** Hereditary leiomyomatosis renal cell cancer (HLRCC) syndrome
 
-> [!success]- Answer: C. Neurofibromatosis type I
+> [!success]- Show answer
+> **Answer: C. Neurofibromatosis type I**
+>
 > Neurofibromatosis type I is associated with pheochromocytoma development, in addition to café au lait spots, skin pigmentation, neurofibromas, plexiform neurofibromas, malignant peripheral nerve sheath tumors, optic gliomas, and other cancers.
 >
 > Multiple endocrine neoplasia (MEN) type I (Answer A) is associated with pituitary adenomas, parathyroid adenomas, and pancreatic neuroendocrine tumors (so-called pit-para-pan). Within the MEN family, MEN type IIa and MEN type IIb are associated with pheochromocytoma. Beckwith-Wiedemann syndrome (Answer B) is associated with hemihypertrophy, macroglossia, abdominal wall defects, Wilms' tumor (nephroblastoma), hepatoblastoma, neonatal hypoglycemia, and other cancers.
@@ -116,7 +124,9 @@ questions: 7
 > - **D.** Squamous cell carcinoma
 > - **E.** Adenocarcinoma
 
-> [!success]- Answer: C. Paraganglioma
+> [!success]- Show answer
+> **Answer: C. Paraganglioma**
+>
 > Bladder wall paragangliomas are associated with the classic history of “fainting with micturition.” In patients with this condition, symptoms (e.g., palpitations, headaches, fainting) are caused by stimulated release of sympathetic hormones from the tumor during bladder wall contraction. However, few bladder wall paragangliomas are hormonally active; most are detected incidentally during biopsy for presumed urothelial malignancy.
 >
 > Paragangliomas can occur anywhere along the sympathetic chain from the skull base to the pelvis. They are associated with multiple genetic syndromes. Examples include (1) hereditary paraganglioma and pheochromocytoma syndrome (many variants exist), (2) von Hippel-Lindau syndrome, (3) multiple endocrine neoplasia type 2 (MEN-2a and MEN-2b), and (4) neurofibromatosis type I.
@@ -138,7 +148,9 @@ questions: 7
 > - **C.** Epididymal cystadenoma
 > - **D.** Spermatic cord liposarcoma
 
-> [!success]- Answer: C. Epididymal cystadenoma
+> [!success]- Show answer
+> **Answer: C. Epididymal cystadenoma**
+>
 > von Hippel-Lindau syndrome is associated with epididymal cystadenoma, central nervous system and retinal hemangioblastoma, pancreatic neuroendocrine tumors, pancreatic cysts, renal cell carcinoma, and pheochromocytoma.
 >
 > > [!quote]- References
@@ -162,7 +174,9 @@ questions: 7
 > - **C.** von Hippel-Lindau syndrome
 > - **D.** Autosomal dominant polycystic kidney disease
 
-> [!success]- Answer: B. Congenital adrenal hyperplasia
+> [!success]- Show answer
+> **Answer: B. Congenital adrenal hyperplasia**
+>
 > Congenital adrenal hyperplasia can result in adrenal rest tumors that develop within the retroperitoneum and testicles. Intratesticular adrenal rest tumors can have a varied appearance but are usually hypoechoic and eccentrically located. It is important to recognize the association between congenital adrenal hyperplasia and adrenal rest tumors because adrenal rest tumors are benign, and most other intratesticular masses are malignant. A short differential diagnosis for bilateral testicular masses includes lymphoma, metastatic disease, bilateral germ cell tumors, granulomatous infection, and adrenal rest tumors.
 >
 > Multiple endocrine neoplasia type 2 (Answer A) is divided into two subtypes: (IIa) medullary thyroid cancer, pheochromocytoma, and parathyroid adenoma and (IIb) medullary thyroid cancer, pheochromocytoma, mucosal neuromas, and other manifestations.

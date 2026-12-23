@@ -12,7 +12,7 @@ questions: 8
 **8 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 8
 > - **C.** Dorsal surface of the posterior urethra
 > - **D.** Ventral surface of the posterior urethra
 
-> [!success]- Answer: A. Dorsal surface of the anterior urethra
+> [!success]- Show answer
+> **Answer: A. Dorsal surface of the anterior urethra**
+>
 > The glands of Littre are located on the dorsal surface of the anterior male urethra. They express secretions designed to lubricate the urethra and are not usually visible on retrograde urethrography. In patients with chronic stricture disease and certain inflammatory sexually transmitted infections (e.g., Neisseria gonorrhoeae, Chlamydia trachomatis), they dilate and become evident. Unlike the Cowper glands and ducts, which are a normal finding near the ventral bulbomembranous junction, visualization of the glands of Littre is always abnormal.
 >
 > The image below demonstrates the glands of Littre along the dorsal aspect of the anterior urethra (short arrows) and Cowper gland and duct along the ventral urethra (long arrows). The Cowper duct originates from the bulbar urethra, and the Cowper gland is located near the level of the membranous urethra.
@@ -50,7 +52,9 @@ questions: 8
 > - **C.** Anterior penetrating injury
 > - **D.** Straddle injury
 
-> [!success]- Answer: B. Shearing injury
+> [!success]- Show answer
+> **Answer: B. Shearing injury**
+>
 > Type II posterior urethral injuries (partial or complete tear of the posterior urethra without disruption of the urogenital diaphragm) are often caused by shearing injuries that result in avulsion of the posterior urethra from the relatively fixed bulbomembranous junction. The membranous urethra is a short segment of the urethra that courses through the urogenital diaphragm. As a result, it is relatively immobile and can act as a fixed point about which the more mobile prostatic urethra can torque.
 >
 > Blunt (Answer A) and penetrating (Answer C) anterior mechanisms often cause isolated anterior (type V) or combined-type (type III) urethral injuries. Straddle injuries (Answer D) often result in type V urethral injuries.
@@ -77,7 +81,9 @@ questions: 8
 > - **D.** Type IV/IVa
 > - **E.** Type V
 
-> [!success]- Answer: E. Type V
+> [!success]- Show answer
+> **Answer: E. Type V**
+>
 > The images demonstrate complete disruption of the anterior urethra with no involvement of the posterior urethra compatible with a type V urethral injury. This injury pattern is often caused by a straddle-type mechanism (e.g., falling on a metal bar) or a direct impaction injury on the perineum (e.g., groin kick). Complete anterior urethral disruptions caused by blunt trauma are usually managed by suprapubic tube placement and delayed repair, while complete anterior urethral disruptions caused by penetrating trauma are often repaired primarily. The following table outlines an accepted classification system of urethral injuries in males stratified by injury location:
 >
 > ![[CR GU 5-13 ans.jpg]]
@@ -101,7 +107,9 @@ questions: 8
 > - **C.** Stricture of the bulbar and membranous urethra
 > - **D.** Stricture of the bulbar, membranous, and prostatic urethra
 
-> [!success]- Answer: A. Normal
+> [!success]- Show answer
+> **Answer: A. Normal**
+>
 > The image demonstrates a normal appearance of the posterior urethra, with the cone of the bulbar urethra tapering to a point just below the urogenital diaphragm. The inferior margins of the obturator foramina serve as useful fixed anatomic landmarks for the level of the urogenital diaphragm at the junction of the anterior and posterior urethra. This permits identification of the approximate junction between the anterior and posterior urethra without reliance on the luminal contour of the urethra. This is especially helpful in the setting of bulbar urethral strictures in which strictured segments can resemble the cone of the bulbar urethra. The clue to the pathology in the setting of stricture disease is an abnormally positioned “cone” well below the inferior margins of the obturator foramina.
 >
 > > [!quote]- References
@@ -121,7 +129,9 @@ questions: 8
 > - **C.** Cone-shaped end of the bulbar urethra
 > - **D.** Cone-shaped end of the membranous urethra
 
-> [!success]- Answer: A. Inferior margins of the obturator foramina
+> [!success]- Show answer
+> **Answer: A. Inferior margins of the obturator foramina**
+>
 > An imaginary line drawn across the inferior margins of the obturator foramina is a useful landmark to signify the approximate location of the urogenital diaphragm and, by extension, the membranous urethra and bulbomembranous junction. Remember that the anterior urethra is composed of the penile (pendulous) urethra and bulbar urethra, and the posterior urethra is composed of the membranous urethra and prostatic urethra. Localizing the urogenital diaphragm is important because the inferior aspect of the urogenital diaphragm separates the anterior from the posterior urethra. Failure to identify this landmark can lead to confusion on retrograde urethrography between urethral stricture disease and the normal cone of the bulbar urethra.
 >
 > > [!quote]- References
@@ -143,7 +153,9 @@ questions: 8
 > - **C.** Strictures of the posterior urethra
 > - **D.** Strictures of both the anterior and posterior urethra
 
-> [!success]- Answer: B. Strictures of the anterior urethra
+> [!success]- Show answer
+> **Answer: B. Strictures of the anterior urethra**
+>
 > The retrograde urethrogram demonstrates multiple strictures of the bulbar urethra. The bulbar urethra is a segment of the anterior urethra. There is no evidence of stricture disease involving the posterior urethra.
 >
 > The midline lucency within the prostatic urethra corresponds to the verumontanum. The anterior urethra is composed of the penile (pendulous) urethra and bulbar urethra, and the posterior urethra is composed of the membranous urethra and prostatic urethra. An imaginary line drawn across the inferior margins of the obturator foramina should be used as the anatomic landmark to differentiate the anterior from the posterior urethra. The endoluminal appearance of the urethra should not be used because it is not reliable in patients with urethral pathology.
@@ -169,7 +181,9 @@ questions: 8
 > - **C.** Melanoma
 > - **D.** Basal cell carcinoma
 
-> [!success]- Answer: B. Squamous cell carcinoma
+> [!success]- Show answer
+> **Answer: B. Squamous cell carcinoma**
+>
 > Buschke-Löwenstein disease is characterized by massive condylomata secondary to human papillomavirus (HPV), often HPV 6. It is locally aggressive and strongly associated with squamous cell carcinoma. Detection of enlarged or necrotic nodes is a clue that the disease has become invasive. Patients with human immunodeficiency virus (HIV) are at greater risk of invasive disease.
 >
 > > [!quote]- References
@@ -191,7 +205,9 @@ questions: 8
 > - **C.** Tunica albuginea
 > - **D.** Tunica vaginalis
 
-> [!success]- Answer: C. Tunica albuginea
+> [!success]- Show answer
+> **Answer: C. Tunica albuginea**
+>
 > The calcified plaques that occur in the setting of Peyronie disease develop along the tunica albuginea. They are associated with penis pain and penis deformity and are difficult to treat. On imaging, it is important to distinguish these calcified plaques from other causes of penile calcification (discussed below, e.g., urethral calculus). The incidence of Peyronie disease ranges from 1% to 20% depending on the definition applied. The disease is believed to result from microtrauma to the penis such as that might occur during sexual intercourse. Treatment is difficult and often not successful.
 >
 > Other causes of penile calcification include calcification of the dorsal penile artery due to microvascular disease (e.g., diabetes mellitus, calciphylaxis), urethral calcification related to a migrating urinary calculus, soft tissue calcification related to systemic sclerosis (i.e., CREST syndrome), and dystrophic calcification related to a prior insult.

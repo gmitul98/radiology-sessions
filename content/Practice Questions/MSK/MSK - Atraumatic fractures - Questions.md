@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 4
 > - **C.** T1-weighted axial images
 > - **D.** Bone scan
 
-> [!success]- Answer: B. Thin-section CT
+> [!success]- Show answer
+> **Answer: B. Thin-section CT**
+>
 > The cortical surfaces of the scaphoid traverse many planes and multiple angles, making detection of a subtle fracture of the scaphoid difficult with radiographs. Spatial resolution is the ability to differentiate between two high-contrast objects. Currently, CT offers the best spatial resolution for detection of subtle fractures of the cortex.
 >
 > > [!quote]- References
@@ -49,7 +51,9 @@ questions: 4
 > - **D.** Grade 3
 > - **E.** Grade 4
 
-> [!success]- Answer: E. Grade 4
+> [!success]- Show answer
+> **Answer: E. Grade 4**
+>
 > Stress injuries/fractures of bone can be classified on MRI by a five-point system as follows:
 >
 > Grade 0: Normal study Grade 1: Subtle periosteal edema Grade 2: Periosteal edema in addition to marrow edema on T2-weighted fat-saturated images Grade 3: More extensive periosteal edema; marrow changes on both T2-weighted fat-saturated and T1-weighted sequences Grade 4: True stress fractures with a fracture line visible on MRI or radiographs
@@ -73,7 +77,9 @@ questions: 4
 > - **C.** Immobilization and non–weight bearing
 > - **D.** No treatment necessary, return to sprinting
 
-> [!success]- Answer: C. Immobilization and non–weight bearing
+> [!success]- Show answer
+> **Answer: C. Immobilization and non–weight bearing**
+>
 > The images demonstrate extensive edema in the navicular with no fracture line visible. The most appropriate management in this patient with no fracture is conservative therapy as a first line of treatment. Immobilization and making the patient non–weight bearing will allow the bone marrow edema and stress reaction to resolve. Incomplete stress fractures (involving only one cortex) can also be managed with immobilization and non–weight bearing in some patients. In general, complete navicular stress fractures or sclerotic fractures will require surgical treatment with screw fixation of the fracture.
 >
 > > [!quote]- References
@@ -97,7 +103,9 @@ questions: 4
 > - **C.** Traumatic fracture
 > - **D.** Stress fracture
 
-> [!success]- Answer A: B. Bisphosphonate fracture
+> [!success]- Show answer (part A)
+> **Answer: B. Bisphosphonate fracture**
+>
 > The image depicts cortical hypertrophy with a cortical break on the lateral femoral cortex with an associated transverse fracture arising from the lateral femoral cortex. Given the patient is a 75-year-old female with osteoporosis, the finding is most consistent with a fracture associated with bisphosphonate therapy. These can be seen in the setting of a low-velocity trauma but may occur in the absence of trauma. Looser zones and stress fractures are seen within the medial femoral cortex.
 >
 > > [!quote]- References
@@ -111,7 +119,9 @@ questions: 4
 > - **C.** MRI of the right hip/femur
 > - **D.** MRI of the pelvis/sacroiliac joints
 
-> [!success]- Answer B: A. Radiograph of the left hip/femur
+> [!success]- Show answer (part B)
+> **Answer: A. Radiograph of the left hip/femur**
+>
 > The most appropriate next step is to screen the contralateral femur/hip because these fractures may be bilateral, even in the absence of pain on the contralateral side.
 >
 > > [!quote]- References
@@ -125,7 +135,9 @@ questions: 4
 > - **C.** DEXA scan
 > - **D.** MRI of the lumbar spine
 
-> [!success]- Answer C: C. DEXA scan
+> [!success]- Show answer (part C)
+> **Answer: C. DEXA scan**
+>
 > The best imaging test used to diagnose osteoporosis is a DEXA scan. In conjunction with the DEXA scan, radiographs of the AP lumbar spine, hips, and nondominant forearm are correlated; however, a skeletal survey alone is insufficient in diagnosing osteoporosis. An MRI of the lumbar spine and sacrum currently has no accepted role in the diagnosis of osteoporosis.
 >
 > > [!quote]- References

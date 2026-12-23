@@ -12,7 +12,7 @@ questions: 7
 **7 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 7
 > - **C.** Metastatic adenocarcinoma
 > - **D.** CNS lymphoma
 
-> [!success]- Answer: B. IgG4-related disease
+> [!success]- Show answer
+> **Answer: B. IgG4-related disease**
+>
 > IgG4-related disease. The clinical scenario suggesting coexisting autoimmune pancreatitis and imaging findings are most likely reflective of IgG4-related hypertrophic pachymeningitis.
 >
 > ![[CR NEURO 2-14 ans.jpg]]
@@ -78,7 +80,9 @@ questions: 7
 > - **C.** MR angiogram
 > - **D.** CT perfusion
 
-> [!success]- Answer A: A. Proton MR spectroscopy
+> [!success]- Show answer (part A)
+> **Answer: A. Proton MR spectroscopy**
+>
 > Proton MR spectroscopy. Proton MR spectroscopy is the best noninvasive way of further noninvasive characterization of this abnormality because certain high-grade neoplastic abnormalities such as high-grade glioma may show a characteristic elevation of choline. Although MR perfusion may be useful, CT perfusion does not have sufficient soft tissue detail to elucidate these changes. MR angiogram and follow-up MR are not the best ways to evaluate the brainstem signal changes shown here.
 
 > [!question] Part B
@@ -93,7 +97,9 @@ questions: 7
 > - **C.** Reduction of creatinine peak
 > - **D.** Reduction of choline peak
 
-> [!success]- Answer B: A. Marked elevation of choline peak
+> [!success]- Show answer (part B)
+> **Answer: A. Marked elevation of choline peak**
+>
 > Marked elevation of choline peak. Marked elevation of choline peak and reduction in NAA are seen with neoplastic conditions due to rapid cell turnover and loss of healthy neuroglial tissue, respectively. A lipid peak may be seen with higher-grade neoplasms because of associated necrosis.
 >
 > ![[CR NEURO 2-15b ans.jpg]]
@@ -135,7 +141,9 @@ questions: 7
 > - **C.** Idiopathic normal pressure hydrocephalus (iNPH)
 > - **D.** Age-related white matter atrophy
 
-> [!success]- Answer A: C. Idiopathic normal pressure hydrocephalus (iNPH)
+> [!success]- Show answer (part A)
+> **Answer: C. Idiopathic normal pressure hydrocephalus (iNPH)**
+>
 > Idiopathic normal pressure hydrocephalus (iNPH). This is most likely given the clinical features of cognitive dysfunction and gait abnormality in the setting of profound ventriculomegaly out of proportion to sulcal enlargement is seen. Image A shows prominent flow through the aqueduct on the phase contrast CSF flow study and Image B shows wide patency of the aqueduct, arguing against the diagnosis of aqueductal stenosis. Tectal glioma also causes obstruction at the aqueductal level, not seen in this case. The lack of sulcal enlargement is atypical for age-related atrophy.
 
 > [!question] Part B
@@ -146,7 +154,9 @@ questions: 7
 > - **C.** Transcranial Doppler US
 > - **D.** Florbetapir amyloid imaging
 
-> [!success]- Answer B: A. High-volume lumbar puncture
+> [!success]- Show answer (part B)
+> **Answer: A. High-volume lumbar puncture**
+>
 > High-volume lumbar puncture. Pre-LP and post-LP functional testing can be performed with withdrawal of 30 to 40 mL of CSF as an additional diagnostic tool for idiopathic NPH. The other choices are not appropriate tools for assessment of iNPH.
 >
 > ![[CR NEURO 3-3b ans.jpg]]
@@ -184,7 +194,9 @@ questions: 7
 > - **C.** Communicating hydrocephalus
 > - **D.** Corpus callosal dysgenesis
 
-> [!success]- Answer: B. Aqueductal stenosis
+> [!success]- Show answer
+> **Answer: B. Aqueductal stenosis**
+>
 > Aqueductal stenosis. Marked hydrocephalus most severely involving the lateral ventricle with relative sparing of the fourth ventricle is seen. Based on the lack of flow through the cerebral aqueduct on Image A and anatomic obstruction seen within the aqueduct on B, the most appropriate diagnosis is aqueductal stenosis.
 >
 > ![[CR NEURO 3-5 ans.jpg]]
@@ -228,7 +240,9 @@ questions: 7
 > - **C.** Chiari 1 malformation
 > - **D.** Intracranial hypotension
 
-> [!success]- Answer A: D. Intracranial hypotension
+> [!success]- Show answer (part A)
+> **Answer: D. Intracranial hypotension**
+>
 > Intracranial hypotension. Diffuse pachymeningeal enhancement is seen throughout the brain and partially imaged upper cervical cord. Note bilateral L>R subdural effusions and presence of mild downward displacement of the cerebellar tonsils, depression of the floor of third ventricle, and narrowed appearance of the fourth ventricle. In the provided clinical setting, these findings are compatible with intracranial hypotension.
 
 > [!question] Part B
@@ -239,7 +253,9 @@ questions: 7
 > - **C.** Infection related to nonsterile puncture technique
 > - **D.** Reactive because of chronic subdural hematoma
 
-> [!success]- Answer B: B. Dural venous engorgement
+> [!success]- Show answer (part B)
+> **Answer: B. Dural venous engorgement**
+>
 > Dural venous engorgement. The dural enhancement seen in these patients is thought to have resulted from venous engorgement and not infection, trauma, or any congenital abnormality.
 >
 > ![[CR NEURO 3-11b ans.jpg]]
@@ -279,7 +295,9 @@ questions: 7
 > - **C.** Progressive postoperative encephalomalacia
 > - **D.** Tension pneumocephalus
 
-> [!success]- Answer: B. Sinking skin flap syndrome
+> [!success]- Show answer
+> **Answer: B. Sinking skin flap syndrome**
+>
 > Sinking skin flap syndrome. There is a right-sided craniectomy with the skin flap collapsing inward in a paradoxical fashion. No evidence of postop encephalomalacia or tension pneumocephalus seen on these images.
 >
 > ![[CR NEURO 4-3 ans.jpg]]
@@ -311,7 +329,9 @@ questions: 7
 > - **C.** Entry slice phenomenon
 > - **D.** Flow void
 
-> [!success]- Answer: C. Entry slice phenomenon
+> [!success]- Show answer
+> **Answer: C. Entry slice phenomenon**
+>
 > Entry slice phenomenon.
 >
 > ![[CR NEURO 20-14 ans.jpg]]

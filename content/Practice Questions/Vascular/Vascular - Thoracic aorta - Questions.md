@@ -12,7 +12,7 @@ questions: 9
 **9 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -25,7 +25,9 @@ questions: 9
 > - **C.** Marfan syndrome
 > - **D.** Aortic stenosis
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Most common cause of aortic aneurysm is atherosclerosis and accounts for approximately 70% of cases. The other answer choices are all less common causes of ascending thoracic aortic aneurysm.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 9
 > - **C.** Bicuspid aortopathy
 > - **D.** Hypertension
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > Coronal reformatted image shows annuloaortic ectasia (effacement of the sinotubular junction with dilated aortic root). Some have described this as a “pear-shaped/tulip bulb” appearance of the aorta. While atherosclerosis is the most common cause of aortic aneurysm, there does not appear to be atherosclerosis in this young patient. Bicuspid aortopathy can also cause aneurysm but does not typically give this classic appearance of annuloaortic ectasia. The appearance of aortic aneurysm caused by hypertension will also typically not involve annuloaortic ectasia.
 >
 > > [!quote]- References
@@ -61,7 +65,9 @@ questions: 9
 > - **B.** Tricuspid valve prolapse
 > - **C.** Mitral stenosis D Mitral valve prolapse
 
-> [!success]- Answer B: D
+> [!success]- Show answer (part B)
+> **Answer: D**
+>
 > Mitral valve prolapse can be seen with Marfan syndrome. The other valvular abnormalities listed are not associated with Marfan syndrome.
 >
 > > [!quote]- References
@@ -82,7 +88,9 @@ questions: 9
 > - **B.** Takayasu aortitis
 > - **C.** Posttraumatic D Mycotic
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The rapid progression of the aneurysm is most consistent with mycotic aneurysm. Atherosclerosis would not be this rapid in course. Saccular type of aneurysm seen here is also more common in mycotic aneurysms. Takayasu arteritis typically causes narrowing but can also cause aneurysm; in this case, it could be in the differential but is considered a less likely cause. Posttraumatic aneurysm is also possible, but the rapid enlargement and irregular borders are more consistent with mycotic than posttraumatic aneurysm.
 >
 > > [!quote]- References
@@ -101,7 +109,9 @@ questions: 9
 > - **B.** Bicuspid aortic valve
 > - **C.** Takayasu arteritis D Ehlers-Danlos syndrome
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Annuloaortic ectasia is classically associated with Marfan syndrome. Other causes include Ehlers-Danlos syndrome, homocystinuria, and osteogenesis imperfecta. It can also be idiopathic without underlying genetic abnormality. Syphilitic aneurysm does not often involve the aortic root. Bicuspid aortopathy does not typically dilate the sinotubular junction. Takayasu arteritis tends to narrow the aorta.
 >
 > > [!quote]- References
@@ -122,7 +132,9 @@ questions: 9
 > - **C.** Takayasu arteritis
 > - **D.** Prior syphilis infection
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > This is a patient with Marfan syndrome who had a Bentall composite aortic root replacement that developed large coronary button aneurysms. Note the dissection in the descending thoracic aorta. Due to the underlying aortic wall abnormality in Marfan patients, the reimplanted contrary buttons can be prone to aneurysm formation. While Takayasu and prior syphilis infection can give rise to aneurysms, they are not associated with coronary button aneurysms.
 >
 > > [!quote]- References
@@ -142,7 +154,9 @@ questions: 9
 > - **A.** Endovascular thrombectomy
 > - **B.** Surgical thrombectomy C Medical treatment
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Axial image shows a luminal thrombus in the descending thoracic aorta. There is no current role for aggressive management such as surgical or endovascular thrombectomy. Instead, patients are managed medically with anticoagulation.
 >
 > > [!quote]- References
@@ -163,7 +177,9 @@ questions: 9
 > - **B.** Radiation
 > - **C.** Chemotherapy D Stenting
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Axial image shows complete obstruction of the SVC. Note the prominent collaterals in the mediastinum and vertebral regions. Endovascular stenting has now emerged as a first-line treatment for patients with SVC obstruction.
 >
 > > [!quote]- References
@@ -186,7 +202,9 @@ questions: 9
 > - **B.** Kawasaki disease
 > - **C.** Wegener granulomatosis D Giant cell arteritis
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Oblique images show abnormal left pulmonary artery with wall thickening and enhancement. This is suggestive of vasculitis. Takayasu arteritis and giant cell arteritis are large vessel vasculitis that can involve the main pulmonary artery branches. Although the imaging features may be similar, clinical history may be helpful to differentiate. Takayasu arteritis typically occurs in younger patients (< 40 years old), while giant cell arteritis typically occurs in patients greater than 50 years of age.
 >
 > > [!quote]- References
@@ -205,7 +223,9 @@ questions: 9
 > - **C.** 6.0 cm
 > - **D.** 7.0 cm
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > In adult patients with Marfan syndrome, prophylactic surgery is recommended when the diameter exceeds 5.0 cm. However, earlier surgery may be indicated if there is rapid rate of growth (>1 cm/year).
 >
 > > [!quote]- References

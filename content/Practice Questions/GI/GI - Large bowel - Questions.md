@@ -12,7 +12,7 @@ questions: 39
 **39 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -31,7 +31,9 @@ questions: 39
 > - **D.** Urgent surgical consultation
 > - **E.** Single-contrast enema to assess for degree of obstruction
 
-> [!success]- Answer A: B. Diet modification with course of oral broad-spectrum antibiotics
+> [!success]- Show answer (part A)
+> **Answer: B. Diet modification with course of oral broad-spectrum antibiotics**
+>
 > The findings on the CT are of sigmoid diverticula, wall thickening, and pericolonic fat infiltration. These findings are consistent with acute uncomplicated diverticulitis. No free intraperitoneal gas or associated abscess is seen. Most cases of acute diverticulitis are simple (75%) and can be managed as an outpatient. The remaining 25% are complicated, with associated abscesses, fistula, obstruction, peritonitis, or sepsis. Urgent surgery is necessary in cases of ongoing perforation, which is uncommon. Management of acute uncomplicated diverticulitis includes a 7- to 14-day course of broad-spectrum oral antibiotics and a low-residue diet. Colonoscopy is relatively contraindicated in the acute setting, as insufflation can increase the risk of free perforation. A single-contrast barium enema was formerly performed prior to the widespread use of CT. Classic findings of acute diverticulitis include intramural contrast (“tram-tracking”) in a segment of colon with diverticula and luminal narrowing. The enema examination is uncomfortable for the patient due to colonic spasm. CT can assess the degree of proximal obstruction and is superior to the enema in evaluation of the extraluminal tissues for abscess and free perforation. CT can also diagnose other conditions mimicking diverticulitis including inflammatory bowel disease, epiploic appendagitis, malignancy, and adnexal pathology.
 >
 > ![[CR GI 4-1a ans.jpg]]
@@ -48,7 +50,9 @@ questions: 39
 > - **C.** Diverticula are most common in the rectum and sigmoid colon.
 > - **D.** Diverticula form at the site of the vasa recta penetration of the bowel wall.
 
-> [!success]- Answer B: D. Diverticula form at the site of the vasa recta penetration of the bowel wall.
+> [!success]- Show answer (part B)
+> **Answer: D. Diverticula form at the site of the vasa recta penetration of the bowel wall.**
+>
 > Diverticula form in an area of relative weakness in the bowel where the vasa recta penetrate the bowel wall. They are pulsion-type pseudodiverticula (not traction type). Increased intraluminal pressure or trauma from food particles erodes the wall and causes a localized microperforation, which is usually walled off by adjacent fat. The diverticula are most commonly found in the sigmoid and descending colon. They are rare in the rectum where the longitudinal muscle covers the entire circumference of the bowel. Acute diverticulitis may cause partial obstruction but is a relatively uncommon cause of complete obstruction, accounting for 10% of all large bowel obstructions. Diverticular disease is more common in older individuals with a prevalence of 5% by age 40, 30% by age 60, and 65% by age 80.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 39
 > - **C.** Surgical consultation
 > - **D.** No treatment needed for a self-limited condition
 
-> [!success]- Answer: C. Surgical consultation
+> [!success]- Show answer
+> **Answer: C. Surgical consultation**
+>
 > There is a blind-ending tubular structure 11 mm in diameter extending from the cecum with slightly thickened and enhancing walls. Mild stranding of the surrounding fat is noted. Findings are consistent with acute appendicitis. There is no localized fluid collection or extraluminal gas collections to indicate perforation or abscess. Acute appendicitis is a common entity, accounting for up to 14% of all cases of acute abdominal pain presenting to the emergency department. Although ultrasound may be performed in lieu of CT in a young patient to avoid radiation, CT has the highest accuracy (95% to 98%) for detection of acute appendicitis. It is ideally performed with intravenous contrast. Oral contrast may help distinguish between unopacified bowel loops and abscesses, but lack of enteric contrast has not been shown to alter the diagnostic quality significantly in patients presenting with acute abdominal pain. The findings of a dilated appendix (>6 mm in diameter) and surrounding fat stranding have a high positive predictive value for diagnosing acute appendicitis. The presence of an appendicolith is less helpful, as these may be seen in patients who do not have active inflammation. Note also that the diameter of >6 mm may not necessarily indicate appendicitis in the absence of wall thickening and periappendiceal inflammatory fat stranding. The combined findings in this case are highly specific, and a pelvic ultrasound to assess for an alternate diagnosis is unnecessary. A case of suspected acute appendicitis requires urgent surgical evaluation. Untreated appendicitis may lead to perforation, which is associated with a 2× to 10× increase in mortality rates compared to uncomplicated appendicitis as well as significant increased morbidity.
 >
 > > [!quote]- References
@@ -94,7 +100,9 @@ questions: 39
 > - **C.** Ischemic colitis
 > - **D.** Chronic diverticulitis
 
-> [!success]- Answer A: C. Ischemic colitis
+> [!success]- Show answer (part A)
+> **Answer: C. Ischemic colitis**
+>
 > The CT and barium enema show a segmental fixed stricture in the distal transverse colon with a laminar enhancement pattern (submucosal edema) and adjacent mesenteric fatty stranding. Margins of the stricture are smooth. Colonic narrowing can be related to a wide variety of infectious, inflammatory, and iatrogenic etiologies. In this particular watershed location near the splenic flexure in a patient with a history of myocardial infarcts, ischemic colitis with resultant stricture is the most likely etiology. The stricture is shorter than would be expected for radiation colitis. No diverticula are identified to suggest diverticulitis. While a segment of Crohn colitis may have a similar appearance, the clinical presentation is more compatible with ischemia.
 
 > [!question] Part B
@@ -105,7 +113,9 @@ questions: 39
 > - **C.** Sudeck point
 > - **D.** Griffiths point
 
-> [!success]- Answer B: D. Griffiths point
+> [!success]- Show answer (part B)
+> **Answer: D. Griffiths point**
+>
 > Griffiths critical point refers to a watershed area in the colon occurring near the splenic flexure. It is formed by an anastomosis between the ascending left colic artery, a branch of the inferior mesenteric artery (IMA), and the marginal artery of Drummond. This anastomosis is absent in 43% of patients or tenuous in 9%. When this anastomosis is absent or poor, the colon near the splenic flexure is susceptible to ischemia. Sudeck point is a similar watershed area in the rectosigmoid colon arterial supply at the anastomosis between the superior rectal artery and the last sigmoid branch of the IMA.
 >
 > > [!quote]- References
@@ -127,7 +137,9 @@ questions: 39
 > - **C.** Colonoscopy with snare polypectomy
 > - **D.** Flexible sigmoidoscopy with biopsy
 
-> [!success]- Answer: C. Colonoscopy with snare polypectomy
+> [!success]- Show answer
+> **Answer: C. Colonoscopy with snare polypectomy**
+>
 > The finding on this single-contrast examination is a pedunculated polyp approximately 1.5 cm in size. As this does not appear to be a hyperplastic polyp and is >1 cm in size, the lesion cannot be classified as benign and should be resected. As the lesion is pedunculated, it is amenable to a snare polypectomy performed during a colonoscopy. The risk of invasive malignancy is lower than for a sessile polyp of comparable size and does not justify the increased risk of a sigmoid colectomy over colonoscopic resection. A polypectomy is required to assess for invasion into the stalk, so a limited biopsy is not appropriate. Full colonic preparation is not required for a sigmoidoscopy but would be necessary if electrocautery is to be performed to minimize the rare risk of a colonic explosion due to excess colonic gas. Finally, the presence of a left-sided colonic lesion should prompt investigation of the entire colon for a metachronous proximal lesion.
 >
 > > [!quote]- References
@@ -149,7 +161,9 @@ questions: 39
 > - **C.** Sigmoid volvulus
 > - **D.** Acute diverticulitis
 
-> [!success]- Answer: C. Sigmoid volvulus
+> [!success]- Show answer
+> **Answer: C. Sigmoid volvulus**
+>
 > There is a dilated loop of bowel on the CT scout with an “upside down U” configuration or “coffee bean” appearance, the cleft of the bean formed by the two apposed walls of the sigmoid. The axial CT image demonstrates a whirlpool sign of twisted compressed sigmoid colonic loops with radiating engorged vessels, which confirms the diagnosis of a sigmoid volvulus. The normal right colon can be seen on both the axial CT and the scout image, which excludes the diagnosis of cecal bascule and cecal volvulus. Acute diverticulitis accounts for 10% of all cases of LBO, and neither colonic diverticula nor the characteristic inflammatory changes are demonstrated on this CT. Sigmoid volvulus occurs when the sigmoid twists along its mesenteric axis causing a closed loop obstruction. Sigmoid volvulus is three to four times more common than cecal volvulus. It occurs most commonly in the elderly, who are more likely to have an elongated and chronically dilated sigmoid colon. The diagnosis is often obvious on plain film radiography with the previously mentioned signs. CT can confirm the diagnosis and assess for evidence of bowel ischemia or perforation. A water-soluble enema, performed under low pressure, may help distinguish between an obstructed volvulus and nonobstructed dilated sigmoid colon. When obstruction is present, a “bird’s beak” appearance of the contrast column is encountered at the point of obstruction.
 >
 > > [!quote]- References
@@ -171,7 +185,9 @@ questions: 39
 > - **C.** Gastroenterology consultation to consider colonoscopy
 > - **D.** If the patient is asymptomatic, she may be discharged with instructions to return if symptoms develop
 
-> [!success]- Answer: D. If the patient is asymptomatic, she may be discharged with instructions to return if symptoms develop
+> [!success]- Show answer
+> **Answer: D. If the patient is asymptomatic, she may be discharged with instructions to return if symptoms develop**
+>
 > The CT colonography images show colonic pneumatosis, which is a radiographic finding, not a clinical diagnosis. The prognosis of this finding depends on the cause of the pneumatosis and not the extent of findings on imaging (even in the presence of portal venous gas or pneumoperitoneum). Pneumatosis may be an ominous finding in a patient presenting with signs and symptoms of bowel ischemia. As an incidental finding in an asymptomatic patient, possible etiologies of benign pneumatosis include medications (such as steroids), recent endoscopy or surgery, emphysema, barotrauma, lupus, or, as in this patient’s case, colonic insufflation for CT colonography. Further evaluation or treatment is rarely necessary.
 >
 > > [!quote]- References
@@ -195,7 +211,8 @@ questions: 39
 > - **C.** Gram-negative aerobe
 > - **D.** Gram-positive aerobe
 
-> [!success]- Answer A: B. Gram-positive anaerobe
+> [!success]- Show answer (part A)
+> **Answer: B. Gram-positive anaerobe**
 
 > [!question] Part B
 > The clinical manifestation of this process is thought to be caused by what toxin?
@@ -205,7 +222,9 @@ questions: 39
 > - **C.** Toxin C
 > - **D.** Toxin D
 
-> [!success]- Answer B: B. Toxin B
+> [!success]- Show answer (part B)
+> **Answer: B. Toxin B**
+>
 > Images include a plain radiograph of the abdomen showing bowel dilation and nodular, markedly thickened haustral folds, known as thumbprinting. The coronal CT demonstrates a pancolitis with severe wall thickening. While the colitis is not pathognomonic in appearance, the clinical history is suggestive of pseudomembranous colitis. Clostridium difficile colitis (pseudomembranous colitis) is a common cause of diarrhea seen in sick hospitalized patients. Clinical presentation is typically with diarrhea, fever, elevated white cell count, and abdominal pain with distention. Clostridium difficile is a gram-positive anaerobe, which colonizes the colon after normal colonic flora has been disrupted, typically due to antibiotic use or chemotherapy within 6 weeks of presentation. C. difficile produces two toxins (A and B), which have both cytotoxic and enterotoxic effects on the bowel. The clinical manifestations are thought to be predominantly due to toxin B. An exudate composed of fibrin, white cells, and cellular debris forms a pseudomembrane on the mucosa of the colon, which is characteristic. Definitive diagnosis is made by isolating C. difficile toxin in a stool sample. Abdominal films show bowel dilation, mural thickening, and thumbprinting from thickened haustral folds. Advanced cases may have free intraperitoneal air from perforation. The CT demonstrates marked bowel wall thickening with a shaggy mucosal outline and may demonstrate pericolic stranding and free fluid. Involvement is usually pancolonic, but it may be segmental. Rectal involvement is seen in 90% to 95% of the cases.
 >
 > > [!quote]- References
@@ -225,7 +244,9 @@ questions: 39
 > - **C.** Approximately 50%
 > - **D.** Approximately 90%
 
-> [!success]- Answer: B. Approximately 10%
+> [!success]- Show answer
+> **Answer: B. Approximately 10%**
+>
 > Most colon cancers are thought to develop directly from adenomatous polyps. The risk for a polyp containing an invasive cancer is directly related to size. A polyp below 1 cm in size, which represents the vast majority of polyps, has a <1% risk of containing a malignancy. A polyp between 1 and 2 cm has an approximate 10% risk of containing a malignancy, and a polyp > 2 cm has a risk of >25%. Villous adenomas are also much more likely than tubular adenomas to contain malignancy.
 >
 > > [!quote]- References
@@ -247,7 +268,9 @@ questions: 39
 > - **C.** Repeat colonoscopy now for biopsy if not already performed versus surgical consultation for resection
 > - **D.** Capsule endoscopy to evaluate the proximal small and large bowel
 
-> [!success]- Answer: C. Repeat colonoscopy now for biopsy if not already performed versus surgical consultation for resection
+> [!success]- Show answer
+> **Answer: C. Repeat colonoscopy now for biopsy if not already performed versus surgical consultation for resection**
+>
 > Axial, surface-rendered, and endoluminal 3D views from a CT colonography show an annular constricting transverse colonic mass, which is likely the reason for the incomplete colonoscopy. CT colonography is the study of choice over air-contrast barium enema for screening the nonvisualized proximal colon to exclude a synchronous mass or polyp. If performed with IV contrast, CT colonography can also simultaneously stage the remainder of the abdomen and pelvis for operative or oncologic management. This annular constricting mass is highly suspicious for malignancy. The most appropriate next step in management for this C-RADS C4 lesion is histologic correlation. This could be obtained by repeat colonoscopy with biopsy versus surgical consultation for consideration of colonic resection. C-RADS
 >
 > ![[CR GI 4-9 ans.jpg]]
@@ -271,7 +294,9 @@ questions: 39
 > - **C.** T3
 > - **D.** T4
 
-> [!success]- Answer: C. T3
+> [!success]- Show answer
+> **Answer: C. T3**
+>
 > Axial T2-weighted fast spin-echo image shows moderate lobulated wall thickening of the rectal wall with increased signal intensity relative to skeletal muscle, in keeping with rectal cancer. Loss of the low– signal intensity muscularis propria layer is seen in portions of the rectal wall, indicating invasion by tumor. A nodular projection along the left lateral rectal wall extending into the perirectal fat is also seen, consistent with extramural extension of tumor and therefore T3 stage disease.
 >
 > ![[CR GI 4-10 ans.jpg]]
@@ -304,7 +329,9 @@ questions: 39
 >
 > ![[CR GI 4-11 2.jpg]]
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The venous drainage of the colon and upper rectum is to the portal vein. Thus, tumors of the colon and upper rectum (transverse, distal descending, right colon in answers A, B, and D) will most commonly metastasize to the liver initially. The lower rectum has dual drainage. The superior hemorrhoidal vein drains into the inferior mesenteric drain and then into the portal vein. The middle and inferior hemorrhoidal veins drain into iliac veins and then the inferior vena cava. Thus, a lower rectal tumor may present with pulmonary metastases bypassing the liver. Isolated lung metastases are twice as more likely in rectal CA than colon carcinoma.
 >
 > > [!quote]- References
@@ -326,7 +353,9 @@ questions: 39
 > - **C.** Mechanical obstruction due to adhesions
 > - **D.** Mechanical obstruction due to acute diverticulitis
 
-> [!success]- Answer: B. Acute colonic pseudoobstruction
+> [!success]- Show answer
+> **Answer: B. Acute colonic pseudoobstruction**
+>
 > The imaging findings and clinical setting are consistent with an acute colonic pseudoobstruction (ACPO). ACPO, also known as Ogilvie syndrome, involves the development of markedly dilated colon in absence of a mechanical obstruction. The condition is usually seen in hospitalized debilitated patients with serious underlying conditions such as myocardial infarction, trauma, sepsis, recent surgery, or neurologic abnormalities. The onset may be rapid or insidious (over 3 to 5 days). The dilation usually involves the proximal colon including the ascending and transverse colon, typically with a transition to decompressed bowel at the splenic flexure. Occasionally, the transition point may be more distal or absent. The greatest dilation is at the cecum, due to the inverse relationship between the intraluminal pressure needed to distend a viscus and the diameter (Laplace law). In this patient with an incompetent ileocecal valve, there is also small bowel dilation. The pathophysiology of ACPO is not fully understood, but an imbalance of the autonomic innervation to the colon with excess sympathetic tone and/or diminished parasympathetic tone is felt to be contributory. No bowel wall thickening to suggest an underlying colitis is seen. Adhesions are a very rare cause of acute colonic obstruction in distinction to small bowel obstruction. There are no inflammatory changes at the transition of caliber to suggest an acute diverticulitis.
 >
 > > [!quote]- References
@@ -346,7 +375,9 @@ questions: 39
 > - **C.** Nasogastric decompression
 > - **D.** Colonoscopic decompression
 
-> [!success]- Answer: D. Colonoscopic decompression
+> [!success]- Show answer
+> **Answer: D. Colonoscopic decompression**
+>
 > In acute colonic pseudoobstruction (ACPO), the increased intraluminal pressure in the bowel in the setting of a competent ileocecal valve elevates the risk of bowel perforation, so early intervention is important. If a mechanical obstruction at the transition is still considered a possibility after the CT, a water-soluble iodinated contrast enema may be performed, but barium is contraindicated due to the risk of perforation and barium peritonitis. Nasogastric tube placement is recommended but may not be as helpful in the setting of a competent ileocecal valve. Distal decompression is optimal, and colonoscopic decompression is the most effective treatment. This may need to be repeated if the distention recurs, or a rectal tube may be left in place. Pharmacologic agents that stimulate colonic motility also may be considered, such as neostigmine.
 >
 > > [!quote]- References
@@ -376,7 +407,9 @@ questions: 39
 > - **C.** Muscular hypertrophy
 > - **D.** No pathologic abnormalities
 
-> [!success]- Answer: B. Loss of intramural ganglion cells
+> [!success]- Show answer
+> **Answer: B. Loss of intramural ganglion cells**
+>
 > The CT scout from the current study demonstrates diffuse colonic dilation, with the corresponding coronal reconstruction from that exam showing involvement including the distal rectum. The scout from a CT performed 8 months earlier demonstrates an almost identical pattern. Colonic pseudoobstruction may be acute or chronic. The chronic form presents with a history of recurrent obstructive symptoms such as chronic constipation and absence of a history of major surgery or illness, as is typical with the acute form. As with any cause of colonic dilation, decompression is indicated when the cecal diameter exceeds about 12 cm, although perforation is rare in chronic pseudoobstruction compared to the acute form. The chronic form is difficult to treat and does not respond to parasympathomimetic agents. Although surgery has not found to be effective, in cases where surgery has been performed or a full-thickness biopsy of the colonic wall has been obtained, atrophic changes with decreased number of intramural ganglion cells have been described. In some cases, inflammatory or neoplastic causes for ganglion dysfunction have been documented.
 >
 > > [!quote]- References
@@ -398,7 +431,9 @@ questions: 39
 > - **C.** Endoscopic reduction of the torsion
 > - **D.** Either B or C may be appropriate depending upon the clinical status of the patient
 
-> [!success]- Answer: D. Either B or C may be appropriate depending upon the clinical status of the patient
+> [!success]- Show answer
+> **Answer: D. Either B or C may be appropriate depending upon the clinical status of the patient**
+>
 > Surgical consultation is recommended for any patient with suspected sigmoid volvulus. Initial endoscopic reduction may be attempted in stable patients and is successful in 75% to 95% of patients. Emergent surgery is typically indicated in patients with peritonitis, unsuccessful endoscopic decompression, or when there is evidence of bowel ischemia. Sigmoid volvulus is the third most common cause of large bowel obstruction in adults in the United States but is the leading cause in many other parts of the world including Africa and Asia.
 >
 > > [!quote]- References
@@ -420,7 +455,9 @@ questions: 39
 > - **C.** Diverticulitis
 > - **D.** Pelvic radiation therapy
 
-> [!success]- Answer: C. Diverticulitis
+> [!success]- Show answer
+> **Answer: C. Diverticulitis**
+>
 > Coronal and axial contrast-enhanced CT images demonstrate diffuse sigmoid wall thickening with perisigmoid mesenteric inflammatory changes and free fluid consistent with acute diverticulitis. There is diffuse bladder wall thickening and air within the bladder. Findings are consistent with diverticulitis with a colovesical fistula. A colovesical fistula is a communication between the colonic and bladder lumina. The most common etiologies include: •Diverticulitis (60%) •Colorectal cancer (20%) •Crohn disease (10%) •Radiation therapy for pelvic malignancy •Appendicitis •Trauma The clinical presentation may include pneumaturia, fecaluria, recurrent urinary tract infections, and rectal passage of urine. Imaging findings include air within the bladder, perivesicular inflammatory changes, demonstration of the actual fistula on fluoroscopy or CT cystogram, and associated findings from the underlying cause (i.e., diverticulitis, Crohn disease, or malignancy). The fistula is located in the dome of the bladder in 60% of cases, in the posterior wall in 30%, or the trigone in 10%.
 >
 > > [!quote]- References
@@ -444,7 +481,9 @@ questions: 39
 > - **C.** Acute appendicitis
 > - **D.** Cecal bascule
 
-> [!success]- Answer A: B. Cecal volvulus
+> [!success]- Show answer (part A)
+> **Answer: B. Cecal volvulus**
+>
 > The CT demonstrates a markedly dilated loop of colon in the central abdomen with decompressed transverse, descending, and rectosigmoid colon. A transition to narrowed bowel on posterior slices with a bird’s beak appearance is seen.
 >
 > ![[CR GI 4-17a ans.jpg]]
@@ -461,7 +500,9 @@ questions: 39
 > - **C.** Endoscopic decompression
 > - **D.** Water-soluble enema reduction
 
-> [!success]- Answer B: B. Exploratory laparotomy
+> [!success]- Show answer (part B)
+> **Answer: B. Exploratory laparotomy**
+>
 > There is a 20% to 25% risk of concurrent cecal necrosis. Surgery is the primary treatment option. Unlike for sigmoid volvulus, endoscopic reduction is not as useful, being technically more difficult to perform and with high recurrence rates of volvulus. For the same reason, enema reduction is not suggested. Surgical options range from cecopexy and cecostomy to resection of the cecum, right hemicolectomy, or ileocolectomy.
 >
 > > [!quote]- References
@@ -483,7 +524,9 @@ questions: 39
 > - **C.** Ultrasound of the pelvis, targeted to the right lower quadrant
 > - **D.** Indium-111 white blood cell scan
 
-> [!success]- Answer A: C. Ultrasound of the pelvis, targeted to the right lower quadrant
+> [!success]- Show answer (part A)
+> **Answer: C. Ultrasound of the pelvis, targeted to the right lower quadrant**
+>
 > The radiation dose and cost of the exam are primary considerations when choosing the optimal imaging for a pregnant patient. As the patient’s history strongly suggests the possibility of acute appendicitis, the most appropriate initial exam is an ultrasound of the right lower quadrant. Ultrasound is lower in cost, is easily available compared to MRI, and can be readily performed without significant delay. An MRI without contrast would be an acceptable subsequent test if the ultrasound fails to identify the appendix or is equivocal. Gadolinium-based contrast agents should be avoided as they cross the placenta, and the long-term effects of gadolinium on the fetus are unclear. CT presents a radiation risk to the fetus although it can be performed in pregnant patients with an acute abdomen if the benefit outweighs the risk. An indium-111 white blood cell scan has a very high radiation dose and also is not routinely indicated in the workup of suspected appendicitis even in nonpregnant patients.
 >
 > > [!quote]- References
@@ -501,7 +544,9 @@ questions: 39
 > - **C.** The normal peristalsing small bowel loops in right lower quadrant virtually excludes appendicitis, if the appendix is not visualized.
 > - **D.** The nonvisualization rate (for a normal appendix) is 10% to 20% on ultrasound.
 
-> [!success]- Answer B: A. Noncompressible blind-ending tubular
+> [!success]- Show answer (part B)
+> **Answer: A. Noncompressible blind-ending tubular**
+>
 > Ultrasound is the initial imaging modality of choice in children and pregnant patients with suspected appendicitis. On a recent meta-analysis by Van Randen et al., the sensitivity and specificity of ultrasound were found to be at 78% and 83%, respectively. In practice however, ultrasound is operator dependent and the diagnostic accuracy is variable. The visualization of a normal appendix can be achieved only in 2% to 6% of cases. The classic finding for acute appendicitis on ultrasound is a noncompressible blind-ending tubular structure >6 mm in diameter, located at the point of maximum tenderness. Periappendiceal fluid can be appreciated as a result of inflammation and does not necessarily indicate rupture of the appendix. Small bowel loops can demonstrate normal peristalsis in the presence of acute appendicitis, in particular in the early stages. An appendicolith can also be seen as a secondary finding.
 >
 > > [!quote]- References
@@ -524,7 +569,9 @@ questions: 39
 > - **D.** Repeat study with oral contrast to look for an underlying colonic neoplasm.
 > - **E.** Provide supportive care and observation with reassessment in the morning.
 
-> [!success]- Answer: E. Provide supportive care and observation with reassessment in the morning.
+> [!success]- Show answer
+> **Answer: E. Provide supportive care and observation with reassessment in the morning.**
+>
 > The images obtained during the arterial phase of a CT angiography study demonstrate findings of contrast extravasation in the sigmoid colon from a diverticulum. Diverticular bleeding is the most common cause of lower GI bleeding in the older patient population (33% in one series). In most cases (86%), the bleeding will stop without intervention, and the patient may be observed with supportive care. While colonoscopy may be considered for prophylactic treatment (e.g., epinephrine and electrocoagulation) after a significant bleed, this may be deferred until the morning for an elective procedure if the patient remains stable. Urgent surgery is reserved for recurrent refractory bleeding and carries with it a significant morbidity and mortality risk in this elderly patient. The diagnosis is definitive on the CT angiogram with no evidence of a mass lesion, despite lack of oral contrast. CT angiography has become a very useful diagnostic tool in the setting of acute GI bleeding and is supplanting technetium 99 m tagged red blood cell (RBC) scanning in some centers. Advantages include its widespread availability and ability to pinpoint the exact location of the bleed, which will be useful in any choice of interventional therapy. Disadvantages include the inability to reimage without a repeat injection for intermittent bleeding, risk of contrast allergic reaction and nephrotoxicity in patients with renal insufficiency, and interpretive difficulty if any pre-existing positive oral contrast is present.
 >
 > > [!quote]- References
@@ -546,7 +593,9 @@ questions: 39
 > - **C.** Ultrasound to assess for acoustical shadowing
 > - **D.** Indium-111 WBC scan
 
-> [!success]- Answer: A. No imaging follow-up necessary
+> [!success]- Show answer
+> **Answer: A. No imaging follow-up necessary**
+>
 > As there is no history of enteric contrast, these high-attenuation structures in the appendix are assumed to represent appendicoliths, which are calcific concretions located in the appendix. Ultrasound confirmation would be redundant. Appendicoliths have a high association with appendicitis in the appropriate clinical setting but may be an incidental finding in an asymptomatic patient, as in this case. There is no associated wall thickening or periappendiceal inflammatory changes. Although some appendicoliths may resolve over time, no benefit has been demonstrated in ensuring their resolution. Prophylactic surgery for incidental appendicoliths has been proposed but is controversial.
 >
 > > [!quote]- References
@@ -570,7 +619,9 @@ questions: 39
 > - **C.** Omental infarct
 > - **D.** Epiploic appendagitis
 
-> [!success]- Answer A: D. Epiploic appendagitis
+> [!success]- Show answer (part A)
+> **Answer: D. Epiploic appendagitis**
+>
 > The CT findings are of a sausage-shaped fatty mass abutting the anterior wall of the sigmoid colon with surrounding inflammation. Epiploic appendages are pedunculated projections of subserosal fat arising from the surface of the colon. They contain a vascular pedicle with two paired arteries and a single draining vein. They may have a length of 0.5 to 5 cm, with the average length of 3 cm. These are present throughout the colon but are largest and most numerous in the sigmoid colon with the descending and right colon the next most common sites. Torsion of the appendage may lead to vascular occlusion with inflammation and is the most common cause of epiploic appendagitis. Much less commonly, epiploic appendagitis may be caused by an incarcerated hernia, intestinal obstruction, or intussusception. Rarely, they may become intraperitoneal loose bodies. On CT, acute epiploic appendagitis presents as a <5 cm ovoid fat density mass adjacent to the colon with surrounding inflammatory changes. There may be a central dot representing a thrombosed vein and a ring sign of thickened peritoneal lining (although these characteristic findings are not universally present). The clinical presentation may mimic acute appendicitis or diverticulitis, but in distinction, patients with epiploic appendagitis are usually afebrile without a leukocytosis. Omental infarction is another less common condition, which may have a similar clinical presentation to epiploic appendagitis. On CT, the omental infarct may be larger and the central thrombosed vein is absent. It is most commonly seen in anterior to the transverse colon or anteromedial to the ascending colon.
 
 > [!question] Part B
@@ -581,7 +632,9 @@ questions: 39
 > - **C.** Inpatient admission and intravenous antibiotics
 > - **D.** Oral antibiotics
 
-> [!success]- Answer B: A. Analgesics and outpatient observation
+> [!success]- Show answer (part B)
+> **Answer: A. Analgesics and outpatient observation**
+>
 > Epiploic appendagitis is typically a self-limited condition not requiring surgery. Anti-inflammatory agents for pain and observation are the most appropriate therapy. Antibiotics are not routinely indicated. Patients typically recover within 10 days.
 >
 > > [!quote]- References
@@ -605,7 +658,9 @@ questions: 39
 > - **C.** Appendiceal cystadenoma
 > - **D.** Meckel diverticulitis
 
-> [!success]- Answer A: C. Appendiceal cystadenoma
+> [!success]- Show answer (part A)
+> **Answer: C. Appendiceal cystadenoma**
+>
 > A mucocele of the appendix is a macroscopic term for an appendix distended with mucin. The term does not imply a pathologic diagnosis, and a mucocele may be caused by nonneoplastic, benign neoplastic, or malignant neoplastic lesions, including appendiceal mucinous cystadenomas, mucinous cystadenocarcinomas, or mucosal hyperplasia. In contrast to appendicitis, there is no adjacent fatty stranding in the absence of perforation and/or peritoneal seeding. A curvilinear calcification within the appendiceal wall or lumen is a frequent feature not seen in the other entities on the list. A Tarlov cyst is a perineural cyst in the spinal canal that is usually asymptomatic and unlikely to be associated with right lower quadrant pain.
 
 > [!question] Part B
@@ -616,7 +671,9 @@ questions: 39
 > - **C.** Oncologic consultation for chemotherapy
 > - **D.** Follow-up CT in 1 year
 
-> [!success]- Answer B: B. Surgical consultation for right hemicolectomy
+> [!success]- Show answer (part B)
+> **Answer: B. Surgical consultation for right hemicolectomy**
+>
 > Appendiceal mucinous cystic neoplasms have malignant potential and primary surgical resection remains the definitive treatment. A right hemicolectomy with an open procedure is preferred over an appendectomy to minimize the spillage of mucin and any associated risks of pseudomyxoma peritonei.
 >
 > > [!quote]- References
@@ -638,7 +695,9 @@ questions: 39
 > - **C.** Cecal bascule
 > - **D.** Giant inflammatory sigmoid diverticulum
 
-> [!success]- Answer: D. Giant inflammatory sigmoid diverticulum
+> [!success]- Show answer
+> **Answer: D. Giant inflammatory sigmoid diverticulum**
+>
 > The CT demonstrates a gas-filled structure arising from the sigmoid colon. The bladder is separate from this structure. This finding represents a giant sigmoid diverticulum. Some inflammatory changes consistent with acute diverticulitis are present. A giant colonic diverticulum is an uncommon entity that may be encountered in the workup of patients with abdominal pain. The majority arise from the sigmoid colon and are associated with conventional diverticular disease. They are most commonly inflammatory (66%) and are pseudodiverticula, with the colonic muscularis propria ending at the neck of the diverticulum. One theory proposes this entity represents a contained perforation that grows due to a ball-valve mechanism trapping gas or from gas-forming organisms. Twenty-two percent of giant colonic diverticula are noninflammatory pseudodiverticula (a giant version of the typical colonic diverticulum). The remaining 12% are true diverticula, which probably represent a gut duplication cyst communicating with the bowel lumen. The wall of a true diverticulum contains all three layers of the colon.
 >
 > > [!quote]- References
@@ -660,7 +719,9 @@ questions: 39
 > - **C.** Recent overseas travel
 > - **D.** History of prior episodes of diverticulitis
 
-> [!success]- Answer: B. History of cardioversion for cardiac arrhythmia
+> [!success]- Show answer
+> **Answer: B. History of cardioversion for cardiac arrhythmia**
+>
 > The CT scan shows diffuse wall thickening of the colon from the splenic flexure to the distal descending colon with sparing of the right and transverse colon. This follows the vascular distribution supplied by the inferior mesenteric artery. Given the long segment of involvement, an embolic source is the most likely cause of this ischemic colitis, in the setting of poor collateral circulation. The segmental nature of the colitis would be unusual for both pseudomembranous and infectious colitis (conditions implied by the scenarios in answers A and C). While diverticulitis is common in the elderly population, the segment of involvement is much longer than expected, and hematochezia is not a common finding at presentation.
 >
 > > [!quote]- References
@@ -682,7 +743,9 @@ questions: 39
 > - **C.** 20%
 > - **D.** Less than 5%
 
-> [!success]- Answer: B. 60%
+> [!success]- Show answer
+> **Answer: B. 60%**
+>
 > The findings demonstrate an apple-core sigmoid mass with abrupt shelf-like margins causing high-grade obstruction of the proximal bowel. Large bowel obstruction (LBO) is 5 times less common than a small bowel obstruction. Neoplasm is the most common cause of all large bowel obstructions.
 >
 > ![[CR GI 4-25 ans.jpg]]
@@ -706,7 +769,9 @@ questions: 39
 > - **C.** Sigmoid just proximal to the obstruction
 > - **D.** At the level of the neoplasm
 
-> [!success]- Answer: A. Cecum
+> [!success]- Show answer
+> **Answer: A. Cecum**
+>
 > With a competent ileocecal valve, an obstructing colonic lesion results in a closed loop obstruction. In the small bowel, the most common site for perforation is just proximal to the point of obstruction. In the colon, the most common site for perforation is the cecum, regardless of where the downstream obstruction is located. Laplace’s law states that the intraluminal pressure needed to distend a hollow viscus is inversely proportional to the diameter. As the cecum has the greatest diameter of any segment of the colon, the tension on the wall is greatest placing it at the highest risk for ischemia, necrosis, and perforation. Cutoff values for maximal normal colonic diameter are reported to be in the range of > 6 cm for the transverse colon and >9 cm for the cecum. Risk of cecal perforation increases at a diameter of 10 cm, but the acuity of the onset of obstruction is equally important, with rapid onset of dilation posing a higher risk for perforation.
 >
 > > [!quote]- References
@@ -729,7 +794,9 @@ questions: 39
 > - **F.** cytomegalovirus
 > - **G.** E. coli 1. More often right-sided 2. More often left-sided 3. Most commonly diffuse
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > A. 1 B. 1 C. 2 D. 1 E. 2 F. 3 G. 3
 >
 > The appearance of acute infectious colitis on CT is commonly nonspecific, with wall thickening, pericolonic stranding, and variable amounts of ascites. While most cases of colitis can have diffuse involvement, there are predominant patterns of distribution.
@@ -757,7 +824,9 @@ questions: 39
 > - **C.** Acute ulcerative colitis changes
 > - **D.** Diverticulitis
 
-> [!success]- Answer A: B. Finding suspicious for a colonic neoplasm
+> [!success]- Show answer (part A)
+> **Answer: B. Finding suspicious for a colonic neoplasm**
+>
 > There is a short segment of circumferential narrowing in the sigmoid colon that is persistent on multiple views and cannot be attributed to transient spasm. The abnormal segment has shelf-like margins and spiculated contours. Appearance is concerning for primary colonic neoplasm, and endoscopy is warranted. Although images of the sigmoid are performed with single-contrast technique, there are no mucosal changes or contour abnormalities of the remainder of the colon on the overhead image to suggest ulcerative colitis. No diverticula are identified on this examination, although edema may obscure the perforated diverticulum. Diverticulitis is commonly associated with luminal narrowing due to edema and spasm, but the involved segment of narrowing is typically long, and the stricture is relatively short in this case.
 
 > [!question] Part B
@@ -768,7 +837,9 @@ questions: 39
 > - **C.** MR pelvis with T1-weighted fat-suppressed imaging
 > - **D.** Pelvic ultrasound
 
-> [!success]- Answer B: C. MR pelvis with T1-weighted fat-suppressed imaging
+> [!success]- Show answer (part B)
+> **Answer: C. MR pelvis with T1-weighted fat-suppressed imaging**
+>
 > As the patient is a young female, the possibility of an endometrioma should be considered. An MR of the pelvis with T1-weighted fat-suppressed series can best demonstrate the characteristic high signal of the endometrioma, as seen in this case from a different patient.
 >
 > ![[CR GI 4-28b ans.jpg]]
@@ -796,7 +867,9 @@ questions: 39
 > - **C.** Appendiceal mucocele
 > - **D.** Inverted appendiceal stump
 
-> [!success]- Answer A: B. Ileocolic intussusception
+> [!success]- Show answer (part A)
+> **Answer: B. Ileocolic intussusception**
+>
 > The finding on the barium enema is of a mass in the colon with a “coiled-spring” appearance consistent with an intussusception. On CT as in this example from another patient, the diagnosis of intussusception is readily apparent with a target appearance with central mesenteric fat and vessels associated with the intussusceptum telescoping into the adjacent bowel, the intussuscipiens.
 >
 > ![[CR GI 4-29a ans.jpg]]
@@ -811,7 +884,9 @@ questions: 39
 > - **C.** Gluten sensitivity
 > - **D.** Gastroesophageal reflux disease and sclerodactyly
 
-> [!success]- Answer B: B. Mucocutaneous pigmentation perioral region
+> [!success]- Show answer (part B)
+> **Answer: B. Mucocutaneous pigmentation perioral region**
+>
 > Intussusceptions are much more common in the pediatric population, in which they are most commonly idiopathic. In adults, 70% to 90% of intussusceptions are caused by a lead point. In this case, the intussusceptum is large and was responsible for bowel obstruction, indicating a likely lead point in an adult patient. Among the options, mucocutaneous pigmentation in the perioral region is seen with Peutz-Jeghers, which would be associated with a mass acting as a potential lead point. Peutz-Jeghers syndrome is an autosomal-dominant condition associated with multiple hamartomas, which may be found in the stomach, small bowel, and colon. The small bowel hamartomatous polyps frequently lead to intussusceptions as in this case. Although these polyps are not premalignant, Peutz-Jeghers is associated with a higher rate of adenomas and adenocarcinomas, which can occur anywhere in the GI tract. Small bowel intussusceptions may occur without a lead point in adult patients with celiac sprue (answer C), bowel motility disorders such as progressive systemic sclerosis (answer D), or Crohn disease (answer A), but these intussusceptions are transient and nonobstructive. These patients may have mild intermittent pain or be asymptomatic. Such intussusceptions have been recognized more frequently with widespread use of CT.
 >
 > > [!quote]- References
@@ -833,7 +908,9 @@ questions: 39
 > - **C.** The radiographic appearance is distinct from that of C. difficile colitis.
 > - **D.** The cause is likely multifactorial with ischemia, hemorrhage, and infection among possible contributing factors.
 
-> [!success]- Answer: D. The cause is likely multifactorial with ischemia, hemorrhage, and infection among possible contributing factors.
+> [!success]- Show answer
+> **Answer: D. The cause is likely multifactorial with ischemia, hemorrhage, and infection among possible contributing factors.**
+>
 > Neutropenic colitis is a poorly understood entity that is probably multifactorial, with ischemia, infection, hemorrhage, and possible neoplastic cellular infiltration as potential contributing factors. Although the pathologic abnormality can involve any segment of the bowel in neutropenic colitis, the cecum is the most common site. While surgery was felt to be indicated in most cases in the past, the current trend favors conservative supportive nonsurgical care, even in the presence of pneumatosis. C. difficile infection is a common cause of colitis in the neutropenic patient occurring after chemotherapy or antibiotic therapy. C. difficile colitis tends to have diffuse involvement but can be focal and involve the right colon only. Likewise, neutropenic colitis may be diffuse, so the radiographic appearances of neutropenic colitis and C. difficile colitis have considerable overlap. The mural thickening and wall nodularity do tend to be more pronounced in C. difficile colitis.
 >
 > > [!quote]- References
@@ -885,7 +962,9 @@ questions: 39
 > - **C.** Either disease in chronic phase
 > - **D.** Neither disease
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Ulcerative colitis and Crohn disease are inflammatory bowel diseases with distinct pathologic features. Radiographic findings reflecting these pathologic characteristics have been described extensively in the literature. While colonoscopy for surveillance has supplanted barium enemas to a large extent, CT and MR play a critical role in evaluation of extraintestinal tissues. Colonoscopy may be contraindicated in some patients and recognition of classic findings on barium studies remains important.
 >
 > Comparison of major features of ulcerative colitis and Crohn disease is listed below:
@@ -915,7 +994,9 @@ questions: 39
 > - **C.** Postinflammatory polyps
 > - **D.** Pseudopolyps with a background of submucosal ulceration
 
-> [!success]- Answer: C. Postinflammatory polyps
+> [!success]- Show answer
+> **Answer: C. Postinflammatory polyps**
+>
 > There are multiple filling defects in the colon some with a filiform appearance seen on this double-contrast barium enema. The background mucosa is smooth and normal in appearance, indicating absence of active inflammatory disease. These are consistent with postinflammatory polyps. Although these may resemble a polyposis syndrome, they are not adenomatous, and their characteristic morphology with the appropriate clinical history should suggest the correct diagnosis. A variety of terms are used to describe the fixed filling defects that can be seen in the colon on imaging studies in the setting of inflammatory bowel disease. The terminology, which can be confusing, reflects the different stages of the inflammation that are associated with the disease throughout its course. The following are the main terms encountered and their definitions: Polyp: A generic term used to describe a mass that projects into the lumen of the bowel above the level of the surrounding mucosa. It usually arises from the mucosa but may derive from deeper layers. It can be neoplastic (benign or malignant) or inflammatory, and distinguishing between these possibilities on a radiographic basis may be difficult. Pseudopolyp: A term used to describe a residual mucosal island between areas of ulceration. The ulceration may be so extensive as to simulate the baseline mucosa with the islands of relatively normal or slightly inflamed mucosa appearing to project above the baseline. As the mass-like defect does not truly project beyond the mucosal level, it is termed a pseudopolyp. These may be seen in late stages of ulcerative colitis where the ulcerations of the submucosa have become confluent leaving isolated islands of mucosa. This term may also be applied to Crohn disease with cobblestoning, where the deep longitudinal and transverse fissures between the inflamed mucosae cause them to appear as polyps. Postinflammatory polyps: These are true polyps (not pseudopolyps as they are sometimes erroneously called). These have been previously thought to form from regenerating epithelium in the healing phase of an inflammatory colitis. Newer studies suggest they may be hamartomatous rather than regenerative. They can often be filiform or bridging. They are more common in ulcerative colitis but may be seen in other conditions including Crohn disease, ischemia, and infectious colitis.
 >
 > > [!quote]- References
@@ -939,7 +1020,9 @@ questions: 39
 > - **C.** Gardner syndrome
 > - **D.** Cronkhite-Canada syndrome
 
-> [!success]- Answer A: B. Hereditary nonpolyposis colorectal cancer (Lynch syndrome)
+> [!success]- Show answer (part A)
+> **Answer: B. Hereditary nonpolyposis colorectal cancer (Lynch syndrome)**
+>
 > Hereditary nonpolyposis colorectal cancer (HNPCC) also known as Lynch syndrome is the most common of the hereditary colorectal cancer syndromes. This syndrome accounts for about 2% to 6% of all colorectal cancers. Familial adenomatous polyposis (FAP) accounts for <1% of colorectal cancers. Gardner syndrome is considered a variant of FAP with associated lesions including osteomas, desmoid, and other benign extracolonic lesions. Cronkhite-Canada is extremely rare and not familial. Gastrointestinal polyps (mostly inflammatory) are present associated with other ectodermal abnormalities of the skin, hair, and nails.
 
 > [!question] Part B
@@ -950,7 +1033,9 @@ questions: 39
 > - **C.** Pelvic ultrasound and endometrial sampling
 > - **D.** Thyroid ultrasound
 
-> [!success]- Answer B: C. Pelvic ultrasound and endometrial sampling
+> [!success]- Show answer (part B)
+> **Answer: C. Pelvic ultrasound and endometrial sampling**
+>
 > Hereditary nonpolyposis colorectal cancer (HNPCC) is caused by a germ-line defect in DNA mismatch repair genes. It has an autosomal-dominant inheritance pattern, although most cases are sporadic. Patients are at risk for early-onset colon cancer and metachronous and synchronous colon cancers. There is an elevated risk for other types of cancer, with endometrial cancer being the most common extracolonic tumor. Current gynecologic screening recommendation for women with Lynch syndrome is for annual endometrial sampling and transvaginal ultrasound beginning at age 30 to 35 years. The lifetime cumulative risk of endometrial cancer for women with Lynch syndrome is 40% to 60%, which equals or exceeds their risk of colorectal cancer. Increased risk for tumors of the ovary, stomach, small intestine, hepatobiliary tract, upper urinary tract, brain, and skin has been described.
 >
 > > [!quote]- References
@@ -974,7 +1059,9 @@ questions: 39
 > - **C.** Crohn disease
 > - **D.** Lymphoid hyperplasia
 
-> [!success]- Answer: A. Toxic megacolon
+> [!success]- Show answer
+> **Answer: A. Toxic megacolon**
+>
 > The CT including the endoluminal 3D reconstruction shows diffuse mural nodularity (actually mucosal islands or pseudopolyps) throughout the entirety of a significantly dilated colon. The most gas-distended portions of the colon are also ahaustral with relative wall thinning. This spectrum of clinical and imaging findings best fits with toxic colitis (“toxic megacolon”). Toxic colitis may be secondary to a variety of etiologies including ulcerative colitis; infectious colitides such as amebiasis, strongyloidiasis, shigellosis, typhoid, and cholera; and vasculitis such as Behçet disease. In this particular case, the patient had a surgically confirmed Clostridium difficile colitis (pseudomembranous colitis). Toxic colitis is a potential surgical emergency with patients requiring colectomy if medical and endoscopic therapies are unsuccessful.
 >
 > > [!quote]- References
@@ -996,7 +1083,9 @@ questions: 39
 > - **C.** MRCP
 > - **D.** Brain MRI with contrast
 
-> [!success]- Answer: A. Double-contrast barium enema or colonoscopy
+> [!success]- Show answer
+> **Answer: A. Double-contrast barium enema or colonoscopy**
+>
 > Osteomas of the skull and mandible, especially if multiple, and dental abnormalities including odontomas and supernumerary or unerupted teeth should raise the question of Gardner syndrome (familial adenomatous polyps, multiple osteomas, and mesenchymal tumors of the skin and soft tissues including epidermoid cysts and desmoids). The extracolonic findings can precede the colonic abnormalities. As the colonic polyps are adenomatous and there is a 100% malignant transformation rate, colonic screening is important.
 >
 > > [!quote]- References
@@ -1018,7 +1107,9 @@ questions: 39
 > - **C.** The patient should be directed to the emergency department with a surgical consultation requested.
 > - **D.** Additional image manipulation should be performed before making a decision as to the patient disposition.
 
-> [!success]- Answer: D. Additional image manipulation should be performed before making a decision as to the patient disposition.
+> [!success]- Show answer
+> **Answer: D. Additional image manipulation should be performed before making a decision as to the patient disposition.**
+>
 > The CT scan demonstrates apparent linear gas attenuation associated with the transverse colon wall, concerning for possible pneumatosis intestinalis. The patient did not present for the study with abdominal findings and is not symptomatic. Benign pneumatosis is therefore considered as a possibility. The astute radiologist notes however that the apparent pneumatosis is only seen in the bowel wall adjacent to fluid, and the apparent pneumatosis stops at the luminal gas–fluid level. The image is re-examined at wider windows.
 >
 > ![[CR GI 4-37 ans.jpg]]
@@ -1046,7 +1137,9 @@ questions: 39
 > - **C.** Mutation in the PTEN gene on arm 10q
 > - **D.** A germ-line mutation of the STK11/LKB1 tumor suppressor gene
 
-> [!success]- Answer: A. Germ-line mutation in APC gene on chromosome 5q21
+> [!success]- Show answer
+> **Answer: A. Germ-line mutation in APC gene on chromosome 5q21**
+>
 > The CT demonstrates a mesenteric mass consistent with a desmoid tumor, and the double-contrast barium enema demonstrates multiple small colonic polyps in this patient with Gardner syndrome. Gardner syndrome is a subtype of familial polyposis coli characterized by multiple osteomas of the skull and mandible, colonic polyposis, and mesenchymal tumors of the skin and soft tissues. It is caused by a mutation in the adenomatous polyposis coli (APC) gene located on chromosome 5q21. Syndromes with a germ-line mutation in the APC gene include FAP, Gardner syndrome, some families with Turcot syndrome, and attenuated adenomatous polyposis coli (AAPC). Other colonic polyposis syndromes are associated with genetic mutations. HNPCC (hereditary nonpolyposis colorectal cancer) is associated with a defect in a DNA mismatch repair. Cowden disease (multiple hamartoma syndrome), an autosomal-dominant condition with variable expression, can be associated with a mutation in the PTEN gene on arm 10q. Peutz-Jeghers, an autosomal-dominant condition, is associated with germ-line mutation of the STK11/LKB1 (serine/threonine kinase 11) tumor suppressor gene, located on band 19p13.3.
 >
 > > [!quote]- References
@@ -1068,7 +1161,9 @@ questions: 39
 > - **C.** Stool cultures and empiric antibiotics
 > - **D.** CT angiogram for suspected embolic ischemic colitis
 
-> [!success]- Answer: C. Stool cultures and empiric antibiotics
+> [!success]- Show answer
+> **Answer: C. Stool cultures and empiric antibiotics**
+>
 > Given the patient’s age, infectious colitis is a primary consideration. Inflammatory bowel disease may be considered, but infection should be excluded before the patient receives empiric steroid treatment. Ischemic colitis is unlikely given the patient’s young age. The appendix is not included in these images, but the abnormality involves a significant segment of the right colon, not just the cecum; bloody diarrhea is also not a common finding with acute appendicitis. Cases of bacterial colitis from foodborne enteropathogens are increasing in number due to increased consumption of fresh vegetables and fruits. In the United States, the major causes of bloody diarrhea from infectious sources in decreasing order of occurrence are Shigella, Campylobacter, nontyphoid Salmonella, and Shiga toxin producing E. coli.
 >
 > > [!quote]- References
@@ -1090,7 +1185,9 @@ questions: 39
 > - **C.** Lymphoma
 > - **D.** Yersinia enterocolitis
 
-> [!success]- Answer: C. Lymphoma
+> [!success]- Show answer
+> **Answer: C. Lymphoma**
+>
 > These images show diffuse wall thickening of the cecum. An enlarged left adrenal gland is present. There is increased activity in the cecum and the left adrenal on the PET scan. While all of the answer choices could be seen in an immunocompromised young patient, given the adrenal gland activity indicating this is not likely an incidental adenoma, the findings most likely represent lymphoma. There is minimal pericolonic fat stranding, which would be expected with an infectious process or a Crohn disease flare. Colorectal lymphoma is rare, with primary colorectal lymphoma comprising 1.4% of all cases of non-Hodgkin lymphoma and <1% of all colorectal malignancies. Colorectal lymphoma may also represent an extranodal site of systemic disease. Colorectal involvement is less common than gastric or small bowel involvement and accounts for 15% to 20% of gastrointestinal lymphomas. Patients who are immunosuppressed, such as those with HIV infection, organ transplantation, or inflammatory bowel disease, are at increased risk for colorectal lymphoma. The most common site of involvement is the cecum (along with the terminal ileum) or ascending colon, with more than 70% of colorectal lymphomas proximal to the hepatic flexure. These tumors tend to be relatively soft and are less likely to obstruct or perforate than colonic adenocarcinoma. Tumors may present as large masses, cavitary lesions, or diffuse ulcerative or nodular lesions. The multinodular form, lymphomatous polyposis, can mimic other polyposis syndromes.
 >
 > ![[CR GI 4-40 ans.jpg]]

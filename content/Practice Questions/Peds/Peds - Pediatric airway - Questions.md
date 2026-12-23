@@ -12,7 +12,7 @@ questions: 15
 **15 questions** · Pediatric Imaging: A Core Review (Blumer, Biko & Halabi, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 15
 > - **C.** Perform lateral decubitus chest radiographs
 > - **D.** Perform chest CT
 
-> [!success]- Answer: C. Perform lateral decubitus chest radiographs
+> [!success]- Show answer
+> **Answer: C. Perform lateral decubitus chest radiographs**
+>
 > Chest radiography demonstrates asymmetric lucency of the left hemithorax as well as decreased pulmonary vascularity. Additionally, there is hyperinflation of the left lung. Differential considerations include left lung air trapping because of foreign body aspiration or sequela of infection (Swyer-James syndrome). Most foreign bodies are radiolucent. Less than 20% of aspirated foreign bodies are radiopaque. The sensitivity for detecting signs of foreign body aspiration improves over time. On chest radiographs, children have air trapping more often, whereas adults have atelectasis more often. The proportion of patients with foreign body aspiration who have normal findings on chest radiographs varies widely in the literature, and atelectasis or consolidation is often not appreciated for at least 24 hours. If foreign body aspiration is suspected, a normal finding on chest radiographs does not exclude the diagnosis. Expiratory chest radiographs are more sensitive for air trapping than inspiratory chest radiographs. Signs are enhanced lucency and relatively low diaphragm position. If the patient cannot cooperate, lateral decubitus views may demonstrate air trapping in the dependent lung. The gold standard diagnostic and therapeutic intervention is bronchoscopy.
 >
 > > [!quote]- References
@@ -50,7 +52,8 @@ questions: 15
 > - **C.** Choanal atresia
 > - **D.** Piriform aperture stenosis
 
-> [!success]- Answer: B. Esophageal atresia and tracheoesophageal fistula
+> [!success]- Show answer
+> **Answer: B. Esophageal atresia and tracheoesophageal fistula**
 
 - [ ] Done
 
@@ -66,7 +69,9 @@ questions: 15
 > - **C.** Isolated esophageal atresia
 > - **D.** Distal fistula, proximal atresia
 
-> [!success]- Answer: D. Distal fistula, proximal atresia
+> [!success]- Show answer
+> **Answer: D. Distal fistula, proximal atresia**
+>
 > There is a feeding tube with its tip at the level of the T3 vertebral body. There is gas in the stomach and bowel loops. Esophageal atresia refers to an absence in contiguity of the esophagus because of an inappropriate division of the primitive foregut into the trachea and esophagus. This is the most common congenital anomaly of the esophagus. It is frequently associated with a tracheoesophageal fistula. The types of esophageal atresia/tracheoesophageal fistula can be divided into:
 >
 > The presence of air in the stomach and bowel in the setting of esophageal atresia implies that there is a distal fistula if feeding tube insertion has been attempted. This may show the tube blind looping and turning back at the upper thoracic part of the esophagus or heading into the trachea and/or bronchial tree.
@@ -98,7 +103,9 @@ questions: 15
 > - **C.** Aspergillosis
 > - **D.** Papillomatosis
 
-> [!success]- Answer: D. Papillomatosis
+> [!success]- Show answer
+> **Answer: D. Papillomatosis**
+>
 > There are well-defined, rounded, pulmonary nodules, many with cavitation, located in both lungs. Tracheobronchial or recurrent respiratory papillomatosis is a disease caused by the human papillomavirus (HPV). Imaging typically demonstrates airway wall (e.g., laryngeal, tracheal) thickening or nodularity and multiple pulmonary nodules and masses. The larger nodules are more likely to cavitate. The posterior, dependent lungs are more likely to be seeded. Most nodules grow slowly; however, rapid growth may represent conversion to squamous cell carcinoma.
 >
 > > [!quote]- References
@@ -126,7 +133,9 @@ questions: 15
 > - **C.** Fungal infection
 > - **D.** Angiofibroma
 
-> [!success]- Answer: B. Encephalocele
+> [!success]- Show answer
+> **Answer: B. Encephalocele**
+>
 > There is a mass within and expanding the left midanterior nasal cavity. The mass is noted to extend superiorly to the level of the cribriform plate. This mass is hypointense on T1 and hyperintense on T2. There is no internal enhancement within the mass. Nasal encephaloceles are in most cases a form of neural tube defect particularly common in Southeast Asia. They are herniation of cranial content through a bony defect in the anterior skull base into the nasal area. Nasal encephaloceles usually present at birth with symptoms of obstruction or other complications. It presents as an external swelling on the nose. The swelling is usually soft, with normal overlying skin, and increases in size on coughing/straining. Symptomatic patients usually present with obstruction or rhinorrhea. Nasal encephaloceles are typically identified in association with a discernible cranial bone defect. Best imaging practices include multiplanar MRI to delineate soft tissues and intracranial relationships and bone CT to define osseous anatomy (except nasofrontal region in infants).
 >
 > > [!quote]- References
@@ -148,7 +157,9 @@ questions: 15
 > - **C.** IV antibiotics
 > - **D.** IV steroids
 
-> [!success]- Answer: B. CT neck with contrast
+> [!success]- Show answer
+> **Answer: B. CT neck with contrast**
+>
 > The lateral neck radiograph demonstrates abnormal thickening of the prevertebral soft tissues. Please note that the lateral neck position in this case is suboptimal due to the neck in flexion. The pediatric neck should be positioned in extension for the lateral radiograph since neutral or flexion position can lead to false positive preverterbral soft tissue thickening due to redundancy of the soft tissues. It may be difficult to obtain correct radiographic positioning due to neck stiffness at the time of presentation.
 >
 > CT is excellent at evaluating the neck soft tissues in an emergency setting when there is potential narrowing of the patient's airway and inability to obtain optimal radiographic positioning. CT imaging of the neck should be performed with intravenous contrast to differentiate fluid masses (abscess) from phlegmonous thickening (retropharyngeal cellulitis). It is important to note that CT imaging can lead to false-positive and false-negative results with respect to detecting pus. Therefore, surgical exploration may need to be carried out on the basis of clinical presentation.
@@ -171,7 +182,9 @@ questions: 15
 > - **C.** Retained foreign body
 > - **D.** Epiglottitis
 
-> [!success]- Answer: B. Retropharyngeal abscess
+> [!success]- Show answer
+> **Answer: B. Retropharyngeal abscess**
+>
 > Neck radiograph demonstrates abnormal thickening of the prevertebral soft tissues. CT demonstrates a low-density collection with incomplete peripheral enhancement in the left parapharyngeal space consistent with a retropharyngeal abscess. Retropharyngeal abscesses are most frequently encountered in children, with 75% of cases occurring before the age of 5 years and often in the first year of life. This is likely due to the combination of prominent retropharyngeal nodal tissue and frequency of middle ear and nasopharyngeal infections. There may be a slight male predilection. Presentation is variable. In some instances, children present with nonspecific symptoms including generalized irritability, fever, and decreased appetite.
 >
 > Radiographs demonstrate soft tissue swelling posterior to the pharynx, with a widening of the prevertebral soft tissues. This appearance cannot be distinguished from a prevertebral abscess, and careful evaluation of the vertebral bodies and disc spaces is important. CT is excellent at evaluating the neck, and timeliness is essential given potential narrowing of the airway. CT imaging should be obtained with IV contrast to allow differentiation of fluid collections from phlegmonous thickening (retropharyngeal cellulitis). It is important to note however that CT has a insignificant rate of both false-positive (10%) and false-negative (13%) rates with respect to detecting pus, and as such, surgical exploration may need to be carried out on the basis of clinical presentation. Treatment is similar in principle to that of other infected collections usually requiring both surgical drainage (usually performed via a transoral route) and intravenous antibiotics. In some instances, antibiotics alone may suffice, when collections are small.
@@ -197,7 +210,9 @@ questions: 15
 > - **C.** Nasolacrimal duct mucocele
 > - **D.** Nasal encephalocele
 
-> [!success]- Answer: A. Choanal atresia
+> [!success]- Show answer
+> **Answer: A. Choanal atresia**
+>
 > There is unilateral right-sided choanal atresia with a fluid level along the right nasal cavity. The left side is normal. Choanal atresia refers to a lack of formation of the choanal openings. It can be unilateral or bilateral. Approximately two-third of cases are unilateral. It frequently presents in neonates where it is one of the most common causes of nasal obstruction. There is a recognized female predilection. Unilateral choanal atresias present late and can be asymptomatic or present with rhinorrhoea, whereas bilateral atresias can present with neonatal respiratory distress (infants are obligate nose breathers). Another finding is failure to pass a nasogastric tube.
 >
 > Structurally, there are two main types:
@@ -237,7 +252,9 @@ questions: 15
 > - **C.** Sinonasal aspergillosis
 > - **D.** Juvenile nasopharyngeal angiofibroma
 
-> [!success]- Answer: D. Juvenile nasopharyngeal angiofibroma
+> [!success]- Show answer
+> **Answer: D. Juvenile nasopharyngeal angiofibroma**
+>
 > MRI demonstrates a heterogeneously enhancing mass originating in the posterior nasal cavity in the region of the sphenopalatine foramen extending into the medial aspect of the pterygopalatine fossa. This mass extends superiorly through the floor of the sphenoid into the left sphenoid sinus. There is involvement of the anterior left vidian canal within the sphenoid. The mass extends anteriorly into the nasal cavity and posteriorly into the nasopharynx.
 
 - [ ] Done
@@ -256,7 +273,9 @@ questions: 15
 > - **C.** Facial artery
 > - **D.** Vertebral artery
 
-> [!success]- Answer: A. Internal maxillary artery
+> [!success]- Show answer
+> **Answer: A. Internal maxillary artery**
+>
 > External carotid angiography and polyvinyl alcohol particle embolization of left nasopharyngeal tumor via distal internal maxillary artery.
 >
 > Juvenile nasopharyngeal angiofibromas (JNA) are a rare benign but locally aggressive vascular tumor. Juvenile nasopharyngeal angiofibromas occur almost exclusively in males and usually in adolescence. They account for only 0.5% of all head and neck tumors but are the most common of benign nasopharyngeal neoplasms. The presentation is typically with obstructive symptoms, epistaxis, and chronic otomastoiditis because of obstruction of the Eustachian tube.
@@ -284,7 +303,9 @@ questions: 15
 > - **C.** Tracheomalacia
 > - **D.** Esophageal stenosis
 
-> [!success]- Answer: A. Pulmonary artery sling
+> [!success]- Show answer
+> **Answer: A. Pulmonary artery sling**
+>
 > A pulmonary artery sling causes an anterior impression on the esophagus (arrow) and a posterior impression on the trachea because of the left pulmonary artery passing between the trachea and esophagus (arrow in B). The left pulmonary artery arises from the posterior aspect of the right pulmonary artery. This condition occurs because of the obliteration of the primitive left sixth aortic arch.
 >
 > A right arch with an aberrant left subclavian artery would produce a posterior impression on the esophagus, not an anterior impression.
@@ -314,7 +335,9 @@ questions: 15
 > - **C.** High carina at the level of T3
 > - **D.** Tracheal bronchus
 
-> [!success]- Answer: B. Low carina at the level of T6
+> [!success]- Show answer
+> **Answer: B. Low carina at the level of T6**
+>
 > A type II pulmonary artery sling is characterized by a low position of the carina at the level of T6. A type II pulmonary artery sling is associated with long-segment tracheal stenosis, a T-shaped carina, and a bridging bronchus.
 >
 > Types of Pulmonary Artery Slings
@@ -346,7 +369,9 @@ questions: 15
 > - **C.** Normal left aortic arch
 > - **D.** Circumflex aortic arch
 
-> [!success]- Answer: D. Circumflex aortic arch
+> [!success]- Show answer
+> **Answer: D. Circumflex aortic arch**
+>
 > A circumflex aortic arch is when the aorta passes to the left the trachea but courses posteriorly to the trachea and esophagus when becoming the descending aorta. This is most often associated with an anomalous right subclavian artery, but a normal branching pattern can be seen.
 >
 > ![[PEDS Blumer1e-ch006-image015a.jpg]]
@@ -372,7 +397,9 @@ questions: 15
 > - **C.** No, the ligamentum is on the contralateral side and does complete the vascular ring.
 > - **D.** No, there is no vessel passing adjacent to the trachea and esophagus to complete the vascular ring.
 
-> [!success]- Answer: A. Yes, the vascular ring is completed by the ligamentum.
+> [!success]- Show answer
+> **Answer: A. Yes, the vascular ring is completed by the ligamentum.**
+>
 > A circumflex aortic arch always forms a vascular ring. The ring is completed by the right ductus or ligamentum connecting the descending aorta to the pulmonary artery. The ligamentum cannot be visualized on imaging.
 >
 > > [!quote]- References
@@ -392,7 +419,9 @@ questions: 15
 > - **C.** Right dominant double aortic arch is usually an isolated anomaly.
 > - **D.** Left dominant double aortic arch is commonly associated with congenital heart disease.
 
-> [!success]- Answer: C. Right dominant double aortic arch is usually an isolated anomaly.
+> [!success]- Show answer
+> **Answer: C. Right dominant double aortic arch is usually an isolated anomaly.**
+>
 > A double aortic arch, whether right dominant, codominant, or left dominant, is usually an isolated anomaly.
 >
 > ![[PEDS Blumer1e-ch006-untbl003.jpg]]

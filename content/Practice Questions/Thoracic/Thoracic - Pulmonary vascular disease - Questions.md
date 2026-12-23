@@ -12,7 +12,7 @@ questions: 3
 **3 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -29,7 +29,9 @@ questions: 3
 > - **B.** Pulmonary edema due to mitral regurgitation C Pulmonary hypertension due to left to right shunting
 > - **D.** Pulmonary hypertension due to idiopathic cause
 
-> [!success]- Answer A: C
+> [!success]- Show answer (part A)
+> **Answer: C**
+>
 > Frontal chest radiograph shows enlarged pulmonary artery contour along with increased flow suggesting of underlying left to right shunt. This is therefore most consistent with pulmonary hypertension with underlying atrial or ventricular septal defect.
 >
 > > [!quote]- References
@@ -43,7 +45,9 @@ questions: 3
 > - **A.** Observation B Stent
 > - **C.** Medical
 
-> [!success]- Answer B: B
+> [!success]- Show answer (part B)
+> **Answer: B**
+>
 > Volume-rendered image shows markedly enlarged pulmonary artery compressing the origin/proximal left coronary artery. This can be treated with surgery or stenting, but given the high mortality of pulmonary hypertension patients for surgery, stenting is now an accepted treatment.
 >
 > > [!quote]- References
@@ -63,7 +67,9 @@ questions: 3
 > - **A.** Simple malformation
 > - **B.** Intermediate malformation C Complex malformation
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Simple malformations are ones that originate from 1 single segmental artery. Complex malformations are from multiple segmental feeding arteries. There is no intermediate malformation that has been described.
 >
 > > [!quote]- References
@@ -84,7 +90,9 @@ questions: 3
 > - **B.** Pulmonary artery thrombosis C Pulmonary vein stenosis
 > - **D.** Traumatic atrial septal defect
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Coronal reformat shows narrowing of the left superior pulmonary vein and abnormal left upper lobe airspace opacities. This is consistent with pulmonary vein stenosis post left atrial ablation with pulmonary venous infarct.
 >
 > > [!quote]- References

@@ -12,7 +12,7 @@ questions: 11
 **11 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 11
 > - **C.** Nephrectomy
 > - **D.** Observation
 
-> [!success]- Answer: B. Percutaneous nephrostomy
+> [!success]- Show answer
+> **Answer: B. Percutaneous nephrostomy**
+>
 > Percutaneous nephrostomy is the definitive treatment for patients with pyonephrosis. Pyonephrosis is characterized by urinary tract obstruction with superimposed infection. It can rapidly lead to sepsis and renal loss if not treated aggressively. The images demonstrate a dilated collecting system with echogenic filling defects. Filling defects alone are nonspecific (e.g., pus, blood, debris, cancer), so the history and ancillary laboratory findings are important to narrow the differential diagnosis.
 >
 > Antibiotics (Answer A) should be given prior to percutaneous nephrostomy catheter placement, and play a major role in the treatment of pyonephrosis, but will not relieve the obstruction; therefore, antibiotics are not the definitive management for this condition. Nephrectomy (Answer C) is unnecessarily morbid as a first-line treatment. Retrograde ureteral stenting is not generally preferred in the setting of a clinically unstable patient, but some data have shown that the complication rates of retrograde stent placement and antegrade nephrostomy catheter placement are actually similar in this setting.
@@ -52,7 +54,9 @@ questions: 11
 > - **C.** Percutaneous biopsy
 > - **D.** Adrenal vein sampling
 
-> [!success]- Answer: D. Adrenal vein sampling
+> [!success]- Show answer
+> **Answer: D. Adrenal vein sampling**
+>
 > The best next step is adrenal vein sampling. Biopsy and/or further imaging are not required. Patients over the age of 40 with suspected primary hyperaldosteronism and a unilateral adrenal nodule >1 cm should undergo adrenal vein sampling to determine whether the nodule visualized on CT is responsible or incidental. Because many patients over the age of 40 have nonfunctional adrenal nodules (i.e., an estimated 4% to 5% of patients over the age of 40 have an adrenal nodule of any type), the positive predictive value of an adrenal nodule in this population is low. In this setting, if CT alone is trusted and adrenal vein sampling is not used, as many as 40% to 50% of patients would be inappropriately managed (i.e., receive unneeded or wrong-site surgery, or fail to undergo needed surgery). This is a classic example of how positive predictive value varies depending on disease prevalence. In patients ≤40 years of age, the incidence of nonfunctional adrenal nodules is much less; therefore, in a patient ≤40 years of age with suspected primary hyperaldosteronism, presence of a unilateral adrenal nodule >1 cm is a sufficient indication for ipsilateral adrenalectomy without confirmation by adrenal vein sampling.
 >
 > > [!quote]- References
@@ -76,7 +80,9 @@ questions: 11
 > - **C.** Right: A single vein drains into the right renal vein; Left: A single vein drains into the IVC.
 > - **D.** Right: Three veins drain into the right renal vein; Left: Three veins drain into the IVC.
 
-> [!success]- Answer: A. Right: A single vein drains into the IVC; Left: A single vein drains into the left renal vein.
+> [!success]- Show answer
+> **Answer: A. Right: A single vein drains into the IVC; Left: A single vein drains into the left renal vein.**
+>
 > In most patients, a single right suprarenal vein drains into the IVC, and a single left suprarenal vein drains into the left renal vein. The images from the question demonstrate the normal position of adrenal vein sampling catheters within the suprarenal veins. Although the venous drainage is solitary, each adrenal gland typically is supplied by at least three small arteries (superior, middle, and inferior suprarenal arteries). Knowledge of adrenal venous anatomy is essential for performance of adrenal vein sampling. Because of the small size of the adrenal veins, the difficult angle of the right adrenal vein with the IVC, and the infrequent nature of these cases, adrenal vein sampling has a high failure rate when performed by inexperienced interventional radiologists.
 >
 > > [!quote]- References
@@ -96,7 +102,9 @@ questions: 11
 > - **C.** Bilateral uterine artery embolization should be performed.
 > - **D.** Bilateral uterine and gonadal artery embolization should be performed.
 
-> [!success]- Answer: D. Bilateral uterine and gonadal artery embolization should be performed.
+> [!success]- Show answer
+> **Answer: D. Bilateral uterine and gonadal artery embolization should be performed.**
+>
 > Large fibroids may receive collateral flow from enlarged, corkscrew-shaped ovarian (i.e., gonadal) arteries. When this finding is identified, if superselective embolization of the ovarian arteries is not performed in addition to embolization of the uterine arteries, the procedure will have a higher likelihood of treatment failure.
 >
 > Dilated ovarian arteries can be identified by their corkscrew-shaped appearance in the coronal plane. Both the right and left ovarian arteries typically arise from the abdominal aorta below the level of the renal arteries. Occasionally, one or more will arise from the renal arteries.
@@ -125,7 +133,9 @@ questions: 11
 > - **D.** Submucosal
 > - **E.** Subserosal
 
-> [!success]- Answer: D. Submucosal
+> [!success]- Show answer
+> **Answer: D. Submucosal**
+>
 > The images demonstrate a large heterogeneous fibroid within the posterior uterine fundus exerting broad mass effect upon the endometrial stripe consistent with a submucosal fibroid. Submucosal fibroids are associated with uterine bleeding and infertility. Removal or embolization of submucosal fibroids can reduce bleeding and improve fertility. There are seven major categories of uterine fibroids:
 >
 > ![[CR GU 7-21 ans.jpg]]
@@ -155,7 +165,9 @@ questions: 11
 > - **G.** G
 > - **H.** H
 
-> [!success]- Answer: F. F
+> [!success]- Show answer
+> **Answer: F. F**
+>
 > The transgluteal approach is a safe and effective route for access to deep pelvic structures. The following is a commentary on the labeled access arrows from the question:
 >
 > ![[CR GU 8-13 ans.jpg]]
@@ -183,7 +195,9 @@ questions: 11
 > - **C.** C
 > - **D.** D
 
-> [!success]- Answer: D. D
+> [!success]- Show answer
+> **Answer: D. D**
+>
 > Approach D is least likely to result in a complication. Both approach A and approach B traverse the sigmoid colon, and approach C traverses the groove for the deep inferior epigastric vasculature. This groove can be identified by the characteristic fat-containing “notch” along the undersurface of the rectus musculature. In addition to avoiding structures along the needle path, it is also important to ensure that the needle throw does not exit the far wall of the lymph node and enter the external iliac vasculature behind it. Careful planning can allow proper selection of needle size, throw length, and approach vector.
 >
 > > [!quote]- References
@@ -203,7 +217,9 @@ questions: 11
 > - **C.** Right IVC: right atrium; left IVC: left renal vein
 > - **D.** Right IVC: right renal vein; left IVC: left renal vein
 
-> [!success]- Answer: C. Right IVC: right atrium; left IVC: left renal vein
+> [!success]- Show answer
+> **Answer: C. Right IVC: right atrium; left IVC: left renal vein**
+>
 > Congenital variants of the IVC are varied and uncommon but are routinely seen on imaging studies of the abdomen and pelvis. “Duplicated” or “double” IVC results from persistence of the right and left supracardinal veins. In this condition, it is common for the right IVC to receive blood from the right common iliac vein and then drain into the right atrium, while the left IVC receives blood from the left common iliac vein and then drains into the left renal vein. This variant is clinically significant because failure to protect both sides of ingress in patients with DVT can lead to pulmonary embolism despite filter placement.
 >
 > > [!quote]- References
@@ -225,7 +241,9 @@ questions: 11
 > - **E.** Collecting system obstruction
 > - **F.** Colonic injury
 
-> [!success]- Answer: A. Hemorrhage
+> [!success]- Show answer
+> **Answer: A. Hemorrhage**
+>
 > The most common complication of percutaneous renal mass biopsy is hemorrhage. In fact, the majority of patients will experience some degree of hemorrhage, but this is typically self-limiting and of no clinical relevance. Persistent bleeding through the cannula often can be controlled percutaneously with stylet placement and/or use of a hemostatic slurry. Rarely, a pseudoaneurysm can develop that requires embolization.
 >
 > Other complications of percutaneous renal mass biopsy are rare (e.g., needle track seeding [Answer B], infection [Answer C], pneumothorax [Answer D], collecting system obstruction [Answer E, usually from clot formation], damage to adjacent viscera [Answer F]).
@@ -251,7 +269,9 @@ questions: 11
 > - **E.** Angle C with a 1-cm throw length
 > - **F.** Angle C with a 2-cm throw length
 
-> [!success]- Answer: E. Angle C with a 1-cm throw length
+> [!success]- Show answer
+> **Answer: E. Angle C with a 1-cm throw length**
+>
 > The best approach is Angle C using a 1-cm throw length. Unlike the liver, in which it is often prudent to include normal parenchyma between the capsular entry site and the target, it is usually best with renal mass biopsies to enter the mass transgressing as little normal parenchyma as possible (or if possible, none at all). The bleeding risk of renal mass biopsy goes up with the length of normal parenchymal transgression and the depth of entry into the hilum. Using a throw length of the same size as the mass (2.0 cm) along Angle C (Answer F) would very likely breach the far wall of the mass and risk damage to the renal hilum.
 >
 > > [!quote]- References
@@ -271,7 +291,9 @@ questions: 11
 > - **C.** INR < 1.5
 > - **D.** INR < 1.3
 
-> [!success]- Answer: C. INR < 1.5
+> [!success]- Show answer
+> **Answer: C. INR < 1.5**
+>
 > A renal biopsy is considered by the Society of International Radiology (SIR) to be a procedure with a “significant risk” of bleeding; therefore, the recommended INR target for an elective renal biopsy is <1.5.
 >
 > The SIR released consensus guidelines in 2012 for the periprocedural management of coagulation status and hemostasis risk in patients subjected to percutaneous image-guided procedures. All image-guided percutaneous procedures were stratified into three general categories of risk: (1) low bleeding risk (e.g., thoracentesis, catheter exchange), (2) moderate bleeding risk (e.g., core liver biopsy, drain placement), and (3) significant bleeding risk (e.g., core renal biopsy, TIPS placement). General management recommendations were provided for each category, with the caveat that clinical factors may influence decision making (e.g., an emergent procedure, a patient with multiple comorbidities, use of hemostatic agents). The SIR management recommendations for each category of risk are shown below:

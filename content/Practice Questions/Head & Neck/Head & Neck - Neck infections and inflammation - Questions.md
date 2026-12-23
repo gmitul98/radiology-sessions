@@ -12,7 +12,7 @@ questions: 3
 **3 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 3
 > - **C.** The abnormality most commonly arises from penetrating trauma.
 > - **D.** The presence of an enhancing wall does not differentiate this from an effusion.
 
-> [!success]- Answer: A. The abnormality can potentially extend into the mediastinum via the danger space.
+> [!success]- Show answer
+> **Answer: A. The abnormality can potentially extend into the mediastinum via the danger space.**
+>
 > The abnormality can potentially extend into the mediastinum via the danger space.
 >
 > ![[CR NEURO 13-5 ans.jpg]]
@@ -56,7 +58,9 @@ questions: 3
 > - **C.** MRI of the neck
 > - **D.** Treatment with NSAIDs
 
-> [!success]- Answer: D. Treatment with NSAIDs
+> [!success]- Show answer
+> **Answer: D. Treatment with NSAIDs**
+>
 > Treatment with NSAIDs.
 >
 > ![[CR NEURO 13-6 ans.jpg]]
@@ -84,7 +88,9 @@ questions: 3
 > - **C.** CT of the chest
 > - **D.** Treatment with oral antibiotics
 
-> [!success]- Answer: C. CT of the chest
+> [!success]- Show answer
+> **Answer: C. CT of the chest**
+>
 > CT of the chest.
 >
 > ![[CR NEURO 13-7 ans.jpg]]

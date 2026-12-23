@@ -12,7 +12,7 @@ questions: 9
 **9 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 9
 > - **C.** Pyelonephritis
 > - **D.** Recent exposure to gadolinium-based contrast material
 
-> [!success]- Answer: B. Acute tubular necrosis
+> [!success]- Show answer
+> **Answer: B. Acute tubular necrosis**
+>
 > The images demonstrate contrast material in the kidneys (corticomedullary phase), gallbladder (vicarious excretion), and bowel (oral contrast material), but no contrast material within the vasculature or other upper abdominal viscera. This suggests recent exposure to intravascular contrast material that is being abnormally retained within the kidneys (i.e., bilateral delayed nephrograms). The most common antecedent history in this context is a recent contrast-enhanced CT or coronary angiogram in the setting of hypotension. The generic differential diagnosis for a delayed nephrogram can be oversimplified as follows:
 >
 > “Blood in”: renal artery stenosis/thrombosis/laceration “Blood out”: renal vein thrombosis “Urine in”: acute tubular necrosis, pyelonephritis, glomerulonephritis “Urine out”: collecting system obstruction
@@ -53,7 +55,9 @@ questions: 9
 >
 > A. B. C. D.
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The four images depict ostial renal artery stenosis secondary to atherosclerotic disease (Answer A), fibromuscular dysplasia (Answer B), a distal renal artery aneurysm (Answer C), and long-segment renal artery occlusion (Answer D). Of these, the option treated most often with balloon angioplasty alone is fibromuscular dysplasia. Stent placement is generally only indicated for renal artery fibromuscular dysplasia if angioplasty alone fails or for the treatment of iatrogenic renal artery dissection occurring during angioplasty. In contradistinction, stent placement is typical for ostial stenosis secondary to atherosclerotic disease (Answer A). Angioplasty is not indicated for the treatment of renal artery aneurysms (Answer C) or long-segment renal artery occlusions (Answer D).
 >
 > > [!quote]- References
@@ -75,7 +79,9 @@ questions: 9
 > - **C.** Absent nephrogram
 > - **D.** Dense nephrogram
 
-> [!success]- Answer: B. Delayed nephrogram
+> [!success]- Show answer
+> **Answer: B. Delayed nephrogram**
+>
 > The left kidney exhibits a delayed nephrogram (Answer B). Specifically, the left kidney is in the corticomedullary phase and the right kidney is in the nephrographic/early pyelographic phase. In general, when one kidney (or a portion of a kidney) is in a different phase than the other kidney (or the rest of the ipsilateral kidney), the earlier-phase parenchyma is the abnormal parenchyma (i.e., delayed).
 >
 > A striated nephrogram (Answer A) differs from corticomedullary phase imaging by the presence of alternating low-attenuation bands extending through the cortex. In the image from the question, the low-attenuation regions are medullary pyramids.
@@ -124,7 +130,9 @@ questions: 9
 > - **D.** Observation
 > - **E.** Surgery
 
-> [!success]- Answer: C. Embolization
+> [!success]- Show answer
+> **Answer: C. Embolization**
+>
 > The images demonstrate active extravasation of contrast material from the lateral inferior left kidney. The appropriate next step is selective embolization (Answer C). Stent placement (Answer A), angioplasty (Answer B), and observation (Answer D) are not indicated. Surgery (Answer E) is not needed to treat this finding because the interventional radiologist has clear access to the bleeding vessel (as indicated by the images).
 >
 > > [!quote]- References
@@ -152,7 +160,9 @@ questions: 9
 > - **C.** Global delayed nephrogram with collecting system dilation and urothelial enhancement
 > - **D.** Wedge-shaped focal delayed nephrogram with a thin enhancing capsular rim
 
-> [!success]- Answer: D. Wedge-shaped focal delayed nephrogram with a thin enhancing capsular rim
+> [!success]- Show answer
+> **Answer: D. Wedge-shaped focal delayed nephrogram with a thin enhancing capsular rim**
+>
 > Renal infarction, mediated by arterial (most common) or venous compromise, often presents as sharply defined wedge-shaped regions of delayed contrast material transit in the kidney (i.e., focal delayed nephrogram[s]). The appearance will vary depending on the location of the insult (proximal renal artery and distal renal vein compromise will result in global infarction, while peripheral arterial and/or venous compromise will result in regional infarction). The differential diagnosis for peripherally based wedge-shaped foci of delayed excretion (i.e., “striated nephrogram”) includes pyelonephritis, vasculitis, embolic disease, and other causes of renal infarction (both arterial and venous).
 >
 > Presence of a “cortical rim sign” (a thin rim of enhancing cortical tissue overlying the infarcted area) indicates that ischemia is the most likely etiology (Answer D). It takes between 8 hours and several days for the “cortical rim sign” to develop, and it is not pathognomonic for ischemia: it also can be seen with severe acute tubular necrosis (which is usually global and bilateral).
@@ -177,7 +187,9 @@ questions: 9
 > - **D.** Polycythemia vera
 > - **E.** Recurrent nephrolithiasis
 
-> [!success]- Answer: D. Polycythemia vera
+> [!success]- Show answer
+> **Answer: D. Polycythemia vera**
+>
 > The image demonstrates renal vein thrombosis with extensive venous infarction of the right kidney and a cortical rim sign. Renal vein thrombosis is more common in patients with hypercoagulable states, including malignancy, factor V Leiden, polycythemia vera (Answer D), and others. Bland renal vein thrombus is differentiated from neoplastic renal vein thrombus (e.g., renal cell carcinoma) by the absence of (bland) or presence of (neoplastic) enhancement or vasculature within the thrombotic material. The cortical rim sign can be seen in the setting of arterial and venous infarction (regional or global depending on the site[s] of thrombosis), as well as rarely acute tubular necrosis (global and bilateral).
 >
 > > [!quote]- References
@@ -199,7 +211,9 @@ questions: 9
 > - **E.** Pyelographic, corticomedullary, nephrographic
 > - **F.** Pyelographic, nephrographic, corticomedullary
 
-> [!success]- Answer: A. Corticomedullary, nephrographic, pyelographic
+> [!success]- Show answer
+> **Answer: A. Corticomedullary, nephrographic, pyelographic**
+>
 > The normal progression of contrast material uptake and excretion from the kidneys is as follows: unenhanced (prior to contrast material uptake), arterial (20 to 25 seconds postcontrast), corticomedullary (25 to 80 seconds postcontrast), nephrographic (90 to 110 seconds postcontrast), pyelographic (starting ~3 minutes postcontrast and continuing for many minutes). The pyelographic phase is sometimes also referred to as the excretory phase.
 >
 > The corticomedullary phase is most commonly imaged during routine “portal venous” phase acquisitions that are timed to optimize liver imaging. The nephrographic phase is targeted for renal mass evaluation because the homogeneous appearance of the kidneys in this phase renders it more sensitive for the detection of renal masses than the corticomedullary phase. The pyelographic phase is obtained to evaluate for abnormalities of the collecting system. Although the pyelographic phase begins earlier, most pyelographic phase images are obtained 10 to 15 minutes after contrast material administration to maximize distention of the collecting systems and minimize residual renal parenchymal uptake.
@@ -227,7 +241,9 @@ questions: 9
 > - **C.** Tumor thrombus is central and bland thrombus is peripheral.
 > - **D.** Tumor thrombus is mobile and bland thrombus is not.
 
-> [!success]- Answer: B. Tumor thrombus has a systolic waveform and bland thrombus does not.
+> [!success]- Show answer
+> **Answer: B. Tumor thrombus has a systolic waveform and bland thrombus does not.**
+>
 > The most specific feature for tumor thrombus is presence of vasculature within the thrombus. This can be identified on ultrasound as color flow or, more specifically, presence of an arterial spectral Doppler waveform within the vein. Barring artifacts, arterial spectral Doppler waveforms do not exist in veins unless there is neovascularity or an arteriovenous fistula. A venous spectral waveform is less specific because it could result from normal venous flow around the margins of the thrombus. On CT and MR, vasculature within the thrombus is confirmed with enhancement of the thrombus. Other features, including the size of the thrombus, its echogenicity or attenuation (Answer A), its location (Answer C), and its mobility (Answer D) are not reliable indicators. Tumor thrombus can expand the vein lumen to a greater degree than bland thrombus, but there is overlap in this presentation because acute bland thrombus is also expansile.
 >
 > > [!quote]- References
@@ -249,7 +265,9 @@ questions: 9
 > - **C.** Pyelonephritis, antibiotic therapy
 > - **D.** Renal infarcts, angiography and/or echocardiography
 
-> [!success]- Answer: B. Renal contusions, conservative management
+> [!success]- Show answer
+> **Answer: B. Renal contusions, conservative management**
+>
 > The images demonstrate a striated right nephrogram in the setting of trauma indicating multifocal contusion and/or laceration. This should be managed conservatively because the vessels are uninjured, the hilum and collecting system are intact, and there is only a small hematoma in the perinephric space. Follow-up imaging performed 2 years later (below) reveals cortical scarring at each site of injury but an otherwise intact, functioning kidney.
 >
 > ![[CR GU 10-1 ans.jpg]]

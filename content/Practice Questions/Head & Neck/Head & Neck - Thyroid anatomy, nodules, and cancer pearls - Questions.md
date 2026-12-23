@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 1
 > - **C.** Thyroglossal duct cyst
 > - **D.** Laryngocele
 
-> [!success]- Answer: C. Thyroglossal duct cyst
+> [!success]- Show answer
+> **Answer: C. Thyroglossal duct cyst**
+>
 > Thyroglossal duct cyst.
 >
 > ![[CR NEURO 13-8 ans.jpg]]

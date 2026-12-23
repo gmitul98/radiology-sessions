@@ -12,7 +12,7 @@ questions: 25
 **25 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 25
 > - **C.** Mitral valve prolapse D Pericardial effusion
 > - **E.** Pericarditis
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The patient has a large pericardial effusion on the bright blood sequence. Normally, the pericardium is a thin sac composed of two layers enveloping the heart (an inner serous membrane and an outer fibrocollagenous layer). Normally, the pericardium contains 10 to 50 mL of an ultrafiltrate of plasma. If it contains a greater volume, it will cause a pericardial effusion.
 >
 > > [!quote]- References
@@ -47,7 +49,9 @@ questions: 25
 > - **C.** Lack of motion of the pericardial layers
 > - **D.** Low temporal resolution
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The pericardium normally measures up to 2 mm in systole and 1 mm in diastole; however, accurate measurement of the pericardium using MRI can be challenging. MRI has been shown to overestimate the pericardial thickness, which may be secondary to chemical shift artifact, spatial resolution limits, and motion of the pericardial layers.
 >
 > > [!quote]- References
@@ -68,7 +72,9 @@ questions: 25
 > - **C.** Pericardial lymphoma
 > - **E.** Pneumopericardium
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Primary pericardial tumors are uncommon. Pericardial lipomas have been reported to account for up to 10% of all primary pericardial neoplasms. The mass is of fat attenuation and is well encapsulated. Tumors are usually detected incidentally and are usually asymptomatic. In symptomatic patients, the tumor may lead to compression of the cardiac chambers.
 >
 > > [!quote]- References
@@ -91,7 +97,9 @@ questions: 25
 > - **C.** Restrictive physiology
 > - **D.** Systemic malignancy
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The mass is low in density, septated, and contains calcifications. These features are most characteristic of a pericardial lymphangioma. There are no areas of nodularity or enhancement in the mass, indicating it is not due to a primary cardiac malignancy or metastatic disease. Pericardial lymphangiomas are uncommon primary tumors that may extend into the mediastinum and may compress cardiac or adjacent mediastinal structures leading to respiratory distress or altered cardiac function.
 >
 > > [!quote]- References
@@ -114,7 +122,9 @@ questions: 25
 > - **C.** Pericardial effusion
 > - **D.** Pericardial metastasis
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > The image shows the pericardium is thickened (measuring >4 mm) along the lateral and inferior wall of the heart and is densely calcified. These findings are compatible with calcific pericarditis. Calcific pericarditis can be secondary to prior inflammation, infection (tuberculosis), connective tissue disease, radiation therapy, or uremia. The finding of calcifications can be associated with constrictive physiology.
 >
 > > [!quote]- References
@@ -127,7 +137,9 @@ questions: 25
 > - **C.** Normal-sized liver
 > - **D.** Rightward displaced interventricular septum
 
-> [!success]- Answer B: A
+> [!success]- Show answer (part B)
+> **Answer: A**
+>
 > Constrictive pericarditis can be associated with decrease in size of the right ventricle reduced right ventricular volume, dilation of the IVC and SVC, hepatomegaly, and ascites. The interventricular septum can be displaced toward the left ventricle or develop a sigmoid shape.
 >
 > > [!quote]- References
@@ -150,7 +162,9 @@ questions: 25
 > - **B.** Pericardial calcification C Separation of the epicardial and pericardial fat
 > - **D.** Widening of the mediastinum
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The patient has a large pericardial effusion. Radiography is not sensitive for the diagnosis of a pericardial effusion large effusions can be identified using several radiographic findings. The effusion is best visualized on the lateral view and is outlined by the epicardial and pericardial fat (“oreo-cookie sign”). Other findings suggestive of a pericardial effusion include a dilated cardiac silhouette and widening of the subcarinal angle.
 >
 > > [!quote]- References
@@ -172,7 +186,9 @@ questions: 25
 > - **C.** Intermediate signal on T1 images if it is simple D Most commonly located at the right cardiophrenic angle
 > - **E.** Septations on T2 images
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The image shows a mass at the right cardiophrenic angle that is most compatible with a pericardial cyst. Pericardial cysts are most commonly located at the right cardiophrenic angle, have increased T2 signal, lack septations, and have no enhancement. Pericardial cysts are formed during development of the pericardial sac and while most common at the right cardiophrenic angle can be located in the anterior and posterior mediastinum. Less commonly, pericardial cysts can cause compression or become infected.
 >
 > > [!quote]- References
@@ -194,7 +210,9 @@ questions: 25
 > - **D.** Pericardial effusion
 > - **E.** Pericardial lymphangioma
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The image shows a large pericardial effusion with septations and nodular enhancement of the pericardium, compatible with a malignant pericardial effusion. Irregular and nodular pericardial thickening and enlarged mediastinal lymph nodes increase the specificity when diagnosing a malignant pericardial effusion. Fluid-based sampling and cytology are used to confirm the diagnosis of a malignant pericardial effusion.
 >
 > > [!quote]- References
@@ -215,7 +233,9 @@ questions: 25
 > - **B.** CABG C Pericardectomy
 > - **D.** Radiation therapy
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The patient has a thickened and enhancing pericardium and a hematoma indicating underlying constrictive pericarditis. The patient underwent a pericardiectomy. A pericardiectomy can be performed via either a median sternotomy or anterolateral thoracotomy. A pericardiectomy is performed as definitive treatment for constrictive pericarditis. During the procedure, the pericardium is removed to the greatest extent possible. However, despite the procedural success, hemodynamics may not return to their baseline state.
 >
 > > [!quote]- References
@@ -236,7 +256,9 @@ questions: 25
 > - **B.** Mild disease
 > - **C.** Fatty proliferation D Increased neovascularization
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The patient has pericarditis with a thickened pericardium and late gadolinium enhancement. The presence of late gadolinium enhancement in pericarditis is associated with increased inflammation, neovascularization, proliferation of fibroblasts, and granulation tissue indicating ongoing inflammation. Patients without late gadolinium enhancement but a thickened pericardium are more likely to have mild or absent inflammation.
 >
 > > [!quote]- References
@@ -257,7 +279,9 @@ questions: 25
 > - **C.** A decrease in right ventricular pressure causes the shift toward the left ventricle.
 > - **D.** Increased venous return has no impact on ventricular interdependence.
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The principle of ventricular interdependence defines how an increase in volume of one ventricle causes a decreased volume in the opposite ventricle. The septal bounce is characterized by movement of the interventricular septum initially toward the left ventricle and subsequently away from the left ventricle during early diastole. During early diastole, since right ventricular filling occurs before left ventricular filling, the increased right ventricular volume will shift the septum toward the left. This will reverse as the left ventricle subsequently fills increased venous return, which occurs during inspiration, will increase the septal bounce.
 >
 > > [!quote]- References
@@ -281,7 +305,9 @@ questions: 25
 > - **C.** Pneumothorax D Pneumopericardium
 > - **E.** Pneumoperitoneum
 
-> [!success]- Answer A: D
+> [!success]- Show answer (part A)
+> **Answer: D**
+>
 > The patient has extensive pneumopericardium with air between the pericardium and right atrium and ventricle. Pneumopericardium can be secondary to trauma (blunt or penetrating), postoperative, infectious, or a fistula. If the air is extensive it can cause tamponade physiology.
 >
 > > [!quote]- References
@@ -294,7 +320,9 @@ questions: 25
 > - **B.** Hypertension C Elevated jugular venous distension
 > - **D.** Decrease in systolic blood pressure
 
-> [!success]- Answer B: C
+> [!success]- Show answer (part B)
+> **Answer: C**
+>
 > Patients with cardiac tamponade physiology will have dyspnea, tachycardia, and elevated jugular venous pressure. Several other clinical finding complexes have also been reported which include: Beck triad—hypotension, elevated jugular venous pressure, and decreased heart sounds Pulsus paradoxus—decrease (by more than 12 mm Hg) in the systolic blood pressure during inspiration Kussmaul sign—increase in venous distension and pressure during inspiration
 >
 > > [!quote]- References
@@ -313,7 +341,9 @@ questions: 25
 > - **C.** It is performed when the pericardium is compliant.
 > - **D.** A tube will remain in place when draining is <200 mL/24 h.
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > A pericardial window is performed either for diagnosis or for therapy to drain pericardial fluid. The procedure is performed by placing a drain after a small amount of the pericardium has been removed, usually via a subxiphoid approach. Indications include symptomatic or asymptomatic simple pericardial effusions, chylous effusions, purulent effusions, delayed hemopericardium, or reaccumulating effusions. Concomitant surgery requiring a sternotomy and full pericardiectomy is a contraindication to a pericardial window.
 >
 > > [!quote]- References
@@ -333,7 +363,9 @@ questions: 25
 > - **C.** Thickened pericardium
 > - **D.** Abnormal myocardium
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Constrictive pericarditis and restrictive cardiomyopathy may have overlapping clinical findings, which include normal to near-normal systolic function and diastolic dysfunction. Imaging will have a key role in the diagnosis allowing the clinician to distinguish between a thickened and enhancing pericardium in pericarditis and abnormal myocardium with late gadolinium enhancement in restrictive cardiomyopathy.
 >
 > > [!quote]- References
@@ -354,7 +386,9 @@ questions: 25
 > - **C.** Delta wave
 > - **D.** Q waves
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > EKG changes in pericarditis include upward, concave ST elevation and PR segment depression. The ST elevation reflects underlying epicardial inflammation and along with the PR depression occurs early in the disease process. Over time, the ST and PR segments will return to normal and may lead to T-wave inversion, which can normalize. Delta waves are associated with Wolff-Parkinson white syndrome, while Q waves are associated with prior myocardial infarction.
 >
 > > [!quote]- References
@@ -375,7 +409,9 @@ questions: 25
 > - **C.** Pericardial metastasis
 > - **D.** Pneumopericardium
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Hemopericardium is the accumulation of blood in the pericardial sac. Hemopericardium can be secondary to aneurysm rupture, trauma (blunt or penetrating), dissection, anticoagulation, or iatrogenic. It can lead to cardiac tamponade if the volume of blood accumulates rapidly leading to cardiovascular compromise.
 >
 > > [!quote]- References
@@ -396,7 +432,9 @@ questions: 25
 > - **C.** Primary pericardial origin
 > - **D.** Direct seeding of a biopsy tract
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Cardiac metastases can involve the heart via hematogenous or lymphatic pathways and usually occur late in the disease process. Lymphatic pathways lead to pericardial involvement while pericardial pathways lead to cardiac involvement. Lung cancer (most common), breast cancer, lymphoma, and melanoma are the tumors that lead to cardiac metastasis and typically involve the pericardium.
 >
 > > [!quote]- References
@@ -420,7 +458,9 @@ questions: 25
 > - **D.** Medication
 > - **E.** Idiopathic
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > The image shows a mass in the free wall of the right ventricle with a pericardial effusion secondary to cardiac metastasis. The diagnosis can be confirmed via pericardiocentesis. The effusion can be treated with a pericardial window, radiation treatment, or infusion of a sclerotic agent.
 >
 > > [!quote]- References
@@ -434,7 +474,9 @@ questions: 25
 > - **C.** 70% to 80% D 80% to 90%
 > - **E.** 90% to 100%
 
-> [!success]- Answer B: D
+> [!success]- Show answer (part B)
+> **Answer: D**
+>
 > Malignant pericardial effusions can be diagnosed via pericardiocentesis. Cytology studies are positive in 80 to 90% of patients with malignant pericardial effusions. The finding of a malignant effusion can be associated with decreased survival.
 >
 > > [!quote]- References
@@ -455,7 +497,9 @@ questions: 25
 > - **C.** Ventricular dyssynchrony
 > - **D.** Ventricular compliance
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > If the pericardial fluid accumulates rapidly, a volume of 100 can lead to pericardial pressure increasing by >30 mmHg. The sudden rise in pressure is secondary to decreased pericardial compliance. The reduced compliance results in a decreased ability of the pericardium to stretch and respond to the increased volume.
 >
 > > [!quote]- References
@@ -474,7 +518,9 @@ questions: 25
 > - **C.** Metastatic disease
 > - **D.** Prior inflammation
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Increased epicardial fat deposition (fat between the heart and visceral pericardium) has been suggested to contribute to coronary artery disease, increased coronary plaque burden, adverse cardiac events and atrial fibrillation.
 >
 > > [!quote]- References
@@ -495,7 +541,9 @@ questions: 25
 > - **C.** CT is more accurate to measure changes in SVC waveforms.
 > - **D.** CT is more accurate to evaluate restricted pericardial movement.
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > CT is more accurate than MR to identify pericardial thickening and pericardial enhancement in patients with suspected pericarditis. MRI can better identify delayed pericardial enhancement, restricted movement of the pericardium and changes in waveforms in vessels.
 >
 > > [!quote]- References
@@ -518,7 +566,9 @@ questions: 25
 > - **C.** 6 mm
 > - **D.** 7 mm
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The normal pericardium will measure <4 mm on CT and will usually measure between 1 and 2 mm. A thickened pericardium can be suggestive of acute pericarditis; however, this should be confirmed with clinical findings and late gadolinium enhancement on MRI to confirm the diagnosis of acute pericarditis.
 >
 > > [!quote]- References
@@ -539,7 +589,9 @@ questions: 25
 > - **C.** Hemorrhagic pericardial effusion
 > - **D.** Pericardial metastasis
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Epipericardial fat necrosis is a self-limited cause of acute chest pain. It is an uncommon cause of pain, and can be associated with mass adjacent to the pericardium on CT. The image will show infiltrated/necrotic fat. The mass may be mistaken for a diaphragmatic hernia, fat containing thymic tumor or sarcoma or a lipoma.
 >
 > > [!quote]- References
@@ -560,7 +612,9 @@ questions: 25
 > - **B.** Fluid signal
 > - **C.** Defined borders D Septations
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The balanced steady state free precession image shows a septated pericardial mass. The septations indicate that the mass is not a simple pericardial cyst. Balanced steady state free precessions sequences have both fat and fluid weighing.
 >
 > > [!quote]- References
@@ -581,7 +635,9 @@ questions: 25
 > - **C.** Mitral and tricuspid valve repair
 > - **D.** Ventricular assist device
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The radiograph demonstrates sternotomy from cardiac surgery and well-circumscribed areas of lucency in the region of the ventricles, which correlate with the ventricular bellows of a total artificial heart. Prosthetic valves are also observed, which are anastomosed to the native atria. The total artificial heart (TAH) is a biventricular mechanical assist device that is implanted following definitive explantation of the patients failing ventricles. The duration of implantation varies depending on a particular patient's medical condition and the eventual availability of a human heart for orthotopic transplantation. Contraindications for implantation included chronic cardiac cachexia, advanced physiologic age, chronic failure of end organs incompatible with recovery, anticipated to be impossible to recover to transplant candidate status, and judged to have inadequate mediastinal size for the TAH. Chest radiography is routinely used immediately after TAH implantation, during hospitalization, and until the time of orthotopic transplant to assess the device and monitor for complications. Similar to the case presented here, four mechanical valves are positioned in nonanatomic locations. Air-filled right and left ventricular spaces may mimic the appearance of intracavitary air, pneumomediastinum, pneumopericardium, and abscess. The TAH is associated with a low but significant risk of thrombosis. As soon as hemostasis allows it, patients need to be placed on a stringent anticoagulation regimen. Postoperative hemothorax or hemomediastinum also occurs in a high percentage of TAH recipients. The need for anticoagulation also increases risk for extrathoracic hemorrhage, including subarachnoid or spontaneous retroperitoneal hemorrhage.
 >
 > > [!quote]- References

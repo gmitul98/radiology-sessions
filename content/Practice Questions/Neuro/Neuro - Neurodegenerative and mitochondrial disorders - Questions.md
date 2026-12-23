@@ -12,7 +12,7 @@ questions: 7
 **7 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 7
 > - **C.** Inferior cerebellar peduncle and lateral fossa of the medulla
 > - **D.** Pyramid and fascicles of hypoglossal nerve
 
-> [!success]- Answer A: A. Retroolivary sulcus and preolivary medullary sulcus
+> [!success]- Show answer (part A)
+> **Answer: A. Retroolivary sulcus and preolivary medullary sulcus**
+>
 > Retroolivary sulcus and preolivary medullary sulcus. The pathology is located in inferior olivary nucleus, which is bordered by preolivary sulcus (12th nerve emerges from this sulcus) and retro-olivary sulcus (9, 10, and 11 nerve fibers are in this sulcus).
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 7
 > - **C.** Hypertrophic olivary degeneration
 > - **D.** Medullary infarction
 
-> [!success]- Answer B: C. Hypertrophic olivary degeneration
+> [!success]- Show answer (part B)
+> **Answer: C. Hypertrophic olivary degeneration**
+>
 > Hypertrophic olivary degeneration. Location is the key for diagnosis. Search for a causative lesion in Guillain-Mollaret triangle shows signal abnormality in contralateral dentate nucleus (probably representing gliosis).
 >
 > ![[CR NEURO 6-2b ans.jpg]]
@@ -82,7 +86,9 @@ questions: 7
 > - **D.** MELAS
 > - **E.** Alexander disease
 
-> [!success]- Answer: D. MELAS
+> [!success]- Show answer
+> **Answer: D. MELAS**
+>
 > MELAS. Mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes.
 >
 > ![[CR NEURO 6-5 ans.jpg]]
@@ -119,7 +125,9 @@ questions: 7
 > - **D.** MELAS
 > - **E.** Alexander disease
 
-> [!success]- Answer: E. Alexander disease
+> [!success]- Show answer
+> **Answer: E. Alexander disease**
+>
 > Alexander disease.
 >
 > ![[CR NEURO 6-8 ans.jpg]]
@@ -159,7 +167,9 @@ questions: 7
 > - **C.** Alexander disease
 > - **D.** Canavan disease
 
-> [!success]- Answer A: B. PKAN (pantothenate kinase–associated neurodegeneration also known as Hallervorden-Spatz syndrome)
+> [!success]- Show answer (part A)
+> **Answer: B. PKAN (pantothenate kinase–associated neurodegeneration also known as Hallervorden-Spatz syndrome)**
+>
 > PKAN (pantothenate kinase-associated neurodegeneration also known as Hallervorden-Spatz syndrome).
 
 > [!question] Part B
@@ -170,7 +180,9 @@ questions: 7
 > - **C.** Deposition of iron
 > - **D.** Deposition of copper
 
-> [!success]- Answer B: C. Deposition of iron
+> [!success]- Show answer (part B)
+> **Answer: C. Deposition of iron**
+>
 > Deposition of iron.
 >
 > ![[CR NEURO 6-10b ans.jpg]]
@@ -200,7 +212,9 @@ questions: 7
 > - **C.** Panda sign
 > - **D.** Lemon sign
 
-> [!success]- Answer A: B. Hummingbird sign
+> [!success]- Show answer (part A)
+> **Answer: B. Hummingbird sign**
+>
 > Hummingbird sign.
 
 > [!question] Part B
@@ -211,7 +225,9 @@ questions: 7
 > - **C.** Seen in patients with progressive supranuclear palsy
 > - **D.** Imaging findings are highly specific for the disease.
 
-> [!success]- Answer B: C. Seen in patients with progressive supranuclear palsy
+> [!success]- Show answer (part B)
+> **Answer: C. Seen in patients with progressive supranuclear palsy**
+>
 > Seen in patients with progressive supranuclear palsy.
 >
 > ![[CR NEURO 6-13b ans.jpg]]
@@ -251,7 +267,9 @@ questions: 7
 > - **C.** Medial longitudinal fasciculus
 > - **D.** Medial lemniscus
 
-> [!success]- Answer A: B. Corticospinal tract
+> [!success]- Show answer (part A)
+> **Answer: B. Corticospinal tract**
+>
 > Corticospinal tract.
 
 > [!question] Part B
@@ -262,7 +280,9 @@ questions: 7
 > - **C.** Conventional MR imaging is very sensitive in diagnosis.
 > - **D.** Corticospinal signal intensity changes correlate with clinical symptoms.
 
-> [!success]- Answer B: A. Death occurs due to respiratory failure.
+> [!success]- Show answer (part B)
+> **Answer: A. Death occurs due to respiratory failure.**
+>
 > Death occurs due to respiratory failure.
 >
 > ![[CR NEURO 6-16b ans.jpg]]
@@ -294,7 +314,9 @@ questions: 7
 > - **C.** Vascular dementia
 > - **D.** Frontotemporal lobar degeneration
 
-> [!success]- Answer: C. Vascular dementia
+> [!success]- Show answer
+> **Answer: C. Vascular dementia**
+>
 > Vascular dementia.
 >
 > ![[CR NEURO 6-17 ans.jpg]]

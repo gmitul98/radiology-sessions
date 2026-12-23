@@ -12,7 +12,7 @@ questions: 19
 **19 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 19
 > - **C.** Multiple cranial neuropathies
 > - **D.** Refractory seizures
 
-> [!success]- Answer A: C. Multiple cranial neuropathies
+> [!success]- Show answer (part A)
+> **Answer: C. Multiple cranial neuropathies**
+>
 > Multiple cranial neuropathies. This is a case of Paget disease of the skull. Calvarial enlargement in these patients can result in multiple cranial nerve compressions simultaneously.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 19
 > - **C.** >90%
 > - **D.** None
 
-> [!success]- Answer B: A. <10%
+> [!success]- Show answer (part B)
+> **Answer: A. <10%**
+>
 > <10%. Sarcomatous transformation is rare but can be seen in <10% of patients. The risk is higher in patients with extensive skeletal involvement (5% to 10%) and <1% in patients with limited skeletal involvement.
 >
 > ![[CR NEURO 3-14b ans.jpg]]
@@ -81,7 +85,9 @@ questions: 19
 > - **C.** Recommend a bone scan.
 > - **D.** Recommend an FDG-PET.
 
-> [!success]- Answer A: B. A CT head without contrast
+> [!success]- Show answer (part A)
+> **Answer: B. A CT head without contrast**
+>
 > A CT head without contrast. Often, the best modality to evaluate a bony abnormality on MRI is a plain radiograph or CT. These are more sensitive to osseous detail compared to an MR. In this case, although the MRI appearance was relatively nonspecific, the CT appearance was classic for the diagnosis of fibrous dysplasia.
 
 > [!question] Part B
@@ -96,7 +102,9 @@ questions: 19
 > - **C.** Fibrous dysplasia
 > - **D.** Plasmacytoma
 
-> [!success]- Answer B: C. Fibrous dysplasia
+> [!success]- Show answer (part B)
+> **Answer: C. Fibrous dysplasia**
+>
 > Fibrous dysplasia.
 >
 > ![[CR NEURO 3-16b ans.jpg]]
@@ -129,7 +137,9 @@ questions: 19
 >
 > ![[CR NEURO 14-1.jpg]]
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > ![[CR NEURO 14-1 ans.jpg]]
 >
 > Discussion:
@@ -155,7 +165,9 @@ questions: 19
 > - **C.** Middle meatus
 > - **D.** Inferior meatus
 
-> [!success]- Answer: D. Inferior meatus
+> [!success]- Show answer
+> **Answer: D. Inferior meatus**
+>
 > Inferior meatus.
 >
 > Discussion: The nasolacrimal duct extends from the lacrimal sac to the inferolateral nasal cavity. In particular, tears drain into the inferior meatus, which is located lateral to the inferior turbinate. The frontal, anterior ethmoid, and maxillary sinuses drain into the middle meatus. The frontal sinuses drain into the frontoethmoid recess, while the sphenoid sinuses drain into the sphenoethmoid recess. The sphenoid and posterior ethmoid sinuses then collectively drain into the superior meatus.
@@ -177,7 +189,9 @@ questions: 19
 > - **C.** Cribriform plate asymmetry: optic nerve injury
 > - **D.** Retained Haller cell: persistently obstructed frontal sinus drainage
 
-> [!success]- Answer: B. Sphenoid sinus dehiscence: internal carotid artery injury
+> [!success]- Show answer
+> **Answer: B. Sphenoid sinus dehiscence: internal carotid artery injury**
+>
 > Sphenoid sinus dehiscence: internal carotid artery injury.
 >
 > Discussion: There are several important anatomical variants and acquired abnormalities that can compromise the success of endoscopic sinus surgery. Dehiscence of the lamina papyracea can be congenital or acquired through trauma and can predispose to intraorbital injury during surgery, particularly the medial rectus muscle. Depending on the location of a sphenoid sinus dehiscence, the internal carotid artery, optic nerve, and trigeminal nerve are potentially at risk of injury during surgery. An asymmetric, particularly a low-lying, cribriform plate can lead to an increased risk of injury of the olfactory apparatus or adjacent brain parenchyma or branches of the anterior cerebral artery. Haller cells are anterior ethmoid air cells that extend along the floor of the orbits, lateral to the sagittal plane of the lamina papyracea, and can contribute to obstruction of the infundibulum.
@@ -201,7 +215,9 @@ questions: 19
 > - **C.** Pott puffy tumor
 > - **D.** Mycetoma
 
-> [!success]- Answer: A. Acute invasive fungal rhinosinusitis
+> [!success]- Show answer
+> **Answer: A. Acute invasive fungal rhinosinusitis**
+>
 > Acute invasive fungal rhinosinusitis.
 >
 > ![[CR NEURO 14-4 ans.jpg]]
@@ -233,7 +249,9 @@ questions: 19
 > - **C.** Paget disease
 > - **D.** Fibrous dysplasia
 
-> [!success]- Answer: A. Osteoma
+> [!success]- Show answer
+> **Answer: A. Osteoma**
+>
 > Osteoma.
 >
 > ![[CR NEURO 14-5 ans.jpg]]
@@ -265,7 +283,9 @@ questions: 19
 > - **C.** Juvenile nasal angiofibroma
 > - **D.** Chondrosarcoma
 
-> [!success]- Answer: C. Juvenile nasal angiofibroma
+> [!success]- Show answer
+> **Answer: C. Juvenile nasal angiofibroma**
+>
 > Juvenile nasal angiofibroma.
 
 - [ ] Done
@@ -282,7 +302,9 @@ questions: 19
 > - **C.** It arises from foramen rotundum.
 > - **D.** It can erode bone.
 
-> [!success]- Answer: D. It can erode bone.
+> [!success]- Show answer
+> **Answer: D. It can erode bone.**
+>
 > It can erode bone.
 >
 > ![[CR NEURO 14-7 ans.jpg]]
@@ -320,7 +342,9 @@ questions: 19
 > - **C.** Esthesioneuroblastoma
 > - **D.** Inverted papilloma
 
-> [!success]- Answer: C. Esthesioneuroblastoma
+> [!success]- Show answer
+> **Answer: C. Esthesioneuroblastoma**
+>
 > Esthesioneuroblastoma.
 >
 > ![[CR NEURO 14-8 ans.jpg]]
@@ -354,7 +378,9 @@ questions: 19
 > - **C.** CT is better than MRI for differentiating between trapped secretions and tumor.
 > - **D.** Esthesioneuroblastoma arises from the sinonasal respiratory epithelium.
 
-> [!success]- Answer: B. Cysts on MRI along the intracranial margin of a sinonasal mass are highly suggestive of esthesioneuroblastoma.
+> [!success]- Show answer
+> **Answer: B. Cysts on MRI along the intracranial margin of a sinonasal mass are highly suggestive of esthesioneuroblastoma.**
+>
 > Cysts on MRI along the intracranial margin of a sinonasal mass are highly suggestive of esthesioneuroblastoma.
 >
 > Discussion: Please refer to answer 8.
@@ -373,7 +399,9 @@ questions: 19
 > - **C.** They generally do not have an intracranial connection.
 > - **D.** They commonly present with epistaxis.
 
-> [!success]- Answer: C. They generally do not have an intracranial connection.
+> [!success]- Show answer
+> **Answer: C. They generally do not have an intracranial connection.**
+>
 > They generally do not have an intracranial connection.
 >
 > Discussion: Nasal glial heterotopias are congenital anomalies consisting of ectopic cerebrospinal fluid and/or dysplastic brain tissue and therefore do not have a visible intracranial connection. The antiquated term nasal glioma is a misnomer, because these lesions are not neoplastic. They may be external, internal, or a combination of the two with respect to the nasal cavity and can cause nasal obstruction. The imaging features of nasal glial heterotopia vary based on the types of contents, but the contents typically do not enhance much at all.
@@ -397,7 +425,9 @@ questions: 19
 > - **C.** Pyriform aperture stenosis
 > - **D.** Foreign body
 
-> [!success]- Answer: A. Choanal atresia
+> [!success]- Show answer
+> **Answer: A. Choanal atresia**
+>
 > Choanal atresia.
 >
 > ![[CR NEURO 14-11 ans.jpg]]
@@ -425,7 +455,9 @@ questions: 19
 > - **C.** It is always symptomatic at birth.
 > - **D.** It can be associated with CHARGE syndrome.
 
-> [!success]- Answer: D. It can be associated with CHARGE syndrome.
+> [!success]- Show answer
+> **Answer: D. It can be associated with CHARGE syndrome.**
+>
 > It can be associated with CHARGE syndrome.
 >
 > Discussion: Please refer to answer 11.
@@ -444,7 +476,9 @@ questions: 19
 > - **C.** Intraosseous lipoma
 > - **D.** Fibrous dysplasia
 
-> [!success]- Answer: D. Fibrous dysplasia
+> [!success]- Show answer
+> **Answer: D. Fibrous dysplasia**
+>
 > Fibrous dysplasia.
 
 - [ ] Done
@@ -461,7 +495,9 @@ questions: 19
 > - **C.** Gardner syndrome
 > - **D.** Cowden syndrome
 
-> [!success]- Answer: A. McCune-Albright syndrome
+> [!success]- Show answer
+> **Answer: A. McCune-Albright syndrome**
+>
 > McCune-Albright syndrome.
 >
 > ![[CR NEURO 17-6 ans.jpg]]
@@ -491,7 +527,9 @@ questions: 19
 > - **C.** Bone scan
 > - **D.** MRI
 
-> [!success]- Answer: D. MRI
+> [!success]- Show answer
+> **Answer: D. MRI**
+>
 > MRI.
 >
 > ![[CR NEURO 17-7 ans.jpg]]
@@ -523,7 +561,9 @@ questions: 19
 > - **C.** Juvenile nasopharyngeal angiofibroma
 > - **D.** Rhabdomyosarcoma of the head and neck
 
-> [!success]- Answer: C. Juvenile nasopharyngeal angiofibroma
+> [!success]- Show answer
+> **Answer: C. Juvenile nasopharyngeal angiofibroma**
+>
 > Juvenile nasopharyngeal angiofibroma
 
 - [ ] Done
@@ -540,7 +580,9 @@ questions: 19
 > - **C.** Sphenopalatine foramen
 > - **D.** Vidian canal
 
-> [!success]- Answer: C. Sphenopalatine foramen
+> [!success]- Show answer
+> **Answer: C. Sphenopalatine foramen**
+>
 > Sphenopalatine foramen
 >
 > ![[CR NEURO 19-11 ans.jpg]]

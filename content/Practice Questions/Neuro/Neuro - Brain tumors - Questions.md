@@ -12,7 +12,7 @@ questions: 20
 **20 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 20
 > - **C.** Metastasis
 > - **D.** Primitive neuroectodermal tumor
 
-> [!success]- Answer A: B. Oligodendroglioma
+> [!success]- Show answer (part A)
+> **Answer: B. Oligodendroglioma**
+>
 > Oligodendroglioma. The most appropriate choice would be oligodendroglioma. A meningioma is typically an extra-axial dural-based lesion. A metastasis will be an appropriate differential possibility; however, a metastatic lesion of this size and in such a location is likely to incite more vasogenic edema (note that it is possible for a metastatic lesion to not incite large amount of vasogenic edema, typically when a lesion is present peripherally in the cortical or juxtacortical location).
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 20
 > - **C.** None or subtle enhancement on postcontrast MRI
 > - **D.** Intraventricular location
 
-> [!success]- Answer B: D. Intraventricular location
+> [!success]- Show answer (part B)
+> **Answer: D. Intraventricular location**
+>
 > Intraventricular location. The presence of an intraventricular oligodendroglioma is possible but rare, approximately 3% to 8%. These tumors when present have different imaging features compared to parenchymal oligodendrogliomas; for example, presence of enhancement, tumor blush on angiography, and high attenuation on CT relative to brain parenchyma are seen with these lesions but not with parenchymal oligodendroglioma. The other more typical intraventricular neoplasms are meningioma, central neurocytoma, ependymoma/subependymoma, and choroid plexus papilloma.
 >
 > ![[CR NEURO 1-1b ans.jpg]]
@@ -79,7 +83,9 @@ questions: 20
 > - **C.** MRI of brain without and with contrast
 > - **D.** FDG PET/CT
 
-> [!success]- Answer A: C. MRI of brain without and with contrast
+> [!success]- Show answer (part A)
+> **Answer: C. MRI of brain without and with contrast**
+>
 > MRI of brain without and with contrast. There is a heterogenous mass-like lesion in the left temporal lobe; the best way to assess this will be MRI with contrast because of higher soft tissue detail. FDG PET and CTA will not be appropriate modalities in this case.
 
 > [!question] Part B
@@ -92,7 +98,9 @@ questions: 20
 > - **C.** Metastasis
 > - **D.** Herpes encephalitis
 
-> [!success]- Answer B: A. Glial neoplasm, such as glioblastoma
+> [!success]- Show answer (part B)
+> **Answer: A. Glial neoplasm, such as glioblastoma**
+>
 > Glial neoplasm, such as glioblastoma. The location, heterogeneous enhancement, and necrotic foci favor glioblastoma.
 >
 > ![[CR NEURO 1-2b ans.jpg]]
@@ -142,7 +150,9 @@ questions: 20
 > - **C.** Port-wine stain
 > - **D.** Renal angiomyolipoma
 
-> [!success]- Answer A: A. Pancreatic neuroendocrine tumors
+> [!success]- Show answer (part A)
+> **Answer: A. Pancreatic neuroendocrine tumors**
+>
 > Pancreatic neuroendocrine tumors. This is a case of von Hippel-Lindau syndrome with evidence of globe enucleation secondary to retinal hemangioblastoma, a left-sided endolymphatic sac tumor, and a right cerebellar hemangioblastoma. This entity has multisystem involvement with one of the manifestations being pancreatic neuroendocrine tumor (or islet cell tumor), seen in 5% to 17% of these patients.
 >
 > ![[CR NEURO 1-3a ans.jpg]]
@@ -184,7 +194,9 @@ questions: 20
 > - **C.** Oligodendroglioma
 > - **D.** Metastasis
 
-> [!success]- Answer A: A. Ependymoma
+> [!success]- Show answer (part A)
+> **Answer: A. Ependymoma**
+>
 > Ependymoma.
 
 > [!question] Part B
@@ -195,7 +207,9 @@ questions: 20
 > - **C.** Oligodendrocytes
 > - **D.** Cell type outside the CNS.
 
-> [!success]- Answer B: A. Ependymal cells
+> [!success]- Show answer (part B)
+> **Answer: A. Ependymal cells**
+>
 > Ependymal cells. These tumors originate from the ependymal lining of ventricles and spinal cord central canal, hence the name “ependymoma”; however, it should be noted that extraventricular variants of this tumor have also been reported.
 >
 > ![[CR NEURO 1-5b ans.jpg]]
@@ -233,7 +247,9 @@ questions: 20
 > - **C.** Subependymal giant cell astrocytoma
 > - **D.** Intraventricular metastasis
 
-> [!success]- Answer A: A. Central neurocytoma
+> [!success]- Show answer (part A)
+> **Answer: A. Central neurocytoma**
+>
 > Central neurocytoma.
 
 > [!question] Part B
@@ -244,7 +260,9 @@ questions: 20
 > - **C.** Third ventricle
 > - **D.** Commonly extraventricular in location.
 
-> [!success]- Answer B: A. Lateral ventricle attached to the septum pellucidum or ventricular wall
+> [!success]- Show answer (part B)
+> **Answer: A. Lateral ventricle attached to the septum pellucidum or ventricular wall**
+>
 > Lateral ventricle attached to the septum pellucidum or ventricular wall.
 >
 > ![[CR NEURO 1-6b ans.jpg]]
@@ -278,7 +296,9 @@ questions: 20
 > - **C.** Osmotic demyelination
 > - **D.** Neuro-Behcet disease
 
-> [!success]- Answer A: A. Primary CNS glial neoplasm
+> [!success]- Show answer (part A)
+> **Answer: A. Primary CNS glial neoplasm**
+>
 > Primary CNS glial neoplasm. Sagittal FIESTA and axial T2w images show infiltrative ill-defined T2-hyperintense pontine mass with an expansile morphology and heterogeneous enhancement. This appearance is very typical for a brainstem glioma.
 
 > [!question] Part B
@@ -289,7 +309,9 @@ questions: 20
 > - **C.** Reduced choline and elevated NAA
 > - **D.** No abnormality is depicted with physiologic metabolite pattern.
 
-> [!success]- Answer B: A. Elevated choline and reduction in NAA
+> [!success]- Show answer (part B)
+> **Answer: A. Elevated choline and reduction in NAA**
+>
 > Elevated choline and reduction in NAA. The findings on MR spectroscopy show elevated choline and reduced NAA. Typically, on physiologic spectra the choline peak is less than NAA peak; here, as we note, the pattern is reversed.
 >
 > ![[CR NEURO 1-7b ans.jpg]]
@@ -335,7 +357,9 @@ questions: 20
 > - **C.** Cerebral abscess
 > - **D.** Tumefactive demyelination
 
-> [!success]- Answer A: A. Primary CNS lymphoma
+> [!success]- Show answer (part A)
+> **Answer: A. Primary CNS lymphoma**
+>
 > Primary CNS lymphoma. This lesion has classic characteristics of primary CNS lymphoma.
 >
 > ![[CR NEURO 1-9a ans.jpg]]
@@ -387,7 +411,9 @@ questions: 20
 > - **C.** No further intervention is needed.
 > - **D.** Routine annual follow-up can be performed.
 
-> [!success]- Answer A: A. Neurosurgical consultation
+> [!success]- Show answer (part A)
+> **Answer: A. Neurosurgical consultation**
+>
 > Neurosurgical consultation. Given this is a chronic refractory epilepsy that has an identifiable structural substrate on imaging, a neurosurgical consultation with further relevant workup may be considered. In this case, this lesion is likely to represent dysembryoplastic neuroepithelial tumor.
 
 > [!question] Part B
@@ -398,7 +424,9 @@ questions: 20
 > - **C.** White matter location is common.
 > - **D.** This is a lesion typically seen in older <70 age group.
 
-> [!success]- Answer B: A. Temporal lobe intracortical location is common for this lesion (DNET).
+> [!success]- Show answer (part B)
+> **Answer: A. Temporal lobe intracortical location is common for this lesion (DNET).**
+>
 > Temporal lobe intracortical location is common for this lesion (DNET). The other choices are untrue for this lesion, because it is commonly cortical, commonly in younger age group, and typically has a relatively benign clinical course.
 >
 > ![[CR NEURO 1-10b ans.jpg]]
@@ -448,7 +476,9 @@ questions: 20
 > - **C.** Lateral cerebellar hemispheres
 > - **D.** Tentorium
 
-> [!success]- Answer A: A. Midline cerebellar vermis
+> [!success]- Show answer (part A)
+> **Answer: A. Midline cerebellar vermis**
+>
 > Midline cerebellar vermis.
 
 > [!question] Part B
@@ -459,7 +489,9 @@ questions: 20
 > - **C.** Metastasis
 > - **D.** Hemangioblastoma
 
-> [!success]- Answer B: A. Medulloblastoma
+> [!success]- Show answer (part B)
+> **Answer: A. Medulloblastoma**
+>
 > Medulloblastoma. The most common malignant neoplasm in children is medulloblastoma, and it most commonly occurs in the posterior fossa.
 >
 > ![[CR NEURO 1-11b ans.jpg]]
@@ -503,7 +535,9 @@ questions: 20
 > - **C.** Ganglioglioma
 > - **D.** Ependymoma
 
-> [!success]- Answer A: A. Pilocytic astrocytoma
+> [!success]- Show answer (part A)
+> **Answer: A. Pilocytic astrocytoma**
+>
 > Pilocytic astrocytoma. In the current age group, this is the most common neoplasm in cerebellum (as opposed to medulloblastoma that is the most common malignant neoplasm in the same age group). In addition, the cystic mass with mural nodule appearance is classic for this lesion in this location.
 
 > [!question] Part B
@@ -514,7 +548,9 @@ questions: 20
 > - **C.** Overall prognosis is poor with low 10-year survival rate.
 > - **D.** This entity has been associated in patients with neurofibromatosis type 2.
 
-> [!success]- Answer B: A. It may have different morphologic features based on location.
+> [!success]- Show answer (part B)
+> **Answer: A. It may have different morphologic features based on location.**
+>
 > It may have different morphologic features based on location. It is accurate that this lesion may have different morphologic appearance based on location (as described below in discussion). Whereas a cyst with mural nodule is seen in tumors within the cerebellum and cerebral hemispheres, solid and infiltrative appearance may be seen with hypothalamic and optic apparatus.
 >
 > The remaining statements are false, because radiation is avoided in children younger than 5 because of high morbidity with surgical resection being the mainstay for cerebellar lesions. Ten-year survival for this lesion is highly favorable reaching up to 94%. There is an association with NF1 (instead of NFII).
@@ -568,7 +604,9 @@ questions: 20
 > - **C.** Roof of the third ventricle
 > - **D.** Forniceal pillars
 
-> [!success]- Answer A: A. Foramen of Monro
+> [!success]- Show answer (part A)
+> **Answer: A. Foramen of Monro**
+>
 > Foramen of Monro. Foramen of Monro will be the best location to describe the location of this lesion.
 
 > [!question] Part B
@@ -579,7 +617,9 @@ questions: 20
 > - **C.** Size <1 cm
 > - **D.** Presence of enhancement within the nodule.
 
-> [!success]- Answer B: A. Growth on follow-up MRI
+> [!success]- Show answer (part B)
+> **Answer: A. Growth on follow-up MRI**
+>
 > Growth on follow-up MRI. Of all these features, growth is the most reliable indicator of SEGA. Size >1 cm favors SEGA. Enhancement and calcification are seen in both the entities.
 >
 > ![[CR NEURO 1-13b ans.jpg]]
@@ -617,7 +657,9 @@ questions: 20
 > - **A.** Intra-axial because of lack of CSF cleft
 > - **B.** Extra-axial lesion with cortical invasion
 
-> [!success]- Answer A: B. Extra-axial lesion with cortical invasion
+> [!success]- Show answer (part A)
+> **Answer: B. Extra-axial lesion with cortical invasion**
+>
 > Extra-axial because of presence of a CSF cleft. Extra-axial because of presence of a CSF cleft separating the lesion from the overlying cortex.
 
 > [!question] Part B
@@ -626,7 +668,9 @@ questions: 20
 > - **A.** Anterior cranial fossa, planum sphenoidale meningioma
 > - **B.** Tuberculum sellae meningioma
 
-> [!success]- Answer B: A. Anterior cranial fossa, planum sphenoidale meningioma
+> [!success]- Show answer (part B)
+> **Answer: A. Anterior cranial fossa, planum sphenoidale meningioma**
+>
 > Anterior cranial fossa, planum sphenoidale meningioma. This is an anterior cranial fossa, dural-based extra-axial mass, and likely to represent a planum sphenoidale meningioma (associated with body of sphenoid bone). On the other hand, the middle cranial fossa meningiomas are commonly associated with the greater sphenoid wing.
 >
 > ![[CR NEURO 1-14b ans.jpg]]
@@ -663,7 +707,9 @@ questions: 20
 > - **C.** Obstructive hydrocephalus
 > - **D.** CSF dissemination of neoplasm
 
-> [!success]- Answer A: C. Obstructive hydrocephalus
+> [!success]- Show answer (part A)
+> **Answer: C. Obstructive hydrocephalus**
+>
 > Obstructive hydrocephalus. Presence of hydrocephalus should be evaluated in any lesion of the fourth ventricle. There is mild enlargement of the supratentorial ventricular system, with bulging of the temporal horns of the lateral ventricles, of concern for hydrocephalus. No definite transependymal edema is seen. Findings should be communicated to the ordering physician, as obstructive hydrocephalus is potentially fatal.
 
 > [!question] Part B
@@ -674,7 +720,9 @@ questions: 20
 > - **C.** Subependymal giant cell astrocytoma
 > - **D.** Hemangioblastoma
 
-> [!success]- Answer B: C. Subependymal giant cell astrocytoma
+> [!success]- Show answer (part B)
+> **Answer: C. Subependymal giant cell astrocytoma**
+>
 > Subependymal giant cell astrocytoma. This lesion is a WHO grade I neoplasm arising from subependymal nodules located in the foramen of Monro, therefore supratentorial in location, and is typically associated with tuberous sclerosis. All the other entities are reasonable differential diagnosis for this lesion. Note that in the adult population, choroid plexus papilloma is more likely to be in the fourth ventricle as opposed to the pediatric age group where they are seen in the lateral ventricles.
 >
 > ![[CR NEURO 1-15b ans.jpg]]
@@ -708,7 +756,9 @@ questions: 20
 > - **C.** Pilocytic astrocytoma
 > - **D.** Atypical teratoid rhabdoid tumor
 
-> [!success]- Answer A: D. Atypical teratoid rhabdoid tumor
+> [!success]- Show answer (part A)
+> **Answer: D. Atypical teratoid rhabdoid tumor**
+>
 > Atypical teratoid rhabdoid tumor. Atypical teratoid rhabdoid tumor being a small blue cell neoplasm is likely to have restricted diffusion.
 
 > [!question] Part B
@@ -719,7 +769,9 @@ questions: 20
 > - **C.** CN IV
 > - **D.** CN III
 
-> [!success]- Answer B: D. CN III
+> [!success]- Show answer (part B)
+> **Answer: D. CN III**
+>
 > CN III. This lesion is exophytic from the left pontomesencephalic junction and partly occupies the interpeduncular cistern. This location is the expected site for left-sided third CN nerve or oculomotor nerve. This lesion is an atypical teratoid/rhabdoid tumor and has been reported to occur in this location as a distinct clinicoradiologic entity in infants/young children. For this reason, it often has been mistaken for a schwannoma or peripheral nerve sheath tumor. More commonly, however, this lesion is seen in the posterior fossa.
 >
 > ![[CR NEURO 1-16b ans.jpg]]
@@ -759,7 +811,9 @@ questions: 20
 > - **D.** Necrosis and cystic change
 > - **E.** Meningeal infiltration
 
-> [!success]- Answer A: A. Tigroid appearance
+> [!success]- Show answer (part A)
+> **Answer: A. Tigroid appearance**
+>
 > Tigroid appearance. Tigroid appearance is classically seen with this entity.
 
 > [!question] Part B
@@ -770,7 +824,9 @@ questions: 20
 > - **C.** Lhermitte-Duclos disease
 > - **D.** Cerebellar glioblastoma
 
-> [!success]- Answer B: C. Lhermitte-Duclos disease
+> [!success]- Show answer (part B)
+> **Answer: C. Lhermitte-Duclos disease**
+>
 > Lhermitte-Duclos disease. Lhermitte-Duclos disease or dysplastic gangliocytoma is the most likely diagnosis for this appearance.
 >
 > ![[CR NEURO 1-17b ans.jpg]]
@@ -806,7 +862,9 @@ questions: 20
 > - **C.** Choroid plexus papilloma
 > - **D.** Metastasis
 
-> [!success]- Answer A: B. Subependymoma
+> [!success]- Show answer (part A)
+> **Answer: B. Subependymoma**
+>
 > Subependymoma. This lesion is likely to represent a subependymoma. All the other options are reasonable differential etiologies. But relatively older age group and low level enhancement (typically more intense enhancement seen with other entities) is most characteristic for subependymoma.
 
 > [!question] Part B
@@ -817,7 +875,9 @@ questions: 20
 > - **C.** Tonsillar herniation
 > - **D.** No foreseeable risk, therefore managed conservatively.
 
-> [!success]- Answer B: A. CSF obstruction
+> [!success]- Show answer (part B)
+> **Answer: A. CSF obstruction**
+>
 > CSF obstruction. This lesion poses the greatest risk from CSF obstruction, with obstructive hydrocephalus and raised intracranial pressure. Neurosurgical consultation is therefore warranted with this lesion. It is a slow-growing benign entity; therefore, cervicomedullary invasion is not seen with this lesion. The small size and lack of mass effect argue against a foreseeable risk of tonsillar herniation.
 >
 > ![[CR NEURO 1-18b ans.jpg]]
@@ -863,7 +923,9 @@ questions: 20
 > - **C.** Ganglioglioma
 > - **D.** Angiocentric glioma
 
-> [!success]- Answer A: C. Ganglioglioma
+> [!success]- Show answer (part A)
+> **Answer: C. Ganglioglioma**
+>
 > Ganglioglioma. Ganglioglioma is the most common neoplasm associated with chronic intractable epilepsy. It can also be seen in superficial cortical location with solid/cystic or mixed morphology, most frequently in the temporal lobe. On diffusion weighted imaging, the ADC values have been found to be lower for pleomorphic xanthoastrocytoma compared to ganglioglioma, both of which are possible considerations for the lesion shown here.
 
 > [!question] Part B
@@ -874,7 +936,9 @@ questions: 20
 > - **E.** Necrotic foci
 > - **F.** Osseous erosion
 
-> [!success]- Answer B: A. Lack of vasogenic edema
+> [!success]- Show answer (part B)
+> **Answer: A. Lack of vasogenic edema**
+>
 > Lack of vasogenic edema. Lack of vasogenic edema suggests slow growth and relatively nonaggressive low-grade nature.
 >
 > ![[CR NEURO 1-19b ans.jpg]]
@@ -914,7 +978,9 @@ questions: 20
 > - **C.** Subependymal giant cell astrocytoma
 > - **D.** Central neurocytoma
 
-> [!success]- Answer A: B. Colloid cyst
+> [!success]- Show answer (part A)
+> **Answer: B. Colloid cyst**
+>
 > Colloid cyst.
 
 > [!question] Part B
@@ -927,7 +993,9 @@ questions: 20
 > - **C.** Transependymal CSF flow
 > - **D.** Chronic microangiopathic change
 
-> [!success]- Answer B: C. Transependymal CSF flow
+> [!success]- Show answer (part B)
+> **Answer: C. Transependymal CSF flow**
+>
 > Transependymal CSF flow. This is the most likely explanation given the confluent periventricular FLAIR hyperintensity in the setting of hydrocephalus due to a large colloid cyst obstructing the foramen of Monro. Ependymitis granularis is a normal variant, smaller triangular foci of FLAIR hyperintense signal seen abutting the frontal horns of lateral ventricles. Chronic microangiopathic change is unlikely given no other deep or subcortical white matter changes are seen. PVL is seen in children because of prematurity-related white matter injury resulting in necrosis and cyst formation, unlike this case.
 >
 > ![[CR NEURO 3-2b ans.jpg]]
@@ -971,7 +1039,9 @@ questions: 20
 > - **C.** Acquired
 > - **D.** Cannot be determined
 
-> [!success]- Answer A: B. Inherited
+> [!success]- Show answer (part A)
+> **Answer: B. Inherited**
+>
 > Inherited. Multiple tumors are seen demonstrating cyst and a nodule, compatible with hemangioblastomas. These are associated with von Hippel-Lindau, an inherited syndrome.
 
 > [!question] Part B
@@ -982,7 +1052,9 @@ questions: 20
 > - **C.** Hemangioblastoma
 > - **D.** Ependymoma
 
-> [!success]- Answer B: C. Hemangioblastoma
+> [!success]- Show answer (part B)
+> **Answer: C. Hemangioblastoma**
+>
 > Hemangioblastoma. This typically demonstrates a cyst and a mural nodule. Additional feature not seen on these images includes flow voids.
 
 > [!question] Part C
@@ -995,7 +1067,9 @@ questions: 20
 > - **C.** Von Hippel-Lindau syndrome
 > - **D.** Neurofibromatosis 2
 
-> [!success]- Answer C: C. Von Hippel-Lindau syndrome
+> [!success]- Show answer (part C)
+> **Answer: C. Von Hippel-Lindau syndrome**
+>
 > Von Hippel-Lindau syndrome. Both intracranial and spinal involvement of hemangioblastomas are seen with VHL.
 >
 > ![[CR NEURO 11-10c ans.jpg]]
@@ -1037,7 +1111,9 @@ questions: 20
 > - **C.** Mass effect upon the optic chiasm
 > - **D.** Tumor infiltration of CN VI
 
-> [!success]- Answer A: A. Compression of the superior colliculi
+> [!success]- Show answer (part A)
+> **Answer: A. Compression of the superior colliculi**
+>
 > Compression of the superior colliculi. The patient presents with clinical findings consistent with Parinaud syndrome (PS) indicating compression of the superior colliculi by a solid enhancing mass in the pineal region, as noted on the MRI.
 
 > [!question] Part B
@@ -1048,7 +1124,9 @@ questions: 20
 > - **C.** Pineocytoma
 > - **D.** Meningioma
 
-> [!success]- Answer B: C. Pineocytoma
+> [!success]- Show answer (part B)
+> **Answer: C. Pineocytoma**
+>
 > Pineocytoma. The most likely diagnosis of an enhancing solid pineal mass in a young adult is a pineocytoma among the choices provided.
 >
 > ![[CR NEURO 16-7b ans.jpg]]

@@ -12,7 +12,7 @@ questions: 68
 **68 questions** · Pediatric Imaging: A Core Review (Blumer, Biko & Halabi, 2018), Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 68
 > - **C.** Persistent left-sided superior vena cava
 > - **D.** Pulmonary sling
 
-> [!success]- Answer: C. Persistent left-sided superior vena cava
+> [!success]- Show answer
+> **Answer: C. Persistent left-sided superior vena cava**
+>
 > Right upper extremity PICC line is coiled back upon itself with tip at level of right brachial artery. Left internal jugular vein catheter tip terminates in the lower portion of a persistent left-sided SVC (PLSVC). A PLSVC is the most common congenital venous anomaly in the chest and can result in a right-to-left shunt. The majority of cases are asymptomatic and the presence of the vessel is only identified incidentally during CT scanning of the chest or as a result of line placement as in this example. There are different possible drainage sites:
 >
 > 1. Coronary sinus: functionally insignificant because venous return from the head, neck, and upper limbs is delivered to the right atrium 2. Left atrium: results in a right-to-left shunt, which is usually not large enough to cause cyanosis or symptoms
@@ -56,7 +58,9 @@ questions: 68
 > - **C.** The superior mesenteric artery is normal in caliber.
 > - **D.** The superior mesenteric artery is decreased in caliber.
 
-> [!success]- Answer: A. The infrarenal aorta is decreased in caliber.
+> [!success]- Show answer
+> **Answer: A. The infrarenal aorta is decreased in caliber.**
+>
 > This patient has narrowing of the infrarenal aorta (arrows) consistent with middle aortic syndrome. The etiologies of this disorder include genetic causes such as Williams syndrome, Alagille syndrome, and neurofibromatosis. Additionally, vasculitis such as Takayasu arteritis and intrauterine infection such as rubella have been associated with this disorder.
 >
 > ![[PEDS Blumer1e-ch006-image011a.jpg]]
@@ -80,7 +84,9 @@ questions: 68
 > - **C.** Contrast-enhanced CT
 > - **D.** Subtraction angiography
 
-> [!success]- Answer: A. Ultrasound with Doppler
+> [!success]- Show answer
+> **Answer: A. Ultrasound with Doppler**
+>
 > Given the lack of ionizing radiation and the ability to perform without sedation, ultrasound with Doppler is the imaging modality of choice to initially evaluate a child with suspected middle aortic syndrome.
 
 - [ ] Done
@@ -97,7 +103,9 @@ questions: 68
 > - **C.** Superior mesenteric artery to inferior mesenteric artery to hemorrhoidal arteries to external iliac arteries
 > - **D.** Superior mesenteric artery to inferior mesenteric artery to infrarenal abdominal aorta
 
-> [!success]- Answer: C. Superior mesenteric artery to inferior mesenteric artery to hemorrhoidal arteries to external iliac arteries
+> [!success]- Show answer
+> **Answer: C. Superior mesenteric artery to inferior mesenteric artery to hemorrhoidal arteries to external iliac arteries**
+>
 > The most commonly occurring collateral pathways in abdominal aortoiliac stenosis are 1. Superior mesenteric artery to inferior mesenteric artery to hemorrhoidal arteries to external iliac arteries 2. Intercostal, subcostal, and lumbar arteries to superior gluteal and iliolumbar arteries to internal iliac arteries to external iliac arteries 3. Intercostal, subcostal, and lumbar arteries to circumflex arteries to external iliac arteries
 >
 > > [!quote]- References
@@ -123,7 +131,9 @@ questions: 68
 > - **C.** Bicuspid aortic valve that is seen <10% of affected patients
 > - **D.** Can be associated with cerebral artery aneurysms
 
-> [!success]- Answer: D. Can be associated with cerebral artery aneurysms
+> [!success]- Show answer
+> **Answer: D. Can be associated with cerebral artery aneurysms**
+>
 > The images demonstrate focal narrowing of the postductal thoracic aorta (arrows) consistent with coarctation. Coarctation of the aorta is a congenital narrowing of the aorta. There is a male predominance with a male-to-female ratio of 1.5:1. The clinical presentation is upper body hypertension with lower body hypoperfusion. This condition is associated with multiple other anomalies including bicuspid aortic valve, cerebral aneurysms, Turner syndrome, and Noonan syndrome. A bicuspid aortic valve is seen in 20% to 85% of patients with coarctation.
 >
 > ![[PEDS Blumer1e-ch006-image014a.jpg]]
@@ -147,7 +157,9 @@ questions: 68
 > - **C.** Ability to quantify collateral flow
 > - **D.** Improved diagnostic accuracy
 
-> [!success]- Answer: C. Ability to quantify collateral flow
+> [!success]- Show answer
+> **Answer: C. Ability to quantify collateral flow**
+>
 > MRI has several advantages over CT in imaging coarctation including the lack of ionizing radiation and the ability to use phase contrast imaging to quantify collateral flow and flow and velocity across the area of narrowing. CT has higher spatial resolution and can be acquired more rapidly than MRI. Both modalities have multiplanar imaging capability, and there has been no proven difference in diagnostic accuracy when comparing these modalities.
 >
 > > [!quote]- References
@@ -167,7 +179,9 @@ questions: 68
 > - **C.** Extra-anatomic bypass
 > - **D.** Angioplasty
 
-> [!success]- Answer: A. End-to-end anastomosis
+> [!success]- Show answer
+> **Answer: A. End-to-end anastomosis**
+>
 > The preferred method of repair in a neonate or infant is end-to-end anastomosis. This repair has decreased risk of recoarctation and reintervention with improved outcomes.
 >
 > > [!quote]- References
@@ -192,7 +206,9 @@ questions: 68
 > - **D.** Polyarteritis nodosa
 > - **E.** Takayasu arteritis
 
-> [!success]- Answer: C. Kawasaki disease
+> [!success]- Show answer
+> **Answer: C. Kawasaki disease**
+>
 > The image demonstrates aneurysms of the left anterior descending coronary artery (arrow). Given the aneurysms, the most likely diagnosis is Kawasaki disease. Kawasaki disease is a self-limiting vasculitis that occurs in infants and young children. It is characterized by an initial acute phase of up to 14 days and a convalescent phase that lasts months to years. Patients experience a high fever minimally responsive to antipyretics. Conjunctivitis occurs in 85% of children. Additional symptoms include diarrhea, abdominal pain, vomiting, scrotal swelling, and arthritis. Coronary artery aneurysms occur in 20% of untreated children, most of which occur during the convalescent phase.
 >
 > ![[PEDS Blumer1e-ch006-image016.jpg]]
@@ -214,7 +230,9 @@ questions: 68
 > - **C.** Atrial myxoma
 > - **D.** Extrapleural sequestration
 
-> [!success]- Answer: B. Hydrops of the gallbladder
+> [!success]- Show answer
+> **Answer: B. Hydrops of the gallbladder**
+>
 > Although patients with Kawasaki disease have unilateral cervical lymphadenopathy in 25% of cases, diffuse lymphadenopathy is unusual. Hydrops of the gallbladder along with diarrhea, vomiting, and abdominal pain can be seen. During the acute phase, patients may present with valvulitis, pericarditis, or myocarditis. Aneurysms are seen in the coronary arteries but additionally can be seen in visceral vessels such as the mesenteric and renal arteries.
 >
 > > [!quote]- References
@@ -234,7 +252,9 @@ questions: 68
 > - **C.** Echocardiography
 > - **D.** Conventional angiography
 
-> [!success]- Answer: C. Echocardiography
+> [!success]- Show answer
+> **Answer: C. Echocardiography**
+>
 > Per the American Heart Association, patients with Kawasaki disease should be initially evaluated with echocardiography. This should be followed by reevaluation by echocardiography at 2 weeks and 6 to 8 weeks. Echocardiography has shown to have high sensitivity and specificity for evaluating coronary artery alterations.
 >
 > > [!quote]- References
@@ -258,7 +278,9 @@ questions: 68
 > - **C.** Total anomalous pulmonary venous return (TAPVR)
 > - **D.** d -transposition of the great arteries ( d -TGA)
 
-> [!success]- Answer: D. d -transposition of the great arteries ( d -TGA)
+> [!success]- Show answer
+> **Answer: D. d -transposition of the great arteries ( d -TGA)**
+>
 > The patient is status post arterial switch operation and a LeCompte maneuver for transposition of the great arteries. In this surgery, the coronaries are excised from the aorta and the ascending aorta, and main pulmonary artery is switched. The LeCompte maneuver involves placing the ascending aorta (asterisk) posterior to the bifurcation of the main pulmonary artery. This maneuver reduces the risk of compression or kinking of the coronary arteries.
 >
 > ![[PEDS Blumer1e-ch007-image009.jpg]]
@@ -280,7 +302,9 @@ questions: 68
 > - **C.** There is ventriculoarterial concordance and atrioventricular discordance.
 > - **D.** There is ventriculoarterial concordance and atrioventricular concordance.
 
-> [!success]- Answer: B. There is ventriculoarterial discordance and atrioventricular concordance.
+> [!success]- Show answer
+> **Answer: B. There is ventriculoarterial discordance and atrioventricular concordance.**
+>
 > In dextrotransposition of the great arteries ( d -TGA), there is ventriculoarterial discordance but atrioventricular concordance. The aorta arises from the morphological right ventricle, and the main pulmonary artery arises from the morphological left ventricle. The left atrium enters the left ventricle, and the right atrium enters the right ventricle consistent with atrioventricular concordance. In congenitally corrected or l -transposition of the great arteries ( l -TGA), there is atrioventricular and ventriculoarterial discordance.
 >
 > > [!quote]- References
@@ -300,7 +324,9 @@ questions: 68
 > - **C.** Mitral insufficiency
 > - **D.** Aortic stenosis
 
-> [!success]- Answer: A. Coronary artery occlusion
+> [!success]- Show answer
+> **Answer: A. Coronary artery occlusion**
+>
 > An obstructed coronary artery leading to myocardial ischemia is the most common cause of morbidity and mortality following an arterial switch operation (ASO) for d -TGA. This risk is most common in the initial 3 months following ASO. Additionally, neoaortic root dilation occurs in nearly all patients post ASO, and neoaortic valve regurgitation occurs in most patients post ASO. Less common long-term sequelae are supravalvular pulmonary stenosis and aortic stenosis.
 >
 > > [!quote]- References
@@ -324,7 +350,9 @@ questions: 68
 > - **C.** Tetralogy of Fallot (TOF)
 > - **D.** Total anomalous pulmonary venous return (TAPVR)
 
-> [!success]- Answer: B. Ebstein anomaly
+> [!success]- Show answer
+> **Answer: B. Ebstein anomaly**
+>
 > The characteristic appearance of Ebstein anomaly on a chest radiograph is marked cardiomegaly with decreased pulmonary vascularity. Although tetralogy of Fallot also may present with decreased vascularity on radiograph, it does not typically present with marked cardiomegaly.
 >
 > In Ebstein anomaly, there is displacement of the septal and posterior leaflets (arrows) of the tricuspid valve into the right ventricle forming an atrialized portion of the right ventricle.
@@ -349,7 +377,9 @@ questions: 68
 > - **B.** Normal
 > - **C.** Decreased
 
-> [!success]- Answer: C. Decreased
+> [!success]- Show answer
+> **Answer: C. Decreased**
+>
 > Although the degree of abnormality varies in patients with Ebstein anomaly, the pulmonary vascularity would be typically decreased. During ventricular systole, much of the cardiac output is sent retrograde into the true right atrium rather than antegrade into the true right ventricle and main pulmonary artery.
 >
 > > [!quote]- References
@@ -369,7 +399,9 @@ questions: 68
 > - **C.** Left subclavian flap repair
 > - **D.** Unroofing of the coronary artery
 
-> [!success]- Answer: A. Tricuspid valvuloplasty
+> [!success]- Show answer
+> **Answer: A. Tricuspid valvuloplasty**
+>
 > Management of Ebstein anomaly can be variable depending on the severity of the disease. Biventricular repair involving tricuspid valvuloplasty such as cone reconstruction may be performed. Tricuspid valve replacement is another surgical procedure used in Ebstein anomaly repair. Single ventricle repair involving a bidirectional cavopulmonary anastomosis (Glenn) and/or a total cavopulmonary anastomosis (Fontan) may be needed for a poorly functioning right ventricle.
 >
 > > [!quote]- References
@@ -393,7 +425,9 @@ questions: 68
 > - **C.** Ventricular septal defect (VSD)
 > - **D.** Atrial septal defect (ASD)
 
-> [!success]- Answer: A. Partial anomalous pulmonary venous return (PAPVR)
+> [!success]- Show answer
+> **Answer: A. Partial anomalous pulmonary venous return (PAPVR)**
+>
 > On the chest radiograph, there is a prominent vessel within the right hemithorax (arrow in Fig. A ) consistent with an anomalous pulmonary vein draining to the inferior vena cava. This finding is consistent with a right lower lobe anomalous pulmonary venous connection. The pulmonary veins normally drain into the left atrium. In partial anomalous pulmonary venous, some of the veins drain anomalously into the systemic venous system rather than to the left atrium (arrow in Fig. B ).
 >
 > In this case, the right lung is also decreased in size in comparison to the left with elevation of the right hemidiaphragm. This finding in addition to the partial anomalous pulmonary venous return is consistent with hypogenetic lung syndrome or scimitar syndrome. In this syndrome, the right lung partially drains to the inferior vena cava with a variable degree of lung hypoplasia. The right pulmonary artery may be hypoplastic or aplastic.
@@ -419,7 +453,9 @@ questions: 68
 > - **C.** Congenital absence of the pericardium
 > - **D.** Cor triatriatum
 
-> [!success]- Answer: B. Horseshoe lung
+> [!success]- Show answer
+> **Answer: B. Horseshoe lung**
+>
 > As noted above, this patient presents with not only partial anomalous pulmonary venous return (PAPVR) but also hypogenetic lung syndrome or scimitar syndrome. Patients with scimitar have associated anomalies including congenital heart disease, particularly sinus venosus atrial septal defects (ASD), bronchogenic cysts, accessory diaphragms, and hernias. Scimitar syndrome is also associated with horseshoe lung where an isthmus of the right lung base extends posteriorly joining the posterobasal segments of the right and left lung.
 >
 > > [!quote]- References
@@ -439,7 +475,9 @@ questions: 68
 > - **C.** Echocardiogram
 > - **D.** Cardiac catheterization
 
-> [!success]- Answer: C. Echocardiogram
+> [!success]- Show answer
+> **Answer: C. Echocardiogram**
+>
 > A chest radiograph is the initial screening modality used to evaluate patients with suspected partial anomalous pulmonary venous return (PAPVR). Given that it is noninvasive, echocardiogram is the next imaging modality in evaluating pediatric patients with this disorder. If additional imaging is desired, cross-sectional imaging such MRI/MR angiography and CT/CT angiography can be performed. MRI is usually preferred given the lack of ionizing radiation and the ability to characterize pulmonary and systemic flow. CT would be preferred if evaluation of the lung parenchyma is desired. Cardiac catheterization is performed for endovascular procedures or if additional hemodynamic data is needed.
 >
 > > [!quote]- References
@@ -468,7 +506,9 @@ questions: 68
 > - **D.** Lipoma
 > - **E.** Teratoma
 
-> [!success]- Answer: C. Fibroma
+> [!success]- Show answer
+> **Answer: C. Fibroma**
+>
 > The most likely diagnosis is a cardiac fibroma. Fibromas are low in signal on balanced gradient echo imaging (arrow), do not demonstrate first-pass perfusion (+), and do demonstrate myocardial delayed enhancement (asterisk). Rhabdomyoma could be considered, but rhabdomyomas do not demonstrate myocardial delayed enhancement.
 >
 > ![[PEDS Blumer1e-ch007-image012a.jpg]]
@@ -498,7 +538,9 @@ questions: 68
 > - **C.** Hyperenhancement on myocardial delayed enhancement
 > - **D.** Hypoechoic appearance on echocardiography
 
-> [!success]- Answer: C. Hyperenhancement on myocardial delayed enhancement
+> [!success]- Show answer
+> **Answer: C. Hyperenhancement on myocardial delayed enhancement**
+>
 > Cardiac fibromas demonstrate strong delayed hyperenhancement on myocardial delayed imaging. They are most often heterogeneous on T1- and T2-weighted imaging. They do not demonstrate first pass perfusion. The lesions are most often echogenic on echocardiography. There location is usually intramyocardial involving either the ventricular septum or ventricular free wall.
 >
 > > [!quote]- References
@@ -518,7 +560,9 @@ questions: 68
 > - **C.** Recurrence following surgery is common.
 > - **D.** Arrhythmias are uncommon.
 
-> [!success]- Answer: A. It may remain stable for years or regress.
+> [!success]- Show answer
+> **Answer: A. It may remain stable for years or regress.**
+>
 > Cardiac fibromas may be stable for years or even regress. Although one-third of patients may be asymptomatic, presenting symptoms may include arrhythmias, heart failure, or sudden death. If patients are symptomatic, these tumors are resected. Patients may even benefit from partial resection of more extensive tumors. Postsurgical recurrence is rare.
 >
 > > [!quote]- References
@@ -543,7 +587,9 @@ questions: 68
 > - **D.** Anomalous right coronary artery from the pulmonary artery
 > - **E.** Normal coronary anatomy
 
-> [!success]- Answer: B. Anomalous right coronary artery from the left coronary cusp
+> [!success]- Show answer
+> **Answer: B. Anomalous right coronary artery from the left coronary cusp**
+>
 > The images demonstrate the right coronary artery (arrow) originating for the left coronary cusp consistent with an anomalous right coronary artery. The right coronary artery takes a tangential course to the aortic root and an interarterial course between the right ventricular outflow tract on the aorta.
 >
 > ![[PEDS Blumer1e-ch007-image013.jpg]]
@@ -565,7 +611,9 @@ questions: 68
 > - **C.** ECG-gated CT Angiography
 > - **D.** T1 mapping with myocardial delayed enhancement
 
-> [!success]- Answer: C. ECG-gated CT Angiography
+> [!success]- Show answer
+> **Answer: C. ECG-gated CT Angiography**
+>
 > Although history and physical examination is initially used to screen patients for coronary artery anomalies, imaging modalities are needed for detection. Cross-sectional imagings, such as MRA and CTA, are modalities often used to directly visualize the origin of the coronary arteries. Echocardiography can also be used, but this modality is less precise than cross-sectional imaging.
 >
 > > [!quote]- References
@@ -587,7 +635,9 @@ questions: 68
 > - **E.** 1 cm above the sinotubular junction
 > - **F.** 2 cm above the sinotubular junction
 
-> [!success]- Answer: E. 1 cm above the sinotubular junction
+> [!success]- Show answer
+> **Answer: E. 1 cm above the sinotubular junction**
+>
 > A high origin of a coronary artery is defined as >1 cm above the sinotubular junction of the ascending aorta. This anomaly is not hemodynamically significant but can have significance in patients undergoing aortic valve surgery. Additionally, there is a reported increased incidence of high origin of the right coronary artery in patients with bicuspid aortic valves.
 >
 > > [!quote]- References
@@ -609,7 +659,9 @@ questions: 68
 > - **E.** Transseptal course of a coronary artery
 > - **F.** Retroaortic course of a coronary artery
 
-> [!success]- Answer: C. Interarterial course of a coronary artery
+> [!success]- Show answer
+> **Answer: C. Interarterial course of a coronary artery**
+>
 > Potentially hemodynamically significant coronary anomalies include the interarterial course of the coronary artery, origin of the coronary artery from the pulmonary artery, and coronary artery fistulas. In an interarterial course, the anomalous coronary artery, either the left coronary from the right cusp or the right coronary from the left cusp, takes a course between the pulmonary artery and the aorta. The interarterial course is more associated with sudden cardiac death. Other features that may increase the risk of sudden cardiac death are a slit-like orifice, acute angle between the anomalous coronary artery and the aorta, and an intramural aortic segment.
 >
 > > [!quote]- References
@@ -634,7 +686,9 @@ questions: 68
 > - **D.** Tetralogy of Fallot (TOF)
 > - **E.** Hypoplastic left heart syndrome (HLHS)
 
-> [!success]- Answer: D. Tetralogy of Fallot (TOF)
+> [!success]- Show answer
+> **Answer: D. Tetralogy of Fallot (TOF)**
+>
 > The findings are consistent with tetralogy of Fallot (TOF). In the provided image, there is right ventricular hypertrophy (arrow), an overriding aorta (+) and a ventricular septal defect (asterisk). TOF is the most common cyanotic congenital heart disease. Classically, the TOF consists of (1) obstruction of the right ventricular outflow tract, (2) ventricular septal defect, (3) overriding aorta, and (4) right ventricular hypertrophy.
 >
 > ![[PEDS Blumer1e-ch007-image014.jpg]]
@@ -658,7 +712,9 @@ questions: 68
 > - **E.** Main and/or branch pulmonary artery obstruction
 > - **F.** Pulmonary valve atresia
 
-> [!success]- Answer: D. Anomalous pulmonary venous return
+> [!success]- Show answer
+> **Answer: D. Anomalous pulmonary venous return**
+>
 > As noted in the explanation for Question 17, TOF consists of (1) obstruction of the right ventricular outflow tract, (2) ventricular septal defect, (3) overriding aorta, and (4) right ventricular hypertrophy. The degree of obstruction in TOF is variable ranging from mild obstruction of the right ventricular outflow tract to main or branch pulmonary artery obstruction, to pulmonary atresia. TOF with pulmonary atresia is the most severe form of this disease.
 >
 > > [!quote]- References
@@ -678,7 +734,9 @@ questions: 68
 > - **C.** Right coronary artery from the left main
 > - **D.** Left coronary artery from the right coronary artery
 
-> [!success]- Answer: A. Right coronary artery from the left anterior descending artery (LAD)
+> [!success]- Show answer
+> **Answer: A. Right coronary artery from the left anterior descending artery (LAD)**
+>
 > Coronary artery anomalies are present in tetralogy of Fallot (TOF) in approximately 5% of cases with the most common anomaly being the right coronary artery arising from the left anterior descending artery (LAD). This finding is important to report as it may change the surgical approach to this disorder. Additionally, a right aortic arch is seen in 25% of patients, an atrial septal defect is seen in 5% of patients, and a left superior vena cava is seen in 11% of patients.
 >
 > > [!quote]- References
@@ -699,7 +757,9 @@ questions: 68
 > - **D.** Aortic insufficiency
 > - **E.** Pulmonic insufficiency
 
-> [!success]- Answer: D. Aortic insufficiency
+> [!success]- Show answer
+> **Answer: D. Aortic insufficiency**
+>
 > Surgical repair in tetralogy of Fallot (TOF) involves removing the right ventricular obstruction. This most often involves placement of a transannular patch or conduit in addition to closure of the ventricular septal defect (VSD) and infundibular muscle resection. Postoperative complications of surgical intervention in these patients include residual VSD, pulmonic insufficiency and subsequent right ventricular enlargement and dysfunction, residual pulmonic stenosis, tricuspid insufficiency, right ventricular outflow tract aneurysm, conduit obstruction, and left ventricular dysfunction.
 >
 > > [!quote]- References
@@ -723,7 +783,9 @@ questions: 68
 > - **C.** Transposition of the great arteries (TGA)
 > - **D.** Hypoplastic left heart syndrome (HLHS)
 
-> [!success]- Answer: B. Tetralogy of Fallot (TOF)
+> [!success]- Show answer
+> **Answer: B. Tetralogy of Fallot (TOF)**
+>
 > The pulmonary vascularity is increased on the presented radiograph. Truncus arteriosus, transposition of the great arteries, and hypoplastic left heart syndrome all may present with increased pulmonary vascularity. Given the right ventricular outflow tract obstruction, tetralogy of Fallot and Ebstein anomaly usually present with decreased or normal vascularity on chest radiograph.
 >
 > ![[PEDS Blumer1e-ch007-image015.jpg]]
@@ -751,7 +813,9 @@ questions: 68
 > - **C.** Transposition of the great arteries (TGA)
 > - **D.** Hypoplastic left heart syndrome (HLHS)
 
-> [!success]- Answer: D. Hypoplastic left heart syndrome (HLHS)
+> [!success]- Show answer
+> **Answer: D. Hypoplastic left heart syndrome (HLHS)**
+>
 > Hypoplastic left heart syndrome (HLHS) is a spectrum which involves hypoplasia or absence of the left ventricle with hypoplasia of the ascending aorta. In this case, the left ventricle is severely hypoplastic (arrow) with flow to the aorta supported via the right ventricle consistent with this syndrome. There may be mitral and/or aortic valve stenosis or atresia. The neonate born with this disorder is dependent on the ductus arteriosus for maintenance of systemic perfusion.
 >
 > ![[PEDS Blumer1e-ch007-image016a.jpg]]
@@ -775,7 +839,9 @@ questions: 68
 > - **C.** Right to left flow through the ductus arteriosus during ventricular systole
 > - **D.** Right to left flow through the ductus arteriosus during ventricular diastole
 
-> [!success]- Answer: D. Right to left flow through the ductus arteriosus during ventricular diastole
+> [!success]- Show answer
+> **Answer: D. Right to left flow through the ductus arteriosus during ventricular diastole**
+>
 > In hypoplastic left heart syndrome (HLHS), the ductus arteriosus must be maintained for systemic perfusion. At birth, the blood flow is right to left across the ductus arteriosus during ventricular systole which perfuses the systemic circulation. In ventricular diastole, the flow across the ductus arteriosus is left to right. Blood flow is also retrograde into the ascending aorta during ventricular diastole which perfuses the coronary arteries.
 >
 > > [!quote]- References
@@ -797,7 +863,9 @@ questions: 68
 > - **E.** Stage 3 of the Norwood procedure is typically the creation of a modified Fontan.
 > - **F.** Stage 3 of the Norwood procedure is typically performed at 6 months of life.
 
-> [!success]- Answer: E. Stage 3 of the Norwood procedure is typically the creation of a modified Fontan.
+> [!success]- Show answer
+> **Answer: E. Stage 3 of the Norwood procedure is typically the creation of a modified Fontan.**
+>
 > The Norwood procedure is a 3-stage surgical procedure performed in patients with single ventricle physiology such as hypoplastic left heart syndrome (HLHS). In this staged procedure, the right ventricle becomes the systemic pump. It is designed to protect the pulmonary vascular bed and transition an infant to definitive repair. See the table below.
 >
 > ![[PEDS Blumer1e-ch007-untbl002.jpg]]
@@ -821,7 +889,9 @@ questions: 68
 > - **C.** McCune-Albright
 > - **D.** Birt-Hogg-Dube
 
-> [!success]- Answer: B. Marfan
+> [!success]- Show answer
+> **Answer: B. Marfan**
+>
 > CTA of the chest demonstrates a dilated aortic root/ascending aorta measuring up to 3.6 cm at the sinuses of Valsalva. Marfan syndrome is a multisystem connective tissue disease with autosomal dominant inheritance of defect in fibrillin 1 gene. The affected patients are tall with long disproportionate extremities, have pectus excavatum and arachnodactyly, and may also experience upward and lateral optic lens dislocation. Cardiovascular disease is common, particularly aortic root dilatation and dissection, which is the most common cause of sudden death in these patients.
 >
 > Cardiovascular complications are predominantly due to cystic medial necrosis of the vessels and are the most frequent cause of death. Aortic root dilatation and myxomatous degeneration of the mitral valve resulting in mitral valve regurgitation are the most two common cardiac manifestations. Among the total number of patients with root aneurysms, those with a diagnosis of Marfan syndrome dominate the younger age range but they are nevertheless a minority of all patients with ascending aortic aneurysm. They are prone to acute dissection, and prior to the introduction of prophylactic root replacement, this was the cause of death in two-thirds of all patients and often at a young age.
@@ -843,7 +913,9 @@ questions: 68
 > - **C.** 45
 > - **D.** 55
 
-> [!success]- Answer: C. 45
+> [!success]- Show answer
+> **Answer: C. 45**
+>
 > 45 mm. Current guidelines for the management of valvular heart disease state that irrespective of the presence and severity of aortic valve regurgitation, surgery should be considered in patients with Marfan syndrome with risk factors (family history of dissection, size increase 2 mm/year in repeated examinations) who have aortic root disease with a maximum ascending aortic diameter of ≥45 mm.
 >
 > > [!quote]- References
@@ -865,7 +937,9 @@ questions: 68
 > - **C.** Tricuspid atresia
 > - **D.** Mitral valve regurgitation
 
-> [!success]- Answer: B. Tetralogy of Fallot
+> [!success]- Show answer
+> **Answer: B. Tetralogy of Fallot**
+>
 > This patient was treated for tetralogy of Fallot, major aortopulmonary collateral arteries, and hypoplastic pulmonary arteries. A right ventricular outflow track transjugular patch was placed in addition to patch closure of an ASD and VSD. The 22q11.2 deletion syndrome, also known as the DiGeorge syndrome (DGS) or velocardiofacial syndrome, is a syndrome where a small portion of the chromosome 22 is lost and results in a variable but a recognizable pattern of physical and behavioral features. The classic triad of features of DGS on presentation is conotruncal cardiac anomalies, hypoplastic thymus, and hypocalcemia. The most common cardiac defects account for two-thirds of the cardiac anomalies seen in patients with DGS and include the following:
 >
 > > [!quote]- References
@@ -885,7 +959,9 @@ questions: 68
 > - **C.** 21
 > - **D.** 22
 
-> [!success]- Answer: D. 22
+> [!success]- Show answer
+> **Answer: D. 22**
+>
 > Chromosome 22 deletion.
 
 - [ ] Done
@@ -901,7 +977,9 @@ questions: 68
 > - **C.** Hepatic adenomas
 > - **D.** Atrial myxomas
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Cardiac rhabdomyomas are associated with tuberous sclerosis so one would look for renal angiomyolipomas. Treatment is usually watchful waiting since these lesions tend to regress. Surgery is given their intramyocardial distribution considered when there is flow obstruction. No chemotherapy is necessary. Cardiac rhabdomyomas can be diagnosed on prenatal ultrasound.
 >
 > > [!quote]- References
@@ -927,7 +1005,9 @@ questions: 68
 > - **D.** Normal
 > - **E.** Ebstein anomaly
 
-> [!success]- Answer A: C
+> [!success]- Show answer (part A)
+> **Answer: C**
+>
 > Frontal and lateral chest radiographs demonstrate an enlarged pulmonary artery trunk and increased vascular flow. This is suggestive of underlying left to right shunting which can be caused by an atrial septal defect. Both aortic and mitral stenosis should not give an enlarged pulmonary artery trunk nor increased vascular flow. The findings are not normal given the enlarged pulmonary trunk and increased pulmonary flow. Ebstein anomaly would give a markedly enlarged right heart (e.g., boxed-shaped heart).
 >
 > > [!quote]- References
@@ -944,7 +1024,9 @@ questions: 68
 > - **B.** Atrial fibrillation C Lack of adequate rims
 > - **D.** Bilateral iliac artery thrombosis
 
-> [!success]- Answer B: C
+> [!success]- Show answer (part B)
+> **Answer: C**
+>
 > An Amplatzer septal occluder is now seen on the chest radiograph. Indications for percutaneous atrial septal defect (ASD) closure include hemodynamically significant ASD (such as Qp/Qs > 2) and paradoxical emboli. It is not indicated in patients with small secundum ASD of no hemodynamic significance. It is also not indicated in septum primum, sinus venosus, and unroofed coronary sinus type of ASDs. Atrial fibrillation is not a contraindication to ASD closure. Adequate rims are required for the placement of the Amplatzer device. Only venous access is needed to deploy the device.
 >
 > > [!quote]- References
@@ -957,7 +1039,9 @@ questions: 68
 > - **B.** Heart block
 > - **C.** Embolization/malpositioning D Erosion of the device
 
-> [!success]- Answer C: D
+> [!success]- Show answer (part C)
+> **Answer: D**
+>
 > Complications of ASD occlusion include atrial fibrillation, SVT, heart block, device malposition, embolization, and erosion. The most common immediate complication is device embolization and malpositioning. Atrial fibrillation and heart block also typically occur early. Cardiac erosion is a long-term complication that can be difficult to detect.
 >
 > > [!quote]- References
@@ -978,7 +1062,9 @@ questions: 68
 > - **C.** Endovascular
 > - **D.** None
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > This is an inferior type of sinus venosus atrial septal defect (ASD) associated with anomalous pulmonary venous return of the right inferior pulmonary vein. The treatment is surgical. While secundum ASD can potentially be treated endovascularly with closure devices, sinus venosus ASD cannot be treated endovascularly due to the lack of rims for the device to attach to.
 >
 > > [!quote]- References
@@ -1002,7 +1088,9 @@ questions: 68
 > - **A.** Surgical closure.
 > - **B.** Catheter-based closure. C Leave it alone.
 
-> [!success]- Answer A: C
+> [!success]- Show answer (part A)
+> **Answer: C**
+>
 > Images demonstrate unroofed coronary sinus (note the connection between the left and right atrium and the coronary sinus). In this case, the shunt appears small without evidence of left heart enlargement. Given the small shunt, no treatment is required. Surgical treatment would be considered if there is a significant shunt (Qp/Qs > 2). There is no role for catheter-based closure in unroofed coronary sinus.
 
 > [!question] Part B
@@ -1012,7 +1100,9 @@ questions: 68
 > - **B.** Coarctation of the aorta
 > - **C.** Anomalous right pulmonary venous return D Left-sided SVC
 
-> [!success]- Answer B: D
+> [!success]- Show answer (part B)
+> **Answer: D**
+>
 > Unroofed coronary sinus is associated with left-sided SVC. Azygous continuation of the IVC is associated with polysplenia and many other congenital heart diseases. Coarctation is classically associated with bicuspid aortic valve. Anomalous right pulmonary venous return can be associated with sinus venosus atrial septal defects.
 >
 > > [!quote]- References
@@ -1031,7 +1121,9 @@ questions: 68
 > - **B.** There are three types of ASD. C There are four types of ASD.
 > - **D.** There are five types of ASD.
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > There are 4 types of ASD: sinus venosus, ostium secundum, ostium primum, and unroofed coronary sinus.
 >
 > > [!quote]- References
@@ -1052,7 +1144,9 @@ questions: 68
 > - **C.** Endocarditis prophylaxis is not required for muscular VSD.
 > - **D.** Endocarditis prophylaxis is not required for membranous VSD.
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Muscular VSD can undergo spontaneous closure while membranous VSD will not close spontaneously. Endocarditis prophylaxis is necessary for both muscular and membranous VSDs.
 >
 > > [!quote]- References
@@ -1076,7 +1170,9 @@ questions: 68
 > - **D.** VQ scan
 > - **E.** No further imaging necessary
 
-> [!success]- Answer A: C
+> [!success]- Show answer (part A)
+> **Answer: C**
+>
 > PA and lateral chest radiographs show an abnormal vertical linear opacity along the right lower lung. On the lateral view, it appears to course inferiorly toward the IVC region. This is consistent with the “scimitar sign,” which is suggestive of anomalous pulmonary venous return (scimitar vein). The differential also includes anomalous single pulmonary vein, which would drain normally into the left atrium. These conditions have different treatments (surgical for scimitar, no treatment for anomalous single pulmonary vein). The best next step would be to define the anatomy with a CTA chest. Biopsy would not be helpful and may even be dangerous. CT without IV contrast would not define the vascular anatomy well. VQ scan would not clarify what the tubular structure is. No further imaging would also not be helpful given we need to further define the abnormality.
 >
 > > [!quote]- References
@@ -1092,7 +1188,9 @@ questions: 68
 > - **B.** Right to left
 > - **C.** No shunt
 
-> [!success]- Answer B: A
+> [!success]- Show answer (part B)
+> **Answer: A**
+>
 > A scimitar vein is draining into the IVC. This is a type of anomalous pulmonary venous return and a left to right shunt (remember that the pulmonary veins carry oxygenated blood so it is part of the left circulation). In classic scimitar syndrome, there is anomalous right pulmonary vein, hypoplasia of the right lung along with pulmonary artery hypoplasia, dextrocardia, and systemic arterial supply to the lungs. These features are not always present on all patients. Atrial septal defect (ASD) is not part of the syndrome but can sometimes occur concurrently. If patient is symptomatic due to significant shunting, surgical correction to redirect the vein into the left atrium can be performed.
 >
 > > [!quote]- References
@@ -1115,7 +1213,9 @@ questions: 68
 > - **B.** Muscular ventricular septal defect with Eisenmenger syndrome
 > - **C.** Membranous ventricular septal defect without Eisenmenger syndrome D Membranous ventricular septal defect with Eisenmenger syndrome
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Images show a membranous VSD with evidence of both left to right and right to left shunting (note the mixing of the contrast material at the site of ventricular septal defect). This is consistent with Eisenmenger syndrome with suprasystemic right heart pressures causing right to left shunting. Note the marked right ventricular hypertrophy from the pulmonary hypertension due to long-standing shunt. Muscular ventricular septal defects are located along the muscular septum, which is not shown here.
 >
 > > [!quote]- References
@@ -1140,7 +1240,9 @@ questions: 68
 > - **B.** Aorta C Pulmonary vein
 > - **D.** Left ventricle
 
-> [!success]- Answer A: C
+> [!success]- Show answer (part A)
+> **Answer: C**
+>
 > Image A shows anomalous pulmonary venous return with right superior pulmonary vein (RSPV) returning to SVC. Note the right heart appears enlarged (Image B). Left atrium and ventricle appear normal. Visualized ascending aorta also appears normal.
 >
 > > [!quote]- References
@@ -1153,7 +1255,9 @@ questions: 68
 > - **C.** Medical treatment
 > - **D.** Device closure
 
-> [!success]- Answer B: B
+> [!success]- Show answer (part B)
+> **Answer: B**
+>
 > The images show anomalous pulmonary venous return with the right superior pulmonary vein (RSPV) entering to the SVC. There is significant shunting as evidenced by Qp/Qs of 2.1 and right heart enlargement. In addition, the presence of atrial fibrillation suggests significant volume overloading and chamber remodeling. The best treatment therefore is surgery. Note there is an association between right partial anomalous pulmonary venous return and sinus venosus atrial septal defects. Device closure is not feasible since the anomalous vein needs to be redirected to the left atrium. Medical treatment is not advisable given the significant shunting (Qp/Qs > 1.5) and development of atrial fibrillation. Stenting would not fix this problem.
 >
 > > [!quote]- References
@@ -1178,7 +1282,9 @@ questions: 68
 > - **C.** Pulmonary vein stent is in place.
 > - **D.** Left SVC stent is in place.
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > Frontal and lateral chest radiographs show a narrowed mediastinum with a left pulmonary artery stent. The stent is positioned anteriorly on the lateral view. Coarctation stents would be more superior and posterior in location along the course of the aorta. Pulmonary vein stents would be near the left atrium at a inferior and posterior position. Left SVC stent would be vertical in nature.
 
 > [!question] Part B
@@ -1194,7 +1300,9 @@ questions: 68
 > - **C.** Mustard baffle
 > - **D.** Fontan procedure
 
-> [!success]- Answer B: A
+> [!success]- Show answer (part B)
+> **Answer: A**
+>
 > The pulmonary artery draping over the aorta is a pathognomonic appearance of an arterial switch used to correct underlying dextrotransposition of the great arteries (D-TGA). In this case, the patient had the arterial switch with subsequent left pulmonary stenosis. This was treated with a stent. In a Ross procedure, the native pulmonary valve is switched to the aortic position and a prosthetic pulmonic valve is put in place. Mustard baffle is used to treat dextrotransposition of the great arteries; the systemic and pulmonary venous returns are redirected via baffles to correct for the great vessel switch. In the Fontan procedure, the systemic venous return is connected into the pulmonary arteries directly, bypassing the heart; this is typically used in patients with single ventricular physiology.
 >
 > > [!quote]- References
@@ -1221,7 +1329,9 @@ questions: 68
 > - **C.** Bicuspid aortic valve
 > - **D.** Unicuspid aortic valve
 
-> [!success]- Answer A: A
+> [!success]- Show answer (part A)
+> **Answer: A**
+>
 > The images show enlarged azygos vein seen in interrupted IVC with azygos continuation. This condition is associated with polysplenia. Bicuspid aortic valve is associated with coarctation but also aortic aneurysm from bicuspid aortopathy. Unicuspid aortic valve is associated with aortic stenosis.
 >
 > > [!quote]- References
@@ -1238,7 +1348,9 @@ questions: 68
 > - **C.** Truncus arteriosus
 > - **D.** Normal anatomy
 
-> [!success]- Answer B: B
+> [!success]- Show answer (part B)
+> **Answer: B**
+>
 > The Images show transposition of the vessels with the aorta arising anterior to the pulmonary artery. This is a levo-type of transposition of the great arteries (l-TGA) with ventricular inversion (morphologic RV on the left side, morphologic LV on the right side). With the ventricles switched in position, there is a transposition of the great arteries. However, the flow circuit is normal with the systemic blood going into the pulmonary artery and oxygenated pulmonary venous blood to the aorta. The systemic ventricle on the left is a morphologic right ventricle containing the tricuspid valve. This can cause problems later as the morphologic RV can fail and the tricuspid valve can be leaky. There is also a higher rate of arrhythmia from the systemic RV. As a result, these patients can sometimes present at a young age with already an ICD and valvular replacement.
 >
 > > [!quote]- References
@@ -1253,7 +1365,9 @@ questions: 68
 > - **C.** No contact sports
 > - **D.** ICD placement
 
-> [!success]- Answer C: B
+> [!success]- Show answer (part C)
+> **Answer: B**
+>
 > A retroaortic left circumflex artery is seen. This is a benign coronary anomaly and no surgery is necessary. There is no need for activity restriction or ICD placement.
 >
 > > [!quote]- References
@@ -1276,7 +1390,9 @@ questions: 68
 > - **C.** Jatene arterial switch
 > - **D.** Rastelli procedure
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > There is D-TGA with Mustard/Senning baffle. The great vessels are switched so the procedure switches the inflow to redirect systemic blood to the left ventricle and the pulmonary venous return to the right atrium. Tetralogy repair involves closing the VSD and alleviating the right ventricular outflow tract obstruction. Arterial switch typically show a characteristic draping of the pulmonary artery over the aorta. Rastelli procedure would involve a right ventricular outflow conduit.
 >
 > > [!quote]- References
@@ -1295,7 +1411,9 @@ questions: 68
 > - **B.** Bicuspid C Tricuspid
 > - **D.** Quadricuspid
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > A truncal valve is most often tricuspid, followed by quadricuspid and bicuspid. There is often a ventricular septal defect. Collette and Edwards described 4 types of truncus arteriosus.
 >
 > > [!quote]- References
@@ -1320,7 +1438,9 @@ questions: 68
 > - **C.** Aortic coarctation
 > - **D.** Aortic aneurysm
 
-> [!success]- Answer A: A
+> [!success]- Show answer (part A)
+> **Answer: A**
+>
 > A quadricuspid aortic valve is most associated with aortic insufficiency. It can also be seen with truncus arteriosus. There is no reported association with aortic stenosis, aortic coarctation, or aortic aneurysm.
 
 > [!question] Part B
@@ -1330,7 +1450,9 @@ questions: 68
 > - **C.** Dextrotransposition of the great vessels
 > - **D.** Levotransposition of the great vessels
 
-> [!success]- Answer B: B
+> [!success]- Show answer (part B)
+> **Answer: B**
+>
 > A quadricuspid aortic valve is most often seen with truncus arteriosus.
 >
 > > [!quote]- References
@@ -1353,7 +1475,9 @@ questions: 68
 > - **C.** Sex chromosomal abnormality (XO)
 > - **D.** Cor triatriatum
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Shone syndrome/complex has four components—supravalvular mitral membrane (SVMM), parachute mitral valve, subaortic stenosis (membranous or muscular), and coarctation of the aorta. Bicuspid aortic valve, coarctation, and sex chromosomal abnormality are associated with Turner syndrome.
 >
 > > [!quote]- References
@@ -1374,7 +1498,9 @@ questions: 68
 > - **B.** ICD to prevent sudden cardiac death C No treatment is necessary.
 > - **D.** Follow-up CT in 1 year
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > This is a prepulmonic course of the left coronary arising from the right sinus of Valsalva. No surgery is indicated given this is not prone to sudden death or compression. ICD is also not indicated for primary prevention. Follow-up CTA is not necessary given; this anatomy will not change.
 >
 > > [!quote]- References
@@ -1392,7 +1518,9 @@ questions: 68
 > - **A.** Situs solitus
 > - **B.** Situs inversus C Situs ambiguous
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Situs ambiguous is most associated with congenital heart disease. Situs solitus is normal anatomy and the least associated with congenital heart disease.
 >
 > > [!quote]- References
@@ -1414,7 +1542,9 @@ questions: 68
 > - **B.** Right to left
 > - **C.** Mixed
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Partial anomalous venous return is seen with the left superior pulmonary vein returning to the left brachiocephalic vein. This is a left to right shunt (pulmonary veins carry oxygenated blood). This can be incidental with treatment not considered unless there is evidence for a significant shunt (Qp/Qs > 1.5).
 >
 > > [!quote]- References
@@ -1435,7 +1565,9 @@ questions: 68
 > - **B.** Left ventricle C Coronary sinus
 > - **D.** IVC
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Reformatted oblique image shows a left-sided SVC returning to the coronary sinus. This is a benign anatomical variant that requires no treatment. In rare cases, the left-sided SVC can drain into the left atrium and be associated with unroofed coronary sinus, a type of atrial septal defect.
 >
 > > [!quote]- References
@@ -1454,7 +1586,9 @@ questions: 68
 > - **C.** Sinus venosus atrial septal defect
 > - **D.** Unroofed coronary sinus atrial septal defect
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Mitral valve clefts are seen with primum atrial septal defects (ASD). The ASD is a result of endocardial cushion defects, which result in a atrioventricular canal defect including a septum primum defect. Endocardial cushion defects and mitral valve clefts are associated with Down syndrome (trisomy 21). The other types of ASDs are not associated with mitral valvular abnormalities. A secundum ASD can often be seen in patients with Ebstein anomaly. Sinus venosus ASDs are often seen with right-sided partial anomalous venous return. An unroofed coronary sinus is associated with left-sided SVC.
 >
 > > [!quote]- References
@@ -1475,7 +1609,9 @@ questions: 68
 > - **C.** Fusion of the anterior and septal leaflets
 > - **D.** Hockey stick of the anterior leaflet
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Cardiac MRI in horizontal (Image A) and vertical long-axis (Image B) views show abnormal location of the septal tricuspid leaflet, which is apically displaced (not anteriorly). There is also “atrialization” of the right ventricle due to the abnormal morphology of the tricuspid leaflet. The anterior leaflet is redundant and sail-like. This is consistent with an Ebstein anomaly. Note that Ebstein anomaly has a high association with secundum ASD. There is also an association with maternal lithium and benzodiazepine use. There is no fusion of the anterior and septal leaflets. The hockey stick appearance of the anterior leaflet is seen in mitral stenosis.
 >
 > > [!quote]- References
@@ -1496,7 +1632,9 @@ questions: 68
 > - **C.** Right eparterial, left eparterial
 > - **D.** Right hyparterial, left hyparterial
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Coronal reformat of a CT chest shows situs inversus. Note the left-sided liver and right-sided spleen. There is also azygos continuation in this patient (the large azygos vein on the left above the left bronchus). Right bronchus is now hyparterial while left bronchus is now eparterial. Normal relationship is right eparterial and left hyparterial. Bilateral right-sidedness (asplenia) is both hyparterial. Bilateral left-sidedness (polysplenia) is both hyparterial.
 >
 > > [!quote]- References
@@ -1523,7 +1661,9 @@ questions: 68
 > - **E.** Scimitar sign
 > - **F.** Snowman sign
 
-> [!success]- Answer A: A
+> [!success]- Show answer (part A)
+> **Answer: A**
+>
 > Frontal and lateral chest radiograph shows a narrow mediastinum. The aortic and pulmonic contours are not well seen. This is classically associated with “egg-on-a-string” appearance seen with dextrotransposition of the great arteries. A boot-shaped heart is classically seen in tetralogy of Fallot. A box-shaped heart is seen with Ebstein anomaly. A figure of three is seen with coarctation. The scimitar sign is seen with partial anomalous pulmonary venous return. Finally, the snowman sign is seen with total anomalous pulmonary venous return (TAPVR).
 >
 > > [!quote]- References
@@ -1540,7 +1680,9 @@ questions: 68
 > - **D.** Figure of three
 > - **E.** Scimitar sign F Snowman sign
 
-> [!success]- Answer B: F
+> [!success]- Show answer (part B)
+> **Answer: F**
+>
 > Frontal chest radiograph shows a wide mediastinum with “snowman sign.” This patient has total anomalous pulmonary venous return type I (supracardiac) in which all the pulmonary venous return is via the enlarged left vertical vein. The SVC contour is also enlarged due to the increased pulmonary venous return (both upper systemic and pulmonary venous return all run through the SVC). Note this condition is incompatible with life unless there is also another shunt that allows the mixed blood to enter the left (systemic) circulation (such as an atrial septal defect).
 >
 > > [!quote]- References
@@ -1561,7 +1703,9 @@ questions: 68
 > - **B.** ICD placement
 > - **C.** No treatment D Stress test
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > An anomalous RCA from the left sinus of Valsalva is seen. The RCA takes an interarterial course between the pulmonary artery and aortic root. This has been classically described as a “malignant” course. Treatment is considered surgical due to the theory that the vessel can be compressed between the pulmonary artery and aorta and cause ischemia. However, current treatment of this coronary anomaly is more nuanced. In a young patient with syncope/symptoms, this would certainly be a surgical lesion; however, in an older patient who have survived this incidental “malignant” course for 75 years, one could wonder if there is still a risk of sudden death. In this case, a stress test to see if there is any inducible ischemia from this anomaly is the best choice. ICD would not be indicated for primary prevention.
 >
 > > [!quote]- References
@@ -1584,7 +1728,9 @@ questions: 68
 > - **C.** Mitral regurgitation
 > - **D.** Mitral stenosis
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Axial image shows the aorta to be directly anterior to the pulmonary artery (Image A). This is typically seen with dextrotransposition of the great arteries (D-TGA). The coronal image (Image B) shows the intra-atrial baffle with the SVC baffle directing the upper venous return to the left atrium. Lower extremity venous return from IVC is also redirected to the left atrium. The axial MIP image (Image C) shows the pulmonary veins baffled to the right atrium, which is connected to the systemic right ventricle. Complications of the baffle repair include baffle obstruction, baffle leak, arrhythmias, and right ventricular dysfunction. The morphologic right ventricle is not made for systemic pressures and will tend to fail. There is no reported increased pathology of the mitral valve. There is increased tricuspid insufficiency due to the systemic pressures.
 >
 > > [!quote]- References
@@ -1607,7 +1753,9 @@ questions: 68
 > - **C.** Left atrium
 > - **D.** Left ventricle
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Images show a sinus of Valsalva (SOV) aneurysm involving the noncoronary cusp. SOV aneurysms most often occur in the right and noncoronary cusps. They are associated with aortic regurgitation and supracristal ventricular septal defects. They tend to rupture into the right ventricular outflow tract (RVOT), followed by the right atrium and rarely in the left atrium or ventricle.
 >
 > > [!quote]- References
@@ -1632,7 +1780,9 @@ questions: 68
 > - **C.** Right arch with aberrant left subclavian artery, bronchial artery hypertrophy, ventricular septal defect
 > - **D.** Right arch with mirror image branching, bronchial artery hypertrophy, ventricular septal defect
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Multiple images demonstrate a baby with complex congenital heart disease. There is a right arch with mirror image branching, VSD, overriding aorta, and multiple aortopulmonary collateral arteries (MAPCAs). This is most consistent with pulmonary atresia with ventricular septal defect (PA-VSD). This condition has been previously called as pseudotruncus and classified as type IV of truncus arteriosus. However, this condition is now considered its own entity and can have similar abnormalities as tetralogy of Fallot (TOF) except with pulmonary atresia and MAPCAS. TOF has the following four features: overriding aorta, ventricular septal defect, right ventricular hypertrophy, and right ventricular outflow obstruction.
 >
 > > [!quote]- References
@@ -1655,7 +1805,9 @@ questions: 68
 > - **B.** Premature atherosclerosis C Kawasaki disease
 > - **D.** Coronary fistula
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Multiple oblique reformatted MIP images show dilated coronary arteries with calcification. In a young patient, this is most consistent with history of Kawasaki disease. While the coronary arteries can dilate post nitroglycerin administration, this degree of diffuse ectasia should not be seen along the evidence for atherosclerosis. Premature atherosclerosis would typically not involve 18-year-old patients. Coronary fistula is within the differential for dilated coronary arteries, but there is no evidence for abnormal connections on the images provided.
 >
 > and Great Vessels
@@ -1680,7 +1832,9 @@ questions: 68
 > - **C.** Golden S sign
 > - **D.** Scimitar sign
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > Frontal chest radiograph shows right lung oligemia which is consistent with Westermark sign. Snowman sign is seen with total anomalous venous return. Golden S sign is seen with a hilar mass and upper lobe collapse. Scimitar sign is seen with anomalous pulmonary venous return.
 >
 > > [!quote]- References
@@ -1697,7 +1851,9 @@ questions: 68
 > - **C.** Interventricular septal wall thickness
 > - **D.** Right ventricular wall thickness
 
-> [!success]- Answer B: A
+> [!success]- Show answer (part B)
+> **Answer: A**
+>
 > Right ventricle to left ventricle short-axis ratio is the best measurement to obtain for assessment of right heart strain and the severity of the pulmonary embolism. A ratio of >1 is indicative of RV strain, while >1.5 indicates a severe episode of PE. Interventricular septal wall thickness and right ventricular wall thickness have not been reported to correlate with acute pulmonary embolism outcomes.
 >
 > > [!quote]- References
@@ -1716,7 +1872,9 @@ questions: 68
 > - **C.** Tuberous sclerosis
 > - **D.** Marfan syndrome
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Greater than 50% of patients with pulmonary AVM have HHT, while 5% to 15% of HHT patients have pulmonary AVM.
 >
 > > [!quote]- References

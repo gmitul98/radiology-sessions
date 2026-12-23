@@ -12,7 +12,7 @@ questions: 7
 **7 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 7
 > - **C.** Fetal diethylstilbestrol exposure
 > - **D.** Uterine fibroids
 
-> [!success]- Answer: B. Adhesive disease
+> [!success]- Show answer
+> **Answer: B. Adhesive disease**
+>
 > The imaging demonstrates an irregular filling defect of the fundal endometrial canal associated with bilateral fallopian tube occlusion and venous intravasation. The irregularity of the filling defect and associated fallopian tube occlusions are suggestive of scar tissue formation. Endometrial scarring is commonly the result of prior pregnancy or intervention (e.g., dilatation and curettage [D&C]) and is associated with infertility, pregnancy loss, irregular menses, and pelvic pain. When diffuse, the entire cavity can become occluded (i.e., Asherman syndrome).
 >
 > Endometrial cancer (Answer A) would be unusual in a patient of this age—it typically manifests in the fifth or sixth decade of life—and would present as a filling defect in the endometrial canal when seen at hysterosalpingography. Fetal diethylstilbestrol (DES) exposure (Answer C) would be extremely unlikely in a patient of this age; DES use was discontinued before this 24-year-old patient would have been conceived. The imaging findings are not consistent with uterine fibroids (Answer D). Fibroids stretch the endometrial cavity and/or produce smooth rounded filling defects.
@@ -53,7 +55,9 @@ questions: 7
 > - **B.** One patent fallopian tube
 > - **C.** Two patent fallopian tubes
 
-> [!success]- Answer: A. Zero patent fallopian tubes
+> [!success]- Show answer
+> **Answer: A. Zero patent fallopian tubes**
+>
 > The images demonstrate nonvisualization of the fallopian tubes, deformity of the fundal endometrium related to inadvertent catheter puncture, intravasation into small fundal myometrial vessels, and filling of a right pelvic vein, consistent with venous intravasation. Note that the tubular contrast material-filled structure in the right adnexa arises from the site of fundal intravasation, and not the uterine cornua as would be expected for a fallopian tube. The crescent-shaped contrast material at the base of the image is within the vagina and not the intraperitoneal cavity.
 >
 > Intravasation into pelvic veins and/or lymphatics can occur with a pressurized endometrial cavity (i.e., a high-pressure HSG injection) or inadvertent catheter puncture of the myometrium (as in this case). Other than potentially confusing intravasation for fallopian tube patency, it is a clinically insignificant finding. No adjuvant antibiotic prophylaxis is necessary. Rarely, allergic-like reactions to the intravasated contrast material can occur.
@@ -77,7 +81,9 @@ questions: 7
 > - **C.** Pelvic inflammatory disease
 > - **D.** Pelvic mass
 
-> [!success]- Answer: D. Pelvic mass
+> [!success]- Show answer
+> **Answer: D. Pelvic mass**
+>
 > The images demonstrate marked displacement of otherwise normal-appearing fallopian tubes consistent with local mass effect. There is also subtle elongation of and indentation upon the right endometrial canal. These findings are consistent with pelvic masses. In a young patient, large parauterine masses are most likely to represent fibroids. The following pelvic MR images were obtained in the same patient, confirming the suspected diagnosis. Compare the shape of the uterus on the MR images to the mass effect on the HSG.
 >
 > The HSG findings are not normal (Answer A) because the fallopian tubes are not in a normal position. Pelvic inflammatory disease (Answer C) can result in a variety of findings including hydrosalpinges, salpingitis isthmica nodosa, pelvic inclusion cysts, and scarring, but none of those findings are present in this case. The images are not typical for a congenital variant (Answer B).
@@ -104,7 +110,9 @@ questions: 7
 > - **D.** Intravenous antibiotic therapy and drainage
 > - **E.** Surgical resection
 
-> [!success]- Answer: C. Intravenous antibiotic therapy
+> [!success]- Show answer
+> **Answer: C. Intravenous antibiotic therapy**
+>
 > The clinical history and imaging findings are consistent with a hydro/pyosalpinx and a small tuboovarian abscess in the setting of pelvic inflammatory disease. The best next step is intravenous antibiotic therapy. Percutaneous drainage is likely not needed. The majority of small tuboovarian abscesses <8 cm will respond to antibiotic therapy alone. Large abscesses (>8 cm) and those that fail antibiotic therapy can be drained safely percutaneously. Common routes of access include transvaginal, transrectal, transabdominal, and transgluteal.
 >
 > > [!quote]- References
@@ -126,7 +134,9 @@ questions: 7
 > - **C.** Abnormal device position, bilateral tubal occlusion
 > - **D.** Abnormal device position, insufficient tubal occlusion
 
-> [!success]- Answer: A. Normal device position, bilateral tubal occlusion
+> [!success]- Show answer
+> **Answer: A. Normal device position, bilateral tubal occlusion**
+>
 > The fallopian tube microinserts are in a normal position, and there is bilateral fallopian tube occlusion. It is common for normally positioned inserts to assume the tortuous course of the fallopian tubes. Therefore, the device may be foreshortened or superimposed during fluoroscopy (e.g., the right-sided insert in this case).
 >
 > Fallopian tube microinserts are a minimally invasive method of permanent sterilization placed through a hysteroscopic approach. Hysterosalpingography (HSG) is typically performed 3 months after microinsert placement to (1) determine whether the devices remain appropriately positioned and (2) to evaluate tubal patency. An estimated 5% to 15% of women who receive these devices will still have patent tubes (i.e., incomplete sterilization) at 3 months. In these cases, other means of contraception are continued until tubal occlusion can be verified on a follow-up HSG.
@@ -160,7 +170,9 @@ questions: 7
 > - **C.** Congenital mesonephric duct abnormality
 > - **D.** Fetal diethylstilbestrol exposure
 
-> [!success]- Answer: B. Prior Chlamydia trachomatis infection
+> [!success]- Show answer
+> **Answer: B. Prior Chlamydia trachomatis infection**
+>
 > The imaging demonstrates multiple tiny saclike contrast material–filled collections along the isthmic segment of the fallopian tube consistent with salpingitis isthmica nodosa. This condition is believed to result from scarring related to prior pelvic inflammatory disease (Neisseria gonorrhoeae infection, Chlamydia trachomatis infection) or in some cases endometriosis. It is a strong risk factor for infertility and tubal ectopic pregnancy.
 >
 > > [!quote]- References
@@ -179,7 +191,9 @@ questions: 7
 >
 > ![[CR GU 8-30 2.jpg]]
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > = 3, B = 1, C = 4, D = 2. The fallopian tube has four main segments. From medial to lateral, they include the interstitial segment (the segment that tunnels through the myometrium), the isthmic segment (the thinnest and longest segment where salpingitis isthmica nodosa develops), the ampullary segment (the lateral dilated segment where ectopic pregnancy is most common), and the infundibulum (the lateral-most funnel-shaped segment that receives the ovum and contains fimbriae).
 >
 > ![[CR GU 8-30 ans.jpg]]

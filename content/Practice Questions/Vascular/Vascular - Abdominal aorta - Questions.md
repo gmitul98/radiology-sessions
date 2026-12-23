@@ -12,7 +12,7 @@ questions: 5
 **5 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015), Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 5
 > - **C.** 5.0 cm
 > - **D.** 5.5 cm
 
-> [!success]- Answer: D. 5.5 cm
+> [!success]- Show answer
+> **Answer: D. 5.5 cm**
+>
 > Current recommendations are that asymptomatic abdominal aortic aneurysms in average-risk patients should be repaired when ≥5.5 cm. This guideline represents a balancing of the risk of rupture and the risk of repair. The annual risk of rupture of an abdominal aortic aneurysm 5.0 to 5.9 cm is estimated to be between 3% and 15%. Other indications for repair include (1) symptomatic aneurysms, (2) aneurysm growth rate ≥0.5 cm within 6 months, and (3) ruptured aneurysms.
 >
 > > [!quote]- References
@@ -46,7 +48,9 @@ questions: 5
 > - **C.** Surgical ligation
 > - **D.** Endograft excision
 
-> [!success]- Answer: A. Annual observation
+> [!success]- Show answer
+> **Answer: A. Annual observation**
+>
 > The sharp decrease in size of the aneurysm sac despite the presence of a small type II endoleak indicates that the sac is not under significant pressure, and therefore observation is the best choice. Many type II endoleaks will spontaneously thrombose and very few result in clinically significant sequelae. The stability of the aneurysm sac is the most important criterion guiding management. In general, persistent (>6 months) type II endoleaks associated with aneurysm sac growth (≥5 mm) should be treated, while asymptomatic type II endoleaks that spontaneously resolve or are associated with a stable or decreasing sac size can be observed.
 >
 > > [!quote]- References
@@ -69,7 +73,9 @@ questions: 5
 > - **D.** Pink
 > - **E.** The aneurysm sac should not be measured on this image.
 
-> [!success]- Answer: E. The aneurysm sac should not be measured on this image.
+> [!success]- Show answer
+> **Answer: E. The aneurysm sac should not be measured on this image.**
+>
 > Aneurysm sacs should be measured along a plane perpendicular to the vascular center line (i.e., center line measurement). Convenience measurements made on directly acquired sections will under- or overrepresent the true aneurysm sac size and can have a deleterious effect on management. Specifically, size thresholds and growth rates are often key determinants guiding the decision to intervene upon an abdominal aortic aneurysm. If the measurements used for this decision making are erroneous, the decision making will be flawed.
 >
 > The following is a typical aortic center line generated from a 3D workstation. Diameter measurements should be perpendicular to this center line extending from outer wall to outer wall at the maximum width. The diameter measurement performed in the upper left-hand image is at the superior margin of the aneurysm sac. A maximum caliber measurement of the abdominal aortic aneurysm would be made inferior to this where the aneurysm sac is largest.
@@ -95,7 +101,9 @@ questions: 5
 > - **C.** Type II endoleak
 > - **D.** Leiomyosarcoma
 
-> [!success]- Answer: A. Ruptured aortic aneurysm
+> [!success]- Show answer
+> **Answer: A. Ruptured aortic aneurysm**
+>
 > The most common finding in ruptured abdominal aortic aneurysm (AAA) is retroperitoneal hemorrhage (white arrows) adjacent to an AAA an as shown on this contrast-enhanced CT scan. This is a surgical emergency. Signs of AAA instability seen in this case include the crescent sign (black arrow) within the mural thrombus and loss of intimal calcification along a section of the wall.
 >
 > ![[CR GI 9-8 ans.jpg]]
@@ -125,7 +133,9 @@ questions: 5
 > - **C.** Fall from extreme height
 > - **D.** Hyperextension injury
 
-> [!success]- Answer: B. Lap-belt compression
+> [!success]- Show answer
+> **Answer: B. Lap-belt compression**
+>
 > This constellation of findings is consistent with lap-belt compression injury. There is abnormal thickening and hypoenhancement of the transverse duodenal segment (short white arrows), which was confirmed at surgery to be completely transected. The CT images show linear intraluminal filling defects within the abdominal aorta (long white arrows). Sagittal images show the aortic injury is at the same level as a vertebral body fracture (long black arrow). Small bowel injuries and abdominal aortic injuries are each relatively uncommon following blunt trauma. However, seatbelts, and in particular lap belts, have been implicated in a pattern of blunt abdominal trauma variably involving flexion–distraction spine injuries, bowel injuries, and abdominal aortic injuries. There have also been reports of rupture of the spleen, pancreas, kidney, liver, and gravid uterus. Delayed diagnosis can lead to significant morbidity and mortality.
 >
 > ![[CR GI 10-4 ans.jpg]]

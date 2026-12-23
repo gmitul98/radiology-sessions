@@ -12,7 +12,7 @@ questions: 13
 **13 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 13
 > - **C.** Lunotriquetral
 > - **D.** Capitate–hamate
 
-> [!success]- Answer: C. Lunotriquetral
+> [!success]- Show answer
+> **Answer: C. Lunotriquetral**
+>
 > Lunotriquetral carpal coalition is a common anatomic variant, present in roughly 0.1% of the population.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 13
 > - **C.** Perilunate dislocation
 > - **D.** Madelung deformity
 
-> [!success]- Answer: D. Madelung deformity
+> [!success]- Show answer
+> **Answer: D. Madelung deformity**
+>
 > Images depict a shortened distal radius, which demonstrates abnormal ulnar tilt of its distal articular surface. Findings are characteristic of the Madelung deformity. Madelung deformity is often idiopathic but can also be seen in the setting of prior trauma, Turner disease, or skeletal dysplasias such as hereditary multiple exostoses. Scapholunate advanced collapse (SLAC wrist) is a pattern of wrist malalignment characterized by widening of the scapholunate interval, midcarpal collapse, proximal migration of the capitate, and radioscaphoid degenerative changes. Common causes of SLAC wrist include prior trauma or Calcium pyrophosphate deposition disease (CPPD) arthropathy. Kienböck disease describes a condition characterized by osteonecrosis of the lunate.
 >
 > > [!quote]- References
@@ -69,7 +73,9 @@ questions: 13
 > - **D.** Extensor carpi ulnaris—compartment IV
 > - **E.** Extensor digiti minimi—compartment V
 
-> [!success]- Answer: E. Extensor digiti minimi—compartment V
+> [!success]- Show answer
+> **Answer: E. Extensor digiti minimi—compartment V**
+>
 > The extensor tendons are the dorsal tendons of the wrist and are superficial to the capsule of the wrist. They extend to insert on the carpal bones and phalanges. There are six extensor compartments, which are numbered from the radial to ulnar direction. The compartments are best delineated on axial sequences. Compartment I is composed of the abductor pollicis longus and extensor pollicis brevis tendons and is located along the lateral border of the radius. Compartment II contains the extensor carpi radialis longus and extensor carpi radialis brevis tendons. Compartment II rests along the dorsal and lateral aspect of the radius. Compartment III includes the extensor pollicis longus tendon. Compartment IV is composed of the extensor digitorum and extensor indicis tendons with a shared tendon sheath. The extensor digiti minimi tendon is in Compartment V. Compartment VI contains the extensor carpi ulnaris. Compartments II and III are separated by Lister tubercle, a bony ridge at the dorsal radius.
 >
 > > [!quote]- References
@@ -91,7 +97,9 @@ questions: 13
 > - **C.** Ulnar negative variance
 > - **D.** Distal radioulnar impingement
 
-> [!success]- Answer: C. Ulnar negative variance
+> [!success]- Show answer
+> **Answer: C. Ulnar negative variance**
+>
 > The coronal T1-weighted image shows replacement of the expected fatty marrow signal within the lunate by diffuse T1 hypointensity. The lunate demonstrates an abnormal configuration with flattening. These findings are compatible with lunate osteonecrosis, also called Kienböck disease. After AVN of the proximal pole of the scaphoid, the lunate is the most likely carpal bone to undergo osteonecrosis. The injury results from damage to the tenuous blood supply to the bone, usually from chronic repetitive microtrauma such as that occurs in manual laborers. Ulnar negative variance is often associated with this pathology, due to altered force distribution across the lunate. Ulnar positive variance can be associated with ulnolunate abutment syndrome, resulting in tears of the triangular fibrocartilage and ulnolunate degenerative arthrosis. Distal radioulnar impingement refers to impingement of an abnormally shortened distal ulna against the radius proximal to the sigmoid notch.
 >
 > > [!quote]- References
@@ -113,7 +121,9 @@ questions: 13
 > - **C.** Carpometacarpal dislocation most commonly occurs volarly.
 > - **D.** One view is usually sufficient to make the diagnosis.
 
-> [!success]- Answer: B. Carpometacarpal dislocation without fracture is rare.
+> [!success]- Show answer
+> **Answer: B. Carpometacarpal dislocation without fracture is rare.**
+>
 > The majority of carpometacarpal (CMC) dislocations involve multiple joints. Dislocation of the CMC joints other than the thumb is rare. When CMC dislocation occurs, there is usually an associated fracture due to the strength of the CMC and intermetacarpal ligaments. The index (second) and long (third) finger CMC articulations are relatively immobile, and therefore ring (fourth) and little (fifth) finger CMC dislocations are more common. CMC dislocations can be subtle on the standard three radiographic views of the hand, and CT can be helpful when CMC dislocation is suspected.
 >
 > > [!quote]- References
@@ -135,7 +145,9 @@ questions: 13
 > - **C.** Flexor digitorum profundus
 > - **D.** Extensor pollicis longus
 
-> [!success]- Answer: A. Abductor pollicis
+> [!success]- Show answer
+> **Answer: A. Abductor pollicis**
+>
 > A Bennett fracture is a noncomminuted intra-articular fracture of the base of the thumb metacarpal. The larger fracture fragment is retracted proximally by the unopposed action of the abductor pollicis longus tendon. This injury may require open reduction and internal fixation. A Rolando fracture is a three-part intra-articular fracture of the first metacarpal base and has a worse prognosis than the two-part Bennett fracture.
 >
 > > [!quote]- References
@@ -157,7 +169,9 @@ questions: 13
 > - **C.** Extensor hood
 > - **D.** Flexor pollicis longus
 
-> [!success]- Answer: A. Adductor aponeurosis
+> [!success]- Show answer
+> **Answer: A. Adductor aponeurosis**
+>
 > Gamekeeper thumb refers to an injury of the ulnar collateral ligament (UCL) at the thumb metacarpophalangeal joint (MCP). Currently, the injury is most frequently seen in skiing-related trauma. Mechanistically, the injury results from excessive valgus stress applied across the MCP joint of the thumb. The injury may be associated with avulsion fractures of the distal attachment of the ulnar collateral ligament, as pictured. MRI is often performed with suspected UCL injuries, both to evaluate the degree of injury to the UCL and to determine the presence or absence of a Stener lesion, which requires surgical management. A Stener lesion refers to cases in which the torn and retracted proximal UCL becomes entrapped superficial to the adductor aponeurosis, preventing apposition of the proximal and distal fragments and thus resulting in inadequate healing.
 >
 > > [!quote]- References
@@ -179,7 +193,9 @@ questions: 13
 > - **C.** Avulsion of the flexor digitorum profundus tendon
 > - **D.** Avulsion of the central slip of the extensor digitorum tendon
 
-> [!success]- Answer: A. Hyperextension of the proximal interphalangeal joint
+> [!success]- Show answer
+> **Answer: A. Hyperextension of the proximal interphalangeal joint**
+>
 > The volar plate is a thickened, fibrous band of connective tissue along the palmar aspect of the first metacarpophalangeal and second through fifth interphalangeal joint capsules. This structure combines with the radial and ulnar collateral ligaments to maintain stability across these joints. The volar plate is most commonly injured at the level of the PIP joint and results from hyperextension. In some cases, the volar plate avulses a thin fragment of bone from the palmar aspect of the base of the middle phalanx, as pictured in the lateral radiograph. This injury is best appreciated on lateral images of the digit of concern.
 >
 > > [!quote]- References
@@ -199,7 +215,9 @@ questions: 13
 > - **C.** Distal pole
 > - **D.** Tubercle
 
-> [!success]- Answer: A. Proximal pole
+> [!success]- Show answer
+> **Answer: A. Proximal pole**
+>
 > The scaphoid has a variable blood supply. However, 70% to 80% of patients have a distal blood supply with a branch that supplies the proximal pole. Scaphoid waist fractures can disrupt the blood supply to the middle and proximal poles. The more proximal the fracture in the scaphoid, the higher the incidence of avascular necrosis due to disruption of blood supply.
 >
 > > [!quote]- References
@@ -222,7 +240,9 @@ questions: 13
 > - **D.** Extensor carpi ulnaris
 > - **E.** Extensor indicis
 
-> [!success]- Answer: A. Extensor digiti minimi
+> [!success]- Show answer
+> **Answer: A. Extensor digiti minimi**
+>
 > A lateral radiograph of the hand demonstrates a proximally displaced avulsion fracture of the dorsal aspect of the base of the little finger distal phalanx. This represents the attachment site of the extensor tendon, which, in the case of the fifth finger, is named the extensor digiti minimi. Flexion deformity results from the unopposed action of the flexor digitorum profundus, which inserts volarly. This injury is known in the literature as both mallet finger and baseball finger. In some instances, the fracture occurs distal to the extensor insertion. In such cases, the fragment is not displaced proximally and no flexion deformity occurs.
 >
 > > [!quote]- References
@@ -244,7 +264,9 @@ questions: 13
 > - **C.** Transscaphoid perilunate dislocation
 > - **D.** Scaphocapitate fracture dislocation
 
-> [!success]- Answer: B. Lunate dislocation
+> [!success]- Show answer
+> **Answer: B. Lunate dislocation**
+>
 > Carpal dislocations can be difficult to diagnose on radiographs. The most common form of carpal dislocation is perilunate dislocation. On the AP view, the lunate is triangular in shape. On the lateral view, there is volar rotation of the lunate with dorsal dislocation of the carpus with respect to the lunate. In lunate dislocation, as shown in the provided images, the lunate also has a triangular shape on the AP view, but the lunate is completely dislocated on the lateral view. The remainder of the carpus is normally aligned. The most common type of perilunate injury is transscaphoid perilunate dislocation where there is a scaphoid fracture and perilunate dislocation. The scaphocapitate fracture is a rare transverse fracture of the scaphoid waist and capitate that can occur with perilunate dislocation.
 >
 > > [!quote]- References
@@ -266,7 +288,9 @@ questions: 13
 > - **C.** Hardware failure
 > - **D.** Avascular necrosis
 
-> [!success]- Answer: D. Avascular necrosis
+> [!success]- Show answer
+> **Answer: D. Avascular necrosis**
+>
 > The initial radiographs show a comminuted fracture of the radius that subsequently healed. The 6-week follow-up radiograph and CT scan demonstrate sclerosis of the proximal pole of the scaphoid consistent with avascular necrosis secondary to a scaphoid waist fracture. The osteopenia of the carpals is secondary to immobilization of wrist rather than reflex sympathetic dystrophy. There is no lucency around the fixation pins through the distal radius that would be expected in the case of hardware failure. Proximal pole scaphoid fractures are the most susceptible to avascular necrosis due to vascular disruption. Approximately 15% to 30% of scaphoid fractures develop avascular necrosis. The radiographic and CT findings include sclerosis, fragmentation, and collapse. The sclerotic bone demonstrates low T1 and fluid-sensitive signal intensity on MRI.
 >
 > > [!quote]- References
@@ -290,7 +314,9 @@ questions: 13
 > - **C.** Lunate dislocation
 > - **D.** Midcarpal dislocation
 
-> [!success]- Answer A: A. Perilunate dislocation
+> [!success]- Show answer (part A)
+> **Answer: A. Perilunate dislocation**
+>
 > The frontal radiograph shows loss of congruity of the carpal arcs and a triangular configuration of the lunate. The lateral view demonstrates maintenance of the expected alignment of the lunate and radius; however, the capitate and remaining carpal bones are dorsally dislocated. Findings are compatible with perilunate dislocation.
 >
 > > [!quote]- References
@@ -304,7 +330,9 @@ questions: 13
 > - **C.** Scapholunate; lunocapitate; lunotriquetral
 > - **D.** Lunocapitate; lunotriquetral; scapholunate
 
-> [!success]- Answer B: C. Scapholunate; lunocapitate; lunotriquetral
+> [!success]- Show answer (part B)
+> **Answer: C. Scapholunate; lunocapitate; lunotriquetral**
+>
 > Lesser arc injuries are purely ligamentous injuries that progress through the carpal joint spaces in order of increasing severity as follows: (1) scapholunate (scapholunate dissociation), (2) lunocapitate (perilunate dislocation), (3) lunotriquetral (midcarpal dislocation), and (4) proximal migration of the capitate and unrestrained lunate (lunate dislocation).
 >
 > > [!quote]- References

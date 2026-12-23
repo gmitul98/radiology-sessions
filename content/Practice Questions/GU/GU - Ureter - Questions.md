@@ -12,7 +12,7 @@ questions: 11
 **11 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -29,7 +29,9 @@ questions: 11
 > - **D.** Parasitic infection
 > - **E.** The etiology cannot be determined with the provided images.
 
-> [!success]- Answer: C. Contrast material
+> [!success]- Show answer
+> **Answer: C. Contrast material**
+>
 > The hypointense material within the left renal pelvis on the right-hand T1-weighted postcontrast image from the question is concentrated gadolinium-based contrast material (GBCM). Note the homogeneous fluid-signal intensity appearance shown within the same location on the left-hand T2-weighted image. If the material was caused by a fixed filling defect, such as hemorrhage, a mass, or a parasitic infection, the filling defect(s) would likely be visible on the T2-weighted image as well.
 >
 > The principal diagnostic effect of GBCM is to indirectly shorten the T1 time of adjacent protons, but it also shortens T2 relaxation times. This effect is not noticeable on most T1-weighted images because the T1-shortening effects dominate. However, when gadolinium becomes highly concentrated (e.g., within a dilated renal pelvis, or in the dependent urinary bladder), the T2-shortening effects take over and produce a signal void. Remember that no image reflects purely T1 information or purely T2 information. MR images are a combination of both, with “weighting” toward one or the other based on the desired image contrast.
@@ -53,7 +55,9 @@ questions: 11
 > - **C.** Schistosoma haematobium and Proteus mirabilis
 > - **D.** Escherichia coli and Proteus mirabilis
 
-> [!success]- Answer: A. Urothelial cancer and Mycobacterium tuberculosis
+> [!success]- Show answer
+> **Answer: A. Urothelial cancer and Mycobacterium tuberculosis**
+>
 > The images demonstrate an “amputated calyx,” which is an infundibular stricture that results in dilation of the upstream calyces and nonvisualization of the infundibulum. It is most commonly seen in the setting of upper tract urothelial cancer and, in endemic areas, genitourinary tuberculosis.
 >
 > Renal calculi (Answer B) do not typically cause this appearance. Schistosoma haematobium (Answer C) produces an ascending infection of the urinary tract associated with hemorrhagic cystitis, bladder wall calcifications, and squamous cell carcinoma of the bladder. Urinary strictures associated with Schistosoma haematobium usually concentrate in the distal ureters. Proteus mirabilis (Answers C and D) is a urease-producing organism that infects the urinary tract and is associated with staghorn calculi. Escherichia coli (Answer D) is one of the most common causes of urinary tract infection in the United States. Neither Proteus mirabilis nor Escherichia coli are common causes of urinary tract strictures.
@@ -77,7 +81,9 @@ questions: 11
 > - **C.** The upper pole moiety will insert superior and lateral to the lower pole moiety.
 > - **D.** The upper pole moiety will insert inferior and lateral to the lower pole moiety.
 
-> [!success]- Answer: B. The upper pole moiety will insert inferior and medial to the lower pole moiety.
+> [!success]- Show answer
+> **Answer: B. The upper pole moiety will insert inferior and medial to the lower pole moiety.**
+>
 > The Weigert-Meyer rule predicts that in a completely duplicated system, the upper pole moiety will insert inferior and medial to the lower pole moiety. Only rare exceptions to this rule exist. This rule is useful because duplicated systems have ectopic insertions; localizing these insertion sites is important for management. Ectopic ureters can insert into the bladder (most common), infrasphincteric urethra, seminal vesicles, vagina, fallopian tubes, ejaculatory ducts, and perineum. When an ectopic ureter inserts into the bladder, it often forms a ureterocele, which manifests as a so-called cobra-head deformity. “Cobra-head” describes the shape of the filling defect within the bladder caused by the distally dilated ectopic ureter.
 >
 > > [!quote]- References
@@ -101,7 +107,9 @@ questions: 11
 > - **C.** Benign vascular impressions
 > - **D.** Benign ureteral “kinks”
 
-> [!success]- Answer: B. Benign condition associated with urothelial carcinoma
+> [!success]- Show answer
+> **Answer: B. Benign condition associated with urothelial carcinoma**
+>
 > The images demonstrate numerous contrast-filled pseudodiverticula arising from the ureteral walls consistent with ureteral pseudodiverticulosis. This uncommon condition is associated with chronic urinary tract infection, and it has a strong association with urothelial malignancy (up to 45% of affected patients will develop a urothelial malignancy). Routine surveillance of the upper and lower urinary tracts is recommended in these patients. Despite the location of the pseudodiverticula, urothelial carcinoma of the bladder remains more common than urothelial carcinoma of the upper tracts (as it is in the general population). When urothelial carcinoma does develop, it usually does so 2 to 10 years after the pseudodiverticula are initially identified. Benign vascular impressions (Answer C) and benign ureteral “kinks” (Answer D) can distort the ureter, but they do not cause outpouchings to extend beyond the normal luminal contour. Only the left ureter from the question has extrinsic impressions that might reflect “kinks” or vascular impressions; therefore Answer C and Answer D are not the best choices.
 >
 > > [!quote]- References
@@ -123,7 +131,9 @@ questions: 11
 > - **C.** Abnormal spontaneous reflux, grade V
 > - **D.** Expected finding
 
-> [!success]- Answer: D. Expected finding
+> [!success]- Show answer
+> **Answer: D. Expected finding**
+>
 > It is often normal to see spontaneous ureteric reflux after an ileal loop creation. This is because the submucosal tunnel of the ureter through the bladder wall, which helps prevent reflux from occurring in the native system, is no longer present. In some cases, antirefluxing surgical techniques are applied to the ureteroenteric anastomoses to minimize the risk of high-volume reflux. In this case, a refluxing end-to-end anastomosis was created. Absence of reflux in this setting is actually an indirect sign of pathology (e.g., benign stricture [most common], obstructing mass) at the level of the anastomosis. The normal pattern of reflux seen after ileal loop creation can be exploited during a loopogram to monitor the upper tract(s) for metachronous urothelial carcinoma recurrence.
 >
 > > [!quote]- References
@@ -145,7 +155,9 @@ questions: 11
 > - **C.** Comet tail sign, which supports the diagnosis of a urothelial malignancy
 > - **D.** Comet tail sign, which supports the diagnosis of a ureteral calculus
 
-> [!success]- Answer: A. Goblet sign, which supports the diagnosis of a urothelial malignancy
+> [!success]- Show answer
+> **Answer: A. Goblet sign, which supports the diagnosis of a urothelial malignancy**
+>
 > The images demonstrate a “goblet sign,” which is associated with urothelial carcinoma of the ureter. It is caused by slow expansion of a mass within the lumen of the ureter that grows slowly enough to allow the segment to distend and accommodate its growth pattern. It can also be seen with other slowly growing processes (e.g., ureteral metastasis, ureteral endometriosis). The combined features of a central ureteral filling defect with a tapered lumen caudal to it produce the shape of a goblet (i.e., wine glass). Interestingly, there is a second sign on the images that favors urothelial carcinoma of the ureter: the “stipple sign.” This sign, described in 1979, is characterized by entrapment of contrast material within the lucent papillary projections of a urothelial malignancy.
 >
 > The “comet tail” sign (Answers C and D) is a finding on CT in which a calcification (the “comet”) is at the tip of a linear soft tissue attenuation structure (a vein) without a surrounding rim. When seen, it favors that the calcification is a phlebolith (i.e., a benign venous calcification) and not a calcification in the ureter.
@@ -169,7 +181,9 @@ questions: 11
 > - **C.** Hyperparathyroidism
 > - **D.** Diabetes mellitus type 1
 
-> [!success]- Answer: B. Warfarin therapy
+> [!success]- Show answer
+> **Answer: B. Warfarin therapy**
+>
 > The most likely cause of this large intraluminal mass is a blood clot. Of the answers, warfarin therapy related to the patient's atrial fibrillation is the best choice (Answer B). The mass shows no connection with the bladder wall, and it has retractile, concave margins. Smoking (Answer A) is a risk factor for bladder cancer; bladder cancer would be expected to arise from the wall and not be solely intraluminal. Hyperparathyroidism (Answer C) is a risk factor for calculus disease; though bladder calculi can be quite large, they would not “float” in urine or be so low in attenuation. Diabetes mellitus type 1 (Answer D) is a risk factor for papillary necrosis; filling defects from sloughed papillae would not be this large.
 >
 > A generic differential diagnosis for a filling defect in the urinary tract includes blood, pus, stone, mass, sloughed papilla, and fungus ball.
@@ -194,7 +208,9 @@ questions: 11
 > - **D.** Cytarabine
 > - **E.** Vincristine
 
-> [!success]- Answer: C. Cyclophosphamide
+> [!success]- Show answer
+> **Answer: C. Cyclophosphamide**
+>
 > The image demonstrates a markedly thick-walled urinary bladder with high-attenuation intraluminal filling defects compatible with hemorrhagic cystitis. Of the listed agents, cyclophosphamide (specifically, its metabolite acrolein) has the strongest association with this disease. In addition to causing hemorrhagic cystitis, the acrolein metabolite of cyclophosphamide is also considered a risk factor for bladder cancer. The toxic effects of acrolein can be mitigated by the compound mesna (sodium 2-sulfanylethanesulfonate) if mesna is coadministered with cyclophosphamide. Other risk factors for hemorrhagic cystitis other than chemotherapeutics include pelvic radiation, infection (e.g., BK virus), and stem cell transplantation.
 >
 > > [!quote]- References
@@ -216,7 +232,9 @@ questions: 11
 > - **C.** Vesicoureteric reflux
 > - **D.** Prune belly syndrome
 
-> [!success]- Answer: B. Congenital duplication
+> [!success]- Show answer
+> **Answer: B. Congenital duplication**
+>
 > The image demonstrates a thin-walled ureterocele inserting near the right ureterovesical junction (UVJ). Such ureteroceles are usually associated with the insertion of an upper pole moiety in the setting of a complete congenital duplication and can be classified as “orthotopic” or “ectopic.” Orthotopic ureteroceles insert at the expected location of the UVJ, while ectopic ureteroceles insert elsewhere, either at an atypical location on the bladder wall or on another organ. Thin-walled ureteroceles associated with congenital duplication should be distinguished from thick-walled pseudoureteroceles associated with ureteral filling defects such as calculi or urothelial cancer. A pseudoureterocele due to multiple impacted distal right ureteral calculi is shown below.
 >
 > ![[CR GU 5-26 ans.jpg]]
@@ -243,7 +261,9 @@ questions: 11
 > - **D.** Fungal infection
 > - **E.** Schistosoma haematobium
 
-> [!success]- Answer: A. Urothelial carcinoma
+> [!success]- Show answer
+> **Answer: A. Urothelial carcinoma**
+>
 > The images demonstrate a “coiled catheter sign,” which historically has been associated with urothelial carcinoma of the ureter. The soft tissue mass obstructs the ureter, preventing the wire or catheter from traversing it. Other mass-like causes of ureteric obstruction, such as calculi (Answer B), blood clots (Answer C), and fungal disease (Answer D), can usually be bypassed by a wire or catheter. Schistosoma haematobium–associated strictures (Answer E) are not usually mass-like and are rare in the United States.
 >
 > > [!quote]- References
@@ -265,7 +285,9 @@ questions: 11
 > - **C.** CTU detects less incidental findings than IVU.
 > - **D.** CTU has a higher accuracy than IVU.
 
-> [!success]- Answer: D. CTU has a higher accuracy than IVU.
+> [!success]- Show answer
+> **Answer: D. CTU has a higher accuracy than IVU.**
+>
 > The accuracy of CT urography (CTU) is substantially greater than the accuracy of intravenous pyelography (IVP) for the detection of upper tract malignancy. This is the principle explanation for the rapid shift in utilization away from IVP and toward CTU. However, CTU also has costs associated with its use. In particular, it is more expensive, the radiation dose tends to be higher (Answer A), and it detects more incidental findings unrelated to the urinary tract (Answer C). The contrast material dose used for both studies is relatively similar (Answer B). CTU is now considered a routine part of clinical care for the management of patients with hematuria, while IVP is now performed rarely in the United States.
 >
 > > [!quote]- References

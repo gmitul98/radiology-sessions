@@ -11,7 +11,7 @@ questions: 16
 **16 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -25,7 +25,9 @@ questions: 16
 > - **C.** Sensitivity: 75%, specificity: 80%
 > - **D.** Sensitivity: 25%, specificity: 20%
 
-> [!success]- Answer: C. Sensitivity: 75%, specificity: 80%
+> [!success]- Show answer
+> **Answer: C. Sensitivity: 75%, specificity: 80%**
+>
 > The sensitivity is 75%, and the specificity is 80%. Unlike positive (PPV) and negative (NPV) predictive values, which vary with the disease prevalence, sensitivity and specificity are fixed characteristics of the test. Sensitivity indicates the probability that the test will be positive in a patient with the disease (true positive rate), while specificity indicates the probability that the test will be negative in a patient without the disease (true negative rate). Most clinical decisions do not rely on sensitivity and specificity because usually it is unknown whether the patient has the disease; most clinical decisions instead rely on positive and negative predictive value, which are the probabilities that the patient has (PPV) or does not have (NPV) the disease given that the test is positive (PPV) or negative (NPV). To calculate these parameters, it is helpful to organize the data into a 2 × 2 table, as follows:
 >
 > ![[CR GU 4-30 ans.jpg]]
@@ -49,7 +51,9 @@ questions: 16
 > - **C.** He should instead contrast the growth rate of ovarian carcinomatosis in the setting of one IND- and IRB-approved novel therapeutic agent against that of another IND- and IRB-approved novel therapeutic agent.
 > - **D.** He should instead contrast the growth rate of ovarian carcinomatosis in the setting of standard-of-care systemic therapy against that of an IND- and IRB-approved novel therapeutic agent.
 
-> [!success]- Answer: D. He should instead contrast the growth rate of ovarian carcinomatosis in the setting of standard-of-care systemic therapy against that of an IND- and IRB-approved novel therapeutic agent.
+> [!success]- Show answer
+> **Answer: D. He should instead contrast the growth rate of ovarian carcinomatosis in the setting of standard-of-care systemic therapy against that of an IND- and IRB-approved novel therapeutic agent.**
+>
 > The investigator should instead contrast the growth rate of ovarian carcinomatosis in the setting of standard-of-care systemic therapy against that of an IND- and IRB-approved novel therapeutic agent. It is unethical to deny patients standard-of-care therapy to determine the natural history of a disease or to use placebo therapy when there is an established effective treatment.
 >
 > There is a modern-age parallel to this ethical question with the Tuskegee syphilis experiment. In this unethical experiment, conducted by the U.S. Public Health Service, African American sharecroppers with syphilis were denied treatment with curative penicillin so that the natural history of the disease could be studied. This unethical behavior led to the death of over 100 study participants and caused a revolution in the methods of protection for human subjects. In particular, the Belmont Report on the Ethical Principles and Guidelines for the Protection of Human Subjects of Research was published, the Office for Human Research Protections was created, and Institutional Review Boards were formalized.
@@ -68,7 +72,9 @@ questions: 16
 >
 > ![[CR GU 8-25.jpg]]
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > = 2, B = 3, C = 1. The Belmont Report (1979) outlines the ethical principles and guidelines for the protection of human subjects of research. It was produced in response to the egregious and unethical Tuskegee syphilis study, in which African American citizens were denied treatment for active syphilis infection so that the natural history of the disease could be studied.
 >
 > There are three basic ethical principles outlined in the Belmont Report that have direct application to the practice of human subjects research:
@@ -94,7 +100,9 @@ questions: 16
 > - **C.** The node qualifies as a “target lesion” if line B is ≥10 mm.
 > - **D.** The node qualifies as a “target lesion” if line B is ≥15 mm.
 
-> [!success]- Answer: B. The node qualifies as a “target lesion” if line A is ≥15 mm.
+> [!success]- Show answer
+> **Answer: B. The node qualifies as a “target lesion” if line A is ≥15 mm.**
+>
 > RECIST 1.1 (Response Evaluation Criteria in Solid Tumors v. 1.1) is a systematic imaging biomarker used to monitor disease response in patients with solid tumors. This system contains a series of rules that govern which masses and lymph nodes can be considered “target lesions” (i.e., lesions with a high likelihood of malignancy that can be followed and measured reliably over time). Lymph nodes qualify as “target lesions” in RECIST 1.1 if they are ≥15 mm in short axis. “Short axis” is defined as a maximum diameter measurement drawn perpendicular to the long axis measurement.
 >
 > > [!quote]- References
@@ -116,7 +124,9 @@ questions: 16
 > - **C.** The mass qualifies as a “target lesion” if line B is ≥10 mm.
 > - **D.** The mass qualifies as a “target lesion” if line B is ≥15 mm.
 
-> [!success]- Answer: C. The mass qualifies as a “target lesion” if line B is ≥10 mm.
+> [!success]- Show answer
+> **Answer: C. The mass qualifies as a “target lesion” if line B is ≥10 mm.**
+>
 > Unlike lymph nodes, which must be ≥15 mm in short axis, lesions within solid organs must be ≥10 mm in long axis to be considered “target lesions.” This difference is because lymph nodes are normal structures, while lesions within organs are not.
 >
 > Each patient can be assigned a maximum of five target lesions, of which no more than two can be within any given organ. Once all target lesions are assigned, the sum of their diameters is tabulated (long axis for lesions in organs, short axis for lymph nodes) to arrive at the “sum of diameters.”
@@ -138,7 +148,9 @@ questions: 16
 > - **C.** Length bias
 > - **D.** Overdiagnosis bias
 
-> [!success]- Answer: C. Length bias
+> [!success]- Show answer
+> **Answer: C. Length bias**
+>
 > Length bias is a type of bias affecting screening studies in which slowly progressive disease is identified disproportionately more often by the screening test than rapidly progressive disease. Rapidly progressive disease results in death more quickly and therefore has less of an opportunity to be detected by screening. Length bias overinflates the survival benefits of screening by diagnosing a greater fraction of patients with clinically indolent disease.
 >
 > Reporting bias (Answer A) is a type of bias affecting survey-based studies. It occurs when the study participants under- or over-report the truth. It occurs when the study participants have a reason to collude with the investigators or to hide the truth from them. For example, a survey-based study conducted by a Psychology professor investigating academic dishonesty among college students would likely result in an underreporting of negative behaviors.
@@ -164,7 +176,9 @@ questions: 16
 > - **C.** System error
 > - **D.** Treatment
 
-> [!success]- Answer: B. Perceptual
+> [!success]- Show answer
+> **Answer: B. Perceptual**
+>
 > Perceptual. Errors in perception are by far the most common encountered by radiologists, accounting for 60% to 80% of errors. These errors occur within the initial detection phase of image interpretation. While not fully understood, several proposed risk factors are reader fatigue, distractions during image review, and “satisfaction of search.” Cognitive errors (choice A) represent a faulty interpretation of information. System errors (choice C) are attributed to health system issues or issues within the context of care delivery (i.e., failure to communicate a finding). Lastly, treatment errors (choice D) represent an error in the performance of an operation or test.
 >
 > 2, 3, and 4 These questions relate to concept of “just culture,” which seeks to improve patient safety by identifying system issues that lead individuals to engage in unsafe behaviors while balancing individual accountability with zero tolerance for reckless behavior. Introduced by David Marx, behavior is divided into three categories: human error, at-risk behavior, and reckless behavior.
@@ -183,7 +197,9 @@ questions: 16
 > - **C.** Remedial protocol training for the fellow
 > - **D.** Punitive action with increased call
 
-> [!success]- Answer: A. Console the fellow, and work to improve the protocol interface.
+> [!success]- Show answer
+> **Answer: A. Console the fellow, and work to improve the protocol interface.**
+>
 > Console the fellow, and work to improve the protocol interface. The behavior was a human error—an inadvertent mistake or slip.
 
 - [ ] Done
@@ -200,7 +216,9 @@ questions: 16
 > - **C.** Work with schedulers to allot more time for imaging.
 > - **D.** Punitive action with suspension
 
-> [!success]- Answer: D. Punitive action with suspension
+> [!success]- Show answer
+> **Answer: D. Punitive action with suspension**
+>
 > Punitive action with suspension. The behavior is clearly reckless—a conscious disregard for an unjustifiable risk—and should be appropriately punished.
 
 - [ ] Done
@@ -217,7 +235,9 @@ questions: 16
 > - **C.** Remedial training about the risks of unlabeled syringes
 > - **D.** Punitive action with suspension
 
-> [!success]- Answer: B. Coach the fellow to appropriately label syringes in the future.
+> [!success]- Show answer
+> **Answer: B. Coach the fellow to appropriately label syringes in the future.**
+>
 > Coach the fellow to appropriately label syringes in the future. This presents an at-risk behavior, where the fellow takes a risk because he/she believes it to be insignificant and justified. These instances are best managed with coaching, to either remove incentives for poor behaviors or generate incentives for better choices.
 
 - [ ] Done
@@ -234,7 +254,9 @@ questions: 16
 > - **C.** The accession number for the case may serve as an identifier.
 > - **D.** A nurse who previously identified the patient may act as a source of patient identifier.
 
-> [!success]- Answer: D. A nurse who previously identified the patient may act as a source of patient identifier.
+> [!success]- Show answer
+> **Answer: D. A nurse who previously identified the patient may act as a source of patient identifier.**
+>
 > A nurse who previously identified the patient may act as a source of patient identifier. Two patient identifiers are required for a formal “time-out” prior to a procedure. Acceptable identifiers may include the patient's name, medical record number, or telephone number. Sources of acceptable patient identifiers may also include a health care provider who has previously identified the patient. The patient's location, room number, or accession numbers cannot be used.
 
 - [ ] Done
@@ -251,7 +273,9 @@ questions: 16
 > - **C.** Patients with moderate sedation may have minimally impaired cognitive function, and coordination may be impaired, but ventilatory and cardiovascular functions are unaffected.
 > - **D.** Patients with deep sedation retain a continuous and independent ability to maintain protective reflexes and a patent airway and are easily aroused by physical or verbal stimulation.
 
-> [!success]- Answer: B. ASA class V patients should be sedated by anesthesiologists.
+> [!success]- Show answer
+> **Answer: B. ASA class V patients should be sedated by anesthesiologists.**
+>
 > ASA class V patients should be sedated by anesthesiologists. Varying levels of sedation are required for diagnostic imaging procedures, including neurointerventional procedures. When considering sedation, the patient should be screened to determine his or her risk factors. Patients are classified per the American Society of Anesthesiologists (ASA) Physical Status Classification, which is as follows:
 >
 > ![[CR NEURO 20-6 ans.jpg]]
@@ -270,7 +294,9 @@ questions: 16
 > - **C.** Must occur within 6 to 12 hours from when the imaging was performed
 > - **D.** Communication is not time sensitive but must be performed directly with the ordering primary physician.
 
-> [!success]- Answer: A. Must occur within 30 to 60 minutes of the time that the observation is made
+> [!success]- Show answer
+> **Answer: A. Must occur within 30 to 60 minutes of the time that the observation is made**
+>
 > Must occur within 30 to 60 minutes of the time that the observation is made. For emergent results, there are three levels of communication based on the urgency of findings:
 >
 > Level 1 (30 to 60 minutes): Findings that are life threatening or would require an immediate change in patient management. Examples in neuroimaging include herniation or an acute subarachnoid hemorrhage. Level 2 (6 to 12 hours): New findings that may result in increased mortality or morbidity if not appropriately treated within 2 to 3 days. Examples in neuroimaging may include an impending pathologic vertebral fracture. Level 3 (non–time-sensitive documentation): These findings may result in significant morbidity if not treated, but are not immediately life threatening. A new intracranial enhancing lesion may fall into this category.
@@ -289,7 +315,9 @@ questions: 16
 > - **C.** High accuracy
 > - **D.** High positive predictive value
 
-> [!success]- Answer: A. High sensitivity
+> [!success]- Show answer
+> **Answer: A. High sensitivity**
+>
 > High sensitivity. A good screening test is one with high sensitivity, or ability to exclude disease. Sensitivity of a test is defined as the proportion with disease who are positive on the test: True Positive/(True Positive + False Negative).
 
 - [ ] Done
@@ -306,7 +334,9 @@ questions: 16
 > - **C.** High accuracy
 > - **D.** High positive predictive value
 
-> [!success]- Answer: B. High specificity
+> [!success]- Show answer
+> **Answer: B. High specificity**
+>
 > High specificity. A good confirmatory test is one with high specificity, or high likelihood of having disease when test is positive. Specificity of a test is defined as the proportion without disease who are also negative on the test: True Negative/(False Positive + True Negative).
 
 - [ ] Done
@@ -323,7 +353,9 @@ questions: 16
 > - **C.** Chronic headache with new left hand weakness
 > - **D.** New headache in a pregnant woman
 
-> [!success]- Answer: B. Chronic headache with no new symptoms or neurologic deficit
+> [!success]- Show answer
+> **Answer: B. Chronic headache with no new symptoms or neurologic deficit**
+>
 > Chronic headache with no new symptoms or neurologic deficit. Based on the ACR appropriateness criteria, a patient with a headache without specific risk factors for underlying structural disease does NOT need further imaging. Specific risk factors that may warrant further evaluation with imaging include the other answer choices: sudden onset of severe (“thunderclap”) headache, chronic headache with new neurologic deficits, and pregnant woman with a new headache.
 
 - [ ] Done

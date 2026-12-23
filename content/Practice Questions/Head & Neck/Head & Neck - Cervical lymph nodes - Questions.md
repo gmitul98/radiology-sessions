@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 4
 > - **C.** Level IIA
 > - **D.** Level IIB
 
-> [!success]- Answer: B. Level IB
+> [!success]- Show answer
+> **Answer: B. Level IB**
+>
 > Level IB.
 >
 > ![[CR NEURO 13-1 ans.jpg]]
@@ -51,7 +53,9 @@ questions: 4
 > - **C.** Level VA
 > - **D.** Level VB
 
-> [!success]- Answer: C. Level VA
+> [!success]- Show answer
+> **Answer: C. Level VA**
+>
 > Level VA.
 >
 > ![[CR NEURO 13-2 ans.jpg]]
@@ -79,7 +83,9 @@ questions: 4
 > - **C.** Papillary thyroid cancer
 > - **D.** Lymphoma
 
-> [!success]- Answer: C. Papillary thyroid cancer
+> [!success]- Show answer
+> **Answer: C. Papillary thyroid cancer**
+>
 > Papillary thyroid cancer.
 >
 > ![[CR NEURO 13-9 ans.jpg]]
@@ -107,7 +113,9 @@ questions: 4
 > - **C.** Oropharyngeal cancer metastasis
 > - **D.** Peripheral nerve sheath tumor
 
-> [!success]- Answer: C. Oropharyngeal cancer metastasis
+> [!success]- Show answer
+> **Answer: C. Oropharyngeal cancer metastasis**
+>
 > Oropharyngeal cancer metastasis.
 >
 > ![[CR NEURO 13-14 ans.jpg]]

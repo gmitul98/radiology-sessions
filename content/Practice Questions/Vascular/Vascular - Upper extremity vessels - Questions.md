@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -25,7 +25,9 @@ questions: 1
 > - **B.** 2 mm C 3 mm
 > - **D.** 4 mm
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The traditional cutoff for treatment of pulmonary AVMs is a 3-mm feeding vessel. However, it is now accepted that treatment of smaller than 3-mm feeding arteries should also be considered given that the smaller AVMs may still cause paradoxical embolization.
 >
 > > [!quote]- References

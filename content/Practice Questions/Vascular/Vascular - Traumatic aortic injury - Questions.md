@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 1
 > - **C.** Location at aortic isthmus D Intimal flap
 > - **E.** Calcification
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Classic ductus diverticulum features include smooth margins and gently sloping shoulders. It should form obtuse angles with the preserved aortic wall. There should not be an intimal flap; that would favor traumatic pseudoaneurysm. They can both be located at the aortic isthmus so that will not be a differentiating feature. Calcification can also occur in both chronic pseudoaneurysm and ductus diverticulum.
 >
 > > [!quote]- References

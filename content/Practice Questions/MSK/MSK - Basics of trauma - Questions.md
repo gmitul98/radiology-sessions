@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 2
 > - **C.** Widening of the fracture line with blurring of fracture margins
 > - **D.** Demineralization of the adjacent bone around the fracture
 
-> [!success]- Answer: C. Widening of the fracture line with blurring of fracture margins
+> [!success]- Show answer
+> **Answer: C. Widening of the fracture line with blurring of fracture margins**
+>
 > Fracture healing is a complex process. Within 10 to 14 days of the fracture, the fracture line widens and the margins of the fracture fragments begin to blur. Then callus appears about the fracture site. The callus eventually fills in with bridging of the fracture line by calcified callus.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 2
 > - **C.** Plate fixation
 > - **D.** Interfragmentary screws
 
-> [!success]- Answer: B. External fixation
+> [!success]- Show answer
+> **Answer: B. External fixation**
+>
 > The Gustilo open fracture classification system stratifies open fractures from grade I through grade IIIC based upon the size of the wound, the severity of associated soft tissue damage, and the presence or absence of wound contamination and arterial compromise. In the case provided, the mechanism indicates a contaminated wound, and probing of the wound showed extensive soft tissue injury. Many open tibial shaft fractures undergo intramedullary nail fixation; however, for those accompanied by extensive soft tissue damage or wound contamination, initial external fixation is the treatment of choice. External fixation can help to restore length and alignment, while protecting soft tissues from continued fracture fragment mobility. External fixation devices also facilitate access to the wound for inspection and debridement, which is crucial in cases of heavily contaminated injuries.
 >
 > > [!quote]- References

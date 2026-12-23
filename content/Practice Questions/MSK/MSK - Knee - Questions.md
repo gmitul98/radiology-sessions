@@ -12,7 +12,7 @@ questions: 20
 **20 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 20
 > - **C.** Posterior horn of the medial meniscus
 > - **D.** Anterior horn of the medial meniscus
 
-> [!success]- Answer: C. Posterior horn of the medial meniscus
+> [!success]- Show answer
+> **Answer: C. Posterior horn of the medial meniscus**
+>
 > Along with the fabella and cyamella, the meniscal ossicle is one of the three most common sesamoid bones and ossicles of the knee. It is most commonly seen in the posterior horn of the medial meniscus. It usually presents in young men. It is seen in <1% of knee examinations. On radiographs, it presents as a triangular opacity at the periphery of the meniscus. MR, CT, and ultrasound will demonstrate an intrameniscal location.
 >
 > > [!quote]- References
@@ -52,7 +54,9 @@ questions: 20
 > - **C.** Inability to fully extend the knee
 > - **D.** Inability to fully flex the knee
 
-> [!success]- Answer A: A. Anterior knee pain
+> [!success]- Show answer (part A)
+> **Answer: A. Anterior knee pain**
+>
 > The radiograph demonstrates bilateral, bipartite patellae. Bipartite patella is a congenital/developmental variant, which can be painful, depending on the degree of abnormal motion at the synchondrosis. As seen in this radiograph, the accessory ossicle is usually located in the superolateral patella. Frequently, this abnormality is bilateral, as seen in this patient. Patients most commonly present with anterior knee pain.
 >
 > > [!quote]- References
@@ -66,7 +70,9 @@ questions: 20
 > - **C.** Hyperintense T2 signal within the bipartite fragment
 > - **D.** Nonenhancement of the bipartite fragment suggesting devitalized bone
 
-> [!success]- Answer B: C. Hyperintense T2 signal within the bipartite fragment
+> [!success]- Show answer (part B)
+> **Answer: C. Hyperintense T2 signal within the bipartite fragment**
+>
 > In a study of patients with anterior knee pain, the most common MRI finding was that of bone edema, hyperintense signal on T2-weighted fat saturated images, in the bipartite fragment. Sixty-six percent of patients had bone edema, and in 49% of patients, bone edema in the bipartite fragment was the only abnormal MRI finding.
 >
 > > [!quote]- References
@@ -88,7 +94,9 @@ questions: 20
 > - **C.** 4 or more
 > - **D.** 5 or more
 
-> [!success]- Answer: B. 3 or more
+> [!success]- Show answer
+> **Answer: B. 3 or more**
+>
 > The images of the lateral meniscus demonstrate the bow tie appearance of the lateral meniscus on four consecutive sagittal images. To make the diagnosis of a discoid meniscus, the bow tie appearance should be present on at least three consecutive sagittal images, assuming 5-mm-thick sagittal sections. On coronal images, the diagnosis may be made if the meniscus, from the free edge margin to the periphery of the body of the meniscus, measures >1.4 cm. The presence of a discoid meniscus is important because it may be the source of pain or locking even in the absence of a tear. It also is more likely to tear due to its altered biomechanical properties. It has been estimated that 2.7% of the population may have a discoid meniscus. They are more common in the lateral meniscus but may occur in the medial meniscus or both the medial and lateral meniscus in the same knee or may be bilateral. They are more frequently found in males.
 >
 > > [!quote]- References
@@ -110,7 +118,9 @@ questions: 20
 > - **C.** Clipping
 > - **D.** Dashboard
 
-> [!success]- Answer: A. Pivot shift
+> [!success]- Show answer
+> **Answer: A. Pivot shift**
+>
 > Pivot shift injury occurs when there is a valgus load applied to the knee while the knee is in various states of flexion. The knee flexion is combined with external rotation of the tibia or internal rotation of the femur. This injury is commonly seen in American football players. The resultant bone contusions are located at the lateral femoral condyle and posterolateral margin of the tibial plateau. The contusions occur after the ACL tears and allow anterior subluxation of the tibia with respect to the femur.
 >
 > > [!quote]- References
@@ -132,7 +142,9 @@ questions: 20
 > - **C.** Lateral patellar dislocation
 > - **D.** Medial meniscus tear
 
-> [!success]- Answer: B. Occult fracture
+> [!success]- Show answer
+> **Answer: B. Occult fracture**
+>
 > A cross-table lateral view of the knee shows a layered joint effusion, with the more lucent-nondependent layer representing lipid. The presence of both blood and fat within the joint space is highly specific for an intra-articular fracture, with the fat layer representing that which has leaked into the joint from the marrow cavity. Further imaging should be performed to identify the fracture, if not seen radiographically.
 >
 > > [!quote]- References
@@ -153,7 +165,9 @@ questions: 20
 > - **D.** Clipping
 > - **E.** Lateral patellar dislocation
 
-> [!success]- Answer: C. Hyperextension
+> [!success]- Show answer
+> **Answer: C. Hyperextension**
+>
 > The anterior “kissing contusion” pattern is seen when the anterior aspect of the tibial plateau contacts the anterior aspect of the femoral condyle. Hyperextension can be direct, with force applied to the anterior tibia, or indirect such as in forceful kicking.
 >
 > > [!quote]- References
@@ -176,7 +190,9 @@ questions: 20
 > - **D.** Vastus medialis muscle hypertrophy
 > - **E.** Osgood-Schlatter disease
 
-> [!success]- Answer: B. Trochlear dysplasia
+> [!success]- Show answer
+> **Answer: B. Trochlear dysplasia**
+>
 > The axial MR image of the knee demonstrates medial patellar facet and lateral femoral condyle bone contusions, as well as disruption of the medial patellofemoral retinaculum. These findings are consistent with the sequela of lateral patellar dislocation. Several risk factors for patellar instability have been identified, including trochlear dysplasia, patella alta, and lateralization of the tibial tuberosity. The medial retinaculum and medial patellofemoral ligament are the most important ligamentous stabilizers of the patella.
 >
 > > [!quote]- References
@@ -199,7 +215,9 @@ questions: 20
 > - **D.** Rupture of the plantaris tendon
 > - **E.** Venous varicosity
 
-> [!success]- Answer: D. Rupture of the plantaris tendon
+> [!success]- Show answer
+> **Answer: D. Rupture of the plantaris tendon**
+>
 > Tears of the proximal myotendinous junction of the plantaris may result in a curvilinear fluid collection or hematoma located between the medial head of gastrocnemius and soleus muscles, as seen in the provided images. The lack of abnormal signal within the gastrocnemius and soleus muscles argues against injury to these structures. A dissecting popliteal cyst can be traced back to its origin between the tendons of the medial head of gastrocnemius muscle and the semimembranosus muscle at the level of the knee. Patients suffering from plantaris tendon injury may sense a “pop” followed by sudden-onset calf pain. Conservative management is the treatment of choice.
 >
 > > [!quote]- References
@@ -221,7 +239,9 @@ questions: 20
 > - **C.** Horizontal oblique
 > - **D.** Radial
 
-> [!success]- Answer: A. Vertical longitudinal
+> [!success]- Show answer
+> **Answer: A. Vertical longitudinal**
+>
 > The coronal proton density fat-saturated MR image demonstrates displaced meniscal tissue in the medial aspect of the intercondylar notch. The sagittal proton density MR image on the right demonstrates the double PCL sign with displaced meniscal tissue in the intercondylar notch. This patient has a bucket handle tear of the medial meniscus. Longitudinal tears, either vertical or horizontal, are the most common types of meniscal tears. In a bucket handle tear, the inner fragment of the torn meniscus is displaced toward the notch. The handle of the bucket is formed by the displaced meniscal fragment with the bucket formed by the peripheral nondisplaced meniscal component.
 >
 > > [!quote]- References
@@ -244,7 +264,9 @@ questions: 20
 > - **D.** Proximal tibiofibular joint
 > - **E.** Popliteal artery
 
-> [!success]- Answer: B. Posterolateral corner
+> [!success]- Show answer
+> **Answer: B. Posterolateral corner**
+>
 > The frontal radiograph of the knee demonstrates a proximally retracted avulsion fracture of the fibular head, referred to as the arcuate sign. This injury has a high association with injury to the posterolateral corner of the knee. The posterolateral corner structures include the lateral collateral ligament, the fabellofibular ligament, the popliteofibular ligament, the arcuate ligament, the popliteal tendon, and the biceps femoris tendon. If left unrecognized, an injury to the posterolateral corner structures can result in chronic instability. This instability ultimately may lead to failure of anterior cruciate ligament reconstruction.
 >
 > > [!quote]- References
@@ -266,7 +288,9 @@ questions: 20
 > - **C.** Bucket handle tear of the medial meniscus
 > - **D.** Partial-thickness tear of the posterior cruciate ligament
 
-> [!success]- Answer: C. Bucket handle tear of the medial meniscus
+> [!success]- Show answer
+> **Answer: C. Bucket handle tear of the medial meniscus**
+>
 > Sagittal proton density and proton density fat-saturated images of the knee demonstrate an abnormal band of hypointense tissue within the posterior intercondylar notch anterior to and paralleling the posterior cruciate ligament, the so-called double PCL sign. This finding is seen in the setting of a bucket handle tear of the medial meniscus with meniscal tissue displaced into the posterior intercondylar notch. When a bucket handle tear occurs laterally, which is less common, the double PCL sign does not typically occur because the ACL blocks the fragment from entering the posterior notch. This case also demonstrates a classic example of the double delta or double anterior horn, which represents a bucket handle tear with meniscal tissue flipped anteriorly into the intercondylar notch.
 >
 > > [!quote]- References
@@ -288,7 +312,9 @@ questions: 20
 > - **C.** CT angiography of the lower extremity
 > - **D.** Noncontrast CT of the lower extremity
 
-> [!success]- Answer: C. CT angiography of the lower extremity
+> [!success]- Show answer
+> **Answer: C. CT angiography of the lower extremity**
+>
 > Knee dislocations are defined based upon the location of the tibia with respect to the femur. Knee dislocation is a true orthopedic emergency due to the high association with vascular injury. The popliteal artery, being relatively fixed, is prone to stretch injury or laceration, with resultant thrombosis. This limb-threatening injury, if not managed based on clinical findings, requires rapid diagnosis. CT angiography is readily available in most emergency departments, is fast, and offers the added benefit of identifying additional osseous injuries that may not be evident radiographically. While MRI with contrast could potentially identify a vascular injury, the long time required to obtain the needed sequences prohibits its use in such situations. In the setting of knee dislocation when vascular injury has been excluded, MRI almost invariably shows disruption of both anterior and posterior cruciate ligaments in addition to various capsular injuries.
 >
 > > [!quote]- References
@@ -308,7 +334,9 @@ questions: 20
 > - **C.** LCL
 > - **D.** MCL
 
-> [!success]- Answer: D. MCL
+> [!success]- Show answer
+> **Answer: D. MCL**
+>
 > On MRI, medial collateral ligament injuries can be classified as grades I–III. In grade I, the ligament is sprained with fluid superficial to the ligament. The ligament is partially torn in grade II injuries and completely torn with grade III injuries. Chronic injury to the MCL results in a thickened ligament. Pellegrini-Stieda refers to ossification of the medial collateral ligament in the setting of chronic injury.
 >
 > > [!quote]- References
@@ -333,7 +361,9 @@ questions: 20
 > - **D.** Posterior cruciate ligament
 > - **E.** Lateral meniscus
 
-> [!success]- Answer A: C. Anterior cruciate ligament
+> [!success]- Show answer (part A)
+> **Answer: C. Anterior cruciate ligament**
+>
 > The frontal knee radiograph demonstrates a small avulsion fracture arising from the lateral rim of the tibia at the lateral capsular attachment site, posterior to Gerdy tubercle. The Segond fracture has a >90% association with anterior cruciate ligament pathology and results from forced internal rotation of the flexed knee.
 >
 > > [!quote]- References
@@ -348,7 +378,9 @@ questions: 20
 > - **D.** Posterior cruciate ligament
 > - **E.** Lateral meniscus
 
-> [!success]- Answer B: D. Posterior cruciate ligament
+> [!success]- Show answer (part B)
+> **Answer: D. Posterior cruciate ligament**
+>
 > A mirror image injury, avulsion of the medial tibial rim at the attachment of the deep capsular component of the medial collateral ligament, can also occur. This injury, known as the reverse Segond fracture, has a high association with injury to the posterior cruciate ligament and medial meniscus.
 >
 > > [!quote]- References
@@ -370,7 +402,9 @@ questions: 20
 > - **C.** Hoffa syndrome
 > - **D.** Tennis leg
 
-> [!success]- Answer: B. Jumper’s knee
+> [!success]- Show answer
+> **Answer: B. Jumper’s knee**
+>
 > A lateral radiograph of the knee shows thickening of the proximal patellar tendon, which contains tiny areas of internal dystrophic calcification. A sagittal proton density fat-saturated MR image demonstrates a thickened and inflamed patellar tendon with trace adjacent patellar and infrapatellar edema. Jumper’s knee refers to proximal patellar tendinopathy, which results from repetitive overloading of the extensor mechanism, commonly experienced by jumping athletes such as basketball or volleyball players. Hoffa syndrome also results from repetitive microtrauma, but manifests as anterior knee pain with edema or fibrosis centered within the infrapatellar fat pad. Tennis leg is a term that describes an athletic injury characterized by sudden onset mid-calf pain associated with a “popping” sensation. While this injury had originally been attributed to rupture of the plantaris tendon, more recent studies have shown that injury to the medial head of gastrocnemius is more commonly associated with this clinical scenario.
 >
 > > [!quote]- References
@@ -393,7 +427,9 @@ questions: 20
 > - **D.** Bone contusion
 > - **E.** Fibular collateral ligament tear
 
-> [!success]- Answer: B. Iliotibial band syndrome
+> [!success]- Show answer
+> **Answer: B. Iliotibial band syndrome**
+>
 > Coronal and axial proton density fat-saturated MR images demonstrate soft tissue edema between the iliotibial band and lateral femoral condyle, findings compatible with iliotibial band friction syndrome. This condition commonly manifests as anterolateral knee pain in long-distance runners and cyclists and results from repetitive contact between the IT band and lateral femoral condyle. The radiologist must carefully scrutinize the images to ensure that the signal abnormality does not simply represent normal joint fluid extending superiorly into the lateral knee joint recess. Additional findings may include lateral femoral condyle reactive bone marrow edema and abnormal signal within the IT band. Management is conservative, with most patients responding well to rest. The provided images show no evidence of IT band discontinuity, bone contusion, or vastus lateralis muscular tear.
 >
 > > [!quote]- References
@@ -415,7 +451,9 @@ questions: 20
 > - **C.** Both partial- and full-thickness tears are usually managed conservatively.
 > - **D.** May be associated with avulsion fractures of the superior patella.
 
-> [!success]- Answer: D. May be associated with avulsion fractures of the superior patella.
+> [!success]- Show answer
+> **Answer: D. May be associated with avulsion fractures of the superior patella.**
+>
 > Sagittal proton density and proton density fat-saturated MR images of the knee show full-thickness rupture of the distal quadriceps tendon. In the setting of acute full-thickness tears, early surgical repair is indicated. Quadriceps tears most frequently involve the tendon of the vastus intermedius. As a result of quadriceps tendon rupture, radiographs may show patella baja and avulsion fractures arising from the superior patella. Quadriceps rupture is relatively rare and most commonly occurs in patients with underlying conditions resulting in tendon weakening such as chronic renal disease, rheumatoid arthritis, or steroid use.
 >
 > > [!quote]- References
@@ -438,7 +476,9 @@ questions: 20
 > - **D.** Prepatellar bursa
 > - **E.** Superficial infrapatellar bursa
 
-> [!success]- Answer: D. Prepatellar bursa
+> [!success]- Show answer
+> **Answer: D. Prepatellar bursa**
+>
 > Images demonstrate a large amount of fluid between the patella and overlying subcutaneous tissues. These findings are compatible with prepatellar bursitis or housemaid knee, which results from repetitive trauma to the anterior knee. The superficial infrapatellar bursa, known as preacher knee when inflamed, is located between the tibial tubercle and overlying skin. The deep infrapatellar bursa is located between the posterior patellar tendon and tibia. The suprapatellar bursa is located between the quadriceps tendon and the femur and communicates with the knee joint space. The pes anserine bursa separates the sartorius, gracilis, and semitendinosus tendons from the medial tibia and MCL.
 >
 > > [!quote]- References
@@ -460,7 +500,9 @@ questions: 20
 > - **C.** Meniscus tear
 > - **D.** Arthrofibrosis
 
-> [!success]- Answer: D. Arthrofibrosis
+> [!success]- Show answer
+> **Answer: D. Arthrofibrosis**
+>
 > The images demonstrate a focal mass-like structure anterior to the anterior cruciate ligament graft. The mass is relatively low in signal intensity. This abnormality is the appearance of focal arthrofibrosis with a cyclops lesion. One of the presenting symptoms of arthrofibrosis is incomplete and/or painful knee extension because the nodule can become trapped between the femur and tibia. Arthrofibrosis can also be diffuse; however, the focal form is more common after anterior cruciate ligament reconstruction.
 >
 > > [!quote]- References
@@ -482,7 +524,9 @@ questions: 20
 > - **C.** Spacer displacement
 > - **D.** Fracture
 
-> [!success]- Answer: C. Spacer displacement
+> [!success]- Show answer
+> **Answer: C. Spacer displacement**
+>
 > Knee arthroplasties have good-to-excellent results in 95% of patients with a 95% survival rate of the implant at 15 years, which is similar to that for hip prostheses. The total knee prosthesis hardware has femoral, tibial, and patellar radiopaque components and a spacer that is radiolucent. Some spacers have metallic markers, which help with visualization. In this case, a medial compartment prosthesis is seen with a spacer denoted by a metallic marker. The spacer is displaced toward the tibial eminence on the AP view and anteriorly and superiorly on the lateral view.
 >
 > Aseptic loosening, periprosthetic fractures, and infection are complications of knee arthroplasty. Bone changes that may occur include periprosthetic lucency or lines, polyethylene wear, osteolysis, and change in prosthesis position. Focal nonprogressive radiolucent areas around the prosthesis components <2 mm in size are viewed as benign. Tibial component failure is more common than femoral component failure.

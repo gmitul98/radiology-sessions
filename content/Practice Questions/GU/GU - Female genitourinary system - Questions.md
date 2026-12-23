@@ -12,7 +12,7 @@ questions: 9
 **9 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 9
 > - **C.** Severe perineal edema
 > - **D.** Postoperative perineal ulcers
 
-> [!success]- Answer: A. Postinfectious perineal fistulas
+> [!success]- Show answer
+> **Answer: A. Postinfectious perineal fistulas**
+>
 > A “watering can perineum” is perineal fistulous disease resulting from chronic inflammatory strictures. It most commonly develops in patients with advanced infection from Neisseria gonorrhoeae or Mycobacterium tuberculosis. An example is shown below:
 >
 > ![[CR GU 5-24 ans.jpg]]
@@ -52,7 +54,9 @@ questions: 9
 > - **C.** Bartholin gland cyst
 > - **D.** Urethral diverticulum
 
-> [!success]- Answer: D. Urethral diverticulum
+> [!success]- Show answer
+> **Answer: D. Urethral diverticulum**
+>
 > The images demonstrate a urethral diverticulum circumferentially encasing the female urethra. Urethral diverticula can have a varied appearance: single or multiple; saccular, horseshoe shaped, or circumferential; one or more “necks”; simple or complicated (stones, urothelial cancer, debris); anterior or posterior; lateral or medial; or a combination of the above. High-resolution thin-section T2-weighted imaging can depict with a high degree of accuracy the size, location, and type of the urethral diverticulum. MR imaging also can distinguish this entity from other fluid-filled pathologic structures in the lower pelvis and perineum. Identifying the location and number of diverticular “necks” (i.e., site(s) of communication of the diverticulum with the urethral lumen) is important for surgical planning because failure to resect one or more “necks” can result in recurrence of the diverticulum.
 >
 > A simplified differential diagnosis for common “cystic lesions of the lower female pelvis” is summarized in the following table. This table is not all-inclusive. Rare entities have been intentionally excluded (e.g., müllerian remnant cysts, epidermal inclusion cysts).
@@ -77,7 +81,9 @@ questions: 9
 > - **D.** Endometrial cancer
 > - **E.** Pelvic inflammatory disease
 
-> [!success]- Answer: B. Exposure to a fetal carcinogen
+> [!success]- Show answer
+> **Answer: B. Exposure to a fetal carcinogen**
+>
 > Diethylstilbestrol (DES) is a fetal teratogen that was used in the mid-20th century for the prevention of pregnancy-related side effects. Maternal use of DES resulted in multiple fetal anomalies. Among them, the “T-shaped” uterus is classic, with longitudinal constriction and hypoplasia of the endometrial cavity, and an irregular appearance of the endometrial cavity walls. Hydrosalpinges are also common. Other associations include ectopic pregnancy, spontaneous abortion, vaginal clear cell adenocarcinoma, and cervical clear cell adenocarcinoma. DES use was discontinued many years ago and therefore the number of patients with this history is shrinking.
 >
 > > [!quote]- References
@@ -97,7 +103,9 @@ questions: 9
 > - **C.** Vaginal clear cell adenocarcinoma
 > - **D.** Ovarian carcinosarcoma
 
-> [!success]- Answer: C. Vaginal clear cell adenocarcinoma
+> [!success]- Show answer
+> **Answer: C. Vaginal clear cell adenocarcinoma**
+>
 > Diethylstilbestrol (DES) is a synthetic estrogen that was administered to pregnant women in the 1940s and 1950s as a treatment for pregnancy-related complications. However, due to lack of efficacy and significant side effects (e.g., clear cell adenocarcinoma of the vagina and cervix in daughters resulting from the pregnancy), its use was eventually abandoned.
 >
 > Women who were exposed to DES in utero have a significantly increased risk of clear cell adenocarcinoma of the vagina and cervix, infertility, spontaneous abortion, preterm delivery, loss of second-trimester pregnancy, ectopic pregnancy, preeclampsia, stillbirth, early menopause, cervical intraepithelial neoplasia, and breast cancer.
@@ -121,7 +129,9 @@ questions: 9
 > - **C.** Childbirth complicated by prolonged labor
 > - **D.** Low-fiber, high-carbohydrate diet
 
-> [!success]- Answer: C. Childbirth complicated by prolonged labor
+> [!success]- Show answer
+> **Answer: C. Childbirth complicated by prolonged labor**
+>
 > In the United States, vesicovaginal fistulae are most often iatrogenic (e.g., following hysterectomy or pelvic radiotherapy). In third world countries, many vesicovaginal fistulae are due to obstetrical trauma from prolonged labor (Answer C). Repair of a simple vesicovaginal fistula is most often performed using a transvaginal approach, and there is a high technical success rate. In the setting of a complex fistula and/or a recurrent fistula related to prior radiotherapy, a tissue interposition graft may be necessary to promote fistula closure.
 >
 > Human papillomavirus infection (Answer A) is associated with cervical cancer, genital warts, and vaginal cancer. Although vaginal cancer is a possible cause of vesicovaginal fistula formation, no mass was seen on physical examination, and the patient has not had any pelvic radiation therapy.
@@ -147,7 +157,9 @@ questions: 9
 > - **C.** Adenocarcinoma; in utero diethylstilbestrol exposure
 > - **D.** Adenocarcinoma; Chlamydia trachomatis infection
 
-> [!success]- Answer: B. Squamous cell carcinoma; human papillomavirus infection
+> [!success]- Show answer
+> **Answer: B. Squamous cell carcinoma; human papillomavirus infection**
+>
 > Vaginal cancer is a rare malignancy. In the United States, the most common cell type is squamous cell carcinoma (~85%) and the most common risk factor is human papillomavirus infection. In fact, the majority of patients diagnosed with squamous cell carcinoma of the vagina have human papillomavirus DNA detectable within their tumor specimens. Prior radiation therapy (Answer A) is a risk factor for squamous cell carcinoma, but this is a less common association than human papillomavirus infection. The risk factors for cervical and vaginal cancer are similar. Interestingly, vaginal cancers that involve the cervix are classified as cervical cancers.
 >
 > Adenocarcinoma of the vagina is the commonest form of vaginal cancer in patients under the age of 20, but overall, it is less common than squamous cell carcinoma, which becomes more common as patients age. Adenocarcinoma of the vagina is associated with in utero diethylstilbestrol exposure (Answer C). Chlamydia trachomatis infection is not a known risk factor for vaginal adenocarcinoma (Answer D).
@@ -171,7 +183,9 @@ questions: 9
 > - **C.** Urethral diverticulum
 > - **D.** Skene gland cyst
 
-> [!success]- Answer: B. Gartner duct cyst
+> [!success]- Show answer
+> **Answer: B. Gartner duct cyst**
+>
 > The images demonstrate a cyst within the anterolateral vaginal wall compatible with a Gartner duct cyst. Gartner duct cysts are benign congenital abnormalities of the mesonephric (Wolffian) duct that arise within the vaginal wall superior to the inferior margin of the pubic symphysis. Gartner duct cysts are most commonly incidental findings of no clinical significance. In some cases, they can exert mass effect upon the urethra (causing urinary symptoms), can become infected, or can arise in association with other congenital urogenital tract abnormalities.
 >
 > Bartholin gland cysts (Answer A) usually arise inferior to the inferior margin of the pubic symphysis within the posterolateral inferior vaginal wall near the labia. Like Gartner duct cysts, Bartholin gland cysts are often incidental findings that may become infected. Urethral diverticula (Answer C) arise anterior to the vagina in the periurethral tissues above the level of the inferior margin of the pubic symphysis. Urethral diverticula can be complicated by infection, stone formation, and urothelial carcinoma development. Urethral diverticula are hypothesized to develop from rupture of infected periurethral glands. Skene gland cysts (Answer D) are inferiorly located paired periurethral cysts that arise lateral to the external urethral meatus. Like Gartner duct cysts and Bartholin gland cysts, Skene gland cysts can become infected.
@@ -195,7 +209,9 @@ questions: 9
 > - **C.** Urethral diverticulum
 > - **D.** Skene gland cyst
 
-> [!success]- Answer: A. Bartholin gland cyst
+> [!success]- Show answer
+> **Answer: A. Bartholin gland cyst**
+>
 > The images demonstrate a cyst within the lateral inferior vaginal wall near the labia compatible with a Bartholin gland cyst. Although usually asymptomatic incidental findings, Bartholin gland cysts can become infected. Infected Bartholin gland cysts are exquisitely painful, and management of an infected Bartholin gland cyst usually consists of antibiotic therapy and drainage.
 >
 > > [!quote]- References
@@ -218,7 +234,9 @@ questions: 9
 > - **D.** Bladder cancer
 > - **E.** Prostate cancer
 
-> [!success]- Answer: C. Urethral cancer
+> [!success]- Show answer
+> **Answer: C. Urethral cancer**
+>
 > The images demonstrate a large necrotic rounded mass centered about the female urethra (identified by the presence of a Foley catheter). It is sometimes difficult to localize the origin of a large mass, but in this case, of the likely candidates for a large pelvic mass, a urethral neoplasm is most likely.
 >
 > A cervical cancer (Answer A) is unlikely because the nearby cervix is uninvolved (see the sagittal T2w image). The vagina is contacted by the mass (Answer B), but the epicenter of the mass is the urethra. Likewise, the mass contacts the bladder (Answer D), but the mass is largely below the level of the bladder neck. Prostate cancer (Answer E) is not a reasonable diagnostic consideration in this female patient.

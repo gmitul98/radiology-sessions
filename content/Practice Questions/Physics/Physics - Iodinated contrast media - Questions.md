@@ -12,7 +12,7 @@ questions: 22
 **22 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015), Neuroradiology: A Core Review (Dubey, 2018), Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -29,7 +29,9 @@ questions: 22
 > - **D.** The actual injection volume (100 mL)
 > - **E.** The injection site (antecubital fossa)
 
-> [!success]- Answer: A. The patient's symptoms (increasing pain)
+> [!success]- Show answer
+> **Answer: A. The patient's symptoms (increasing pain)**
+>
 > This scenario describes a contrast material extravasation event. Most extravasations are minor with no lasting effects, but rarely an extravasation can result in compartment syndrome. This serious complication causes tissue necrosis from increased compartment pressures. The patient's symptoms are the best indicator of whether a surgical consultation is necessary. Minor and/or improving symptoms are typically benign, while severe, unrelenting, and/or progressive symptoms should be taken seriously. Predictors of greater risk for an extravasation event occurring include elderly patients, patients who are unable to effectively communicate, pediatric patients, injections through metal intravenous catheters, intravenous catheters with an extended indwelling time, large-volume injections (>50 mL), patients with difficult intravenous access, and injections into small veins (e.g., dorsum of the hand). Predictors of greater risk for moderate or severe postextravasation injury include progressive swelling or pain, altered tissue perfusion or sensation in the affected extremity, and skin ulceration and blistering.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 22
 > - **D.** Reschedule the test and discuss holding the amiodarone with the patient's cardiologist.
 > - **E.** Proceed with the test, and tell the patient to hold his amiodarone afterward.
 
-> [!success]- Answer: C. Proceed with the test, and tell the patient to hold his metformin afterward.
+> [!success]- Show answer
+> **Answer: C. Proceed with the test, and tell the patient to hold his metformin afterward.**
+>
 > Patients taking metformin-containing products are at rare risk of life-threatening lactic acidosis if they develop acute kidney injury. Because of the possible risk of contrast-induced nephrotoxicity in patients with moderate to severe chronic renal impairment, patients receiving metformin-containing drugs should stop taking their metformin-containing medication at the time of the contrast-enhanced study and not restart it until at least 48 hours later. If there is no evidence of acute kidney injury after 48 hours, the drug can be restarted.
 >
 > Both amiodarone and iodinated contrast media contain iodine, but there is no significant interaction between these agents. It is important to remember that allergic-like reactions to iodinated contrast media are not due to the presence of iodine. Iodine is a physiologic element in humans. Iodine-containing products such as amiodarone and topical iodine have no cross-reactivity with iodinated contrast material.
@@ -72,7 +76,9 @@ questions: 22
 > - **C.** 20%
 > - **D.** 50%
 
-> [!success]- Answer: A. <2%
+> [!success]- Show answer
+> **Answer: A. <2%**
+>
 > It is extremely uncommon for an extravasation event to result in compartment syndrome, even when the extravasated volume is large (e.g., >100 mL). The literature suggests that this rate is <2%. In a large series of 475 extravasation events (Wang, 2007), compartment syndrome resulted from 0 of 61 extravasation events associated with an extravasation volume of 100 to 150 mL and 1 of 54 extravasation events associated with an extravasation volume of 50 to 99 mL. The rate is likely even lower for smaller-volume extravasation events <50 mL (0 of 321 in the same series).
 >
 > > [!quote]- References
@@ -92,7 +98,9 @@ questions: 22
 > - **C.** 900 mOsm/kg
 > - **D.** 1,200 mOsm/kg
 
-> [!success]- Answer: B. 600 mOsm/kg
+> [!success]- Show answer
+> **Answer: B. 600 mOsm/kg**
+>
 > The following table demonstrates the approximate osmolality of iodinated contrast media relative to human plasma when the iodinated media has around 300 mgI/mL.
 >
 > ![[CR GU 1-12 ans.jpg]]
@@ -116,7 +124,9 @@ questions: 22
 > - **C.** 900 mOsm/kg
 > - **D.** 1,200 mOsm/kg
 
-> [!success]- Answer: D. 1,200 mOsm/kg
+> [!success]- Show answer
+> **Answer: D. 1,200 mOsm/kg**
+>
 > The following table demonstrates the approximate osmolality of iodinated contrast media relative to human plasma when the iodinated media has around 300 mgI/mL.
 >
 > ![[CR GU 1-13 ans.jpg]]
@@ -140,7 +150,9 @@ questions: 22
 > - **C.** Iopamidol 61% (Isovue 300)
 > - **D.** Ioversol 64% (Optiray 300)
 
-> [!success]- Answer: A. Iodixanol 652 mg/mL (Visipaque 320)
+> [!success]- Show answer
+> **Answer: A. Iodixanol 652 mg/mL (Visipaque 320)**
+>
 > The following table demonstrates the relative osmolality of the contrast media from the question. The weight–volume ratio listed after each generic name (i.e., mg/mL, or expressed as a percentage) indicates the weight of contrast material molecules in each milliliter of solution. The number listed after each trade name indicates the milligrams of iodine per milliliter of solution.
 >
 > ![[CR GU 1-14 ans.jpg]]
@@ -165,7 +177,9 @@ questions: 22
 > - **D.** 5% chance of neonatal hypothyroidism
 > - **E.** <1% chance of neonatal hypothyroidism
 
-> [!success]- Answer: E. <1% chance of neonatal hypothyroidism
+> [!success]- Show answer
+> **Answer: E. <1% chance of neonatal hypothyroidism**
+>
 > There has been an historic concern that maternal exposure to intravascular iodinated contrast material will result in neonatal hypothyroidism. Iodinated contrast media cross the placenta and enter the fetal circulation, exposing the fetus to high doses of iodine. However, studies on low-osmolality iodinated contrast media find the risk of neonatal hypothyroidism to be negligible (<1% incidence). For example, in one study of 344 maternal exposures to a single dose of low-osmolality iodinated contrast material (Bourjeily, 2010), only a single neonate experienced transient thyroid-stimulating hormone (TSH) elevation, and that contrast material administration was confounded by other drug exposures.
 >
 > > [!quote]- References
@@ -187,7 +201,9 @@ questions: 22
 > - **C.** Recommend 6-month follow-up.
 > - **D.** Recommend urology consultation.
 
-> [!success]- Answer: A. Perform a physical examination.
+> [!success]- Show answer
+> **Answer: A. Perform a physical examination.**
+>
 > The CT image shows no enhancement despite the administration of intravenous contrast material. This indicates one of several possibilities: (1) contrast material extravasation (as in this case), (2) intravenous catheter malfunction (no or minimal contrast material traversed the catheter), (3) scan timing error (unlikely given that there is no visible contrast material), (4) protocol error (contrast material ordered but not given), or (5) incorrect patient (the images are from a different patient who used a different protocol).
 >
 > When contrast material is given but is not evident on the scan, an extravasation should be suspected and the patient should be examined for evidence of this. Symptoms of an extravasation include injection site redness, swelling, and pain.
@@ -211,7 +227,9 @@ questions: 22
 > - **C.** The risk to the infant is likely negligible or nonexistent, but the mother may choose to pump and discard her milk for 3 days if she chooses.
 > - **D.** The risk to the infant is likely negligible or nonexistent, but the mother may choose to pump and discard her milk for 1 day if she chooses.
 
-> [!success]- Answer: D. The risk to the infant is likely negligible or nonexistent, but the mother may choose to pump and discard her milk for 1 day if she chooses.
+> [!success]- Show answer
+> **Answer: D. The risk to the infant is likely negligible or nonexistent, but the mother may choose to pump and discard her milk for 1 day if she chooses.**
+>
 > Due to its low lipid solubility, <1% of administered low-osmolality iodinated contrast material is excreted into breast milk, and <1% of that would be subsequently absorbed by the infant's gastrointestinal tract. Therefore, the systemic dose to the infant is <1/10,000ths the maternal dose. The American College of Radiology's Manual on Contrast Media (9th ed.) states that the risk to the infant is likely extremely small and no special precautions are required. However, if the mother wishes to avoid any secondary exposure to her infant, she can choose to pump and discard her milk for 24 hours. The half-life of most low-osmolality iodinated contrast media is close to 2 hours in individuals with normal renal function, which means that the concentration within the mother will be nonexistent after approximately 20 hours (10 half-lives). Therefore, if the mother pumps and discards her milk for 1 day, that should be a sufficient length of time to avoid any secondary exposure.
 >
 > > [!quote]- References
@@ -231,7 +249,9 @@ questions: 22
 > - **C.** 1,200 mg N-acetylcysteine PO every 12 hours twice before and twice after the scan
 > - **D.** 1,000 mL 0.9% NaCl IV bolus once before and once after the scan
 
-> [!success]- Answer: D. 1,000 mL 0.9% NaCl IV bolus once before and once after the scan
+> [!success]- Show answer
+> **Answer: D. 1,000 mL 0.9% NaCl IV bolus once before and once after the scan**
+>
 > The only adjunctive measure consistently shown to reduce the incidence of contrast-induced nephrotoxicity (CIN) is intravenous volume expansion. Volume expansion with isotonic intravenous fluids (e.g., 0.9% NaCl [“normal saline”]) has been shown superior to volume expansion with hypotonic intravenous fluids (e.g., 0.45% NaCl [“half-normal saline”]). Other measures, including but not limited to the use of iso-osmolality contrast media (e.g., iodixanol [Visipaque]) instead of low-osmolality contrast media, pre- and/or postprocedure N-acetylcysteine administration, and volume expansion with sodium bicarbonate, have had conflicting results and are not generally advocated.
 >
 > > [!quote]- References
@@ -251,7 +271,9 @@ questions: 22
 > - **C.** Only iodinated contrast media warmed to human body temperature should be used.
 > - **D.** Only iodinated contrast media with meglumine salts should be used.
 
-> [!success]- Answer: A. Only nonionic iodinated contrast media should be used.
+> [!success]- Show answer
+> **Answer: A. Only nonionic iodinated contrast media should be used.**
+>
 > It is critically important that only nonionic low-osmolality iodinated contrast media be used for intrathecal administration. Ionic iodinated contrast media can cause seizures and death if administered into the thecal space. Only a small subset of low-osmolality iodinated contrast media is approved for intrathecal use. These agents are specifically labeled for this indication and include iohexol (Omnipaque 180, Omnipaque 240, Omnipaque 300) and iopamidol (Isovue-M 200, Isovue-M 300). Ionic contrast media are often used for gastrointestinal (e.g., enemas) and genitourinary (e.g., cystograms) radiology studies. Therefore, it is generally good practice not to perform intrathecal and intracavitary studies in the same room to avoid an accidental misadministration.
 >
 > The agents approved for intrathecal use have an approximate osmolality of 400 to 700 mOsm/kg. Contrast media for intrathecal use are often stored at room temperature, not human body temperature (Answer C). Contrast media containing meglumine salts are by definition ionic and should not be used for intrathecal opacification (Answer D).
@@ -273,7 +295,9 @@ questions: 22
 > - **C.** Three additional weeks (total waiting time: 4 weeks)
 > - **D.** Seven additional weeks (total waiting time: 8 weeks)
 
-> [!success]- Answer: C. Three additional weeks (total waiting time: 4 weeks)
+> [!success]- Show answer
+> **Answer: C. Three additional weeks (total waiting time: 4 weeks)**
+>
 > The Society of Nuclear Medicine recommends a withdrawal period of 3 to 4 weeks (if normal renal function) following intravenous iodinated contrast material exposure prior to the administration of therapeutic I-131. If this withdrawal period is ignored, the thyroid gland will be saturated with nonradioactive iodine from the contrast material bolus that will compete with I-131, resulting in an undesired subtherapeutic dose to the gland. It is important to note that the 3-to 4-week waiting period is not directly related to the circulating half-life of contrast material, which for most commonly used iodinated contrast media is approximately 2 hours. This is because iodine trapped by the thyroid gland first must undergo organification before it can again enter the systemic circulation.
 >
 > > [!quote]- References
@@ -293,7 +317,9 @@ questions: 22
 > - **C.** Iodixanol 652 mg/mL (Visipaque 320)
 > - **D.** Iohexol 647 mg/mL (Omnipaque 300)
 
-> [!success]- Answer: C. Iodixanol 652 mg/mL (Visipaque 320)
+> [!success]- Show answer
+> **Answer: C. Iodixanol 652 mg/mL (Visipaque 320)**
+>
 > Iodixanol, an iso-osmolality contrast material, has been shown to cause less discomfort and lesser sensations of warmth during peripheral angiography compared to low-osmolality iodinated contrast media. For this reason, it is often preferred for catheter-directed angiograms targeting small arteries. Iodixanol is a dimer, and its characteristic chemical composition is shown below.
 >
 > ![[CR GU 1-26 ans.jpg]]
@@ -318,7 +344,9 @@ questions: 22
 > - **D.** Carbon dioxide
 > - **E.** Iothalamate meglumine 60% (Conray 280)
 
-> [!success]- Answer: D. Carbon dioxide
+> [!success]- Show answer
+> **Answer: D. Carbon dioxide**
+>
 > Carbon dioxide is a low-viscosity gas that can be used as a negative contrast agent for angiographic procedures. It carries no significant nephrotoxic risk and is an option for patients with acute kidney injury or severe chronic kidney disease. However, because it is a gas, it has different properties than liquid-based contrast media. For example, the low viscosity of carbon dioxide may increase the sensitivity for active extravasation, but its tendency to travel along nondependent surfaces can limit assessment of the dependent vascular lumen. Additionally, if the carbon dioxide reservoir is contaminated with air, arterial injections can cause gas emboli resulting in downstream ischemia. Similarly, excessive venous-side injection of carbon dioxide, even without contamination, can displace the blood within the right heart, prevent pulmonary artery outflow, and cause cardiac arrest. It is not a feasible contrast agent for CT or MRI.
 >
 > > [!quote]- References
@@ -338,7 +366,9 @@ questions: 22
 > - **C.** 5% chance of a serious adverse event
 > - **D.** <1% chance of a serious adverse event
 
-> [!success]- Answer: D. <1% chance of a serious adverse event
+> [!success]- Show answer
+> **Answer: D. <1% chance of a serious adverse event**
+>
 > Current evidence shows that the risk of administering intravenous low-osmolality iodinated contrast material (IV LOCM) to a patient with pheochromocytoma (regardless of active alpha- and beta-blockade) is likely no different than that of the general population. Historically, there were reports of increased circulating catecholamines and hypertensive crisis following exposure to high-osmolality iodinated contrast material (HOCM), and this led to caution for modern agents. However, several series have since shown no change in circulating catecholamines and no increase in adverse events following IV LOCM exposure in patients with known pheochromocytoma (with or without alpha- and beta-blockade).
 >
 > > [!quote]- References
@@ -358,7 +388,9 @@ questions: 22
 > - **C.** Recall bias
 > - **D.** Lead-time bias
 
-> [!success]- Answer: B. Selection bias
+> [!success]- Show answer
+> **Answer: B. Selection bias**
+>
 > Selection bias (Answer B) is the greatest threat to the described study design. Selection bias occurs when patients in one study group have fundamental differences that preclude direct comparison to another study group. With respect to the presented scenario, patients who receive unenhanced CT as part of routine clinical care are often shunted away from receiving intravascular contrast material for a particular reason and that reason in many cases directly relates to a concern for acute kidney injury. Therefore, we would expect that compared to patients receiving contrast-enhanced CT as part of routine clinical care, patients receiving unenhanced CT as part of routine clinical care would have a greater frequency of nephrotoxic risk factors, a higher incidence of chronic kidney disease, a lower mean glomerular filtration rate, and a higher incidence of acute kidney injury unrelated to contrast material.
 >
 > Verification bias (Answer A) is a bias affecting studies of diagnostic tests. It occurs when the decision to perform the reference standard is partially or completely based on the results of the diagnostic test. Therefore, not all subjects receive the reference standard, over-estimating the sensitivity and under-estimating the specificity.
@@ -384,7 +416,9 @@ questions: 22
 > - **C.** Preprocedure administration of N-acetylcysteine
 > - **D.** Preprocedure administration of sodium bicarbonate
 
-> [!success]- Answer: B. Volume expansion with IV 0.9% NaCl
+> [!success]- Show answer
+> **Answer: B. Volume expansion with IV 0.9% NaCl**
+>
 > The prophylactic measure that has the most consistent evidence supporting its use for the prevention of contrast-induced acute kidney injury (“CIN”) is volume expansion with isotonic fluids (Answer B, 0.9% NaCl is “normal saline”). D5 0.45% NaCl (Answer A, “half-normal saline” with 5% dextrose) is a hypotonic solution that is less adept at volume expansion. Studies investigating N-acetylcysteine (Answer C) and sodium bicarbonate (Answer D) for the prevention of contrast-induced acute kidney injury have had mixed and inconclusive results.
 >
 > > [!quote]- References
@@ -404,7 +438,9 @@ questions: 22
 > - **C.** Iodinated contrast is safe, but gadolinium is not.
 > - **D.** Both gadolinium and iodinated contrast are safe.
 
-> [!success]- Answer: D. Both gadolinium and iodinated contrast are safe.
+> [!success]- Show answer
+> **Answer: D. Both gadolinium and iodinated contrast are safe.**
+>
 > Both gadolinium and iodinated contrast are safe. Both gadolinium and iodinated contrast are safe during breast-feeding. Only <0.05% of the maternal dose of gadolinium passes into breast milk. With regard to iodinated contrast, only 1% to 2% of oral contrast is absorbed into the bloodstream. Given these considerations, there is insufficient evidence to warrant stopping breast-feeding for either contrast agent.
 >
 > 14, 15, and 16 These questions are related to identification of common MRI artifacts.
@@ -423,7 +459,9 @@ questions: 22
 > - **C.** No change in arterial enhancement
 > - **D.** Reduced iodine flux
 
-> [!success]- Answer: D. Reduced iodine flux
+> [!success]- Show answer
+> **Answer: D. Reduced iodine flux**
+>
 > The iodine flux is the number of iodine molecules administered per unit time and is related to the flow rate and the iodine concentration of the contrast agent. A higher flow rate will result in more molecules of iodine given per unit time and a greater amount of enhancement. Conversely, a decrease in flow rate will result in fewer molecules of iodine given per unit time and a reduced amount of enhancement.
 >
 > > [!quote]- References
@@ -443,7 +481,9 @@ questions: 22
 > - **C.** Increased flow from the brachiocephalic vein
 > - **D.** Increased flow from the coronary sinus
 
-> [!success]- Answer: A. Increased flow from the IVC
+> [!success]- Show answer
+> **Answer: A. Increased flow from the IVC**
+>
 > Transient interruption of the contrast bolus occurs when deep inspiration increases central venous return from the IVC. This results in disruption of bolus and is most commonly witnessed during exams for pulmonary embolism. As a result, the right ventricle and pulmonary artery will experience a decrease in attenuation compared to the SVC and can render the study nondiagnostic.
 >
 > > [!quote]- References
@@ -463,7 +503,9 @@ questions: 22
 > - **C.** Patient is on dialysis.
 > - **D.** Patient signs a consent.
 
-> [!success]- Answer: B. GFR exceeds 60 mL/min.
+> [!success]- Show answer
+> **Answer: B. GFR exceeds 60 mL/min.**
+>
 > Patients with acute renal injury or chronic renal insufficiency should have a GFR checked prior to undergoing a cardiac MRI. A GFR >30 mL/min has been recommended to be used as a minimum threshold. If the GFR is lower than this value, gadolinium contrast should not be administered due to the system risk of nephrogenic systemic fibrosis.
 >
 > > [!quote]- References
@@ -483,7 +525,9 @@ questions: 22
 > - **C.** No, it increases the preload
 > - **D.** No, due to respiratory arrest
 
-> [!success]- Answer: A. No, due to hypotension
+> [!success]- Show answer
+> **Answer: A. No, due to hypotension**
+>
 > Sublingual nitroglycerin should not be administered to a patient who has taken sildenafil within 24 hours secondary to the risk of severe hypotension. Sublingual nitroglycerin dilates the coronary arteries and improves their visualization. If a patient has taken tadalafil, sublingual nitroglycerin should be administered for at least 48 hours due to the longer half-life of the drug and the risk of hypotension.
 >
 > > [!quote]- References

@@ -12,7 +12,7 @@ questions: 34
 **34 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 34
 > - **C.** Iatrogenic from the ERCP
 > - **D.** Benign pneumatosis related to underlying COPD
 
-> [!success]- Answer: C. Iatrogenic from the ERCP
+> [!success]- Show answer
+> **Answer: C. Iatrogenic from the ERCP**
+>
 > Images from the CT demonstrate gas in the wall of the stomach, known as gastric emphysema (or pneumatosis). Gastric emphysema is an uncommon finding and has a number of causes, which range from serious and life threatening to benign and self-limited. When gas-forming organisms cause an infectious gastritis, the term emphysematous gastritis is used, a condition with a very high mortality rate (60% to 80%). Of the possible visceral sites of involvement, the stomach is the least commonly affected. Caustic ingestion and alcohol abuse are the most common causes of mucosal injury-associated emphysematous gastritis. Causative bacteria include E. coli, Clostridium perfringens, and Staphylococcus aureus. This patient’s improved clinical status does not fit the expected clinical course for either emphysematous gastritis or ischemia. Given his history, the findings more likely represent benign gastric emphysema, introduced during his unsuccessful endoscopic procedure. Intramural dissection during these procedures and high intraluminal pressure created by air insufflation lead to the ingress of intramural air. Traumatic nasogastric tube placements have been described as another procedural cause. Benign gastric emphysema may also be seen in the setting of COPD, especially with patient coughing, but this would likely cause more diffuse small bowel involvement than seen in this case. Gastric outlet obstruction from any cause can lead to increased intragastric pressure. Mucosal disruption from an ulcer or tumor may be the entrance site for the gas.
 >
 > > [!quote]- References
@@ -52,7 +54,9 @@ questions: 34
 > - **E.** Proper hepatic artery
 > - **F.** Middle hepatic vein
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > 1:A. Common hepatic duct 2:E. Proper hepatic artery 3:B. Main portal vein This is the classic “Mickey Mouse” configuration of the structures demonstrated on abdominal ultrasound that make up the portal triad. This relationship is found in the porta hepatis at the margin of the hepatoduodenal ligament. The corresponding color Doppler image is shown below. The larger vessel is the portal vein (PV). In normal patients, the two “ears” representing the bile duct (BD) and the proper hepatic artery (HA) on the left are similar in size. With biliary obstruction, the dilated duct enlarges the right “ear.”
 >
 > ![[CR GI 8-1 ans.jpg]]
@@ -78,7 +82,9 @@ questions: 34
 > - **C.** Choledocholithiasis
 > - **D.** Ascariasis
 
-> [!success]- Answer: C. Choledocholithiasis
+> [!success]- Show answer
+> **Answer: C. Choledocholithiasis**
+>
 > Coronal and axial T2W images from an MRCP demonstrate two dark filling focal defects in a mildly prominent common bile duct. The axial image shows dependent location of the filling defect. Findings are consistent with choledocholithiasis. There is also cholelithiasis, with a stone seen in the gallbladder. Up to one-third of patients with gallstones develop symptoms, which may include biliary colic, cholecystitis, cholangitis, or pancreatitis. Ultrasound is usually the initial imaging modality performed in patients with right upper quadrant pain and suspected biliary pathology. Choledocholithiasis accounts for the majority of cases of biliary obstruction, most often migrating from the gallbladder. Patients with suspected choledocholithiasis without direct visualization of a ductal stone on ultrasound may proceed to MRCP or ERCP for further evaluation. MRCP has a high sensitivity of about 90% for choledocholithiasis, compared to 20% to 60% for ultrasound. The stones are visualized as dark filling defects surrounded by bright bile on the heavily T2W images of MRCP. The stones may be round or have a faceted appearance with angular margins. Stones impacted in the ampulla may be missed or misdiagnosed as ampullary lesions due to the lack of surrounding fluid. Tiny stones ≤3 mm may still be hard to detect even on thin-slice MRCP images, and patients may ultimately require ERCP for diagnosis and treatment. Pneumobilia would appear as a ventral (nondependent) hypointensity with air–fluid level on axial images, highlighting the importance of careful correlation with axial images to make the distinction with choledocholithiasis. Cholangiocarcinoma or ampullary carcinoma may present as a soft tissue mass or a stricture. With ascariasis, the parasites can be seen in the bile duct as a linear filling defect.
 >
 > > [!quote]- References
@@ -100,7 +106,9 @@ questions: 34
 > - **C.** Hepatic abscess
 > - **D.** Adenomyomatosis
 
-> [!success]- Answer: A. Acute cholecystitis
+> [!success]- Show answer
+> **Answer: A. Acute cholecystitis**
+>
 > This patient has a constellation of findings consistent with acute (calculous) cholecystitis as follows: Sonographic Murphy sign is positive, with maximum tenderness during compression with the transducer over the gallbladder. The gallbladder is distended with shadowing gallstones (long black arrow) as well as sludge. The gallbladder wall is edematous with a striated appearance and measures >3 mm in thickness as delineated by the calipers. The gallbladder wall is hypervascular (short white arrows) on the color Doppler image, indicating inflammation. Pericholecystic fluid is identified (long white arrow).
 >
 > ![[CR GI 8-3 ans.jpg]]
@@ -130,7 +138,9 @@ questions: 34
 > - **C.** More than half of patients with AAC present in the outpatient setting.
 > - **D.** Ultrasound is the most appropriate initial imaging study of choice for AAC even though it is less sensitive than cholescintigraphy.
 
-> [!success]- Answer: D. Ultrasound is the most appropriate initial imaging study of choice for AAC even though it is less sensitive than cholescintigraphy.
+> [!success]- Show answer
+> **Answer: D. Ultrasound is the most appropriate initial imaging study of choice for AAC even though it is less sensitive than cholescintigraphy.**
+>
 > This patient has a sludge-filled gallbladder with no stones identified. There is borderline gallbladder wall thickening. In this critically ill patient, findings could represent acute acalculous cholecystitis (AAC). Cholescintigraphy with HIDA scan augmented with morphine reportedly has a higher sensitivity of 67% for AAC compared to ultrasound, which has sensitivity of 50%. Nevertheless, ultrasound is the most appropriate initial study for suspected acute cholecystitis (both calculous and acalculous) with a rating of 9 out of 10 as noted by the ACR Appropriateness Criteria, compared to 6 out of 10 for cholescintigraphy. The advantages of ultrasound over cholescintigraphy include technical considerations such as greater availability, shorter scan time, and lack of radiation. Ultrasound also has benefits of morphologic evaluation over cholescintigraphy allowing detection of gallstones, assessment of duct caliber, and identification of alternative diagnoses. HIDA scan should be still considered an important ancillary study for the diagnosis of acute cholecystitis in the setting of an equivocal ultrasound. About 15% of cases of acute cholecystitis represent AAC. Patients are often seriously ill and have been hospitalized in the ICU for a prolonged period of time before the development of AAC. AAC rarely presents de novo in an outpatient setting. The diagnosis of AAC can be problematic and is one of exclusion because fever and leukocytosis are nonspecific signs in the at-risk patient population. These patients frequently have other conditions that can cause gallbladder wall thickening. It may not be possible to assess for a sonographic Murphy sign because of patient intubation and use of analgesics and sedatives. AAC has a higher morbidity and mortality than conventional acute calculous cholecystitis. Rapid progression to gangrene and perforation contributes to a high mortality of up to 65%. Percutaneous cholecystostomy with drainage catheter placement can be both diagnostic and therapeutic. It is generally safer than performing an emergent cholecystectomy in a critically-ill patient and can be an effective temporizing measure until patients can proceed to cholecystectomy.
 >
 > > [!quote]- References
@@ -154,7 +164,9 @@ questions: 34
 > - **C.** Gallbladder remnant
 > - **D.** Duplicated gallbladder
 
-> [!success]- Answer A: A. Bile leak
+> [!success]- Show answer (part A)
+> **Answer: A. Bile leak**
+>
 > The patient’s CT and MRCP show a collection of fluid and gas in the cholecystectomy bed. There is no high density or extravasation of IV contrast to suggest pseudoaneurysm or active hemorrhage. A collection in the gallbladder fossa after recent cholecystectomy is not uncommon and may be a postoperative finding that resolves spontaneously. However, in a patient with signs and symptoms of peritonitis, this collection could represent a bile leak or abscess that requires intervention. A gallbladder remnant may be left behind if adhesions or variant anatomy prevents complete removal of the gallbladder but should be small rather than filling the length of the gallbladder fossa. A duplicated (accessory) gallbladder is a very rare congenital anomaly that should not be a primary consideration and presumably would have been recognized and removed at cholecystectomy. If the diagnosis is unclear, an HIDA scan may be useful to confirm a bile leak. MRCP with a hepatobiliary agent such as gadoxetate disodium (Eovist, Bayer HealthCare Pharmaceuticals) has also been used to help diagnose and localize bile leaks, as 50% of this contrast agent is taken up by hepatocytes and excreted into the biliary system. Extravasation of this contrast outside the biliary tree in the hepatobiliary phase would indicate a bile leak. Treatment of bile leaks may involve a combination of endoscopic, percutaneous, and surgical intervention.
 >
 > > [!quote]- References
@@ -170,7 +182,9 @@ questions: 34
 > - **C.** Sclerosing cholangitis
 > - **D.** Benign stricture related to biliary injury
 
-> [!success]- Answer B: D. Benign stricture related to biliary injury
+> [!success]- Show answer (part B)
+> **Answer: D. Benign stricture related to biliary injury**
+>
 > Two months later, the MRCP and the following ERCP show a high-grade obstruction (arrow) at the biliary hilum near the cholecystectomy clips with intrahepatic biliary ductal dilation. There is no surrounding fluid collection on the MR or extravasation on the ERCP to indicate a recurrent bile leak. (The round area of contrast on the ERCP represents contrast in the duodenum.) Given the time course and the preceding events, this is consistent with a benign stricture complicating the recent biliary injury rather than development of cholangiocarcinoma or sclerosing cholangitis.
 >
 > ![[CR GI 8-5b ans.jpg]]
@@ -194,7 +208,9 @@ questions: 34
 > - **C.** Recurrent pyogenic cholangitis
 > - **D.** Pancreatitis
 
-> [!success]- Answer: A. Prior hepatobiliary surgery
+> [!success]- Show answer
+> **Answer: A. Prior hepatobiliary surgery**
+>
 > Biliary strictures are commonly malignant due to pancreaticobiliary carcinoma, but benign causes include hepatobiliary surgery, pancreatitis, and cholangitis. Up to 90% of cases of benign biliary stricture are iatrogenic related to hepatobiliary surgery, most commonly the sequela of cholecystectomy. Risk factors for biliary injury during cholecystectomy include variant ductal anatomy, bleeding, inflammation in the surgical bed, and other factors that complicate surgery such as obesity.
 >
 > > [!quote]- References
@@ -215,7 +231,9 @@ questions: 34
 >
 > ![[CR GI 8-7 2.jpg]]
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: B. Emphysematous cholecystitis Patient 2: A. Cholelithiasis Patient 3: C. Porcelain gallbladder There are features on ultrasound discussed below which may help differentiate gallbladder gas from calcification. However, differentiation among these three echogenic entities may be a challenge on ultrasound, and correlation with CT may be required for diagnosis. CT is highly sensitive and specific for the detection of gas and calcifications.
 >
 > A. Dirty shadowing (emphysematous cholecystitis). B.
@@ -256,7 +274,9 @@ questions: 34
 > - **D.** Type IV
 > - **E.** Type V Patient 1: Patient 2: Patient 3:
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: D. Type IV(a) with dilation of both intra- and extrahepatic ducts Patient 2: A. Type I with solitary fusiform dilation of extrahepatic duct Patient 3: C. Type III with choledochocele Choledochal cysts are a group of uncommon abnormalities manifesting as biliary ductal dilation. Classification is based on morphology, location, and number of cysts as devised by Todani et al. The five types in the Todani classification are listed below. Todani Classification of Choledochal Cysts
 >
 > ![[CR GI 8-8 ans.jpg]]
@@ -282,7 +302,9 @@ questions: 34
 > - **C.** Surgical consultation, as gallbladder polyps >1 cm carry a significant risk of being malignant and should be excised.
 > - **D.** PET-CT, as surgical excision should be based on metabolic activity of the lesion.
 
-> [!success]- Answer: C. Surgical consultation, as gallbladder polyps >1 cm carry a significant risk of being malignant and should be excised.
+> [!success]- Show answer
+> **Answer: C. Surgical consultation, as gallbladder polyps >1 cm carry a significant risk of being malignant and should be excised.**
+>
 > There is a 2-cm polypoid lesion arising from the gallbladder wall with a vascular stalk. An arterial waveform is demonstrated on spectral Doppler ultrasound. Cholecystectomy is the most appropriate next step. In this case, the pathology showed adenocarcinoma, consistent with gallbladder cancer. PET-CT is not cost-effective to perform in this patient population. Polyps are immobile and can be seen on the nondependent wall of the gallbladder. Stones and sludge balls move to the dependent location with changes in patient positioning. Occasionally, stones and sludge can be adherent and mimic a polyp, but neither of these would demonstrate blood flow. Management of indeterminate gallbladder polyps based on risk stratification using size criteria has been proposed. The general consensus is that polyps >1 cm should be considered for cholecystectomy. Management for smaller lesions is more controversial and variable. Recent proposals have suggested no imaging follow-up for polyps 5 to 6 mm or smaller and that follow-up ultrasound be considered for polyps 6 to 9 mm. Gallbladder polyps are relatively common, identified in up to 7% of patients at abdominal ultrasound. The great majority (>90%) are benign and related to the hyperplastic cholecystoses. Hyperplastic cholecystoses are conditions separate from inflammatory disease, and there are two major forms: (1) cholesterolosis and (2) adenomyomatosis. In cholesterolosis, accumulation of lipid-laden macrophages within the gallbladder wall can manifest as cholesterol polyps. Cholesterol polyps are the most common type of gallbladder polyp, accounting for 60% to 90%. They are typically multiple, ≤10 mm, and echogenic on ultrasound. The diffuse form of cholesterolosis cannot be diagnosed at imaging. It has been described as “strawberry gallbladder” because of the appearance of the gross specimen: the hyperemic gallbladder wall is red and dotted with tiny yellow cholesterol polyps. The focal form of adenomyomatosis can sometimes also present as a polypoid lesion. Less common polyps that maybe indistinguishable from gallbladder adenocarcinoma include inflammatory polyps and adenomatous polyps. Metastases to the gallbladder are uncommon but may also present as polypoid lesions.
 >
 > > [!quote]- References
@@ -310,7 +332,9 @@ questions: 34
 > - **C.** Mirror artifact
 > - **D.** Ring down artifact
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: B. Comet tail artifact Patient 2: D. Ring down artifact Patient 3: A. Twinkle artifact The comet tail artifact in the gallbladder in patient 1 is a type of reverberation artifact. Shown below is the magnified image revealing that each comet tail consists of multiple parallel echogenic lines (arrows) with distal tapering.
 >
 > ![[CR GI 8-10 ans.jpg]]
@@ -354,7 +378,9 @@ questions: 34
 > - **C.** Gallstones
 > - **D.** Gallbladder carcinoma
 
-> [!success]- Answer: A. Adenomyomatosis
+> [!success]- Show answer
+> **Answer: A. Adenomyomatosis**
+>
 > The ultrasound image shows multiple small echogenic foci arising from the gallbladder wall associated with comet tail artifact. In the gallbladder, this indicates the presence of cholesterol crystals and is diagnostic for adenomyomatosis. An adenomatous polyp or gallbladder carcinoma typically appears as nonspecific soft tissue thickening or nodularity without shadowing or comet tail artifact. A gallstone is dependent, echogenic, and associated with posterior acoustic shadowing. Gallbladder adenomyomatosis is a form of hyperplastic cholecystosis representing intramural diverticula (Rokitansky-Aschoff sinuses) in a thickened gallbladder wall. These sinuses retain bile and develop cholesterol deposits responsible for the comet tail artifact. Adenomyomatosis is thought to be asymptomatic but incidentally found in up to 20% of patients with biliary symptoms.
 >
 > > [!quote]- References
@@ -376,7 +402,9 @@ questions: 34
 > - **C.** Inflammatory bowel disease.
 > - **D.** Parasitic infection.
 
-> [!success]- Answer: C. Inflammatory bowel disease.
+> [!success]- Show answer
+> **Answer: C. Inflammatory bowel disease.**
+>
 > ERCP reveals diffuse intra- and extrahepatic biliary ductal stricturing. There is some beading of the ducts centrally, but the majority of the ducts are very thin and attenuated. The fibrosis has progressed such that ducts are virtually obliterated, resulting in the “pruned tree” appearance that has been described in primary sclerosing cholangitis (PSC). More commonly, patients with PSC have alternating intrahepatic biliary stenosis and dilations that result in beading. The extrahepatic ducts and gallbladder may also be involved. The majority of patients (70% to 90%) with PSC have inflammatory bowel disease. PSC is more strongly associated with ulcerative colitis (UC) than Crohn disease. About 5% of patients with UC have PSC. PSC is a chronic inflammatory and fibrosing disease of the biliary ducts, thought to have an autoimmune basis. A small subset of patients have both PSC and autoimmune hepatitis. PSC may progress to cirrhosis. Patients with PSC have a 10% to 15% lifetime risk of cholangiocarcinoma. Surveillance with MRCP may be considered to assess for progression of strictures that require intervention to relieve obstruction or necessitate tissue sampling to evaluate for cholangiocarcinoma. Other diseases can have the appearance of PSC with multiple biliary strictures as follows: Ascending (pyogenic) cholangitis is most commonly caused by E. coli infection in the setting of biliary obstruction. IgG4-related sclerosing cholangitis can have the same appearance as PSC and is now recognized within a multisystemic spectrum of immune-mediated disorders sharing certain clinical, serologic, and pathologic features. IgG4-related sclerosing cholangitis may have longer strictures than conventional PSC. Sixty to seventy percent of patients with IgG4-related disease have elevated serum IgG4 levels, while other patients have IgG4 detected at biopsy of the affected organ. AIDS cholangiopathy should be considered if given relevant clinical history of AIDS. The presence of papillary stenosis would favor AIDS cholangitis.
 >
 > > [!quote]- References
@@ -405,7 +433,9 @@ questions: 34
 > - **H.** Bouveret syndrome
 > - **I.** Remnant gallbladder infundibulum
 
-> [!success]- Answer: A. Gangrenous cholecystitis
+> [!success]- Show answer
+> **Answer: A. Gangrenous cholecystitis**
+>
 > This series of cases reviews benign gallbladder pathology. This patient has gangrenous cholecystitis, which is a serious complication of acute cholecystitis. Complications of acute cholecystitis are best evaluated by CT. The CT images show a distended gallbladder with a calcified stone (arrow) on the sagittal image impacted in the gallbladder neck. The gallbladder wall is thickened with pericholecystic fluid and inflammatory fat stranding. The wall is irregular and heterogeneously enhancing, with discontinuity of mucosal enhancement (short arrow) and intramural fluid collections. An impacted stone causes gallbladder overdistention, which can lead to gangrene. Findings of gangrenous cholecystitis are as follows: Perfusion defects in the wall, demonstrated as decreased or discontinuous wall enhancement as seen in this case, have been found to have 80% accuracy in the diagnosis of gangrenous cholecystitis. Membranes in the lumen represent sloughed mucosa. Heterogeneity of the wall is due to hemorrhage, necrosis, and abscess formation. Pericholecystic abscesses can also be seen in cases of perforation. In some cases, the degree of heterogeneous irregular thickening and enhancement as well as pericholecystic extension may mimic gallbladder carcinoma. Also in
 >
 > ![[CR GI 8-13 ans.jpg]]
@@ -438,7 +468,9 @@ questions: 34
 > - **H.** Bouveret syndrome
 > - **I.** Remnant gallbladder infundibulum
 
-> [!success]- Answer: G. Dropped gallstone with abscess
+> [!success]- Show answer
+> **Answer: G. Dropped gallstone with abscess**
+>
 > There is a fluid collection posterior to the right hepatic lobe with an irregular enhancing rim. Within this collection, there is a dependent rim-calcified stone with angular margins that causes posterior acoustic shadowing on the ultrasound. There are surgical clips in the gallbladder fossa consistent with prior cholecystectomy. Findings are consistent with a perihepatic abscess associated with a dropped gallstone. Gallstones may be inadvertently dropped into the abdominopelvic cavity while the gallbladder is being extracted during laparoscopic cholecystectomy. Complications from these stones are thought to occur in fewer than 10% of cases. The most common complication of dropped gallstones is abscess formation, typically in the perihepatic region or the abdominal wall at the laparoscopic port sites. Sinus tracts or fistulas to adjacent organs or spaces can develop. Because a substantial number of gallstones are noncalcified and not discretely visible on CT, an accurate diagnosis can be difficult to make. Findings may be confused with neoplasms such as sarcoma or ovarian cystic tumor when the surrounding inflammation produces a fibrotic soft tissue component. Patients can present months or years after cholecystectomy. Treatment is percutaneous or surgical drainage with complete removal of the gallstone. Infection recurs if the gallstone nidus is not appreciated and removed.
 >
 > > [!quote]- References
@@ -467,7 +499,9 @@ questions: 34
 > - **H.** Bouveret syndrome
 > - **I.** Remnant gallbladder infundibulum
 
-> [!success]- Answer: I. Remnant gallbladder infundibulum
+> [!success]- Show answer
+> **Answer: I. Remnant gallbladder infundibulum**
+>
 > The first image is a 3D MIP from MRCP showing a small cystic structure continuous with the cystic duct representing a remnant gallbladder infundibulum after cholecystectomy. The second image is a thin-section coronal MRCP image demonstrating choledocholithiasis in the distal CBD, which is causing intra- and extrahepatic biliary ductal dilation. Stones can be inadvertently retained in the remnant gallbladder or a remnant cystic duct after cholecystectomy and subsequently cause choledocholithiasis, as demonstrated in this case. A remnant gallbladder after laparoscopic cholecystectomy is fairly common, occurring in >10% of cases. This can be due to technical difficulties identifying anatomic landmarks or severity of gallbladder inflammation precluding complete removal. These findings can be responsible for “postcholecystectomy syndrome” in patients with abdominal pain, dyspepsia, and other gastrointestinal symptoms. In the immediate postoperative setting, a fluid collection in the gallbladder fossa communicating with the cystic duct could represent a bile leak.
 >
 > > [!quote]- References
@@ -496,7 +530,9 @@ questions: 34
 > - **H.** Bouveret syndrome
 > - **I.** Remnant gallbladder infundibulum
 
-> [!success]- Answer: C. Phrygian cap
+> [!success]- Show answer
+> **Answer: C. Phrygian cap**
+>
 > This patient has a Phrygian cap. It represents a folding of the gallbladder fundus that is the most common normal variant of gallbladder shape, seen in up to 6% of the population. It is of no clinical significance and should not be mistaken for pathology such as adenomyomatosis. The gallbladder wall is thin and unremarkable. The name refers to the resemblance to hats worn by the inhabitants of ancient Phrygia, which is now Turkey.
 >
 > > [!quote]- References
@@ -525,7 +561,9 @@ questions: 34
 > - **H.** Bouveret syndrome
 > - **I.** Remnant gallbladder infundibulum
 
-> [!success]- Answer: B. Adenomyomatosis
+> [!success]- Show answer
+> **Answer: B. Adenomyomatosis**
+>
 > There are multiple small cysts arranged in a ring pattern at the gallbladder fundus on these T2W MR images consistent with the “pearl necklace” sign. This sign has been found to have a specificity >90% for adenomyomatosis. Adenomyomatosis is one of the two forms of hyperplastic cholecystosis. Increased pressures from a functional obstruction are thought to be the cause of invagination of hyperplastic epithelium into the gallbladder wall. These invaginations form the Rokitansky-Aschoff sinuses, which have the appearance of cystic spaces and contain trapped bile. Adenomyomatosis can be localized (usually at the fundus), diffuse, or segmental. The segmental form can be seen as contraction of the wall that narrows the gallbladder lumen. The accurate diagnosis of adenomyomatosis as the cause of gallbladder wall thickening is important to avoid misinterpretation as gallbladder carcinoma. On ultrasound, the identification of comet tail reverberation artifact from the cholesterol crystals in the gallbladder wall is diagnostic for adenomyomatosis. The accuracy for identifying the fluid-filled Rokitansky-Aschoff sinuses confirming adenomyomatosis is highest with T2W MRI/MRCP at >90%, followed by CT and ultrasound. The following images show the cystic appearance of Rokitansky-Aschoff sinuses (arrows) on ultrasound and CT in different patients.
 >
 > ![[CR GI 8-17 ans.jpg]]
@@ -558,7 +596,9 @@ questions: 34
 > - **H.** Bouveret syndrome
 > - **I.** Remnant gallbladder infundibulum
 
-> [!success]- Answer: H. Bouveret syndrome
+> [!success]- Show answer
+> **Answer: H. Bouveret syndrome**
+>
 > Noncontrast CT images reveal a gas-filled, thick-walled, contracted gallbladder (arrow on the image associated with the question). A large lamellated gallstone is located medial to the abnormal gallbladder, within the adjacent duodenal bulb. The stomach is distended with fluid. Findings are consistent with Bouveret syndrome, the subtype of gallstone ileus in which the ectopic gallstone lodges in the duodenum causing duodenal or gastric outlet obstruction. In gallstone ileus, an inflamed gallbladder fistulizes to adjacent bowel. Gallstones can pass through this fistula. If large (>2.5 cm), the stones can cause bowel obstruction, most commonly at the ileocecal valve. Diagnosis is usually made on CT scan during evaluation of suspected bowel obstruction. The obstructing stone may be missed on CT if the gallstone is noncalcified and similar in density to surrounding bowel fluid. The diseased, contracted gallbladder is difficult to recognize and may be mistaken for a segment of bowel or thought to have been surgically removed. In patients with pneumobilia without history of sphincterotomy or biliary surgery, the gallbladder fossa and bowel should be carefully examined for findings of fistulizing gallstone disease. Gallstone ileus usually affects elderly women and occurs in <1% of patients with gallstone disease. Rigler triad refers to the findings of pneumobilia, bowel distention, and ectopic gallstones seen in gallstone ileus.
 >
 > > [!quote]- References
@@ -580,7 +620,9 @@ questions: 34
 > - **C.** Metastatic periportal adenopathy
 > - **D.** Klatskin tumor
 
-> [!success]- Answer: A. Mirizzi syndrome
+> [!success]- Show answer
+> **Answer: A. Mirizzi syndrome**
+>
 > CT images show diffuse gallbladder wall thickening with rim-calcified stone impacted in the region of the neck/cystic duct junction. Intrahepatic biliary ductal dilation caused by the stone is identified above this level, consistent with Mirizzi syndrome. The distal CBD below this level is decompressed. Mirizzi syndrome occurs from extrinsic compression of the extrahepatic bile duct from a calculus impacted within the neck of the gallbladder or cystic duct. It is a functional syndrome that is an uncommon complication of chronic cholelithiasis. The obstruction may be caused by the stone itself or due to the chronic inflammation, scar, or fistulization from stone disease. Treatment may initially be ERCP for stone removal and stenting prior to cholecystectomy. Open cholecystectomy is preferred as the degree of inflammatory changes and adhesions in the setting of Mirizzi syndrome increases the risk of biliary injury with laparoscopic technique.
 >
 > > [!quote]- References
@@ -609,7 +651,9 @@ questions: 34
 > - **D.** Portal venous thrombosis
 > - **E.** Biliary obstruction
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: A. Pneumobilia Patient 2: C. Periportal edema Patient 3: B. Portal venous gas Patient 4: E. Biliary obstruction Patient 5: A. Pneumobilia This series of cases reviews the differential diagnosis of branching structures in the liver, typically involving the biliary tree or portal veins. Pneumobilia in patient 1 on the CT and patient 5 on abdominal radiograph is seen as branching linear hypodensities, and tends to accumulate centrally, consistent with the direction of bile flow toward the hilum. Pneumobilia is most often seen in the left lobe of the liver in cross-sectional imaging because the left lobe is antidependent when the patient is in the supine position. Causes of pneumobilia are listed in the following table. In patients with biliary obstruction, pneumobilia after intervention is expected and generally indicates that obstruction has been relieved. If subsequent follow-up imaging shows disappearance of the pneumobilia, recurrent obstruction from stent dysfunction, anastomotic stricture, or recurrent tumor should be suspected. Causes of Pneumobilia
 >
 > ![[CR GI 8-20 ans.jpg]]
@@ -639,7 +683,9 @@ questions: 34
 > - **C.** 4-cm heterogeneously enhancing porta hepatis lymph node
 > - **D.** Intrahepatic biliary dilatation
 
-> [!success]- Answer: C. 4-cm heterogeneously enhancing porta hepatis lymph node
+> [!success]- Show answer
+> **Answer: C. 4-cm heterogeneously enhancing porta hepatis lymph node**
+>
 > There is irregular, asymmetric gallbladder wall thickening with heterogeneous enhancement. Foci of gas are also identified internally. This patient has a perforated gallbladder carcinoma. It can be difficult to differentiate complicated cholecystitis from invasive gallbladder carcinoma by imaging, and discovery of carcinoma is made at the time of cholecystectomy. Imaging findings such as significantly enlarged porta hepatic lymph nodes and other metastatic disease are more specific for malignancy and help make the diagnosis of adenocarcinoma over perforated cholecystitis. Gallbladder carcinoma accounts for 3% to 4% of all gastrointestinal cancers. It is more common in women, with a peak incidence in patients 70 to 75 years of age. The majority of cases are associated with gallstones and thought to arise from chronic gallbladder inflammation. Other risk factors include choledochal cysts, abnormal pancreaticobiliary junction, and sclerosing cholangitis.
 >
 > > [!quote]- References
@@ -663,7 +709,9 @@ questions: 34
 > - **C.** Focal fat in a branching pattern
 > - **D.** Air in a branching pattern
 
-> [!success]- Answer A: A. Calcification in a branching pattern
+> [!success]- Show answer (part A)
+> **Answer: A. Calcification in a branching pattern**
+>
 > The ultrasound image shows shadowing echogenic structures in the right hepatic lobe, which can be seen with stones and gas. (On occasion, echogenic fat can shadow as well.) Contours are lobulated with relatively clean posterior acoustic shadowing favoring stones over gas. The noncontrast CT scan confirms that the echogenic structures correspond to high-density foci consistent with multiple calculi arranged in a branching pattern. Biliary stones may or may not be visible on CT.
 
 > [!question] Part B
@@ -676,7 +724,9 @@ questions: 34
 > - **C.** Ascariasis
 > - **D.** Recurrent pyogenic cholangitis
 
-> [!success]- Answer B: D. Recurrent pyogenic cholangitis
+> [!success]- Show answer (part B)
+> **Answer: D. Recurrent pyogenic cholangitis**
+>
 > The T2W MRI shows multiple stones as dark filling defects within the dilated bright intrahepatic biliary ducts. The T1 hyperintensity of the stones in this case is characteristic of pigment stones with high protein content, whereas calcified stones are generally T1 hypointense. Intrahepatic stones are uncommon, and the extent of disease and number of stones are virtually pathognomonic for recurrent pyogenic cholangitis (formerly known as oriental cholangiohepatitis). On imaging, strictures of the peripheral biliary ducts with disproportionate dilation of the central ducts are visualized. Long-standing biliary obstruction can lead to liver abscesses, portal vein thrombosis, strictures, intrahepatic stones, and eventual liver parenchymal atrophy. Intraductal calculi are present in 80% of cases. Patients have an increased risk of cholangiocarcinoma, which develops in 5% to 18% of cases. Recurrent pyogenic cholangitis is a progressive biliary disease characterized by recurrent episodes of bacterial cholangitis. Etiology is unclear, but the initial event is thought to be a parasitic infection that predisposes to biliary stasis and stone formation. There is a higher prevalence in patients of Asian descent, which fits with the history in this case of immigration from the Philippines. Regarding the other answer choices, the vascular structures such as the visualized IVC are signal voids on the T2W “dark blood” spin-echo sequence, not bright like the dilated ducts. Gas would be dark on both T1W and T2W images and rise to the nondependent surface (anteriorly on this supine patient). Ascariasis involving the biliary ducts manifests as long tubular filling defects.
 >
 > > [!quote]- References
@@ -700,7 +750,9 @@ questions: 34
 > - **C.** Epstein-Barr virus (human herpesvirus 4)
 > - **D.** Microsporidia
 
-> [!success]- Answer A: B. Cryptosporidium
+> [!success]- Show answer (part A)
+> **Answer: B. Cryptosporidium**
+>
 > ERCP images show alternating areas of intrahepatic biliary ductal stricturing and dilation. This imaging appearance can be seen in primary or secondary sclerosing cholangitis. In the setting of AIDS with low CD4 count, these findings are consistent with AIDS cholangiopathy. AIDS cholangiopathy is usually the result of an opportunistic infection, most commonly Cryptosporidium and Cytomegalovirus species although other pathogens such as Microsporidia have also been implicated. No infectious agent can be identified in up to half of patients. The majority of patients affected have CD4 counts below 100/mm3, and the incidence has decreased since the advent of effective antiretroviral therapy. Patients usually present with pain, while fever and jaundice are less common because obstruction is usually partial. The spectrum of disease in AIDS cholangiopathy also includes acalculous cholecystitis (also caused by opportunistic infection), lymphoma, Kaposi sarcoma, and cholelithiasis. The medical treatment of the underlying opportunistic infection does not appear to significantly improve symptoms or cholangiopathic abnormalities. Epstein-Barr virus (HHV-4), the etiology of infectious mononucleosis, has not been directly associated with AIDS cholangiopathy. It has been associated with lymphomas (including posttransplant lymphoproliferative disorder) and nasopharyngeal carcinoma.
 >
 > > [!quote]- References
@@ -714,7 +766,9 @@ questions: 34
 > - **C.** Intrahepatic biliary stones
 > - **D.** Biliary diverticula
 
-> [!success]- Answer B: A. Papillary stenosis
+> [!success]- Show answer (part B)
+> **Answer: A. Papillary stenosis**
+>
 > The majority (60% to 70%) of patients with AIDS cholangiopathy have papillary stenosis related to inflammation caused by the pathogen. This is most often accompanied by findings of sclerosing cholangitis but some have papillary stenosis in isolation. The combination of papillary stenosis with intrahepatic strictures has been described as being highly suggestive of AIDS cholangitis and not seen in primary sclerosing cholangitis. Ultrasound and MRCP are helpful in the initial identification of biliary abnormalities and patient selection for ERCP. Endoscopy with ERCP is appropriate for further evaluation and treatment of suspected papillary stenosis and cholangitis. Endoscopy allows direct visualization of the papilla, assessment of contrast flow, and biopsy of suspicious lesions. On ERCP, the criteria for papillary stenosis include CBD diameter >8 mm and distal tapering of the terminal 2 to 4 mm of duct, along with abnormal contrast retention. Technically, there are no established criteria on MRCP for papillary stenosis, although a dilated duct above a short segment of terminal tapering is suggestive in the appropriate clinical setting. The treatment of AIDS cholangiopathy is usually endoscopic, with sphincterotomy for papillary stenosis and stents for strictures.
 >
 > > [!quote]- References
@@ -734,7 +788,9 @@ questions: 34
 > - **C.** Focal wall thickening.
 > - **D.** Diffuse wall thickening.
 
-> [!success]- Answer: A. A large mass replacing the gallbladder.
+> [!success]- Show answer
+> **Answer: A. A large mass replacing the gallbladder.**
+>
 > Because symptoms of gallbladder carcinoma are vague and nonspecific, patients frequently present with advanced disease. Many cases are unresectable and prognosis is poor with overall 5-year survival of <15%. Regarding the presentation of gallbladder carcinoma: The most common presentation of gallbladder carcinoma seen in 40% to 65% of cases is a large heterogeneously enhancing mass replacing the gallbladder. The gallbladder can be difficult to recognize, and the neoplasm centered in the gallbladder fossa can be mistaken for a hepatic mass. Involvement of the liver includes direct invasion as well as hepatic metastases. Biliary obstruction and nodal metastases are also common. The second most common imaging presentation of gallbladder carcinoma is a polypoid lesion in the gallbladder, accounting for about a quarter of cases. Most cases are broad-based on the gallbladder wall. Because imaging features overlap with benign polyps, indeterminate lesions >1 cm should be removed by cholecystectomy. The least common presentation of gallbladder carcinoma is focal or diffuse gallbladder wall thickening. Findings of wall thickening can be subtle and nonspecific in early gallbladder carcinoma, making diagnosis difficult. CT may be more revealing than ultrasound. Irregular wall thickening >1 cm should raise concerns for complicated cholecystitis or gallbladder carcinoma. Other malignancies involving the gallbladder are rare but can also present as masses, polyps, or wall thickening. These include metastases (melanoma, breast carcinoma, and hepatocellular carcinoma), lymphoma, carcinoid, and sarcoma.
 >
 > > [!quote]- References
@@ -756,7 +812,9 @@ questions: 34
 > - **C.** This disease is curable with antibiotics.
 > - **D.** Both intrahepatic and extrahepatic bile ducts are involved in this disease.
 
-> [!success]- Answer: A. The complex form of this disease is associated with congenital hepatic fibrosis.
+> [!success]- Show answer
+> **Answer: A. The complex form of this disease is associated with congenital hepatic fibrosis.**
+>
 > There are multiple intrahepatic cystic structures in the liver. The “central dot” sign (arrows) is identified in the cystic lesions, corresponding to enhancing central portal radicles. This feature is characteristic of Caroli disease. The differential diagnosis of multiple small cystic lesions in the liver may include simple hepatic cysts, biliary hamartomas, microabscesses, and biliary papillomatosis, but those entities do not show the central dot sign.
 >
 > ![[CR GI 8-26 ans.jpg]]
@@ -787,7 +845,9 @@ questions: 34
 > - **D.** Ampullary carcinoma
 > - **E.** Choledocholithiasis
 
-> [!success]- Answer: B. Cholangiocarcinoma
+> [!success]- Show answer
+> **Answer: B. Cholangiocarcinoma**
+>
 > This series of cases reviews some causes of biliary obstruction. The diagnosis in this patient is cholangiocarcinoma (CCA), a primary adenocarcinoma of the biliary ducts. There is a mass-forming CCA at the hilum (Klatskin tumor) causing intrahepatic ductal dilation. The thick-slab coronal MRCP shows signal dropout of bile duct at the biliary hilum. Thin-slice coronal MRCP image demonstrates the corresponding obstructing soft tissue mass. Because CCA tends to be fibrotic, enhancement may be progressive and more prominent on delayed phase CT and MRI. The differential diagnosis could include metastatic adenopathy in the porta hepatis from another source. CCA is classified by anatomic location by the American Joint Committee on Cancer and by morphology by the World Health Organization as shown in the following table. These classifications help determine prognosis and help direct appropriate management.
 >
 > Classification of Cholangiocarcinoma
@@ -818,7 +878,9 @@ questions: 34
 > - **D.** Ampullary carcinoma
 > - **E.** Choledocholithiasis
 
-> [!success]- Answer: B. Cholangiocarcinoma
+> [!success]- Show answer
+> **Answer: B. Cholangiocarcinoma**
+>
 > The patient has cholangiocarcinoma (CCA) also centered at the hilum, but morphology is the periductal infiltrating type. The tumor may be difficult to visualize but can be seen as enhancing, circumferential wall thickening and stricturing of the ducts causing biliary obstruction. In this case, the long tumor stricture extends from the common hepatic duct into the right hepatic duct. It is best to perform cross-sectional imaging before biliary stent placement, as the stent can induce secondary ductal wall thickening and enhancement confounding evaluation of the extent of disease. Differential diagnosis of strictures with wall thickening and enhancement includes the various types of cholangitis (e.g., ascending, primary sclerosing, IgG4-related, and AIDS cholangitis). Because even small CCAs can cause biliary ductal dilation, unexplained segmental ductal dilation (with or without lobar atrophy) should raise suspicion for CCA even if a tumor is not directly visible on imaging. Correlation with history, clinical factors, and brush biopsy at the time of endoscopic stent placement may be needed. Repeated biopsy may be necessary as sensitivity is limited by the submucosal spreading behavior of this tumor. The least common morphologic type of CCA is the intraductal growing type. The preferred name is now intraductal papillary mucinous neoplasm (IPMN) of the bile ducts, which is pathologically analogous to IPMN of the pancreatic duct. Polypoid masses (arrows) are seen as filling defects within the ducts, as shown in the common duct on the following ERCP from a different patient. Both upstream and downstream ducts may be dilated by a combination of mucin and obstruction. IPMN of the bile ducts grows more slowly and has a better prognosis than the other types of CCA. Biopsy and resection may reveal a combination of benign, dysplastic, or malignant tissue. The differential diagnosis of masslike biliary ductal filling defects includes stones, debris, blood clots, primary neoplasm, and metastases.
 >
 > ![[CR GI 8-28 ans.jpg]]
@@ -847,7 +909,9 @@ questions: 34
 > - **D.** Ampullary carcinoma
 > - **E.** Choledocholithiasis
 
-> [!success]- Answer: D. Ampullary carcinoma
+> [!success]- Show answer
+> **Answer: D. Ampullary carcinoma**
+>
 > An ampullary carcinoma is demonstrated on the coronal CT images presented in the question. There is intra- and extrahepatic biliary ductal dilation down to the ampulla where there is an enhancing polypoid mass (arrows) protruding into the duodenal lumen shown on the following axial and coronal images.
 >
 > ![[CR GI 8-29 ans.jpg]]
@@ -878,7 +942,9 @@ questions: 34
 > - **D.** Ampullary carcinoma
 > - **E.** Choledocholithiasis
 
-> [!success]- Answer: A. Ascariasis
+> [!success]- Show answer
+> **Answer: A. Ascariasis**
+>
 > Ultrasound and MRCP show a mildly dilated CBD with a serpiginous, tubular filling defect (arrows) consistent with ascariasis.
 >
 > ![[CR GI 8-30 ans.jpg]]
@@ -905,7 +971,9 @@ questions: 34
 > - **D.** Left hepatic duct draining into right hepatic duct
 > - **E.** Biliary trifurcation Patient 1: Patient 2: Patient 3:
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: C Patient 2: A Patient 3: B Biliary ductal variants are relevant in patients undergoing surgery (liver transplant donor, hepatectomy, laparoscopic cholecystectomy) as variants are associated with increased risk of bile duct injury at the time of surgery. Recognition of variants at time of MRCP may be helpful for surgical planning. In patient 1, the right posterior hepatic duct is seen draining into the left hepatic duct (arrow in the following image), occurring in about 15% of the population. Patient 1 also demonstrates a parallel course of the cystic duct (arrowheads), occurring in 10% of the population, defined as the cystic duct traveling parallel to the common duct for at least 2 cm in length. These two closely associated ducts may be mistaken for a single dilated common duct on imaging.
 >
 > Patient 2 has conventional biliary anatomy, which occurs in about 60% of the
@@ -933,7 +1001,9 @@ questions: 34
 > - **C.** Vicarious excretion of contrast
 > - **D.** Hydrops
 
-> [!success]- Answer: C. Vicarious excretion of contrast
+> [!success]- Show answer
+> **Answer: C. Vicarious excretion of contrast**
+>
 > The patient has developed layering high density in the gallbladder after recent intravenous administration of water-soluble iodinated contrast, consistent with vicarious excretion. Most intravenous contrast is excreted by the kidneys, but a small amount is excreted into the biliary tree. Vicarious excretion is a common phenomenon. It is more likely to be visible on a subsequent CT in the setting of decreased renal function, higher contrast dose, and reduced gallbladder emptying (such as in the fasting state). Since it can be seen in patients with normal serum creatinine levels, it does not necessarily indicate impaired renal function. Layering high density in the gallbladder can be seen with milk of calcium and hemorrhage. Milk of calcium is a thick substance containing calcium carbonate that can accumulate in the setting of chronic cystic duct obstruction. It would not be expected to develop in the short interval between the two scans. Hydrops is marked distention of the gallbladder with mucus. This can occur in some cases of chronic cystic duct obstruction. There is no wall thickening or pericholecystic fluid to suggest acute cholecystitis.
 >
 > > [!quote]- References
@@ -955,7 +1025,9 @@ questions: 34
 > - **C.** Multifocal cholangiocarcinoma
 > - **D.** Recurrent primary sclerosing cholangitis
 
-> [!success]- Answer: D. Recurrent primary sclerosing cholangitis
+> [!success]- Show answer
+> **Answer: D. Recurrent primary sclerosing cholangitis**
+>
 > MRCP in this patient who had a liver transplant for primary sclerosing cholangitis (PSC) shows widespread multifocal intrahepatic ductal strictures, resulting in a beaded appearance of the ducts. Among the choices presented, these findings are most consistent with recurrent PSC. Ischemic cholangiopathy is an important cause of nonanastomotic strictures in liver transplant patients, but this is less likely, although not excluded, in the setting of normal arterial flow on Doppler ultrasound. Secondary cholangitis can have a similar appearance, including ascending (pyogenic) cholangitis and immunologic cholangitis from chronic or acute rejection. Recurrent PSC develops in 5% to 20% of patients who undergo liver transplant for PSC. Progression of disease may require retransplantation. The recipient’s distal CBD has been ligated and is seen as a blind-ending duct that remains in the pancreatic head. In this patient with PSC, resection of the diseased CBD was required and a hepaticojejunostomy was performed at the time of transplant (common hepatic duct to jejunum with Roux-en-Y reconstruction) rather than a biliary– biliary anastomosis. No choledocholithiasis or other filling defects are seen in the ducts. Cholangiocarcinoma is not the correct answer choice as it is not this diffuse. Biliary strictures are an important complication of liver transplants. The reported incidence is 5% to 15% in cadaveric transplants and up to 30% in living donor transplants. Strictures may be anastomotic or nonanastomotic. Anastomotic strictures account for 75% to 90% of cases as a result of fibrosis or ischemia. In patients who have had liver transplant with biliary–biliary anastomosis, some discrepancy can be normally expected between the caliber of the donor and recipient ducts that can mimic a stricture. Nonanastomotic strictures are often multiple and longer. Nonanastomotic strictures are usually vascular in etiology and can be macroangiopathic due to hepatic artery thrombosis or microangiopathic due to factors such as prolonged ischemia time, donor cardiac death, vasopressors, and immunogenic. Treatment options of biliary strictures include balloon angioplasty, stenting, and resection with reanastomosis.
 >
 > > [!quote]- References
@@ -987,7 +1059,9 @@ questions: 34
 > - **C.** Crossing vessel
 > - **D.** Bile flow artifact
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: C. Crossing vessel. Patient 2: A. Pneumobilia. Patient 3: D. Bile flow artifact. Patient 4: B. Surgical clip. This series of cases illustrates common pitfalls on MRCP involving the biliary tree. These findings should not be mistaken for true pathology. Recognition of the typical appearance and careful correlation with thin-section images or prior studies can confirm the pitfalls and prevent unnecessary ERCP. The finding in patient 1 is caused by a normal crossing vessel. 3D MRCP image demonstrates eccentric mild focal narrowing of the common duct. Correlation with the coronal image from the arterial phase of the prior CT scan shows a bright focus in the porta hepatis representing the hepatic artery (arrow) seen in cross-section as it travels between the common duct and the portal vein.
 >
 > ![[CR GI 8-34 ans.jpg]]

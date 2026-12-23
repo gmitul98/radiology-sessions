@@ -12,7 +12,7 @@ questions: 11
 **11 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 11
 > - **C.** Chronic osteomyelitis
 > - **D.** Myositis
 
-> [!success]- Answer: C. Chronic osteomyelitis
+> [!success]- Show answer
+> **Answer: C. Chronic osteomyelitis**
+>
 > This case is of a paraplegic male with chronic decubitus ulcers, as noted by the air adjacent to the ischium on both the CT and radiograph images. This case represents chronic osteomyelitis. In the interval from the prior study, ischial changes include increased osseous destruction, sclerosis, and thickening of the remaining cortex consistent with chronic osteomyelitis. Other findings that can be seen with chronic osteomyelitis include periosteal new bone formation, sequestrum and involucrum formation, cloaca formation, and sinus tracts to the skin surface. Chronic osteomyelitis has been associated with development of squamous cell carcinoma within sinus tracts in 0.2% to 1.6% of patients.
 >
 > > [!quote]- References
@@ -52,7 +54,9 @@ questions: 11
 > - **C.** Metastatic disease
 > - **D.** Osteomyelitis
 
-> [!success]- Answer A: D. Osteomyelitis
+> [!success]- Show answer (part A)
+> **Answer: D. Osteomyelitis**
+>
 > The radiographs depict a sequestrum associated with osteomyelitis. The appearance is not typical for osteosarcoma, Ewing sarcoma, or metastatic disease, and the age is also not typical for Ewing sarcoma. 80% to 90% of patients diagnosed with Ewing sarcoma are 20 years of age or younger. After further inquiry, the patient admitted to recent IV drug use.
 >
 > > [!quote]- References
@@ -68,7 +72,9 @@ questions: 11
 > - **C.** Periosteal reaction
 > - **D.** Sinus tract
 
-> [!success]- Answer B: A. Sequestrum
+> [!success]- Show answer (part B)
+> **Answer: A. Sequestrum**
+>
 > The coronal CT image depicts a sequestrum, which is necrotic bone surrounded by purulent material or granulation tissue. The sequestrum is usually of normal density and may harbor bacteria serving as a source for chronic osteomyelitis. The sequestrum and purulent material are typically surrounded by a bone shell called the involucrum, which is also seen in this image surrounding the sequestrum. Periosteal reaction and sinus tracts may be associated with osteomyelitis as well.
 >
 > > [!quote]- References
@@ -84,7 +90,9 @@ questions: 11
 > - **C.** Cloaca
 > - **D.** Periosteum
 
-> [!success]- Answer C: C. Cloaca
+> [!success]- Show answer (part C)
+> **Answer: C. Cloaca**
+>
 > The arrow points to the cloaca, which is a cortical and periosteal defect that allows pus to drain from the infected medullary cavity into the adjacent surrounded tissues. This can lead to abscess formation, which is seen in this case.
 >
 > > [!quote]- References
@@ -106,7 +114,9 @@ questions: 11
 > - **C.** Pyomyositis
 > - **D.** Gas gangrene
 
-> [!success]- Answer: B. Subperiosteal abscess
+> [!success]- Show answer
+> **Answer: B. Subperiosteal abscess**
+>
 > The images demonstrate a subperiosteal abscess of the distal fibular metaphysis. In children, relative to adults, the periosteum is more loosely attached to the cortex. As pus develops in the medullary space it eventually breaks through the cortex and fills the subperiosteal space, creating a subperiosteal abscess. The most common infectious etiology is S. aureus.
 >
 > > [!quote]- References
@@ -128,7 +138,9 @@ questions: 11
 > - **C.** Osteomyelitis
 > - **D.** Necrotizing fasciitis
 
-> [!success]- Answer: B. Pyomyositis
+> [!success]- Show answer
+> **Answer: B. Pyomyositis**
+>
 > The images note pyomyositis of the gluteal musculature in the setting of IV drug abuse. There is a component of cellulitis as well, but this is not the predominant finding. Pyomyositis is demonstrated by an intramuscular abscess with an enhancing peripheral rim. There is typically inflammation in the adjacent soft tissues. No changes are noted in the bone marrow signal to suggest osteomyelitis. There is no enhancement of the deep fascia to suggest necrotizing fasciitis.
 >
 > > [!quote]- References
@@ -150,7 +162,9 @@ questions: 11
 > - **C.** Low subcortical T1 signal
 > - **D.** Low subchondral T1 signal
 
-> [!success]- Answer: A. Low geographic, medullary T1 signal
+> [!success]- Show answer
+> **Answer: A. Low geographic, medullary T1 signal**
+>
 > The most reliable T1-weighted MR signal pattern of pedal osteomyelitis is low signal in a geographic medullary distribution. In the study by Collins MS et al, 100% of the surgically proven cases of osteomyelitis had this T1 signal pattern with corresponding high signal on T2-weighted fat-saturated images. If the T1 signal pattern did not match a geographic medullary pattern, the authors of this paper excluded the diagnosis of osteomyelitis. The other T1 signal patterns provided as answer options do not represent true cases of osteomyelitis, but may be seen in cases of reactive edema.
 >
 > > [!quote]- References
@@ -172,7 +186,9 @@ questions: 11
 > - **C.** Thick, nonenhancing
 > - **D.** Thick, enhancing
 
-> [!success]- Answer: D. Thick, enhancing
+> [!success]- Show answer
+> **Answer: D. Thick, enhancing**
+>
 > The fibrous capsule of a soft tissue abscess characteristically has a thick, enhancing rim. The abscess centrally has low T1-weighted and high T2-weighted signal. Other MRI findings that can be seen with a soft tissue abscess include cellulitis, fasciitis, myositis or pyomyositis, adjacent reactive bone formation or saucerization, or sinus tracts to the skin surface.
 >
 > Weissman BN. Imaging of Arthritis and Metabolic Bone Disease. Philadelphia, PA: Saunders; 2009:333.
@@ -196,7 +212,9 @@ questions: 11
 > - **C.** Streptococcus
 > - **D.** Polymicrobial
 
-> [!success]- Answer: D. Polymicrobial
+> [!success]- Show answer
+> **Answer: D. Polymicrobial**
+>
 > The majority of the cases of necrotizing fasciitis are caused by a polymicrobial infection, including the involvement of both aerobes and anaerobes, and are often seeded by an underlying preexisting infection. Approximately 15% of the cases of necrotizing fasciitis can be attributed to a single pathogen, and group A streptococci, previously coined “the flesh-eating bacteria” account for ~10% of these cases. The classic CT finding of necrotizing fasciitis is soft tissue gas associated with fluid collections within the deep fascial planes.
 >
 > > [!quote]- References
@@ -220,7 +238,9 @@ questions: 11
 > - **C.** Indistinctness of the cortex
 > - **D.** Periosteal reaction
 
-> [!success]- Answer A: C. Indistinctness of the cortex
+> [!success]- Show answer (part A)
+> **Answer: C. Indistinctness of the cortex**
+>
 > Typically, radiographs do not demonstrate osseous changes during the first 1 to 2 weeks after the initiation of the infection. The earliest osseous change of osteomyelitis is indistinctness of the cortex. This is followed by permeative osseous destruction, endosteal scalloping, and periosteal reaction. Later changes include the formation of a sequestrum, an involucrum, or an abscess. Manaster BJ, Roberts CC, Petersilge CA, et al. Diagnostic Imaging: Musculoskeletal: Non--Traumatic Disease. Manitoba, Canada: Amirsys; 2010:8:8–11.
 
 > [!question] Part B
@@ -231,7 +251,9 @@ questions: 11
 > - **C.** Areas of absent contrast enhancement
 > - **D.** Areas of associated osteomyelitis
 
-> [!success]- Answer B: C. Areas of absent contrast enhancement
+> [!success]- Show answer (part B)
+> **Answer: C. Areas of absent contrast enhancement**
+>
 > The most critical MRI finding in diagnosing gangrene of the foot is detecting areas of nonenhancement. This results from devitalization of the tissue. The skin may be focally thinned within the involved area. Gas may be present within the area involved; however, this is more commonly the result of an ulcer communicating with the skin surface than from gas from the infecting organism. Osteomyelitis may be an associated finding, but alone it does not make the diagnosis of gangrene.
 >
 > > [!quote]- References
@@ -253,7 +275,9 @@ questions: 11
 > - **C.** T2-weighted signal of the affected area is hyperintense to muscle.
 > - **D.** A skin ulceration is present in the affected area.
 
-> [!success]- Answer: A. Contrast enhancement of the involved area.
+> [!success]- Show answer
+> **Answer: A. Contrast enhancement of the involved area.**
+>
 > Cellulitis is differentiated from soft tissue edema in diabetic patients with vasculopathy by the intense soft tissue enhancement associated with cellulitis. Both cellulitis and edema will have T1 signal, which is hypointense to fat, and T2 signal, which is hyperintense to muscle. Ulceration is not required to make the diagnosis of cellulitis.
 >
 > > [!quote]- References
@@ -275,7 +299,9 @@ questions: 11
 > - **C.** Thin rim enhancement of joint effusions
 > - **D.** Soft tissue abscess
 
-> [!success]- Answer: D. Soft tissue abscess
+> [!success]- Show answer
+> **Answer: D. Soft tissue abscess**
+>
 > Osteomyelitis superimposed on a neuropathic joint may be difficult to detect. There are, however, MRI signs that may suggest the presence of osteomyelitis in these cases. These include sinus tracts, replacement of the soft tissue fat, fluid collections, disappearance of subchondral cysts on sequential imaging, and extensive marrow abnormalities. Signs that suggest osteomyelitis is not present include thin rim enhancement of joint effusions, the presence of subchondral cysts, and the presence of intra-articular loose bodies. Features that can be seen in both osteomyelitis and neuropathic joints and, therefore, do not help distinguish the two include erosions, fragmentation, subluxations, and bone proliferations. In this case, there is a soft tissue abscess between the first and second metatarsal heads, diffuse replacement of the soft tissue fat, and extensive marrow abnormalities.
 >
 > > [!quote]- References
@@ -297,7 +323,9 @@ questions: 11
 > - **C.** Wood
 > - **D.** Glass
 
-> [!success]- Answer: C. Wood
+> [!success]- Show answer
+> **Answer: C. Wood**
+>
 > The images show a linear echogenic foreign body in the lateral elbow soft tissues. The foreign body is surrounded by hypoechoic vascular material. There is clean posterior acoustic shadowing associated with the foreign body. The patient reported a remote history of scraping his elbow against a tree. The foreign body was a small splinter. Metallic, stone, and glass foreign bodies are usually apparent on radiographs. Wooden foreign bodies may not be visible on radiographs. Linear wooden foreign bodies commonly show posterior acoustic shadowing as depicted in the provided images. In the provided case, the splinter was surrounded by granulation tissue.
 >
 > > [!quote]- References

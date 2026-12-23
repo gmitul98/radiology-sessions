@@ -12,7 +12,7 @@ questions: 40
 **40 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -29,7 +29,9 @@ questions: 40
 > - **C.** Mitral attachment
 > - **D.** Crista terminalis
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The arrow is pointing to the interatrial septum. The interatrial septum is directed toward the noncoronary cusp. In the below image, the left coronary cusp and right coronary cusp are fused.
 >
 > ![[CR CARDIAC 2-19 ans.jpg]]
@@ -51,7 +53,9 @@ questions: 40
 > - **C.** Ventricular pressure increases.
 > - **D.** Ventricular volume decreases.
 
-> [!success]- Answer: C. Ventricular pressure increases.
+> [!success]- Show answer
+> **Answer: C. Ventricular pressure increases.**
+>
 > During isovolumetric contraction of the ventricles, the pressure within the ventricle rises; however, the volume within the ventricle does not change. During isovolumetric contraction, the tricuspid and mitral valves are closed. The pressure in the ventricles, however, is not yet greater than the systemic pressure, and as a result, the aortic and pulmonic valves are closed.
 >
 > > [!quote]- References
@@ -76,7 +80,9 @@ questions: 40
 > - **D.** A velocity jet of 3 m/sec
 > - **E.** A bicuspid valve
 
-> [!success]- Answer A: C. A velocity gradient of 45 mm Hg
+> [!success]- Show answer (part A)
+> **Answer: C. A velocity gradient of 45 mm Hg**
+>
 > The image shows a tricuspid aortic valve at end ventricular systole in a patient with severe aortic stenosis. The valve leaflets are thickened and calcified with only a small open valve area. Severe aortic stenosis is diagnosed with a valve area measuring <1.0 cm2 (by valve planimetry). Other values characteristic of aortic stenosis can be quantified by cardiac MRI and include a velocity gradient >40 mm Hg or a velocity jet >4.0 m/sec.
 >
 > > [!quote]- References
@@ -90,7 +96,9 @@ questions: 40
 > - **C.** 8 mm Hg
 > - **D.** 9 mm Hg
 
-> [!success]- Answer B: D. 9 mm Hg
+> [!success]- Show answer (part B)
+> **Answer: D. 9 mm Hg**
+>
 > The pressure gradient can be calculated using the modified Bernoulli equation (pressure gradient (mm Hg) = 4vmax2) where the maximum velocity (vmax) is reported in meters per second Using the above equation and values: 150 cm/sec = 1.5 m/sec Pressure gradient = 4(1.5 m/sec)2 Pressure gradient = 9 mm Hg
 >
 > > [!quote]- References
@@ -115,7 +123,9 @@ questions: 40
 > - **D.** Pulmonic insufficiency
 > - **E.** Pulmonic stenosis
 
-> [!success]- Answer A: C. Increased end-diastolic volume
+> [!success]- Show answer (part A)
+> **Answer: C. Increased end-diastolic volume**
+>
 > The image shows an aortic valve in diastole. At this moment, the aortic valve should be fully closed (complete coaptation); however, centrally, the valve is open. Incomplete coaptation of the valve is a sign of aortic insufficiency. Aortic insufficiency will result in an increased end diastolic volume and ventricular dilation secondary to backflow of blood from the aorta into the ventricle. The severity of aortic insufficiency can be quantified by cardiac MRI using a phase contrast sequence.
 >
 > > [!quote]- References
@@ -129,7 +139,9 @@ questions: 40
 > - **C.** A regurgitant volume of 65 mL
 > - **D.** An aortic valve area of 0.9 cm2
 
-> [!success]- Answer B: C. A regurgitant volume of 65 mL
+> [!success]- Show answer (part B)
+> **Answer: C. A regurgitant volume of 65 mL**
+>
 > Aortic insufficiency can be graded from mild to severe. Severe aortic insufficiency can be diagnosed by a regurgitant volume >60 mL/beat or a regurgitant fraction >50%. Other features associated with aortic insufficiency include holodiastolic flow reversal in the descending aorta, incomplete leaflet coaptation, increased end-diastolic volume, and ventricular dilation.
 >
 > > [!quote]- References
@@ -150,7 +162,9 @@ questions: 40
 > - **D.** Preserved afterload
 > - **E.** No change in isovolumetric relaxation
 
-> [!success]- Answer: B. Increased preload
+> [!success]- Show answer
+> **Answer: B. Increased preload**
+>
 > Aortic insufficiency will result in an increased stroke volume, increased preload (due to the volume from the regurgitant fraction), progressive dilation of the left ventricular cavity (from the regurgitant volume), increased afterload (initially due to the increased pressure needed by the myocardium to eject the increased blood volume), and loss of an isovolumetric relaxation phase since blood is continuously entering the ventricle.
 >
 > > [!quote]- References
@@ -174,7 +188,9 @@ questions: 40
 > - **C.** Paradoxical embolus
 > - **D.** Infective endocarditis
 
-> [!success]- Answer: D. Infective endocarditis
+> [!success]- Show answer
+> **Answer: D. Infective endocarditis**
+>
 > Contrast-enhanced CT demonstrates a large vegetation on the septal tricuspid leaflet consistent with infective endocarditis (IE). The risk for IE among IV drug abusers is severalfold greater than that for patients with rheumatic heart disease or prosthetic valves. 65% to 80% of such cases of IE occur in men aged 27 to 37 years. IE is located on the tricuspid valve in 46% to 78%, mitral valve in 24% to 32%, and aortic valve in 8% to 19%; as many as 16% of patients have infection at multiple sites. IE is a rare complication of hypertrophic cardiomyopathy. It is estimated that incidence is 1.4 per 1,000 person/year in all patients and it increases to 3.8 per 1,000 person/year in patients with left ventricular outflow obstruction and left atrial enlargement. Mitral valve prolapse (MVP) is the most common cause of isolated mitral regurgitation requiring surgical treatment in the United States and the most common cardiac condition predisposing patients to infective endocarditis. However, the frequency of mitral valve prolapse in IE is not entirely a direct reflection of relative risk but rather a function of the frequency of the lesion in the general population. Risk factors for infective endocarditis in patients with MVP include the presence of mitral regurgitation or thickened mitral leaflets and account for 7% to 30% of native-valve endocarditis not related to drug abuse or nosocomial infection. Risk of infective endarteritis in patients with patent ductus arteriosus seems to have declined during the last 30 to 40 years, and cases of patent ductus arteriosus complicated by infective endarteritis are now very rare.
 >
 > > [!quote]- References
@@ -193,7 +209,9 @@ questions: 40
 > - **B.** Mild
 > - **C.** Moderate D Severe
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Stenosis may be quantified using a variety of techniques including invasive hemodynamics and valve planimetry. However, the absolute value of valve area is not the primary determinant in timing of surgery, but presence/severity of clinical symptoms. Severity grading: 1. Mild—Valve area exceeds 1.5 cm2; transvalvular velocity is 2.0 to 2.9 m/sec; and mean gradient is <20 mm Hg. 2. Moderate—Valve area is 1.0 to 1.5 cm2; transvalvular velocity is 3.0 to 3.9 m/sec; and mean gradient is 20 to 39 mm Hg 3. Severe—Valve area is <1.0 cm2; transvalvular velocity is ≥4 m/sec; and mean gradient is ≥40 mm Hg.
 >
 > > [!quote]- References
@@ -212,7 +230,9 @@ questions: 40
 > - **B.** Main pulmonary trunk C Main trunk and left pulmonary artery
 > - **D.** Right and left pulmonary arteries
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Enlargement of the right ventricle or the main pulmonary artery can occur in volume overload, pulmonary hypertension, or tricuspid valvular disease. Enlargement of the pulmonary trunk can also be seen in the setting of pulmonary stenosis. However, as blood crosses the stenotic pulmonic valve, there is acceleration in flow and asymmetric flow toward the left pulmonary artery with resulting asymmetric enlargement of the left pulmonary artery. Because the right pulmonary artery originates at a 90-degree angle from the main pulmonary artery, it is not exposed to this accelerated flow.
 >
 > > [!quote]- References
@@ -231,7 +251,9 @@ questions: 40
 > - **B.** Drug-induced tricuspid valvulopathy C Infarcted papillary muscle with rupture
 > - **D.** Multivalvular rheumatic fever
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > All of the other clinical scenarios are related to chronic valvular disease. Patients in this setting will typically have complaints of progressive dyspnea. Infarction of the papillary muscle with rupture, in the setting of myocardial infarction or trauma, is associated with acute mitral insufficiency, shortness of breath, florid pulmonary edema, significant hemodynamic compromise, and death.
 >
 > > [!quote]- References
@@ -250,7 +272,9 @@ questions: 40
 > - **C.** Carcinoid syndrome
 > - **D.** Congenital mitral stenosis
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Rheumatic heart disease (RHD) is the most common cause of mitral valve stenosis, particularly in the developing world. It usually originates as a streptococcal infection of the upper respiratory tract (rheumatic fever). Acute RHD produces a pancarditis, characterized by endocarditis, myocarditis, and pericarditis. Chronic RHD is characterized by repeated valvular inflammation with subsequent leaflet thickening, commissural fusion, and shortening and thickening of the tendinous cords. Congenital mitral stenosis is very rare. Carcinoid valvulopathy affects primarily tricuspid and pulmonary valves. Myxomatous degeneration results in mitral valve prolapse and insufficiency.
 >
 > > [!quote]- References
@@ -271,7 +295,9 @@ questions: 40
 > - **C.** Congenital mitral stenosis
 > - **D.** Infective endocarditis
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Balanced steady-state free precession image demonstrates left ventricular enlargement and mitral insufficiency arising centrally from the valve. The valve leaflets are otherwise unremarkable without evidence of thickening, vegetation, or prolapse. Ventricular dilation commonly leads to subsequent annular dilatation and functional insufficiency. The mitral valve requires coordinated function of the left atrium, mitral annulus, leaflets, papillary muscles, and left ventricle. Mitral insufficiency often results from dysfunction of one or more of these components. In the setting of ischemic cardiomyopathy, mitral annular dilation is frequently associated with alterations in the subvalvular apparatus and regional or global LV dysfunction. Isolated annular dilatation does not usually result in moderate or severe mitral insufficiency.
 >
 > > [!quote]- References
@@ -290,7 +316,9 @@ questions: 40
 > - **C.** Degenerative thickening
 > - **D.** Carcinoid syndrome
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Pulmonary stenosis is a congenital disorder in 95% of cases and most often an isolated abnormality. Pulmonary stenosis can also be observed as a component of complex congenital heart disease such as tetralogy of Fallot. Acquired pulmonary stenosis whether degenerative or inflammatory is exceedingly rare. Carcinoid syndrome is also rare and typically causes valvular insufficiency.
 >
 > > [!quote]- References
@@ -309,7 +337,9 @@ questions: 40
 > - **B.** Isolated involvement
 > - **C.** Bicuspid aortic valve D Aortic stenosis
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Rheumatic heart disease may result in aortic stenosis or mixed stenosis and insufficiency. Rheumatic involvement of the mitral valve always precedes aortic involvement. Isolated aortic valve disease is very uncommon. Although insufficient valvular disease may result from calcification and fixed positioning of the valve leaflets, most cases of valvular insufficiency are related to damage to the valve leaflets or supporting apparatus. Bicuspid aortic valves demonstrate early degeneration of the valve leaflets leading to fusion of the commissures, valvular sclerosis, and significant aortic stenosis similar to what one may see in rheumatic heart disease. However, the two entities are not closely associated.
 >
 > > [!quote]- References
@@ -328,7 +358,9 @@ questions: 40
 > - **B.** >5 mm beyond the annulus into the left ventricle and leaflet thickening of >2 mm
 > - **C.** >3 mm beyond the annulus into the left atrium and leaflet thickening of >1 mm D >2 mm beyond the annulus into the left atrium and leaflet thickening of >5 mm
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Mitral valve prolapse is most commonly caused by myxomatous degeneration of the valve leaflets. This is grossly characterized by thickening and redundancy of the leaflets, as well as chordal elongation and annular dilation. Echocardiographic mitral valve prolapse has since been defined as single or bileaflet prolapse at least 2 mm beyond the long-axis annular plane. Prolapse with thickening of the valve leaflets >5 mm is termed “classic” prolapse, whereas prolapse with lesser degrees of leaflet thickening is regarded as “nonclassic prolapse.”
 >
 > > [!quote]- References
@@ -347,7 +379,9 @@ questions: 40
 > - **C.** Valvular stenosis
 > - **D.** Rasmussen aneurysm
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The complications of infective endocarditis (IE) depend on the virulence of the organism and may include cusp perforation, chordal rupture, aneurysmal bulging of the valve, and perivalvular abscess formation. Uncommonly, this may result in a fistulous connection between major vessels and cardiac chambers or between chambers themselves resulting into congestive heart failure. Infection extending beyond valvular tissue may also result in disruption of the conduction system with electrocardiographic conduction abnormalities and arrhythmias. Stenosis due to IE is uncommon. Septic pulmonary emboli and Rasmussen aneurysms are complications of right-sided cardiac valves.
 >
 > > [!quote]- References
@@ -368,7 +402,9 @@ questions: 40
 > - **B.** Blunting of hepatic vein waveforms C Blunting of pulmonary venous waveforms
 > - **D.** Increased pulmonary arterial flow
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Contrast-enhanced CT demonstrates significant mitral valve calcification and marked left atrial enlargement consistent with mitral stenosis. Severe mitral stenosis results in a significant increase in left atrial pressure. This pressure is reflected backward, causing blunting of pulmonary venous waveforms and an increase in pulmonary venous, capillary, and arterial pressures and resistance. Ultimately, pulmonary hypertension develops which then eventually leads to right ventricular hypertrophy and enlargement, tricuspid regurgitation, increased right atrial pressure, and the development of right-sided heart failure.
 >
 > > [!quote]- References
@@ -391,7 +427,9 @@ questions: 40
 > - **B.** Metastasis
 > - **C.** Rhabdomyosarcoma D Papillary fibroelastoma
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > MPR of cardiac-gated CT of the chest demonstrates a small well-circumscribed lesion on the aortic valve. Papillary fibroelastomas are the third most common primary cardiac tumor in adults and the most common tumor of the cardiac valves. Papillary fibroelastomas can become quite large and occur on any valve surface or area of the endocardium. Histologically, they are composed of a core of myxoid connective tissue containing abundant mucopolysaccharide matrix and elastic fibers that is covered by a surface endothelium. Recurrences are rare, and valve-sparing surgery should be considered whenever possible, as regrowth of partially resected lesions does not always occur. The remaining pathologies rarely involve the valves primarily. Cardiac rhabdomyomas are the most frequently encountered primary cardiac tumor in infants and children. Cardiac rhabdomyoma arises more commonly in the ventricles, although up to 30% of cases can involve either atrium. Patients with tuberous sclerosis have a 40% to 86% incidence of cardiac rhabdomyomas so it is an important association to screen for. Fibromas of the heart are connective tissue tumors derived from fibroblasts and are very similar to soft tissue fibromas. About 90% of the reported cases occur in children before the age of 1 year, although fibromas can occur in any age group. Fibromas are associated with Gorlin syndrome in which patients develop odontogenic cysts, epidermal cysts, multiple nevi, and basal cell carcinomas of the skin.
 >
 > > [!quote]- References
@@ -416,7 +454,9 @@ questions: 40
 > - **C.** Mitral stenosis
 > - **D.** Mitral valve prolapse
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Balanced steady-state free precession (b-SSFP) cardiac MR demonstrates prolapse of the anterior mitral leaflet into the left atrium consistent with a flail leaflet. This is typically secondary to rupture of a component of the mitral valve tensor apparatus (chordae tendineae and papillary muscles). Leaflet prolapse and elongated chordae are common in degenerative mitral valve disease. Superimposed chordal rupture may develop from chronic damage resulting in a flail segment and associated severe mitral insufficiency.
 >
 > > [!quote]- References
@@ -437,7 +477,9 @@ questions: 40
 > - **C.** Mitral valve prolapse
 > - **D.** Mitral regurgitation
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > CT of the chest demonstrated thickening and calcification of both mitral and aortic valve leaflets, most consistent with rheumatic heart disease. Rheumatic fever is an immunologically mediated, multisystem inflammatory disorder that occurs after an episode of group A streptococcal pharyngitis. A rheumatic carditis occurs during the active phase of rheumatic fever and may progress over time to chronic rheumatic heart disease. Significant valve thickening and commissural fusion and thickening of the chordae tendineae are characteristic by histology. The mitral valve is most commonly affected in 65% to 70% of cases and along with the aortic valve in another 25% of cases. Tricuspid valve involvement is infrequent, and the pulmonary valve is very rarely affected.
 >
 > > [!quote]- References
@@ -456,7 +498,9 @@ questions: 40
 > - **B.** Normal aortic valve area
 > - **C.** Left atrial enlargement D Bicuspid valve
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The abnormal morphology of a bicuspid aortic valve (BAV) results in valvular dysfunction and hemodynamic derangements. Echocardiographic studies have shown that sclerosis of the aortic cusps begins as early as the second decade of life while calcification becomes prominent in most middle-aged patients. This early degeneration may be related to more aggressive inflammatory changes of the aortic valve, characterized by increased macrophage infiltration and neovascularization. Chronic aortic stenosis leads to ventricular pressure overload and concentric left ventricular hypertrophy will increased wall thickness and normal LV chamber size. With worsening AS, diastolic dysfunction with impaired relaxation and increased diastolic filling pressure may result. This can lead to left atrial dilatation; however, this is a late finding in the progression of the disease.
 >
 > > [!quote]- References
@@ -481,7 +525,9 @@ questions: 40
 > - **B.** Rheumatic mitral valve disease
 > - **C.** Mitral stenosis D Mitral valve prolapse
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Balanced steady-state free precession images in the horizontal long axis demonstrate thickening and redundancy of the mitral valve at end diastole (left). End-systolic images (right) show prolapse of the leaflets beyond the annular plane and into the left atrium, consistent with mitral valve prolapse. Mitral valve prolapse (MVP) is defined as single or bileaflet prolapse at least 2 mm beyond the long-axis annular plane, with or without thickening of the valve leaflets. The prevalence of prolapse is estimated at 2% to 3% and is equally distributed between men and women. Uncommonly, MVP is associated with heritable disorders of connective tissue including Marfan syndrome. Although the great majority of persons with MVP have no untoward effects, approximately 3% develop one of four serious complications: (1) infective endocarditis, (2) mitral insufficiency, (3) stroke or other systemic infarct, or (4) arrhythmias, both ventricular and atrial.
 >
 > > [!quote]- References
@@ -500,7 +546,9 @@ questions: 40
 > - **C.** Acute myocardial infarction
 > - **D.** Drug toxicity
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Transcatheter aortic valve implantation (TAVI) has become an established treatment option for patients with aortic stenosis at prohibitive risk to undergo conventional surgical aortic valve replacement. Among potential complications that may arise with TAVI surgery, new conduction abnormalities and arrhythmias frequently occur. New left bundle branch block has been reported in 29 to 65% of patients after Medtronic CoreValve system and in 4% to 18% of patients receiving the balloon-expandable Edwards SAPIEN valve. In the PARTNER study, new-onset atrial fibrillation was present in 41% of patients acutely after TAVI and 9% within 30 days from the procedure.
 >
 > > [!quote]- References
@@ -519,7 +567,9 @@ questions: 40
 > - **C.** Calcific deposits in the annulus fibrosis
 > - **D.** Inflammatory vegetations with leaflet destruction
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The most common cause of mitral stenosis is rheumatic heart disease. With acute rheumatic fever, focal inflammatory lesions are found in various tissues including the cardiac valves. The inflammation of the endocardium and the left-sided valves typically results in fibrinoid necrosis within the cusps or along the tendinous cords. Microscopically, there is organization of the acute inflammation and subsequent diffuse fibrosis and neovascularization that obliterate the leaflet architecture. Subsequent leaflet thickening, commissural fusion and shortening, and thickening and fusion of the chordae tendineae occur, leading to the characteristic changes seen in mitral stenosis. Myxomatous degeneration is the pathologic hallmark of mitral valve prolapse. Infective endocarditis leads to deposition of inflammatory vegetations and leaflet destruction. Calcification of the mitral valve annulus generally does not affect valvular function or otherwise become clinically important.
 >
 > > [!quote]- References
@@ -538,7 +588,9 @@ questions: 40
 > - **C.** Increased pulmonary venous flow
 > - **D.** Decreased left atrial volume
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The most useful descriptor of the severity of mitral valve obstruction is the mitral valve orifice area. In normal adults, the cross-sectional area of the mitral valve orifice (MVO) is 4 to 6 cm2. An MVO of <1 cm2 leads to high resistance across the stenotic mitral valve, thereby increasing LA volume and pressure. This elevated left atrial pressure, in turn, raises pulmonary venous and capillary pressures, resulting in exertional dyspnea. The left ventricle is usually normal and may have normal systolic pressure and end-diastolic function. With increased severity of mitral stenosis, resultant passive backward transmission of the elevated left atrial pressure, and pulmonary arteriolar constriction, may develop leading to pulmonary hypertension. Right ventricular enlargement and even dilatation of the hepatic veins may be seen in the most severe and chronic forms of mitral stenosis but are not common findings.
 >
 > > [!quote]- References
@@ -557,7 +609,9 @@ questions: 40
 > - **C.** All metallic prosthetic valves are contraindicated, and all biologic valves are considered MR safe.
 > - **D.** Valve prosthesis placed less than 12 months should not undergo imaging by MR.
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Investigative studies have demonstrated a lack of substantial magnetic field interactions and negligible heating in heart valve prostheses and annuloplasty rings evaluated during MR testing. These findings indicate that MR procedures may be conducted safely in individuals with these implants using MR systems with static magnetic fields of 1.5 T or less. With respect to clinical MR procedures, there has never been a report of a patient incident or injury related to the presence of a heart valve prosthesis. An often quoted exception to this used to be the Starr-Edwards Pre-6000 series valves, but these too have now been deemed acceptable for MRI. Theoretical concerns for patients with heart valves that have metal leaflets undergoing MR procedures on MR systems >1.5 T, although this has never been demonstrated or reported. For an object that is weakly magnetic, it is typically necessary to wait a period of 6 to 8 weeks prior to performing an MR procedure. In this case, retentive or counterforces provided by tissue in growth, scarring, or granulation serve to prevent the object from presenting a risk or hazard to the patient in the MR environment. In this particular case, it would be fine to image the patient.
 >
 > > [!quote]- References
@@ -582,7 +636,9 @@ questions: 40
 > - **B.** Bioprosthetic aortic valve
 > - **C.** Aortic valve endocarditis D Bicuspid aortic valve
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Balanced steady-state free precession images in three-chamber view (left) and en face view through the valve (right) demonstrate thickening of the aortic valve with “fish-mouth” morphology consistent with a bicuspid aortic valve. Bicuspid aortic valve (BAV) is the most frequent congenital cardiovascular malformation in humans with a prevalence of approximately 1%. Structural abnormalities of the aortic wall commonly accompany bicuspid valves even when the valve is hemodynamically normal, potentiating aortic dilation or aortic dissection. The other available choices typically present with additional clinical history and complaints.
 >
 > > [!quote]- References
@@ -601,7 +657,9 @@ questions: 40
 > - **B.** Carcinoid disease C Marfan syndrome
 > - **D.** Rheumatic heart disease
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Mitral valve prolapse (MVP) is a variable clinical syndrome that results from diverse pathogenic mechanisms. MVP occurs as a primary condition that is not associated with other diseases and can be familial or nonfamilial. It can also be associated with heritable disorders of connective tissue including Marfan syndrome, which is usually caused by mutations in fibrillin-1 (FBN-1). Carcinoid heart disease generally involves the endocardium and valves of the right heart and is the cardiac manifestation of the systemic associated with carcinoid tumors. These changes are restricted to the right side of the heart due to inactivation of both serotonin and bradykinin during passage through the lungs. Shone syndrome classically presents with four cardiovascular defects: a supravalvular mitral membrane, valvular mitral stenosis due to a parachute mitral valve, subaortic stenosis (membranous or muscular), and aortic coarctation. Most presenting cases are incomplete with only two or three of these components present.
 >
 > > [!quote]- References
@@ -624,7 +682,9 @@ questions: 40
 > - **C.** Aortic dissection
 > - **D.** Pericardial effusion
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > The case demonstrates thickening of aortic valve leaflets and a paravalvular collection around the aortic root as a result of aortic valve endocarditis. Resulting complications include disruption of the conduction system with electrocardiographic conduction abnormalities and arrhythmias or purulent pericarditis.
 >
 > > [!quote]- References
@@ -651,7 +711,9 @@ questions: 40
 > - **C.** Subvalvular aortic stenosis
 > - **D.** Rheumatic heart disease
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > The image demonstrates dilatation of the aortic root with effacement of the sinotubular junction, consistent with annuloaortic ectasia. Annuloaortic ectasia (AE) is symmetric dilation of the aortic root and ascending aorta with effacement of the sinotubular junction. AE may cause aortic regurgitation, aortic dissection, and rupture. It is most often associated with Marfan syndrome, but it can also be seen in other conditions, such as Ehlers-Danlos syndrome, osteogenesis imperfecta, or homocystinuria, or be idiopathic. Ascending aortic aneurysm is also seen in syphilis, bicuspid aortic valve, aortitis, and postoperative patients. Rheumatic heart disease causes thickening of the aortic valve and aortic stenosis. Subvalvular aortic stenosis is the second most common form of AS and refers to narrowing at the outlet of the left ventricle just below the aortic valve.
 >
 > > [!quote]- References
@@ -666,7 +728,9 @@ questions: 40
 > - **C.** Williams syndrome
 > - **D.** Heyde syndrome
 
-> [!success]- Answer B: A
+> [!success]- Show answer (part B)
+> **Answer: A**
+>
 > Loeys-Dietz syndrome (LDS) is an autosomal-dominant connective tissue disorder defined as those with mutations in transforming growth factor–β (TGF-β) receptor TGFBR1 (predominantly presenting with craniofacial features) and TGFBR2 (predominantly presenting with cutaneous features). LDS is characterized by the triad of arterial tortuosity and aneurysms, hypertelorism, and bifid uvula or cleft palate. Aortic root aneurysms are present in up to 98% of patients with LDS, with thoracic aortic dissection being the leading cause of death (67%), followed by abdominal aortic dissection (22%) and cerebral hemorrhage (7%). Shone syndrome is a rare congenital heart disease comprising a series of four obstructive or potentially obstructive left-sided cardiac lesions: supravalvular mitral membrane, parachute mitral valve, subaortic stenosis (membranous or muscular), and coarctation of the aorta. Heyde syndrome is a syndrome of aortic valve stenosis associated with gastrointestinal bleeding from colonic angiodysplasia. Williams syndrome is a rare genetic disorder that affects a child's growth, physical appearance, and cognitive development. Cardiovascular defects include supravalvular aortic stenosis, pulmonary arterial stenosis, aortic coarctation, cardiomyopathy, tetralogy of Fallot, aortic valve defect (aortic stenosis or insufficiency), and mitral valve defect (mitral stenosis or mitral insufficiency).
 >
 > > [!quote]- References
@@ -689,7 +753,9 @@ questions: 40
 > - **B.** Mitral annular calcification C Carcinoid heart disease
 > - **D.** Rheumatic heart disease
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Cardiac CT demonstrates marked enlargement of right-sided cardiac chambers with thickening and tethering of the anterior tricuspid leaflet, consistent with the diagnosis of carcinoid valvular disease. Notably, there is also deviation of the interventricular septum toward the left compatible with elevated right-sided pressures. Cardiac involvement from carcinoid disease is a rare and unique manifestation typically inducing abnormalities of the right side of the heart. Valvular dysfunction in carcinoid heart disease is caused by proliferation of endocardial fibroblasts in response to chronic inflammation or induced by a number of circulating vasoactive mediators. Plaque deposition leads to thickening, retraction, and impaired leaflet motion. Compared to the right side of the heart, the left-sided valves are rarely affected because of the pulmonary metabolism and deactivation of the hormonal substances. Eisenmenger syndrome is a complication of uncorrected large intracardiac left-to-right shunts. Long-standing shunts lead to increased pulmonary resistance leading to bidirectional shunting and then to right-to-left shunting. Rheumatic heart disease causes significant thickening of valve leaflets and valvular stenosis; however, superimposed insufficiency may result when leaflets remain fixed in an open position. Calcified deposits on the mitral valve annulus do not typically affect valvular function or otherwise become clinically important.
 >
 > > [!quote]- References
@@ -707,7 +773,9 @@ questions: 40
 > - **A.** <20 mm Hg
 > - **B.** 21 to 40 mm Hg C >40 mm Hg
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > The gradient across a valve can be estimated using the peak velocity and the Bernouli equation (4*v^2). With a peak velocity of >4.0 m/sec, the mean aortic gradient corresponds to a mean aortic valve gradient of >40 mm Hg. The peak gradient would be estimated at 64 mm Hg.
 >
 > > [!quote]- References
@@ -727,7 +795,9 @@ questions: 40
 > - **C.** 5 mm D 6 mm
 > - **E.** 7 mm
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > Current generation (2014/2015) of endovascular access sheath requires at least 6 mm diameter for the CoreValve system. The SAPIEN system ranges from 6 to 8 mm for the minimal diameter. Current sheath sizes range from 18 French to 22–24 French.
 >
 > > [!quote]- References
@@ -748,7 +818,9 @@ questions: 40
 > - **B.** Valvular aortic stenosis C Subvalvular aortic stenosis
 > - **D.** Valvular aortic insufficiency
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Coronal MPR of a cardiac CT demonstrates a linear but incomplete web arising in the left ventricular outflow tract, below the level of the aortic valve. Left ventricular outflow tract obstruction includes a spectrum of stenotic lesions that are generally categorized as subvalvular, valvular, or supravalvular. These obstructions to forward flow may present alone or in concert, as in the frequent association of a bicuspid aortic valve with coarctation of the aorta. All of these lesions impose increased afterload on the left ventricle and, if severe and untreated, result in hypertrophy and eventual dilatation and failure of the left ventricle. Subaortic stenosis (SAS) may be focal, as in a discrete membrane, or more diffuse, resulting in a tunnel leading out of the left ventricle. Fibromuscular SAS is most frequently encountered (90%), but the tunnel-type lesions are associated with a greater degree of stenosis. Congenital valvular stenosis due to bicuspid aortic valve (BAV) occurs with an estimated incidence of 1% to 2%. BAV usually occurs in isolation but is associated with other abnormalities, the most common being coarctation of the aorta, patent ductus arteriosus, or ascending aortopathy. Supravalvular aortic stenosis (SVAS) is obstruction constriction occurring above the level of the aortic valve. SVAS is frequently associated with Williams syndrome. Aortic insufficiency results from malcoaptation of the aortic leaflets due to abnormalities of the aortic leaflets, their supporting structures (aortic root and annulus), or both.
 >
 > > [!quote]- References
@@ -771,7 +843,9 @@ questions: 40
 > - **C.** Left atrium
 > - **D.** No abnormality
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
+>
 > Frontal CXR shows an enlarged pulmonary trunk. The left mediastinal contour is composed of, starting superiorly, the left subclavian artery, left arch, main pulmonary trunk, left atrial appendage (if enlarged), and left ventricle. In this case, the contour below the arch is enlarged suggesting enlarged pulmonary trunk. Aortic enlargement can occur throughout its course so can involve the ascending aorta, arch, or descending aorta. Left atrial enlargement can be seen with enlarged left atrial appendage contour, or in extreme left atrial enlargement, a double contour is seen along the right heart border (double density sign). There can also be splaying of the carina.
 >
 > > [!quote]- References
@@ -789,7 +863,9 @@ questions: 40
 > - **D.** Right-to-right shunt
 > - **E.** Mixed shunt
 
-> [!success]- Answer B: C
+> [!success]- Show answer (part B)
+> **Answer: C**
+>
 > Coronal reformat shows enlarged PA contour (Image A). 3D volume rendered images show a PDA (image B). Patent ductus arteriosus is a type of left to right shunt. However, it does not involve the right heart since the connection is between the aorta and pulmonary artery (so the right heart will not be enlarged). It is associated with rubella infection during pregnancy. It can lead to Eisenmenger syndrome in long-standing shunts.
 >
 > > [!quote]- References
@@ -808,7 +884,9 @@ questions: 40
 > - **B.** Aortic to pulmonic C Pulmonic to aortic
 > - **D.** Mitral to pulmonic
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > In a Ross procedure, the pulmonic valve is switched to the aortic position and a prosthetic valve is placed in the pulmonic position.
 >
 > > [!quote]- References
@@ -828,7 +906,9 @@ questions: 40
 > - **A.** Left and noncoronary sinus
 > - **B.** Noncoronary and right coronary sinus C Right and left coronary sinus
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > Bicuspid aortic valve is seen with fusion of the right and left coronary cusps. One can identify the sinuses by the following. The noncoronary sinus typically straddles the interatrial septum. The right sinus is anterior, so look for the sternum while left sinus is adjacent to the left atrial appendage.
 >
 > > [!quote]- References
@@ -851,7 +931,9 @@ questions: 40
 > - **C.** Aortic valve endocarditis
 > - **D.** Aortic rupture
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Reformatted images at the aortic root show type A dissection with the dissection flaps prolapsing into the aortic root during diastole causing aortic regurgitation.
 >
 > > [!quote]- References
@@ -870,7 +952,9 @@ questions: 40
 > - **C.** Right to right
 > - **D.** Left to left
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Pulmonary AVMs are a type of right to left shunt between the unoxygenated blood from the pulmonary artery into the oxygenated blood of the pulmonary veins.
 >
 > > [!quote]- References
@@ -893,7 +977,9 @@ questions: 40
 > - **B.** Paravalvular leak
 > - **C.** Post surgical ventriculoseptal leaflet D Stuck leaflet
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > The image shows a patient who has undergone aortic valve repair with a St. Jude type valve. The valve leaflets are closed during ventricular diastole, however, during systole, only one of the leaflets open, the other is stuck/frozen. The leaflet may be frozen secondary to tissue material at the valve attachment.
 >
 > > [!quote]- References
@@ -916,7 +1002,9 @@ questions: 40
 > - **C.** Mitral valve in valve
 > - **D.** Mitral valve replacement
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The patient has undergone percutaneous treatment for mitral valve regurgitation with one the newest form of treatment, a mitral clip. Patients who have severe mitral regurgitation due to degenerative mitral valve disease may be candidates for the procedure. The clip is placed via a percutaneous approach and the valve is deployed creating a functional bicuspid mitral valve with two openings allowing for blood to transit through the mitral valve.
 >
 > > [!quote]- References

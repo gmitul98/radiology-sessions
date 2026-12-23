@@ -12,7 +12,7 @@ questions: 34
 **34 questions** · Pediatric Imaging: A Core Review (Blumer, Biko & Halabi, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 34
 > - **C.** Bladder catheter
 > - **D.** NG tube
 
-> [!success]- Answer: B. UV line
+> [!success]- Show answer
+> **Answer: B. UV line**
+>
 > Note that on a single AP radiograph, it is difficult to say with certainty whether lines and tubes are actually within certain anatomical structures, and therefore, it is preferable to say that lines and tubes project over or within anatomical structures. The tip of the UV line projects in the right upper quadrant presumably within the portal venous system (long arrow) and is clearly in an inferior position to the inferior cavoatrial junction, which is its proper position. The UV line should not be placed within the right atrium to prevent the development of cardiac arrhythmias. The tip of the UA line projects over the T8/T9 intervertebral disc space (short arrow), which is an acceptable position. The UA line should be placed in the abdominal aorta either in a high position at the T6 to T10 level or in a low position at the L3 to L5 level. If placed in either of these positions, it should avoid the mesenteric branches of the abdominal aorta where it could potentially cause end-organ damage secondary to dissections or thrombus formation. The distal tip and side ports of the nasogastric tube project over the stomach. The side port and tip of the bladder catheter are in normal position and project over the urinary bladder.
 >
 > ![[PEDS Blumer1e-ch001-unimage042.jpg]]
@@ -50,7 +52,9 @@ questions: 34
 > - **C.** L3 or below
 > - **D.** Over the sacrum
 
-> [!success]- Answer: B. Inferior cavoatrial junction
+> [!success]- Show answer
+> **Answer: B. Inferior cavoatrial junction**
+>
 > As stated above, the correct placement for an umbilical venous catheter is over the inferior cavoatrial junction. The correct placement for the other major lines and tubes often used in neonates can be found in the explanation for Question 35.
 >
 > > [!quote]- References
@@ -72,7 +76,9 @@ questions: 34
 > - **C.** Mediastinal shift
 > - **D.** Pleural effusion
 
-> [!success]- Answer: A. Liver herniation
+> [!success]- Show answer
+> **Answer: A. Liver herniation**
+>
 > Chest radiograph demonstrates a large left-sided diaphragmatic hernia with herniation of bowel contents into the left hemithorax. The stomach is inferior to the diaphragm. There is rightward mediastinal shift and small right hemithorax and lung. The left lung is not well visualized.
 >
 > Congenital diaphragmatic hernia (CDH) is a developmental discontinuity of the diaphragm that allows abdominal contents to herniate into the chest. The diaphragmatic defect is usually posterolateral (Bochdalek hernia) but may be anterior retrosternal or peristernal (Morgagni hernia) or rarely central. A majority of diaphragmatic hernias occur on the left. Right-sided diaphragmatic hernias occur in only 10% to 15% of cases. Bilateral herniation is uncommon. With left-sided herniation, the stomach is often involved, whereas the liver is often involved when the hernia is on the right; however, the liver may herniate even with left-sided CDH. Both right- and left-sided hernias involve bowel. A sac may cover the herniated abdominal contents.
@@ -104,7 +110,9 @@ questions: 34
 > - **C.** Central
 > - **D.** Eventration
 
-> [!success]- Answer: B. Morgagni
+> [!success]- Show answer
+> **Answer: B. Morgagni**
+>
 > CT imaging of the chest demonstrates a small right anterior diaphragmatic hernia with herniated omentum and liver. Morgagni hernias are one of the congenital diaphragmatic hernias (CDH) and are characterized by herniation through the foramen of Morgagni. When compared to Bochdalek hernias, Morgagni hernias are:
 >
 > > [!quote]- References
@@ -130,7 +138,9 @@ questions: 34
 > - **C.** Swyer-James syndrome
 > - **D.** Scimitar syndrome
 
-> [!success]- Answer: A. Bronchopulmonary sequestration
+> [!success]- Show answer
+> **Answer: A. Bronchopulmonary sequestration**
+>
 > There is a focal area of mixed consolidation and cystic change in the left lower lobe. There is an aortic branch that originates left lateral to the celiac artery with a separate ostium and courses cephalad to supply the left lower lobe lesion. The venous blood return of this lesion is to the left atrium through the inferior left pulmonary vein.
 >
 > Bronchopulmonary sequestration (BPS) is a nonfunctioning mass of lung tissue, with airway and alveolar elements, that lacks normal communication with the tracheobronchial tree and that receives its arterial blood supply from the systemic circulation. The subtypes are classified anatomically, as follows:
@@ -164,7 +174,8 @@ questions: 34
 > - **C.** Congenital pulmonary airway malformation
 > - **D.** Posttraumatic pneumatocele
 
-> [!success]- Answer: C. Congenital pulmonary airway malformation
+> [!success]- Show answer
+> **Answer: C. Congenital pulmonary airway malformation**
 
 - [ ] Done
 
@@ -180,7 +191,9 @@ questions: 34
 > - **C.** Type 2
 > - **D.** Type 3
 
-> [!success]- Answer: C. Type 2
+> [!success]- Show answer
+> **Answer: C. Type 2**
+>
 > Fetal MRI demonstrates a large mass with multiple T2 hyperintense cysts within the left upper lobe of the lung. The left lower lung is collapsed. The right lung is small. There is left-to-right mediastinal shift. Neonatal chest radiography demonstrates a large lucent lesion within the left hemithorax with mass effect on the right lung and rightward mediastinal shift.
 >
 > Congenital pulmonary airway malformation (CPAM), previously known as congenital cystic adenomatoid malformation (CCAM), is a developmental anomaly of the lower respiratory tract. Each type of CPAM has distinct pathologic characteristics:
@@ -222,7 +235,9 @@ questions: 34
 > - **C.** Left upper
 > - **D.** Left lower
 
-> [!success]- Answer: C. Left upper
+> [!success]- Show answer
+> **Answer: C. Left upper**
+>
 > There is an emphysematous and hyperexpanded right middle lobe, of both the medial and lateral segments. Congenital lobar overinflation (CLO) is a developmental anomaly of the lower respiratory tract that is characterized by hyperinflation of one or more of the pulmonary lobes. Other terms for CLO include congenital lobar emphysema and infantile lobar emphysema. Findings include hyperlucency on the affected lung with ipsilateral atelectasis, widened rib spaces, and diaphragmatic flattening. The mediastinum may be displaced away from the affected side and may herniate into the contralateral hemithorax. Patients typically present with respiratory distress, most commonly in the neonatal period, and usually within the first 6 months of life.
 >
 > There is a predilection for certain lobes:
@@ -262,7 +277,9 @@ questions: 34
 > - **C.** Aspirated foreign body
 > - **D.** Paraesophageal hernia
 
-> [!success]- Answer: B. Foregut duplication cyst
+> [!success]- Show answer
+> **Answer: B. Foregut duplication cyst**
+>
 > Esophagram demonstrates extrinsic compression of the distal thoracic esophagus. CT demonstrates fluid-attenuation structure in the posterior mediastinum, which is intimately in contact with, and deforming, the esophagus.
 >
 > Foregut duplication cysts or esophageal duplication cysts are congenital anomalies that arise during early embryonic development. They are most frequently found in the proximal small intestine, although they can also be found in the esophagus, stomach, and colon. Approximately 80% of cysts do not communicate with the esophageal lumen; the others generally run parallel to and communicate with the esophageal lumen. They are commonly lined by gastric epithelium. This ectopic gastric mucosa is prone to infection, perforation, and hemorrhage. Patients are generally asymptomatic but may complain of dysphagia because of esophageal compression.
@@ -292,7 +309,9 @@ questions: 34
 > - **C.** Foregut duplication cyst
 > - **D.** Lymphoma
 
-> [!success]- Answer: B. Neuroblastoma
+> [!success]- Show answer
+> **Answer: B. Neuroblastoma**
+>
 > CT demonstrates a heterogeneous right paraspinal mass. There is involvement of the right neural foramina at the levels of T3–T5. Neurogenic tumors represent more than 60% of posterior mediastinal masses. Neuroblastomas and ganglioneuroblastomas are malignant tumors that occur most commonly in children and originate from the sympathetic ganglia. Schwannomas and neurofibromas are benign lesions that arise from the intercostal nerve sheath.
 >
 > Ganglioneuromas are benign lesions that arise from the sympathetic ganglia and are most common in young adults. Lesions that arise from paraganglionic cells include pheochromocytomas and paragangliomas. A spinal meningocele is a herniation of the meninges through a vertebral column defect or through a foramina. These are most commonly located posteriorly and in the lumbosacral region. Although rare, an anterior spinal meningocele will appear to be a posterior mediastinal mass on imaging. Thoracic teratomas and lymphomas typically occur in the anterior mediastinum. Foregut duplication cysts are typically located in the middle mediastinum.
@@ -318,7 +337,9 @@ questions: 34
 > - **C.** Klebsiella pneumoniae
 > - **D.** Mycoplasma pneumoniae
 
-> [!success]- Answer: B. Streptococcus pneumoniae
+> [!success]- Show answer
+> **Answer: B. Streptococcus pneumoniae**
+>
 > There is a rounded airspace opacity in the right upper lobe consistent with round pneumonia. The mean age of patients with round pneumonia is 5 years and 90% of patients who present with round pneumonia are younger than twelve. Rounded pneumonia is uncommon after the age of eight because collateral airways tend to be well developed by this age. The infective agent in round pneumonia is bacterial. There is no specific bacterium that causes round pneumonia, but because Streptococcus pneumoniae is the most common cause of chest infection, that it is the leading cause of round pneumonia. Follow-up radiographs are not necessary in asymptomatic children with uncomplicated community-acquired pneumonia (CAP). However, in children with complicated CAP or CAP that required intervention, follow-up radiographs help to ensure resolution.
 >
 > > [!quote]- References
@@ -340,7 +361,9 @@ questions: 34
 > - **C.** Cystic fibrosis
 > - **D.** Cavitary pneumonia
 
-> [!success]- Answer: C. Cystic fibrosis
+> [!success]- Show answer
+> **Answer: C. Cystic fibrosis**
+>
 > CT imaging demonstrates cylindrical and varicose bronchiectasis within the medial right lower and middle lobes. The classic finding of chronic pulmonary involvement of cystic fibrosis is the presence of thick-walled bronchiectasis. These begin as cylindrical and progress through varicoid to cystic forms. The intervening lung is often densely fibrotic and retracted.
 >
 > Although the entire lung is affected, there is a predilection for:
@@ -376,7 +399,9 @@ questions: 34
 > - **C.** Pleuropulmonary blastoma
 > - **D.** Ewing sarcoma
 
-> [!success]- Answer: C. Pleuropulmonary blastoma
+> [!success]- Show answer
+> **Answer: C. Pleuropulmonary blastoma**
+>
 > In the medial inferior right lower lobe abutting the cardiophrenic angle, there is a large cystic mass with multiple septations. In the inferior left upper lobe, there is a peripheral round cyst. Pleuropulmonary blastomas (PPB) are rare, variably aggressive, childhood primary intrathoracic malignancy. Risk factors suggesting a substantial risk of malignancy include:
 >
 > Pneumothorax is a prominent feature of type 4 CPAM, occurring in about 40% of cases later diagnosed as PPB.
@@ -402,7 +427,9 @@ questions: 34
 > - **C.** Thymus
 > - **D.** Esophagus
 
-> [!success]- Answer: C. Thymus
+> [!success]- Show answer
+> **Answer: C. Thymus**
+>
 > On chest radiography, a soft tissue opacity is located at the right superior mediastinum. The US demonstrates a homogeneous soft tissue mass similar in echogenicity to the liver and spleen. The thymus is a lymphatic organ that plays a vital role in the development and maturation of the immune system during childhood, specifically T cells, which regulate cellular immunity, and B cells, which are instrumental in regulating humoral immunity. The thymus attains its maximum size during the first few months of life and does not grow any larger beyond puberty. As children grow older and their immune systems mature, the thymus undergoes physiologic involution. Ultimately, the thymus becomes replaced by fat, yet it maintains its original configuration.
 >
 > On frontal chest radiographs in infants and young children, the thymus is strikingly large but difficult to distinguish from the cardiac silhouette. The thymus usually has smooth borders and remains visible on radiographs through the age of 3 years. The thymic wave sign, a scalloped or wavy contour of the organ, is created by the impression of the anterior reflection of the ribs. The thymic sail sign is a triangular, slightly convex right lobe of the thymus with a sharply demarcated base caused by the minor fissure.
@@ -432,7 +459,9 @@ questions: 34
 > - **C.** Aortic aneurysm, neuroblastoma, thyroid carcinoma
 > - **D.** Bronchogenic cyst, paraganglioma, thymoma
 
-> [!success]- Answer: B. Teratoma, thymoma, lymphoma
+> [!success]- Show answer
+> **Answer: B. Teratoma, thymoma, lymphoma**
+>
 > There is a complex heterogeneous enhancing mass centered within the anterior mediastinum. The classic differential for anterior mediastinal masses includes the 4 Ts: “terrible” lymphoma, teratoma, thymoma, and thyroid carcinoma. Lymphoma is the most common anterior mediastinal mass in children. Although Hodgkin lymphoma typically occurs before age 10 years, non-Hodgkin lymphoma is common in both the first and second decades of life. Teratoma accounts for approximately 60% of all germ-cell tumors in the mediastinum. Most are asymptomatic; however, when large, affected patients may present with respiratory distress because of airway compromise. The presence of fat, fluid, and calcified components within an anterior mediastinal mass in a pediatric patient can help differentiate a teratoma from other types of mediastinal masses. Thymomas may be discovered incidentally, although about one-third of patients have symptoms related to local compression or invasion. About 40% of patients with thymomas present with a paraneoplastic syndrome, such as hypogammaglobulinemia, red cell aplasia, or, most commonly, myasthenia gravis. Middle mediastinal masses include vascular lesions, foregut duplication cysts (e.g., bronchogenic cyst), and lymphadenopathy. Posterior mediastinal masses include sympathetic ganglion tumors (e.g., neuroblastoma) and nerve sheath tumors (e.g., schwannoma).
 >
 > > [!quote]- References
@@ -458,7 +487,9 @@ questions: 34
 > - **C.** Ewing sarcoma
 > - **D.** Neurofibroma
 
-> [!success]- Answer: C. Ewing sarcoma
+> [!success]- Show answer
+> **Answer: C. Ewing sarcoma**
+>
 > There is a large mass in the left hemithorax, which appears to arise from the left sixth rib. There is associated bony destruction. The mass is multiloculated and has an enhancing rim and septations. There is significant shift of the mediastinum, which is almost entirely within the right hemithorax. There is no invasion of the mass into the spinal canal or neural foramina. Ewing sarcomas of the chest wall are malignant tumors affecting children and young adults, originating from either the osseous structures or the soft tissues of the chest wall. On imaging, they are usually characterized as a large extrapulmonary invasive soft tissue masses that are heterogeneous due the presence of hemorrhage, necrosis, or cystic changes. Differential diagnoses of chest wall masses include rhabdomyosarcoma, osteosarcoma, chest wall and pleural metastatic disease, lymphoma, and solitary fibrous tumors of the pleura.
 >
 > > [!quote]- References
@@ -482,7 +513,9 @@ questions: 34
 > - **C.** Mycobacterium tuberculosis
 > - **D.** Neisseria gonorrhoeae
 
-> [!success]- Answer: C. Mycobacterium tuberculosis
+> [!success]- Show answer
+> **Answer: C. Mycobacterium tuberculosis**
+>
 > There is a low-density mass located to the left of the aortic arch. The hypodense masses most likely hilar lymph nodes are visualized at the level of the left hilum. In primary pulmonary tuberculosis, the initial focus of infection can be located anywhere within the lung and may present with patchy areas of consolidation or lobar consolidation. Radiographic evidence of parenchymal infection is seen in 70% of children and 90% of adults. Cavitation is uncommon in primary TB. In most cases, the infection becomes localized and a caseating granuloma forms (tuberculoma), which usually eventually calcifies and is then known as a Ghon lesion. Infected children can present with ipsilateral hilar and contiguous mediastinal (paratracheal) lymphadenopathy, usually right sided. These nodes typically have low-density centers with rim enhancement on CT. Occasionally, these nodes may be large enough to compress adjacent airways resulting in distal atelectasis.
 >
 > > [!quote]- References
@@ -506,7 +539,8 @@ questions: 34
 > - **C.** Lung heart ratio
 > - **D.** Congenital pulmonary airway malformation volume ratio
 
-> [!success]- Answer: A. Haller index
+> [!success]- Show answer
+> **Answer: A. Haller index**
 
 - [ ] Done
 
@@ -524,7 +558,9 @@ questions: 34
 > - **C.** Ravitch procedure
 > - **D.** Pleurodesis
 
-> [!success]- Answer: B. Nuss procedure
+> [!success]- Show answer
+> **Answer: B. Nuss procedure**
+>
 > Pectus excavatum is a congenital chest wall deformity characterized by concave depression of the sternum, resulting in cosmetic and radiographic alterations. The Haller index (maximal transverse diameter/narrowest AP length of chest) is used to assess severity of incursion of the sternum into the mediastinum. A normal Haller index is 2.5. Significant pectus excavatum has an index >3.25, representing the standard for determining candidacy for repair.
 >
 > ![[PEDS Blumer1e-ch004-unimage030.jpg]]
@@ -550,7 +586,9 @@ questions: 34
 > - **C.** Pulmonary interstitial emphysema
 > - **D.** Pneumatocele
 
-> [!success]- Answer: C. Pulmonary interstitial emphysema
+> [!success]- Show answer
+> **Answer: C. Pulmonary interstitial emphysema**
+>
 > Chest radiograph demonstrates left lung hyperinflation and multiple rounded lucencies in the left lung. Pulmonary interstitial emphysema (PIE) refers to the abnormal location of air within the pulmonary interstitium and lymphatics. It typically results from rupture of overdistended alveoli following barotrauma in infants who have hyaline membrane disease. Meconium aspiration is encountered in term infants and presents with high lung volumes, asymmetric patchy lung opacities, and occasionally pneumothorax because of small airway obstruction. Transient tachypnea of the newborn (TTN), also known as retained fetal fluid or wet lung disease, presents in the neonate as tachypnea for the first few hours of life, lasting up to 1 day. The images in TTN typically demonstrate pulmonary edema and small pleural effusions. Pneumatoceles are intrapulmonary air-filled cystic spaces that can have a variety of sizes and appearances. They may contain air–fluid levels and are usually the result of ventilator-inducted lung injury in neonates or postpneumonic.
 >
 > > [!quote]- References
@@ -578,7 +616,9 @@ questions: 34
 > - **C.** Pleura
 > - **D.** Peritoneum
 
-> [!success]- Answer: A. Mediastinum
+> [!success]- Show answer
+> **Answer: A. Mediastinum**
+>
 > There is air in the mediastinum with mass effect and deviation of the thymus to the right. Pneumomediastinum is the presence of extraluminal gas within the mediastinum. Gas may originate from the lungs, trachea, central bronchi, esophagus, and peritoneal cavity and track from the mediastinum to the neck or abdomen. Etiologies include blunt or penetrating chest trauma, surgery, esophageal perforation, tracheobronchial perforation, barotrauma, infection, and idiopathic.
 >
 > A pneumopericardium can usually be distinguished from pneumomediastinum, because air in the pericardial sac should not rise above the anatomic limits of the pericardial reflection on the proximal great vascular pedicle. Also, on radiographs obtained with the patient in the decubitus position, air in the pericardial sac will shift immediately, whereas air in the mediastinum will not shift in a short interval between films.
@@ -608,7 +648,9 @@ questions: 34
 > - **C.** Aspergillosis
 > - **D.** Legionnaires disease
 
-> [!success]- Answer: B. Lemierre syndrome
+> [!success]- Show answer
+> **Answer: B. Lemierre syndrome**
+>
 > There is a thrombus within the right internal jugular vein. Peripheral, nodular-shaped opacities are visualized in the upper lobes. Patchy consolidations are seen in the lungs. Lemierre syndrome refers to thrombophlebitis of the jugular vein with distant metastatic sepsis in the setting of initial oropharyngeal infection such as pharyngitis/tonsillitis with or without peritonsillar or retropharyngeal abscess. Bacteremia and distal infective thromboembolism is common (lungs most commonly affected); however, almost any organ may be involved. An anaerobic gram-negative bacillus, Fusobacterium necrophorum, is responsible for a majority of cases and gives rise to the term necrobacillosis.
 >
 > > [!quote]- References
@@ -630,7 +672,9 @@ questions: 34
 > - **C.** Pulmonary interstitial emphysema
 > - **D.** Pulmonary hypertension
 
-> [!success]- Answer: D. Pulmonary hypertension
+> [!success]- Show answer
+> **Answer: D. Pulmonary hypertension**
+>
 > Bilateral interstitial and airspace opacities are most compatible with meconium aspiration. ECMO catheters are in place. Meconium aspiration syndrome (MAS) occurs secondary to intrapartum or intrauterine aspiration of meconium, usually in the setting of fetal distress and usually in term or postterm infants. The mortality rate for MAS resulting from severe parenchymal pulmonary disease and pulmonary hypertension is as high as 20%. Other complications include air leak syndromes (e.g., pneumothorax, pneumomediastinum, pneumopericardium), which occur in 10% to 30% of infants with MAS. The neurologic disabilities of survivors are not due primarily to the aspiration of meconium but rather by in utero pathophysiology, including chronic hypoxia and acidosis.
 >
 > > [!quote]- References
@@ -652,7 +696,9 @@ questions: 34
 > - **C.** CT angiography of the chest
 > - **D.** Surgical consultation
 
-> [!success]- Answer: C. CT angiography of the chest
+> [!success]- Show answer
+> **Answer: C. CT angiography of the chest**
+>
 > CT angiography of the chest. Approximately 25% of deaths from blunt trauma arise from chest injuries, although up to 50% of deaths are at least partially related to thoracic injuries. It is essential to diagnose and treat emergent thoracic injuries quickly, and imaging plays an essential role in diagnosing these injuries. The imaging manifestations of thoracic trauma are diverse and include musculoskeletal, pleural, pulmonary, and mediastinal findings. The most devastating injury to the thorax from blunt trauma is acute aortic injury or transection, and the most common thoracic injury is a rib fracture. ACR Appropriateness Criteria® topic on “Blunt Chest Trauma—Suspected Aortic Injury”, supports the use of chest CT angiography (CTA) in combination with chest radiography without reservation. The authors reported evidence that CTA is highly sensitive (with a high negative predictive value) in evaluating suspected traumatic aortic injury when there are no signs of direct aortic injury. CTA is also highly specific for aortic injury, such that most centers have now abandoned invasive aortography in the initial assessment of patients with suspected aortic injury from trauma.
 >
 > > [!quote]- References
@@ -678,7 +724,9 @@ questions: 34
 > - **C.** Tracheal rupture
 > - **D.** Tension pneumothorax
 
-> [!success]- Answer: B. Aortic pseudoaneurysm
+> [!success]- Show answer
+> **Answer: B. Aortic pseudoaneurysm**
+>
 > Chest radiography demonstrates an abnormally widened mediastinum. CT angiography of the chest and aortic angiography demonstrates pseudoaneurysm formation at the isthmus of the descending thoracic aorta.
 >
 > Trauma to the aorta may result in:
@@ -710,7 +758,9 @@ questions: 34
 > - **C.** Total anomalous pulmonary venous return
 > - **D.** Disrupted IVC with azygous continuation
 
-> [!success]- Answer: B. Pulmonary arteriovenous malformation
+> [!success]- Show answer
+> **Answer: B. Pulmonary arteriovenous malformation**
+>
 > There is a pulmonary AVM in the right lower lobe with arterial supply from the right inferior phrenic artery and drainage into the suprahepatic IVC, with additional large branches emanating from the nidus to supply the right middle lobe and superior segment right lower lobe. Pulmonary arteriovenous malformations (PAVMs) are rare vascular anomalies of the lung in which abnormally dilated vessels provide a right-to-left shunt between the pulmonary artery and vein. They are generally considered direct high-flow, low-resistance fistulous connections between the pulmonary arteries and veins.
 >
 > They can be classified as simple, complex, or diffuse:
@@ -740,7 +790,9 @@ questions: 34
 > - **C.** Sickle cell disease
 > - **D.** Foreign body aspiration
 
-> [!success]- Answer: B. Swyer-James syndrome
+> [!success]- Show answer
+> **Answer: B. Swyer-James syndrome**
+>
 > The initial image demonstrates left lung with upper lobe opacification and cystic changes/air trapping at the left base. The subsequent image demonstrates a hyperlucent and small left lung with decreased vascularity. Swyer-James syndrome (SJS) is a rare lung condition that manifests as unilateral hemithorax lucency as a result of postinfectious obliterative bronchiolitis. The condition typically follows a viral respiratory infection such as adenoviruses or Mycoplasma pneumoniae infection in infancy or childhood. It is generally characterized on radiographs by a unilateral small lung with hyperlucency and air trapping. CT shows the affected lung as being hyperlucent with diminished vascularity. The size of the majority of the affected lobes is smaller, although occasionally, they can be normal.
 >
 > > [!quote]- References
@@ -764,7 +816,9 @@ questions: 34
 > - **C.** Scimitar syndrome
 > - **D.** Vanishing lung syndrome
 
-> [!success]- Answer: A. Poland syndrome
+> [!success]- Show answer
+> **Answer: A. Poland syndrome**
+>
 > There is deformity of the left chest wall with dysplastic left-sided ribs, which are somewhat irregular and truncated, with straightening of expected curvature. The left fifth rib is shortened relative to the other ribs. There is also hypoplasia of the overlying musculature, particularly along the inferior aspect of the anterior chest wall. Poland syndrome refers to a congenital unilateral absence of the pectoralis major and minor muscles and is a recognized cause of unilateral hyperlucent hemithorax. The abnormality is usually evident at birth because of an asymmetry of the chest and frequent and ipsilateral abnormalities, most frequently syndactyly.
 >
 > > [!quote]- References
@@ -789,7 +843,9 @@ questions: 34
 > - **D.** Syncope
 > - **E.** Tachypnea
 
-> [!success]- Answer: B. Chest pain
+> [!success]- Show answer
+> **Answer: B. Chest pain**
+>
 > The axial image demonstrates a pulmonary embolism within the left pulmonary artery extending into the segmental vessels (arrow). Although children may present with all of the listed symptoms, in older children, 84% of cases present with pleuritic chest pain.
 >
 > ![[PEDS Blumer1e-ch006-image013.jpg]]
@@ -812,7 +868,9 @@ questions: 34
 > - **D.** Congenital thrombophilia
 > - **E.** Central venous catheter
 
-> [!success]- Answer: E. Central venous catheter
+> [!success]- Show answer
+> **Answer: E. Central venous catheter**
+>
 > The most common risk factor for pulmonary embolism in both neonates and older children is a central venous catheter. Additional risk factors in neonates are dehydration, septicemia, and peripartum asphyxia. In older children, other risk factors are malignancy, renal disease, surgery or trauma, renal disease, and congenital thrombophilia. Ninety-six to ninety-eight percent of children have an identifiable risk factor with 88% having two more risk factors present.
 >
 > > [!quote]- References
@@ -832,7 +890,9 @@ questions: 34
 > - **C.** Pneumonia
 > - **D.** Pulmonary hypertension
 
-> [!success]- Answer: D. Pulmonary hypertension
+> [!success]- Show answer
+> **Answer: D. Pulmonary hypertension**
+>
 > Chronic complications of a pulmonary embolus in children are recurrence, pulmonary hypertension possibly leading to right heart failure, and complications related to anticoagulation therapy.
 >
 > > [!quote]- References
@@ -858,7 +918,9 @@ questions: 34
 > - **C.** Sickle cell anemia
 > - **D.** von Hippel-Lindau syndrome
 
-> [!success]- Answer: C. Sickle cell anemia
+> [!success]- Show answer
+> **Answer: C. Sickle cell anemia**
+>
 > The frontal radiograph demonstrates a cholecystectomy clip in the right upper quadrant and absence of a splenic shadow in the left upper quadrant. The lateral radiograph demonstrates multiple vertebral endplate anomalies in a “Lincoln log” configuration. This constellation of findings are often found in sickle cell disease.
 >
 > Sickle cell anemia (SCA) is a hemolytic anemia characterized by abnormally shaped (sickled) red blood cells (RBCs), which are removed from the circulation and destroyed at increased rates, leading to anemia. Of greater clinical importance, the sickled RBCs cause vascular occlusion, which leads to tissue ischemia and infarction.
@@ -892,7 +954,9 @@ questions: 34
 > - **C.** Antiviral therapy
 > - **D.** Hydration, transfusion, supplemental oxygen, and analgesia on an inpatient basis
 
-> [!success]- Answer: D. Hydration, transfusion, supplemental oxygen, and analgesia on an inpatient basis
+> [!success]- Show answer
+> **Answer: D. Hydration, transfusion, supplemental oxygen, and analgesia on an inpatient basis**
+>
 > The new chest radiograph demonstrates bibasilar opacities. The opacity on the right looks like an infiltrate, although it is difficult to tell whether the opacity at the left base is atelectasis or an infiltrate. These findings are not typical of a viral etiology, which usually presents with hyperinflation and peribronchial thickening. In a patient with these findings and the given clinical history, acute chest syndrome (ACS) must be suspected.
 >
 > Acute chest syndrome (ACS) describes an acute pulmonary illness, characterized by a new pulmonary consolidation and some combination of fever, chest pain, and signs of pulmonary compromise such as cough, dyspnea, and tachypnea. The cause of ACS is not fully understood, and there have been many causative agents identified, including infection and fat emboli; frequently, the underlying cause is not discovered in individual patients. ACS may progress to acute respiratory distress syndrome and death. The severity of the clinical symptoms distinguishes ACS from the clinically milder pneumonia. Because ACS may be caused by pneumonia, the two entities may constitute a continuum.
@@ -920,7 +984,9 @@ questions: 34
 > - **C.** Barium enema
 > - **D.** Voiding cystourethrogram (VCUG)
 
-> [!success]- Answer: A. Transcranial Doppler
+> [!success]- Show answer
+> **Answer: A. Transcranial Doppler**
+>
 > Stroke, atrophy, and cognitive impairment are major consequences of sickle cell anemia (SCA). Approximately 25% of all patients with SCA will have a neurologic complication over their lifetime; 11% of these complications will occur by age 20 years. Many children experience “silent infarction” (defined as absence of clinical symptoms with MR imaging findings of infarct). Silent infarction is twice as common as clinical infarction and may occur in up to 22% of children by 12 years of age.
 >
 > Because of the considerable lifelong cognitive and functional impairments that result from stroke, efforts have been directed toward identifying patients at risk for stroke to institute preventive therapy. Transcranial Doppler ultrasonography (US) has emerged as a valuable tool for assessing large cerebral artery flow dynamics. Studies show that elevated velocities in the distal internal carotid artery and proximal middle cerebral artery correlate with an increased risk of stroke. Increased velocity in these vessels has been shown to correlate with areas of MR imaging abnormality and vessel narrowing at both conventional and MR angiography. Preventive therapy (usually maintenance transfusions on a monthly basis) is now offered to these patients. Screening transcranial Doppler US should begin by the age of 3 years.

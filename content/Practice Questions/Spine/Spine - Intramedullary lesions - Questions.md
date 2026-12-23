@@ -12,7 +12,7 @@ questions: 11
 **11 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 11
 > - **C.** Metastasis
 > - **D.** Neurosarcoidosis
 
-> [!success]- Answer A: D. Neurosarcoidosis
+> [!success]- Show answer (part A)
+> **Answer: D. Neurosarcoidosis**
+>
 > Neurosarcoidosis. It is the most likely diagnosis given the age group, reported chest x-ray findings, and elevated ACE levels.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 11
 > - **C.** 50% to 75% of cases
 > - **D.** >75% of cases
 
-> [!success]- Answer B: A. <1% of cases
+> [!success]- Show answer (part B)
+> **Answer: A. <1% of cases**
+>
 > <1% of cases. Isolated CNS sarcoidosis without systemic manifestations is extremely rare, <1% of cases.
 >
 > ![[CR NEURO 2-8b ans.jpg]]
@@ -73,7 +77,9 @@ questions: 11
 > - **C.** MRI cervical spine to evaluate the cord
 > - **D.** MRI lumbar spine to evaluate the cauda equina
 
-> [!success]- Answer: C. MRI cervical spine to evaluate the cord
+> [!success]- Show answer
+> **Answer: C. MRI cervical spine to evaluate the cord**
+>
 > MRI cervical spine to evaluate the cord. In a young patient with bilateral optic nerve enhancement and limb weakness, neuromyelitis optica should be strongly suspected. Unlike MS, NMO tends to cause bilateral optic nerve involvement. NMO frequently shows long-segment spinal cord lesions, more commonly in the cervical than thoracic cord, that may or may not enhance.
 >
 > ![[CR NEURO 2-18 ans.jpg]]
@@ -127,7 +133,9 @@ questions: 11
 > - **C.** Chronic compressive myelopathy
 > - **D.** Infiltrative astrocytoma
 
-> [!success]- Answer: B. Cord contusion
+> [!success]- Show answer
+> **Answer: B. Cord contusion**
+>
 > Cord contusion. Although cord signal changes can be seen with any of the entities given as choices in this question, the presence of an acute fracture and expansion of the cord is most consistent with cord contusion in this patient. A T*GRE sequence can performed to assess for potential blood products.
 >
 > ![[CR NEURO 9-10 ans.jpg]]
@@ -171,7 +179,9 @@ questions: 11
 > - **C.** Guillain-Barre syndrome
 > - **D.** Glioma
 
-> [!success]- Answer A: A. Multiple sclerosis
+> [!success]- Show answer (part A)
+> **Answer: A. Multiple sclerosis**
+>
 > Multiple sclerosis. There are multifocal brain and cord lesions along with an enhancing lesion in the cervical cord, compatible with multiple sclerosis with evidence of dissemination in space (DIS) and time (DIT).
 
 > [!question] Part B
@@ -182,7 +192,9 @@ questions: 11
 > - **C.** Involvement of the dorsal column cervical cord
 > - **D.** Multiple lesions perpendicular to the callososeptal junction
 
-> [!success]- Answer B: B. Simultaneous periventricular and cord lesions
+> [!success]- Show answer (part B)
+> **Answer: B. Simultaneous periventricular and cord lesions**
+>
 > Simultaneous periventricular and cord lesions. Periventricular and infratentorial or cord lesions are classified as DIS. Although presence of enhancing or new lesion is classified as DIT, it is not a criterion for DIS.
 >
 > ![[CR NEURO 10-8b ans.jpg]]
@@ -218,7 +230,9 @@ questions: 11
 > - **C.** Hilar lymphadenopathy
 > - **D.** Liver mass
 
-> [!success]- Answer A: C. Hilar lymphadenopathy
+> [!success]- Show answer (part A)
+> **Answer: C. Hilar lymphadenopathy**
+>
 > Hilar lymphadenopathy. The localizer images captured bilateral hilar lymphadenopathy that was subsequently verified on chest CT.
 
 > [!question] Part B
@@ -229,7 +243,9 @@ questions: 11
 > - **C.** Tuberculosis
 > - **D.** Sarcoidosis
 
-> [!success]- Answer B: D. Sarcoidosis
+> [!success]- Show answer (part B)
+> **Answer: D. Sarcoidosis**
+>
 > Sarcoidosis. Although metastatic disease, infection, and lymphoma are on the differential, the combination of these imaging features and right paratracheal and bilateral hilar lymphadenopathy strongly favors sarcoidosis.
 >
 > ![[CR NEURO 10-10b ans.jpg]]
@@ -267,7 +283,9 @@ questions: 11
 > - **C.** Posterior horn cells
 > - **D.** Anterior horn cells
 
-> [!success]- Answer A: B. Dorsal columns
+> [!success]- Show answer (part A)
+> **Answer: B. Dorsal columns**
+>
 > Dorsal columns. The region of signal abnormality sharply delineated by presence of T2 hyperintense signal on the axial images corresponds to the dorsal/posterior columns of the spinal cord.
 
 > [!question] Part B
@@ -278,7 +296,9 @@ questions: 11
 > - **C.** Sensory—crude touch
 > - **D.** Sensory—fine touch, vibration, proprioception
 
-> [!success]- Answer B: D. Sensory—fine touch, vibration, proprioception
+> [!success]- Show answer (part B)
+> **Answer: D. Sensory—fine touch, vibration, proprioception**
+>
 > Sensory—fine touch, vibration, proprioception. The dorsal column medial lemniscus (DCML) system is responsible for transmission of fine touch, vibration, and proprioception sensory input to the brain.
 >
 > ![[CR NEURO 10-11b ans.jpg]]
@@ -312,7 +332,9 @@ questions: 11
 > - **C.** Central cord involvement
 > - **D.** Lack of cord expansion
 
-> [!success]- Answer: A. Longitudinally extensive nature
+> [!success]- Show answer
+> **Answer: A. Longitudinally extensive nature**
+>
 > Longitudinally extensive nature. The lesion in the thoracic cord spans more than three vertebral segments. Such involvement is relatively unusual with multiple sclerosis.
 >
 > ![[CR NEURO 10-14 ans.jpg]]
@@ -346,7 +368,9 @@ questions: 11
 > - **C.** Metastasis
 > - **D.** Astrocytoma
 
-> [!success]- Answer A: D. Astrocytoma
+> [!success]- Show answer (part A)
+> **Answer: D. Astrocytoma**
+>
 > Astrocytoma. There is a mass with adjacent cysts and demonstrating strong enhancement, compatible with infiltrative astrocytoma.
 
 > [!question] Part B
@@ -357,7 +381,9 @@ questions: 11
 > - **C.** Infiltrative and enhancing mass
 > - **D.** Marginal cysts and peripheral hemorrhage
 
-> [!success]- Answer B: C. Infiltrative and enhancing mass
+> [!success]- Show answer (part B)
+> **Answer: C. Infiltrative and enhancing mass**
+>
 > Infiltrative and enhancing mass. This feature strongly supports the diagnosis of an infiltrative astrocytoma.
 >
 > ![[CR NEURO 11-9b ans.jpg]]
@@ -391,7 +417,9 @@ questions: 11
 > - **C.** Astrocytoma
 > - **D.** Ependymoma
 
-> [!success]- Answer A: D. Ependymoma
+> [!success]- Show answer (part A)
+> **Answer: D. Ependymoma**
+>
 > Ependymoma. Hemangioblastoma usually shows cyst with an enhancing nodule and flow voids. Astrocytoma is eccentric in location and is more infiltrative with cord expansion. Meningioma tends to occur more commonly in the extramedullary compartment.
 
 > [!question] Part B
@@ -402,7 +430,9 @@ questions: 11
 > - **C.** Enhancing mass
 > - **D.** Syringohydromyelia
 
-> [!success]- Answer B: B. Marginal cysts and peripheral hemorrhage
+> [!success]- Show answer (part B)
+> **Answer: B. Marginal cysts and peripheral hemorrhage**
+>
 > Marginal cysts and peripheral hemorrhage. The latter is also known as the hemosiderin cap; both are strongly associated with an ependymoma.
 >
 > ![[CR NEURO 11-12b ans.jpg]]
@@ -436,7 +466,9 @@ questions: 11
 > - **C.** Intramedullary AVM
 > - **D.** Diffuse arachnoiditis
 
-> [!success]- Answer A: B. Dural AV fistula
+> [!success]- Show answer (part A)
+> **Answer: B. Dural AV fistula**
+>
 > Dural AV fistula. Note the innumerable T2 flow voids seen primarily along the dorsal surface of the spinal cord. No nidus is visualized. The most likely diagnosis is a dural AV fistula.
 
 > [!question] Part B
@@ -447,7 +479,9 @@ questions: 11
 > - **C.** Myelopathy secondary to venous congestion
 > - **D.** Cord infarction because of radiculomedullary artery thrombosis
 
-> [!success]- Answer B: C. Myelopathy secondary to venous congestion
+> [!success]- Show answer (part B)
+> **Answer: C. Myelopathy secondary to venous congestion**
+>
 > Myelopathy secondary to venous congestion. Also named “Foix-Alajouanine” syndrome, because of congestive ischemia in the cord resulting from venous hypertension arising from reflux into the perimedullary veins.
 >
 > ![[CR NEURO 11-16b ans.jpg]]
@@ -485,7 +519,9 @@ questions: 11
 > - **C.** Nitrous oxide–induced myelopathy
 > - **D.** Demyelinating disease
 
-> [!success]- Answer A: A. Central cord infarction because of severe hypotension
+> [!success]- Show answer (part A)
+> **Answer: A. Central cord infarction because of severe hypotension**
+>
 > Central cord infarction because of severe hypotension. Note there is central cord involvement typically seen with severe hypotension that may occur in the intraoperative or immediate postoperative course. Toxicity from nitrous oxide (anesthetic gas) can result in myelopathy; however, typically, dorsal column involvement is seen. The distribution is unusual for anterior spinal artery infarction that supplies the anterior 2/3rd of the spinal cord.
 
 > [!question] Part B
@@ -498,7 +534,9 @@ questions: 11
 > - **C.** Posterior cord infarction
 > - **D.** Vascular malformation
 
-> [!success]- Answer B: C. Posterior cord infarction
+> [!success]- Show answer (part B)
+> **Answer: C. Posterior cord infarction**
+>
 > Posterior cord infarction. The images show loss of ADC (C) in the posterior cord most compatible with posterior cord infarction in the current clinical setting of acute-onset myelopathy. Contrast can be used to definitively evaluate this finding, because inflammatory, neoplastic, infectious, or demyelinating conditions typically enhance, particularly in the acute phase for the nonneoplastic conditions.
 >
 > ![[CR NEURO 11-18b ans.jpg]]

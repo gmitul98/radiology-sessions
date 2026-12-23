@@ -12,7 +12,7 @@ questions: 14
 **14 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 14
 > - **C.** Accessory flexor digitorum longus muscle
 > - **D.** Plantaris muscle
 
-> [!success]- Answer A: C. Accessory flexor digitorum longus muscle
+> [!success]- Show answer (part A)
+> **Answer: C. Accessory flexor digitorum longus muscle**
+>
 > The arrow points to the accessory flexor digitorum longus. The three normal tendons of the medial ankle are visualized separate from this structure, indicating this is an accessory muscle. There are three accessory muscles, which can be seen in the medial ankle: the accessory flexor digitorum longus, accessory soleus, and peroneocalcaneus internus. Of these, only the accessory soleus is located superficial to the flexor retinaculum outside of the tarsal tunnel. The most common accessory muscle seen in the lateral ankle is the peroneus quartus.
 >
 > > [!quote]- References
@@ -44,7 +46,9 @@ questions: 14
 > - **C.** Accessory flexor digitorum longus
 > - **D.** Peroneocalcaneus internus
 
-> [!success]- Answer B: A. Peroneus quartus
+> [!success]- Show answer (part B)
+> **Answer: A. Peroneus quartus**
+>
 > The most common accessory muscle is the peroneus quartus, occurring in up to 10% to 22% of the population. The accessory flexor digitorum longus occurs in 2% to 8% of the population. The accessory soleus occurs in 1% to 6% of the population, while the peroneocalcaneus internus occurs in 1% of the population.
 >
 > > [!quote]- References
@@ -66,7 +70,9 @@ questions: 14
 > - **C.** Köhler disease
 > - **D.** Lisfranc injury
 
-> [!success]- Answer: C. Köhler disease
+> [!success]- Show answer
+> **Answer: C. Köhler disease**
+>
 > Köhler disease is an osteochondrosis of the navicular of the foot. Similarly, Freiberg infraction is an osteochondrosis of the second metatarsal head. Patients with Köhler disease usually present at a young age with pain and swelling. Males are more commonly affected than are females. Radiographs demonstrate a sclerotic, flattened, and fragmented navicular.
 >
 > > [!quote]- References
@@ -88,7 +94,9 @@ questions: 14
 > - **C.** Cuboid and lateral cuneiform
 > - **D.** First and fifth metatarsal heads
 
-> [!success]- Answer: D. First and fifth metatarsal heads
+> [!success]- Show answer
+> **Answer: D. First and fifth metatarsal heads**
+>
 > Osteomyelitis typically occurs at sites of increased pressure. In the foot, the most common sites are the first and fifth metatarsal heads, the phalanges, and the calcaneus. In this case, the original image demonstrated osteomyelitis of the first metatarsal head. Six months later, after resection of the first metatarsal head, the second metatarsal demonstrates osteomyelitis.
 >
 > > [!quote]- References
@@ -110,7 +118,9 @@ questions: 14
 > - **C.** Ankle MRI
 > - **D.** Ankle CT
 
-> [!success]- Answer: B. Tibia/fibula radiographs
+> [!success]- Show answer
+> **Answer: B. Tibia/fibula radiographs**
+>
 > The provided radiographs demonstrate medial clear space widening and posterior malleolar irregularity. There is no fibular fracture on the provided images. The medial clear space widening indicates deltoid ligament injury. With deltoid ligament injury and a posterior malleolar fracture, the mechanism of injury is pronation–lateral rotation by the Lauge-Hansen classification. A radiograph of the tibia/fibula should be performed with these findings as the posterior malleolar fracture classifies this injury as stage IV. If there is no posterior malleolus fracture, the injury is pronation–lateral rotation stage III. The fibular fracture in pronation–lateral rotation injuries typically occurs anywhere from 6 cm proximal to the tibial plafond to the fibular neck.
 >
 > > [!quote]- References
@@ -132,7 +142,9 @@ questions: 14
 > - **C.** Medial cuneiform and second metatarsal base
 > - **D.** Medial and intermediate cuneiforms
 
-> [!success]- Answer: C. Medial cuneiform and second metatarsal base
+> [!success]- Show answer
+> **Answer: C. Medial cuneiform and second metatarsal base**
+>
 > The Lisfranc ligament spans the medial cuneiform-second metatarsal base. This structure is crucial to stabilization of the midfoot and longitudinal arch. The radiographic findings include widening of the space between the first and second metatarsals, abnormal tarsal– metatarsal alignment, and dorsal migration of the metatarsal bases. Injuries are commonly classified as homolateral or divergent based upon the direction of dislocation of the first metatarsal with respect to that of the metatarsals two through five. In Lisfranc injuries, the ligament may avulse from the second metatarsal or medial cuneiform or may tear within its substance without associated fracture.
 >
 > > [!quote]- References
@@ -155,7 +167,9 @@ questions: 14
 > - **D.** Salter-Harris type 1 fracture
 > - **E.** Salter-Harris type 2 fracture
 
-> [!success]- Answer: A. Jones fracture
+> [!success]- Show answer
+> **Answer: A. Jones fracture**
+>
 > A Jones fracture is defined as a transverse fracture of the fifth metatarsal at the junction of the proximal metaphysis and diaphysis, without extension distal to the level of the fourth and fifth intermetatarsal articulations. A tuberosity avulsion fracture occurs proximal to a Jones fracture and results from avulsion of the peroneus brevis tendon and plantar aponeurosis. The avulsion fracture is the most common proximal fifth metatarsal fracture. A fifth metatarsal proximal diaphyseal stress fracture occurs distal to a Jones fracture and normally is seen within the proximal 1.5 cm of the fifth metatarsal diaphysis. Fifth metatarsal stress fractures are the least common proximal fifth metatarsal fractures.
 >
 > > [!quote]- References
@@ -180,7 +194,9 @@ questions: 14
 > - **D.** Hepatitis C
 > - **E.** Recent penicillin use
 
-> [!success]- Answer A: C. Recent fluoroquinolone use
+> [!success]- Show answer (part A)
+> **Answer: C. Recent fluoroquinolone use**
+>
 > The sagittal T2-weighted fat-saturated MR image demonstrates a full-thickness tear of the Achilles tendon. This injury commonly occurs in middle-aged “weekend warriors” participating in activities requiring sudden forceful plantar flexion. Several factors may predispose to this injury. Systemic disorders such as rheumatoid arthritis, diabetes, and crystalline arthropathies have a proven association with Achilles tendon tears. Of the medications linked to Achilles tendon rupture, steroids and fluoroquinolone antibiotics have the greatest association.
 >
 > > [!quote]- References
@@ -194,7 +210,9 @@ questions: 14
 > - **C.** Midsubstance
 > - **D.** Intrasubstance
 
-> [!success]- Answer B: C. Midsubstance
+> [!success]- Show answer (part B)
+> **Answer: C. Midsubstance**
+>
 > In this case, disruption of the tendon has occurred in the most common location, the relatively avascular zone found 2 to 6 cm proximal to the calcaneal insertion.
 >
 > > [!quote]- References
@@ -216,7 +234,9 @@ questions: 14
 > - **C.** Popliteal nerve
 > - **D.** Sciatic nerve
 
-> [!success]- Answer: B. Peroneal nerve
+> [!success]- Show answer
+> **Answer: B. Peroneal nerve**
+>
 > An axial proton density fat-saturated image of the upper leg demonstrates edema within the anterior compartment musculature, specifically within the tibialis anterior and extensor digitorum longus muscles. In this particular case, these findings represented denervation secondary to traumatic injury to the peroneal nerve. This injury most commonly occurs at the level of the fibular head, where the nerve is prone to direct trauma. If no history of trauma is present, one must search for causes of extrinsic nerve compression including ganglia and other masses centered about the proximal tibiofibular joint. The peroneal nerve arises from the sciatic nerve in the thigh and travels posterior to the biceps femoris, ultimately coursing lateral to the fibular head. It provides innervation to the peroneus longus and brevis, tibialis anterior, extensor hallucis longus, extensor digitorum longus, and peroneus tertius. Injury can result in loss of strength in ankle dorsiflexors, the so-called foot drop.
 >
 > > [!quote]- References
@@ -238,7 +258,9 @@ questions: 14
 > - **C.** Lateral plantar aponeurosis
 > - **D.** Peroneal retinaculum
 
-> [!success]- Answer: C. Lateral plantar aponeurosis
+> [!success]- Show answer
+> **Answer: C. Lateral plantar aponeurosis**
+>
 > An oblique radiograph of the foot shows a small avulsion fracture arising from the fifth metatarsal base. This injury results from inversion of the plantar flexed foot. The classic teaching is that this fracture results from avulsion of the peroneus brevis attachment at the fifth metatarsal base; however, avulsion of the lateral component of the plantar aponeurosis can also produce this appearance.
 >
 > > [!quote]- References
@@ -260,7 +282,9 @@ questions: 14
 > - **C.** Pronation external rotation
 > - **D.** Pronation abduction
 
-> [!success]- Answer: B. Supination external rotation
+> [!success]- Show answer
+> **Answer: B. Supination external rotation**
+>
 > The 3D CT images show a spiral fracture of the distal fibula, a fracture of the posterior malleolus, and a transverse fracture of the medial malleolus. These imaging findings are compatible with a supination external rotation injury, which is the most common Lauge-Hansen mechanism and is estimated to account for 40% to 70% of all ankle fractures. The spiral fibular fracture helps to identify this injury and demonstrates a low anterior to high posterior orientation. Once the fibular fracture is evident, the injury is considered to be stage II. Associated fractures of the posterior and medial malleoli (or injury to the deltoid ligamentous complex) further categorize these fractures as stage III and stage IV injuries, respectively. In the provided case, the medial malleolar fracture makes this a supination–external rotation stage IV injury.
 >
 > > [!quote]- References
@@ -282,7 +306,9 @@ questions: 14
 > - **C.** Plantar plate injury
 > - **D.** Intersesamoid ligament tear
 
-> [!success]- Answer: C. Plantar plate injury
+> [!success]- Show answer
+> **Answer: C. Plantar plate injury**
+>
 > A sagittal T2-weighted fat-saturated MR image demonstrates a fluid-filled gap in the expected location of the sesamoid–phalangeal ligament of the tibial hallux sesamoid, also known as injury of the plantar plate or turf toe. The sesamoid has migrated proximally in the provided example. This injury is the result of hyperextension at the metatarsophalangeal joint and occurs most frequently at this location in athletes involved in sports requiring rapid directional change. The name turf toe surfaced as a result of the fact that the injury was originally seen more frequently when harder, artificial playing surfaces were utilized. The intersesamoid ligament is not visualized on the provided image and would be best evaluated on axial sequences. The intact flexor hallucis longus tendon is seen on this image superficial to the disrupted sesamoid– phalangeal ligament.
 >
 > > [!quote]- References
@@ -306,7 +332,9 @@ questions: 14
 > - **C.** Enthesophyte
 > - **D.** Osteochondrosis
 
-> [!success]- Answer A: C. Enthesophyte
+> [!success]- Show answer (part A)
+> **Answer: C. Enthesophyte**
+>
 > An enthesophyte describes bone proliferation at an enthesis, which denotes a site of tendon or ligament insertion onto bone. Enthesopathy is common and can result from chronic degeneration/overuse or with certain inflammatory arthropathies. An osteophyte refers to bone proliferation at a joint and is characteristic of degenerative arthrosis. The osteochondroses are a group of conditions affecting the apophyses and epiphyses of the immature skeleton and range from injuries resulting from repetitive microtrauma or avascular necrosis to normal asymptomatic variants.
 >
 > > [!quote]- References
@@ -320,7 +348,9 @@ questions: 14
 > - **C.** Haglund deformity with retrocalcaneal bursitis
 > - **D.** Plantar fasciitis with retrocalcaneal bursitis
 
-> [!success]- Answer B: C. Haglund deformity with retrocalcaneal bursitis
+> [!success]- Show answer (part B)
+> **Answer: C. Haglund deformity with retrocalcaneal bursitis**
+>
 > The images provided show Achilles tendon and plantar fascia insertional enthesophytes, with enlargement of the posterior process of the calcaneus and retrocalcaneal bursitis. This constellation of findings is referred to as the Haglund syndrome and presents with posterior calcaneal pain, often made worse by plantar flexion. Sever disease refers to an osteochondrosis involving the immature calcaneal apophysis. The plantar fascia is intact without adjacent increased T2 signal; therefore, plantar fasciitis is not seen. No stress fracture signal changes are noted in the calcaneus.
 >
 > > [!quote]- References
@@ -343,7 +373,9 @@ questions: 14
 > - **D.** Posteroinferior tibiofibular ligament tear
 > - **E.** Calcaneofibular ligament tear
 
-> [!success]- Answer: C. Anteroinferior tibiofibular ligament tear
+> [!success]- Show answer
+> **Answer: C. Anteroinferior tibiofibular ligament tear**
+>
 > The axial T2-weighted MR image demonstrates a complete tear of the anterior inferior tibiofibular ligament. On the coronal T2-weighted MR image, fluid extends superiorly through a torn distal tibiofibular syndesmosis. The syndesmotic ligamentous complex of the ankle is composed of the anterior inferior tibiofibular ligament, the posterior inferior tibiofibular ligament, inferior transverse tibiofibular ligament, and the inferior interosseous ligament/membrane. Due to its oblique course, the anterior inferior tibiofibular ligament is best visualized in the axial plane. Striations within the anterior inferior tibiofibular ligament are normal. Tears of the inferior tibiofibular ligaments can be partial or complete. Injury to the syndesmotic complex is also known as a high ankle injury.
 >
 > > [!quote]- References
@@ -365,7 +397,9 @@ questions: 14
 > - **C.** Turf toe
 > - **D.** Morton syndrome
 
-> [!success]- Answer: A. Hallux rigidus
+> [!success]- Show answer
+> **Answer: A. Hallux rigidus**
+>
 > Hallux rigidus is a condition characterized by loss of first metatarsophalangeal (MTP) joint motion due to degenerative arthritis. Osteophyte formation and osteoarthritis lead to dorsal impingement. The cause is a combination of acute trauma and repetitive microtrauma. Turf toe is an injury to the great toe plantar plate that is diagnosed by clinical exam and MRI. Morton syndrome is a condition where the second ray is significantly longer than the first, which may be shorter than normal. Altered weight bearing and mechanics in Morton syndrome predispose the patient to pain, dysfunction, and stress fractures. Hallux valgus deformity is an apex medial angulation of the great toe at the MTP joint. There is resultant soft tissue swelling and bony bunion formation. The altered foot mechanics can lead to early arthritis.
 >
 > > [!quote]- References

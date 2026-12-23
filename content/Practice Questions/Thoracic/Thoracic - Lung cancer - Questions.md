@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -27,7 +27,9 @@ questions: 1
 > - **B.** Refer for biopsy
 > - **C.** Close observation D Look at thin axial images
 
-> [!success]- Answer: D
+> [!success]- Show answer
+> **Answer: D**
+>
 > MIP axial image shows a nodule with apparent vessel connection. This may be a small simple pulmonary AVM or an artifact due to MIP technique. For the diagnosis of pulmonary AVM, there must be visualization of both a feeding branch and also the draining vein. This one image is not diagnostic so the source images should be consulted to see if this is a nodule versus AVM. The thin axial images show this to be a nodule rather than an AVM.
 >
 > > [!quote]- References

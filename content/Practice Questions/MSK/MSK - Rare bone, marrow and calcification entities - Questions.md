@@ -12,7 +12,7 @@ questions: 6
 **6 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 6
 > - **C.** Phalangeal tuft sparring
 > - **D.** Phalangeal tuft sclerosis
 
-> [!success]- Answer: B. Phalangeal tuft acroosteolysis
+> [!success]- Show answer
+> **Answer: B. Phalangeal tuft acroosteolysis**
+>
 > Primary hypertrophic osteoarthropathy is also known as pachydermoperiostosis. Primary hypertrophic osteoarthropathy represents approximately 3% of cases of hypertrophic osteoarthropathy while secondary forms make up the remaining 97%. The most common cause of secondary hypertrophic osteoarthropathy is malignancy, accounting for approximately 90% of cases. Involvement of the tufts is not common in either primary or secondary cases; however, when it does occur, acroosteolysis is more commonly associated with primary hypertrophic osteoarthropathy while tuft hypertrophy is more commonly associated with secondary hypertrophic osteoarthropathy.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 6
 > - **C.** Amyloid arthropathy
 > - **D.** Synovial cell sarcoma
 
-> [!success]- Answer: B. Pigmented villonodular synovitis
+> [!success]- Show answer
+> **Answer: B. Pigmented villonodular synovitis**
+>
 > Pigmented villonodular synovitis (PVNS) is depicted in the MR images provided. The MR features of PVNS include a synovial based lesion, joint effusion, and osseous erosions, which are more commonly found in the less capacious joints such as the hip, shoulder, elbow, and ankle. In addition, the tendency of these lesions to bleed results in hemosiderin deposition and the associated paramagnetic effects of hemosiderin, which includes a decrease in signal intensity in all pulse sequences, and “blooming” artifact on the gradient-echo sequence. Hemophilic arthropathy, with its repetitive bleeding into the synovial joints, can also lead to absorption of hemosiderin by the synovium and would be a differential consideration.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 6
 > - **C.** Lymph nodes
 > - **D.** Salivary glands
 
-> [!success]- Answer A: B. Skin
+> [!success]- Show answer (part A)
+> **Answer: B. Skin**
+>
 > Langerhans cell histiocytosis is a neoplastic, clonal proliferation of histiocytes. Skin is the most common site of extraosseous disease involvement at 55%. In decreasing order of prevalence, additional extraosseous sites of disease manifestation include the central nervous system, hepatobiliary system and spleen, lungs, lymph nodes, soft tissues, bone marrow, salivary glands, and digestive tract.
 >
 > > [!quote]- References
@@ -84,7 +90,9 @@ questions: 6
 > - **C.** 20 to 30
 > - **D.** 30 to 40
 
-> [!success]- Answer B: A. 0 to 10
+> [!success]- Show answer (part B)
+> **Answer: A. 0 to 10**
+>
 > Although there is a wide reported mean age of diagnosis, the majority of Langerhans cell histiocytosis cases occur between 1 and 10 years of age.
 >
 > > [!quote]- References
@@ -106,7 +114,9 @@ questions: 6
 > - **C.** Osteochondroma
 > - **D.** Periosteal chondroma
 
-> [!success]- Answer: D. Periosteal chondroma
+> [!success]- Show answer
+> **Answer: D. Periosteal chondroma**
+>
 > The radiograph and MR images depict a periosteal chondroma (synonym: juxtacortical chondroma), which is a benign, cartilage tumor arising on the surface of the bone deep to the periosteum. They have a predilection for the metaphysis of long bones. Radiographically, the lesion causes saucerization of the cortex with sclerotic margination and dense periosteal reaction along the proximal and distal ends of the lesion. Lesion matrix mineralization is present in approximately 75% of cases. The lesions are hypointense on T1-weighted and hyperintense on T2-weighted MR images, owing to the chondroid composition. The lesions are rare, accounting for <2% of all chondromas.
 >
 > > [!quote]- References
@@ -128,7 +138,9 @@ questions: 6
 > - **C.** Osteochondromatosis
 > - **D.** Rheumatoid arthritis
 
-> [!success]- Answer: B. Pigmented villonodular synovitis
+> [!success]- Show answer
+> **Answer: B. Pigmented villonodular synovitis**
+>
 > Pigmented villonodular synovitis is a benign neoplasm of the synovium with low MR signal intensity on T1- and T2-weighted images due to widespread hemosiderin deposition from repeated episodes of intra-articular hemorrhage. In the early stages, PVNS findings include joint effusion, juxta-articular erosions, and sparing of the joint space. In later stages, secondary osteoarthritis can develop due to a combination of repetitive bleeding and altered joint mechanics. Several entities can demonstrate synovial hypertrophy and bony erosions, but most have distinguishing characteristics. The lack of calcifications makes synovial osteochondromatosis much less likely. Low signal intensity on T2-weighted MR images may be seen with PVNS or amyloidosis, but PVNS is frequently a monoarticular process with a predilection for the knee, whereas amyloidosis is most often a systemic, polyarticular process. Any synovial joint may be involved. PVNS postresection recurrence rates may be as high as 50%, but malignancy in the setting of PVNS is rare.
 >
 > > [!quote]- References
@@ -150,7 +162,9 @@ questions: 6
 > - **C.** Myositis ossificans
 > - **D.** Pigmented villonodular synovitis
 
-> [!success]- Answer: A. Synovial osteochondromatosis
+> [!success]- Show answer
+> **Answer: A. Synovial osteochondromatosis**
+>
 > The hallmarks of primary synovial osteochondromatosis are the numerable calcified and ossified nodules in the joint and synovium, with shallow, well-marginated erosions. The multiple, intracapsular nodules result in swelling, joint effusion, and secondary degenerative arthritis. The median age of presentation is in the sixth decade. There is a male predominance of nearly 2:1. The most common sites are the knee (70%) and the hip (20%). The condition is most frequently monoarticular, and the malignant risk of chondrosarcoma is rare (<5%). The main differential diagnosis is pigmented villonodular synovitis, which causes erosions similar to synovial osteochondromatosis without the calcifications.
 >
 > > [!quote]- References

@@ -12,7 +12,7 @@ questions: 20
 **20 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 20
 > - **C.** CT angiogram of the head
 > - **D.** No further follow-up evaluation is needed.
 
-> [!success]- Answer A: B. A contrast-enhanced MRI
+> [!success]- Show answer (part A)
+> **Answer: B. A contrast-enhanced MRI**
+>
 > A contrast-enhanced MRI. Given there is an abnormality within the right IAC, best seen with obvious expansion of the IAC on bone window (Figure 1B), the best way to evaluate this will be an MRI with contrast.
 
 > [!question] Part B
@@ -45,7 +47,9 @@ questions: 20
 > - **C.** Neurofibroma
 > - **D.** Epidermoid lesion
 
-> [!success]- Answer B: A. Vestibular schwannoma
+> [!success]- Show answer (part B)
+> **Answer: A. Vestibular schwannoma**
+>
 > Vestibular schwannoma. The most likely explanation for this enhancing mass without restricted diffusion will be a vestibular schwannoma. Neurofibroma, also a nerve sheath tumor, has greater risk of malignant transformation but is exceedingly rare as a primary intracranial lesion, even in patients with type 1 neurofibromatosis, making this a very unlikely diagnosis for CP angle masses. CP angle meningioma is a differential possibility and cannot be reliably excluded on imaging alone. However, meningioma typically presents with a dural tail and adjacent reactive osseous hyperostosis and may also have restricted diffusion due to high cellularity, not seen in this case. Epidermoid lesion typically follows CSF appearance on both CT and MRI; however, it also demonstrates restricted diffusion. Enhancement if any is typically peripheral in nature.
 >
 > ![[CR NEURO 1-4b ans.jpg]]
@@ -89,7 +93,9 @@ questions: 20
 > - **C.** Intra-axial, T2 shine through on DWI, low attenuation on CT.
 > - **D.** Extra-axial, T2 shine through on DWI, complete suppression on FLAIR
 
-> [!success]- Answer A: B. Extra-axial, restricted diffusion, low attenuation on CT, incomplete suppression on FLAIR
+> [!success]- Show answer (part A)
+> **Answer: B. Extra-axial, restricted diffusion, low attenuation on CT, incomplete suppression on FLAIR**
+>
 > Extra-axial, restricted diffusion, low attenuation on CT, incomplete suppression on FLAIR.
 
 > [!question] Part B
@@ -100,7 +106,9 @@ questions: 20
 > - **C.** Low attenuation on CT
 > - **D.** High attenuation on CT
 
-> [!success]- Answer B: B. Restricted diffusion on DWI
+> [!success]- Show answer (part B)
+> **Answer: B. Restricted diffusion on DWI**
+>
 > Restricted diffusion on DWI. The low attenuation on CT will be seen with both epidermoid and arachnoid cysts.
 >
 > ![[CR NEURO 1-8b ans.jpg]]
@@ -146,7 +154,9 @@ questions: 20
 > - **C.** Left-sided sensorineural hearing loss
 > - **D.** Fever, neck stiffness, and left-sided ear discharge
 
-> [!success]- Answer A: A. Left-sided facial paralysis
+> [!success]- Show answer (part A)
+> **Answer: A. Left-sided facial paralysis**
+>
 > Left-sided facial paralysis.
 
 > [!question] Part B
@@ -157,7 +167,9 @@ questions: 20
 > - **C.** Tympanic segment
 > - **D.** Parotid segment
 
-> [!success]- Answer B: C. Tympanic segment
+> [!success]- Show answer (part B)
+> **Answer: C. Tympanic segment**
+>
 > Tympanic segment. The proximal tympanic segment can normally enhance due to perineural venous plexus.
 >
 > ![[CR NEURO 2-7b ans.jpg]]
@@ -197,7 +209,9 @@ questions: 20
 > - **C.** Congenital cholesteatoma
 > - **D.** Jugular bulb dehiscence
 
-> [!success]- Answer A: B. Aberrant internal carotid artery
+> [!success]- Show answer (part A)
+> **Answer: B. Aberrant internal carotid artery**
+>
 > Aberrant internal carotid artery.
 
 > [!question] Part B
@@ -208,7 +222,9 @@ questions: 20
 > - **C.** Middle ear ossicular erosion or displacement
 > - **D.** Dehiscence of the tegmen tympani
 
-> [!success]- Answer B: A. Absence of cervical ICA and enlargement of inferior tympanic canaliculus
+> [!success]- Show answer (part B)
+> **Answer: A. Absence of cervical ICA and enlargement of inferior tympanic canaliculus**
+>
 > Absence of cervical ICA and enlargement of inferior tympanic canaliculus.
 >
 > ![[CR NEURO 7-14b ans.jpg]]
@@ -234,7 +250,9 @@ questions: 20
 > - **C.** Pseudomonas
 > - **D.** S. aureus
 
-> [!success]- Answer: C. Pseudomonas
+> [!success]- Show answer
+> **Answer: C. Pseudomonas**
+>
 > Pseudomonas. The most common pathogen cultured in typical skull base osteomyelitis (SBO) is Pseudomonas (choice C), which is identified in 98% of cases. Pathogens encountered in atypical cases include gram-positive bacteria, mucor, and Aspergillus.
 >
 > ![[CR NEURO 17-10 ans.jpg]]
@@ -280,7 +298,9 @@ questions: 20
 > - **C.** Jugular foramen
 > - **D.** Middle ear
 
-> [!success]- Answer A: C. Jugular foramen
+> [!success]- Show answer (part A)
+> **Answer: C. Jugular foramen**
+>
 > Jugular foramen. Images depict well-defined tubular mass expanding the jugular foramen with a large soft tissue component invaginating into the cerebellum. The margins of the contralateral jugular foramen are pristine.
 
 > [!question] Part B
@@ -291,7 +311,9 @@ questions: 20
 > - **C.** Metastasis
 > - **D.** Schwannoma
 
-> [!success]- Answer B: D. Schwannoma
+> [!success]- Show answer (part B)
+> **Answer: D. Schwannoma**
+>
 > Schwannoma. Axial T2 images demonstrate a characteristic fusiform appearance with a waist within the jugular foramen. Bony margins are scalloped rather than permeative as would be expected with a paraganglioma. A meningioma would have hyperostosis and sclerotic bony pattern of involvement. Additionally, there are multiple intramural cysts, which is more characteristic of a schwannoma as opposed to other entities listed. A glomus jugulare paraganglioma and meningioma are in the differential but less likely based on imaging features. Specifically, a paraganglioma would be expected to demonstrate a “salt and pepper” appearance because of numerous foci of slow and high flow. There is no definite enhancing dural tail to suggest a meningioma. Additionally, the growth pattern of meningioma would be expected to be centrifugal.
 >
 > ![[CR NEURO 17-11b ans.jpg]]
@@ -322,7 +344,9 @@ questions: 20
 >
 > ![[CR NEURO 18-1.jpg]]
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > ![[CR NEURO 18-1 ans.jpg]]
 >
 > Imaging Findings: The coronal CT image shows the superior semicircular canal (A), the lateral semicircular canal (B), tympanic segment of the facial nerve canal (C), and vestibule (D).
@@ -338,7 +362,9 @@ questions: 20
 >
 > ![[CR NEURO 18-2.jpg]]
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > ![[CR NEURO 18-2 ans.jpg]]
 >
 > Imaging Findings: The oblique sagittal T2-weighted MRI through the internal auditory canal shows the facial nerve (A), superior vestibular nerve (B), inferior vestibular nerve (C), and cochlear nerve (D) in cross section.
@@ -366,7 +392,9 @@ questions: 20
 > - **C.** Incomplete partition type 2
 > - **D.** Normal
 
-> [!success]- Answer: C. Incomplete partition type 2
+> [!success]- Show answer
+> **Answer: C. Incomplete partition type 2**
+>
 > Incomplete partition type 2.
 >
 > ![[CR NEURO 18-3 ans.jpg]]
@@ -398,7 +426,9 @@ questions: 20
 > - **C.** Vestibular schwannoma
 > - **D.** Meningioma
 
-> [!success]- Answer: A. Cholesterol granuloma
+> [!success]- Show answer
+> **Answer: A. Cholesterol granuloma**
+>
 > Cholesterol granuloma.
 >
 > ![[CR NEURO 18-4 ans.jpg]]
@@ -432,7 +462,9 @@ questions: 20
 > - **C.** Pars tensa cholesteatoma
 > - **D.** Congenital cholesteatoma
 
-> [!success]- Answer: B. Pars flaccida cholesteatoma
+> [!success]- Show answer
+> **Answer: B. Pars flaccida cholesteatoma**
+>
 > Pars flaccida cholesteatoma.
 
 - [ ] Done
@@ -449,7 +481,9 @@ questions: 20
 > - **C.** Central enhancement and restricted diffusion
 > - **D.** No central enhancement and restricted diffusion
 
-> [!success]- Answer: D. No central enhancement and restricted diffusion
+> [!success]- Show answer
+> **Answer: D. No central enhancement and restricted diffusion**
+>
 > No central enhancement and restricted diffusion.
 >
 > ![[CR NEURO 18-6 ans.jpg]]
@@ -483,7 +517,9 @@ questions: 20
 > - **C.** Pulsatile tinnitus
 > - **D.** Otalgia
 
-> [!success]- Answer: B. Conductive hearing loss
+> [!success]- Show answer
+> **Answer: B. Conductive hearing loss**
+>
 > Conductive hearing loss.
 >
 > ![[CR NEURO 18-7 ans.jpg]]
@@ -511,7 +547,9 @@ questions: 20
 > - **C.** Coalescent mastoiditis
 > - **D.** Labyrinthitis
 
-> [!success]- Answer: C. Coalescent mastoiditis
+> [!success]- Show answer
+> **Answer: C. Coalescent mastoiditis**
+>
 > Coalescent mastoiditis.
 
 - [ ] Done
@@ -528,7 +566,9 @@ questions: 20
 > - **C.** Gradenigo syndrome
 > - **D.** Bezold abscess
 
-> [!success]- Answer: D. Bezold abscess
+> [!success]- Show answer
+> **Answer: D. Bezold abscess**
+>
 > Bezold abscess.
 >
 > ![[CR NEURO 18-11 ans.jpg]]
@@ -558,7 +598,9 @@ questions: 20
 > - **C.** Glomus tumor
 > - **D.** Aberrant ICA
 
-> [!success]- Answer: D. Aberrant ICA
+> [!success]- Show answer
+> **Answer: D. Aberrant ICA**
+>
 > Aberrant ICA.
 
 - [ ] Done
@@ -575,7 +617,9 @@ questions: 20
 > - **C.** Dehiscent jugular bulb
 > - **D.** Glomus tympanicum paraganglioma
 
-> [!success]- Answer: D. Glomus tympanicum paraganglioma
+> [!success]- Show answer
+> **Answer: D. Glomus tympanicum paraganglioma**
+>
 > Glomus tympanicum paraganglioma. Glomus tympanic paraganglioma and aberrant ICAs both present as red retrotympanic masses. Cholesterol granulomas and dehiscent jugular bulbs present as blue retrotympanic masses. Cholesteatomas present as white masses.
 
 - [ ] Done
@@ -592,7 +636,9 @@ questions: 20
 > - **C.** Persistent stapedial artery
 > - **D.** Persistent trigeminal artery
 
-> [!success]- Answer: C. Persistent stapedial artery
+> [!success]- Show answer
+> **Answer: C. Persistent stapedial artery**
+>
 > Persistent stapedial artery. Up to 30% of aberrant ICAs may be associated with a persistent stapedial artery.
 
 - [ ] Done
@@ -609,7 +655,9 @@ questions: 20
 > - **C.** Foramen rotundum
 > - **D.** Foramen spinosum
 
-> [!success]- Answer: D. Foramen spinosum
+> [!success]- Show answer
+> **Answer: D. Foramen spinosum**
+>
 > Foramen spinosum. An absent ipsilateral foramen spinosum is associated with persistent stapedial artery. Did you notice the finding in the first figure?
 >
 > ![[CR NEURO 18-15 ans.jpg]]
@@ -641,7 +689,9 @@ questions: 20
 > - **C.** Carotid canal disruption
 > - **D.** Pneumolabyrinth
 
-> [!success]- Answer: D. Pneumolabyrinth
+> [!success]- Show answer
+> **Answer: D. Pneumolabyrinth**
+>
 > Pneumolabyrinth.
 >
 > ![[CR NEURO 18-16 ans.jpg]]

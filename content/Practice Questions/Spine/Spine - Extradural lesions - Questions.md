@@ -12,7 +12,7 @@ questions: 10
 **10 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 10
 > - **C.** Idiopathic
 > - **D.** Hemivertebra
 
-> [!success]- Answer: D. Hemivertebra
+> [!success]- Show answer
+> **Answer: D. Hemivertebra**
+>
 > Between L1 and L2, a hemivertebra is noted. Two pedicles are noted on the first two images; however, on the third image, there is the appearance of one enlarged vertebral body. This represents the native L2 vertebral body and the hemivertebra adjacent to it without an intervening disc. Only one pedicle was noted on the contralateral side, which is not shown on the provided images.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 10
 > - **C.** Diffusely low signal intensity on T2-weighted images
 > - **D.** No enhancement following contrast administration
 
-> [!success]- Answer A: A. Coarsened trabeculae
+> [!success]- Show answer (part A)
+> **Answer: A. Coarsened trabeculae**
+>
 > Intraosseous hemangiomas are characterized by coarsened trabeculations and high signal intensity on T1- and T2-weighted (non–fat-saturated) MR imaging owing to their composition of fat tissue and vascular channels. They characteristically enhance.
 >
 > > [!quote]- References
@@ -64,7 +68,9 @@ questions: 10
 > - **C.** Vertebral body
 > - **D.** Calcaneus
 
-> [!success]- Answer B: C. Vertebral body
+> [!success]- Show answer (part B)
+> **Answer: C. Vertebral body**
+>
 > Intraosseous hemangiomas are most commonly located in the vertebral bodies. They may extend to involve the posterior elements or uncommonly involve the posterior elements without vertebral body involvement. Other less common sites of involvement include the calvarium and long bones, specifically the femur, tibia, and humerus.
 >
 > > [!quote]- References
@@ -86,7 +92,9 @@ questions: 10
 > - **C.** Prostate metastases
 > - **D.** Multiple myeloma
 
-> [!success]- Answer: D. Multiple myeloma
+> [!success]- Show answer
+> **Answer: D. Multiple myeloma**
+>
 > The images are of multiple myeloma, a plasma cell disorder of the bone marrow. It is the most common primary bone malignancy characterized by lytic lesions. Epidural disease spread is common; extramedullary disease is uncommon. Sclerotic multiple myeloma is rare and associated with POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, M-protein, skin lesions). Differential considerations for lytic bone lesions include metastases, lymphoma, and leukemia. Osteoporosis is a reduction in the histologically normal bone. Lymphangioma is a soft tissue lesion composed of dilated lymphatic channels. Prostate metastases are characteristically blastic.
 >
 > > [!quote]- References
@@ -106,7 +114,9 @@ questions: 10
 > - **C.** Bone marrow enhances on postcontrast images.
 > - **D.** Marrow signal drops out on opposed-phase imaging compared to in-phase imaging.
 
-> [!success]- Answer: A. T1-weighted bone marrow signal is lower than muscle or intervertebral disc signal.
+> [!success]- Show answer
+> **Answer: A. T1-weighted bone marrow signal is lower than muscle or intervertebral disc signal.**
+>
 > In myelofibrosis, the normal intramedullary fat is replaced by fibrosis; therefore, the T1-weighted signal, which in normal patients is greater than the intervertebral discs and muscle, becomes hypointense in comparison with these same structures. In the same manner, due to the relative absence of intramedullary fat, the opposed-phase images do not show the drop in signal compared to the in-phase images seen characteristically due to fat. In myelofibrosis, the intramedullary signal remains low on both the T2-weighted and STIR sequences. Additionally, the marrow signal does not enhance, which helps distinguish myelofibrosis from diffuse marrow replacement by tumor.
 >
 > > [!quote]- References
@@ -132,7 +142,9 @@ questions: 10
 > - **C.** Acute traumatic fracture
 > - **D.** Pathologic compression fracture
 
-> [!success]- Answer A: D. Pathologic compression fracture
+> [!success]- Show answer (part A)
+> **Answer: D. Pathologic compression fracture**
+>
 > Pathologic compression fracture. Note the soft tissue component in the epidural space, enhancing vertebral body, and lack of abutting disc enhancement. This appearance in the setting of breast cancer is compatible with a metastatic disease–related pathologic compression fracture.
 
 > [!question] Part B
@@ -143,7 +155,9 @@ questions: 10
 > - **C.** Prevertebral soft tissue edema
 > - **D.** Fluid-filled cleft on T2-weighted images
 
-> [!success]- Answer B: D. Fluid-filled cleft on T2-weighted images
+> [!success]- Show answer (part B)
+> **Answer: D. Fluid-filled cleft on T2-weighted images**
+>
 > Fluid-filled cleft on T2-weighted images. This finding has been associated with benign osteoporotic compression fractures.
 >
 > ![[CR NEURO 9-11b ans.jpg]]
@@ -185,7 +199,9 @@ questions: 10
 > - **C.** Neoplasm
 > - **D.** Aneurysmal bone cyst
 
-> [!success]- Answer A: C. Neoplasm
+> [!success]- Show answer (part A)
+> **Answer: C. Neoplasm**
+>
 > Neoplasm. There is an expansile vertebral body mass that extends into the anterior epidural space, most likely neoplastic in etiology.
 
 - [ ] Done
@@ -202,7 +218,9 @@ questions: 10
 > - **C.** Metastasis
 > - **D.** Osteosarcoma
 
-> [!success]- Answer: C. Metastasis
+> [!success]- Show answer
+> **Answer: C. Metastasis**
+>
 > Metastasis.
 >
 > ![[CR NEURO 11-2 ans.jpg]]
@@ -236,7 +254,9 @@ questions: 10
 > - **C.** Benign tumor
 > - **D.** Malignant tumor
 
-> [!success]- Answer A: C. Benign tumor
+> [!success]- Show answer (part A)
+> **Answer: C. Benign tumor**
+>
 > Benign tumor. Nidus with surrounding edema is classic appearance of osteoid osteoma, a benign tumor.
 
 > [!question] Part B
@@ -247,7 +267,9 @@ questions: 10
 > - **C.** Intravenous drug use
 > - **D.** Known primary malignancy
 
-> [!success]- Answer B: B. Night pain relieved with aspirin
+> [!success]- Show answer (part B)
+> **Answer: B. Night pain relieved with aspirin**
+>
 > Night pain relieved with aspirin. Patients with osteoid osteoma present with night pain relieved by aspirin, NSAIDs. Some patients have scoliosis related to muscle spasm.
 >
 > ![[CR NEURO 11-7b ans.jpg]]
@@ -281,7 +303,9 @@ questions: 10
 > - **C.** Polka-dot appearance
 > - **D.** Picture frame vertebra
 
-> [!success]- Answer A: C. Polka-dot appearance
+> [!success]- Show answer (part A)
+> **Answer: C. Polka-dot appearance**
+>
 > Polka dot appearance. This is an appearance seen with a hemangioma.
 
 > [!question] Part B
@@ -292,7 +316,9 @@ questions: 10
 > - **C.** Osteopoikilosis
 > - **D.** Multiple myeloma
 
-> [!success]- Answer B: B. Aggressive spinal hemangioma
+> [!success]- Show answer (part B)
+> **Answer: B. Aggressive spinal hemangioma**
+>
 > Aggressive spinal hemangioma. This case shows a vertebral hemangioma (VH) with aggressive features as is evident with the soft tissue component. This was treated with transarterial embolization.
 >
 > ![[CR NEURO 11-13b ans.jpg]]
@@ -328,7 +354,9 @@ questions: 10
 > - **C.** Lymphoma with soft tissue component
 > - **D.** Aggressive hemangioma with soft tissue component
 
-> [!success]- Answer: C. Lymphoma with soft tissue component
+> [!success]- Show answer
+> **Answer: C. Lymphoma with soft tissue component**
+>
 > Lymphoma with soft tissue component.
 >
 > ![[CR NEURO 11-14 ans.jpg]]

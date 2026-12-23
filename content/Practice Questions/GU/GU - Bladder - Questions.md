@@ -12,7 +12,7 @@ questions: 15
 **15 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 15
 > - **C.** Recommend an unenhanced CT.
 > - **D.** Consider cancelling the test.
 
-> [!success]- Answer: D. Consider cancelling the test.
+> [!success]- Show answer
+> **Answer: D. Consider cancelling the test.**
+>
 > The best answer is to consider cancelling the test. In a young asymptomatic female with no risk factors, the yield of a triphasic CT urogram to detect significant pathology is low. The American Urological Association recommends first completing a history and physical to assess for other potential causes of microscopic hematuria (e.g., menstruation, urinary tract infection), and then, if one or more is present, repeating the urinalysis before proceeding with other diagnostic testing. If the finding persists, a targeted assessment should be considered (e.g., unenhanced renal stone CT with or without cystoscopy, renal function testing). The benefits of performing multiphasic imaging in this patient population, which is not at risk for urothelial carcinoma, are extremely low. In patients with risk factors for urothelial malignancy (e.g., age > 35 years, male sex, smoking history, gross hematuria, etc.) workup usually consists of cystoscopy, triphasic CT urography, and renal function testing, with or without urine cytology.
 >
 > > [!quote]- References
@@ -51,7 +53,9 @@ questions: 15
 > - **D.** Embolization
 > - **E.** Operative resection
 
-> [!success]- Answer: A. Ignore (benign finding)
+> [!success]- Show answer
+> **Answer: A. Ignore (benign finding)**
+>
 > The images demonstrate a well-demarcated fluid-filled peripherally based structure that accumulates contrast material on excretory-phase imaging compatible with a calyceal diverticulum. Calyceal diverticula require no management unless they become complicated. Because they predispose to local urinary stasis, they carry a risk of recurrent infection and stone disease. Recurrent infection and stone disease are complications associated with all causes of urinary stasis (e.g., urethral diverticula, bladder outlet obstruction).
 >
 > > [!quote]- References
@@ -73,7 +77,9 @@ questions: 15
 > - **C.** Smoking is a risk factor for bladder cancer but not for upper tract urothelial cancer.
 > - **D.** Aromatic hydrocarbons cause both bladder cancer and upper tract urothelial cancer.
 
-> [!success]- Answer: D. Aromatic hydrocarbons cause both bladder cancer and upper tract urothelial cancer.
+> [!success]- Show answer
+> **Answer: D. Aromatic hydrocarbons cause both bladder cancer and upper tract urothelial cancer.**
+>
 > Industrial aromatic hydrocarbons, such as those associated with aniline dyes, textiles, petrochemicals, and coal increase the risk of both bladder cancer and upper tract urothelial cancer by approximately eight times. Smoking is a leading cause of both upper tract and lower tract malignancy. Upper tract urothelial cancer is much less common than is bladder cancer, with approximately 90% to 95% of urothelial cancers arising in the bladder. When diagnosed, upper tract urothelial cancers are more likely to be muscle invasive (60% vs. 15% to 25%). Patients with urothelial carcinoma of either the upper tract or lower tract are considered to have “at-risk” urothelium, and typically undergo annual surveillance for local recurrence, metastatic disease, and/or metachronous malignancies.
 >
 > > [!quote]- References
@@ -95,7 +101,9 @@ questions: 15
 > - **C.** There is no bladder injury.
 > - **D.** The bladder is nondiagnostic.
 
-> [!success]- Answer: D. The bladder is nondiagnostic.
+> [!success]- Show answer
+> **Answer: D. The bladder is nondiagnostic.**
+>
 > Venous-phase CT is typically unable to diagnose bladder injury because the kidneys have not yet excreted contrast material. In some cases, delayed-phase (i.e., excretory phase) CT can demonstrate a bladder leak if there is extraluminal contrast material. However, delayed-phase CT is not sensitive for this abnormality. Therefore, venous- and delayed-phase CT imaging of the bladder are insufficient to exclude a bladder injury. Cystography is required (either fluoroscopic or CT cystography). This is because the bladder must be distended with sufficient pressure to “stress” the wall and reveal small defects. The typical volume that must be instilled in an adult patient is 300 to 400 mL, although that varies based on several factors, including patient age, patient size, prior operations, prior pelvic radiation, and the size of the defect (if any). The amount instilled is often driven by patient symptoms.
 >
 > Examples of intraperitoneal (on left) and extraperitoneal (on right) bladder injury are shown below. Discriminating between the two major types of bladder injury is important because the management differs. Intraperitoneal bladder injuries are managed operatively, and extraperitoneal bladder injuries are managed with Foley catheter decompression.
@@ -133,7 +141,9 @@ questions: 15
 > - **C.** Schistosoma haematobium infection
 > - **D.** Polycyclic aromatic hydrocarbon exposure
 
-> [!success]- Answer: C. Schistosoma haematobium infection
+> [!success]- Show answer
+> **Answer: C. Schistosoma haematobium infection**
+>
 > Patients with chronic indwelling Foley catheters are at risk for squamous cell carcinoma of the bladder. This cell type represents the minority of bladder cancers in the United States (<5%) but is more common worldwide due to Schistosoma haematobium infection in endemic areas. Squamous cell carcinoma of the bladder occurs in the setting of chronic bladder wall inflammation; both chronic Foley catheter use and Schistosoma haematobium infection result in this. Smoking (Answer A) and exposure to industrial chemicals (Answer D) are dominant risk factors for urothelial carcinoma, which is the most common type of bladder cancer in the United States. “Urothelial carcinoma” is the new name applied to “transitional cell carcinoma,” because although it is usually composed predominantly of transitional cell neoplasia, it often has a blend of cell types. Congenital urachal remnant abnormalities (Answer B) are associated with adenocarcinoma of the bladder.
 >
 > > [!quote]- References
@@ -156,7 +166,9 @@ questions: 15
 > - **D.** T4
 > - **E.** The T stage cannot be reliably determined.
 
-> [!success]- Answer: E. The T stage cannot be reliably determined.
+> [!success]- Show answer
+> **Answer: E. The T stage cannot be reliably determined.**
+>
 > CT is unreliable for the local staging of bladder cancer. In particular, it is unable to accurately discriminate muscle-invasive (≥T2) from noninvasive (≤T1) bladder cancer or discriminate muscle-invasive (T2) from extravesical (≥T3) bladder cancer. Accurate staging of bladder cancer is important because management decisions (e.g., radical cystectomy vs. transurethral resection [TURBT], use of neoadjuvant chemotherapy) are made based on the T stage of the tumor. Although MR is superior to CT for T staging, both have difficulty, and neither is widely used. T staging is usually clinical based on cystoscopy and cystoscopic biopsy (to assess for muscle invasion), and this staging is in many cases erroneous.
 >
 > The T staging of bladder cancer can be summarized in the following fashion:
@@ -182,7 +194,9 @@ questions: 15
 > - **C.** Antibiotics
 > - **D.** Urgent cystectomy
 
-> [!success]- Answer: C. Antibiotics
+> [!success]- Show answer
+> **Answer: C. Antibiotics**
+>
 > The appropriate management for emphysematous cystitis is antibiotic therapy. Emphysematous cystitis is characterized by gas in the urinary bladder wall secondary to a urinary tract infection. Escherichia coli is the most common offending organism, and diabetes mellitus is a known risk factor. Although gas-forming infections in the kidney parenchyma (i.e., emphysematous pyelonephritis) are primarily treated with operative or percutaneous debridement, emphysematous cystitis and emphysematous pyelitis (gas in the upper tract without involvement of the renal parenchyma) often can be managed effectively with antibiotics alone.
 >
 > Gas within the bladder or upper tract(s) can often be seen following catheterization. This benign gas can be distinguished from that of infectious gas based on its location: iatrogenic gas typically does not localize to the bladder wall or renal parenchyma. When the gas is purely intraluminal, it can be either iatrogenic or infectious. Rarely, gas within the urinary bladder lumen can indicate fistula formation.
@@ -204,7 +218,9 @@ questions: 15
 > - **C.** CT cystogram
 > - **D.** CT urogram
 
-> [!success]- Answer: A. Retrograde urethrogram
+> [!success]- Show answer
+> **Answer: A. Retrograde urethrogram**
+>
 > In trauma patients with blood at the urethral meatus, injury of the urethra should be suspected. The best next step is a retrograde urethrogram. In this setting, Foley catheter placement (Answer B) should not preempt urethrography because if the urethra is disrupted, catheter placement could create a false passage. CT cystogram (Answer C) and CT urography (Answer D) do not directly assess the urethra and are not the best next step.
 >
 > > [!quote]- References
@@ -226,7 +242,9 @@ questions: 15
 > - **C.** Incomplete closure of the median umbilical ligament
 > - **D.** Incomplete closure of the medial umbilical ligament
 
-> [!success]- Answer: C. Incomplete closure of the median umbilical ligament
+> [!success]- Show answer
+> **Answer: C. Incomplete closure of the median umbilical ligament**
+>
 > The images depict a tubular partially fluid-filled structure arising from the anterior-superior bladder midline coursing toward the umbilicus without umbilical patency compatible with a urachal diverticulum. This is one of four major types of urachal remnant abnormalities caused by incomplete obliteration of the median umbilical ligament. The median umbilical remnant (single midline structure, remnant of the cloaca and allantois, location of urachal abnormalities) should be distinguished from the paired medial umbilical ligaments (off-midline structures, remnants of the obliterated umbilical arteries).
 >
 > Patients with urachal remnant disease are at risk for recurrent infection and urachal adenocarcinoma. Urachal adenocarcinoma arises in the urachal remnant and spreads in the retroperitoneal perivesical space; therefore, it is usually asymptomatic until locally advanced. The table details the four major types of urachal remnant abnormalities:
@@ -253,7 +271,9 @@ questions: 15
 > - **D.** Colovesical fistula
 > - **E.** Vesicovaginal fistula
 
-> [!success]- Answer: A. Urinary stasis
+> [!success]- Show answer
+> **Answer: A. Urinary stasis**
+>
 > The images demonstrate a large inflamed bladder diverticulum. When large, bladder diverticula promote stasis of urine, and urinary stasis is a risk factor for urinary tract infection and calculus disease. Other risk factors for recurrent urinary tract infection include calculus disease, vesicoureteric reflux, urinary catheterization, fistula formation, sexual intercourse, female sex, and spermicide use.
 >
 > > [!quote]- References
@@ -275,7 +295,9 @@ questions: 15
 > - **C.** Colovesical fistula
 > - **D.** Enterovesical fistula
 
-> [!success]- Answer: C. Colovesical fistula
+> [!success]- Show answer
+> **Answer: C. Colovesical fistula**
+>
 > The cystogram demonstrates opacification of both the bladder and rectum consistent with a colovesical fistula. Colovesical fistulae are most commonly caused by diverticulitis, although pelvic radiation, surgery, trauma, and malignancy are alternative etiologies. Urinary stasis (Answer A) is not the correct answer because it does not explain the contrast material in the rectum. Vesicoureteric reflux (Answer B) would be off-midline and confined to the collecting system. The image does not support a diagnosis of enterovesical fistula (Answer D) because the opacified rectum is vertically oriented and midline; small bowel loops would be smaller and in a different location.
 >
 > > [!quote]- References
@@ -298,7 +320,9 @@ questions: 15
 > - **D.** Vesicovaginal fistula
 > - **E.** Vesicoureteric reflux
 
-> [!success]- Answer: D. Vesicovaginal fistula
+> [!success]- Show answer
+> **Answer: D. Vesicovaginal fistula**
+>
 > The intravenous urogram demonstrates a “double density” in the midline pelvis, with contrast material filling the bladder and vagina. Vaginal opacification during an antegrade urogram is not normal under most circumstances and is suggestive of a fistula (although occasionally reflux through the vaginal introitus can occur in the absence of a fistula in patients with urinary incontinence). Vesicovaginal fistulae are usually caused by pelvic radiation, surgery (e.g., hysterectomy), inflammatory bowel disease, or obstructed labor.
 >
 > Neurogenic bladder (Answer A) is associated with increased bladder capacity, bladder wall trabeculations, bladder wall thickening, and incomplete voiding. A patent urachus (Answer B) is a midline congenital abnormality between the anterior-superior bladder wall and umbilicus related to incomplete obliteration of the median umbilical ligament. Urachal adenocarcinoma (Answer C) is an aggressive neoplasm that often arises in urachal remnants and would be associated with a filling defect, not a double density. Although there is opacification of the ureters on the image, vesicoureteric reflux (Answer E) is not correct because an intravenous urogram is an antegrade study; opacification of the ureters is a normal finding.
@@ -322,7 +346,9 @@ questions: 15
 > - **C.** Colovesical fistula
 > - **D.** Anastomotic leak
 
-> [!success]- Answer: D. Anastomotic leak
+> [!success]- Show answer
+> **Answer: D. Anastomotic leak**
+>
 > The images demonstrate a small volume of extraluminal contrast material near the bladder–urethral anastomosis compatible with a small, contained anastomotic leak. This is the most common location for a urine leak after prostatectomy, and it is typically managed with prolonged Foley catheter placement (i.e., several weeks or more). Small leaks such as this one can delay catheter removal and delay recovery of urinary continence, but often do not have a long-term effect on urinary continence (i.e., by 12 months, patients with or without a small leak have similar continence rates).
 >
 > In addition to the anastomotic leak, note the concave margins of the lateral bladder walls. Although not the primary abnormality in this case, this appearance is typically associated with external mass effect upon the bladder from one or more objects along the pelvic sidewall. The classic differential diagnosis for concave displacement of the lateral bladder wall(s) includes extraperitoneal hemorrhage (such as might be present in the recent postoperative state), pelvic lymph node enlargement, iliac artery aneurysm(s), pelvic lipomatosis, and other pelvic masses. In cases where the cause is not obvious, a pelvic CT scan can clarify the differential diagnosis.
@@ -346,7 +372,9 @@ questions: 15
 > - **C.** Malpositioned ureteral stent
 > - **D.** Congenital megaureter
 
-> [!success]- Answer: A. Psoas hitch
+> [!success]- Show answer
+> **Answer: A. Psoas hitch**
+>
 > The image demonstrates the postoperative appearance of a psoas hitch, which is a procedure used to relieve tension on the distal ureter after a distal ureterectomy. Distal ureterectomy shortens the ureter. If no precautions are taken, anastomosing the shortened ureter to the bladder can create tension that threatens the anastomosis. A psoas hitch procedure addresses this by suturing the ipsilateral bladder to the psoas muscle. This effectively holds the bladder in place and relieves the tension on the ureter. It is important to recognize this normal postoperative appearance and not mistake it for a contained leak.
 >
 > > [!quote]- References
@@ -368,7 +396,9 @@ questions: 15
 > - **C.** Escherichia coli
 > - **D.** Bacteroides species
 
-> [!success]- Answer: A. Staphylococcus aureus
+> [!success]- Show answer
+> **Answer: A. Staphylococcus aureus**
+>
 > Psoas abscesses are rare in the United States and most commonly caused by Staphylococcus aureus infection resulting from hematogenous dissemination (80% to 90%). Mycobacterium tuberculosis infection (e.g., secondary dissemination from Pott disease of the spine) is a less common but important consideration because the antibiotic therapy differs, the organism is difficult to detect unless specifically sought, and patient isolation may be required in infected patients. Gut flora (e.g., Escherichia coli, Bacteroides species) can be seen in patients with a perforated viscus (e.g., diverticulitis, Crohn disease).
 >
 > MR imaging of the spine should be considered in patients with a psoas abscess to evaluate for spondylodiscitis. Percutaneous drainage and prolonged antibiotic therapy are the mainstays of therapy. Operative debridement may be required if the spine is involved.

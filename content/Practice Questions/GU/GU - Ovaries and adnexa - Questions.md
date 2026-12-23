@@ -12,7 +12,7 @@ questions: 15
 **15 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 15
 > - **C.** Endometrioma
 > - **D.** Immature teratoma
 
-> [!success]- Answer: B. Granulosa cell tumor
+> [!success]- Show answer
+> **Answer: B. Granulosa cell tumor**
+>
 > The left image demonstrates a complex adnexal mass with a vascularized mural nodule, and the right image labeled “endo” shows abnormal thickening of the endometrial stripe. The presence of a complex ovarian mass and concomitant endometrial thickening in a postmenopausal woman is suggestive of a granulosa cell tumor. Granulosa cell tumor is a sex cord–stromal neoplasm of the ovary that characteristically expresses sex steroids such as estrogen. As a result, granulosa cell tumors of the ovary are commonly associated with endometrial hyperplasia (two-thirds of patients). Unopposed estrogen expression can occasionally result in endometrial carcinoma. Treatment of granulosa cell tumor is usually surgical. Most are detected at an early stage and are not associated with endometrial cancer; therefore, the prognosis is generally excellent.
 >
 > > [!quote]- References
@@ -52,7 +54,9 @@ questions: 15
 > - **C.** Inflammation
 > - **D.** Malignancy
 
-> [!success]- Answer: B. Ischemia
+> [!success]- Show answer
+> **Answer: B. Ischemia**
+>
 > The images demonstrate swirling of the vasculature in the right adnexa, tethering of the urinary bladder and uterus to the right, and a large low-attenuation right adnexal mass consistent with an edematous and ischemic ovary in the setting of ovarian torsion. The twisted vascular pedicle is pathognomonic, while ipsilateral deviation of the uterus and bladder is supportive of the diagnosis. The ovary is massively enlarged secondary to vascular volvulus, necrosis, and edema. Malignancy would be unusual in a patient of this age (Answer D). By the time the ovary is this enlarged, it is likely no longer viable, but the best next step remains operative evaluation.
 >
 > > [!quote]- References
@@ -72,7 +76,9 @@ questions: 15
 > - **C.** Ultrasound has only a supportive role in the diagnosis of PCOS.
 > - **D.** Ultrasound has no role in the diagnosis of PCOS.
 
-> [!success]- Answer: C. Ultrasound has only a supportive role in the diagnosis of PCOS.
+> [!success]- Show answer
+> **Answer: C. Ultrasound has only a supportive role in the diagnosis of PCOS.**
+>
 > Polycystic ovary syndrome (PCOS) is a heterogeneous disorder characterized by androgen excess, oligo- or anovulation, and polycystic ovaries. However, PCOS can manifest in a variety of ways, and the diagnosis is not always clear-cut. Patients may have only two of the three typical criteria, and no one criterion is sufficient for the diagnosis. Therefore, ultrasound provides a supportive role. Many patients who do not have PCOS have “polycystic ovaries,” and many patients with the clinical findings of PCOS do not have typical imaging findings.
 >
 > Ultrasound criteria that are supportive for the diagnosis of PCOS (representing one of the three key criteria) as established by the ESHRE/ASRM Consensus Workshop Group include one or both ovaries with:
@@ -99,7 +105,9 @@ questions: 15
 > - **D.** Cystectomy performed by a gynecologist
 > - **E.** Cystectomy performed by a gynecology oncologist
 
-> [!success]- Answer: D. Cystectomy performed by a gynecologist
+> [!success]- Show answer
+> **Answer: D. Cystectomy performed by a gynecologist**
+>
 > The image demonstrates a cystic mass in the left ovary that contains numerous low-level echoes compatible with a benign endometrioma. No solid nodule is identified. Further imaging (Answers A and B) is unlikely to add value, and the patient is symptomatic. Definitive management is surgical. In many cases, endometriomas can be excised without removing the ipsilateral ovary.
 >
 > The mass has no features of malignancy, and therefore a cancer surgery (Answer E) is not necessary. Percutaneous biopsy (Answer C) is in general contraindicated for the evaluation of a cystic ovarian mass due to the risk of perforation and spillage.
@@ -121,7 +129,9 @@ questions: 15
 > - **C.** One year of amenorrhea from the last menstrual period
 > - **D.** One year of amenorrhea after the age of 50 years
 
-> [!success]- Answer: C. One year of amenorrhea from the last menstrual period
+> [!success]- Show answer
+> **Answer: C. One year of amenorrhea from the last menstrual period**
+>
 > Postmenopause is a retrospective diagnosis defined as the state following 1 year of amenorrhea from the last menstrual period. Although the average age of menopause is 51 to 53 years in Western countries, the age it occurs varies widely (i.e., 40 to 60 years of age). Therefore, there is no age threshold for the diagnosis in patients without a prior hysterectomy (Answers A and D). In patients who have had a hysterectomy but retain their ovaries (precluding assessment of menstrual status), menopause is defined as age 50.
 >
 > > [!quote]- References
@@ -144,7 +154,9 @@ questions: 15
 > - **D.** The finding is possibly malignant with 1-year follow-up recommended.
 > - **E.** The finding is possibly malignant with surgical consultation recommended.
 
-> [!success]- Answer: B. The finding is likely benign with no follow-up recommended.
+> [!success]- Show answer
+> **Answer: B. The finding is likely benign with no follow-up recommended.**
+>
 > According to the Society of Radiologists in Ultrasound Consensus Conference Statement (2010), asymptomatic simple adnexal cysts in premenopausal women >3 and ≤5 cm should be described as likely benign with no follow-up recommended. The rationale for this management is that such cysts are almost always benign, and excessive imaging follow-up creates unnecessary anxiety for minimal clinical gain.
 >
 > A summary of the recommendations for the management of asymptomatic cysts in premenopausal women established by the Society of Radiologists in Ultrasound Consensus Conference Statement (2010) is provided in the following table.
@@ -169,7 +181,9 @@ questions: 15
 > - **D.** The finding is possibly malignant with 1-year follow-up recommended.
 > - **E.** The finding is possibly malignant with surgical consultation recommended.
 
-> [!success]- Answer: C. The finding is likely benign with 1-year follow-up recommended.
+> [!success]- Show answer
+> **Answer: C. The finding is likely benign with 1-year follow-up recommended.**
+>
 > Although postmenopausal women have a higher risk of ovarian cancer than do premenopausal women, simple cysts in this population are still extremely likely to be benign. Therefore, an asymptomatic simple adnexal cyst in a postmenopausal woman >1 and ≤7 cm should be described as likely benign with annual ultrasound follow-up recommended.
 >
 > The recommendations for the management of asymptomatic simple adnexal cysts in postmenopausal women as established by the Society of Radiologists in Ultrasound Consensus Conference Statement (2010) are provided in the following table. Note the differences in recommendations for postmenopausal women (current question) and premenopausal women (previous question).
@@ -193,7 +207,9 @@ questions: 15
 > - **C.** Tubular configuration with a “waist sign”
 > - **D.** Solid-appearing area with concave margins and no internal flow
 
-> [!success]- Answer: A. Two 4-mm-thick septations
+> [!success]- Show answer
+> **Answer: A. Two 4-mm-thick septations**
+>
 > Malignancy should be suspected in a cystic adnexal mass containing one or more thickened septation(s) or one or more solid vascularized nodule(s). Presence of either imaging finding is an indication for surgical evaluation, regardless of the patient's age. According to the Society of Radiologists in Ultrasound Consensus Conference Statement (2010), a “thickened” septation is defined as a septation ≥3 mm in width.
 >
 > Borderline indications for surgical evaluation include multiple thin septations (≤2 mm), a nonhyperechoic nodule without internal flow, or an otherwise complex cyst of any appearance in a postmenopausal female.
@@ -219,7 +235,9 @@ questions: 15
 > - **C.** Liposarcoma
 > - **D.** Lipoma
 
-> [!success]- Answer: A. Mature cystic teratoma
+> [!success]- Show answer
+> **Answer: A. Mature cystic teratoma**
+>
 > The images demonstrate a 6-cm mass in the left adnexa predominantly composed of macroscopic fat with a single nondominant solid nodule. The most likely diagnosis is mature cystic teratoma. Mature cystic teratoma of the ovary is a benign mass that is usually removed surgically due to the risk of ovarian torsion, the small risk of perforation (which can cause granulomatous peritonitis), and the small risk of malignant degeneration (e.g., squamous cell carcinoma arising from the squamous lining; this does not refer to reversion into an immature teratoma). Malignant transformation typically does not occur until the sixth or seventh decade of life.
 >
 > Mature cystic teratoma is much more common than is immature teratoma. There are several notable differences between these two entities (see Table).
@@ -261,7 +279,9 @@ questions: 15
 > - **C.** Dismal prognosis despite systemic chemotherapy
 > - **D.** Dismal prognosis despite ipsilateral oophorectomy
 
-> [!success]- Answer: B. Excellent prognosis following ipsilateral oophorectomy
+> [!success]- Show answer
+> **Answer: B. Excellent prognosis following ipsilateral oophorectomy**
+>
 > The images demonstrate a circumscribed T2-hypointense hypovascular solid ovarian mass. In the context of developing pleural effusions and ascites, this is compatible with an ovarian fibroma producing Meigs syndrome. CA-125 levels are often elevated in this condition. The secondary findings of Meigs syndrome (e.g., ascites, pleural fluid) typically resolve completely following removal of the responsible ovarian mass. Patients with Meigs syndrome who undergo ipsilateral oophorectomy have a similar survival to patients who do not have Meigs syndrome. The prognosis of Meigs syndrome differs dramatically from that of metastatic ovarian cancer: the prognosis of Meigs syndrome is excellent, and the prognosis of metastatic ovarian cancer is dismal.
 >
 > The differential diagnosis of a T2-hypointense adnexal mass includes leiomyoma (pedunculated or broad ligament fibroid), fibroma, fibrothecoma, cystadenofibroma, Brenner tumor, endometriosis, and scar tissue. This differential diagnosis can be narrowed by determining whether the mass arises from the ovary (thereby excluding a typical leiomyoma) and whether the mass enhances (solid vs. cystic).
@@ -285,7 +305,9 @@ questions: 15
 > - **C.** Pelvic ultrasound is effective for screening average-risk patients, but CA-125 is not.
 > - **D.** CA-125 and pelvic ultrasound are effective for screening average-risk patients but only in combination.
 
-> [!success]- Answer: A. Neither CA-125 nor pelvic ultrasound is effective for screening average-risk patients.
+> [!success]- Show answer
+> **Answer: A. Neither CA-125 nor pelvic ultrasound is effective for screening average-risk patients.**
+>
 > Neither CA-125 nor pelvic ultrasound has been shown to be effective in screening for ovarian cancer in average-risk women (either alone or in combination). This is because ovarian cancer is rare in average-risk women, resulting in a low positive predictive value for identified abnormalities. Remember that unlike sensitivity and specificity, positive predictive value and negative predictive value are dependent on the prevalence of disease in the studied population. Therefore, the harms and costs of screening may outweigh the benefits in this setting. Trials studying various methods of ovarian cancer screening in selected at-risk populations are underway in an effort to improve identification of early-stage ovarian cancer.
 >
 > > [!quote]- References
@@ -307,7 +329,9 @@ questions: 15
 > - **C.** There is diminished flow in the left ovary consistent with acute ovarian torsion.
 > - **D.** There is diminished flow in the left ovary consistent with chronic ovarian torsion.
 
-> [!success]- Answer: A. Normal ovaries; the apparent diminished flow in the left ovary is likely technical.
+> [!success]- Show answer
+> **Answer: A. Normal ovaries; the apparent diminished flow in the left ovary is likely technical.**
+>
 > The apparent lack of flow within the normal-sized and otherwise normal-appearing left ovary is likely technical. Ovarian torsion is very unlikely given that the ovaries are normal and similar in size. Ovarian enlargement is an early and consistent finding in patients with ovarian torsion. In several published series, the volume of the torsed ovary was 12 to 28 times the volume of the unaffected ovary. Unlike for the evaluation of testicular torsion, the presence or absence of flow on Doppler ultrasound is unreliable for the evaluation of ovarian torsion. This is for two key reasons: (1) the ovaries have a dual blood supply and (2) the depth of the ovaries from the transducer is generally much greater than it is for the testicles.
 >
 > > [!quote]- References
@@ -329,7 +353,9 @@ questions: 15
 > - **C.** Hydrosalpinx
 > - **D.** Endometrioma
 
-> [!success]- Answer: C. Hydrosalpinx
+> [!success]- Show answer
+> **Answer: C. Hydrosalpinx**
+>
 > The imaging is compatible with a hydrosalpinx. Note the “incomplete septation” projecting within the lumen of the fluid-filled structure representing infolding of the wall of the tube. Common causes of hydrosalpinx include (1) pelvic inflammatory disease, (2) tubal ligation, (3) endometriosis, and (4) hysterectomy. A hydrosalpinx can be complicated by pus (i.e., pyosalpinx) or hemorrhage (i.e., hemosalpinx).
 >
 > A hydrosalpinx can be differentiated from cystic ovarian masses (Answers A, B, and D) by its extraovarian location and longitudinal shape. It is common for a hydrosalpinx to fold on itself, giving the impression of a multilocular cystic mass. A key to the diagnosis is realizing that the “septations” within a hydrosalpinx are folds that incompletely span the lumen and not true septations. When a hydrosalpinx is imaged in cross section, thickened longitudinal folds may project into the lumen of the fallopian tube and give the appearance of mural nodules (i.e., so-called “cogwheel” sign). The true linear nature of these longitudinal folds is best appreciated on long-axis or 3D imaging.
@@ -355,7 +381,9 @@ questions: 15
 > - **C.** Recent normal menstruation
 > - **D.** Recent fertility treatment
 
-> [!success]- Answer: D. Recent fertility treatment
+> [!success]- Show answer
+> **Answer: D. Recent fertility treatment**
+>
 > The images demonstrate enlarged multifollicular ovaries with ascites suggestive of ovarian hyperstimulation syndrome. Ovarian hyperstimulation syndrome is an iatrogenic complication of ovulation induction characterized by bilateral ovary enlargement (i.e., ovarian edema), numerous ovarian cysts, ascites, and pelvic pain. Although the majority of patients undergoing ovulation induction (65%) develop a mild form of this syndrome, 0.5% to 5% develops a severe and potentially life-threatening version that requires hospitalization. Third spacing and capillary leak result in peritoneal and pleural exudates, volume depletion, and hemoconcentration; thromboembolic complications can be deadly. Ovarian hyperstimulation syndrome also predisposes to ovarian torsion, which can be difficult to diagnose in this setting because the ovaries are already enlarged and edematous.
 >
 > The imaging findings are not normal (Answer C) because normal ovaries are not this large and would have smaller follicles. Bilateral primary ovarian neoplasms (Answer A) would be unusual in a patient of this age. Polycystic ovary syndrome (PCOS, Answer B) can be associated with enlarged multicystic ovaries, but the degree of ovarian enlargement and the presence of ascites make PCOS much less likely.
@@ -386,7 +414,9 @@ questions: 15
 > - **F.** Flow artifact
 > - **G.** Calcium
 
-> [!success]- Answer: C. Hemorrhage
+> [!success]- Show answer
+> **Answer: C. Hemorrhage**
+>
 > The images demonstrate a T1-hyperintense mass within the left ovary on unenhanced images. It does not lose signal intensity on the fat-suppressed T1-weighted image, indicating that it is not composed of fat (i.e., it is not a dermoid). Therefore, the primary differential considerations are a hemorrhagic cyst or an endometrioma. Both are hyperintense to background tissue on T1-weighted images due to the presence of hemorrhage. In this case, endometrioma is the most likely diagnosis because of the hypointense appearance on the T2-weighted image (“T2-shading”). However, T2-shading is not specific for endometrioma; hemorrhagic cysts and hemorrhagic neoplasms can also have “T2 shading.”
 >
 > The other possible answers listed in the question also shorten T1 but are not likely explanations in this case. A short list of things that shorten T1 includes: (1) fat, (2) protein, (3) hemorrhage, (4) melanin, (5) gadolinium-containing contrast material, (6) time-of-flight flow artifact, and (7) calcium.

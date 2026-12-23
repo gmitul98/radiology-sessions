@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 2
 > - **C.** Meningitis
 > - **D.** Pial vascular engorgement
 
-> [!success]- Answer A: D. Pial vascular engorgement
+> [!success]- Show answer (part A)
+> **Answer: D. Pial vascular engorgement**
+>
 > Pial vascular engorgement. This condition is compatible with moyamoya syndrome, which is typically associated with extensive collateralization and related pial vascular engorgement. The sulcal nonsuppression of CSF shown in this case is likely resulting for vascular congestion. On contrast-enhanced MRI, this may manifest as pial enhancement, namely, the “Ivy sign.”
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 2
 > - **C.** ECA (superficial temporal artery branch) to MCA anastomoses
 > - **D.** Intravenous antibiotics
 
-> [!success]- Answer B: C. ECA (superficial temporal artery branch) to MCA anastomoses
+> [!success]- Show answer (part B)
+> **Answer: C. ECA (superficial temporal artery branch) to MCA anastomoses**
+>
 > ECA (superficial temporal artery branch) to MCA anastomoses.
 >
 > ![[CR NEURO 7-7b ans.jpg]]
@@ -81,7 +85,9 @@ questions: 2
 > - **C.** MR imaging with susceptibility-weighted sequence
 > - **D.** Amyloid nuclear scan
 
-> [!success]- Answer A: C. MR imaging with susceptibility-weighted sequence
+> [!success]- Show answer (part A)
+> **Answer: C. MR imaging with susceptibility-weighted sequence**
+>
 > MR imaging with susceptibility-weighted sequence. This is a case of cerebral amyloid angiopathy (CAA). CT is the most frequently performed initial investigation. It helps in assessment of the hematoma size and associated mass effect. However, CT has limited utility in assessment of old hemorrhages, microhemorrhages, which are crucial in making this diagnosis.
 
 > [!question] Part B
@@ -92,7 +98,9 @@ questions: 2
 > - **C.** Repeated trauma with second impact syndrome
 > - **D.** Commonly involves small- and medium-sized vessels in peripheral aspect of the brain.
 
-> [!success]- Answer B: D. Commonly involves small- and medium-sized vessels in peripheral aspect of the brain.
+> [!success]- Show answer (part B)
+> **Answer: D. Commonly involves small- and medium-sized vessels in peripheral aspect of the brain.**
+>
 > Commonly involves small- and medium-sized vessels in peripheral aspect of the brain. CAA is commonly a sporadic condition and rarely an inherited disorder.
 >
 > ![[CR NEURO 7-15b ans.jpg]]

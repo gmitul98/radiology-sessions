@@ -12,7 +12,7 @@ questions: 12
 **12 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 12
 > - **C.** Origin of flexor digitorum profundus muscle
 > - **D.** Groove for the median nerve
 
-> [!success]- Answer: B. Nutrient channel
+> [!success]- Show answer
+> **Answer: B. Nutrient channel**
+>
 > The lucency in the cortex of the radius is the classic location for the nutrient channel. It is important to know this normal structure to avoid describing a fracture for this finding.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 12
 > - **C.** Dislocation of the distal ulna
 > - **D.** Greenstick fracture of the radius and ulna
 
-> [!success]- Answer: A. Physiologic bowing
+> [!success]- Show answer
+> **Answer: A. Physiologic bowing**
+>
 > The alignment of the radius and ulna is associated with physiologic bowing. This finding is often seen in the setting of negative ulnar variance, which this patient has but is somewhat difficult to detect on the provided images.
 >
 > > [!quote]- References
@@ -72,7 +76,9 @@ questions: 12
 > - **C.** Avulsion of the sublime tubercle at the ulnar collateral ligament attachment
 > - **D.** Incompletely fused medial epicondyle
 
-> [!success]- Answer: B. Avulsion of the medial epicondyle at the ulnar collateral ligament attachment
+> [!success]- Show answer
+> **Answer: B. Avulsion of the medial epicondyle at the ulnar collateral ligament attachment**
+>
 > The order of ossification of the elbow begins with the capitellum at ~1 to 2 years of age, radius at 3 years, medial epicondyle at 4 years, trochlea at 8 years, and lateral epicondyle at 10 years. This patient is 15 years old; therefore, the elbow should be ossified. There is a lucency noted in the medial epicondyle, which, given the history of a throwing athlete, is most consistent with an avulsion of the medial epicondyle at the ulnar collateral ligament attachment. In younger patients, before there is complete ossification of the elbow, a similar injury can be caused by avulsion from excessive pull of the common flexor tendon. The ulnar attachment of the ulnar collateral ligament is the sublime tubercle; however, no radiographic abnormality is noted in this location. Medial epicondylitis is related to tendinosis of the common flexor tendon and would not cause the finding noted in this patient.
 >
 > Anomalies and Dysplasias
@@ -96,7 +102,9 @@ questions: 12
 > - **C.** Hypertension
 > - **D.** Arrhythmias
 
-> [!success]- Answer: B. Nail changes
+> [!success]- Show answer
+> **Answer: B. Nail changes**
+>
 > The classic syndrome depicted by the CT and radiograph is nail– patella syndrome. This autosomal dominant disorder has a clinical tetrad that includes the development of iliac horns, in conjunction with involvement of the nails, patella, and elbows. The iliac horns are pathognomonic for this condition; however, the nail changes are the most frequently encountered finding. The nail changes can be variable, and nails may be absent, hypoplastic, or dystrophic. The patella may be hypoplastic, misshapen, or absent. The typical elbow findings include a dysplastic radial head, hypoplastic capitellum and lateral epicondyle, and a prominent medial epicondyle.
 >
 > > [!quote]- References
@@ -118,7 +126,9 @@ questions: 12
 > - **C.** There is a persistent effusion associated with congenital dislocation of the radial head.
 > - **D.** The radial head is overgrown and dysplastic in congenital dislocation of the radial head.
 
-> [!success]- Answer: D. The radial head is overgrown and dysplastic in congenital dislocation of the radial head.
+> [!success]- Show answer
+> **Answer: D. The radial head is overgrown and dysplastic in congenital dislocation of the radial head.**
+>
 > The images demonstrate a case of congenital dislocation of the radial head. This entity can be distinguished from a postnatal dislocation of the radial head by overgrowth and dysplasia of the radial head. There may also be a dysplastic configuration of the capitellum.
 >
 > > [!quote]- References
@@ -142,7 +152,9 @@ questions: 12
 > - **C.** Biceps tendon tear
 > - **D.** Cephalic vein thrombus
 
-> [!success]- Answer A: C. Biceps tendon tear
+> [!success]- Show answer (part A)
+> **Answer: C. Biceps tendon tear**
+>
 > Images show edema along the expected course of the distal biceps tendon, with absence of the tendon at its distal attachment onto the radial tuberosity. While the axial images alone could potentially be confused with a tear of the brachialis tendon (so-called climber elbow), the sagittal images clearly demonstrate an intact brachialis muscle and tendon. Bicipitoradial bursitis may be seen in association with biceps tendon tears; however, in bursitis alone, the tendon would remain intact. Cephalic vein thrombosis would present as the absence of a flow void in the expected location of the cephalic vein.
 >
 > > [!quote]- References
@@ -156,7 +168,9 @@ questions: 12
 > - **C.** Lacertus fibrosis
 > - **D.** Bicipitoradial bursa
 
-> [!success]- Answer B: C. Lacertus fibrosis
+> [!success]- Show answer (part B)
+> **Answer: C. Lacertus fibrosis**
+>
 > Distal biceps tendon rupture is usually evident clinically. The role of MR imaging is to differentiate partial from complete disruption and to determine the extent of retraction. An intact lacertus fibrosus (bicipital aponeurosis) may prevent proximal retraction of the biceps tendon even if a complete tear has occurred.
 >
 > > [!quote]- References
@@ -179,7 +193,9 @@ questions: 12
 > - **D.** Barton fracture.
 > - **E.** Smith fracture.
 
-> [!success]- Answer: B. Galeazzi fracture.
+> [!success]- Show answer
+> **Answer: B. Galeazzi fracture.**
+>
 > Galeazzi fracture consists of a radial shaft fracture (usually mid- to distal shaft) with an associated distal radioulnar joint dislocation. The Essex-Lopresti fracture is a radial head fracture with dislocation of the distal radioulnar joint. The radial head fracture is usually comminuted. Monteggia fracture/dislocation is an anterior dislocation of the radial head with a fracture of the proximal third of the ulna. Barton fracture is an intra-articular fracture of the distal radius with subluxation or dislocation of the wrist. The fracture may be volar or dorsal. The Smith fracture is also known as the reverse Colles fracture where there is a distal radius fracture without intra-articular extension. There is volar displacement of the distal fracture fragment in the Smith fracture.
 >
 > > [!quote]- References
@@ -201,7 +217,9 @@ questions: 12
 > - **C.** Stress radiographs
 > - **D.** Ultrasound
 
-> [!success]- Answer: B. CT
+> [!success]- Show answer
+> **Answer: B. CT**
+>
 > The provided images demonstrate an elbow joint effusion with a fat pad or sail sign on the lateral view. No fracture is evident. The anterior and posterior fat pads of the elbow are intracapsular and extrasynovial. In a normal elbow, the anterior fat pad is a subtle linear lucency that parallels the anterior distal humerus. The normal posterior fat pad is usually not visualized as it is pressed into the olecranon fossa. When the elbow joint is distended, there is displacement of the fat pads as long as the joint capsule is intact. In the setting of trauma, a displaced anterior and/or posterior fat pad with no fracture should raise the clinical suspicion of an occult fracture. Distention of the fat pads is independent of fracture comminution or displacement. In the emergent setting, CT is the most appropriate imaging study to evaluate for an occult fracture. Stress views may be painful for the patient and are unlikely to detect subtle fractures. MRI is costly and time consuming and may not be readily available in the emergent setting. Subtle fractures can be difficult to identify on ultrasound in the hands of radiologists unfamiliar with musculoskeletal ultrasound.
 >
 > > [!quote]- References
@@ -223,7 +241,9 @@ questions: 12
 > - **C.** Galeazzi fracture.
 > - **D.** nightstick fracture.
 
-> [!success]- Answer: A. Essex-Lopresti fracture.
+> [!success]- Show answer
+> **Answer: A. Essex-Lopresti fracture.**
+>
 > Essex-Lopresti is the name given to an injury consisting of a radial head fracture in conjunction with disruption of the distal radioulnar joint (DRUJ). The ulna is usually dorsally subluxed or dislocated at the DRUJ in this injury. The radial head fracture is usually comminuted. A Monteggia fracture consists of an ulnar diaphyseal fracture combined with dislocation of the radial head at the radiocapitellar joint. Galeazzi is the named injury that combines a distal radial shaft fracture with disruption of the DRUJ. A nightstick fracture refers to an isolated, typically nondisplaced fracture of the ulnar diaphysis.
 >
 > > [!quote]- References
@@ -244,7 +264,9 @@ questions: 12
 > - **D.** Anterior interosseous nerve
 > - **E.** Posterior interosseous nerve
 
-> [!success]- Answer: E. Posterior interosseous nerve
+> [!success]- Show answer
+> **Answer: E. Posterior interosseous nerve**
+>
 > Posterior interosseous nerve syndrome is also known as deep radial nerve syndrome and supinator syndrome. Posterior interosseous nerve syndrome (PIN) presents with forearm pain, a nonspecific symptom. Some patients complain of weakness of the extensor muscles. Sensation is usually preserved. Posterior interosseous nerve syndrome is the result of radial nerve entrapment or compression at the supinator muscle. MRI typically shows denervation edema or atrophy of the involved muscles with sparing of the extensor carpi radialis longus. The most common site of nerve compression is the arcade of Frohse at the proximal edge of the supinator muscle. The most common MRI finding associated with posterior interosseous nerve syndrome is denervation edema or atrophy of the supinator or extensor muscles, which can indicate the level of the nerve lesion. The extensor carpi radialis longus muscle is classically spared.
 >
 > > [!quote]- References
@@ -264,7 +286,9 @@ questions: 12
 > - **C.** Ulnar collateral ligament
 > - **D.** Radial collateral ligament
 
-> [!success]- Answer: A. Common extensor origin
+> [!success]- Show answer
+> **Answer: A. Common extensor origin**
+>
 > The coronal T2-weighted fat-saturated MR images show fluid signal at the articular side of the common extensor origin indicating an intermediate-grade, partial-thickness tear consistent with lateral epicondylitis. The adjacent radial collateral ligament is intact on the coronal images. On the ulnar side of the joint, both the common flexor origin and the ulnar collateral ligament are intact. The common extensor tendon is composed of the extensor carpi radialis brevis, extensor digitorum communis, and extensor carpi ulnaris. The extensor carpi radialis brevis tendon is most commonly involved in lateral epicondylitis. On the medial side, the common flexor tendon is composed of the flexor carpi radialis, palmaris longus, and flexor carpi ulnaris. The flexor carpi ulnaris and pronator teres are most commonly involved in medial epicondylitis. MRI findings of epicondylitis include tendinosis with tendon thickening and increased signal intensity as well as tearing, which manifests as a fluid signal defect in the tendon. Tears can range from partial thickness to full thickness.
 >
 > > [!quote]- References
@@ -286,7 +310,9 @@ questions: 12
 > - **C.** Distraction injury
 > - **D.** Repetitive excessive valgus stress
 
-> [!success]- Answer: D. Repetitive excessive valgus stress
+> [!success]- Show answer
+> **Answer: D. Repetitive excessive valgus stress**
+>
 > The MR images show contrast extending between the deep fibers of the distal ulnar collateral ligament and sublime tubercle of the ulna, a finding known as the T sign. This finding is diagnostic of a partial-thickness, articular side tear of the distal ulnar collateral ligament. This injury is seen as a result of repetitive or excessive valgus force upon the elbow, which is most commonly seen in high-performance throwing athletes. With extreme valgus loading during the late cocking phase of throwing, the UCL is the primary lateral stabilizing structure.
 >
 > > [!quote]- References

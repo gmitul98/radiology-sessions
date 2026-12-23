@@ -12,7 +12,7 @@ questions: 20
 **20 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 20
 > - **C.** India ink artifact at the interface between the mass and the perinephric fat
 > - **D.** India ink artifact at the interface between the mass and the kidney
 
-> [!success]- Answer: D. India ink artifact at the interface between the mass and the kidney
+> [!success]- Show answer
+> **Answer: D. India ink artifact at the interface between the mass and the kidney**
+>
 > T1-weighted dual-echo gradient-recalled echo (GRE) imaging can be used to help characterize renal masses. At 1.5 Tesla, fat and water protons are in opposite phase (180 degrees opposed) at echo time (TE) 2.2 msec, and in phase (dipole pointing in the same direction) at TE 4.4 msec. Therefore, at TE 2.2 msec, there will be signal loss in voxels that share fat and water protons, while at TE 4.4 msec the signal will be additive (NB: the echo times where fat and water protons are in and out of phase varies with the field strength of the magnet).
 >
 > At TE 2.2 msec (1.5 Tesla) in masses that contain “intracellular lipid” (i.e., “microscopic fat”), there will be signal loss in voxels that contain both fat and water protons. The signal loss will be sheet-like in appearance, not linear. Both benign (e.g., angiomyolipoma) and malignant (e.g., clear cell renal cell carcinoma) renal masses can exhibit “intracellular lipid.” Therefore, “intracellular lipid” cannot be used in isolation to discriminate benign from malignant renal masses (i.e., Answers A and B are not correct).
@@ -54,7 +56,9 @@ questions: 20
 > - **C.** Surgical referral
 > - **D.** Medical management
 
-> [!success]- Answer: D. Medical management
+> [!success]- Show answer
+> **Answer: D. Medical management**
+>
 > Large, bulky, bilateral macroscopic fat-containing adrenal masses is indicative of adrenal myelolipomas in the setting of congenital adrenal hyperplasia (CAH). These patients require medical management for their endocrine abnormalities. The most common cause of CAH is 21-hydroxylase deficiency, which results in salt wasting, female virilization, and hyperandrogenism. Most patients with 21-hydroxylase deficiency are detected during newborn screening. Adrenal protocol CT is not indicated for adrenal masses that contain macroscopic fat because it will add no additional information. PET and/or operative referral are not indicated because the masses are not malignant.
 >
 > > [!quote]- References
@@ -76,7 +80,9 @@ questions: 20
 > - **C.** Ignore (benign finding)
 > - **D.** Adrenal protocol CT
 
-> [!success]- Answer: A. Tissue sampling
+> [!success]- Show answer
+> **Answer: A. Tissue sampling**
+>
 > The calculated signal intensity index ([IP − OP]/IP) of the right adrenal mass is 18% ([175 − 144]/175). Although the signal intensity index threshold varies with field strength (1.5 vs. 3.0 Tesla), sequence type (2D vs. 3D), and other parameters, homogeneous masses with a signal intensity index ≥16.5% are often thought to meet criteria for a lipid-rich adenoma. However, there are some exceptions (as in this case). Metastases known to contain “intracellular lipid” such as clear cell renal cell carcinoma and hepatocellular carcinoma can mimic adenomas on chemical shift imaging. Therefore, tissue sampling is the next best step (Answer A). This mass, though homogeneous and meeting the signal intensity index threshold, was proven to be a clear cell renal cell carcinoma metastasis. Another caveat to the use of the signal intensity index is for large masses (e.g., ≥4 cm) because adrenocortical carcinoma can also demonstrate signal loss on opposed-phase imaging. Chemical shift imaging is most helpful when the primary tumor is known not to contain intracellular lipid and the mass is <4 cm in size.
 >
 > > [!quote]- References
@@ -98,7 +104,9 @@ questions: 20
 > - **C.** 69%
 > - **D.** 89%
 
-> [!success]- Answer: C. 69%
+> [!success]- Show answer
+> **Answer: C. 69%**
+>
 > The calculated absolute percent washout is 69%, and the calculated relative percent washout is 49%. Both are compatible with a lipid-poor adrenal adenoma, and both argue for a benign etiology (i.e., not a metastasis). The formula for absolute washout is
 >
 > ![[CR GU 3-4 ans.jpg]]
@@ -128,7 +136,9 @@ questions: 20
 > - **C.** Adenoma
 > - **D.** Adrenocortical carcinoma
 
-> [!success]- Answer: C. Adenoma
+> [!success]- Show answer
+> **Answer: C. Adenoma**
+>
 > Relative washout calculations are designed for situations in which the unenhanced images were not acquired, but a patient has a homogeneous adrenal mass that needs to be characterized. Often, this occurs in cases where the adrenal mass is unsuspected. Relative washout calculations are based on attenuation measurements from the 1-minute and 15-minute delayed images, as follows:
 >
 > ![[CR GU 3-5 ans.jpg]]
@@ -152,7 +162,9 @@ questions: 20
 > - **C.** 1 in 500
 > - **D.** <1 in 1,000
 
-> [!success]- Answer: D. <1 in 1,000
+> [!success]- Show answer
+> **Answer: D. <1 in 1,000**
+>
 > In a series by Song et al. (2008) of 1,049 adrenal masses in 973 consecutive patients without a history of malignancy or adrenal hyperfunction, the authors found zero malignant lesions. Incidental adrenal nodules <4 cm are incredibly unlikely to represent malignancy, and therefore adrenal protocol CT is not the best first step in the management of these patients. False positives are much more likely than true positives and would too often result in inappropriate management. Current guidelines state that patients with incidental adrenal nodule(s) should be referred instead for biochemical testing to determine whether the nodule(s) are hyperfunctioning.
 >
 > > [!quote]- References
@@ -174,7 +186,9 @@ questions: 20
 > - **C.** Medical management
 > - **D.** Follow-up in 6 to 12 months
 
-> [!success]- Answer: C. Medical management
+> [!success]- Show answer
+> **Answer: C. Medical management**
+>
 > The image on the left depicts acute-onset bilateral adrenal masses that are high attenuation on unenhanced CT consistent with bilateral adrenal hemorrhage. Adrenal hemorrhage can lead to acute adrenal insufficiency (e.g., hypotension, hypoglycemia) and typically occurs in one of the following settings: (1) trauma (e.g., iatrogenic or otherwise); (2) sepsis (e.g., Waterhouse-Friderichsen syndrome); (3) hypercoagulable state (e.g., antiphospholipid antibody syndrome: due to thrombosis of the adrenal vein); (4) bleeding diathesis (e.g., heparin-induced thrombocytopenia); or (5) disseminated intravascular coagulation. Management of acute adrenal hemorrhage includes treatment of the underlying cause of hemorrhage and corticosteroid replacement. Failure to detect and address the hormone deficiencies resulting from adrenal insufficiency can lead to patient death. Adrenal hemorrhage should be suspected when acute-onset, high-attenuation adrenal masses (unilateral or bilateral) develop in the proper clinical setting (see above). Further imaging and/or biopsy are usually neither indicated nor helpful.
 >
 > > [!quote]- References
@@ -194,7 +208,9 @@ questions: 20
 > - **C.** Collision tumor
 > - **D.** Adrenocortical carcinoma
 
-> [!success]- Answer: B. Myelolipoma
+> [!success]- Show answer
+> **Answer: B. Myelolipoma**
+>
 > The India ink artifact described in the question indicates that a large fraction of the mass is composed of macroscopic fat. Therefore, the most likely diagnosis is adrenal myelolipoma. Adrenal myelolipomas are benign, fat-containing masses that are generally hormonally inactive and require no further management. Rare adrenal masses that have been associated with macroscopic fat include (a) degenerated adenoma; (b) adrenal lipoma; (c) collision tumor within a myelolipoma (Answer C); (d) adrenocortical carcinoma (Answer D), when present the fat is usually <10% of the mass volume; and (e) pheochromocytoma (Answer A, a mimicker of many entities; presence of macroscopic fat would be very rare).
 >
 > > [!quote]- References
@@ -214,7 +230,9 @@ questions: 20
 > - **C.** Unenhanced, 1 minute postcontrast, 10 minutes postcontrast
 > - **D.** Unenhanced, 1 minute postcontrast, 5 minutes postcontrast
 
-> [!success]- Answer: B. Unenhanced, 1 minute postcontrast, 15 minutes postcontrast
+> [!success]- Show answer
+> **Answer: B. Unenhanced, 1 minute postcontrast, 15 minutes postcontrast**
+>
 > Triphasic adrenal protocol CT is performed with three phases: unenhanced, 1 minute postcontrast, and 15 minutes postcontrast. Homogeneous adrenal nodules <4 cm that measure ≤10 Hounsfield units without macroscopic fat are consistent with lipid-rich adenomas (or adrenal cysts) and do not require postcontrast imaging for characterization. Some centers perform real-time monitoring of the unenhanced series in patients referred for adrenal nodule characterization to determine the need for contrast material administration. Delay times shorter than 15 minutes have been attempted (e.g., 10-minute delay), but these have been shown to have poorer sensitivity for adenoma compared to the traditional 15-minute delay. Shorter delay times result in a greater fraction of “indeterminate” adrenal nodules. Longer delay times have not been tested.
 >
 > > [!quote]- References
@@ -234,7 +252,9 @@ questions: 20
 > - **C.** Qualitative uptake greater than background liver
 > - **D.** Qualitative uptake less than background liver
 
-> [!success]- Answer: D. Qualitative uptake less than background liver
+> [!success]- Show answer
+> **Answer: D. Qualitative uptake less than background liver**
+>
 > In multiple series studying the ability of PET to accurately characterize adrenal nodules, activity less than that of background liver has been shown repeatedly to be a strong negative predictor for malignancy. Adrenal nodules that exhibit uptake less than background liver are almost certainly benign, while adrenal nodules that exhibit uptake substantially more than background liver are likely malignant. Those between these two extremes (i.e., uptake equal to or mild-moderately increased relative to background liver) are inconclusive by PET alone. Absolute SUV measurements have had conflicting results, with some studies showing no difference between benign and malignant lesions, and others showing clear separation (e.g., using a threshold SUV maximum of ≥3.1). The average SUV maximum of the adrenal glands is approximately 0.9 to 1.1.
 >
 > > [!quote]- References
@@ -256,7 +276,9 @@ questions: 20
 > - **C.** Percutaneous biopsy
 > - **D.** Open surgical resection
 
-> [!success]- Answer: D. Open surgical resection
+> [!success]- Show answer
+> **Answer: D. Open surgical resection**
+>
 > The clinical data suggest hypercortisolism, and the imaging findings are compatible with adrenocortical carcinoma (ACC). Open surgical resection is the best choice for management. Interventions that risk tumor spillage (e.g., percutaneous biopsy, laparoscopic resection) are not recommended because they can lead to higher rates of recurrence and an increased risk of peritoneal carcinomatosis. If the entire tumor is not removed, the disease is typically incurable. Adrenal protocol CT or MRI will not add value because the mass is heterogeneous, and there is no evident macroscopic fat; washout calculations should not be applied to heterogeneous masses. In general, operative resection is considered for most large (i.e., >4 cm) solid adrenal masses in patients without a known malignancy, regardless of lipid content or washout calculations.
 >
 > > [!quote]- References
@@ -276,7 +298,9 @@ questions: 20
 > - **C.** Prone
 > - **D.** Supine
 
-> [!success]- Answer: A. Decubitus, ipsilateral side down
+> [!success]- Show answer
+> **Answer: A. Decubitus, ipsilateral side down**
+>
 > Placing the patient ipsilateral side down will restrict diaphragmatic motion, compress the ipsilateral lung, and decrease ipsilateral tidal volume. This can be a useful maneuver to minimize the risk of pneumothorax for biopsies in the upper abdomen. The risk of pneumothorax increases for patients placed in the prone or contralateral-side down positions, because both positions increase the excursion of the ipsilateral lung.
 >
 > Another method that can be used to minimize the risk of pneumothorax is hydrodissection of the paraspinal space. This maintains the needle in an extrapleural position along its entire course.
@@ -300,7 +324,9 @@ questions: 20
 > - **C.** Percutaneous biopsy
 > - **D.** Right adrenalectomy
 
-> [!success]- Answer: A. Ignore (benign finding)
+> [!success]- Show answer
+> **Answer: A. Ignore (benign finding)**
+>
 > The images demonstrate homogeneous signal loss throughout the right adrenal nodule on opposed-phase imaging consistent with diffuse microscopic fat (i.e., “intracellular lipid”). For a homogeneous adrenal nodule <4 cm in the absence of a known confounder (e.g., clear cell renal cell carcinoma, hepatocellular carcinoma), this is diagnostic of a benign lipid-rich adrenal adenoma. Other than possible biochemical testing to determine if the nodule is secreting hormone(s), no further testing is required. The degree of signal loss required for this diagnosis varies based on the type of imaging sequence and field strength, but historically, a loss in signal of 16.5% or more is considered sufficient. Many prefer a qualitative assessment over a quantitative assessment (i.e., “obvious” loss of signal intensity without use of a numeric threshold). In fact, qualitative assessment has been shown to perform similarly to quantitative assessment in the discrimination of adenomas from metastases.
 >
 > > [!quote]- References
@@ -320,7 +346,9 @@ questions: 20
 > - **C.** Kidney
 > - **D.** Spleen
 
-> [!success]- Answer: D. Spleen
+> [!success]- Show answer
+> **Answer: D. Spleen**
+>
 > The spleen has been shown to be the best internal control on chemical shift imaging when attempting to determine the degree of signal loss within the adrenal gland. This is because the spleen does not have internal lipid content that might confound interpretation (such as is often present in the liver). However, a splenic reference standard may be complicated by the presence of secondary splenic siderosis, which will show signal loss on the longer echo time dual-echo GRE images. The pancreas is not ideal because interdigitating fat can generate India ink artifact, and the kidney is not ideal because it is uncommonly in the same plane of section as the adrenal gland(s).
 >
 > > [!quote]- References
@@ -342,7 +370,9 @@ questions: 20
 > - **C.** Pheochromocytoma
 > - **D.** Polysplenia
 
-> [!success]- Answer: B. Renal agenesis
+> [!success]- Show answer
+> **Answer: B. Renal agenesis**
+>
 > The image demonstrates a “flattened” or “single-limbed” (pancake) adrenal gland. This appearance has a strong association with ipsilateral renal anomalies—in particular, any abnormality in which the ipsilateral kidney does not form properly in the renal fossa (e.g., renal agenesis, crossed fused ectopia, pelvic kidney). The normal “V”- or “Y”-shaped appearance of the adrenal gland appears to require the coexistence of the kidney in the renal fossa to develop.
 >
 > “Single-limbed” adrenal glands have little clinical importance beyond the indication that the ipsilateral kidney is congenitally abnormal; for example, the finding is a clue that a missing kidney is congenitally absent and was not surgically removed.
@@ -368,7 +398,9 @@ questions: 20
 > - **C.** Percutaneous biopsy
 > - **D.** Laboratory evaluation
 
-> [!success]- Answer: D. Laboratory evaluation
+> [!success]- Show answer
+> **Answer: D. Laboratory evaluation**
+>
 > Laboratory testing is the best next step to determine the likelihood that the mass is biochemically active. Although the mass is markedly hyperintense on T2-weighted images, this finding is neither sensitive nor specific for pheochromocytoma. In a series of 67 adrenal masses including 17 pheochromocytomas (Varghese, 1997), the positive predictive value of the T2-weighted character of an adrenal mass for the prediction of pheochromocytoma was only 65%. Surgery (Answer A) is not the best next step because the mass may be benign and nonfunctional. Biopsy (Answer C) and adrenergic blockade (Answer B) are not appropriate until it is determined whether the mass is a pheochromocytoma. Biopsy of a pheochromocytoma without first providing proper adrenergic blockade can lead to a hypertensive crisis.
 >
 > > [!quote]- References
@@ -388,7 +420,9 @@ questions: 20
 > - **C.** Myocardium
 > - **D.** Thyroid
 
-> [!success]- Answer: D. Thyroid
+> [!success]- Show answer
+> **Answer: D. Thyroid**
+>
 > The organ at greatest risk if no precautionary measures are taken is the thyroid gland. Free radioactive iodine that has dissociated from the I131-MIGB complex can be taken up by the thyroid gland and remain in situ for several weeks. To prevent this from happening, patients who are scheduled to undergo radioactive MIBG scanning are given potassium iodide pills or perchlorate. The other answers are part of the normal biodistribution of I131-MIBG, but the spleen, myocardium, and adrenal glands are less radiosensitive than the thyroid gland. Because I131 has a much longer half-life than I123, many centers performing MIBG now preferentially use I123 instead of I131 to lessen the radiation dose and permit injection of higher activity levels. I131 MIBG and I123 MIBG have identical biodistributions.
 >
 > > [!quote]- References
@@ -408,7 +442,9 @@ questions: 20
 > - **C.** Within the middle ear
 > - **D.** Along the urinary bladder wall
 
-> [!success]- Answer: B. Near the aortic bifurcation
+> [!success]- Show answer
+> **Answer: B. Near the aortic bifurcation**
+>
 > The organ of Zuckerkandl is located in the retroperitoneum between the inferior mesenteric artery origin and the aortic bifurcation. Like the other possible answers, the organ of Zuckerkandl is a common site of paraganglioma development.
 >
 > > [!quote]- References
@@ -430,7 +466,9 @@ questions: 20
 > - **C.** Remote hemorrhage
 > - **D.** Adrenocortical carcinoma
 
-> [!success]- Answer: C. Remote hemorrhage
+> [!success]- Show answer
+> **Answer: C. Remote hemorrhage**
+>
 > Simple calcifications without an associated mass are most commonly attributable to prior hemorrhage. Other potential etiologies include granulomatous infection (e.g., histoplasmosis, tuberculosis) and sarcoidosis. Some masses of the adrenal gland can also contain calcifications (e.g., peripherally calcified pseudocysts, adrenocortical carcinoma, specific types of metastases [mucinous adenocarcinoma, osteosarcoma, papillary thyroid cancer], pheochromocytoma, neuroblastoma), but there is no mass evident on the image from this question.
 >
 > > [!quote]- References
@@ -450,7 +488,9 @@ questions: 20
 > - **C.** A ≥20% increase in the diameter of any single target lesion, with an absolute increase of at least 5 mm
 > - **D.** A ≥30% increase in the diameter of any single target lesion, with an absolute increase of at least 5 mm
 
-> [!success]- Answer: A. A ≥20% increase in the sum of diameters of the target lesions, with an absolute increase of at least 5 mm
+> [!success]- Show answer
+> **Answer: A. A ≥20% increase in the sum of diameters of the target lesions, with an absolute increase of at least 5 mm**
+>
 > According to RECIST 1.1, the “sum of diameters” is what is followed over time to monitor treatment response. “Progressive disease” is defined as (1) unequivocal development of a new lesion or (2) a ≥20% increase in the sum of diameters of all target lesions (minimum increase ≥5 mm) compared to the smallest sum of diameters measured at any point of time on the current study protocol.
 >
 > Casual use of phrases like “disease progression” or “partial response” in radiology reports should be discouraged because these terms have specific definitions. The following table outlines definitions for the four major disease states that can be assigned on follow-up imaging according to RECIST 1.1:

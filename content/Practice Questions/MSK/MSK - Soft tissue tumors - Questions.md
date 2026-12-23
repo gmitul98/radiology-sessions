@@ -12,7 +12,7 @@ questions: 22
 **22 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 22
 > - **C.** Gadolinium was injected into the joint.
 > - **D.** It is an inflow artifact.
 
-> [!success]- Answer: C. Gadolinium was injected into the joint.
+> [!success]- Show answer
+> **Answer: C. Gadolinium was injected into the joint.**
+>
 > T1 relaxation time is long in water molecules, and thus fluid is hypointense on T1. This T1-weighted image represents an arthrogram where gadolinium contrast has been injected into the joint. The fluid surrounding the joint is hyperintense on this T1-weighted image, because gadolinium causes T1 shortening. Saline and omnipaque would appear as increased signal on a T2-weighted image, but not on a T1-weighted image.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 22
 > - **C.** Decreased T1 signal
 > - **D.** Decreased T2 signal
 
-> [!success]- Answer: B. Increased T2 signal
+> [!success]- Show answer
+> **Answer: B. Increased T2 signal**
+>
 > The image is T2 weighted with fat saturation. The bright signal surrounding the fracture results from increased bone edema and thus increased T2 signal.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 22
 > - **C.** Initial formation of a differential diagnosis
 > - **D.** Screening of at-risk family members
 
-> [!success]- Answer: A. Evaluation of treatment response
+> [!success]- Show answer
+> **Answer: A. Evaluation of treatment response**
+>
 > F-18 FDG PET/CT imaging has several potential uses in malignant soft tissue tumors, including primary staging, metastatic evaluation, and evaluation of tumor response to treatment. It does not currently have a role in biopsy needle placement planning or as a screening exam. Although it has shown promise in distinguishing high-grade sarcomas, it is not currently routine clinical practice to use FDG-PET in the initial formation of a differential diagnosis.
 >
 > > [!quote]- References
@@ -90,7 +96,9 @@ questions: 22
 > - **C.** Sturge-Weber
 > - **D.** Tuberous sclerosis
 
-> [!success]- Answer: A. Neurofibromatosis type 1
+> [!success]- Show answer
+> **Answer: A. Neurofibromatosis type 1**
+>
 > Plexiform neurofibromas would be most typical of neurofibromatosis type 1. Neurofibromatosis type 2 is characterized by multiple meningiomas, schwannomas, and ependymomas, but rarely true neurofibromas. Sturge-Weber and tuberous sclerosis are both neurocutaneous syndromes but are not associated with neurofibromas.
 >
 > > [!quote]- References
@@ -112,7 +120,9 @@ questions: 22
 > - **C.** Plantar fibromatosis
 > - **D.** Morton neuroma
 
-> [!success]- Answer: C. Plantar fibromatosis
+> [!success]- Show answer
+> **Answer: C. Plantar fibromatosis**
+>
 > Plantar fibromatosis is classified as a type of fibroblastic and myofibroblastic tumor. It accounts for 2.3% of benign tumors of the foot. It is more common in men and bilateral in 20% to 50% of cases. On ultrasound, the lesion is identified as a nodular area in the plantar fascia that is hypoechoic or heterogenous. T1-weighted MRI demonstrates low to isointense signal intensity and fluid sensitive sequences demonstrate heterogeneous signal intensity. Contrast enhancement is variable. Fibromatosis usually occurs at the medial non–weight-bearing surface of the plantar fascia. Forestier disease is also known as diffuse idiopathic skeletal hyperostosis (DISH) and involves the spine. Plantar fasciopathy or fasciitis is the most common cause of heel pain and is characterized by thickening of the fascia, usually at the calcaneal margin, with variable degrees of soft tissue and osseous inflammation. Morton neuroma is mass-like fibrosis of the plantar digital nerve, at the level of the metatarsal heads, most commonly between the second and third intermetatarsal spaces.
 >
 > > [!quote]- References
@@ -134,7 +144,9 @@ questions: 22
 > - **C.** Intramuscular involvement
 > - **D.** Thin rim enhancement
 
-> [!success]- Answer: B. Nonadipose components
+> [!success]- Show answer
+> **Answer: B. Nonadipose components**
+>
 > There are a number of features when found within a fatty, soft tissue lesion that should raise suspicion for a possible malignancy such as a liposarcoma. These features include thick septations measuring >2 mm, lesion size larger than 10 cm, and the presence of globular or nodular nonadipose areas.
 >
 > > [!quote]- References
@@ -156,7 +168,9 @@ questions: 22
 > - **C.** Arteriovascular malformation
 > - **D.** Pseudoaneurysm
 
-> [!success]- Answer: A. Intramuscular hemangioma
+> [!success]- Show answer
+> **Answer: A. Intramuscular hemangioma**
+>
 > Intramuscular hemangiomas are benign tumors with vascular channels. They demonstrate high T2-weighted MR signal, due to slow flow, with enhancement on postcontrast images. Phleboliths may be seen on radiographs, which may be diagnostic.
 >
 > > [!quote]- References
@@ -178,7 +192,9 @@ questions: 22
 > - **C.** The split fat sign is specific for a neurofibroma.
 > - **D.** An eccentrically positioned lesion in relation to the parent nerve suggests a schwannoma.
 
-> [!success]- Answer: D. An eccentrically positioned lesion in relation to the parent nerve suggests a schwannoma.
+> [!success]- Show answer
+> **Answer: D. An eccentrically positioned lesion in relation to the parent nerve suggests a schwannoma.**
+>
 > When the parent nerve is identified, an eccentrically positioned lesion in relation to the nerve suggests a schwannoma. The target sign seen with peripheral nerve sheath tumors shows increased signal peripherally and more intermediate signal centrally within the lesion on T2-weighted sequences.
 >
 > The split fat sign is indicated by a thin rim of fat surrounding the lesion, and can be seen with either a neurofibroma or a schwannoma. The fascicular sign demonstrates multiple small ring-like structures, and can also be seen with either a neurofibroma or a schwannoma.
@@ -202,7 +218,9 @@ questions: 22
 > - **C.** It can have foci of low signal resulting from areas of mineralization.
 > - **D.** The T2 appearance is typically isointense to muscle.
 
-> [!success]- Answer: C. It can have foci of low signal resulting from areas of mineralization.
+> [!success]- Show answer
+> **Answer: C. It can have foci of low signal resulting from areas of mineralization.**
+>
 > Coronal T1-weighted and axial T2-weighted MR images are presented in this case. Synovial sarcoma histologically resembles synovial tissue but does not necessarily arise from synovial tissue. These sarcomas typically occur near a joint or within a tendon sheath, but less commonly occurs within the joint itself. It is most commonly seen in the lower extremity, particularly the popliteal fossa about the knee. However, synovial sarcomas can involve nearly any site in the body. Synovial sarcoma can be seen in any age group but is most commonly seen in young adults. Males are affected slightly more commonly than females. Synovial sarcoma will demonstrate internal mineralization on radiographs in nearly one-third of all cases. On MRI, this mineralization presents as areas of low signal intensity. The T1 appearance of synovial sarcoma is most commonly similar to or lower than skeletal muscle. The T2 appearance is typically hyperintense to skeletal muscle. After contrast administration, the tumor demonstrates prominent, heterogeneous enhancement.
 >
 > > [!quote]- References
@@ -224,7 +242,9 @@ questions: 22
 > - **C.** Synovial sarcoma
 > - **D.** Nodular synovitis
 
-> [!success]- Answer: A. Ganglion
+> [!success]- Show answer
+> **Answer: A. Ganglion**
+>
 > Ganglion is a benign cystic lesion. The majority of ganglia are located around the wrist. Occasionally, they are seen around other major joints, such as the knee. This lesion is hypointense on T1-weighted and hyperintense on T2-weighted MR images and is cystic on ultrasound. Giant cell tumor of the tendon sheath, nodular synovitis, and synovial sarcoma are solid masses.
 >
 > > [!quote]- References
@@ -244,7 +264,9 @@ questions: 22
 > - **C.** Neck
 > - **D.** Lower extremities
 
-> [!success]- Answer: C. Neck
+> [!success]- Show answer
+> **Answer: C. Neck**
+>
 > Lymphangiomas are most commonly located in the head and neck, 75%. Approximately 20% are located in the axilla. 50% to 65% of cases are present at birth with 90% of cases are discovered by 2 years of age. Histologic subclassification occurs by vessel composition including capillary, cavernous, cystic, and mixed.
 >
 > > [!quote]- References
@@ -266,7 +288,9 @@ questions: 22
 > - **C.** Blooming on T2* gradient echo
 > - **D.** No internal enhancement
 
-> [!success]- Answer A: B. Hyperintensity on T2 weighted
+> [!success]- Show answer (part A)
+> **Answer: B. Hyperintensity on T2 weighted**
+>
 > Myxomas are characteristically low to intermediate in signal intensity on T1-weighted and hyperintense on T2-weighted MR images. Intermediate to hypointense septations and nodularity are often present. Lesion enhancement is heterogeneous. The lesions are not associated with hemorrhage or hemosiderin deposition; thus, there is no blooming on T2* gradient-echo images.
 >
 > > [!quote]- References
@@ -280,7 +304,9 @@ questions: 22
 > - **C.** Muscle
 > - **D.** Fat
 
-> [!success]- Answer B: C. Muscle
+> [!success]- Show answer (part B)
+> **Answer: C. Muscle**
+>
 > Myxomas are intramuscular lesions most commonly located in the thigh, buttocks, and shoulder girdle.
 >
 > > [!quote]- References
@@ -294,7 +320,9 @@ questions: 22
 > - **C.** Neurofibromas
 > - **D.** Soft tissue hemangiomas
 
-> [!success]- Answer C: A. Fibrous dysplasia
+> [!success]- Show answer (part C)
+> **Answer: A. Fibrous dysplasia**
+>
 > Mazabraud syndrome is a combination of intramuscular myxomas and fibrous dysplasia.
 >
 > > [!quote]- References
@@ -319,7 +347,9 @@ questions: 22
 > - **D.** Mucoid cyst
 > - **E.** Epithelial inclusion cyst
 
-> [!success]- Answer A: B. Glomus tumor
+> [!success]- Show answer (part A)
+> **Answer: B. Glomus tumor**
+>
 > Glomus tumor is a benign subungual tumor (hamartoma) developing from the neuromyoarterial glomus bodies. Thinning or erosion of the dorsal cortical bone of the distal phalanx may be seen radiographically. Glomus tumors typically demonstrate intermediate to low T1-weighted and high T2-weighted signal intensity relative to muscle. Because the glomus is richly vascularized, it shows marked contrast enhancement on MRI and MR angiography. Other possible diagnoses of a hypervascular subungual or periungual tumor are lobular capillary hemangioma (previously known as pyogenic granuloma) and true hemangioma. Melanomas are typically T1 hyperintense due to the presence of either melanin or hemorrhage. Giant cell tumors of the tendon sheath have nonspecific and variable T1 and T2 signal characteristics, but are more often low to intermediate on T2-weighted images. Contact with a tendon is also usually seen. Mucoid and epithelial inclusion cysts typically demonstrate thin peripheral rim enhancement, not homogeneous enhancement.
 >
 > > [!quote]- References
@@ -333,7 +363,9 @@ questions: 22
 > - **C.** Radiation
 > - **D.** Surgical excision
 
-> [!success]- Answer B: D. Surgical excision
+> [!success]- Show answer (part B)
+> **Answer: D. Surgical excision**
+>
 > Surgical excision is the treatment for glomus tumors, with complete resolution of symptoms following excision in all reported cases. No medical therapy exists.
 >
 > > [!quote]- References
@@ -355,7 +387,9 @@ questions: 22
 > - **C.** Hemangioma
 > - **D.** Infection
 
-> [!success]- Answer: B. Giant cell tumor of the tendon sheath
+> [!success]- Show answer
+> **Answer: B. Giant cell tumor of the tendon sheath**
+>
 > The mass is diffusely and avidly enhancing, has intimate association with the tendons of the thumb, and has associated underlying bony erosion, all of which support the diagnosis of giant cell tumor of the tendon sheath, which is the second most common soft tissue mass in the hand and wrist. Although a ganglion is the most common soft tissue mass in the hand and wrist, it typically demonstrates thin peripheral enhancement on postcontrast imaging. Hemangioma can demonstrate diffuse avid enhancement as seen in this case, but the lack of associated internal fat and phleboliths make this diagnosis less likely. These MRI findings are not typical of infection given the lack of surrounding soft tissue inflammatory change and the lack of underlying marrow signal change in the presence of bone erosion.
 >
 > > [!quote]- References
@@ -377,7 +411,9 @@ questions: 22
 > - **C.** T2* gradient echo
 > - **D.** Contrast enhanced T1 weighted, fat saturated
 
-> [!success]- Answer: C. T2* gradient echo
+> [!success]- Show answer
+> **Answer: C. T2* gradient echo**
+>
 > Pigmented villonodular synovitis (PVNS) is a rare benign neoplasm arising from synovial tissue. Hemosiderin deposition within hypertrophied synovial tissue is seen in the majority of cases. On MRI, hemosiderin shortens the T2 relaxation time accounting for the pathognomonic low signal intensity of PVNS on T2-weighted sequences. Magnetic field inhomogeneities associated with hemosiderin are accentuated on gradient-echo sequences, with faster T2* relaxation leading to further loss of signal intensity. This phenomenon is typically referred to as blooming.
 >
 > > [!quote]- References
@@ -399,7 +435,9 @@ questions: 22
 > - **C.** Lipoma arborescens
 > - **D.** Synovial hemangioma
 
-> [!success]- Answer: C. Lipoma arborescens
+> [!success]- Show answer
+> **Answer: C. Lipoma arborescens**
+>
 > Lipoma arborescens is a rare, benign intra-articular process characterized by lipomatous proliferation of the synovial capsule. The suprapatellar pouch of the knee is the most common site of involvement. The etiology of lipoma arborescens is unclear, although this entity is often seen in association with underlying chronic joint pathology. MR allows for an accurate diagnosis by demonstrating a frond-like synovial mass keeping with fat signal intensity on all imaging sequences. In the images provided, there is synovial proliferation with conspicuous fat signal intensity on both T1-weighted and T2-weighted fat-saturated images.
 >
 > > [!quote]- References
@@ -419,7 +457,9 @@ questions: 22
 > - **C.** Phleboliths
 > - **D.** Cortical thickening
 
-> [!success]- Answer: C. Phleboliths
+> [!success]- Show answer
+> **Answer: C. Phleboliths**
+>
 > Phleboliths are commonly seen on radiographs in association with hemangiomas. Phleboliths are not associated with giant cell tumor of the tendon sheath. Hemangiomas are soft tissues masses, but the identification of a soft tissue mass alone on a radiograph would not serve to narrow the differential diagnosis. Bony erosion and cortical thickening are not typically associated with soft tissue hemangiomas in the hand.
 >
 > > [!quote]- References
@@ -443,7 +483,9 @@ questions: 22
 > - **C.** Upper extremities
 > - **D.** Lower extremities
 
-> [!success]- Answer A: C. Upper extremities
+> [!success]- Show answer (part A)
+> **Answer: C. Upper extremities**
+>
 > Nodular fasciitis is a benign fibrous proliferation, which may be mistaken for sarcoma given its rapid growth and high cellularity. The majority of lesions are located in the upper extremities with the trunk, head and neck, and lower extremities being less common. Most commonly, nodular fasciitis is subcutaneous, fascial based, and well circumscribed. Intramuscular and para-articular locations have been described, in addition to transcompartmental spread and osseous invasion.
 >
 > > [!quote]- References
@@ -457,7 +499,9 @@ questions: 22
 > - **C.** Chemotherapy
 > - **D.** Radiation therapy
 
-> [!success]- Answer B: A. Marginal surgical excision
+> [!success]- Show answer (part B)
+> **Answer: A. Marginal surgical excision**
+>
 > Nodular fasciitis has a self-limited course, and both marginal surgical excision and observation only are acceptable treatment options.
 >
 > > [!quote]- References
@@ -481,7 +525,9 @@ questions: 22
 > - **C.** Pleomorphic liposarcoma
 > - **D.** Dedifferentiated liposarcoma
 
-> [!success]- Answer A: A. Well-differentiated liposarcoma (atypical lipomatous tumor)
+> [!success]- Show answer (part A)
+> **Answer: A. Well-differentiated liposarcoma (atypical lipomatous tumor)**
+>
 > The MRI is an example of a well-differentiated liposarcoma (atypical lipomatous tumor). The World Health Organization Committee on Classification of Soft Tissue Tumors has designated these terms as being synonymous. The lesion is composed of fat, but has mildly thick septations, mild heterogeneity on T2 weighted images, and mild lesional enhancement. There were no myxoid or nonfatty, solid components.
 >
 > > [!quote]- References
@@ -495,7 +541,9 @@ questions: 22
 > - **C.** FDG-PET to evaluate for metastatic disease
 > - **D.** MRI of the thigh to evaluate for local recurrence and nuclear medicine bone scan to evaluate for metastatic disease
 
-> [!success]- Answer B: A. MRI of the thigh to evaluate for local recurrence
+> [!success]- Show answer (part B)
+> **Answer: A. MRI of the thigh to evaluate for local recurrence**
+>
 > Following surgical excision of an extremity lesion, local surveillance is recommended. Well-differentiated liposarcomas may recur locally but, in the absence of dedifferentiation, have no metastatic potential.
 >
 > > [!quote]- References
@@ -515,7 +563,9 @@ questions: 22
 > - **C.** Percutaneous or surgical biopsy is recommended since soft tissue sarcomas may have a bland appearance on MR.
 > - **D.** Ultrasound to further attempt to characterize fat within the lesion.
 
-> [!success]- Answer: C. Percutaneous or surgical biopsy is recommended since soft tissue sarcomas may have a bland appearance on MR.
+> [!success]- Show answer
+> **Answer: C. Percutaneous or surgical biopsy is recommended since soft tissue sarcomas may have a bland appearance on MR.**
+>
 > Imaging is not a reliable tool for the determination of lesion grade. If the lesion does not have a pathognomonic appearance of a specific, benign entity, for instance lipoma, hemangioma, or schwannoma, it should be considered malignant. Of the options, the appropriate next step in diagnosing a malignant soft tissue tumor is biopsy.
 >
 > > [!quote]- References
@@ -535,7 +585,9 @@ questions: 22
 > - **C.** Tumor of endothelial cells or their precursors
 > - **D.** Tumor of abnormal proliferation of red blood cells
 
-> [!success]- Answer: C. Tumor of endothelial cells or their precursors
+> [!success]- Show answer
+> **Answer: C. Tumor of endothelial cells or their precursors**
+>
 > Hemangioendotheliomas, along with Kaposi sarcoma and angiosarcoma, are vascular sarcomas arising from endothelial cells or their precursors. Hemangioendotheliomas are generally less aggressive than angiosarcomas. Leiomyosarcoma is a tumor arising from smooth muscle cells of blood vessels. Polycythemia vera is a myeloproliferative disorder of uncontrolled red blood cell production.
 >
 > > [!quote]- References
@@ -557,7 +609,9 @@ questions: 22
 > - **C.** Synovial sarcoma
 > - **D.** Malignant fibrous histiocytoma (undifferentiated pleomorphic sarcoma)
 
-> [!success]- Answer: D. Malignant fibrous histiocytoma (undifferentiated pleomorphic sarcoma)
+> [!success]- Show answer
+> **Answer: D. Malignant fibrous histiocytoma (undifferentiated pleomorphic sarcoma)**
+>
 > There is considerable imaging overlap between the types of soft tissue sarcomas, and thus tissue diagnosis is essential. Malignant fibrous histiocytoma (undifferentiated pleomorphic sarcoma) is the most common accounting for approximately 24% of soft tissue sarcomas.
 >
 > > [!quote]- References

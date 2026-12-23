@@ -12,7 +12,7 @@ questions: 24
 **24 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 24
 > - **C.** Type III hiatal hernia
 > - **D.** Type IV hiatal hernia
 
-> [!success]- Answer: B. Type II hiatal hernia
+> [!success]- Show answer
+> **Answer: B. Type II hiatal hernia**
+>
 > Spot image from double-contrast upper GI study demonstrates a normally positioned gastroesophageal (GE) junction (image on left) with adjacent herniation of the gastric fundus above the diaphragm (image on the right). This is compatible with a type II paraesophageal hiatal hernia. Paraesophageal hernias result from a focal defect in the phrenoesophageal membrane that provides a small opening for upward gastric herniation, generally beginning with the gastric fundus. In the surgical literature, hiatal hernias are generally classified into two major groups: sliding and paraesophageal hernias.
 >
 > Types of Hiatal Hernias
@@ -60,7 +62,9 @@ questions: 24
 > - **C.** Linitis plastica
 > - **D.** Gastric volvulus
 
-> [!success]- Answer: C. Linitis plastica
+> [!success]- Show answer
+> **Answer: C. Linitis plastica**
+>
 > Fluoroscopic spot image from a double-contrast upper GI demonstrates dilatation of the gastric body with nodular narrowing of the gastric antrum. Axial contrast-enhanced CT image demonstrates soft tissue thickening and narrowing along the antrum and pylorus. No ulceration is demonstrated, and the position of the stomach is normal. Gastritis from chemotherapy would not be confined to the antrum, and the more proximal wall does not appear to be involved. The imaging features are most compatible with linitis plastica, in this case from metastatic breast carcinoma. Linitis plastica is characterized by loss of normal gastric distensibility as a result of infiltrative tumor, leading to a “leather bottle” appearance of the stomach. The degree of gastric distensibility is variable, ranging from a quite subtle limitation to severe rigidity. Typically, this occurs in the setting of advanced scirrhous gastric carcinoma as in this case below from a different patient. Note the invariant gastric contours on the AP (left) and RAO (right) images.
 >
 > ![[CR GI 2-1 ans.jpg]]
@@ -86,7 +90,9 @@ questions: 24
 > - **C.** Transpyloric spread of a gastric mass favors the diagnosis of lymphoma over adenocarcinoma.
 > - **D.** Eradication of H. pylori infection may cause regression of low-grade MALT lymphoma.
 
-> [!success]- Answer: D. Eradication of H. pylori infection may cause regression of low-grade MALT lymphoma.
+> [!success]- Show answer
+> **Answer: D. Eradication of H. pylori infection may cause regression of low-grade MALT lymphoma.**
+>
 > Primary gastric lymphoma is the most common type of extranodal lymphoma, accounting for 50% to 70% of all primary gastrointestinal lymphomas. Gastrointestinal lymphoma is nearly always of the non-Hodgkin type. Lymphoma is much less common than adenocarcinoma in the stomach, accounting for only 1% to 5% of all gastric malignancies. Adenocarcinoma and lymphoma may have overlapping appearances on radiographic studies, with multiple manifestations including fold thickening, polypoid masses, and ulceration. Severe infiltration with lymphoma may even produce a linitis plastica appearance, although it is distinguished from that caused by adenocarcinoma by relative preservation of gastric distensibility. Note that while transpyloric spread is more common in lymphoma than adenocarcinoma, a tumor showing such transpyloric spread is still more likely to be adenocarcinoma, given its much higher prevalence. Of the primary gastric lymphomas, a large proportion (50% to 72%) are mucosa-associated lymphoid tissue (MALT)–type lymphomas. MALT-type lymphomas are associated with chronic H. pylori infection and are classified into low-grade and high-grade histologic categories. Eradication of H. pylori infection with dual or triple therapy, which includes antibiotics and proton pump inhibitors, is the first line of therapy for low-grade tumors and may cause complete tumor regression. High-grade tumors likely originate from low-grade tumors that were not treated or represented treatment failures. Radiographically, most low-grade MALT lymphomas may show superficial spreading lesions with mucosal nodularity, shallow ulcerations, and mild fold thickening on barium studies. High-grade tumors are associated with formation of masses or marked wall thickening.
 >
 > > [!quote]- References
@@ -108,7 +114,9 @@ questions: 24
 > - **C.** The findings are likely benign, but the patient should undergo endoscopy with biopsy, and colonoscopy should be considered.
 > - **D.** The findings are likely benign, but endoscopy with polypectomy is still warranted.
 
-> [!success]- Answer: C. The findings are likely benign, but the patient should undergo endoscopy with biopsy, and colonoscopy should be considered.
+> [!success]- Show answer
+> **Answer: C. The findings are likely benign, but the patient should undergo endoscopy with biopsy, and colonoscopy should be considered.**
+>
 > On this double-contrast UGI examination, multiple small sessile polyps are present in the stomach. Most gastric polyps are benign, the two most common types being hyperplastic and fundic gland polyps (FGPs). Hyperplastic polyps were formerly the most common type of gastric polyp, and they remain so in countries where H. pylori infection is prevalent. In western countries, where H. pylori infection is decreasing and there is widespread use of PPIs, FGPs are now the most common type of gastric polyp, accounting for 50% to 70% of all gastric polyps found on endoscopy. There is a negative correlation between FGPs and H. pylori infection: H. pylori infection is rarely seen in the presence of FGPs, and FGPs regress with the onset of H. pylori infection. Hyperplastic polyps are a response to chronic inflammation, and there is an increased risk for a synchronous gastric cancer when atrophic gastritis is present. For this reason, even though small sessile polyps are statistically highly likely benign, endoscopy is still warranted to evaluate for separate cancers. FGPs are most commonly sporadic but are also seen in up to 84% of patients with familial adenomatous polyposis (FAP). Sporadic FGPs have a very low or no malignant potentiation. When associated with FAP, the FGPs are more commonly multiple and present at younger age. FGPs associated with FAP may have an increased incidence of dysplasia but still remain very low risk for malignant transformation. If >20 FGPs are present and if the patient is under the age of 40, these patients should undergo testing including screening colonoscopy for FAP syndrome. (Answer D is not incorrect, but Answer C is a better choice in this young patient).
 >
 > > [!quote]- References
@@ -130,7 +138,9 @@ questions: 24
 > - **C.** The findings are possibly malignant and endoscopy with polypectomy warranted.
 > - **D.** The findings are possibly malignant and endoscopy with polypectomy recommended, and screening colonoscopy should be considered.
 
-> [!success]- Answer: D. The findings are possibly malignant and endoscopy with polypectomy recommended, and screening colonoscopy should be considered.
+> [!success]- Show answer
+> **Answer: D. The findings are possibly malignant and endoscopy with polypectomy recommended, and screening colonoscopy should be considered.**
+>
 > Several polyps are demonstrated on this double-contrast UGI examination including a large pedunculated polyp. The presence of a stalk can be inferred on this en face view due to an inner ring (Mexican hat sign). On the right image, a nodular fold is outlined in a pool of barium.
 >
 > ![[CR GI 2-4 ans.jpg]]
@@ -158,7 +168,9 @@ questions: 24
 > - **C.** Lymphoma
 > - **D.** Gastrointestinal stromal tumor
 
-> [!success]- Answer A: D. Gastrointestinal stromal tumor
+> [!success]- Show answer (part A)
+> **Answer: D. Gastrointestinal stromal tumor**
+>
 > The CT scan demonstrates a mass centered in the gastric body wall with an endoluminal component that has a large ulceration, likely the cause of the bleeding. The mass also has a large exophytic component extending inferiorly. Gastrointestinal stromal tumors (GIST) are the most common mesenchymal tumor of the gastrointestinal tract. They are defined by the positive immunoreactivity to CD117 (KIT, a tyrosine kinase growth factor receptor). Other mesenchymal tumors are not positive or may be weakly positive for CD117. Ulcerations are common, seen in 50% of GIST. The exophytic growth pattern is also common. The tumors have a tendency to hemorrhage. Enhancement tends to be heterogeneous, but more pronounced peripherally. Aside from the immunohistochemistry marker, no lymphadenopathy is seen that might be associated with lymphoma or adenocarcinoma.
 
 > [!question] Part B
@@ -169,7 +181,9 @@ questions: 24
 > - **C.** Degree of enhancement
 > - **D.** Adjacent mesenteric fat stranding
 
-> [!success]- Answer B: A. Size
+> [!success]- Show answer (part B)
+> **Answer: A. Size**
+>
 > The malignant potential for GIST is based upon size and mitotic rate. Tumors <5 cm in diameter with five or fewer mitoses per 50 consecutive high-power fields (HPFs) have a very low risk for malignant behavior. Tumors greater than 10 cm with more than five mitoses per HPF are considered to be at high risk. Tumors that fall in between these categories are of uncertain or intermediate risk. The risk of malignant potential is also related to location. In the small intestine, a GIST may have a more aggressive behavior compared to a tumor of the same size in the stomach.
 
 > [!question] Part C
@@ -180,7 +194,9 @@ questions: 24
 > - **C.** Lymph nodes
 > - **D.** Brain
 
-> [!success]- Answer C: A. Liver
+> [!success]- Show answer (part C)
+> **Answer: A. Liver**
+>
 > GIST most commonly metastasize to the liver and intra-abdominally within the peritoneal cavity. Lymph node metastases are rare, and lymph node dissections are not performed routinely at resection. Lung and brain metastases are unusual as well. With the treatment of liver metastases with tyrosine kinase inhibitor therapy, the metastases may become almost completely cystic.
 >
 > > [!quote]- References
@@ -202,7 +218,9 @@ questions: 24
 > - **C.** The ulcer appears malignant because it is located in the body of the stomach.
 > - **D.** The ulcer is indeterminate and has no features suggestive of a benign or malignant nature.
 
-> [!success]- Answer: A. The ulcer appears benign because it extends beyond the expected lumen of the
+> [!success]- Show answer
+> **Answer: A. The ulcer appears benign because it extends beyond the expected lumen of the**
+>
 > The UGI study demonstrates an ulcer crater along the lesser curvature of the stomach. This ulcer extends beyond the expected lumen of the stomach, has no associated mass, and is consistent with a benign ulcer. Additional features favoring a benign nature include its regular ovoid shape, folds radiating to the edge of the crater, and smooth ulcer collar. Benign ulcers are more common in the antrum and lesser curvature, but location in the stomach is not a reliable indicator of benignity versus malignancy. Duodenal ulcers are almost invariably benign.
 >
 > ![[CR GI 2-6 ans.jpg]]
@@ -230,7 +248,9 @@ questions: 24
 > - **C.** Gastric erosions are most commonly located in the stomach fundus.
 > - **D.** Gastric erosions are nonspecific and may be seen with a number of different etiologies.
 
-> [!success]- Answer: D. Gastric erosions are nonspecific and may be seen with a number of different etiologies.
+> [!success]- Show answer
+> **Answer: D. Gastric erosions are nonspecific and may be seen with a number of different etiologies.**
+>
 > The upper GI demonstrates multiple small collections of barium that are surrounded by a lucent halo of edema. These are best seen with double-contrast technique, although they may be seen on single-contrast examinations with the use of compression. Gastric erosions are most commonly seen in the antrum and have a tendency to line up along folds. Gastric erosions are a nonspecific finding and may be seen in gastritis from a number of different etiologies. NSAIDs are the most common cause. Other causes include alcohol, stress, trauma, burns, viral or fungal infections, and Crohn disease. H. pylori infection causes gastritis with a number of radiographic features, of which thickened or polypoid folds are found to be the most commonly demonstrated feature.
 >
 > > [!quote]- References
@@ -254,7 +274,9 @@ questions: 24
 > - **C.** Gastric lymphoma
 > - **D.** Zollinger-Ellison syndrome
 
-> [!success]- Answer A: A. Helicobacter pylori gastritis
+> [!success]- Show answer (part A)
+> **Answer: A. Helicobacter pylori gastritis**
+>
 > Contrast-enhanced CT images through the stomach demonstrate marked gastric fold thickening, which predominantly involves the gastric fundus and body. The gastric antrum appears relatively spared. The differential diagnosis for gastric fold thickening includes H. pylori gastritis (common), or other uncommon entities including Ménétrier disease, gastric lymphoma, and Zollinger-Ellison syndrome. The urea breath test is a simple and highly accurate method for clinical assessment of H. pylori infection. Ingested urea that is labeled with carbon isotopes is rapidly converted to carbon dioxide due to the presence of urease in H. pylori species, which is subsequently exhaled by the patient in their breath and easily detected. Reported sensitivity and specificity values for the urea breath test both exceed 95%.
 >
 > > [!quote]- References
@@ -268,7 +290,9 @@ questions: 24
 > - **C.** H. pylori gastritis is readily distinguished from Ménétrier disease on upper GI studies.
 > - **D.** H. pylori gastritis is an indolent process with little long-term significance.
 
-> [!success]- Answer B: B. H. pylori infection is frequently encountered in patients with gastric and duodenal ulcers.
+> [!success]- Show answer (part B)
+> **Answer: B. H. pylori infection is frequently encountered in patients with gastric and duodenal ulcers.**
+>
 > H. pylori is a common gram-negative bacillus in westernized populations, estimated to occur in >50% of patients over the age of 50 years. It is the most common cause of chronic gastritis, and its presence can be documented in most cases of gastric and duodenal ulcers. H. pylori gastritis is the number one cause of gastric fold thickening, which can be either diffuse or localized. The degree of gastric fold thickening is often mild to moderate. However, marked fold thickening can be seen and overlaps with other entities that result in giant gastric folds such as Ménétrier disease and Zollinger-Ellison syndrome. While H. pylori gastritis can result in localized symptoms of epigastric pain and dyspepsia, it is also an important causative factor in the development of gastric carcinoma and gastric lymphoma.
 >
 > > [!quote]- References
@@ -292,7 +316,9 @@ questions: 24
 > - **C.** Gastric lymphoma
 > - **D.** Zollinger-Ellison syndrome
 
-> [!success]- Answer A: D. Zollinger-Ellison syndrome
+> [!success]- Show answer (part A)
+> **Answer: D. Zollinger-Ellison syndrome**
+>
 > Axial and sagittal contrast-enhanced CT images (top left and right) demonstrate marked gastric fold thickening in the gastric fundus and body. There is an enlarged node near the pancreatic head (arrow, bottom left). Axial SPECT image from the In-111 octreotide scan demonstrates a focus of avid tracer uptake in the right abdomen, corresponding to the enlarged node. The imaging features are compatible with Zollinger-Ellison syndrome (ZES). ZES is a rare condition associated with an autonomous gastrin-producing neuroendocrine tumor, typically found in the pancreas or duodenum. They are frequently multiple and often extrapancreatic in location. Laboratory tests often reveal elevated serum gastrin levels. This results in gastric hyperchlorhydria and can lead to ulcer disease in affected patients. Gastrinomas are malignant in over 50% of cases. Approximately 25% of patients will have multiple endocrine neoplasia type I. From an imaging standpoint, traditional cross-sectional techniques such as CT and MRI are less effective than somatostatin receptor scintigraphy for identification of the primary tumor and metastatic foci.
 >
 > > [!quote]- References
@@ -308,7 +334,9 @@ questions: 24
 > - **C.** Junction of cystic duct and common bile duct
 > - **D.** Right portal vein
 
-> [!success]- Answer B: C. Junction of cystic duct and common bile duct
+> [!success]- Show answer (part B)
+> **Answer: C. Junction of cystic duct and common bile duct**
+>
 > The gastrinoma triangle is an important surgical space for patients with suspected gastrinomas, as most surgically apparent and visually occult gastrin-producing neoplasms occur in this space. The triangle is bounded medially by the pancreatic neck and body junction. The inferior margin is bounded by the junction of the second and third portions of the duodenal sweep. The superior margin is bounded by the junction of the cystic duct and common bile duct.
 >
 > > [!quote]- References
@@ -342,7 +370,9 @@ questions: 24
 > - **C.** Perforated duodenal ulcer
 > - **D.** Duodenal hematoma
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > 1.D 2.B 3.A 4.C A. Gastric carcinoma involving the antrum and duodenal bulb B. Adult hypertrophic pyloric stenosis C. Perforated duodenal ulcer D. Duodenal hematoma
 >
 > In the adult, gastric outlet obstruction may be caused by a variety of neoplastic, inflammatory, posttraumatic conditions. Congenital abnormalities, not included here such as duodenal atresia and annular pancreas, are additional causes that may present earlier in life. Case 1: The CT demonstrates gastric distention and an ovoid circumscribed structure adjacent to the horizontal portion of the duodenum with mildly hyperdense contents consistent with a hematoma. These may be due to lap-belt injuries or other iatrogenic causes, as in this case with an ERCP.
@@ -380,7 +410,9 @@ questions: 24
 > - **C.** Intraluminal band erosion
 > - **D.** Normal appearance
 
-> [!success]- Answer: A. Gastric band slippage
+> [!success]- Show answer
+> **Answer: A. Gastric band slippage**
+>
 > Scout image from upper GI study (figure on left) demonstrates a gastric band projecting over the epigastrium with a shallow, horizontal position. The band has a slightly circular/O-shaped appearance on this frontal view, rather than a rectangular appearance. Fluoroscopic spot image from upper GI study (figure on right) demonstrates gastric prolapse with pouch dilation above the gastric band and near-complete outlet obstruction at the level of the band itself. There are no signs of perforation (extraluminal contrast or gas), and the band appears to be extrinsic to the gastric lumen. The laparoscopic gastric band procedure has become a popular type of bariatric surgery where a small band is placed approximately 2 cm below the gastroesophageal junction to create a small restrictive gastric pouch. The band may be adjusted through saline injection or withdrawal from the band via a subcutaneous port. Typically, the band is seen in near profile when viewed on a frontal radiograph of the abdomen. Slippage of the band will result in an oblique projection of the band, resembling an O-ring or circular shape. A j angle can be calculated by assessing the angle between the long axis of the band and the vertical axis of the spine (orientation of the spinous processes). Normal values should range between 4 and 58 degrees. The calculated j angle for this patient is 88 degrees (see figure below). A change in band orientation on comparison studies is an additional valuable clue for assessing band slippage.
 >
 > ![[CR GI 2-12 ans.jpg]]
@@ -410,7 +442,9 @@ questions: 24
 > - **C.** Gastrocolic fistula
 > - **D.** Gastric obstruction
 
-> [!success]- Answer: B. Staple line leak
+> [!success]- Show answer
+> **Answer: B. Staple line leak**
+>
 > Fluoroscopic spot images from single-contrast upper GI study demonstrate abnormal contrast accumulating around the proximal margin of the gastric sleeve, compatible with a staple line leak (arrows). Opacification of a surgical drain is seen in the figure on the right. No opacification of the colon is seen, and there is no gastric obstruction with filling of the small bowel shown.
 >
 > ![[CR GI 2-13 ans.jpg]]
@@ -438,7 +472,9 @@ questions: 24
 > - **C.** Gastrogastric fistula
 > - **D.** Efferent limb obstruction
 
-> [!success]- Answer: C. Gastrogastric fistula
+> [!success]- Show answer
+> **Answer: C. Gastrogastric fistula**
+>
 > Fluoroscopic spot images from single-contrast upper GI study demonstrate postoperative changes compatible with Roux-en-Y gastric bypass surgery. There is prompt opacification of the gastric pouch in the figure on the left, along with opacification of the efferent limb of the gastrojejunostomy and simultaneous opacification of the excluded stomach, which progressively fills in the figure on the right. In Roux-en-Y gastric bypass surgery, a small gastric pouch is divided from the remainder of the stomach and drained via a gastrojejunostomy limb to create a restrictive bariatric effect. The gastric remnant remains in situ and drains through the normal anatomic route, including duodenal C-loop and proximal jejunum. After surgery, contrast should normally pass from the esophagus through the gastric pouch and into the efferent limb of the gastrojejunostomy. The gastric remnant should not opacify during ingestion of contrast material, although it may opacify in a delayed fashion due to retrograde flow through the afferent limb at the Roux insertion/jejunojejunostomy. A gastrogastric fistula may occur as a result of gastric pouch staple line dehiscence (such as from pouch overdistention, infection, or ischemia) with organization and communication of the leak to the excluded stomach. Patients may present with poor postoperative weight loss due to diminished restrictive effect of the fistulized gastric pouch.
 >
 > > [!quote]- References
@@ -460,7 +496,9 @@ questions: 24
 > - **C.** Borchardt hernia
 > - **D.** Bochdalek hernia
 
-> [!success]- Answer: A. Organoaxial rotation
+> [!success]- Show answer
+> **Answer: A. Organoaxial rotation**
+>
 > On this patient’s upper GI study, the stomach is located entirely within the chest. There is organoaxial rotation of the stomach and moderately gastric distention suggesting a partial obstruction. There is progression of barium through the pylorus however. Abnormal rotation of the stomach may occur in two major forms: organoaxial and mesenteroaxial. With organoaxial rotation, the more common variant, the stomach rotates along its long axis with the greater curvature located cephalad to the lesser curvature as in this case. With a mesenteroaxial rotation, the stomach rotates along its short axis, with the antrum displaced above the gastroesophageal junction. Organoaxial rotation is often associated with a paraesophageal hernia or traumatic diaphragmatic defect. If the stomach rotates more than 180 degrees, a closed-loop obstruction results and is called a volvulus. The term “volvulus” is commonly used to describe the abnormal rotation but probably should be reserved for those cases that result in an obstruction. The clinical triad of a complete volvulus with sudden epigastric pain, intractable nonproductive retching, and inability to pass a nasogastric tube is known as the Borchardt triad. Complete gastric volvulus is a surgical emergency, with the stomach at risk for ischemia and perforation if the volvulus is not repaired. There is less risk for a complete volvulus with the organoaxial compared to the mesenteroaxial variant. A Bochdalek hernia is a congenital diaphragmatic hernia that is located in the left posterior chest, not centrally positioned as this hernia.
 >
 > > [!quote]- References
@@ -482,7 +520,9 @@ questions: 24
 > - **C.** Eosinophilic gastroenteritis
 > - **D.** Pancreatitis
 
-> [!success]- Answer: B. Crohn disease
+> [!success]- Show answer
+> **Answer: B. Crohn disease**
+>
 > The upper GI demonstrates narrowing and deformity of the duodenal C-loop with thickened or effaced folds. The gastric antrum appears slightly coned as well. The small bowel follow-through demonstrates additional segments of small bowel abnormality, including marked narrowing at the terminal ileum with a “string sign” (arrow) and redundancy of portions of the small bowel wall with pseudosacculations (arrowheads).
 >
 > ![[CR GI 2-16 ans.jpg]]
@@ -508,7 +548,9 @@ questions: 24
 > - **C.** Admit to medicine service for observation
 > - **D.** Obtain surgical consultation for urgent operation
 
-> [!success]- Answer: D. Obtain surgical consultation for urgent operation
+> [!success]- Show answer
+> **Answer: D. Obtain surgical consultation for urgent operation**
+>
 > Fluoroscopic spot images demonstrate contrast flowing into the proximal gastric body, which is located below the diaphragm (image on left) and subsequently filling a large paraesophageal hernia that contains the distal gastric body and much of the antrum (image on right). The herniated stomach has rotated along the gastric short axis, with the pylorus now situated near the gastric fundus and the antrum above the level of the gastroesophageal (GE) junction. There is little passage of contrast through the pylorus into the duodenum. The clinical and imaging features in this patient with acute onset of vomiting are diagnostic of gastric volvulus with acute obstruction. Paraesophageal hernias are at risk for development of volvulus, which can result in gastric ischemia, necrosis, and perforation if left untreated. Although some patients with paraesophageal hernias may by asymptomatic or have intermittent mild symptoms, patients with progressive symptoms or acute obstruction require emergent surgery. Below is an example of a paraesophageal hernia with mesenteroaxial rotation (note the cephalad antral position relative to the GE junction) without complete obstruction.
 >
 > ![[CR GI 2-17 ans.jpg]]
@@ -534,7 +576,9 @@ questions: 24
 > - **C.** Large paraesophageal hernia with gastric ischemia and perforation
 > - **D.** Achalasia with perforation
 
-> [!success]- Answer: C. Large paraesophageal hernia with gastric ischemia and perforation
+> [!success]- Show answer
+> **Answer: C. Large paraesophageal hernia with gastric ischemia and perforation**
+>
 > The CT study demonstrates distention of the stomach within a large paraesophageal hernia (note the nasogastric tube in the intact nondilated esophagus posterior to the hernia). There is pneumatosis in the gastric wall. In the abdomen, there is intraperitoneal free air and branching, peripheral gas within the liver consistent with portal venous gas. Absent another cause for gastric ischemia, the likely etiology in this patient is antecedent incarceration of the paraesophageal hernia. Prior reports cited high lethal complication rates for paraesophageal hernias as well as high operative mortality rates for emergent repair (56% in one series). Because of these reports, the prevailing recommendation has traditionally been for elective repair of most paraesophageal hernias, even if patients are asymptomatic. More recent series have suggested that both the rates of complications of unrepaired hernias and the surgical mortality have been overestimated and that repair may be more selectively offered to patients who are symptomatic.
 >
 > > [!quote]- References
@@ -556,7 +600,9 @@ questions: 24
 > - **C.** Slipped fundoplication
 > - **D.** Gastric fundal ulcer
 
-> [!success]- Answer: B. Gastric diverticulum
+> [!success]- Show answer
+> **Answer: B. Gastric diverticulum**
+>
 > There is a large barium and gas-containing structure extending posteriorly from the gastric fundus below the diaphragm. This is the typical location for a gastric diverticulum. This originates from the stomach, not the esophagus as would be expected for an epiphrenic diverticulum. This diverticulum is smoothly marginated and lined with normal-appearing mucosa, distinguishing it from a giant ulcer. The neck of the diverticulum is oriented in the vertical plane, orthogonal to the expected plane of a fundoplication impression. Fundal diverticula are congenital true diverticula containing all wall layers. These are rare and present in 0.12% of patients on a large series of abdominal CTs. These are most commonly asymptomatic, although they may trap gastric contents, ulcerate, or rarely torse. The other described location of gastric diverticula is in the antrum; these are acquired pulsion-type outpouchings and are pseudodiverticula not containing all layers of the gastric wall.
 >
 > > [!quote]- References
@@ -578,7 +624,9 @@ questions: 24
 > - **C.** Lymphoma
 > - **D.** Ectopic pancreatic rest
 
-> [!success]- Answer: D. Ectopic pancreatic rest
+> [!success]- Show answer
+> **Answer: D. Ectopic pancreatic rest**
+>
 > The finding on the upper GI examination is an approximately 2-cm smooth submucosal mass in the gastric antrum containing a central collection of barium. This lesion with a target appearance is most likely an ectopic pancreatic rest. As a solitary lesion in a young patient, lymphoma and metastases would be unlikely. While a solitary GIST is a more common submucosal mass, lesions of this size do not typically ulcerate. Pancreatic rests are uncommon, reported as present in up to 0.21% at autopsy. They are most commonly located in the gastric antrum within 6 cm of the pylorus, with the duodenum the next most common site. A rudimentary duct forms a central umbilication in 50% of lesions. Pancreatic rests are usually asymptomatic, but they can develop pancreatitis and consequent gastric outlet obstruction, and there are rare reports of carcinoma arising from the rest.
 >
 > > [!quote]- References
@@ -600,7 +648,9 @@ questions: 24
 > - **C.** PET scan
 > - **D.** Gastric emptying study
 
-> [!success]- Answer: A. Endoscopic evaluation
+> [!success]- Show answer
+> **Answer: A. Endoscopic evaluation**
+>
 > The CT demonstrates a stomach distended with a cast of mottled density material surrounded by a rim of oral contrast, which does not mix with the central material suggesting a bezoar. Upon questioning, the patient admitted to a 7-year history of eating her hair. Hair is not digestible in the gastrointestinal tract and will accumulate in the stomach. Endoscopy should be the next step in the evaluation to confirm that the material is not an ordinary ingested food and to attempt the removal of the material. Ultimately however, most patients require a surgical removal of the bezoar. Rapunzel syndrome refers to the condition of ingesting hair (trichophagia), often associated with a hair-pulling impulse control disorder (trichotillomania). The resulting trichobezoar consists of the large gastric portion and a long tail extending into the small bowel and possibly the right colon. The other most common type of bezoar is known as a phytobezoar, composed of vegetable and fruit material (commonly persimmons). These may pass into the small bowel and cause obstruction. CT is the ideal method of imaging bezoars, assessing for degree of obstruction, and identifying possible multiple bezoars.
 >
 > > [!quote]- References
@@ -622,7 +672,9 @@ questions: 24
 > - **C.** Small bowel obstruction with dilated common enteric channel
 > - **D.** Adynamic ileus
 
-> [!success]- Answer: B. Small bowel obstruction with dilated biliopancreatic limb
+> [!success]- Show answer
+> **Answer: B. Small bowel obstruction with dilated biliopancreatic limb**
+>
 > Coronal reformatted images from contrast-enhanced CT demonstrate marked distention of the excluded stomach, duodenal C-loop, and proximal small bowel. The dilation extends to a staple line in the left lower quadrant in the figure on the right. The gastric pouch, Roux limb, and distal small bowel are all nondilated, with oral contrast material seen in these segments. The imaging features are compatible with small bowel obstruction involving the biliopancreatic limb. Small bowel obstructions (SBO) can affect various segments of the bowel after Roux-en-Y gastric bypass surgery, including the alimentary limb (Roux limb exiting the gastrojejunostomy), the biliopancreatic limb that drains the gastric remnant along with pancreatic and biliary systems, and the common enteric channel downstream from the Roux-en-Y jejunojejunostomy. An SBO with involvement of the biliopancreatic limb is a closed loop obstruction that occurs in close proximity to the jejunojejunostomy. Although the incidence of these types of SBO is low (estimated to be 0.3% to 2.3%), such obstructions are at increased risk for perforation and merit prompt surgical intervention. The diagnosis is more easily made by CT than by fluoroscopy as the biliopancreatic limb will be dilated and fluid-filled, contrasting with the normal-sized and contrast-opacified alimentary limb and common channel.
 >
 > > [!quote]- References
@@ -644,7 +696,9 @@ questions: 24
 > - **C.** Duodenal ulcer
 > - **D.** Duodenal intraluminal diverticulum
 
-> [!success]- Answer: D. Duodenal intraluminal diverticulum
+> [!success]- Show answer
+> **Answer: D. Duodenal intraluminal diverticulum**
+>
 > Fluoroscopic spot image from upper GI study (Figure 14) demonstrates a barium-filled sac within the lumen of the second and third portions of the duodenum, bounded by a thin radiolucent curvilinear line. This is a duodenal windsock sign and compatible with an intraluminal duodenal diverticulum. An intraluminal duodenal diverticulum is a rare congenital anomaly due to failure of normal recanalization of the duodenal lumen during embryogenesis. As a result, a thin web or diaphragm remains in the lumen and elongates slowly over time with continued intestinal peristalsis. The diverticulum can be eccentrically attached to the duodenal wall or circumferentially attached in which case a small diverticular hole must be present to prevent duodenal obstruction. Patients generally present in third decade of life with epigastric pain and vomiting. Complete duodenal obstruction can occur if the orifice is occluded by food debris. Pancreatitis, cholangitis, and ulcer disease have all been reported as rare complications. Treatment is increasingly performed via endoscopy, although surgical techniques can also be applied.
 >
 > > [!quote]- References
@@ -666,7 +720,9 @@ questions: 24
 > - **C.** Ovarian mucinous cystadenocarcinoma
 > - **D.** Lymphoma
 
-> [!success]- Answer: B. Malignant peripheral nerve sheath tumor
+> [!success]- Show answer
+> **Answer: B. Malignant peripheral nerve sheath tumor**
+>
 > This patient has a malignant peripheral nerve sheath tumor (MPNST) in the setting of neurofibromatosis type I (NF-1), also known as von Recklinghausen disease. There is a large complex necrotic mass with a thickened irregular wall representing the MPNST, which likely arose within a plexiform neurofibroma in the mesentery. The patient’s numerous sessile and pedunculated skin nodules (arrows) represent dermal neurofibromas. These may be mistaken for pulmonary nodules on a chest radiograph. Other abdominal malignancies in the setting of NF-1 are also possible but less common and include a malignant gastrointestinal stromal tumor (GIST) or paraganglioma.
 >
 > ![[CR GI 10-8 ans.jpg]]

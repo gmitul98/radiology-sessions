@@ -12,7 +12,7 @@ questions: 7
 **7 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 7
 > - **C.** Carotid space
 > - **D.** Parotid space
 
-> [!success]- Answer: A. Masticator space
+> [!success]- Show answer
+> **Answer: A. Masticator space**
+>
 > Masticator space.
 >
 > ![[CR NEURO 13-4 ans.jpg]]
@@ -60,7 +62,9 @@ questions: 7
 > - **C.** Parotid space
 > - **D.** Pharyngeal mucosal space
 
-> [!success]- Answer: B. Post-styloid parapharyngeal space or carotid space
+> [!success]- Show answer
+> **Answer: B. Post-styloid parapharyngeal space or carotid space**
+>
 > Post-styloid parapharyngeal space or carotid space.
 >
 > ![[CR NEURO 13-15 ans.jpg]]
@@ -88,7 +92,9 @@ questions: 7
 > - **C.** Masticator space
 > - **D.** Pharyngeal mucosal space
 
-> [!success]- Answer: A. Pre-styloid parapharyngeal space
+> [!success]- Show answer
+> **Answer: A. Pre-styloid parapharyngeal space**
+>
 > Pre-styloid parapharyngeal space.
 >
 > ![[CR NEURO 13-16 ans.jpg]]
@@ -113,7 +119,9 @@ questions: 7
 > - **C.** Separated from post styloid space by the alar fascia
 > - **D.** Contains branches of the vagus nerve
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Pre-contrast T1-weighted images are the most accurate sequence to evaluate for the presence of fat surrounding the lesion.
 >
 > Discussion: Please refer to Answer 16.
@@ -142,7 +150,9 @@ questions: 7
 > - **C.** Pigmented villonodular synovitis
 > - **D.** Synovial chondromatosis
 
-> [!success]- Answer: C. Pigmented villonodular synovitis
+> [!success]- Show answer
+> **Answer: C. Pigmented villonodular synovitis**
+>
 > Pigmented villonodular synovitis. Pigmented villonodular synovitis (PVNS) of the temporomandibular joint. The other three choices are in the differential but less likely based on imaging.
 >
 > ![[CR NEURO 17-14 ans.jpg]]
@@ -184,7 +194,9 @@ questions: 7
 > - **C.** Glomus jugulare
 > - **D.** Glomus tympanicum
 
-> [!success]- Answer: C. Glomus jugulare
+> [!success]- Show answer
+> **Answer: C. Glomus jugulare**
+>
 > Glomus jugulare.
 
 - [ ] Done
@@ -201,7 +213,9 @@ questions: 7
 > - **C.** Facial
 > - **D.** Ascending pharyngeal
 
-> [!success]- Answer: D. Ascending pharyngeal
+> [!success]- Show answer
+> **Answer: D. Ascending pharyngeal**
+>
 > Ascending pharyngeal.
 >
 > ![[CR NEURO 18-9 ans.jpg]]

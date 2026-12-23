@@ -12,7 +12,7 @@ questions: 7
 **7 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 7
 > - **C.** Epidural hematoma
 > - **D.** Epidural metastasis
 
-> [!success]- Answer A: C. Epidural hematoma
+> [!success]- Show answer (part A)
+> **Answer: C. Epidural hematoma**
+>
 > Epidural hematoma.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 7
 > - **C.** Deep cerebral veins
 > - **D.** Emissary veins
 
-> [!success]- Answer B: A. Dural venous sinus
+> [!success]- Show answer (part B)
+> **Answer: A. Dural venous sinus**
+>
 > Dural venous sinus.
 >
 > ![[CR NEURO 4-1b ans.jpg]]
@@ -75,7 +79,9 @@ questions: 7
 > - **C.** Multifocal embolic infarcts
 > - **D.** Septic emboli with abscess
 
-> [!success]- Answer A: B. Hemorrhagic contusions
+> [!success]- Show answer (part A)
+> **Answer: B. Hemorrhagic contusions**
+>
 > Hemorrhagic contusions. Location (anteroinferior frontal lobes and lateral temporal lobe) and associated hemorrhage are typical for traumatic hemorrhagic contusions.
 
 > [!question] Part B
@@ -86,7 +92,9 @@ questions: 7
 > - **C.** Caused by shear injury.
 > - **D.** CT is more sensitive than MRI for detection of these abnormalities.
 
-> [!success]- Answer B: A. Commonly enlarge over first 2 days following causative event.
+> [!success]- Show answer (part B)
+> **Answer: A. Commonly enlarge over first 2 days following causative event.**
+>
 > Commonly enlarge over first 2 days following causative event. Though contusions are considered primary injury, increase in number and size is commonly seen within first 48 hours following trauma. These are “brain bruises” resulting from impact of the moving brain against fixed bones/dura. MRI is much more sensitive than CT, especially for small lesions.
 
 > [!question] Part C
@@ -101,7 +109,9 @@ questions: 7
 > - **C.** Leptomeningeal carcinomatosis
 > - **D.** Superficial cortical veins, normal finding
 
-> [!success]- Answer C: A. Subarachnoid hemorrhage
+> [!success]- Show answer (part C)
+> **Answer: A. Subarachnoid hemorrhage**
+>
 > Subarachnoid hemorrhage. The other choices are differential considerations for signal abnormality in subarachnoid space on FLAIR images. But given the presence of contusions, the appearance likely represents subarachnoid hemorrhage.
 >
 > ![[CR NEURO 4-5c ans.jpg]]
@@ -153,7 +163,9 @@ questions: 7
 > - **C.** Multifocal embolic infarcts because of fat embolism
 > - **D.** Hypertensive hemorrhages
 
-> [!success]- Answer A: B. Diffuse axonal injury
+> [!success]- Show answer (part A)
+> **Answer: B. Diffuse axonal injury**
+>
 > Diffuse axonal injury.
 
 > [!question] Part B
@@ -164,7 +176,9 @@ questions: 7
 > - **C.** Thalamus
 > - **D.** Dorsolateral brainstem
 
-> [!success]- Answer B: A. Gray–white interface
+> [!success]- Show answer (part B)
+> **Answer: A. Gray–white interface**
+>
 > Gray–white interface.
 >
 > ![[CR NEURO 4-7b ans.jpg]]
@@ -196,7 +210,9 @@ questions: 7
 > - **C.** Idiopathic intracranial hypertension
 > - **D.** Subdural hematoma
 
-> [!success]- Answer: D. Subdural hematoma
+> [!success]- Show answer
+> **Answer: D. Subdural hematoma**
+>
 > Subdural hematoma. There is a left hemispheric subdural hematoma that is nearly isoattenuating to gray matter.
 >
 > ![[CR NEURO 4-8 ans.jpg]]
@@ -234,7 +250,9 @@ questions: 7
 > - **C.** Normal variant
 > - **D.** Leptomeningeal cyst
 
-> [!success]- Answer A: B. Left squamosal sutural diastases
+> [!success]- Show answer (part A)
+> **Answer: B. Left squamosal sutural diastases**
+>
 > Left squamosal sutural diastases. Comparison to the normal side (image 2) clearly shows diastases of the left squamosal suture. At this age, the suture should have fused; therefore, synostosis is the incorrect choice. There is no leptomeningeal cyst.
 
 > [!question] Part B
@@ -245,7 +263,9 @@ questions: 7
 > - **C.** Leptomeningeal cyst
 > - **D.** Intracranial hypotension
 
-> [!success]- Answer B: A. High risk of venous thrombosis
+> [!success]- Show answer (part B)
+> **Answer: A. High risk of venous thrombosis**
+>
 > High risk of venous thrombosis. These are sutural fractures and can result in a higher risk of dural venous sinus thrombosis. The leptomeningeal cyst formation is seen in children. There is no specific direct association of subarachnoid hemorrhage and intracranial hypotension.
 >
 > ![[CR NEURO 4-13b ans.jpg]]
@@ -293,7 +313,9 @@ questions: 7
 > - **C.** Acute subdural hematomas
 > - **D.** Cortical atrophy
 
-> [!success]- Answer: B. Posttraumatic subdural hygromas
+> [!success]- Show answer
+> **Answer: B. Posttraumatic subdural hygromas**
+>
 > Posttraumatic subdural hygromas. Given history of recent trauma, this most likely is posttraumatic subdural hygroma. This is not a chronic hematoma, as no collection was evident in a scan done 3 days ago. Lack of complexity argue against empyema.
 >
 > ![[CR NEURO 4-14 ans.jpg]]
@@ -333,7 +355,9 @@ questions: 7
 > - **C.** Sphenoid wing meningioma
 > - **D.** Hemorrhagic contusion
 
-> [!success]- Answer A: A. Epidural hematoma
+> [!success]- Show answer (part A)
+> **Answer: A. Epidural hematoma**
+>
 > Epidural hematoma. The location is typical for venous epidural hematoma. Epidural hematoma from middle meningeal artery injury is more posterior and lateral and typically underlies squamous temporal bone. This patient did not have lesion in this location on recent prior to suggest a meningioma. This lenticular morphology favors epidural over subdural location.
 
 > [!question] Part B
@@ -344,7 +368,9 @@ questions: 7
 > - **C.** Conservative management because of typically a benign course
 > - **D.** CT angiogram for assessment of active extravasation
 
-> [!success]- Answer B: C. Conservative management because of typically a benign course
+> [!success]- Show answer (part B)
+> **Answer: C. Conservative management because of typically a benign course**
+>
 > Conservative management because of typically a benign course. Benign course is typical. Expansion and surgical evacuation are rare occurrences. For any type of epidural hematoma, a CTA or short interval follow-up are not appropriate choices.
 >
 > ![[CR NEURO 4-15b ans.jpg]]

@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 2
 > - **C.** Paravertebral artery
 > - **D.** Segmental artery
 
-> [!success]- Answer A: A. Artery of Adamkiewicz
+> [!success]- Show answer (part A)
+> **Answer: A. Artery of Adamkiewicz**
+>
 > Artery of Adamkiewicz.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 2
 > - **C.** Can be sacrificed because of redundant blood supply of the cord
 > - **D.** Contributes to the posterior spinal blood supply
 
-> [!success]- Answer B: B. Most commonly arises on the left
+> [!success]- Show answer (part B)
+> **Answer: B. Most commonly arises on the left**
+>
 > Most commonly arises on the left.
 >
 > ![[CR NEURO 19-1b ans.jpg]]
@@ -70,12 +74,15 @@ questions: 2
 >
 > Which structure corresponds to the superior cerebellar artery? A. B. C. D. E. F.
 
-> [!success]- Answer A: B
+> [!success]- Show answer (part A)
+> **Answer: B**
 
 > [!question] Part B
 > Which structure corresponds to the anterior inferior cerebellar artery? A. B. C. D. E. F.
 
-> [!success]- Answer B: D
+> [!success]- Show answer (part B)
+> **Answer: D**
+>
 > ![[CR NEURO 19-2b ans.jpg]]
 >
 > Imaging Findings: AP DSA images from a vertebral injection, which is fully annotated below.

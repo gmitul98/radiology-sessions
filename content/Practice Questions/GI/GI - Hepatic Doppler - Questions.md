@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 2
 > - **C.** Pseudoaneurysm
 > - **D.** Arterioportal fistula
 
-> [!success]- Answer: A. Hepatic artery stenosis
+> [!success]- Show answer
+> **Answer: A. Hepatic artery stenosis**
+>
 > This patient has imaging findings consistent with hepatic artery stenosis (HAS). Spectral Doppler waveform is being recorded in the hepatic artery (white arrow) at the porta hepatis. This is a classic tardus et parvus waveform in the vessel downstream from a stenosis, with delayed arterial upstroke and decreased peak velocity resulting in a low resistive index (RI) of <0.5 (yellow arrow, RI = 0.4). The stenosis is revealed on the selective arteriogram as focal narrowing (black arrow).
 >
 > ![[CR GI 6-45 ans.jpg]]
@@ -56,7 +58,9 @@ questions: 2
 > - **C.** Arterioportal shunting
 > - **D.** Cavernous transformation of the portal vein
 
-> [!success]- Answer: C. Arterioportal shunting
+> [!success]- Show answer
+> **Answer: C. Arterioportal shunting**
+>
 > A prominent arterioportal shunt (fistula) is identified in the cirrhotic liver. Spectral Doppler image is labeled “MPV” and demonstrates hepatofugal flow with reversal of flow in the main portal vein. There is arterialization of portal vein waveform with regular pulsatility, not respiratory variation. Arterial phase CT images demonstrate a serpiginous blush of contrast in the hepatic dome. There is early intense opacification of the right portal vein (arrowhead), following the attenuation of the adjacent right hepatic artery (arrow).
 >
 > ![[CR GI 6-52 ans.jpg]]

@@ -12,7 +12,7 @@ questions: 12
 **12 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 12
 > - **C.** Necrosis within the splenium of corpus callosum
 > - **D.** Hypercellularity within the splenium of corpus callosum
 
-> [!success]- Answer A: A. Restricted diffusion within the splenium of corpus callosum
+> [!success]- Show answer (part A)
+> **Answer: A. Restricted diffusion within the splenium of corpus callosum**
+>
 > Restricted diffusion within the splenium of corpus callosum. There is intense DWI hyperintensity within the splenium of CC with corresponding FLAIR hyperintensity. The degree of DWI hyperintensity is likely not explained by T2 shine through (in practice, this can be confirmed on ADC map, not shown with this image).
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 12
 > - **C.** Korsakoff psychosis
 > - **D.** Marchiafava-Bignami disease (MBD)
 
-> [!success]- Answer B: D. Marchiafava-Bignami disease (MBD)
+> [!success]- Show answer (part B)
+> **Answer: D. Marchiafava-Bignami disease (MBD)**
+>
 > Marchiafava-Bignami disease (MBD). In the provided clinical scenario, this is the most likely diagnosis. Although all the options are also associated with chronic alcoholism and cirrhosis, the imaging manifestations shown here most closely resemble MBD. It is important to note that MBD may coexist with these other entities.
 >
 > ![[CR NEURO 2-11b ans.jpg]]
@@ -74,7 +78,9 @@ questions: 12
 > - **D.** MELAS
 > - **E.** Alexander disease
 
-> [!success]- Answer: B. X-linked adrenoleukodystrophy
+> [!success]- Show answer
+> **Answer: B. X-linked adrenoleukodystrophy**
+>
 > X-linked adrenoleukodystrophy.
 >
 > ![[CR NEURO 6-3 ans.jpg]]
@@ -111,7 +117,9 @@ questions: 12
 > - **D.** MELAS
 > - **E.** Alexander disease
 
-> [!success]- Answer: C. Canavan disease
+> [!success]- Show answer
+> **Answer: C. Canavan disease**
+>
 > Canavan disease.
 >
 > ![[CR NEURO 6-6 ans.jpg]]
@@ -149,7 +157,9 @@ questions: 12
 > - **C.** Renal failure
 > - **D.** Wilson disease
 
-> [!success]- Answer A: D. Wilson disease
+> [!success]- Show answer (part A)
+> **Answer: D. Wilson disease**
+>
 > Wilson disease.
 
 > [!question] Part B
@@ -160,7 +170,9 @@ questions: 12
 > - **C.** Eye
 > - **D.** Kidney
 
-> [!success]- Answer B: C. Eye
+> [!success]- Show answer (part B)
+> **Answer: C. Eye**
+>
 > Eye.
 >
 > ![[CR NEURO 6-7b ans.jpg]]
@@ -194,7 +206,9 @@ questions: 12
 > - **C.** Nonketotic hyperglycemia
 > - **D.** Respiratory acidosis
 
-> [!success]- Answer A: C. Nonketotic hyperglycemia
+> [!success]- Show answer (part A)
+> **Answer: C. Nonketotic hyperglycemia**
+>
 > Nonketotic hyperglycemia. This appearance is not typical for a hypertensive hemorrhage, attenuation is lower for hemorrhage, and morphology is not compatible with a hematoma. There are no corroborating clinical findings to support a hyperammonemic state or substrates for respiratory acidosis.
 
 > [!question] Part B
@@ -205,7 +219,9 @@ questions: 12
 > - **C.** Complete resolution of symptoms
 > - **D.** Progressive neurologic deficit
 
-> [!success]- Answer B: C. Complete resolution of symptoms
+> [!success]- Show answer (part B)
+> **Answer: C. Complete resolution of symptoms**
+>
 > Complete resolution of symptoms. Imaging findings and movement abnormalities resolve with treatment and correction of hyperglycemia. Rarely, imaging findings can persist for a longer time.
 >
 > ![[CR NEURO 8-1b ans.jpg]]
@@ -243,7 +259,9 @@ questions: 12
 > - **C.** Hyperammonemia
 > - **D.** Hyponatremia
 
-> [!success]- Answer A: A. Thiamine deficiency
+> [!success]- Show answer (part A)
+> **Answer: A. Thiamine deficiency**
+>
 > Thiamine deficiency. In the clinical setting of chronic alcoholism and malnutrition, the signal changes shown in the medial thalami, dorsal medulla, and mammillary body are typical for Wernicke encephalopathy because of thiamine deficiency. Another classic location is periaqueductal gray matter not shown in this case.
 
 > [!question] Part B
@@ -254,7 +272,9 @@ questions: 12
 > - **C.** Korsakoff psychosis
 > - **D.** Chronic traumatic encephalopathy
 
-> [!success]- Answer B: C. Korsakoff psychosis
+> [!success]- Show answer (part B)
+> **Answer: C. Korsakoff psychosis**
+>
 > Korsakoff psychosis. In the chronic phase, patients may develop confabulation, amnestic episodes with memory loss, and difficulty learning new information.
 >
 > ![[CR NEURO 8-2b ans.jpg]]
@@ -298,7 +318,9 @@ questions: 12
 > - **C.** Putamen
 > - **D.** Globus pallidus (GP)
 
-> [!success]- Answer A: D. Globus pallidus (GP)
+> [!success]- Show answer (part A)
+> **Answer: D. Globus pallidus (GP)**
+>
 > Globus pallidus (GP). This the most characteristic structure involved with CO poisoning. The clinical history of exposure to fumes in the fire makes this the most likely consideration.
 
 > [!question] Part B
@@ -309,7 +331,9 @@ questions: 12
 > - **C.** Methanol poisoning
 > - **D.** Opioid overdose
 
-> [!success]- Answer B: A. Carbon monoxide poisoning
+> [!success]- Show answer (part B)
+> **Answer: A. Carbon monoxide poisoning**
+>
 > Carbon monoxide poisoning. As explained above, it is the most likely reason for this appearance in the current clinical setting. Nitrous oxide poisoning typically results in neurotoxicity because of vitamin B12 inhibition; the pattern of abnormalities is very similar to vitamin B12 deficiency, such as the presence of dorsal column involvement in the spinal cord. Methanol tends to favor putaminal involvement, and opioid overdose can lead to a pattern similar to hypoxic–ischemic encephalopathy.
 >
 > ![[CR NEURO 8-3b ans.jpg]]
@@ -355,7 +379,9 @@ questions: 12
 > - **C.** Postictal change
 > - **D.** Methanol toxicity
 
-> [!success]- Answer A: D. Methanol toxicity
+> [!success]- Show answer (part A)
+> **Answer: D. Methanol toxicity**
+>
 > Methanol toxicity. Of the available options, the prominent putaminal and white matter involvement is most commonly seen with methanol toxicity.
 
 > [!question] Part B
@@ -366,7 +392,9 @@ questions: 12
 > - **C.** Hippocampus
 > - **D.** Optic nerve
 
-> [!success]- Answer B: D. Optic nerve
+> [!success]- Show answer (part B)
+> **Answer: D. Optic nerve**
+>
 > Optic nerve.
 >
 > ![[CR NEURO 8-4b ans.jpg]]
@@ -406,7 +434,9 @@ questions: 12
 > - **C.** Recent liver transplant
 > - **D.** Recently diagnosed small cell lung cancer
 
-> [!success]- Answer A: C. Recent liver transplant
+> [!success]- Show answer (part A)
+> **Answer: C. Recent liver transplant**
+>
 > Recent liver transplant. The images show central pontine signal changes, typically seen with osmotic demyelination, which may occur in posttransplant setting. Recent upper respiratory tract viral infection history is typically seen with acute disseminated encephalomyelitis (ADEM). The images are not typical for Creutzfeldt-Jakob disease or paraneoplastic limbic encephalitis to suggest options B and D, respectively.
 
 > [!question] Part B
@@ -419,7 +449,9 @@ questions: 12
 > - **C.** Paraneoplastic limbic encephalitis
 > - **D.** Acute disseminated encephalomyelitis
 
-> [!success]- Answer B: B. Osmotic demyelination
+> [!success]- Show answer (part B)
+> **Answer: B. Osmotic demyelination**
+>
 > Osmotic demyelination. It is to be emphasized that although central pontine involvement is typical, extrapontine and mixed central and extrapontine involvement may also be seen with osmotic demyelination, as shown in this companion case.
 >
 > ![[CR NEURO 8-5b ans.jpg]]
@@ -473,7 +505,9 @@ questions: 12
 > - **C.** Limbic encephalitis
 > - **D.** Watershed infarcts
 
-> [!success]- Answer A: B. Acute hyperammonemic encephalopathy
+> [!success]- Show answer (part A)
+> **Answer: B. Acute hyperammonemic encephalopathy**
+>
 > Acute hyperammonemic encephalopathy.
 
 > [!question] Part B
@@ -484,7 +518,9 @@ questions: 12
 > - **C.** Exposure to CO
 > - **D.** Recent cardiac arrest
 
-> [!success]- Answer B: A. GI bleeding
+> [!success]- Show answer (part B)
+> **Answer: A. GI bleeding**
+>
 > GI bleeding.
 >
 > ![[CR NEURO 8-7b ans.jpg]]
@@ -528,7 +564,9 @@ questions: 12
 > - **C.** Hypoxic–ischemic injury
 > - **D.** Hypoglycemic injury
 
-> [!success]- Answer A: D. Hypoglycemic injury
+> [!success]- Show answer (part A)
+> **Answer: D. Hypoglycemic injury**
+>
 > Hypoglycemic injury. This is a case of neonatal hypoglycemic injury. Preferential parieto-occipital cortical involvement is the key imaging feature here. The distribution of abnormality in this case is not entirely typical for hypoxic ischemic injury. Mitochondrial disorder is unlikely to manifest at the time of birth.
 
 > [!question] Part B
@@ -538,7 +576,9 @@ questions: 12
 > - **B.** Shows maternal inheritance with mutations in extranuclear DNA
 > - **C.** Commonly caused by excessive maternal alcohol intake.
 
-> [!success]- Answer B: A. Increased incidence in preterm infants, large for age infants, and infants born to diabetic mothers
+> [!success]- Show answer (part B)
+> **Answer: A. Increased incidence in preterm infants, large for age infants, and infants born to diabetic mothers**
+>
 > Increased incidence in preterm infants, large for age infants, and infants born to diabetic mothers.
 >
 > ![[CR NEURO 8-8b ans.jpg]]
@@ -588,7 +628,9 @@ questions: 12
 > - **C.** Postictal change
 > - **D.** Posterior reversible encephalopathy syndrome (PRES)
 
-> [!success]- Answer: B. Hypoxic–ischemic encephalopathy
+> [!success]- Show answer
+> **Answer: B. Hypoxic–ischemic encephalopathy**
+>
 > Hypoxic–ischemic encephalopathy. Most likely diagnosis given recent history of cardiac arrest s/p CPR. The signal changes seen in the caudate, putamen, and within the scattered foci of the cortical ribbon are most compatible with this diagnosis.
 >
 > ![[CR NEURO 8-9 ans.jpg]]

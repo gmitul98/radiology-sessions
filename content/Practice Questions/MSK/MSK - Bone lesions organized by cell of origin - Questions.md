@@ -12,7 +12,7 @@ questions: 32
 **32 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 32
 > - **C.** Insertion of the semimembranosus tendon
 > - **D.** Origin of the medial head of the gastrocnemius tendon
 
-> [!success]- Answer: D. Origin of the medial head of the gastrocnemius tendon
+> [!success]- Show answer
+> **Answer: D. Origin of the medial head of the gastrocnemius tendon**
+>
 > Periosteal desmoid has many other names, including avulsive cortical irregularity, distal metaphyseal femoral defect, cortical desmoid, and medial supracondylar defect of the femur. The finding is characteristically seen in the posteromedial cortex of the distal end of the femur, adjacent to the medial femoral condyle. It is located at the insertion of the adductor magnus aponeurosis or the origin of the medial head of the gastrocnemius tendon. It is typically seen in patients ages 15 to 20 years and may be a reaction to trauma. On radiographs, it demonstrates a saucer-like lucent defect. It is typically hypointense on T1-weighted MR images and hyperintense on T2-weighted MR images. It is a benign finding, and no further imaging is needed.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 32
 > - **C.** Shoulder girdle
 > - **D.** Upper arms
 
-> [!success]- Answer: B. Sternocleidomastoid
+> [!success]- Show answer
+> **Answer: B. Sternocleidomastoid**
+>
 > Fibrodysplasia ossificans progressiva, also known as myositis ossificans progressiva, is a hereditary disorder leading to mature ossification within soft tissues. This causes osseous bridging between osseous structures. The initial site of osseous bridging is typically the sternocleidomastoid followed by the shoulder girdle, upper arms, spine and pelvis. The pattern of ossification follows that of myositis ossificans in that initially there is a mass with edema distorting the fat planes, followed by ossification over the ensuing weeks and months. The disease is autosomal dominant, and the age of onset is approximately 5 years.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 32
 > - **C.** Spine
 > - **D.** Skull
 
-> [!success]- Answer: B. Lower extremity
+> [!success]- Show answer
+> **Answer: B. Lower extremity**
+>
 > The images of the wrist depict melorheostosis, which has the appearance of dripping candle wax. This is often the result of hyperostosis that is mostly periosteal but may also be endosteal with intramedullary extension. It may also appear as linear intraosseous sclerosis, as rounded osteoma-like foci or sclerosis, or less commonly as soft tissue masses. This may occur in a single bone or in multiple bones in an extremity in a sclerotomal distribution. The most common location is the lower extremity. It may rarely occur in the spine, but it typically spares the skull and facial bones.
 >
 > > [!quote]- References
@@ -90,7 +96,9 @@ questions: 32
 > - **C.** Eccentric location
 > - **D.** Lucent radiographic appearance
 
-> [!success]- Answer: A. Pathologic fracture
+> [!success]- Show answer
+> **Answer: A. Pathologic fracture**
+>
 > Nonossifying fibroma (synonyms: fibroxanthoma, benign fibrous cortical defect) is typically a “do not touch” lesion, but if associated with a pathologic fracture, curettage and bone grafting may be indicated.
 >
 > > [!quote]- References
@@ -112,7 +120,9 @@ questions: 32
 > - **C.** Lymphoma
 > - **D.** Chondroblastoma
 
-> [!success]- Answer: B. Osteofibrous dysplasia
+> [!success]- Show answer
+> **Answer: B. Osteofibrous dysplasia**
+>
 > Osteofibrous dysplasia is a developmental tumor-like, fibroosseous condition with a tendency toward spontaneous regression and without significant residual skeletal deformity. Osteofibrous dysplasia is found, almost exclusively, within the tibial diaphysis and typically involves the anterior cortex. Osseous bowing, osseous enlargement, and intracortical osteolysis with a characteristic adjacent sclerotic band are typically seen on radiographs. From an imaging standpoint, distinction between osteofibrous dysplasia, adamantinoma, and fibrous dysplasia may be challenging; however, they are better differentiated pathologically.
 >
 > > [!quote]- References
@@ -134,7 +144,9 @@ questions: 32
 > - **C.** Osteosarcoma
 > - **D.** Bizarre parosteal osteochondromatous proliferation (BPOP)
 
-> [!success]- Answer: D. Bizarre parosteal osteochondromatous proliferation (BPOP)
+> [!success]- Show answer
+> **Answer: D. Bizarre parosteal osteochondromatous proliferation (BPOP)**
+>
 > This is a biopsy-proven bizarre parosteal osteochondromatous proliferation (BPOP). BPOP, otherwise known as “Nora lesion,” was first described by Dr. Frederick E. Nora et al. in 1983. BPOPs are rare, exophytic growths from osseous cortical surfaces consisting of bone, cartilage, and fibrous tissue. Some studies suggest the etiology of this lesion to be related to a reparative process after periosteal injury, while others point to a benign neoplastic process as its cause. Osteochondromas must demonstrate corticomedullary contiguity. Osteosarcoma and Ewing sarcoma are rare in this location and would have a more aggressive appearance. Myositis ossificans is benign, heterotopic ossification occurring within skeletal muscle, usually within large muscles.
 >
 > > [!quote]- References
@@ -156,7 +168,9 @@ questions: 32
 > - **C.** Peutz Jeghers syndrome
 > - **D.** Maffucci syndrome
 
-> [!success]- Answer: B. Gardner syndrome
+> [!success]- Show answer
+> **Answer: B. Gardner syndrome**
+>
 > The image depicts an osseous lesion of the skull, most consistent with an osteoma. Osteomas commonly involve the skull, paranasal sinuses, and mandible. They are typically asymptomatic, though they may result in hearing, vision, and breathing symptoms depending on their size and location. They are typically benign and require no treatment unless they become symptomatic. Osteomas can be seen in association with Gardner syndrome, an intestinal polyposis syndrome. Peutz Jeghers syndrome is also an intestinal polyposis syndrome, but is not associated with osteomas. Maffucci syndrome and Ollier disease are seen in association with multiple enchondromas of the hand.
 >
 > > [!quote]- References
@@ -178,7 +192,9 @@ questions: 32
 > - **C.** The patient is at a higher risk for osseous skip lesions within the affected bone.
 > - **D.** The patient is at a higher risk for transformation to chondrosarcoma.
 
-> [!success]- Answer: D. The patient is at a higher risk for transformation to chondrosarcoma.
+> [!success]- Show answer
+> **Answer: D. The patient is at a higher risk for transformation to chondrosarcoma.**
+>
 > The images demonstrate multiple osseous lesions in a metaphyseal location, consistent with multiple osteochondromas. This entity is known as hereditary multiple exostoses (HME), which is inherited via an autosomal dominant pattern. Patients with HME have an increased risk of a lesion undergoing malignant degeneration to chondrosarcoma when compared to patients with solitary osteochondromas. Approximately 1% to 3% of patients suffer malignant degeneration.
 >
 > > [!quote]- References
@@ -198,7 +214,9 @@ questions: 32
 > - **C.** Development of a fluid signal intensity bursa overlying the lesion
 > - **D.** Focal lucencies of destruction in the interior of a lesion
 
-> [!success]- Answer: D. Focal lucencies of destruction in the interior of a lesion
+> [!success]- Show answer
+> **Answer: D. Focal lucencies of destruction in the interior of a lesion**
+>
 > There are multiple factors that may suggest a worrisome appearance for malignant transformation of an osteochondroma to a chondrosarcoma. Growth or increased size, in a skeletally mature patient, of a previously unchanged osteochondroma can be an important indicator of malignant transformation. Focal thickening of the cartilage cap of an osteochondroma to >1.5 cm may suggest malignant transformation. Development of focal destruction with lucent foci within the interior of a lesion is a worrisome sign for malignant transformation of an osteochondroma. Development of an irregular or indistinct surface of the lesion is yet another sign of malignant transformation. Development of a fluid signal intensity bursa overlying an osteochondroma, however, is often related to frictional forces between the lesion and the surrounding soft tissues and is not typically associated with malignant transformation.
 >
 > > [!quote]- References
@@ -220,7 +238,9 @@ questions: 32
 > - **C.** The chondromatosis bodies are commonly low on T1 and high on T2.
 > - **D.** The involved synovium does not typically enhance.
 
-> [!success]- Answer: C. The chondromatosis bodies are commonly low on T1 and high on T2.
+> [!success]- Show answer
+> **Answer: C. The chondromatosis bodies are commonly low on T1 and high on T2.**
+>
 > Synovial chondromatosis is a benign disorder characterized by formation of multiple intra-articular nodules composed of hyaline cartilage. It most commonly involves the knee joint, >50% of cases, followed by the elbow, hip and shoulder. 80% of cases have erosions of the adjacent bone, as is seen in the radius in this case. The synovial chondromatosis bodies are most commonly low to intermediate on T1-weighted and hyperintense on T2-weighted MR images. The provided axial and coronal T2-weighted MR images show hyperintense chondromatosis bodies. The synovium typically enhances on contrast-enhanced images. Low signal and blooming artifact are most commonly associated with pigmented villonodular synovitis. Malignant transformation from synovial chondromatosis to chondrosarcoma has been described but is rare.
 >
 > > [!quote]- References
@@ -242,7 +262,9 @@ questions: 32
 > - **C.** Thoracic spine location is more common than the cervical or lumbar spine.
 > - **D.** An intramedullary location is more common than an intracortical location.
 
-> [!success]- Answer: A. The most common long bone to be involved is the femur.
+> [!success]- Show answer
+> **Answer: A. The most common long bone to be involved is the femur.**
+>
 > The image depicts an osteoid osteoma. The most common location is the cortex of long bones. The most common long bone is the femur followed by the tibia; collectively, these account for 60% of cases. Intramedullary location is rare. For intracapsular lesions, the most common location is the femoral neck. In the spine, the most common location is the lumbar spine (59%), followed by the cervical spine, thoracic spine, and sacrum. Patients frequently present with pain that is local and worse at night, which is typically relieved by nonsteroidal anti-inflammatory medications. It occurs in young patients between the ages of 5 and 40 years of age. Image-guided radiofrequency ablation or other forms of thermal ablation are the preferred treatment for osteoid osteoma. Surgical resection is also an option; however, only the lucent nidus needs to be resected. The surrounding sclerosis and periosteal reaction is reactive and does not need to be resected for successful treatment.
 >
 > > [!quote]- References
@@ -264,7 +286,9 @@ questions: 32
 > - **C.** Intramedullary, eccentric
 > - **D.** Intracortical, eccentric
 
-> [!success]- Answer: A. Intramedullary, central
+> [!success]- Show answer
+> **Answer: A. Intramedullary, central**
+>
 > The image depicts a simple bone cyst. These are typically centrally located, intramedullary, geographic lytic lesions, often associated with endosteal scalloping and expansile remodeling. They are most commonly metaphyseal, but can occasionally involve the metadiaphysis related to new bone formation between the lesion and the adjacent physis. They are most commonly seen in the proximal humerus, proximal femur, and proximal tibia in the pediatric population. Pathologic fracture through the lesion is commonly seen, with >50% of patients presenting with a pathologic fracture. This fracture may present as a fallen fragment sign with a small fracture fragment migrating through the fluid-filled cyst to the dependent portion of the lesion.
 >
 > > [!quote]- References
@@ -288,7 +312,9 @@ questions: 32
 > - **C.** Osteochondroma
 > - **D.** Enchondroma
 
-> [!success]- Answer A: D. Enchondroma
+> [!success]- Show answer (part A)
+> **Answer: D. Enchondroma**
+>
 > The lytic lesion depicted in the proximal phalanx is an enchondroma with a pathologic fracture. Management options include observation versus surgical curettage and grafting.
 >
 > > [!quote]- References
@@ -302,7 +328,9 @@ questions: 32
 > - **C.** Surgical curettage and bone grafting
 > - **D.** Digit amputation
 
-> [!success]- Answer B: C. Surgical curettage and bone grafting
+> [!success]- Show answer (part B)
+> **Answer: C. Surgical curettage and bone grafting**
+>
 > In this case, the patient is symptomatic and the lesion has fractured; thus C, surgical curettage and bone grafting, is the best management option. Chemotherapy and amputation are incorrect options as this lesion is benign.
 >
 > > [!quote]- References
@@ -324,7 +352,9 @@ questions: 32
 > - **C.** Liposclerosing myxofibrous tumor
 > - **D.** Langerhans cell histiocytosis
 
-> [!success]- Answer: C. Liposclerosing myxofibrous tumor
+> [!success]- Show answer
+> **Answer: C. Liposclerosing myxofibrous tumor**
+>
 > Liposclerosing myxofibrous tumor is a benign fibro-osseous lesion comprised of a mixture of histologic elements, which may include lipoma, myxoma, myxofibroma, fibroxanthoma, fibrous dysplasia–like features, cyst formation, ischemic ossification, and cartilage. It has a predilection for the intertrochanteric region of the femur. Lesions are often discovered incidentally, but may be related to nonspecific pain or, less commonly, pathologic fracture. Differential considerations include fibrous dysplasia and involuting, intraosseous lipoma. Lymphangioma is a developmental, soft tissue lesion of dilated lymphatic channels. Hemangiopericytoma is a vascular lesion of intermediate malignancy. Langerhans cell histiocytosis is a neoplastic disease primarily of childhood characterized by proliferation of Langerhans cells. Osseous lesions are lytic with radiologic features such as periosteal reaction, endosteal scalloping, cortical breakthrough, and no sclerotic margin.
 >
 > > [!quote]- References
@@ -348,7 +378,9 @@ questions: 32
 > - **C.** Cystic
 > - **D.** Fibrous
 
-> [!success]- Answer A: A. Fat
+> [!success]- Show answer (part A)
+> **Answer: A. Fat**
+>
 > The calcaneal lesion is an intraosseous lipoma, composed primarily of fat. These lesions are often incidental findings, but may be associated with pain. Pathologic fractures are possible but rare. They are most prevalent in the proximal femur but may also occur in other long bones, calcaneus, ilium, and ribs. Lesions are located in the metaphysis more commonly than the diaphysis, with epiphyseal involvement uncommon. Central or ring-like calcification/ossification in a lucent calcaneal lesion is pathognomonic.
 >
 > > [!quote]- References
@@ -362,7 +394,9 @@ questions: 32
 > - **C.** Low-grade malignant
 > - **D.** High-grade malignant
 
-> [!success]- Answer B: A. Benign
+> [!success]- Show answer (part B)
+> **Answer: A. Benign**
+>
 > Intraosseous lipomas are benign lesions and treatment is usually not indicated.
 >
 > > [!quote]- References
@@ -384,7 +418,9 @@ questions: 32
 > - **C.** 25% to 30%
 > - **D.** 50%
 
-> [!success]- Answer A: A. 1%
+> [!success]- Show answer (part A)
+> **Answer: A. 1%**
+>
 > The risk of sarcomatous degeneration of pagetoid bone is approximately 1% in individuals with limited skeletal involvement. Sarcomatous degeneration is characterized by cortical destruction with a soft tissue mass.
 >
 > > [!quote]- References
@@ -398,7 +434,9 @@ questions: 32
 > - **C.** Osteosarcoma
 > - **D.** Malignant fibrous histiocytoma of the bone
 
-> [!success]- Answer B: C. Osteosarcoma
+> [!success]- Show answer (part B)
+> **Answer: C. Osteosarcoma**
+>
 > Osteosarcoma is the most common lesion associated with degeneration, accounting for 50% to 60% of cases. Malignant fibrous histiocytoma/fibrosarcoma (20% to 25%) and chondrosarcoma (10%) are the next most common lesions.
 >
 > > [!quote]- References
@@ -422,7 +460,9 @@ questions: 32
 > - **C.** Malignant fibrous histiocytoma (undifferentiated pleomorphic sarcoma)
 > - **D.** Giant cell tumor
 
-> [!success]- Answer A: B. Chondrosarcoma
+> [!success]- Show answer (part A)
+> **Answer: B. Chondrosarcoma**
+>
 > Chondrosarcoma is a malignant tumor of the bone that produces chondroid matrix, characterized by mineralized rings and arcs as seen on the radiograph. These tumors exhibit a lobulated growth pattern with the lobules classically appearing hyperintense on fluid-sensitive sequences owing to the high water content in the hyaline cartilage.
 >
 > > [!quote]- References
@@ -436,7 +476,9 @@ questions: 32
 > - **C.** Lung
 > - **D.** Lymph nodes
 
-> [!success]- Answer B: C. Lung
+> [!success]- Show answer (part B)
+> **Answer: C. Lung**
+>
 > The lung is the most frequent site of metastatic disease. Other reported locations include the regional lymph nodes, liver, brain, and spine.
 >
 > > [!quote]- References
@@ -450,7 +492,9 @@ questions: 32
 > - **C.** Tibia
 > - **D.** Spine
 
-> [!success]- Answer C: A. Innominate bone
+> [!success]- Show answer (part C)
+> **Answer: A. Innominate bone**
+>
 > Conventional chondrosarcomas occur most frequently in the femur and innominate bone. 10% to 20% of the cases occur in the upper extremity, primarily the proximal humerus. Other less common sites include tibia (5%), ribs (8%), spine (7%), scapula (5%), and sternum (2%).
 >
 > > [!quote]- References
@@ -474,7 +518,9 @@ questions: 32
 > - **C.** Lipoid
 > - **D.** Osseous
 
-> [!success]- Answer A: B. Fibrous
+> [!success]- Show answer (part A)
+> **Answer: B. Fibrous**
+>
 > The lesion in the proximal radius is fibrous dysplasia. Tumor matrix is classified as chondroid, fibrous, or osseous. Fibrous dysplasia may be monostotic or polyostotic (15% to 20%). Typically lesions are located in the diaphysis but may extend into the metaphysis and epiphysis. Radiographic density may span the spectrum from lytic to sclerotic, but most have a ground-glass appearance. Lesions may cause varying degrees of bone expansion and bowing deformities.
 >
 > > [!quote]- References
@@ -488,7 +534,9 @@ questions: 32
 > - **C.** endocrine abnormalities.
 > - **D.** renal agenesis.
 
-> [!success]- Answer B: C. endocrine abnormalities.
+> [!success]- Show answer (part B)
+> **Answer: C. endocrine abnormalities.**
+>
 > McCune-Albright syndrome is characterized by polyostotic fibrous dysplasia, endocrine abnormalities such as precocious puberty and hyperthyroidism, and café au lait skin lesions.
 >
 > > [!quote]- References
@@ -510,7 +558,9 @@ questions: 32
 > - **C.** Osteoblastoma
 > - **D.** Multiple myeloma
 
-> [!success]- Answer: B. Giant bone island
+> [!success]- Show answer
+> **Answer: B. Giant bone island**
+>
 > Bone island or enostosis is a focus of compact bone within the cancellous bone. They are homogeneously dense on radiographs and have a spiculated margin that blends with the adjacent bone. While bone islands are often cold or negative on bone scan, positive findings have been correlated histologically with bone islands. Sclerotic bone metastases are positive or hot on bone scan. Osteoblastomas are rare, benign bone tumors which may be lytic or contain variable amounts of mineralized matrix. They show intense uptake on bone scan. Multiple myeloma is characterized by lytic osseous lesions.
 >
 > > [!quote]- References
@@ -533,7 +583,9 @@ questions: 32
 > - **D.** Osteoblastoma
 > - **E.** Metastasis
 
-> [!success]- Answer: D. Osteoblastoma
+> [!success]- Show answer
+> **Answer: D. Osteoblastoma**
+>
 > Osteoblastomas are bone-producing tumors that most commonly occur in the axial skeleton, but can occur in any bone in the body. They are radiographically highly variable and may be blastic, lytic, or mixed lytic–blastic, but often have a thick peripheral sclerosis similar to osteoid osteoma. The lesions may be well defined, exophytic, or very aggressive in radiographic appearance. Radiographically, the lesion in this case is best described as a metadiaphyseal, eccentric, geographic mixed lytic–blastic lesion with associated periosteal reaction in both the radius and ulna. Coronal CT shows an internal osteoid matrix and the periosteal reaction seen radiographically. Coronal proton density fat-saturated MR image shows prominent surrounding reactive marrow edema-like signal and adjacent soft tissue edema, typical of osteoblastoma. Although the radiographic appearance of osteoid osteoma and osteoblastoma can overlap, the size of this lesion favors osteoblastoma over osteoid osteoma. Chondroblastoma is an epiphyseal lesion that can have chondroid matrix, not osteoid matrix. Similarly, chondrosarcoma has chondroid matrix, not osteoid matrix. Also, the lack of a soft tissue mass component in the presence of prominent surrounding reactive inflammatory change makes chondrosarcoma unlikely. Osseous metastatic disease is overall unusual in children, and the surrounding sclerosis and osteoid matrix would be atypical findings; therefore, E is not the best choice.
 >
 > > [!quote]- References
@@ -556,7 +608,9 @@ questions: 32
 > - **D.** Multiple osteochondromas and enchondromas in the setting of metachondromatosis
 > - **E.** Multiple nonossifying fibromas in the setting of neurofibromatosis type 1
 
-> [!success]- Answer: C. Multiple enchondromas in the setting of Maffucci syndrome
+> [!success]- Show answer
+> **Answer: C. Multiple enchondromas in the setting of Maffucci syndrome**
+>
 > The imaging findings demonstrate innumerable enchondromas involving the axial and appendicular skeleton with associated foci of mineralization in the soft tissues about the left knee, compatible with hemangiomas. The combination of enchondromas and hemangiomas is seen with Maffucci syndrome. There is loss of cortical definition and relative paucity of the chondroid matrix at the inferior aspect of the large chondroid lesion in the distal left femur with surrounding soft tissue prominence suggestive of a soft tissue mass component and worrisome for malignant transformation of an enchondroma to a secondary chondrosarcoma. These lesions do not resemble osteochondromas or nonossifying fibromas.
 >
 > > [!quote]- References
@@ -579,7 +633,9 @@ questions: 32
 > - **D.** Periosteal chondroma
 > - **E.** Periosteal osteosarcoma
 
-> [!success]- Answer: C. Parosteal osteosarcoma
+> [!success]- Show answer
+> **Answer: C. Parosteal osteosarcoma**
+>
 > Parosteal osteosarcoma is a densely ossified juxtacortical mass that lies outside the cortex and occurs in the metaphyses. In contrast to osteochondroma, parosteal osteosarcoma lacks corticomedullary continuity between the tumor and the underlying medullary canal. There is no corticomedullary continuity associated with the mass in this case. The ossification pattern of parosteal osteosarcoma is the radiographic inverse of that seen in myositis ossificans. In myositis ossificans, the most dense bone is typically seen in the periphery, whereas in parosteal osteosarcoma, the most dense bone is seen centrally, with the least radiopaque bone at the periphery. On MRI, there is usually prominent soft tissue edema surrounding myositis ossificans, which would be unusual in parosteal osteosarcoma. Periosteal chondromas are typically metaphyseal in location and commonly present on radiographs as lucent juxtacortical lesions with variable degrees of chondroid matrix calcifications. They can cause cortical saucerization with a well-formed periosteal reaction, features not associated with parosteal osteosarcoma. At MR imaging, periosteal chondromas are T2 hyperintense, whereas parosteal osteosarcoma is typically hypointense on T1- and T2-weighted images due to dense ossification. Unlike parosteal osteosarcoma, periosteal osteosarcoma is usually more lytic in appearance, causes cortical erosion and periosteal reaction, and occurs in diaphyses.
 >
 > > [!quote]- References
@@ -601,7 +657,9 @@ questions: 32
 > - **C.** Enchondroma
 > - **D.** Fibroxanthoma
 
-> [!success]- Answer: A. Chondroblastoma
+> [!success]- Show answer
+> **Answer: A. Chondroblastoma**
+>
 > Chondroblastoma is an uncommon neoplasm of chondroid origin that typically arises in the epiphysis or apophysis of long bones in skeletally immature patients. Although the location and radiographic appearance of chondroblastoma are often diagnostic, MRI may allow for a more confident diagnosis in cases where atypical features are encountered. Extensive bone marrow edema surrounding an otherwise well-circumscribed epiphyseal lesion in a skeletally immature patient is highly characteristic of chondroblastoma. Such edema should not be misinterpreted as indicating a more aggressive process such as infection or malignant neoplasm.
 >
 > > [!quote]- References
@@ -623,7 +681,9 @@ questions: 32
 > - **C.** Plasmacytoma
 > - **D.** Lymphoma
 
-> [!success]- Answer: A. Angiosarcoma
+> [!success]- Show answer
+> **Answer: A. Angiosarcoma**
+>
 > Angiosarcoma of the bone is a rare high-grade malignant tumor of vascular origin. Local recurrence and distant metastases are common with overall poor survival. Identification of serpentine vascular channels within an aggressive appearing tumor should suggest the diagnosis. Prominent vascular channels would be rare in other tumors including lymphoma, plasmacytoma, and sarcomas of nonvascular origin. In contrast to hemangiomas, these tumors are not associated with fatty overgrowth and demonstrate aggressive features including infiltration of the surrounding tissues. In the case presented, multifocal areas of tangled vascular channels are evident within an aggressive appearing lesion making answer A (angiosarcoma) the most likely diagnosis.
 >
 > > [!quote]- References
@@ -644,7 +704,9 @@ questions: 32
 > - **D.** Conventional osteosarcoma
 > - **E.** Telangiectatic osteosarcoma
 
-> [!success]- Answer: C. Parosteal osteosarcoma
+> [!success]- Show answer
+> **Answer: C. Parosteal osteosarcoma**
+>
 > The prognosis for parosteal osteosarcoma is better than that for periosteal osteosarcoma, high grade surface osteosarcoma, conventional osteosarcoma, and telangiectatic osteosarcoma. The 5-year overall survival rate is 86% to 91% for parosteal osteosarcoma, 83% for periosteal osteosarcoma, 67% for telangiectatic osteosarcoma, and 53% to 61% for conventional osteosarcoma. The reported 5-year survival rate for high-grade surface osteosarcoma is 46.1%.
 >
 > > [!quote]- References
@@ -664,7 +726,9 @@ questions: 32
 > - **C.** Nonossifying fibromas in Jaffe-Campanacci syndrome
 > - **D.** Osteoma in Gardner syndrome
 
-> [!success]- Answer: A. Enchondroma in Ollier disease or Maffucci syndrome
+> [!success]- Show answer
+> **Answer: A. Enchondroma in Ollier disease or Maffucci syndrome**
+>
 > The rate of malignant transformation of enchondromas into chondrosarcoma or fibrosarcoma in Maffucci syndrome varies between 15% and 56%. In Ollier disease, the rate of malignant transformation of the skeletal lesions is 25% to 30%. A more recent study of 161 patients including those with Ollier disease (n = 144) and Maffucci syndrome (n = 17) found an overall incidence of malignant transformation to chondrosarcoma of 40%. The prevalence of malignant transformation of osteochondroma in the setting of multiple hereditary exostoses is 2% to 5%. Malignant transformation of nonossifying fibromas in Jaffe-Campanacci syndrome and of osteomas in Gardner syndrome has not been reported.
 >
 > > [!quote]- References
@@ -684,7 +748,9 @@ questions: 32
 > - **C.** 10% to 15%
 > - **D.** 15% to 20%
 
-> [!success]- Answer: B. 5% to 10%
+> [!success]- Show answer
+> **Answer: B. 5% to 10%**
+>
 > Osteosarcoma (osteogenic sarcoma) is the most common primary malignant bone tumor in children and adolescents. 5% to 10% of cases have pulmonary metastatic disease at the time of diagnosis. Most cases occur in patients in their second and third decades with a slight male predominance. The vast majority of osteosarcomas arise in the metaphysis of long bones. Of all of the variants of osteosarcoma, conventional osteosarcoma accounts for approximately 75% of cases.
 >
 > > [!quote]- References
@@ -704,7 +770,9 @@ questions: 32
 > - **C.** “Sunburst” appearance due to calcified spicules of the bone perpendicular to the cortex.
 > - **D.** Neoplastic cortical thickening rarely with an associated soft tissue mass.
 
-> [!success]- Answer: C. “Sunburst” appearance due to calcified spicules of the bone perpendicular to the cortex.
+> [!success]- Show answer
+> **Answer: C. “Sunburst” appearance due to calcified spicules of the bone perpendicular to the cortex.**
+>
 > Periosteal osteosarcoma is an intermediate-grade surface neoplasm. In 68% of cases, calcified spicules of the bone extending perpendicular to the cortical margin will be visible radiographically. Characteristically, bone formation is denser near the cortical margin with a soft tissue mass extending from the tumor osteoid. Marrow involvement is rare. Conversely, imaging of parosteal osteosarcomas classically shows a surface soft tissue mass with mature bone extending from the center of the lesion to the periphery with the marrow nearly always involved.
 >
 > > [!quote]- References
@@ -726,7 +794,9 @@ questions: 32
 > - **C.** Invasion of the adjacent neural foramina
 > - **D.** Metastatic disease to the lungs and liver
 
-> [!success]- Answer: C. Invasion of the adjacent neural foramina
+> [!success]- Show answer
+> **Answer: C. Invasion of the adjacent neural foramina**
+>
 > The imaged lesion is a desmoid tumor (desmoid-type fibromatosis, extra-abdominal desmoid, aggressive fibromatosis). Desmoid tumors are nonmetastasizing, ill-defined, infiltrative masses, which are locally aggressive. Skeletal maturation has no bearing on their growth potential, and calcification or ossification is rare. Local recurrence ranges from approximately 19% to 77%. Lesions are often debilitating and may be fatal due to invasion of local structures. Wide, local surgical excision, radiotherapy, and chemotherapy have been used as treatments.
 >
 > > [!quote]- References
@@ -748,7 +818,9 @@ questions: 32
 > - **C.** Tumoral calcinosis
 > - **D.** Osteochondroma
 
-> [!success]- Answer: A. Heterotopic ossification
+> [!success]- Show answer
+> **Answer: A. Heterotopic ossification**
+>
 > Heterotopic ossification is formation of bone and cartilage in soft tissue. It is also referred to as myositis ossificans and is a benign entity. Initially, it manifests as a soft tissue mass. Approximately 4 weeks after the insult, osteoid begins to form and there may be periosteal reaction. The bone continues to mature, and after 6 months, cortical bone is present peripherally. There may be internal trabecula. Patients often present with pain, tenderness, swelling, and a palpable mass. Predisposing factors include trauma, surgery, burns, and neurologic insults including spinal cord injury. Patients with a history of hip arthroplasty are at risk for local heterotopic ossification. Of the other answer choices, tumoral calcinosis is also separate from the bone, but the mass is calcified and not ossified. Parosteal osteosarcoma is a low-grade sarcoma that occurs on the surface of bones. An osteochondroma contains mature bone similar to heterotopic ossification, but there is corticomedullary continuity between the normal bone and the osteochondroma. Osteochondromas usually arise from the metaphysis.
 >
 > > [!quote]- References
@@ -770,7 +842,9 @@ questions: 32
 > - **C.** CT angiography is usually highly specific for the diagnosis of this entity.
 > - **D.** VQ scan usually shows large central segmental mismatched perfusion defects.
 
-> [!success]- Answer: B. Can be associated with petechial rash, hypoxia, and altered mental status.
+> [!success]- Show answer
+> **Answer: B. Can be associated with petechial rash, hypoxia, and altered mental status.**
+>
 > A frontal radiograph of the right femur shows a displaced diaphyseal fracture. A coronal reformatted image from a contrast-enhanced abdomen/pelvis CT demonstrates a large filling defect within the inferior vena cava, portions of which have attenuation values of fat. Fat emboli most commonly occur following long bone fractures or intramedullary rod placement. CT imaging findings are usually nonspecific and may include peripheral ground-glass opacities, centrilobular nodules, and pulmonary edema. Actual macroscopic fat emboli, as seen in the provided case, are quite rare. VQ scan may demonstrate multiple, small, peripheral, subsegmental perfusion defects in the setting of fat embolism. Diagnosis is usually based upon clinical findings, which may include the triad of hypoxia, petechial rash, and altered mental status following a long bone fracture.
 >
 > > [!quote]- References
@@ -792,7 +866,9 @@ questions: 32
 > - **C.** Giant cell tumor
 > - **D.** Enchondroma
 
-> [!success]- Answer: B. Sarcoma
+> [!success]- Show answer
+> **Answer: B. Sarcoma**
+>
 > Neoplastic complications associated with Paget disease are relatively rare and have been reported to occur in <1% of cases with limited skeletal involvement and up to 5% to 10% of cases with widespread skeletal involvement. Sarcomatous transformation is the most common manifestation of a neoplastic complication. The most common type of sarcomatous transformation is osteosarcoma. Imaging findings that would be concerning for sarcomatous transformation include aggressive osteolysis, cortical destruction, and an associated soft tissue mass.
 >
 > > [!quote]- References

@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 2
 > - **C.** Osteomyelitis
 > - **D.** Brown tumor in hyperparathyroidism
 
-> [!success]- Answer: B. Aneurysmal bone cyst
+> [!success]- Show answer
+> **Answer: B. Aneurysmal bone cyst**
+>
 > The images depict an aneurysmal bone cyst in the patella. The lesion is hyperintense on T2-weighted images with septal enhancement following contrast administration. Fluid–fluid levels are evident. The majority of primary patellar tumors are benign with chondroblastoma and giant cell tumor being most common.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 2
 > - **C.** Paget disease
 > - **D.** Renal osteodystrophy
 
-> [!success]- Answer: B. Osteoarthritis
+> [!success]- Show answer
+> **Answer: B. Osteoarthritis**
+>
 > The increased subchondral bone density in this patient is the result of bone hypertrophy triggered by the inflammation in osteoarthritis. The patellofemoral and medial femorotibial compartments are frequently involved.
 >
 > > [!quote]- References

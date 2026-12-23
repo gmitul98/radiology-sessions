@@ -12,7 +12,7 @@ questions: 29
 **29 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 29
 > - **C.** Pancreatic ductal carcinoma
 > - **D.** Duodenal carcinoma
 
-> [!success]- Answer: C. Pancreatic ductal carcinoma
+> [!success]- Show answer
+> **Answer: C. Pancreatic ductal carcinoma**
+>
 > Coronal image from MR cholangiopancreatography (MRCP) demonstrates dilation of the pancreatic and biliary ducts consistent with the “double-duct” sign. The most common cause is obstruction by pancreatic ductal adenocarcinoma. Other neoplasms of the ampulla, pancreas, and periampullary region such as duodenal carcinoma can also produce the double-duct sign. Benign causes include chronic pancreatitis and ampullary stenosis. Dilation of multiple side branches in addition to the main pancreatic duct, as seen in this case, may or may not be evident.
 >
 > > [!quote]- References
@@ -47,7 +49,9 @@ questions: 29
 > - **B.** Multiple endocrine neoplasia type 2a
 > - **C.** Multiple endocrine neoplasia type 2b
 
-> [!success]- Answer: A. Multiple endocrine neoplasia type 1
+> [!success]- Show answer
+> **Answer: A. Multiple endocrine neoplasia type 1**
+>
 > The majority of pancreatic neuroendocrine tumors (NETs) are sporadic, but some are associated with genetic syndromes. About a quarter of tumors are found in patients with multiple endocrine neoplasia type 1 (MEN-1) and are the major cause of mortality. Patients with MEN-1 are predisposed to developing parathyroid adenomas or hyperplasia, pancreatic NETs, and pituitary adenoma (“pa, pa, pi”). Von Hippel-Lindau (VHL) disease is a rare hereditary syndrome with a broad spectrum of clinical features, and pancreatic findings in VHL include simple cysts, NET, serous microcystic cystadenomas, and rarely ductal adenocarcinomas. Two other syndromes, neurofibromatosis type 1 and tuberous sclerosis, have also been linked with pancreatic NETs. Pancreatic lesions are not a feature of MEN-2a or MEN-2b. MEN-2a is associated with medullary thyroid cancer, pheochromocytoma, and parathyroid adenomas (“me, phe, pt”). MEN-2b is associated with medullary thyroid cancer, pheochromocytoma, and neuromas (“me, phe, ne”).
 >
 > > [!quote]- References
@@ -67,7 +71,9 @@ questions: 29
 > - **C.** MRI
 > - **D.** Serum lipase level
 
-> [!success]- Answer: D. Serum lipase level
+> [!success]- Show answer
+> **Answer: D. Serum lipase level**
+>
 > Most patients with acute pancreatitis (AP) can be diagnosed without imaging based on clinical presentation and elevated laboratory values. Serum lipase level is more sensitive than imaging in the diagnosis of acute pancreatitis. Serum insulin levels have no role in diagnosis of AP. The role of imaging in the setting of uncomplicated AP is primarily to identify cholelithiasis as a treatable cause. Ultrasound is the most appropriate imaging study for this purpose. Cholelithiasis and heavy alcohol consumption together account for about 90% of cases of AP in developed countries. If the diagnosis of AP is equivocal or if worsening symptoms suggest a complication such as necrosis, contrast-enhanced CT scan would be appropriate. MRCP may be helpful in patients with suspected choledocholithiasis or pancreatic duct stone. MRI with contrast may have a secondary role in follow-up of complications of AP in patients with iodinated contrast allergy or young patients who require repeated imaging.
 >
 > > [!quote]- References
@@ -91,7 +97,9 @@ questions: 29
 > - **C.** Pancreatic ductal adenocarcinoma
 > - **D.** Intrapancreatic splenule
 
-> [!success]- Answer A: B. Pancreatic neuroendocrine tumor
+> [!success]- Show answer (part A)
+> **Answer: B. Pancreatic neuroendocrine tumor**
+>
 > There is a well-circumscribed mass in the tail of the pancreas on axial CT images, with enhancement greater on the arterial phase than venous phase. This pattern of enhancement indicates a hypervascular neoplasm and is compatible with a pancreatic neuroendocrine tumor (NET). The SPECT image from the 111In-octreotide scan shows uptake, confirming NET. (Not all NETs will show uptake, so a negative scan does not exclude NET.) Two additional cases of pancreatic NET are shown below. Large tumors are more likely to be heterogeneous with cystic, necrotic, or calcified components. The NET in the image on the left is heterogeneous and shows a calcification (arrowhead). About 15% of pancreatic NETs are cystic and difficult to differentiate from other cystic pancreatic lesions. A clue to a cystic or necrotic NET is a hypervascular rim (arrows) on the arterial phase image on the right.
 >
 > ![[CR GI 5-4a ans.jpg]]
@@ -109,7 +117,9 @@ questions: 29
 > - **C.** Insulinoma
 > - **D.** Glucagonoma
 
-> [!success]- Answer B: C. Insulinoma
+> [!success]- Show answer (part B)
+> **Answer: C. Insulinoma**
+>
 > Pancreatic neuroendocrine tumors (NETs) may be nonfunctioning or functioning. Nonfunctioning neoplasms can be asymptomatic or present with symptoms of mass effect because of large size at time of diagnosis. Patients with functioning pancreatic NETs may manifest symptoms of hormonal overproduction as listed in the following table, allowing earlier diagnosis when the tumor is small. The most common functioning subtype is insulinoma, accounting for nearly half of functioning pancreatic NETs. Symptoms of hypoglycemia frequently lead to diagnosis of insulinomas at <2 cm.
 >
 > Clinical Manifestations of Selected Pancreatic Neuroendocrine Tumors
@@ -139,7 +149,9 @@ questions: 29
 > - **C.** Heavy alcohol consumption
 > - **D.** Cystic fibrosis
 
-> [!success]- Answer: C. Heavy alcohol consumption
+> [!success]- Show answer
+> **Answer: C. Heavy alcohol consumption**
+>
 > Diffuse calcifications, seen throughout the pancreas in this case, are specific for chronic pancreatitis. Chronic alcohol consumption accounts for 70% to 90% of cases of chronic pancreatitis in developed countries. Less common causes are chronic biliary tract disease, hereditary pancreatitis, cystic fibrosis, hyperlipidemia, hypercalcemia (most commonly hyperparathyroidism), medications, and pancreas divisum. Chronic pancreatitis, thought to be an entity distinct from acute pancreatitis, is a disease of prolonged inflammation leading to fibrosis and gland dysfunction. Focal or diffuse pancreatic calcifications are present in half of patients, visible on CT and occasionally on radiographs as shown on the following image from a different patient (arrows).
 >
 > ![[CR GI 5-5 ans.jpg]]
@@ -165,7 +177,9 @@ questions: 29
 > - **C.** Neuroendocrine neoplasm
 > - **D.** Pancreatic ductal adenocarcinoma
 
-> [!success]- Answer: D. Pancreatic ductal adenocarcinoma
+> [!success]- Show answer
+> **Answer: D. Pancreatic ductal adenocarcinoma**
+>
 > Imaging findings are consistent with pancreatic ductal adenocarcinoma (PDA). There is a mass (arrows) at the junction of the body and the tail of the pancreas obstructing the duct and causing tail atrophy. Classically, it is best seen as a hypoenhancing area on the arterial phase (image on the bottom left). Enhancement progressively increases on later phases as expected with desmoplastic (fibrosing) lesions. This hypoenhancement may initially resemble a cystic or necrotic component; however, venous phase shows subsequent solid enhancement, and there is no T2 hyperintensity to indicate fluid. The tumor has occluded the splenic vein, which normally runs along the posterior margin of the pancreas. Because the normal pancreas is intrinsically T1 hyperintense, most pancreatic pathology manifests as T1 hypointensity, as seen with this tumor. The tail is also abnormally T1 hypointense due to atrophy from the ductal obstruction.
 >
 > ![[CR GI 5-6 ans.jpg]]
@@ -193,7 +207,8 @@ questions: 29
 > - **C.** Emergent reconstruction with Whipple procedure
 > - **D.** Endoscopic retrograde cholangiopancreatography
 
-> [!success]- Answer A: D. Endoscopic retrograde cholangiopancreatography
+> [!success]- Show answer (part A)
+> **Answer: D. Endoscopic retrograde cholangiopancreatography**
 
 > [!question] Part B
 > Following surgical exploration and placement of surgical drains, the patient underwent an ERCP. What is the finding?
@@ -205,7 +220,8 @@ questions: 29
 > - **C.** Bile leak
 > - **D.** Pseudoaneurysm
 
-> [!success]- Answer B: B. Pancreatic duct injury
+> [!success]- Show answer (part B)
+> **Answer: B. Pancreatic duct injury**
 
 > [!question] Part C
 > Which of the following is true regarding pancreatic injuries?
@@ -215,7 +231,9 @@ questions: 29
 > - **C.** Pancreatic lacerations most often occur at the uncinate process due to compression against the spine.
 > - **D.** Main pancreatic duct disruption usually requires surgery as stenting alone is rarely successful.
 
-> [!success]- Answer C: D. Main pancreatic duct disruption usually requires surgery as stenting alone is rarely successful.
+> [!success]- Show answer (part C)
+> **Answer: D. Main pancreatic duct disruption usually requires surgery as stenting alone is rarely successful.**
+>
 > This patient has direct CT evidence of laceration (white arrow) at the head–neck junction of the pancreas. There are indirect signs including fluid tracking between the splenic vein and pancreas as well as fluid in the right anterior pararenal space. When laceration is evident on CT, the next question is whether the main pancreatic duct is intact or injured, as this will determine the appropriate treatment. On CT, the pancreatic duct is not well seen in relation to the laceration. ERCP can help identify ductal injury and can be performed before, during, or after surgical exploration. Complex surgery such as Whipple procedure is considered only when severe parenchymal and ductal disruption is found. ERCP in this case reveals contrast extravasation (black arrow) from the duct at the level of the pancreatic head–neck junction consistent with pancreatic duct injury.
 >
 > ![[CR GI 5-7c ans.jpg]]
@@ -241,7 +259,9 @@ questions: 29
 > - **C.** Ampullary carcinoma
 > - **D.** Duodenal diverticulitis
 
-> [!success]- Answer: B. Groove pancreatitis
+> [!success]- Show answer
+> **Answer: B. Groove pancreatitis**
+>
 > The findings in this case are characteristic for groove (paraduodenal) pancreatitis. There is a crescent of inflammatory fat stranding (arrow) identified in the groove between the pancreatic head and duodenum. The pancreatic parenchyma appears normal, and there is also no evidence of inflammation of the body or tail. No ductal dilation is identified. The duodenum is thickened (arrowheads), with submucosal edema seen as low density deep to the thin layer of enhancing mucosa. In some cases of groove pancreatitis, there may be cyst formation in the groove or in the thickened duodenal wall. There is little to no retroperitoneal fluid, in contradistinction to interstitial edematous pancreatitis (IEP).
 >
 > ![[CR GI 5-8 ans.jpg]]
@@ -275,7 +295,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: B. Serous microcystic cystadenoma
+> [!success]- Show answer
+> **Answer: B. Serous microcystic cystadenoma**
+>
 > This serous microcystic cystadenoma consists of a cluster of multiple small cysts separated by fibrous septae, consistent with the polycystic pattern. There is also a calcified stellate central scar, which is occasionally seen in these lesions. These are typically seen in the elderly population, in women more than men. Serous microcystic cystadenomas can be morphologically classified into three patterns: 1. The polycystic pattern as seen in this case shows >6 cysts that are each <2 cm diameter. 2. The honeycomb pattern is composed of numerous tiny cysts, which are difficult to individually distinguish. In the honeycomb pattern, microcysts may be better depicted on T2W MR images than on CT because the conglomerate of enhancing walls of tiny cysts on CT mimics a solid mass. 3. The oligocystic pattern is uncommon, composed of a few cysts that may be ≥2 cm in diameter. This configuration can mimic other cystic neoplasms such as mucinous tumors and pose a diagnostic dilemma. Serous microcystic cystadenomas are benign cystic tumors that are usually incidentally discovered and managed conservatively. However, in some cases, lesions that are symptomatic due to large size or rapid growth may be surgically resected.
 >
 > > [!quote]- References
@@ -303,7 +325,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: H. Duodenal diverticulum
+> [!success]- Show answer
+> **Answer: H. Duodenal diverticulum**
+>
 > Periampullary duodenal diverticula are common and can mimic a cystic lesion in the pancreatic head if filled with fluid. The presence of oral contrast and gas as well as continuity with the duodenal lumen are identifying features. They change in shape and size from study to study depending on the amount of accumulated fluid and gas. They are a significant source of ERCP failure, interfering with cannulation of the ampulla. Duodenal diverticula are rarely symptomatic, but complications may include perforation, hemorrhage, stone formation, and diverticulitis. A choledochocele can present as a small cystic structure in the region of the pancreatic head, and it represents a focal cystic dilation of the common bile duct that can protrude at the ampulla. It should not contain oral contrast or gas if sphincterotomy has not been performed.
 >
 > > [!quote]- References
@@ -331,7 +355,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: C. Mucinous cystic neoplasm
+> [!success]- Show answer
+> **Answer: C. Mucinous cystic neoplasm**
+>
 > This mucinous cystic neoplasm is a large encapsulated cyst with thick irregular internal septations and mural nodularity. Contrast this with the morphology of the serous microcystic cystadenoma, which has numerous small cysts clustered together to form an unencapsulated lesion with multilobulated margins. In differentiating the two entities, fewer cysts of a larger size (≥2 cm) favor a mucinous cystic neoplasm, while more numerous cysts of a smaller size (<2 cm) favor a serous microcystic cystadenoma. Complexity of cystic lesions may be underestimated on CT but better appreciated on ultrasound and MRI. The greater the cyst complexity, the higher the risk of malignancy. Margins may appear invasive, with focal irregularities of the capsule. The majority (90%) of these tumors occur in the body or tail of the pancreas and are more commonly found in women than men. Ovarian stroma is typical at pathology. Mucinous cystic neoplasms are malignant (cystadenocarcinoma) or have malignant potential (cystadenoma), and lesions are generally surgically resected.
 >
 > > [!quote]- References
@@ -359,7 +385,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: A. Intraductal papillary mucinous neoplasm
+> [!success]- Show answer
+> **Answer: A. Intraductal papillary mucinous neoplasm**
+>
 > This lobulated cystic mass communicating with a markedly dilated main pancreatic duct is consistent with an intraductal papillary mucinous neoplasm (IPMN). In this case, it is a mixed type involving both a side branch and the main duct. Large size > 3 cm, main ductal dilation, and soft tissue nodularity are features associated with a greater risk of malignancy. These features may prompt endoscopic ultrasound for FNA and ultimately surgical resection. Duct dilation of 5 to 9 mm is worrisome, while dilation of ≥10 mm is considered high-risk. The risk of malignancy of main duct IPMNs is high, and in some series, it is found in almost all cases. IPMNs communicate with the pancreatic duct so aspirates contain amylase, as do pseudocysts. However, pseudocysts would be expected to evolve over weeks in the setting of pancreatitis.
 >
 > > [!quote]- References
@@ -387,7 +415,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: A. Intraductal papillary mucinous neoplasm
+> [!success]- Show answer
+> **Answer: A. Intraductal papillary mucinous neoplasm**
+>
 > On the CT, multiple small cystic lesions are scattered throughout the pancreas. The main pancreatic duct is not significantly dilated. At ERCP, contrast opacification of these lesions confirms communication with the main duct. Findings are consistent with multiple side-branch intraductal papillary mucinous tumors (IPMNs). These lesions are pleomorphic, with some appearing round and others tubular. These tumors produce mucin, and at upper endoscopy, the mucin may be directly visualized extruding from the papilla. Small side-branch IPMNs carry a lower risk of malignancy than main duct and mixed type IPMNs. Management of small IPMNs or other small nonspecific cysts < 3 cm is often conservative, with follow-up imaging to monitor for size increase or development of main duct dilation. Other diseases associated with multiple pancreatic cysts include von Hippel-Lindau, autosomal dominant polycystic kidney disease, tuberous sclerosis, and cystic fibrosis. Among the answer choices, choledochocele can present as a small cystic structure, but it represents focal dilation of the distal common bile duct and is located at the ampulla.
 >
 > > [!quote]- References
@@ -415,7 +445,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: E. Cystic fibrosis
+> [!success]- Show answer
+> **Answer: E. Cystic fibrosis**
+>
 > The abdominal organ most commonly involved in cystic fibrosis (CF) is the pancreas, usually manifesting as complete fatty replacement. The diffusely fatty gland is seen anterior to the splenic vein. Severe diffuse fatty replacement can also be seen with obesity, diabetes, and chronic pancreatitis. In CF, inspissated secretions chronically obstructing the pancreatic duct lead to complete parenchymal replacement by fat and fibrosis, resulting in pancreatic insufficiency. Other pancreatic imaging findings in CF include pancreatitis, calcifications, cysts, and complete atrophy. Due to effective management of pulmonary manifestations, median life expectancy of CF patients is now over 40 years. Abdominal manifestations increase with age and can significantly contribute to morbidity and mortality. Besides the pancreas, CF may involve the liver (steatosis, cirrhosis, portal hypertension), biliary tree (gallstones, sclerosing cholangitis, microgallbladder), bowel (distal ileal obstruction syndrome, intussusception, appendicitis, constipation, pneumatosis, fibrosing colopathy), and kidneys (nephrolithiasis, amyloid). Bowel, pancreatic, and biliary malignancies are also being increasingly diagnosed in patients with CF as the patient population ages.
 >
 > > [!quote]- References
@@ -445,7 +477,9 @@ questions: 29
 > - **G.** Choledococele
 > - **H.** Duodenal diverticulum
 
-> [!success]- Answer: D. Solid pseudopapillary tumor
+> [!success]- Show answer
+> **Answer: D. Solid pseudopapillary tumor**
+>
 > An encapsulated cystic mass with solid enhancing components and hemorrhage in a young woman is most likely a solid pseudopapillary tumor (SPT), which is also known as solid pseudopapillary epithelial neoplasm (SPEN) and Frantz tumor. A heterogeneous mass requires careful correlation of pre- and postcontrast CT and MR images for accurate interpretation. On the postcontrast FS T1W MRI image on the bottom right, a nodular area of high-signal intensity (arrow) could potentially be misinterpreted as enhancing soft tissue. However, the arrows on the precontrast images indicate corresponding intrinsic high T1 and low T2 signal intensity most consistent with hemorrhage. At the anterior aspect of the mass (arrowheads), there is an increase in signal intensity from pre- to postcontrast MR images in the bottom row, consistent with enhancing soft tissue. This corresponds to an area of internal nodularity on CT.
 >
 > ![[CR GI 5-15 ans.jpg]]
@@ -479,7 +513,9 @@ questions: 29
 > - **C.** Percutaneous drainage catheter placement
 > - **D.** Endoscopic pancreatic duct stent placement
 
-> [!success]- Answer: B. Chemotherapy and radiation
+> [!success]- Show answer
+> **Answer: B. Chemotherapy and radiation**
+>
 > Images from the pancreatic (late arterial) phase CT show a hypoenhancing infiltrative mass (black arrowhead) in the pancreatic body obstructing the upstream duct consistent with pancreatic ductal adenocarcinoma (PDA). There is local invasion with 360-degree tumor encasement of the superior mesenteric and celiac arteries (arrows), rendering the tumor unresectable. The appropriate treatment regimen is chemoradiation.
 >
 > ![[CR GI 5-16 ans.jpg]]
@@ -507,7 +543,9 @@ questions: 29
 > - **C.** Papillitis
 > - **D.** Ectopic pancreatic rest
 
-> [!success]- Answer: A. Annular pancreas
+> [!success]- Show answer
+> **Answer: A. Annular pancreas**
+>
 > Annular pancreas is an uncommon congenital anomaly. The annular pancreas shown is radiologically complete, with visualization of circumferential pancreatic tissue (arrows) surrounding the duodenum.
 >
 > ![[CR GI 5-17 ans.jpg]]
@@ -535,7 +573,9 @@ questions: 29
 > - **C.** Intraductal papillary mucinous neoplasm
 > - **D.** Serous cystadenoma
 
-> [!success]- Answer: B. Chronic pancreatitis with ductal stone
+> [!success]- Show answer
+> **Answer: B. Chronic pancreatitis with ductal stone**
+>
 > MRCP with T2W coronal MIP and axial thin-section images shows a dark, well-defined filling defect (white arrow) within the main duct in the pancreatic body. There is upstream dilation of the main duct and side branches with abrupt transition at the level of filling defect. Findings are consistent with an obstructing ductal stone in the setting of chronic pancreatitis (CP). The stone is visible as a calcification on the fluoroscopic scout image obtained at the time of ERCP (black arrow).
 >
 > The most common finding in CP is dilation of
@@ -565,7 +605,8 @@ questions: 29
 > - **C.** Enhancement on the venous phase MR image is greater than the arterial phase.
 > - **D.** Enhancement on the arterial phase MR image is greater than the venous phase.
 
-> [!success]- Answer A: B. There is signal loss on the out-of-phase MR image compared to the in-phase image.
+> [!success]- Show answer (part A)
+> **Answer: B. There is signal loss on the out-of-phase MR image compared to the in-phase image.**
 
 > [!question] Part B
 > What is the diagnosis based on the images in the previous question?
@@ -575,7 +616,9 @@ questions: 29
 > - **C.** Pancreatic neuroendocrine tumor
 > - **D.** Focal fatty infiltration
 
-> [!success]- Answer B: D. Focal fatty infiltration
+> [!success]- Show answer (part B)
+> **Answer: D. Focal fatty infiltration**
+>
 > The images shown are a contrast-enhanced CT, gradient-echo T1W in-phase MRI, and gradient-echo T1W out-of-phase MRI. There is mild hypoattenuation of the pancreatic head on CT. On the MR images, there is signal loss on the out-of-phase image (long arrows) compared to the in-phase image. This is consistent with microscopic lipid due to focal fatty infiltration, a benign incidental finding in this young patient. Comparison with muscle (short arrows) as an internal reference may be helpful when signal loss is more subtle. On the in-phase image, the pancreatic head is brighter than muscle. On the out-of-phase image, the pancreatic head is slightly darker than muscle.
 >
 > Fatty infiltration can be more prominent in the
@@ -604,7 +647,9 @@ questions: 29
 > - **D.** Beger procedure
 > - **E.** Frey procedure 1. Resection of the pancreatic head and duodenum, followed by Roux-en-Y reconstruction. 2. Usually performed with splenectomy. 3. Excavation of the pancreatic head, followed by a longitudinal opening of the dilated pancreatic duct with a side-to-side pancreaticojejunal anastomosis. 4. Resection of a portion of the pancreatic neck or body, followed by pancreaticojejunostomy of the remnant tail.
 
-> [!success]- Answer: 1C; 2A; 3E; 4B
+> [!success]- Show answer
+> **Answer: 1C; 2A; 3E; 4B**
+>
 > Pancreatic surgeries may be performed for malignant and benign pathology. Pancreatic resection procedures performed for tumor removal include the following: Whipple procedure: Resection of the pancreatic head and part of the duodenum with Roux-en-Y reconstruction. Anastomoses are created as follows: from the pancreatic duct and bile duct to the afferent limb; from the stomach (or postpyloric duodenum) to the efferent limb of the jejunum; and from the afferent to efferent limbs of the jejunum to form the common channel. Distal pancreatectomy: Removal of the upstream pancreas, usually with splenectomy because of common blood supply from the splenic artery. The remaining pancreatic head and neck are oversewn. Central pancreatectomy: Removal of a segment of the midpancreas, usually performed for nonaggressive tumors. The pancreatic tail is anastomosed to a jejunal loop or the stomach. Enucleation: In rare cases, a small, low-grade, peripherally located tumor may be removed while preserving the remainder of the pancreatic tissue. Surgery for chronic pancreatitis is performed to improve duct drainage and relieve intractable pain. Procedures include the following: Puestow procedure: The dilated pancreatic duct is longitudinally opened from the uncinate process to the tail. Ductal calculi are removed. The pancreatic duct is anastomosed to the jejunum with a long side-to-side pancreaticojejunostomy. Beger procedure: Duodenum-sparing pancreatic head resection, usually to treat head-dominant chronic pancreatitis. Frey procedure: Excavation of the pancreatic head preserving the common bile duct, followed by a Puestow procedure. Necrosectomy: Debridement of necrotic or infected tissue in necrotizing pancreatitis. Pseudocyst derivation: A pseudocyst is internally drained by creating a connection to the stomach or small bowel. This can be performed endoscopically, percutaneously, or surgically.
 >
 > > [!quote]- References
@@ -628,7 +673,9 @@ questions: 29
 > - **C.** Necrotizing pancreatitis
 > - **D.** Perforated jejunal diverticulitis
 
-> [!success]- Answer A: C. Necrotizing pancreatitis
+> [!success]- Show answer (part A)
+> **Answer: C. Necrotizing pancreatitis**
+>
 > The pancreas is diffusely enlarged with poorly defined margins, peripancreatic inflammation, and peripancreatic collections. The pancreatic body and tail show lack of enhancement, consistent with necrotizing pancreatitis with acute necrotic collection. Density of <30 HU in the gland during the pancreatic phase (40 to 45 seconds after contrast injection) is suggestive of parenchymal necrosis. Most patients with necrotizing pancreatitis have combined necrosis involving both the pancreatic parenchyma and peripancreatic fat. CT after 72 hours is more accurate in detecting necrosis than CT performed earlier. Necrosis can be difficult to diagnose early because mild hypodensity within the gland may represent either edema or early gland necrosis. Peripancreatic fat stranding may be seen in interstitial edematous pancreatitis (IEP) as shown on the following CT on a different patient, but may also be seen in early peripancreatic fat necrosis. Peripancreatic fat necrosis may manifest as heterogeneous peripancreatic collections interspersed in the fat.
 >
 > ![[CR GI 5-21a ans.jpg]]
@@ -648,7 +695,9 @@ questions: 29
 > - **C.** 7 to 10
 > - **D.** Unable to be determined on these images
 
-> [!success]- Answer B: C. 7 to 10
+> [!success]- Show answer (part B)
+> **Answer: C. 7 to 10**
+>
 > There are multiple peripancreatic fluid collections (4 points) and >50% gland necrosis (6 points) for CT severity index (CTSI) of 10. The CTSI score ranges from 0 to 10 as a sum of points derived from the two categories of inflammation and necrosis. Scores of 0 to 3 indicate mild disease with little morbidity. Scores of 4 to 6 indicate moderate disease. Scores of 7 to 10 indicate severe disease with morbidity of >90% and mortality of 17%.
 >
 > Balthazar CT Severity Index for Acute Pancreatitis
@@ -668,7 +717,9 @@ questions: 29
 > - **C.** Abscess
 > - **D.** Acute necrotic collection
 
-> [!success]- Answer C: B. Walled-off necrosis
+> [!success]- Show answer (part C)
+> **Answer: B. Walled-off necrosis**
+>
 > The acute necrotic collection has developed a thin wall > 4 weeks later and is now described as walled-off necrosis. The revised Atlanta criteria for acute pancreatitis redefined collections by time after onset and the presence or absence of necrosis. All of the following collections could be further classified as sterile or infected.
 >
 > Revised Atlanta Classification of Fluid Collections in Acute Pancreatitis*
@@ -696,7 +747,9 @@ questions: 29
 > - **C.** Gallbladder
 > - **D.** Abscess
 
-> [!success]- Answer: A. Normal afferent limb
+> [!success]- Show answer
+> **Answer: A. Normal afferent limb**
+>
 > The patient is status post a Whipple procedure. The arrows point to a normal-appearing afferent limb at the level of the pancreaticojejunostomy. After resection of the pancreatic head and duodenum, the afferent limb of the jejunum is pulled up to the region of the porta hepatis, and anastomoses are performed with the biliary and pancreatic ducts. For this reason, it is also called the biliopancreatic limb. The blind end of this limb may be demarcated by a staple line, as seen here near the stomach. Tubular morphology with thin jejunal folds identifies this as a normal segment of the bowel. Occasionally, a decompressed afferent limb may be mistaken for a recurrent mass or an abscess in the porta hepatis. The CT below is from the same asymptomatic patient on a different date showing a decompressed normal afferent limb (arrows). The gallbladder is resected has been
 >
 > ![[CR GI 5-22 ans.jpg]]
@@ -724,7 +777,9 @@ questions: 29
 > - **C.** Annular pancreas
 > - **D.** Pancreatic ductal adenocarcinoma
 
-> [!success]- Answer A: A. Pancreas divisum
+> [!success]- Show answer (part A)
+> **Answer: A. Pancreas divisum**
+>
 > This case shows pancreas divisum with the dorsal duct crossing the common bile duct (CBD) toward the minor papilla rather than converging with the CBD at the major papilla. The following axial CT image of the pancreatic head in a different patient demonstrates the classic ductal configuration of pancreas divisum, with the duct of Santorini (white arrow) visible as a prominent duct coursing anterior to the common bile duct (black arrowhead) toward the minor papilla.
 >
 > ![[CR GI 5-23a ans.jpg]]
@@ -750,7 +805,9 @@ questions: 29
 > - **C.** Side-branch intraductal papillary mucinous neoplasm
 > - **D.** Duodenal diverticulum
 
-> [!success]- Answer B: B. Santorinicele
+> [!success]- Show answer (part B)
+> **Answer: B. Santorinicele**
+>
 > There is focal cystic dilation of the accessory duct of Santorini in the region of the minor papilla consistent with a Santorinicele. A Santorinicele may develop due to ductal wall weakness and obstructive physiology in pancreas divisum. Divisum exposes the accessory duct to an abnormally increased volume of pancreatic secretions, which may not be adequately drained by the minor papilla. While pancreas divisum may be asymptomatic, a subset of patients suffers recurrent bouts of acute pancreatitis due to the obstructive physiology. A Santorinicele can contribute to this episodic obstruction. Endoscopic sphincterotomy has been found to diminish the Santorinicele, improve flow through the minor papilla, and decrease clinical symptoms. Side-branch intraductal papillary mucinous neoplasms are, by definition, within a side branch, not the main duct. None of the incorrect answer choices are centered on the duct of Santorini.
 >
 > > [!quote]- References
@@ -770,7 +827,9 @@ questions: 29
 > - **C.** Glucagon
 > - **D.** Insulin
 
-> [!success]- Answer: B. Secretin
+> [!success]- Show answer
+> **Answer: B. Secretin**
+>
 > Synthetic secretin may be administered intravenously during MRCP or ERCP to improve distention of the pancreatic ducts. Secretin is a hormone normally produced by the duodenum in response to acid, stimulating the pancreas to produce bicarbonate-rich fluid and increasing the tonicity of the sphincter of Oddi. A dynamic series of T2W images are obtained over time after secretin injection. Structural abnormalities of the duct including strictures, stones, normal variants, and leaks may be better visualized with the improved duct distention after secretin injection. Secretin injection also allows semiquantitative assessment of exocrine function, for example, in patients with chronic pancreatitis. A greater increase in duodenal fluid volume after secretin injection indicates better preservation of exocrine function. After a small test dose, secretin is administered slowly over 1 minute. Side effects are uncommon but up to 5% may experience nausea, flushing, and pain. Acute pancreatitis is a contraindication. Sincalide is the pharmacologic form of cholecystokinin (CCK), which may be infused during Tc-99 m IDA hepatobiliary studies. CCK is produced by the duodenum and primarily causes gallbladder contraction facilitating the transit of bile into the duodenum after a fatty meal. Sincalide is used after 1 hour if bowel activity is not seen. Subsequent bowel activity would indicate normal variation in bile transit rather than true ductal obstruction. Sincalide administration also allows for calculation of gallbladder ejection fraction when chronic cholecystitis is suspected. Glucagon has a hypotonic effect on bowel and may be administered subcutaneously or intravenously prior to selected gastrointestinal imaging exams at some institutions. It decreases bowel spasm, improving distention and patient comfort during double-contrast upper GI, barium enema, CT enterography, and CT colonography. Glucagon also decreases bowel motion artifacts on MR enterography. Glucagon and insulin are produced by the islet cells of the pancreas to regulate blood glucose levels. Glucagon increases and insulin decreases blood glucose.
 >
 > > [!quote]- References
@@ -796,7 +855,9 @@ questions: 29
 > - **C.** Pancreatic lymphoma
 > - **D.** Autoimmune pancreatitis
 
-> [!success]- Answer A: D. Autoimmune pancreatitis
+> [!success]- Show answer (part A)
+> **Answer: D. Autoimmune pancreatitis**
+>
 > This is a case of autoimmune pancreatitis (AIP) with the classic peripheral halo surrounding the gland. AIP is an immune-mediated chronic pancreatitis. The three patterns of involvement on imaging are described as diffuse, focal, or multifocal. The diffuse pattern is associated with the classic features of AIP, including a peripheral halo as seen in this case, or gland enlargement with effacement of the fatty interstices for a “sausage” appearance as shown in a different patient below.
 >
 > ![[CR GI 5-25a ans.jpg]]
@@ -816,7 +877,9 @@ questions: 29
 > - **C.** CA19-9
 > - **D.** Chromogranin A
 
-> [!success]- Answer B: A. IgG4
+> [!success]- Show answer (part B)
+> **Answer: A. IgG4**
+>
 > Autoimmune pancreatitis (AIP) is associated with elevated levels of serum IgG4. Serum IgG4 level >140 mg/dL has been found to be highly sensitive and specific for the diagnosis of AIP, with about 90% accuracy. IgG4 may be found in the tissue at FNA/biopsy as well. AIP patients may have a lymphoplasmacytic infiltrate of CD4- or CD8-positive lymphocytes and IgG4-positive plasma cells. Two types of AIP have been described. Type 1 AIP is far more common and accounts for >80% of cases in the United States, with the typical patient >50 years old and male. Type 1 AIP is one of the potential manifestations of a multisystemic IgG4-related fibroinflammatory disease. Sixty percent of patients with AIP exhibit extrapancreatic signs at presentation. Extrapancreatic involvement may include conditions such as retroperitoneal fibrosis, sclerosing cholangitis, sclerosing mesenteritis, orbital pseudotumor, or Riedel thyroiditis. Biliary stricturing may resemble primary sclerosing cholangitis. Relapse of type 1 AIP occurs often after steroid treatment. Type 2 AIP is seen in younger patients with a lower prevalence of IgG4 elevation. The pancreas is typically the only organ involved, although there is an association with inflammatory bowel disease in 30%. After steroid treatment, type 2 AIP rarely relapses. The three patterns of involvement of the pancreas (focal, multifocal, and diffuse) discussed in the previous answer can be seen in both type 1 and type 2 AIP. Regarding the other answer choices, CRP (C-reactive protein) is a general indicator of infection or inflammation without specificity for AIP. CA19-9 may be elevated in patients with pancreatic and biliary ductal adenocarcinoma, in which case levels can be used to track the disease. However, sensitivity and specificity of CA19-9 for malignancy are limited. Chromogranin A is a marker associated with neuroendocrine tumors.
 >
 > > [!quote]- References
@@ -840,7 +903,9 @@ questions: 29
 > - **C.** Infection occurs more frequently in pseudocysts than walled-off necrosis.
 > - **D.** CT guidance is preferred over ultrasound guidance during percutaneous drainage.
 
-> [!success]- Answer: D. CT guidance is preferred over ultrasound guidance during percutaneous drainage.
+> [!success]- Show answer
+> **Answer: D. CT guidance is preferred over ultrasound guidance during percutaneous drainage.**
+>
 > Collections related to pancreatitis may require drainage if determined to be symptomatic. The CT scan revealed a pseudocyst near the pancreatic tail which was thought to be contributing to the patient’s symptoms of pain and weight loss. In this case endoscopic pseudocyst derivation was performed with placement of stents allowing drainage of cyst contents into the stomach. If percutaneous drainage is performed, CT is preferred over transabdominal ultrasound for guidance because bowel and other surrounding critical structures are better visualized and avoided. A multidisciplinary approach including a combination of percutaneous, endoscopic, and surgical techniques may be required for adequate management. Surgery is considered if less invasive approaches are unsuccessful. The natural course of most acute peripancreatic fluid collections (APFCs) is spontaneous resolution, and drainage is not required in most cases. Patients with necrosis are at higher risk of infection, with walled-off necrosis more likely to be infected than pseudocysts. An infected collection is associated with high morbidity and requires drainage. Unfortunately, CT does not reliably distinguish sterile from infected collections. Fewer than 25% of infected collections in patients with pancreatitis contain gas. The presence of gas in a collection is highly suspicious for infection, although occasionally gas may also be seen if the collection has fistulized to bowel. Fine-needle aspiration may be required to diagnose infection. Asymptomatic sterile collections may not require intervention.
 >
 > > [!quote]- References
@@ -862,7 +927,9 @@ questions: 29
 > - **C.** Renal cell carcinoma
 > - **D.** Lung carcinoma
 
-> [!success]- Answer: C. Renal cell carcinoma
+> [!success]- Show answer
+> **Answer: C. Renal cell carcinoma**
+>
 > This mass in the pancreatic body enhances on arterial phase greater than venous phase, consistent with a hypervascular neoplasm. The left kidney has been resected. (The tail is extending into the nephrectomy site.) Renal cell carcinoma (RCC) is the most common metastasis to the pancreas and often appears as a hypervascular mass. RCC accounts for 30% of metastases to the pancreas, followed by lung cancer. Breast, colorectal, and melanoma metastases are also seen. Metastases to the pancreas represent 2% to 5% of pancreatic malignancies, with variable appearance. They can present as a solitary mass, multiple masses, or diffuse infiltration. The duct may be normal or obstructed, whereas pancreatic ductal adenocarcinoma being desmoplastic tends to cause duct obstruction even if the tumor is small. Patients can be asymptomatic or exhibit nonspecific symptoms such as pain or weight loss. While most other metastases develop within 3 years of primary tumor diagnosis, RCC metastases typically arise 6 to 12 years after initial presentation. The main differential diagnosis for this solitary hypervascular mass is a pancreatic neuroendocrine tumor. Melanoma metastasis and small cell lung cancer (considered a neuroendocrine tumor) may be hypervascular but are less common in the pancreas than RCC. Lymphoma and most other metastases are hypovascular. Secondary involvement of the pancreas in lymphoma is seen in up to 30% of patients with extensive non-Hodgkin lymphoma and is more common than primary pancreatic lymphoma.
 >
 > > [!quote]- References
@@ -886,7 +953,8 @@ questions: 29
 > - **C.** Angiography with embolization
 > - **D.** Treatment of symptoms with IV fluids and pain medication
 
-> [!success]- Answer A: C. Angiography with embolization
+> [!success]- Show answer (part A)
+> **Answer: C. Angiography with embolization**
 
 > [!question] Part B
 > The patient proceeded to angiography as shown. The abnormality is associated with which vessel?
@@ -898,7 +966,9 @@ questions: 29
 > - **C.** Inferior mesenteric artery
 > - **D.** Superior mesenteric artery
 
-> [!success]- Answer B: D. Superior mesenteric artery
+> [!success]- Show answer (part B)
+> **Answer: D. Superior mesenteric artery**
+>
 > Contrast-enhanced axial CT shows a collection in the region of the pancreatic head. Its density is greater than that of simple fluid, and centrally, there is a well-circumscribed round focus of enhancement similar to aortic density. Findings likely represent a pseudoaneurysm with surrounding hemorrhage, and angiography is the most appropriate next step in this hemodynamically-stable patient. Selective superior mesenteric arteriogram demonstrates a round, smoothly-marginated vascular blush arising from a branch of the vessel which correlates with the CT enhancement, confirming a pseudoaneurysm. Treatment is embolization. Regarding vascular blushes, dynamic imaging can distinguish pseudoaneurysm (which demonstrates washout) from active hemorrhage (which grows and disperses). Severe acute pancreatitis can be complicated by vascular abnormalities secondary to enzymatic digestion or infection of the vascular wall. Pseudoaneurysms occur in up to 10% of patients with acute pancreatitis. The arteries most commonly affected are the splenic artery (40%) and gastroduodenal artery (30%). The hepatic, superior mesenteric, and left gastric arteries may also be affected. Thrombosis is another vascular complication of pancreatitis. Splenic vein thrombosis seen in 10% to 40% of patients with acute pancreatitis, and thrombosis of the portal vein may also occur.
 >
 > > [!quote]- References
@@ -920,7 +990,9 @@ questions: 29
 > - **C.** Renal cell carcinoma
 > - **D.** Pancreatic neuroendocrine tumor
 
-> [!success]- Answer: C. Renal cell carcinoma
+> [!success]- Show answer
+> **Answer: C. Renal cell carcinoma**
+>
 > There is diffuse cystic replacement of the pancreas, which can be seen in von Hippel-Lindau (VHL) disease, a rare autosomal dominant hereditary disorder. VHL disease is associated with various benign and malignant tumors due to inactivation of the VHL tumor suppressor gene. The most common cause of mortality is renal cell carcinoma, which occurs in almost half of patients with VHL. Central nervous system hemangioblastomas (arrow on the following image) are benign vascular tumors, but complications from cerebellar hemangioblastomas also contribute significantly to mortality.
 >
 > Spinal hemangioblastoma on abdominal CT in patient with VHL. There are

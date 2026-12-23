@@ -12,7 +12,7 @@ questions: 8
 **8 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 8
 > - **C.** Discitis–osteomyelitis
 > - **D.** Diffuse idiopathic skeletal hyperostosis
 
-> [!success]- Answer: B. Degenerative disc disease
+> [!success]- Show answer
+> **Answer: B. Degenerative disc disease**
+>
 > The sagittal CT image shows severe L3–L4 disc space narrowing with vacuum disc phenomenon. Anterior osteophytes are noted at multiple levels. At L3–L4, there is endplate eburnation. Discitis–osteomyelitis is unlikely in this case since the endplates are preserved. In addition, vacuum phenomenon argues against discitis–osteomyelitis. Thin flowing syndesmophytes would be expected in ankylosing spondylitis with the “bamboo spine” as a late manifestation. In diffuse idiopathic skeletal hyperostosis (DISH), the intervertebral disc spaces are usually preserved, and there are bulky ossifications anterior to the vertebral body.
 >
 > > [!quote]- References
@@ -54,7 +56,9 @@ questions: 8
 > - **C.** Compression fracture and epidural hematoma
 > - **D.** Epidural lipomatosis
 
-> [!success]- Answer A: C. Compression fracture and epidural hematoma
+> [!success]- Show answer (part A)
+> **Answer: C. Compression fracture and epidural hematoma**
+>
 > Compression fracture and epidural hematoma.
 
 > [!question] Part B
@@ -65,7 +69,9 @@ questions: 8
 > - **C.** Get follow-up MRI in 6 weeks.
 > - **D.** Obtain bone scan.
 
-> [!success]- Answer B: A. Urgent neurosurgery consultation
+> [!success]- Show answer (part B)
+> **Answer: A. Urgent neurosurgery consultation**
+>
 > Urgent neurosurgery consultation.
 >
 > ![[CR NEURO 9-4b ans.jpg]]
@@ -101,7 +107,9 @@ questions: 8
 > - **C.** Pyelonephritis
 > - **D.** Ruptured viscus with abscess formation
 
-> [!success]- Answer A: B. Lumbar fusion hardware infection
+> [!success]- Show answer (part A)
+> **Answer: B. Lumbar fusion hardware infection**
+>
 > Lumbar fusion hardware infection. Note the soft tissue thickening seen in the right psoas muscle and lucency surrounding the tip of the right pedicle screw.
 
 > [!question] Part B
@@ -116,7 +124,9 @@ questions: 8
 > - **C.** Metastasis
 > - **D.** Inflammatory spondylitis
 
-> [!success]- Answer B: A. Discitis/osteomyelitis
+> [!success]- Show answer (part B)
+> **Answer: A. Discitis/osteomyelitis**
+>
 > Discitis/osteomyelitis. This is at the level of hardware as noted on CT and likely to be secondary to hardware infection.
 >
 > ![[CR NEURO 10-1b ans.jpg]]
@@ -156,7 +166,9 @@ questions: 8
 > - **C.** Surrounding soft tissue stranding
 > - **D.** Osteophytosis
 
-> [!success]- Answer A: B. Intraosseous gas
+> [!success]- Show answer (part A)
+> **Answer: B. Intraosseous gas**
+>
 > Intraosseous gas. Presence of intraosseous gas raises concern for emphysematous osteomyelitis, particularly given lack of contiguity with the joint space.
 
 > [!question] Part B
@@ -171,7 +183,9 @@ questions: 8
 > - **C.** Metastasis
 > - **D.** Emphysematous osteomyelitis
 
-> [!success]- Answer B: D. Emphysematous osteomyelitis
+> [!success]- Show answer (part B)
+> **Answer: D. Emphysematous osteomyelitis**
+>
 > Emphysematous osteomyelitis. The abnormal enhancement and intraosseous collections are concerning for emphysematous osteomyelitis.
 >
 > Imaging Findings: Figure 1. Noncontrast CT scan through the pelvis demonstrates intraosseous gas (arrows).Figure 2. Postcontrast fat-suppressed axial T1w image shows abnormal soft tissue enhancement and multifocal intraosseous (solid arrows) and intramuscular abscesses (dotted arrows). The constellation of findings is concerning for emphysematous osteomyelitis.
@@ -207,7 +221,9 @@ questions: 8
 > - **C.** Modic type 1 endplate changes and right psoas hematoma
 > - **D.** Retroperitoneal fibrosis and secondary endplate changes
 
-> [!success]- Answer A: B. Discitis/osteomyelitis with a right psoas abscess
+> [!success]- Show answer (part A)
+> **Answer: B. Discitis/osteomyelitis with a right psoas abscess**
+>
 > Discitis/osteomyelitis with a right psoas abscess. There is edema and enhancement involving the endplates of L4 and L5 is suggestive of an infectious process with a focal right psoas abscess. Paravertebral psoas abscesses should prompt a careful search for spinal infections. Infection and abscess formation in the iliopsoas is typically due to spread of infection from contiguous structures, most commonly bone, kidney, bowel, and appendix.
 
 > [!question] Part B
@@ -218,7 +234,9 @@ questions: 8
 > - **C.** Abscess
 > - **D.** Retroperitoneal fibrosis
 
-> [!success]- Answer B: B. Retroperitoneal hematoma
+> [!success]- Show answer (part B)
+> **Answer: B. Retroperitoneal hematoma**
+>
 > Retroperitoneal hematoma. Iliopsoas is the most common site for a spontaneous retroperitoneal hemorrhage either secondary to anticoagulation or a bleeding diathesis. The MR appearance of the hematoma is variable, depending on the age of the hematoma.
 >
 > ![[CR NEURO 10-3b ans.jpg]]
@@ -256,7 +274,9 @@ questions: 8
 > - **C.** Facet joint septic arthritis
 > - **D.** Modic type 1 degenerative changes
 
-> [!success]- Answer A: C. Facet joint septic arthritis
+> [!success]- Show answer (part A)
+> **Answer: C. Facet joint septic arthritis**
+>
 > Facet joint septic arthritis. Postcontrast T1 and STIR images demonstrate a small collection and increased STIR signal abnormality within the L4–L5 facet joint, consistent with septic facet joint.
 
 > [!question] Part B
@@ -267,7 +287,9 @@ questions: 8
 > - **C.** Clostridium difficile
 > - **D.** E. coli
 
-> [!success]- Answer B: A. Staphylococcus aureus
+> [!success]- Show answer (part B)
+> **Answer: A. Staphylococcus aureus**
+>
 > Staphylococcus aureus. Staphylococcus aureus is the offending organism in a majority of the cases. The next most common organism is Streptococcus.
 >
 > ![[CR NEURO 10-4b ans.jpg]]
@@ -301,7 +323,9 @@ questions: 8
 > - **C.** Antibiotics
 > - **D.** Surgery
 
-> [!success]- Answer A: B. MRI of the spine
+> [!success]- Show answer (part A)
+> **Answer: B. MRI of the spine**
+>
 > MRI of the spine. Given the patient’s symptoms and paraspinal soft tissue thickening, it is important to determine intrathecal involvement. An MRI will also provide superior soft tissue detail and asses for osseous involvement.
 
 > [!question] Part B
@@ -314,7 +338,9 @@ questions: 8
 > - **C.** Metastasis
 > - **D.** Modic type 1 changes
 
-> [!success]- Answer B: B. Tuberculous spondylitis
+> [!success]- Show answer (part B)
+> **Answer: B. Tuberculous spondylitis**
+>
 > Tuberculous spondylitis. Tuberculous spondylitis (TS) often presents with hyperintense marrow, disc, phlegmon/abscess on the STIR, and marrow enhancement. There is usually sparing of the intervertebral disc.
 >
 > ![[CR NEURO 10-5b ans.jpg]]
@@ -352,7 +378,9 @@ questions: 8
 > - **C.** IV steroid administration
 > - **D.** Continued follow-up
 
-> [!success]- Answer: B. Urgent neurosurgical consultation
+> [!success]- Show answer
+> **Answer: B. Urgent neurosurgical consultation**
+>
 > Urgent neurosurgical consultation. There is discitis/osteomyelitis and epidural abscess causing cord compression. Urgent neurosurgical consultation is therefore necessary.
 >
 > ![[CR NEURO 10-15 ans.jpg]]

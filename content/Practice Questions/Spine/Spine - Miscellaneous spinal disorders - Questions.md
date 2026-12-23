@@ -12,7 +12,7 @@ questions: 6
 **6 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 6
 > - **C.** Larger-size vertebral bodies in the lower cervical spine
 > - **D.** Patient motion due to breathing during CT acquisition
 
-> [!success]- Answer: A. Photon starvation at the shoulder area
+> [!success]- Show answer
+> **Answer: A. Photon starvation at the shoulder area**
+>
 > Insufficient x-ray photons arrive at the detector at the lower cervical levels because of the patient’s large shoulders, which is known as photon starvation.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 6
 > - **C.** Diffuse idiopathic skeletal hyperostosis
 > - **D.** Ankylosing spondylitis
 
-> [!success]- Answer: C. Diffuse idiopathic skeletal hyperostosis
+> [!success]- Show answer
+> **Answer: C. Diffuse idiopathic skeletal hyperostosis**
+>
 > Diffuse idiopathic skeletal hyperostosis (DISH) is not a true arthropathy but a bone-forming diathesis. DISH is an enthesopathy that primarily ossifies ligaments and tendons. The flowing paraspinal osteophytes, which are characteristic of DISH, represent ossification of the longitudinal ligaments. DISH does not affect joint cartilage, articulating bone, or the disc spaces. DISH is most commonly observed in the thoracic spine and, unlike ankylosing spondylitis, it does not ossify Sharpey fibers. The ossification at the disc spaces bulges anteriorly. The diagnosis of DISH is made when this flowing ossification involves four or more contiguous vertebral bodies with their intervening disc spaces. In the cervical spine, DISH ossification may be so large that it causes dysphagia.
 >
 > > [!quote]- References
@@ -74,7 +78,9 @@ questions: 6
 > - **C.** Sacroiliitis
 > - **D.** Sacral insufficiency fracture
 
-> [!success]- Answer: D. Sacral insufficiency fracture
+> [!success]- Show answer
+> **Answer: D. Sacral insufficiency fracture**
+>
 > Sacral insufficiency fracture. This is the most likely diagnosis in view of the morphology, location, and patient demographics.
 >
 > ![[CR NEURO 9-9 ans.jpg]]
@@ -112,7 +118,9 @@ questions: 6
 > - **C.** CRP elevation
 > - **D.** Leukocytosis
 
-> [!success]- Answer A: C. CRP elevation
+> [!success]- Show answer (part A)
+> **Answer: C. CRP elevation**
+>
 > CRP elevation. This is likely ankylosing spondylitis, with presence of fusing syndesmophytes, bilateral sacroiliac joint fusion, and a chronic fracture involving L3 vertebral body. Although nonspecific, CRP has been found to be elevated in AS. Because this is a seronegative spondyloarthropathy, the RF factor is absent. ANA is seen with lupus, and there is no evidence of infection to suggest leukocytosis.
 
 > [!question] Part B
@@ -123,7 +131,9 @@ questions: 6
 > - **C.** Discitis/osteomyelitis
 > - **D.** Psoriatic arthritis
 
-> [!success]- Answer B: B. Ankylosing spondylitis
+> [!success]- Show answer (part B)
+> **Answer: B. Ankylosing spondylitis**
+>
 > Ankylosing spondylitis.
 >
 > ![[CR NEURO 10-13b ans.jpg]]
@@ -155,7 +165,9 @@ questions: 6
 > - **C.** Neoplastic
 > - **D.** Repetitive stress injury
 
-> [!success]- Answer: D. Repetitive stress injury
+> [!success]- Show answer
+> **Answer: D. Repetitive stress injury**
+>
 > Repetitive stress injury. The etiology is believed to be chronic stress-related injury resulting in a fracture of the pars interarticularis. It most often develops in the first decade of life and is not present at birth.
 >
 > ![[CR NEURO 12-7 ans.jpg]]
@@ -191,7 +203,9 @@ questions: 6
 > - **C.** Chiari 1 malformation
 > - **D.** Aberrant left subclavian artery
 
-> [!success]- Answer: A. Vertebral segmentation anomaly
+> [!success]- Show answer
+> **Answer: A. Vertebral segmentation anomaly**
+>
 > Vertebral segmentation anomaly.
 >
 > ![[CR NEURO 12-8 ans.jpg]]

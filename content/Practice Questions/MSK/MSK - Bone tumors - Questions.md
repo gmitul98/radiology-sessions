@@ -12,7 +12,7 @@ questions: 14
 **14 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 14
 > - **C.** Metadiaphysis
 > - **D.** Periosteum
 
-> [!success]- Answer: C. Metadiaphysis
+> [!success]- Show answer
+> **Answer: C. Metadiaphysis**
+>
 > The majority of cases of Ewing sarcoma are metadiaphyseal in location (44% to 59%), followed by diaphyseal in 33% to 35% and metaphyseal in 5% to 15%. Lesions originating in the epiphysis are rare.
 >
 > > [!quote]- References
@@ -46,7 +48,9 @@ questions: 14
 > - **C.** Ewing sarcoma
 > - **D.** Metastasis
 
-> [!success]- Answer: B. Giant cell tumor
+> [!success]- Show answer
+> **Answer: B. Giant cell tumor**
+>
 > The question describes the classic appearance of a giant cell tumor, which is located in the metaphysis with epiphyseal extension typically to the subarticular margin. The majority of these tumors occur between the ages of 20 and 50, with peak incidence in the third decade of life. Giant cell tumors may also exhibit radiographically aggressive features such as expansile remodeling, cortical thinning or breakthrough, soft tissue mass, and a wide zone of transition.
 >
 > > [!quote]- References
@@ -66,7 +70,9 @@ questions: 14
 > - **C.** Chondroblastoma
 > - **D.** Osteochondroma
 
-> [!success]- Answer: C. Chondroblastoma
+> [!success]- Show answer
+> **Answer: C. Chondroblastoma**
+>
 > Chondroblastomas most commonly occur in the epiphysis or epiphyseal equivalents of bone and growth may extend into the metaphysis. Unicameral bone cyst, enchondroma, and osteochondromas are benign osseous lesions, which most commonly occur in the metaphysis of the bone.
 >
 > > [!quote]- References
@@ -90,7 +96,9 @@ questions: 14
 > - **C.** Lipoid
 > - **D.** Osseous
 
-> [!success]- Answer A: A. Chondroid
+> [!success]- Show answer (part A)
+> **Answer: A. Chondroid**
+>
 > The lesion that spans the proximal humeral metadiaphysis and diaphysis is chondroid composition. Chondroid matrix descriptors include rings and arcs, popcorn, focal stippled, and flocculent. Osseous and fibrous are two other types of bone tumor matrix.
 >
 > > [!quote]- References
@@ -104,7 +112,9 @@ questions: 14
 > - **C.** Pathologic fracture
 > - **D.** Soft tissue mass
 
-> [!success]- Answer B: D. Soft tissue mass
+> [!success]- Show answer (part B)
+> **Answer: D. Soft tissue mass**
+>
 > Chondroid matrix, endosteal scalloping, and pathologic fracture may be seen with both enchondromas and chondrosarcomas. Cortical destruction and soft tissue mass are features of chondrosarcoma. Lesional pain and increased uptake on nuclear medicine bone scan (greater than the anterior iliac crest) are also highly suspicious for chondrosarcoma.
 >
 > > [!quote]- References
@@ -126,7 +136,9 @@ questions: 14
 > - **C.** Parosteal osteosarcoma
 > - **D.** Periosteal osteosarcoma
 
-> [!success]- Answer: B. Ewing sarcoma
+> [!success]- Show answer
+> **Answer: B. Ewing sarcoma**
+>
 > The imaging depicts Ewing sarcoma, a round cell sarcoma with a predilection for the diaphysis and metadiaphysis of long bones. A permeative, destructive osseous lesion with soft tissue mass is characteristic. The majority of cases occur in the pelvis, extremities, and ribs. Differential considerations include conventional osteosarcoma (high grade, intramedullary) and lymphoma, which has a permeative appearance and often a prominent soft tissue mass component. Following osteosarcoma, Ewing sarcoma is the most common primary, malignant bone tumor of childhood and adolescence.
 >
 > > [!quote]- References
@@ -150,7 +162,9 @@ questions: 14
 > - **C.** Well-defined, elongated lytic lesion with osseous matrix
 > - **D.** Expansile, eccentric, geographic lucent lesion with osseous matrix
 
-> [!success]- Answer A: A. Septated, eccentric, geographic lucent lesion with no identifiable matrix
+> [!success]- Show answer (part A)
+> **Answer: A. Septated, eccentric, geographic lucent lesion with no identifiable matrix**
+>
 > Radiographically, bone lesions should be described in detail to include their location, margin, zone of transition, periosteal reaction, mineralization/matrix, size, number of lesions, and presence/absence of a soft tissue component. Radiographically, this lesion in the proximal tibial metadiaphysis is best described as an eccentrically located lucent lesion with a distinct or geographic margin, thin peripheral sclerotic rim, and internal septations, descriptors all suggesting benignity. “Lucent” has a more benign connotation, whereas “lytic” suggests a more aggressive lesion. This lesion is not expansile and is not elongated and there are no aggressive features such as periosteal reaction, cortical breakthrough, soft tissue component, or pathologic fracture.
 >
 > > [!quote]- References
@@ -165,7 +179,9 @@ questions: 14
 > - **D.** Metastasis
 > - **E.** Osteoblastoma
 
-> [!success]- Answer B: C. Chondromyxoid fibroma
+> [!success]- Show answer (part B)
+> **Answer: C. Chondromyxoid fibroma**
+>
 > Chondromyxoid fibroma is a rare benign cartilaginous tumor of the bone, with approximately 50% of lesions developing in the tibia or femur. They are typically eccentrically located within the metaphysis with a geographic lobulated margin, septations, and a thin sclerotic rim, as seen in this case. They can also be elongated and expansile, and can erode through the cortex, but these features were not present in this case. Although chondromyxoid fibromas and aneurysmal bone cysts can have overlapping features, aneurysmal bone cysts are usually expansile with prominent cortical thinning, features that are not present in this case. Chondroblastoma is almost always an epiphyseal or apophyseal lesion. Eccentricity, internal septations, and thin sclerotic margin would be highly unusual features of osseous metastasis. Osteoblastomas are bone-producing tumors that most commonly occur in the axial skeleton. They are radiographically highly variable and may be blastic, lytic, or mixed lytic– blastic but often have a thick peripheral sclerosis similar to osteoid osteoma. The lesions may be well defined, exophytic, or very aggressive in radiographic appearance. Although a differential possibility in this location, choice E is not the most compatible choice for the radiographic and CT appearance of this lesion.
 >
 > > [!quote]- References
@@ -187,7 +203,9 @@ questions: 14
 > - **C.** Expansile remodeling
 > - **D.** Eccentric location of lesion
 
-> [!success]- Answer: B. Cortical destruction
+> [!success]- Show answer
+> **Answer: B. Cortical destruction**
+>
 > Telangiectatic osteosarcoma is a rare variant of osteogenic sarcoma consisting of large hemorrhagic or necrotic spaces surrounded by viable sarcomatous tissue. Fluid-filled cavities make up the majority of such tumors (>90%). Internal fluid–fluid levels are commonly seen on CT and MRI, although such findings are not specific to telangiectatic osteosarcoma. Fluid–fluid levels are also characteristically seen with aneurysmal bone cysts (ABC), which are benign tumor-like lesions of the bone. Because prognosis and treatment of these two entities differ substantially, accurate diagnosis is imperative. Imaging features that favor telangiectatic osteosarcoma over ABC include 1. Thick nodular septations and a surrounding soft tissue component (best demonstrated on CT or
 >
 > MRI following contrast administration) 2. Matrix mineralization in the lesion 3. Cortical destruction or other aggressive features
@@ -215,7 +233,9 @@ questions: 14
 > - **C.** Disorganized
 > - **D.** Spiculated (sunburst)
 
-> [!success]- Answer A: D. Spiculated (sunburst)
+> [!success]- Show answer (part A)
+> **Answer: D. Spiculated (sunburst)**
+>
 > Periosteal reaction occurs in response to a wide variety of osseous insults. Multiple patterns of periosteal new bone formation may occur, often with considerable overlap of appearance in benign and malignant lesions. In general, periosteal reaction may be classified as nonaggressive or aggressive in appearance. Nonaggressive patterns of periosteal reaction include thin, thick, solid, thick irregular, and septated varieties. These types of periosteal reaction are typically seen with benign, slow processes such as healing fractures or osteoid osteoma. Aggressive forms of periosteal reaction include laminated or lamellated (onion skin), spiculated (perpendicular or sunburst), disorganized, and marginal periosteal elevation (Codman triangle). Such patterns of periosteal reaction suggest a more aggressive biologic behavior and can be seen in the setting of primary bone tumors, infection, and metastases. In the present case, spicules of periosteal new bone radiate from the femoral shaft in a divergent pattern typical of an aggressive spiculated (sunburst)-type pattern.
 >
 > > [!quote]- References
@@ -229,7 +249,9 @@ questions: 14
 > - **C.** Conventional osteosarcoma
 > - **D.** Chondroblastoma
 
-> [!success]- Answer B: C. Conventional osteosarcoma
+> [!success]- Show answer (part B)
+> **Answer: C. Conventional osteosarcoma**
+>
 > Of the entities presented, choice C (conventional osteosarcoma) is most likely to demonstrate a spiculated (sunburst) type of periosteal reaction. Osteomyelitis may also demonstrate a spiculated pattern of periosteal reaction, although more commonly is characterized as disorganized, thin, or lamellated. Eosinophilic granuloma lesions may be associated with a thick or laminated pattern of periosteal reaction, especially during the healing phase. Periosteal reaction associated with chondroblastoma most commonly occurs in large lesions and can be thick, solid, or laminated.
 >
 > > [!quote]- References
@@ -249,7 +271,9 @@ questions: 14
 > - **C.** Presence of cortical expansion
 > - **D.** Presence of a sclerotic margin
 
-> [!success]- Answer: A. Lacks periosteal reaction
+> [!success]- Show answer
+> **Answer: A. Lacks periosteal reaction**
+>
 > Malignant fibrous histiocytoma (MFH) is a pleomorphic sarcoma that occurs most commonly in soft tissues, although it may also occur primarily in bone. MFH of the bone accounts for 5% of all primary malignant bone tumors with a peak prevalence in the fourth decade of life. Most tumors arise in the appendicular skeleton, predominantly centered in the metaphysis of long tubular bones. Although most cases of MFH arise spontaneously, tumors can also develop in the setting of prior radiation, surgery, trauma, or preexisting benign osseous lesions. In contrast to other primary tumors of the bone, MFH is not typically associated with periosteal reaction. It generally does not have a sclerotic margin and does have an associated soft tissue mass, findings consistent with malignancy. It typically does not have cortical expansion.
 >
 > > [!quote]- References
@@ -269,7 +293,9 @@ questions: 14
 > - **C.** Wide zone of transition
 > - **D.** Sunburst periosteal reaction
 
-> [!success]- Answer: A. Expansile
+> [!success]- Show answer
+> **Answer: A. Expansile**
+>
 > Adamantinoma is a rare, low-grade osseous malignancy that has a predilection for the anterior cortex of the tibial diaphysis. Fibular cases have also been reported. It is expansile, multilocular with areas of sclerosis and lysis, and has a narrow zone of transition. Cortical breakthrough occurs in 15% to 50% of cases. Soft tissue mass and solid periosteal reaction are associated with cortical breakthrough.
 >
 > > [!quote]- References
@@ -289,7 +315,9 @@ questions: 14
 > - **C.** Hyperphosphatemia
 > - **D.** Hypercalcemia
 
-> [!success]- Answer: A. Hypoglycemia
+> [!success]- Show answer
+> **Answer: A. Hypoglycemia**
+>
 > The term hemangiopericytoma was originally described as a distinct vascular tumor with a staghorn-branching vascular pattern. This pattern is now characterized as a histopathologic pattern rather than a distinct clinicopathologic entity, and the term solitary fibrous tumor is favored by soft tissue pathologists. However, the terms hemangiopericytoma and solitary fibrous tumor are used interchangeably by some authors. Solitary fibrous tumor is a heterogeneous group of benign and malignant neoplasms composed of spindle cells. Oncogenic hypoglycemia and osteomalacia have been associated with these lesions.
 >
 > > [!quote]- References
@@ -309,7 +337,9 @@ questions: 14
 > - **C.** Langerhans cell histiocytosis
 > - **D.** Multiple myeloma
 
-> [!success]- Answer: B. Cystic angiomatosis
+> [!success]- Show answer
+> **Answer: B. Cystic angiomatosis**
+>
 > The condition described is cystic angiomatosis. Radiographically, the lesions are characteristically round or ovoid, well defined, and lytic with sclerotic margins with no matrix formation or periosteal reaction. Visceral organ involvement is present in 60% to 70% of cases.
 >
 > > [!quote]- References
@@ -331,7 +361,9 @@ questions: 14
 > - **C.** Geographic, ill defined
 > - **D.** Nongeographic, permeative
 
-> [!success]- Answer: D. Nongeographic, permeative
+> [!success]- Show answer
+> **Answer: D. Nongeographic, permeative**
+>
 > The lesion in the humerus is best described as an ill-defined, lytic lesion with a permeative pattern of osseous destruction (type 3 margin). This margin is characteristic of an aggressive bone lesion/process such as lymphoma, osteosarcoma, Ewing sarcoma, and osteomyelitis. This case is an example of osseous lymphoma. Answer A describes a type 1b margin, and answer C describes a type 1c margin. Answer B is not a correct margin description.
 >
 > > [!quote]- References
@@ -351,7 +383,9 @@ questions: 14
 > - **C.** Periosteal reaction is uncommon.
 > - **D.** Often associated with a soft tissue mass.
 
-> [!success]- Answer: D. Often associated with a soft tissue mass.
+> [!success]- Show answer
+> **Answer: D. Often associated with a soft tissue mass.**
+>
 > Osseous lymphoma arises in the location of persistent red marrow with a peak incidence in the sixth and seventh decades of life. The lesion is lytic with permeative bone destruction and no true matrix. Periosteal reaction is present in approximately 60% of cases. Cortical destruction is often subtle, if at all visible, radiographically. A soft tissue mass is characteristic, and it may be small or disproportionately large.
 >
 > > [!quote]- References

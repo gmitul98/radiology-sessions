@@ -12,7 +12,7 @@ questions: 17
 **17 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 17
 > - **C.** 50% to 60%
 > - **D.** 70% to 80%
 
-> [!success]- Answer: B. 30% to 40%
+> [!success]- Show answer
+> **Answer: B. 30% to 40%**
+>
 > 30% to 40% of the bone mineralization must be lost to be visualized by radiographs. Radiographs are insensitive in detecting early bone loss.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 17
 > - **C.** Osteopenia
 > - **D.** Osteoporosis
 
-> [!success]- Answer A: C. Osteopenia
+> [!success]- Show answer (part A)
+> **Answer: C. Osteopenia**
+>
 > The T-score is most commonly used for diagnosis. According to the World Health Organization Criteria, a normal bone mineral density has a T-score ≥−1.0, osteopenia is between −1.0 and −2.5, and osteoporosis is ≤−2.5. In this case, the T-score is in the range of osteopenia. When diagnosing osteoporosis, the lower of the T-scores between the PA spine (not shown in this case) and the hip is used. When evaluating the hip for fracture risk, the lower of the T-scores of the hip should be used.
 >
 > > [!quote]- References
@@ -64,7 +68,9 @@ questions: 17
 > - **C.** The Z-score is the absolute bone mineral density score.
 > - **D.** The Z-score is calculated by comparing the patient to a young-normal reference population.
 
-> [!success]- Answer B: B. The T-score is calculated by comparing the patient to a young-normal reference population.
+> [!success]- Show answer (part B)
+> **Answer: B. The T-score is calculated by comparing the patient to a young-normal reference population.**
+>
 > Absolute bone mineral density (BMD) measurements are not used for the diagnosis of osteoporosis. Instead, T-score values are used for diagnosis. The T-score is a standardized score calculated by subtracting the BMD of a young-normal reference population from the patient’s measured BMD and dividing by the standard deviation of a young-normal reference population. A Z-score is calculated similar to a T-score, except the patient is compared against an age-matched reference population instead of a young-normal reference population.
 >
 > > [!quote]- References
@@ -86,7 +92,9 @@ questions: 17
 > - **C.** Abnormal calcium distribution
 > - **D.** Abnormal phosphate distribution
 
-> [!success]- Answer: A. Abnormal osteoclast function
+> [!success]- Show answer
+> **Answer: A. Abnormal osteoclast function**
+>
 > The pelvis radiograph depicts osteopetrosis, as noted by the diffusely dense bones. This results from abnormal osteoclast function. The abnormal osteoclasts lead to an imbalance between bone formation and bone resorption. The bone is unable to be remodeled appropriately, and a normal intramedullary space is not created. Bone production is, however, not impaired. Collectively, this results in a predisposition to fractures at sites of stress and subsequent poor fracture healing. Radiographically, the bones are diffusely and uniformly dense with loss of the normal corticomedullary differentiation. It involves the epiphysis, metaphysis, and diaphysis. There is undertubulation of the metaphysis, often seen in the distal femur. The cranial vault may be diffusely thickened and sclerotic with loss of the diploic space. There may be sclerosis of the skull base. The spine may have a bone-within-a-bone appearance.
 >
 > > [!quote]- References
@@ -108,7 +116,9 @@ questions: 17
 > - **C.** Chondrosarcoma
 > - **D.** Periprosthetic osteolysis
 
-> [!success]- Answer: D. Periprosthetic osteolysis
+> [!success]- Show answer
+> **Answer: D. Periprosthetic osteolysis**
+>
 > Osteolysis of the pelvis is a common complication following total hip replacement arthroplasty. It is associated with well-defined lucencies surrounding the implant with a narrow zone of transition and endosteal scalloping. Multiple myeloma is usually associated with multiple small, variable-sized lytic lesions and bone demineralization. The majority of chondrosarcomas contain mineralized chondroid matrix. The lytic form of Paget disease is an early phase characterized by osteolysis. In the skull, there are typically large areas of osteolysis most commonly affecting the frontal and occipital bones. In long bones, there is often a sharp demarcation between the advancing osteolytic margin and normal bone, the so-called blade of grass sign.
 >
 > > [!quote]- References
@@ -130,7 +140,9 @@ questions: 17
 > - **C.** Sclerotic bone metastases
 > - **D.** Fibrous dysplasia
 
-> [!success]- Answer: B. Paget disease
+> [!success]- Show answer
+> **Answer: B. Paget disease**
+>
 > Radiographic and CT features of Paget disease in the pelvis and long bones include cortical and trabecular thickening, osseous enlargement, and osseous deformity.
 >
 > > [!quote]- References
@@ -152,7 +164,9 @@ questions: 17
 > - **C.** Widespread destructive lesions
 > - **D.** Splenic lesions
 
-> [!success]- Answer: D. Splenic lesions
+> [!success]- Show answer
+> **Answer: D. Splenic lesions**
+>
 > Gorham disease (Gorham massive osteolysis, Gorham-Stout syndrome, disappearing bone disease) is a rare vascular disorder of lymphatic etiology characterized by spontaneous, progressive resorption of the bone. Gorham disease may affect any bone, although the skull, shoulder, and pelvis are most commonly involved. Osteolysis usually involves a single bone, but may extend to regional bones from a single focus, without regard for joint boundaries. Although a history of prior trauma is often elicited and pathologic fractures are not uncommon, these features are not specific for Gorham disease. Conversely, splenic lesions (cysts) and soft tissue changes adjacent to the site of skeletal involvement are commonly seen in patients with Gorham disease.
 >
 > > [!quote]- References
@@ -176,7 +190,9 @@ questions: 17
 > - **C.** Hypothyroidism
 > - **D.** Hypoparathyroidism
 
-> [!success]- Answer A: B. Hyperparathyroidism
+> [!success]- Show answer (part A)
+> **Answer: B. Hyperparathyroidism**
+>
 > The shoulder radiograph depicts subchondral resorption of the distal clavicle and possible subtendinous resorption of the greater tuberosity at the supraspinatus tendon insertion. The knee radiograph demonstrates subtle subperiosteal resorption of the medial surface of the tibial metaphysis. These findings are typical of hyperparathyroidism.
 >
 > > [!quote]- References
@@ -190,7 +206,9 @@ questions: 17
 > - **C.** Subligamentous resorption of the coracoclavicular ligament at the clavicular attachment
 > - **D.** Subperiosteal resorption of the radial surface of the second and third digit middle phalanx
 
-> [!success]- Answer B: D. Subperiosteal resorption of the radial surface of the second and third digit middle phalanx
+> [!success]- Show answer (part B)
+> **Answer: D. Subperiosteal resorption of the radial surface of the second and third digit middle phalanx**
+>
 > All of the findings described are consistent with hyperparathyroidism; however, the earliest finding radiographically is subperiosteal resorption of the radial surface of the second and third digit middle phalanx of the hand. Radiographic findings of hyperparathyroidism include osteoporosis, subperiosteal resorption, subchondral resorption, subtendinous and subligamentous resorption, physeal resorption, acroosteolysis, brown tumors, soft tissue calcifications, and chondrocalcinosis.
 >
 > > [!quote]- References
@@ -204,7 +222,9 @@ questions: 17
 > - **C.** 35% to 45%
 > - **D.** 15% to 25%
 
-> [!success]- Answer C: A. 75% to 85%
+> [!success]- Show answer (part C)
+> **Answer: A. 75% to 85%**
+>
 > 75% to 85% of cases of primary hyperparathyroidism are attributed to a parathyroid adenoma. 10% to 20% are due to parathyroid hyperplasia, and 1% to 5% are due to a parathyroid carcinoma.
 >
 > > [!quote]- References
@@ -224,7 +244,9 @@ questions: 17
 > - **C.** 2.8 cm
 > - **D.** 3.3 cm
 
-> [!success]- Answer: B. 2.3 cm
+> [!success]- Show answer
+> **Answer: B. 2.3 cm**
+>
 > The thickened heel pad is considered classic for acromegaly. A heel pad is considered thickened if it is >2.3 cm in a male and 2.15 cm in a female. Other findings noted in acromegaly include widened joint and disc spaces, cranial thickening, osteophytosis, thickened diaphysis of the long bones, spade-like terminal tufts of the distal phalanges, and degenerative arthropathy.
 >
 > > [!quote]- References
@@ -244,7 +266,9 @@ questions: 17
 > - **C.** Distal phalanges
 > - **D.** Metacarpals
 
-> [!success]- Answer: D. Metacarpals
+> [!success]- Show answer
+> **Answer: D. Metacarpals**
+>
 > Thyroid acropachy typically occurs after treatment is initiated in a patient with Graves disease. This disease may occur years after treatment began. Periosteal new bone formation has a lacy appearance, is asymmetric in distribution, and most commonly affects the upper extremities. The most common location is the metacarpals. It typically involves the radial aspect of the first through fourth metacarpals and the ulnar aspect of the fifth metacarpal.
 >
 > > [!quote]- References
@@ -264,7 +288,9 @@ questions: 17
 > - **C.** Widened medullary space of the tubular bones leads to absence of tubulation.
 > - **D.** Thinned horizontal trabeculae of the spine lead to a striated vertebral body appearance.
 
-> [!success]- Answer: C. Widened medullary space of the tubular bones leads to absence of tubulation.
+> [!success]- Show answer
+> **Answer: C. Widened medullary space of the tubular bones leads to absence of tubulation.**
+>
 > Thalassemia leads to expansion of the medullary cavity of bones. This expansion is the result of anemia, hemosiderin deposition, and fibrosis. In the long tubular bones, this expansion is seen as squaring of the bones and loss of the normal tubulation. Diffuse osteopenia and extramedullary hematopoiesis may also be seen. In the skull, the diploic space is widened and the trabeculae are thickened. These changes cause the characteristic “hair-on-end” appearance. In the spine, there is a relative paucity of horizontal trabeculae. The trabeculae present are thickened, leading to a striated appearance. On MRI, the marrow may be low in signal on both T1- and T2-weighted MR sequences, while the hemosiderin deposition in the marrow may demonstrate blooming on a GRE sequence.
 >
 > > [!quote]- References
@@ -286,7 +312,9 @@ questions: 17
 > - **C.** Diabetes mellitus
 > - **D.** Osteomalacia
 
-> [!success]- Answer: C. Diabetes mellitus
+> [!success]- Show answer
+> **Answer: C. Diabetes mellitus**
+>
 > The image demonstrates a calcaneal insufficiency avulsion (CIA) fracture, which is thought to be specific for diabetes. This is seen as elevation of the posterior tubercle by the Achilles tendon.
 >
 > > [!quote]- References
@@ -308,7 +336,9 @@ questions: 17
 > - **C.** The T2-weighted signal of red marrow is greater than skeletal muscle or intervertebral discs.
 > - **D.** The T2-weighted signal of red marrow is less than skeletal muscle or intervertebral discs.
 
-> [!success]- Answer A: A. The T1-weighted signal of red marrow is greater than skeletal muscle or intervertebral discs.
+> [!success]- Show answer (part A)
+> **Answer: A. The T1-weighted signal of red marrow is greater than skeletal muscle or intervertebral discs.**
+>
 > The internal standard for characterizing red marrow on MRI is that the normal red marrow is higher in T1-weighted signal in comparison to skeletal muscle or intervertebral discs. Red marrow comprises ~40% fat; thus, it has a greater signal intensity when compared to muscle or intervertebral discs. There is no reliable T2-weighted internal standard for evaluating red marrow.
 >
 > > [!quote]- References
@@ -322,7 +352,9 @@ questions: 17
 > - **C.** Metaphysis
 > - **D.** Diaphysis
 
-> [!success]- Answer B: C. Metaphysis
+> [!success]- Show answer (part B)
+> **Answer: C. Metaphysis**
+>
 > Red marrow converts to yellow marrow in the following order: epiphysis and apophysis, diaphysis, and finally the metaphysis. The conversion begins in the distal extremities and progresses proximally. By 20 to 25 years of age, the appendicular skeleton is mostly fatty marrow; the exception is the proximal metaphysis of the humerus and femur, which may retain red marrow in the normal patient.
 >
 > > [!quote]- References
@@ -336,7 +368,9 @@ questions: 17
 > - **C.** Heterogeneously fatty soft tissue masses in the appendicular skeleton
 > - **D.** Heterogeneously fatty soft tissue masses in the axial skeleton
 
-> [!success]- Answer C: D. Heterogeneously fatty soft tissue masses in the axial skeleton
+> [!success]- Show answer (part C)
+> **Answer: D. Heterogeneously fatty soft tissue masses in the axial skeleton**
+>
 > Masses in extramedullary hematopoiesis are characteristically well defined, multiple, and located in the axial skeleton and contain macroscopic internal fat.
 >
 > > [!quote]- References
@@ -360,7 +394,9 @@ questions: 17
 > - **C.** Aplastic anemia
 > - **D.** Malignancy
 
-> [!success]- Answer A: D. Malignancy
+> [!success]- Show answer (part A)
+> **Answer: D. Malignancy**
+>
 > The sagittal T1 image demonstrates the bone marrow signal to be higher than the intervertebral disc, consistent with red marrow. The axial images demonstrate diffuse enhancement of the bone marrow, consistent with malignancy. This case is an example of leukemia.
 >
 > > [!quote]- References
@@ -376,7 +412,9 @@ questions: 17
 > - **C.** Aplastic anemia
 > - **D.** Malignancy
 
-> [!success]- Answer B: B. Sickle cell anemia
+> [!success]- Show answer (part B)
+> **Answer: B. Sickle cell anemia**
+>
 > This case demonstrates diffuse red marrow reconversion of the entirety of the visualized pelvis and sacrum. Given the options provided, this appearance is most consistent with sickle cell disease.
 >
 > > [!quote]- References
@@ -392,7 +430,9 @@ questions: 17
 > - **C.** Aplastic anemia
 > - **D.** Malignancy
 
-> [!success]- Answer C: A. Marrow reconversion
+> [!success]- Show answer (part C)
+> **Answer: A. Marrow reconversion**
+>
 > The metaphysis of the humerus demonstrates T1-weighted signal higher than the adjacent muscle. This is consistent with red marrow. This may be interpreted as within normal limits for the patient’s age or could be considered red marrow reconversion due to a need for increased red marrow resulting from increased training. Red marrow reconversion progresses in the reverse order as seen for red-to-yellow marrow conversion, meaning the axial skeleton converts first followed by the metaphysis, diaphysis, and then the epiphysis and apophysis of the appendicular skeleton. The differential diagnosis for increased red marrow includes red marrow reconversion, red marrow repopulation in conditions such as sickle cell disease and thalassemia, red marrow stimulation from medications, rebound from chemotherapy, marrow deposition diseases, myelofibrosis, and tumors. Other than red marrow reconversion, these additional diseases would be expected to have more marrow reconversion than what is seen in this case. Given the provided history, however, the most likely cause is marrow reconversion associated with increased training. Aplastic anemia results in decreased red marrow. Diagnosis of malignancy involving the marrow is aided by contrast-enhanced studies.
 >
 > > [!quote]- References
@@ -414,7 +454,9 @@ questions: 17
 > - **C.** Hemophilia
 > - **D.** Osteoporosis
 
-> [!success]- Answer: A. Sickle cell disease
+> [!success]- Show answer
+> **Answer: A. Sickle cell disease**
+>
 > Sickle cell disease is a hemolytic anemia that manifests in a myriad of ways. In this patient, cardiac enlargement from chronic anemia is present. The fish-vertebra sign, which is present, is a biconcave vertebral body deformity characteristically occurring as a result of squared-off depression of the vertebral end plates and compression by adjacent intervertebral discs. In the sickle cell patient, the radiologist should be alert for gallstones, osteonecrosis, sequelae of marrow expansion, and pneumonia.
 >
 > > [!quote]- References
@@ -434,7 +476,9 @@ questions: 17
 > - **C.** Multiple myeloma
 > - **D.** Vitamin C deficiency
 
-> [!success]- Answer: A. Mastocytosis
+> [!success]- Show answer
+> **Answer: A. Mastocytosis**
+>
 > Bone involvement in mastocytosis may be lytic, sclerotic, or a mixed process due to the release of histamine and prostaglandins. Diffuse involvement tends to be more common, but the involvement of the axial skeleton is predominant. Usually, the radiographic appearance is that of sclerosis involving primarily the axial skeleton and the ends of long bones. In some patients, there is generalized osteoporosis with a risk for pathologic fractures. Imaging is helpful to establish the extent of the disease. Osteomalacia causes abnormal bone mineralization and may result in Looser zones (fractures) in adults. Multiple myeloma is characterized by widespread, osseous lytic lesions. Vitamin C deficiency and scurvy result in abnormal epiphyseal and metaphyseal development such as metaphyseal cupping and dense metaphyseal lines in infants and children. Musculoskeletal manifestations of scurvy in adults include severe joint pain and hemarthrosis.
 >
 > > [!quote]- References
@@ -456,7 +500,9 @@ questions: 17
 > - **C.** Rickets
 > - **D.** Red marrow conversion
 
-> [!success]- Answer: B. Postradiation changes
+> [!success]- Show answer
+> **Answer: B. Postradiation changes**
+>
 > The sagittal MR images show homogeneously hyperintense T1- and T2-weighted signal in five consecutive vertebral bodies. This sharp demarcation of fatty marrow is secondary to a radiation port for the treatment of neuroblastoma. Bone marrow changes induced by therapeutic radiation have a predictable evolution because of the direct effects on the cellular components of bone as well as the indirect effects of vascular injury. The T1-weighted signal is increased in the involved bone due to replacement of the hematopoietic marrow with fat, which may be seen 3 months after initiation of therapy and remain indefinitely. Over time, marrow fibrosis can develop; fibrosis should have low T1-weighted and T2-weighted signal intensities. Other effects of radiation therapy include osteonecrosis, insufficiency fractures, and radiation-induced neoplasms. In the growing skeleton, radiation may cause bone growth cessation, fractures (i.e., slipped capital epiphysis), and scoliosis.
 >
 > > [!quote]- References
@@ -480,7 +526,9 @@ questions: 17
 > - **C.** Acute myeloid leukemia
 > - **D.** Sarcoidosis
 
-> [!success]- Answer A: B. Paget disease
+> [!success]- Show answer (part A)
+> **Answer: B. Paget disease**
+>
 > The blade of grass sign or flame sign represents a wedge or V-shaped area of radiolucency typically located in the diaphysis of a long bone. The sign is characteristic of the lytic phase of Paget disease. Paget disease is typified by an increase in osteoclast-mediated bone resorption, which is accompanied by a compensatory increase in bone formation. There are three phases to Paget disease: lytic, sclerotic, and mixed. Most often, affected bones demonstrate a coarsened trabecular pattern and cortical thickening that encroaches on the medullary cavity. The most commonly affected bones are the pelvis, lumbar spine, femur, tibia, and skull. Paget disease is polyostotic in most cases but may be monostotic in 10% to 35% of cases.
 >
 > > [!quote]- References
@@ -494,7 +542,9 @@ questions: 17
 > - **C.** Thickened cortex in long bones
 > - **D.** Sharp demarcation in long bones between lesion and normal bone
 
-> [!success]- Answer B: D. Sharp demarcation in long bones between lesion and normal bone
+> [!success]- Show answer (part B)
+> **Answer: D. Sharp demarcation in long bones between lesion and normal bone**
+>
 > The blade of grass sign is the demarcation between pagetoid bone and normal bone.
 >
 > > [!quote]- References

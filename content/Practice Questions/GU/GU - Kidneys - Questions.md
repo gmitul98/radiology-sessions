@@ -12,7 +12,7 @@ questions: 26
 **26 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 26
 > - **E.** The mass is a urothelial carcinoma.
 > - **F.** The mass is indeterminate.
 
-> [!success]- Answer: F. The mass is indeterminate.
+> [!success]- Show answer
+> **Answer: F. The mass is indeterminate.**
+>
 > Although the mass is most likely to represent renal cell carcinoma on a statistical probability basis, there are no reliable imaging features that allow foolproof noninvasive differentiation of solid enhancing renal masses that lack macroscopic fat. The large hypervascular mass described in this question could represent malignant renal cell carcinoma (most likely), benign oncocytoma, or a rare alternative etiology. The presence of a central scar, the morphology, and the enhancement pattern are not reliable features. Therefore, enhancing solid renal masses that lack macroscopic fat require histologic sampling (percutaneous or surgical) for definitive diagnosis. Urothelial carcinoma and lymphoma are unlikely given the exophytic nature of the mass, and angiomyolipoma is unlikely because minimal fat angiomyolipoma (angiomyolipoma lacking evident macroscopic fat) is usually small (<4 cm).
 >
 > > [!quote]- References
@@ -49,7 +51,9 @@ questions: 26
 >
 > A. B. C. D.
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Multiple small bilateral echogenic renal masses in a young patient are most likely to represent angiomyolipomas (AML) in the setting of tuberous sclerosis. Tuberous sclerosis is associated with renal angiomyolipomas (both typical AML [benign] and epithelioid variant AML [aggressive]), renal cysts, renal cell carcinoma, calcifying subependymal nodules (shown in Answer B), subependymal giant cell astrocytoma (SEGA), cortical tubers, cardiac rhabdomyomas, cutaneous angiofibromas, and pulmonary lymphangioleiomyomatosis (LAM).
 >
 > The other images demonstrate pheochromocytoma on MIBG in the setting of von Hippel-Lindau syndrome (Answer A), occasional thin-walled pulmonary cysts of varying sizes in the setting of Birt-Hogg-Dubé syndrome (Answer C; pulmonary LAM cysts are usually more numerous and similar in size), and uterine fibroids in the setting of HLRCC (Answer D; hereditary leiomyomatosis and renal cell cancer syndrome, characterized by uterine leiomyomas [fibroids], cutaneous leiomyomas, and renal cell carcinoma [typically type II papillary—an aggressive variant of papillary renal cell carcinoma]). Although von Hippel-Lindau syndrome (Answer A) can cause bilateral renal lesions, these are typically a combination of renal cysts and renal cell carcinomas; bilateral echogenic renal masses without cysts would be atypical.
@@ -80,7 +84,9 @@ questions: 26
 > - **F.** Lymphoma
 > - **G.** von Hippel-Lindau syndrome
 
-> [!success]- Answer: F. Lymphoma
+> [!success]- Show answer
+> **Answer: F. Lymphoma**
+>
 > Bilateral hypovascular endophytic non–contour-deforming solid renal masses are most likely to represent renal lymphoma. The differential diagnosis includes metastatic disease, a hereditary papillary renal cell carcinoma syndrome, renal infection, and IgG4-related disease. The other provided options are less likely.
 >
 > Tuberous sclerosis (Answer A) is also associated with solid bilateral low-attenuation renal masses, but the majority of these will be angiomyolipomas containing macroscopic fat (<−10 Hounsfield units). Birt-Hogg-Dubé syndrome (Answer B) is associated with chromophobe renal cell carcinoma and oncocytoma, but it is much rarer than lymphoma, and if multiple bilateral masses are present, it would be unlikely for them all to be entirely endophytic. Sporadic renal cell carcinoma (Answer C), sporadic urothelial carcinoma (Answer D), and sporadic renal sarcoma (Answer E) are typically solitary masses. von Hippel-Lindau syndrome (Answer G) is associated with renal cysts and renal cell carcinoma, but like Birt-Hogg-Dubé syndrome (Answer B), the cysts and masses in von Hippel-Lindau syndrome, when numerous, are unlikely to be all endophytic.
@@ -105,7 +111,9 @@ questions: 26
 > - **D.** Bosniak III
 > - **E.** Bosniak IV
 
-> [!success]- Answer: E. Bosniak IV
+> [!success]- Show answer
+> **Answer: E. Bosniak IV**
+>
 > This mass has a solid enhancing nodule, consistent with a Bosniak IV cystic neoplasm. The Bosniak classification system is widely accepted as a method for stratifying malignant risk within cystic renal lesions. The imaging features that define each Bosniak category are detailed in the table.
 >
 > ![[CR GU 2-10 ans.jpg]]
@@ -129,7 +137,9 @@ questions: 26
 > - **C.** Further imaging
 > - **D.** Ignore. The finding is a normal variant.
 
-> [!success]- Answer: C. Further imaging
+> [!success]- Show answer
+> **Answer: C. Further imaging**
+>
 > Hypervascular masses that follow the blood pool are suspicious for vascular anomalies. In this case, the “mass” is actually an aneurysm. Notice that it is isointense to the inflowing renal artery on both arterial and venous phases. Further imaging (Answer C; e.g., other MR pulse sequences, Doppler ultrasound) can confirm that this is an aneurysm and permit proper management.
 >
 > Partial nephrectomy (Answer A) is not an appropriate treatment for a renal artery aneurysm, although simple nephrectomy can be considered in cases of aneurysm rupture or end-stage ischemic nephropathy. Percutaneous biopsy (Answer B) of an aneurysm is dangerous and can lead to life-threatening hemorrhage. Renal artery aneurysms are not normal variants (Answer D), although observation can be pursued when the aneurysm is small and the patient is asymptomatic. Specific size thresholds indicating therapy are controversial. In general, renal artery aneurysms >1.0 cm in patients with severe hypertension, most renal artery aneurysms 1.5 to 2.0 cm in all patients regardless of symptoms, and all renal artery aneurysms >2.0 cm in all patients regardless of symptoms should be considered for treatment. Hypertension and female sex are supporting indications for definitive management.
@@ -163,7 +173,9 @@ questions: 26
 > - **C.** Erroneous beam hardening correction
 > - **D.** Respiratory motion artifact
 
-> [!success]- Answer: C. Erroneous beam hardening correction
+> [!success]- Show answer
+> **Answer: C. Erroneous beam hardening correction**
+>
 > The measured attenuation change on CT was likely due to pseudoenhancement, which is commonly attributed to faulty correction for beam hardening artifact prevalent with multidetector CT. Pseudoenhancement effects are greatest in small (<20 mm) renal cysts with an endophytic growth pattern (i.e., intrarenal) that are adjacent to brightly enhancing renal parenchyma. This is a major reason why definitive enhancement on multidetector CT is ≥20 Hounsfield units, while “enhancement” of 11 to 19 Hounsfield units is considered equivocal.
 >
 > The MR images demonstrate intracystic hemorrhagic or proteinaceous content (hyperintensity to water on unenhanced T1-weighted imaging), and absent internal enhancement (confirmed on subtraction imaging). MRI is an excellent tool for small renal masses that exhibit equivocal enhancement on CT because it is not susceptible to pseudoenhancement effects. Cysts <5 mm are often “too small to characterize” by CT, but can be characterized easily with subtraction MRI if the patient is able to reliably hold his or her breath (to avoid subtraction misregistration artifact).
@@ -187,7 +199,9 @@ questions: 26
 > - **C.** Hypertension
 > - **D.** von Hippel-Lindau syndrome
 
-> [!success]- Answer: A. Solid organ transplant
+> [!success]- Show answer
+> **Answer: A. Solid organ transplant**
+>
 > The image demonstrates a large homogeneous left renal mass that largely preserves the reniform shape of the kidney. There is extension of the mass into the perirenal fat. The infiltrative nature of the mass favors lymphoma and urothelial carcinoma over renal cell carcinoma. The homogeneous appearance favors lymphoma over urothelial carcinoma.
 >
 > Common manifestations of renal lymphoma include (1) bilateral endophytic hypovascular hypoechoic renal masses, (2) infiltrative perirenal or hilar masses with or without direct renal invasion, and (3) bilateral nephromegaly. Of the listed risk factors, a history of solid organ transplant is most strongly associated with lymphoma (posttransplant lymphoproliferative disease [PTLD]). Obesity (Answer B), hypertension (Answer C), and von Hippel-Lindau syndrome (Answer D) are all risk factors for renal cell carcinoma, which is not as likely as lymphoma based on the appearance. Renal cell carcinoma is typically a cortically based, contour-deforming mass.
@@ -211,7 +225,9 @@ questions: 26
 > - **C.** Pyelonephritis
 > - **D.** Fistula formation
 
-> [!success]- Answer: B. Hypertension
+> [!success]- Show answer
+> **Answer: B. Hypertension**
+>
 > Chronic pressure on the renal parenchyma secondary to a subcapsular collection can result in “Page kidney,” which is characterized by renin-mediated systemic arterial hypertension invoked by ischemia of the affected segment that is resistant to medical therapy. It can develop within weeks of the initial insult, and is managed with either drainage of the collection (percutaneous or operative) or nephrectomy.
 >
 > > [!quote]- References
@@ -233,7 +249,9 @@ questions: 26
 > - **C.** Renal mass biopsy
 > - **D.** Partial nephrectomy
 
-> [!success]- Answer: B. More imaging
+> [!success]- Show answer
+> **Answer: B. More imaging**
+>
 > The differential diagnosis for a renal mass that measures 20 to 70 Hounsfield units on unenhanced CT includes a hemorrhagic/proteinaceous cyst or a solid renal mass. The two entities cannot be distinguished without further imaging. If there are no contraindications, either renal mass protocol CT or MRI (with pre- and postcontrast imaging) is the best next step. Ultrasound is an option, but sometimes it can be difficult to confirm sonographically that a hemorrhagic/proteinaceous cyst is not solid (i.e., it may appear hypoechoic instead of anechoic).
 >
 > Observation (Answer A) is not the best choice because the mass has not yet been characterized, and renal cell carcinoma is possible. Percutaneous (Answer C) and operative (Answer D) options are not appropriate because the mass could be a benign cyst. Percutaneous biopsy of a hemorrhagic cyst often will be nondiagnostic, and subjects the patient to a potentially unneeded invasive procedure (the diagnosis of a cyst should be made noninvasively).
@@ -258,7 +276,9 @@ questions: 26
 > - **D.** Staphylococcus aureus
 > - **E.** Echinococcus multilocularis
 
-> [!success]- Answer: B. Proteus mirabilis
+> [!success]- Show answer
+> **Answer: B. Proteus mirabilis**
+>
 > This is an example of xanthogranulomatous pyelonephritis (XGP), which classically presents on imaging with obstructing central urolithiasis, nephromegaly, and a “bear paw” sign within the renal parenchyma (rounded or oval-shaped noncommunicating low-attenuation mass-like abnormalities throughout the kidney representing infected purulent necrosis and lipid-laden foamy macrophages). XGP is an aggressive process that does not respect tissue planes, causes abscesses, and forms sinus tracts and fistulae. The urinary tracts of patients with XGP are often colonized with Proteus mirabilis (Answer B) and/or Escherichia coli. Management is surgical.
 >
 > Schistosoma haematobium (Answer A) ascends the urinary tract from the urethra following direct inoculation and is associated with hemorrhagic cystitis, bladder wall calcifications, squamous cell carcinoma of the bladder, upper tract inflammation and stricture formation, and occasionally pyelonephritis. Mycobacterium tuberculosis (Answer C) descends the urinary tract from the kidneys following hematogenous seeding and is associated with pyelonephritis, amorphous renal parenchymal calcifications, “putty kidney” (atrophic calcified kidney), “cold” abscesses (false-negative results using traditional Gram stain and culture techniques), and urinary tract stricture formation. Staphylococcus aureus (Answer D) seeds the kidneys hematogenously and can cause multifocal pyelonephritis and abscess formation, particularly in patients with endocarditis (e.g., IV drug abuse); Staphylococcus aureus infection is not strongly associated with calculus disease and Echinococcus multilocularis (Answer E) is not typically a urinary tract pathogen.
@@ -304,7 +324,9 @@ questions: 26
 > - **C.** Mural calcifications
 > - **D.** Mural soft tissue
 
-> [!success]- Answer: B. Misregistration artifact
+> [!success]- Show answer
+> **Answer: B. Misregistration artifact**
+>
 > The images demonstrate subtraction misregistration artifact within a hemorrhagic cyst. Notice that the apparent curvilinear mural enhancement on the subtraction image corresponds to the most hyperintense component within the cyst on the unenhanced T1-weighted image. On the subtraction image caudal to the cyst, there is a signal void that is the same shape and in the same posterolateral axial location as the cyst.
 >
 > Misregistration artifact is a common confounder that can impair characterization of a renal mass on MRI. Clues suggesting that perceived “enhancement” on subtraction imaging may be spurious include (1) motion artifact on the unenhanced image(s), postcontrast image(s), or both, (2) displacement of signal on the subtraction image outside the margins of the abnormality on the nonsubtracted image(s), (3) normal signal intensity within the region of apparent enhancement on other pulse sequences, (4) greater-than-expected apparent enhancement on subtraction images compared to the observed internal relative signal intensity on nonsubtracted postcontrast image(s), and (5) recognition that the apparent enhancement is along the margin of the abnormality. If the crescentic mural-based signal abnormality on the subtraction image in this case represented true enhancement, the abnormality would be characterized as a Bosniak III cystic mass (55% to 60% malignant risk) instead of a Bosniak II hemorrhagic/proteinaceous cyst (~0% malignant risk). Therefore, recognition of this artifact is important.
@@ -328,7 +350,9 @@ questions: 26
 > - **C.** Extracorporeal shock wave lithotripsy
 > - **D.** Intravenous antibiotics
 
-> [!success]- Answer: D. Intravenous antibiotics
+> [!success]- Show answer
+> **Answer: D. Intravenous antibiotics**
+>
 > The patient presents with a risk factor for urinary tract infection (diabetes mellitus type II), and imaging demonstrating stones and gas within the right collecting system. This is consistent with infectious emphysematous pyelitis. Recent instrumentation, a common benign cause of gas in the collecting system, is ruled out by history. The appropriate first step is intravenous antibiotics (Answer D). If the collecting system is obstructed, the best next step following parenteral antibiotics would be percutaneous nephrostomy.
 >
 > Emphysematous pyelitis (gas within the collecting system) must be distinguished from emphysematous pyelonephritis (gas within the renal parenchyma) because the management is different (antibiotics [emphysematous pyelitis] vs. drainage/debridement/nephrectomy [emphysematous pyelonephritis]). Both conditions are more common in patients with diabetes mellitus. Shock wave lithotripsy (Answer C) is not appropriate in the acute setting.
@@ -352,7 +376,9 @@ questions: 26
 > - **C.** Percutaneous biopsy
 > - **D.** MRI
 
-> [!success]- Answer: C. Percutaneous biopsy
+> [!success]- Show answer
+> **Answer: C. Percutaneous biopsy**
+>
 > The clinical scenario raises a number of differential diagnostic considerations: (1) incompletely treated pyelonephritis, (2) developing abscess or phlegmon, and (3) renal neoplasm. Given that antibiotic therapy has not clarified this, percutaneous biopsy (Answer C) is the best next step. Suspected infection is an accepted indication for percutaneous renal mass biopsy. Other accepted indications include (1) solid renal mass in the setting of a known extrarenal malignancy, (2) unresectable solid renal mass, and (3) solid renal mass in the setting of multiple medical comorbidities.
 >
 > Percutaneous renal mass biopsy is growing in popularity as a way to stratify patient risk and to distinguish benign from malignant solid renal masses that lack macroscopic fat on imaging. Because infection is a strong possibility, thermal ablation (Answer A) and partial nephrectomy (Answer B) without histologic confirmation are not the best choices. MRI (Answer D) is unlikely to add additional value because the mass has already been confirmed to be solid (it enhanced 30 Hounsfield units; enhancement ≥20 Hounsfield units is diagnostic of solid enhancement).
@@ -376,7 +402,9 @@ questions: 26
 > - **C.** Untreated hypertension
 > - **D.** Antihypoglycemic medications
 
-> [!success]- Answer: B. Mood disturbances
+> [!success]- Show answer
+> **Answer: B. Mood disturbances**
+>
 > The images demonstrate innumerable tiny (1 to 2 mm) cortically based renal cysts in a pattern characteristic of lithium nephropathy. Chronic lithium use causes a tubulointerstitial nephritis that can result in progressive renal impairment, nephrogenic diabetes insipidus, and end-stage renal disease. Key differentiators between this condition and other cystic diseases of the kidneys are (1) history of lithium use, (2) the size (1 to 2 mm) and location (cortical) of the cysts, (3) an absent history of dialysis, and (4) kidney size (normal to mildly decreased).
 >
 > > [!quote]- References
@@ -398,7 +426,9 @@ questions: 26
 > - **C.** Hypertension
 > - **D.** Urothelial carcinoma
 
-> [!success]- Answer: B. Diabetes mellitus
+> [!success]- Show answer
+> **Answer: B. Diabetes mellitus**
+>
 > The imaging findings are compatible with papillary necrosis, which manifests in a variety of ways: (a) elongated fornix, (b) “lobster claw” deformity, (c) “clubbed” calyx filled with contrast material, (d) “clubbed calyx” filled with nonenhancing debris, (e) “golf-ball-on-a-tee” deformity, and (f) a combination of the above. All of these deformities result from ischemic necrosis of the medullary papilla, often from a microangiopathic process (e.g., diabetes mellitus).
 >
 > Common causes of papillary necrosis can be remembered with the mnemonic “NSAID,” which includes
@@ -425,7 +455,9 @@ questions: 26
 > - **D.** Emphysematous pyelitis
 > - **E.** Emphysematous pyelonephritis
 
-> [!success]- Answer: C. Pyonephrosis
+> [!success]- Show answer
+> **Answer: C. Pyonephrosis**
+>
 > The constellation of findings (echogenic material within a dilated collecting system in the setting of sepsis) is compatible with pyonephrosis, which should be managed with intravenous antibiotic therapy and emergent decompression of the collecting system. Often this is achieved with an antegrade percutaneous nephrostomy. Delay in or failure to decompress the collecting system can result in severe sepsis and loss of the renal unit. Pyelonephritis (Answer A) is a renal parenchymal infection without collecting system dilation, pyelitis (Answer B) is infection or inflammation of a nondilated collecting system, emphysematous pyelitis (Answer D) is infection of the collecting system by one or more gas-producing organism(s), and emphysematous pyelonephritis (Answer E) is infection of the renal parenchyma by one or more gas-producing organism(s).
 >
 > > [!quote]- References
@@ -447,7 +479,9 @@ questions: 26
 > - **C.** Soft-tissue “rim” sign, which supports the diagnosis of a ureteral calculus
 > - **D.** Soft-tissue “rim” sign, which supports the diagnosis of a phlebolith
 
-> [!success]- Answer: C. Soft-tissue “rim” sign, which supports the diagnosis of a ureteral calculus
+> [!success]- Show answer
+> **Answer: C. Soft-tissue “rim” sign, which supports the diagnosis of a ureteral calculus**
+>
 > The images demonstrate a soft-tissue “rim” sign, which supports the diagnosis of a ureteral calculus. This sign is caused by mural edema surrounding a ureteral calculus. It is useful for differentiating a suspected ureteral calculus from a phlebolith (i.e., a benign venous calcification) because phleboliths are chronic and generally do not cause thickening of the vein wall. When a soft-tissue “rim” sign is detected, the positive predictive value for a ureteral calculus is high. Not all ureteral calculi demonstrate the soft-tissue “rim” sign. It is more frequently absent with larger calculi and those lodged at the ureterovesical junction (UVJ).
 >
 > The comet tail sign is less reliable; its presence somewhat supports the diagnosis of a phlebolith over a ureteral calculus. With the comet tail sign, the calcification (the “comet”) is at the tip of a linear soft tissue attenuation structure (a vein, the “tail”) without a surrounding rim. An example of the comet tail sign is on the same image (the more posterior calcification in the left hemipelvis).
@@ -472,7 +506,9 @@ questions: 26
 > - **D.** Size of the hematoma
 > - **E.** Width of the laceration
 
-> [!success]- Answer: B. AAST injury grade
+> [!success]- Show answer
+> **Answer: B. AAST injury grade**
+>
 > The best predictor of nonobservational management is the AAST (American Association for the Surgery of Trauma) grade of injury, which stratifies risk based primarily on CT findings.
 >
 > ![[CR GU 9-10 ans.jpg]]
@@ -500,7 +536,9 @@ questions: 26
 > - **C.** Vascular injury
 > - **D.** Incomplete treatment
 
-> [!success]- Answer: A. Nerve injury
+> [!success]- Show answer
+> **Answer: A. Nerve injury**
+>
 > The greatest risk to this patient is nerve damage. The ablation needle is immediately adjacent to the ipsilateral quadratus lumborum muscle without intervening tissue or fluid. If the ablation is performed without first displacing the muscle from the ablation zone, the ipsilateral ilioinguinal and iliohypogastric nerves that run along the anterior surface of the muscle will be threatened. Similarly, ablations performed adjacent to the lateral margin of the psoas muscle can threaten the ipsilateral genitofemoral nerve. These nerve-related complications can be minimized by using hydrodissection with inert fluid (e.g., 5% dextrose solution) or a “lever technique” to displace the kidney from the nearby muscle(s). Conductive electrolyte-containing solutions (e.g., normal saline) should be avoided during radiofrequency ablation.
 >
 > Collecting system injury (Answer B) and vascular pedicle injury (Answer C) are unlikely due to the peripheral location of the mass. Incomplete treatment (Answer D) is unlikely given the small size (2.0 cm) of the tumor.
@@ -522,7 +560,9 @@ questions: 26
 > - **C.** 40 to 70 HU
 > - **D.** 70 to 100 HU
 
-> [!success]- Answer: C. 40 to 70 HU
+> [!success]- Show answer
+> **Answer: C. 40 to 70 HU**
+>
 > Clotted blood is typically 40 to 70 HU on unenhanced CT. This differs from the attenuation of free fluid (0 to 20 HU) and free-flowing extraluminal blood (20 to 40 HU). Free-flowing extraluminal blood is lower in attenuation than clotted blood because it has not yet formed a solid clot.
 >
 > The iron in the hemoglobin of red blood cells contributes significantly to the attenuation of blood. Clots are higher in attenuation than intravascular and free-flowing extraluminal blood because as the clot forms, plasma is expressed, and the relative concentration of red blood cells is increased.
@@ -546,7 +586,9 @@ questions: 26
 > - **C.** Collecting system injury
 > - **D.** Renal abscess
 
-> [!success]- Answer: A. Normal postoperative appearance
+> [!success]- Show answer
+> **Answer: A. Normal postoperative appearance**
+>
 > The images demonstrate a fluid- and gas-containing lentiform structure within the partial nephrectomy bed consistent with a surgical bolster (Answer A). This is a commonly used intraoperative device intentionally left in situ for the promotion of hemostasis. On CT imaging, the bolster will often be fluid attenuation and contain foci of gas that can be misinterpreted as an abscess (Answer D). Clues that the finding is not an abscess include (1) time course (bolsters can be present for at least a month following the operation), (2) shape (the bolster “fits” into the partial nephrectomy bed), (3) tightly packed air bubbles (representing gas trapped within the interstices of the bolster), (4) lack of an enhancing wall, (5) and lack of an air–fluid level.
 >
 > > [!quote]- References
@@ -566,7 +608,9 @@ questions: 26
 > - **C.** Partial nephrectomy
 > - **D.** Embolization
 
-> [!success]- Answer: B. Percutaneous biopsy
+> [!success]- Show answer
+> **Answer: B. Percutaneous biopsy**
+>
 > The question describes a small homogeneously enhancing solid renal mass in a patient with a significant comorbidity. The best option is percutaneous biopsy. A sizable minority of small solid renal masses <3 cm without macroscopic fat are benign (e.g., minimal fat angiomyolipoma, oncocytoma). When certain imaging or clinical features are present, biopsy should be considered before definitive therapy. In this case, the three features suggesting that this may represent a minimal fat AML include the following: (1) higher attenuation than background parenchyma on unenhanced CT (50 HU vs. 30 HU), (2) homogeneous enhancement, and (3) small size (1.5 cm). Although renal cell carcinoma is still the most likely diagnosis, the likelihood that this mass is benign is approximately 20%. Therefore, ignoring the finding (Answer A) and moving directly to definitive surgery (Answer C) are not the best choices. Embolization (Answer D) is used for the treatment of renal artery aneurysms, for prophylaxis against hemorrhage in the setting of an AML larger than 4 cm, and for preoperative risk reduction in patients with bulky renal cell carcinoma. The mass is unlikely to be an aneurysm because of the substantial difference in postcontrast attenuation (180 HU – 100 HU = 80 HU) between the mass and the adjacent renal artery.
 >
 > > [!quote]- References
@@ -588,7 +632,9 @@ questions: 26
 > - **C.** Embolization
 > - **D.** Operative resection
 
-> [!success]- Answer: D. Operative resection
+> [!success]- Show answer
+> **Answer: D. Operative resection**
+>
 > Epithelioid angiomyolipoma is an aggressive variant of angiomyolipoma that can locally recur and metastasize to other sites. Therefore, in a young patient with no comorbidities, resection (Answer D) is the best next step.
 >
 > Observation (Answer A) is not appropriate because epithelioid angiomyolipoma is an aggressive tumor. Repeat biopsy (Answer B) is not necessary because a definitive diagnosis has already been established. Embolization (Answer C) is not indicated because the mass is relatively small and resection is the definitive management.
@@ -614,7 +660,9 @@ questions: 26
 > - **C.** ≥6 cm
 > - **D.** ≥8 cm
 
-> [!success]- Answer: B. ≥4 cm
+> [!success]- Show answer
+> **Answer: B. ≥4 cm**
+>
 > Renal angiomyolipoma (AML) is a benign renal mass that, when large, has a propensity toward spontaneous hemorrhage. Asymptomatic renal AMLs ≥4 cm and symptomatic AMLs regardless of size are considered for embolization.
 >
 > The noninvasive diagnosis of a renal AML is based on the detection of macroscopic fat within a solid renal mass. Even small quantities of fat are diagnostic with rare exception (e.g., osseous metaplasia in a renal cell carcinoma [suspected when the fat-containing mass is also calcified or shows aggressive growth]). Some renal AMLs do not contain macroscopic fat and are termed “minimal fat AMLs.” Like typical AMLs, “minimal fat AMLs” are also benign, but they cannot be easily distinguished from renal cell carcinoma on imaging. Therefore, they are most often diagnosed by biopsy or by resection for presumed renal cell carcinoma.
@@ -638,7 +686,9 @@ questions: 26
 > - **C.** Edema
 > - **D.** Lymphoma
 
-> [!success]- Answer: A. Urinoma
+> [!success]- Show answer
+> **Answer: A. Urinoma**
+>
 > The images demonstrate a moderate volume of simple-appearing fluid in the left perinephric space, mild left collecting system dilation, and a calculus in the left proximal ureter. This constellation of findings is compatible with a ruptured fornix and urinoma formation secondary to calculus-related urinary tract obstruction. Abscess (Answer B) and lymphoma (Answer D) are unlikely given the other imaging findings (i.e., obstructing stone). Additionally, the perinephric abnormality is fluid attenuation without other complicating features.
 >
 > The fornix is the weakest point of the collecting system. Paired fornices of each calyx straddle the renal medulla. Pressurized states (e.g., obstruction) can lead to forniceal rupture and collecting system decompression, with leakage of urine into the perinephric space. Forniceal rupture can be distinguished from reactive perirenal edema (Answer C) by the volume of fluid in the perinephric space; reactive edema is typically small volume and urine from forniceal rupture is typically moderate or greater volume. Forniceal rupture is usually a self-limited abnormality that responds to conservative management if the obstruction can be relieved. If the obstruction is ongoing, ureteric stenting is performed to divert the urine away from the leak.
@@ -660,7 +710,9 @@ questions: 26
 > - **C.** 5 cm
 > - **D.** 7 cm
 
-> [!success]- Answer: B. 3 cm
+> [!success]- Show answer
+> **Answer: B. 3 cm**
+>
 > It is rare for a renal cell carcinoma smaller than 3 cm to metastasize. In addition, most renal cell carcinomas are slow growing, with a mean growth rate of approximately 3 mm per year. These facts have contributed to a change in thinking regarding the management of small solid renal masses. Percutaneous biopsy and active surveillance are now receiving greater attention. Many elderly patients with a small solid renal mass will die of causes unrelated to their renal mass, even if that mass does prove to be malignant.
 >
 > > [!quote]- References

@@ -12,7 +12,7 @@ questions: 6
 **6 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 6
 > - **C.** Le Fort III
 > - **D.** Le Fort VI
 
-> [!success]- Answer: A. Le Fort I
+> [!success]- Show answer
+> **Answer: A. Le Fort I**
+>
 > Le Fort I.
 >
 > ![[CR NEURO 4-2 ans.jpg]]
@@ -70,7 +72,9 @@ questions: 6
 > - **C.** Orbital blowout fracture
 > - **D.** Nasoorbitoethmoidal fracture
 
-> [!success]- Answer: C. Orbital blowout fracture
+> [!success]- Show answer
+> **Answer: C. Orbital blowout fracture**
+>
 > Orbital blowout fracture.
 >
 > ![[CR NEURO 4-6 ans.jpg]]
@@ -106,7 +110,9 @@ questions: 6
 > - **C.** Le Fort type III (transfacial) fracture
 > - **D.** Bilateral medial orbital blowout fractures
 
-> [!success]- Answer A: B. Nasoorbitoethmoidal (NOE) fracture
+> [!success]- Show answer (part A)
+> **Answer: B. Nasoorbitoethmoidal (NOE) fracture**
+>
 > Nasoorbitoethmoidal (NOE) fracture.
 
 > [!question] Part B
@@ -117,7 +123,9 @@ questions: 6
 > - **C.** Telecanthus
 > - **D.** Periorbital crepitus
 
-> [!success]- Answer B: C. Telecanthus
+> [!success]- Show answer (part B)
+> **Answer: C. Telecanthus**
+>
 > Telecanthus.
 >
 > ![[CR NEURO 4-9b ans.jpg]]
@@ -159,7 +167,9 @@ questions: 6
 > - **C.** Le Fort type II fracture
 > - **D.** Zygomaticomaxillary complex fracture
 
-> [!success]- Answer A: D. Zygomaticomaxillary complex fracture
+> [!success]- Show answer (part A)
+> **Answer: D. Zygomaticomaxillary complex fracture**
+>
 > Zygomaticomaxillary complex fracture.
 
 > [!question] Part B
@@ -170,7 +180,9 @@ questions: 6
 > - **C.** Monocular visual loss
 > - **D.** Ipsilateral sensorineural hearing loss
 
-> [!success]- Answer B: B. Anesthesia cheek/upper lip
+> [!success]- Show answer (part B)
+> **Answer: B. Anesthesia cheek/upper lip**
+>
 > Anesthesia cheek/upper lip.
 >
 > ![[CR NEURO 4-10b ans.jpg]]
@@ -208,7 +220,9 @@ questions: 6
 > - **C.** Optimal assessment includes multiplanar reformats and 3-D volume rendering.
 > - **D.** Flail mandible refers to fracture displacement of condylar process.
 
-> [!success]- Answer A: C. Optimal assessment includes multiplanar reformats and 3-D volume rendering.
+> [!success]- Show answer (part A)
+> **Answer: C. Optimal assessment includes multiplanar reformats and 3-D volume rendering.**
+>
 > Optimal assessment includes multiplanar reformats and 3-D volume rendering. Both multiplanar reformats and 3-D images are extremely useful for detection of fractures, characterization, as well as surgical planning. Though mandible shows a tendency to break in multiple places, nearly 50% of fractures are unifocal. Flail mandible refers to fractured free anterior mandibular segment.
 
 > [!question] Part B
@@ -219,7 +233,9 @@ questions: 6
 > - **C.** Coronoid process
 > - **D.** Condyle
 
-> [!success]- Answer B: A. Angle
+> [!success]- Show answer (part B)
+> **Answer: A. Angle**
+>
 > Angle. Inferior alveolar nerve enters the mandibular canal at the lingula and exits through the mental foramen, which is at the level of second premolar. Hence, fractures of the angle and posterior body carry higher risk of injury.
 >
 > ![[CR NEURO 4-11b ans.jpg]]
@@ -259,7 +275,9 @@ questions: 6
 > - **C.** Malignant transformation is common.
 > - **D.** Over half arise from dentigerous cysts.
 
-> [!success]- Answer: B. Is painless
+> [!success]- Show answer
+> **Answer: B. Is painless**
+>
 > Is painless.
 >
 > Discussion: Please refer to answer 13.

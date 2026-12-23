@@ -12,7 +12,7 @@ questions: 17
 **17 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 17
 > - **C.** Muscle biopsy for mitochondrial disorders
 > - **D.** MRI brain with contrast
 
-> [!success]- Answer A: A. Indirect ophthalmoscopy with dilated pupils
+> [!success]- Show answer (part A)
+> **Answer: A. Indirect ophthalmoscopy with dilated pupils**
+>
 > Indirect ophthalmoscopy with dilated pupils. There is right hemispheric infarction and presence of high density abutting the retina in the right globe suggesting hemorrhage. This raises concern for nonaccidental injury and dedicated ophthalmoscopy for detailed assessment of retinal hemorrhages, pattern, and extent should be performed for both eyes. Note lower sensitivity of CT for retinal hemorrhage; therefore, careful evaluation of the left eye is also necessary despite no obvious abnormality on CT. Most instances of nonaccidental injury have bilateral involvement, which is more extensive and has foci that extend to the periphery.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 17
 > - **C.** 30%
 > - **D.** <10%
 
-> [!success]- Answer B: A. 90%
+> [!success]- Show answer (part B)
+> **Answer: A. 90%**
+>
 > 90%. Based on a published review, 91% probability of abuse has been reported in patients with head trauma and retinal hemorrhage (Maguire et al., 2013, reference below). Others report this range can be from 50% to 100%, so of the available choices the best answer would be A.
 >
 > ![[CR NEURO 4-4b ans.jpg]]
@@ -79,7 +83,9 @@ questions: 17
 > - **C.** NF2
 > - **D.** Metastatic disease
 
-> [!success]- Answer A: B. NF1
+> [!success]- Show answer (part A)
+> **Answer: B. NF1**
+>
 > NF1. There are FLAIR hyperintense lesions within the pons/brachium pontis and medial temporal lobes along with a mass lesion within the right greater than left optic chiasm. In a young patient with skin discolorations, NF1 is the most likely diagnosis. PHACES is a syndrome with Posterior fossa malformations, Hemangiomas, Arterial anomalies, Cardiac defects, Eye abnormalities, and Sternal (ventral) defects.
 
 > [!question] Part B
@@ -90,7 +96,9 @@ questions: 17
 > - **C.** Adult optic pathway glioma has the best prognosis.
 > - **D.** All of the above optic pathway gliomas have the same prognosis.
 
-> [!success]- Answer B: A. NF1-related optic pathway glioma has the best prognosis.
+> [!success]- Show answer (part B)
+> **Answer: A. NF1-related optic pathway glioma has the best prognosis.**
+>
 > NF1-related optic pathway glioma has the best prognosis. NF1-related optic pathway glioma has the best prognosis followed by childhood sporadic optic pathway gliomas. NF1-related optic pathway gliomas are often pilocytic astrocytomas WHO 1, whereas adult optic pathway gliomas are usually glioblastomas and have the worst prognosis.
 >
 > ![[CR NEURO 6-9b ans.jpg]]
@@ -124,7 +132,9 @@ questions: 17
 > - **C.** Cavernous sinus thrombosis
 > - **D.** Carotid–cavernous fistula
 
-> [!success]- Answer A: C. Cavernous sinus thrombosis
+> [!success]- Show answer (part A)
+> **Answer: C. Cavernous sinus thrombosis**
+>
 > Cavernous sinus thrombosis. There is asymmetric nonopacification of the left cavernous sinus. Associated sinus inflammatory changes are also present.
 
 > [!question] Part B
@@ -135,7 +145,9 @@ questions: 17
 > - **C.** Maxillary sinus mucocele
 > - **D.** Cavernous carotid dissection
 
-> [!success]- Answer B: B. Paranasal sinus infection
+> [!success]- Show answer (part B)
+> **Answer: B. Paranasal sinus infection**
+>
 > Paranasal sinus infection. Sinonasal, orbital, and facial infections may be an underlying etiology of septic cavernous sinus thrombosis as shown in this case.
 >
 > ![[CR NEURO 7-12b ans.jpg]]
@@ -163,7 +175,9 @@ questions: 17
 > - **C.** Cranial nerve 6
 > - **D.** Cranial nerve 7
 
-> [!success]- Answer: B. Cranial nerve 4
+> [!success]- Show answer
+> **Answer: B. Cranial nerve 4**
+>
 > Cranial nerve 4.
 >
 > ![[CR NEURO 15-1 ans.jpg]]
@@ -193,7 +207,9 @@ questions: 17
 > - **C.** Tuberous sclerosis complex
 > - **D.** von Hippel-Lindau syndrome
 
-> [!success]- Answer: A. Neurofibromatosis type 1
+> [!success]- Show answer
+> **Answer: A. Neurofibromatosis type 1**
+>
 > Neurofibromatosis type 1.
 
 - [ ] Done
@@ -210,7 +226,9 @@ questions: 17
 > - **C.** The tumors tend to be smaller and maintain the original shape of the optic pathways in patients with neurofibromatosis type 1.
 > - **D.** Extension beyond the optic pathway at diagnosis is less common in patients with neurofibromatosis than those without.
 
-> [!success]- Answer: D. Extension beyond the optic pathway at diagnosis is less common in patients with neurofibromatosis than those without.
+> [!success]- Show answer
+> **Answer: D. Extension beyond the optic pathway at diagnosis is less common in patients with neurofibromatosis than those without.**
+>
 > Extension beyond the optic pathway at diagnosis is less common in patients with neurofibromatosis than those without.
 >
 > ![[CR NEURO 15-3 ans.jpg]]
@@ -240,7 +258,9 @@ questions: 17
 > - **C.** Lung cancer metastasis
 > - **D.** Breast cancer metastasis
 
-> [!success]- Answer: D. Breast cancer metastasis
+> [!success]- Show answer
+> **Answer: D. Breast cancer metastasis**
+>
 > Breast cancer metastasis.
 >
 > ![[CR NEURO 15-4 ans.jpg]]
@@ -270,7 +290,9 @@ questions: 17
 > - **C.** Meningioma
 > - **D.** Lymphangioma
 
-> [!success]- Answer: A. Rhabdomyosarcoma
+> [!success]- Show answer
+> **Answer: A. Rhabdomyosarcoma**
+>
 > Rhabdomyosarcoma.
 >
 > ![[CR NEURO 15-5 ans.jpg]]
@@ -298,7 +320,9 @@ questions: 17
 > - **C.** Ultrasound is contraindicated for evaluating the left globe.
 > - **D.** There is complete left lens dislocation.
 
-> [!success]- Answer: C. Ultrasound is contraindicated for evaluating the left globe.
+> [!success]- Show answer
+> **Answer: C. Ultrasound is contraindicated for evaluating the left globe.**
+>
 > Ultrasound is contraindicated for evaluating the left globe.
 >
 > ![[CR NEURO 15-6 ans.jpg]]
@@ -328,7 +352,9 @@ questions: 17
 > - **C.** Thyroid eye disease
 > - **D.** Lymphoma
 
-> [!success]- Answer: C. Thyroid eye disease
+> [!success]- Show answer
+> **Answer: C. Thyroid eye disease**
+>
 > Thyroid eye disease.
 
 - [ ] Done
@@ -345,7 +371,9 @@ questions: 17
 > - **C.** Lateral rectus
 > - **D.** Superior rectus
 
-> [!success]- Answer: B. Inferior rectus
+> [!success]- Show answer
+> **Answer: B. Inferior rectus**
+>
 > Inferior rectus.
 >
 > ![[CR NEURO 15-8 ans.jpg]]
@@ -375,7 +403,9 @@ questions: 17
 > - **C.** Bone erosions must be present for the spread to infection.
 > - **D.** Acute bacterial rhinosinusitis is the most common cause.
 
-> [!success]- Answer: D. Acute bacterial rhinosinusitis is the most common cause.
+> [!success]- Show answer
+> **Answer: D. Acute bacterial rhinosinusitis is the most common cause.**
+>
 > Acute bacterial rhinosinusitis is the most common cause.
 >
 > ![[CR NEURO 15-9 ans.jpg]]
@@ -405,7 +435,9 @@ questions: 17
 > - **C.** Persistent hyperplastic primary vitreous
 > - **D.** Infantile fibromatosis
 
-> [!success]- Answer: B. Retinoblastoma
+> [!success]- Show answer
+> **Answer: B. Retinoblastoma**
+>
 > Retinoblastoma.
 >
 > ![[CR NEURO 15-10 ans.jpg]]
@@ -428,7 +460,9 @@ questions: 17
 > - **C.** CT is superior to MRI for depicting matrix mineralization.
 > - **D.** This is a manifestation of trilateral retinoblastoma.
 
-> [!success]- Answer: C. CT is superior to MRI for depicting matrix mineralization.
+> [!success]- Show answer
+> **Answer: C. CT is superior to MRI for depicting matrix mineralization.**
+>
 > CT is superior to MRI for depicting matrix mineralization.
 >
 > ![[CR NEURO 15-11 ans.jpg]]
@@ -458,7 +492,9 @@ questions: 17
 > - **C.** Schwannoma
 > - **D.** Optic nerve sheath meningioma
 
-> [!success]- Answer: D. Optic nerve sheath meningioma
+> [!success]- Show answer
+> **Answer: D. Optic nerve sheath meningioma**
+>
 > Optic nerve sheath meningioma.
 >
 > ![[CR NEURO 15-14 ans.jpg]]
@@ -490,7 +526,9 @@ questions: 17
 > - **C.** Orbits
 > - **D.** Pons
 
-> [!success]- Answer A: A. Cavernous sinuses
+> [!success]- Show answer (part A)
+> **Answer: A. Cavernous sinuses**
+>
 > Cavernous sinuses. Note low attenuation within the cavernous sinuses on CT with contrast.
 
 > [!question] Part B
@@ -505,7 +543,9 @@ questions: 17
 > - **C.** Postgadolinium T1-weighted images of the brain
 > - **D.** Refer to neurointerventional suite for clot retraction
 
-> [!success]- Answer B: C. Postgadolinium T1-weighted images of the brain
+> [!success]- Show answer (part B)
+> **Answer: C. Postgadolinium T1-weighted images of the brain**
+>
 > Postgadolinium T1-weighted images of the brain.
 
 > [!question] Part C
@@ -518,7 +558,9 @@ questions: 17
 > - **C.** Tolosa-Hunt syndrome
 > - **D.** Cavernous sinus thrombosis
 
-> [!success]- Answer C: D. Cavernous sinus thrombosis
+> [!success]- Show answer (part C)
+> **Answer: D. Cavernous sinus thrombosis**
+>
 > Cavernous sinus thrombosis.
 >
 > ![[CR NEURO 16-8c ans.jpg]]
@@ -551,7 +593,9 @@ questions: 17
 > [!question] Neuro Core Review · Skull Base · Q3
 > The superior ophthalmic vein passes through which structure? A. B. C. D. E. F.
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > The superior ophthalmic vein passes through the superior orbital fissure, which is inferior to the anterior clinoid process, choice B.
 
 - [ ] Done

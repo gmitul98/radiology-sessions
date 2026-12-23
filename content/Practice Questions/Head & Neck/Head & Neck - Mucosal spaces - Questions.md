@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 4
 > - **C.** Spinal accessory nerve
 > - **D.** Hypoglossal nerve
 
-> [!success]- Answer: B. Vagus nerve
+> [!success]- Show answer
+> **Answer: B. Vagus nerve**
+>
 > Vagus nerve.
 >
 > ![[CR NEURO 13-3 ans.jpg]]
@@ -58,7 +60,9 @@ questions: 4
 > - **C.** Floor of the mouth
 > - **D.** Retromolar trigone
 
-> [!success]- Answer: C. Floor of the mouth
+> [!success]- Show answer
+> **Answer: C. Floor of the mouth**
+>
 > Floor of the mouth.
 >
 > ![[CR NEURO 13-12 ans.jpg]]
@@ -88,7 +92,9 @@ questions: 4
 > - **C.** Dentigerous cyst
 > - **D.** Keratocystic odontogenic cyst
 
-> [!success]- Answer: A. Ameloblastoma
+> [!success]- Show answer
+> **Answer: A. Ameloblastoma**
+>
 > Ameloblastoma.
 >
 > ![[CR NEURO 14-13 ans.jpg]]
@@ -122,7 +128,9 @@ questions: 4
 > - **C.** Keratocystic odontogenic tumor
 > - **D.** Periapical cyst
 
-> [!success]- Answer: B. Dentigerous cyst
+> [!success]- Show answer
+> **Answer: B. Dentigerous cyst**
+>
 > Dentigerous cyst.
 >
 > ![[CR NEURO 14-15 ans.jpg]]

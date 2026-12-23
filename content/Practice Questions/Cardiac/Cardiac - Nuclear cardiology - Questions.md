@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 2
 > - **C.** Adenosine
 > - **D.** Beta blockers
 
-> [!success]- Answer: D. Beta blockers
+> [!success]- Show answer
+> **Answer: D. Beta blockers**
+>
 > The curved multiplanar reformat of the LAD shows a long-segment intramyocardial bridge in the mid LAD. This is the most common site for bridging. Studies show that there is increased likelihood of ischemia with increasing depth and length of the bridge. Initial treatment is with beta blockers to unload the left ventricle. Refractory cases may be referred to surgery for unroofing.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 2
 > - **C.** Previous edematous myocardium no longer edematous
 > - **D.** Previous hibernating myocardium is no longer viable
 
-> [!success]- Answer: A. Previous inflamed myocardium no longer inflamed
+> [!success]- Show answer
+> **Answer: A. Previous inflamed myocardium no longer inflamed**
+>
 > FDG-PET uptake assesses active inflammation, which is characterized by increased glucose metabolism, particularly by activated macrophages. PET scanning protocols for cardiac sarcoidosis aim to suppress physiologic uptake of FDG by the myocardium and enable switch to free fatty acid metabolism. Areas of increased activity are compatible with inflamed and hypermetabolic myocardium. Patterns suggestive of active cardiac sarcoidosis are mainly focal areas of FDG uptake and focal on top of diffuse uptake. Whereas uptake on FDG-PET suggests an active inflammatory process, steroid treatment has been shown to decrease its size and intensity.
 >
 > > [!quote]- References

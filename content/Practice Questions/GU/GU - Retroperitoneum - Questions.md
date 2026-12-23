@@ -12,7 +12,7 @@ questions: 20
 **20 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015), Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 20
 > - **C.** Homogeneously hyperintense to muscle before USPIO administration
 > - **D.** Heterogeneously hypointense to muscle before USPIO administration
 
-> [!success]- Answer: B. Homogeneously hyperintense to muscle after USPIO administration
+> [!success]- Show answer
+> **Answer: B. Homogeneously hyperintense to muscle after USPIO administration**
+>
 > Abnormal lymph nodes on ultrasmall superparamagnetic iron oxide particle (USPIO)-enhanced T2*-weighted MRI will exhibit absent uptake of iron particles, resulting in preserved T2-weighted signal intensity (hyperintense to muscle). Lymph nodes infiltrated entirely by neoplasm do not contain normal macrophages and therefore will not contain scavenged iron. Normal lymph nodes have iron-scavenging macrophages and will appear as homogeneously hypointense signal voids.
 >
 > Morphologic criteria on unenhanced T2-weighted images (e.g., irregular margins, heterogeneous signal intensity) have a weaker positive predictive value than does the USPIO enhancement pattern. Remember that USPIO enhancement is “negative enhancement.” USPIO uptake causes loss of signal intensity (signal void) and is a predictor of benignancy. Lack of USPIO uptake permits the lymph node to retain its usual signal intensity and is a predictor of malignancy. This is opposite from the pattern seen with traditional gadolinium-containing contrast media and directly relates to the mechanism causing “enhancement” in each case.
@@ -50,7 +52,9 @@ questions: 20
 > - **C.** Perirenal space
 > - **D.** Subcapsular space
 
-> [!success]- Answer: D. Subcapsular space
+> [!success]- Show answer
+> **Answer: D. Subcapsular space**
+>
 > The fluid collection deforms the renal parenchyma and therefore is within the subcapsular space. Subcapsular collections are located between the renal parenchyma and the renal capsule, causing direct mass effect on the adjacent renal parenchyma. Fluid collections within the perirenal space are not constrained by the renal capsule and can diffuse without deforming the kidney.
 >
 > The following image obtained in a 55-year-old male with acute pancreatitis depicts four major retroperitoneal spaces referent to the left kidney. The posterior pararenal fascia divides the perirenal space and posterior pararenal space. The anterior pararenal fascia divides the perirenal space and anterior pararenal space. The renal capsule divides the perirenal space and subcapsular space.
@@ -79,7 +83,9 @@ questions: 20
 > - **D.** Interfascial plane
 > - **E.** Left paracolic gutter
 
-> [!success]- Answer: D. Interfascial plane
+> [!success]- Show answer
+> **Answer: D. Interfascial plane**
+>
 > The fluid collection has dissected into the interfascial plane bounding the perirenal space and posterior pararenal space. The crescent shape of the collection angling to an anterolateral point confirms the interfascial position. Note the fat posterior (posterior pararenal space) and anterior (perirenal space) to the collection distinguishing it from the other retroperitoneal spaces. In this case, there is also inflammatory debris in the posterior pararenal space manifesting as irregular and lobular soft tissue attenuation posterior to the collection.
 >
 > The interfascial planes are potential spaces between the fasciae of the retroperitoneum that distend when infiltrated by a pathologic process; they are a common location for collections resulting from pancreatitis. Below is another example of pancreatitis with fluid in the anterior pararenal space (A) and posterior pararenal space (B). The perirenal space is indicated by (C).
@@ -103,7 +109,9 @@ questions: 20
 > - **C.** Transverse colon
 > - **D.** Stomach
 
-> [!success]- Answer: B. Duodenum
+> [!success]- Show answer
+> **Answer: B. Duodenum**
+>
 > The anterior pararenal space is bounded posteriorly by the anterior pararenal fascia (e.g., Gerota's fascia) and anteriorly by the peritoneum. It contains the retroperitoneal portions of the duodenum, the pancreas, the descending colon, and the ascending colon. Gas within the anterior pararenal space suggests duodenal perforation, infection, or iatrogenic manipulation.
 >
 > > [!quote]- References
@@ -129,7 +137,9 @@ questions: 20
 > - **C.** Aneurysm
 > - **D.** Metastasis
 
-> [!success]- Answer: B. Nerve sheath tumor
+> [!success]- Show answer
+> **Answer: B. Nerve sheath tumor**
+>
 > The images demonstrate a hypervascular solid mass lateral to the psoas muscle along the course of the right femoral nerve consistent with a nerve sheath tumor (Answer B). The hyperintensity compared to skeletal muscle on T2-weighted images and the conical shape of the lower margin of the tumor as it blends with the femoral nerve fibers strongly support the diagnosis.
 >
 > Although paragangliomas (Answer A) are hypervascular and can be found in the retroperitoneum along the sympathetic chain, they tend to be closer to midline and would not usually blend with a peripheral nerve as this mass is doing. In fact, of the listed options, only peripheral nerve sheath tumors tend to exhibit this morphology. An aneurysm (Answer C) would be expected to demonstrate absent signal on spin echo imaging (i.e., flow void) unless it was thrombosed (in which case, it would not be enhancing) or experiencing slow flow. An isolated hypervascular retroperitoneal metastasis (Answer D) would be unusual in a patient of this age without any other supportive clinical history.
@@ -153,7 +163,9 @@ questions: 20
 > - **C.** Prophylactic ureteric stents
 > - **D.** Operative debulking
 
-> [!success]- Answer: A. Clinical management (benign finding)
+> [!success]- Show answer
+> **Answer: A. Clinical management (benign finding)**
+>
 > Retroperitoneal lipomatosis is characterized by symmetric proliferation of the retroperitoneal fat, resulting in displacement of the kidneys and duodenum anteriorly and a narrowed, vertically oriented urinary bladder. Many patients identified to have this condition have coexisting urinary or bowel symptoms, but the management is clinical. The number of patients with asymptomatic retroperitoneal lipomatosis is likely underreported because abdominal imaging is generally performed in patients with abdominal symptoms. Prophylactic ureteric stenting (Answer C) and operative resection (Answer D) are not indicated.
 >
 > Percutaneous biopsy (Answer B) is not required because the diagnosis is established by imaging. Benign (e.g., lipoma, myelolipoma, angiomyolipoma) and malignant (e.g., liposarcoma) fat-containing retroperitoneal tumors can be differentiated from retroperitoneal lipomatosis by their inherent asymmetry.
@@ -179,7 +191,9 @@ questions: 20
 > - **C.** Splenic angiosarcoma
 > - **D.** Adrenocortical carcinoma
 
-> [!success]- Answer: B. B-cell lymphoma
+> [!success]- Show answer
+> **Answer: B. B-cell lymphoma**
+>
 > The images demonstrate a lobular homogeneous perinephric soft tissue mass that abuts the left kidney and spleen without invasion. The most likely diagnosis is lymphoma. The mass does not appear to arise from the kidney or spleen, and therefore renal cell carcinoma (Answer A) and splenic angiosarcoma (Answer C) are unlikely. Adrenocortical carcinoma (Answer D) is not the best answer because these masses are typically large, heterogeneous, centrally necrotic, and centered on the adrenal gland.
 >
 > The differential diagnosis for a primary perirenal mass includes lymphoma, sarcoma, and extraadrenal myelolipoma. The differential diagnosis for bilateral perirenal masses includes a variety of immune-related tumors and metastatic disease: (1) lymphoma, (2) mass-forming retroperitoneal fibrosis, (3) Erdheim-Chester disease, (4) extramedullary hematopoiesis, (5) Rosai-Dorfman disease, (6) Castleman disease, (7) Waldenström macroglobulinemia, and (8) metastatic disease.
@@ -205,7 +219,9 @@ questions: 20
 > - **C.** Volume replacement and emergent aortic endograft placement
 > - **D.** Volume replacement and emergent operative repair
 
-> [!success]- Answer: D. Volume replacement and emergent operative repair
+> [!success]- Show answer
+> **Answer: D. Volume replacement and emergent operative repair**
+>
 > The best next step for a ruptured aortic aneurysm in the setting of adjacent spondylodiscitis is volume replacement with emergent operative repair. Observation (Answer A) and antibiotic therapy (Answer B) will likely result in the death of the patient. Endovascular repair (Answer C), though feasible, is not optimal in the setting of an adjacent active infection due to the risk of infecting the graft.
 >
 > In general, the likelihood of abdominal aortic aneurysm rupture is highly correlated with aneurysm sac size. Abdominal aortic aneurysms <4 cm rarely rupture, and most asymptomatic abdominal aortic aneurysms are not electively repaired until ≥5.5 cm. The small size of the ruptured aneurysm in this case suggests that the integrity of the aortic wall must be compromised. Given the adjacent spondylodiscitis, it is likely an infected (i.e., mycotic) aneurysm.
@@ -227,7 +243,9 @@ questions: 20
 > - **C.** Unilateral locally aggressive solid mass of the renal capsule with or without calcifications
 > - **D.** Bilateral renal and perirenal masses that displace but do not invade nearby structures
 
-> [!success]- Answer: B. Bilateral perirenal and pararenal soft tissue masses with associated ureteric obstruction
+> [!success]- Show answer
+> **Answer: B. Bilateral perirenal and pararenal soft tissue masses with associated ureteric obstruction**
+>
 > Retroperitoneal Erdheim-Chester disease is characterized by perinephric soft tissue thickening, retroperitoneal soft tissue masses, ureteric obstruction, and histologic non-Langerhans histiocytosis. The disease is commonly associated with retro-orbital soft tissue masses, diabetes insipidus, and metaphyseal osteosclerosis.
 >
 > A diffusely enlarged sausage-shaped pancreas with a rind of peripancreatic fibrosis (Answer A) is characteristic of autoimmune pancreatitis associated with IgG4 disease.
@@ -255,7 +273,9 @@ questions: 20
 > - **C.** Autosomal dominant polycystic disease
 > - **D.** Schistosoma haematobium infection
 
-> [!success]- Answer: B. Autoimmune pancreatitis
+> [!success]- Show answer
+> **Answer: B. Autoimmune pancreatitis**
+>
 > IgG4-related sclerosing disease (as in this case) is characterized by a variety of findings, including (1) autoimmune pancreatitis, (2) retroperitoneal fibrosis, (3) sclerosing cholangitis, (4) renal masses, (5) thickening of the renal pelvis, (6) sclerosing mesenteritis, (7) lymph node enlargement, (8) salivary gland swelling, and (9) others.
 >
 > Retroperitoneal fibrosis is characterized by desmoplastic periaortic soft tissue thickening that tethers and retracts nearby tissues. Ureteric obstruction is a feared complication that is managed with ureteric stenting or operative mobilization (ureterolysis, ureteric lateralization, and omental wrapping). Many cases of retroperitoneal fibrosis are idiopathic or medication induced. Several diseases can mimic idiopathic retroperitoneal fibrosis including (1) IgG4-related sclerosing disease, (2) inflammatory aortic aneurysm, (3) lymphoma, (4) metastatic disease, (5) Erdheim-Chester disease, (6) other autoimmune conditions, and (7) prior radiotherapy.
@@ -281,7 +301,9 @@ questions: 20
 > - **C.** Retained foreign body
 > - **D.** Malpositioned tube
 
-> [!success]- Answer: C. Retained foreign body
+> [!success]- Show answer
+> **Answer: C. Retained foreign body**
+>
 > The radiopaque tape in the center of the pelvis indicates a retained surgical sponge. Retained foreign bodies can be a source of sepsis, delayed healing, and litigation. Different manufacturers imbed different devices with different radiopaque strips; another example of a retained sponge is shown below. Unlike the index case, this sponge (just below the diaphragm in the right upper quadrant, surrounded by surgical clips) is embedded with a series of parallel metallic lines as opposed to a single metallic strip.
 >
 > Although there is gas within the pelvic soft tissues of the index case (Answer A), this can be a normal finding postoperative day 3. There is no evidence of large bowel obstruction (Answer B) or tube malposition (Answer D).
@@ -308,7 +330,9 @@ questions: 20
 > - **D.** Leiomyoma
 > - **E.** Lipoma
 
-> [!success]- Answer: B. Leiomyosarcoma
+> [!success]- Show answer
+> **Answer: B. Leiomyosarcoma**
+>
 > The most likely diagnosis for a large solid primary retroperitoneal mass that is centered around the IVC is leiomyosarcoma. It is the second most common primary malignancy of the retroperitoneum (liposarcoma is more common (Answer A), but the IVC involvement and lack of macroscopic fat in this case favor leiomyosarcoma). In general, large primary masses of the retroperitoneum are most often sarcoma (most common), lymphoma, or peripheral nerve sheath tumors. Lymphoma (Answer C) is usually thought of as a “soft” tumor that displaces but does not invade adjacent structures. Local invasion of adjacent structures would be uncommon for a benign mass (Answers D and E). Lipomas are composed entirely of macroscopic fat (Answer E).
 >
 > Other masses that invade the IVC include (1) renal cell carcinoma, (2) adrenocortical carcinoma, and (3) hepatocellular carcinoma.
@@ -337,7 +361,9 @@ questions: 20
 > - **D.** Vascular malformation
 > - **E.** Foreign body
 
-> [!success]- Answer: D. Vascular malformation
+> [!success]- Show answer
+> **Answer: D. Vascular malformation**
+>
 > The images demonstrate a lobular nonaggressive mass in the left posterior pararenal space containing numerous tubular components and small calcifications that resemble phleboliths. The tissue planes are respected and the mass does not extend into adjacent compartments. The most likely diagnosis is a venolymphatic malformation (Answer D).
 >
 > Although lymphoma (Answer A) and sarcoma (Answer B) are common causes of a large retroperitoneal mass, it would be unusual for these entities to have phleboliths or a tubular configuration. Angiomyolipoma (Answer C) is not the best answer because the mass lacks macroscopic fat, contains calcifications, and is separate from the kidney. Extra-renal angiomyolipoma is very rare, and angiomyolipomas do not usually contain calcifications. The fat within the mass is likely due to interdigitated normal retroperitoneal fat. A foreign body (Answer E) likely would be surrounded by chronic inflammation, but the fat surrounding this mass is normal.
@@ -362,7 +388,9 @@ questions: 20
 > - **D.** Suspected paraganglioma, recommend MIBG
 > - **E.** Suspected benign nerve sheath tumor, ignore
 
-> [!success]- Answer: A. Normal variant, ignore
+> [!success]- Show answer
+> **Answer: A. Normal variant, ignore**
+>
 > A water-attenuation oval-shaped mass in the retrocrural space is consistent with a distended cisterna chyli, which is a normal variant. The cisterna chyli is a lymphatic reservoir that receives lymph from the lumbar region and intestines before ascending into the thorax as the thoracic duct. It is commonly visible on cross-sectional imaging. No further imaging or work-up is required. The importance of this finding is differentiating it from solid tissue, such as an enlarged retrocrural lymph node (Answers B and C) or a posterior mediastinal mass (Answers D and E). In both cases (an enlarged lymph node or a mediastinal mass), the attenuation of the abnormality typically would be >20 Hounsfield Units.
 >
 > > [!quote]- References
@@ -384,7 +412,9 @@ questions: 20
 > - **C.** Perirenal abscess
 > - **D.** Omental infarction
 
-> [!success]- Answer: B. Retroperitoneal liposarcoma
+> [!success]- Show answer
+> **Answer: B. Retroperitoneal liposarcoma**
+>
 > Axial contrast-enhanced CT image demonstrates a large right abdominal mass with fat attenuation, septations, and confluent soft tissue posteriorly. Note anterior and medial displacement of the right kidney, indicating that this mass is retroperitoneal. These findings are in keeping with a retroperitoneal liposarcoma, in this case a well-differentiated one. Liposarcoma is the most common retroperitoneal sarcoma, comprising approximately 40% of all retroperitoneal sarcomas. Imaging findings that favor a liposarcoma over a lipoma include large size, thick septations, nodular areas, or a decreased percentage of fat composition of the overall mass. Liposarcomas with greater nonadipose soft tissue are less differentiated and more aggressive, with some dedifferentiated tumors showing no visible fat components. Complete surgical resection is often difficult, and the majority of retroperitoneal liposarcomas recur. Lung and liver are the most common sites of metastasis. Lack of a parenchymal defect in the right kidney makes the diagnosis of an exophytic renal angiomyolipoma (AML) unlikely. The FS T1W postcontrast MR image below shows a fat-containing mass (short arrows) associated with a characteristic renal parenchymal defect (arrow), indicating an exophytic renal AML originating from the left kidney. The defect can be very small even if the AML is large. The presence of large vessels coursing through the fat would support a diagnosis of AML over liposarcoma, although this feature is not seen in all AMLs.
 >
 > A perirenal abscess would be a discrete fluid collection within the fat, not seen here. Omental infarction has a predilection for the right side but is an intraperitoneal, not retroperitoneal, process.
@@ -412,7 +442,9 @@ questions: 20
 > - **C.** Men aged 40 to 60
 > - **D.** Women aged 40 to 60
 
-> [!success]- Answer: C. Men aged 40 to 60
+> [!success]- Show answer
+> **Answer: C. Men aged 40 to 60**
+>
 > This patient has retroperitoneal fibrosis (RPF). The CT images demonstrate confluent soft tissue anterior and lateral to the abdominal aorta, with sparing posterior to the aorta (long arrows). This is causing left hydronephrosis, with a dilated obstructed ureter (short arrow) seen down to the level of the mass. RPF is most commonly seen in patients 40 to 60 years old with male to female ratio of 3:1.
 >
 > RPF is most commonly identified around the abdominal aorta and common iliac arteries. In the acute stage of
@@ -448,7 +480,9 @@ questions: 20
 > - **C.** Extra-adrenal pheochromocytoma
 > - **D.** Lymphangioma
 
-> [!success]- Answer: B. Lymphoma
+> [!success]- Show answer
+> **Answer: B. Lymphoma**
+>
 > There is bulky lymphadenopathy in the retroperitoneum and mesentery with an appearance that is suggestive of lymphoma, the most likely diagnosis among the choices given. The appearance of lymphadenopathy is often nonspecific, but occasionally, there are clues to the diagnosis. The adenopathy associated with untreated lymphoma is typically of homogeneous soft tissue density as seen in this case, although in some cases, bulky lymphoma may appear inhomogeneous. The retroperitoneal and mesenteric vessels are surrounded by the lymphadenopathy with little to no narrowing and excellent opacification despite the bulkiness of the tumor, reflecting the relatively pliable nature of lymphoma. This “vessel penetration” sign is suggestive of lymphoma over other causes of lymphadenopathy. The layering of the vessels among the lymphadenopathy is also an example of the “sandwich” or “hamburger” sign of lymphoma. Aside from the imaging appearance, testicular carcinoma metastases are not a primary consideration in a patient of this age.
 >
 > > [!quote]- References
@@ -472,7 +506,9 @@ questions: 20
 > - **C.** Extra-adrenal pheochromocytoma
 > - **D.** Lymphangioma
 
-> [!success]- Answer: A. Testicular carcinoma metastases
+> [!success]- Show answer
+> **Answer: A. Testicular carcinoma metastases**
+>
 > This patient has enlarged retroperitoneal lymph nodes with central low attenuation. Low-density retroperitoneal lymphadenopathy most likely represents testicular carcinoma metastases in this young man. Depending on the clinical setting, the differential diagnoses for low-density adenopathy may include necrotic, cystic, or mucinous metastases as well as granulomatous infections from fungal, mycobacterial, and atypical mycobacterial organisms. Patients with Whipple disease and celiac disease may also demonstrate low-density lymphadenopathy, the latter showing fat–fluid levels in a rare condition called cavitary mesenteric lymph node syndrome. As mentioned above, untreated lymphoma usually has a more homogeneous appearance without central low density.
 >
 > > [!quote]- References
@@ -496,7 +532,9 @@ questions: 20
 > - **C.** Extra-adrenal pheochromocytoma
 > - **D.** Lymphangioma
 
-> [!success]- Answer: D. Lymphangioma
+> [!success]- Show answer
+> **Answer: D. Lymphangioma**
+>
 > This is a cystic lesion with imaging features consistent with lymphangioma, a benign cystic neoplasm. There is a cystic mass between the stomach and the pancreas with imperceptible walls and low-density fluid. The vessel penetration sign is present (arrows), with vessels passing through relatively undisturbed, a feature typical of lymphangioma.
 >
 > ![[CR GI 9-18 ans.jpg]]
@@ -524,7 +562,9 @@ questions: 20
 > - **C.** Extra-adrenal pheochromocytoma
 > - **D.** Lymphangioma
 
-> [!success]- Answer: C. Extra-adrenal pheochromocytoma
+> [!success]- Show answer
+> **Answer: C. Extra-adrenal pheochromocytoma**
+>
 > This patient has an extra-adrenal pheochromocytoma (paraganglioma) along the expected course of the organ of Zuckerkandl. There is a round mass in the left para-aortic region with classic hypervascular enhancement on the arterial phase image on the left. The differential diagnosis of a hypervascular mass includes a hypervascular metastasis, sarcoma, and Castleman disease. However, paragangliomas can have a range of atypical features with cystic, hemorrhagic, or calcified components. On MRI, the classic appearance is marked T2 hyperintensity, but appearances can vary. Paragangliomas are extra-adrenal in 10% of cases, and they can occur anywhere along the sympathetic chain from base of the skull to the bladder. In the retroperitoneum, they are frequently found along the organ of Zuckerkandl, which runs from above the superior mesenteric artery to the aortic bifurcation. 123I- metaiodobenzylguanidine (MIBG) scintigraphy may be performed, and a positive scan with uptake (arrow) supports the diagnosis of paraganglioma as shown on the following image from the same patient. MIBG scan may reveal additional sites of disease. Patients can present with the classic triad of headache, diaphoresis, and tachycardia with positive 24-hour urine catecholamines and metanephrines. The suggestion of a paraganglioma before biopsy or intervention is important as alpha- and beta-adrenergic blockade is recommended to prevent hypertensive crises and arrhythmias. Extra-adrenal pheochromocytomas are more likely to be malignant and metastasize than adrenal lesions.
 >
 > ![[CR GI 9-19 ans.jpg]]

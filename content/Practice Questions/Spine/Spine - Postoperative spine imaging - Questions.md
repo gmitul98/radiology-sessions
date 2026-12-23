@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 2
 > - **C.** >2 mm lucency around the screw margin
 > - **D.** Presence of any lucency around the screw margin
 
-> [!success]- Answer A: C. >2 mm lucency around the screw margin
+> [!success]- Show answer (part A)
+> **Answer: C. >2 mm lucency around the screw margin**
+>
 > >2 mm lucency around the screw margin. This is indicative of screw loosening, which may occur because of abnormal motion or infection that may lead to hardware failure.
 
 > [!question] Part B
@@ -41,7 +43,9 @@ questions: 2
 > - **C.** Accelerated osteophytosis across facet joints
 > - **D.** Bridging osseous matrix
 
-> [!success]- Answer B: B. Centrally interrupted trabeculation
+> [!success]- Show answer (part B)
+> **Answer: B. Centrally interrupted trabeculation**
+>
 > Centrally interrupted trabeculation. These can be seen with abnormal motion across the fused segment and may result in loosening of hardware.
 >
 > ![[CR NEURO 9-13b ans.jpg]]
@@ -71,7 +75,9 @@ questions: 2
 > - **C.** Aspiration
 > - **D.** Chronic calcified pulmonary embolism
 
-> [!success]- Answer: A. Cement embolism
+> [!success]- Show answer
+> **Answer: A. Cement embolism**
+>
 > Cement embolism. There are curvilinear branching hyperdensities in the pulmonary vasculature. Note there is cement material in the perivertebral venous plexus. Although the other entities can be associated with pulmonary calcifications, the morphology and clinical scenario are most compatible with cement embolism.
 >
 > ![[CR NEURO 9-14 ans.jpg]]

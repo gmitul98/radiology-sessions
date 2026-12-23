@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 4
 > - **C.** Crohn disease
 > - **D.** Nonsteroidal anti-inflammatory drug (NSAID)
 
-> [!success]- Answer: D. Nonsteroidal anti-inflammatory drug (NSAID)
+> [!success]- Show answer
+> **Answer: D. Nonsteroidal anti-inflammatory drug (NSAID)**
+>
 > The initial CT demonstrates dilatation of a loop of jejunum with a fold that appears to extend significantly into the lumen. This is confirmed on the small bowel follow-through as a smooth circumferential web with a narrow aperture (“diaphragm disease”). Webs may be due to congenital atresia, but these present in the pediatric age group. The web is too short and smooth to be associated with a neoplasm or a Crohn stricture. Nonsteroidal anti-inflammatory drugs (NSAIDs) are associated with small bowel injuries in up to two-thirds of all patients who have used the drugs on a long-term basis. These injuries include erosions and ulcers, which may bleed or rarely perforate. They can also cause thin, diaphragm-like strictures, which are thought to be due to local ischemic effects caused by the prostaglandin inhibitory properties of the NSAIDs. These webs may be difficult to diagnose on imaging if they are nonobstructive due to their resemblance to normal plicae. Although the increased use of capsule endoscopy has been instrumental in documenting the high prevalence of small bowel injuries from NSAIDs, a capsule endoscopy should not be performed in this patient due to likelihood of capsular retention.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 4
 > - **C.** Flexural pseudotumor
 > - **D.** Prolapsing gastric mucosa
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > 1. B 2. C 3. D 4. A 1. Heterotopic gastric mucosa represents congenital gastric rests. These are present at the base of the duodenal bulb (juxtapyloric), have a characteristic polygonal shape, and are 1 to 5 mm in size. These are differentiated from lymphoid hyperplasia, which nodules similar in size but round and distributed throughout the bulb. 2. When the angle of the postbulbar duodenum with the apex of the bulb is acute, redundant folds may mimic a mass, known as a duodenal flexural pseudotumor. This changes in shape with peristalsis and does not persist with filling. 3. Prolapsing gastric mucosa represents redundant gastric antral mucosa that extends into the base of the duodenal bulb. It has a characteristic mushroom shape and changes during different phases of gastric peristalsis. It is likely of no clinical significance. 4. Brunner glands are mucosal and submucosal alkaline secreting glands most common in the first part of the duodenum. Brunner gland hyperplasia may present as smooth submucosal nodules 5 mm or smaller. When larger than 5 mm (more commonly solitary, although multiple in this case), this may be referred to as a hamartoma. A “Swiss cheese” appearance has been described when nodules are multiple. These may be seen in symptomatic patients or as incidental findings.
 >
 > > [!quote]- References
@@ -74,7 +78,9 @@ questions: 4
 > - **C.** Abnormal position of the ligament of Treitz
 > - **D.** Retroaortic location of the left renal vein
 
-> [!success]- Answer: B. Narrowed angle between the superior mesenteric artery and aorta
+> [!success]- Show answer
+> **Answer: B. Narrowed angle between the superior mesenteric artery and aorta**
+>
 > The CT demonstrates marked gastric and duodenal dilatation to the level of the horizontal portion of the duodenum as it crosses over the aorta. Small bowel loops distal to this level are normal in caliber. The aortomesenteric angle (AMA) formed by the superior mesenteric artery (SMA) and the aorta is narrowed with loss of the normal retroperitoneal fat (normal angle is 28 to 65 degrees) and the aortomesenteric distance decreased (normal 10 to 34 mm). This causes compression of the duodenum as it crosses between the aorta and the SMA with gastric and proximal duodenal obstruction, known as the SMA syndrome. The syndrome is controversial as some degree of compression of the horizontal duodenum may be seen in asymptomatic people. However, in normal individuals, the AMA may not be as fixed as with patients who have little retroperitoneal fat due to rapid weight loss. Similar compression of the horizontal duodenum between the SMA and aorta may be seen in patients who have had surgical repair of scoliosis.
 >
 > ![[CR GI 3-38 ans.jpg]]
@@ -113,7 +119,9 @@ questions: 4
 > - **D.** Brachytherapy radiation seed
 > - **E.** Anchors for hernia repair mesh
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: C. Suture needle Patient 2: E. Hernia repair mesh Patient 3: D. Brachytherapy radiation seed Patient 4: B. Laparotomy pad Patient 5: A. Vascular embolization microcoil This series of patients demonstrates
 >
 > ![[CR GI 10-1 ans.jpg]]

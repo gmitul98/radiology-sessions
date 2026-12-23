@@ -12,7 +12,7 @@ questions: 14
 **14 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 14
 > - **C.** Risk factor for testicular cancer
 > - **D.** Risk factor for sexually transmitted infection
 
-> [!success]- Answer: B. Risk factor for infertility
+> [!success]- Show answer
+> **Answer: B. Risk factor for infertility**
+>
 > Dilated veins within the pampiniform plexus of the spermatic cord ≥3 mm in caliber are specific (90%+) for the diagnosis of a varicocele. Associated findings include a tangled congested venous network and increasing venous distention with Valsalva.
 >
 > Surgical removal of a varicocele (varicocelectomy) is an accepted treatment for male infertility with a high technical success rate. Many patients who receive this therapy will experience improved sperm density and improved sperm quality. However, only a minority (~2.5%) will achieve a successful pregnancy without additional reproductive assistance.
@@ -52,7 +54,9 @@ questions: 14
 > - **C.** Germ cell tumor
 > - **D.** Vascular malformation
 
-> [!success]- Answer: A. Benign finding (ignore)
+> [!success]- Show answer
+> **Answer: A. Benign finding (ignore)**
+>
 > The images demonstrate cystic dilation of the rete testis, which is a benign finding of little clinical significance. It can be seen incidentally or after vasectomy. It is important to distinguish this from an intratesticular neoplasm. Unlike neoplasms, dilation of the rete testis does not have solid elements. Dilated rete testes are characterized by small (1 to 3 mm) adjacent fluid-filled sacs and tubes that develop along or replace the mediastinum testis. They should show absent Doppler flow. If Doppler flow is present within the anechoic sacs without evidence of solid tissue, the diagnosis is likely an intratesticular varicocele (much rarer).
 >
 > > [!quote]- References
@@ -74,7 +78,9 @@ questions: 14
 > - **C.** Neisseria gonorrhoeae infection
 > - **D.** Human immunodeficiency virus infection
 
-> [!success]- Answer: B. “Bell clapper” deformity
+> [!success]- Show answer
+> **Answer: B. “Bell clapper” deformity**
+>
 > The images demonstrate absent flow within the right testicle consistent with testicular torsion. Testicular torsion is often associated with a congenital “bell clapper” deformity in which the tunica vaginalis (the serous covering around the testicles, outside the tunica albuginea) extends too high along the posterior wall and attaches to the spermatic cord instead of the testicle. Normally, the inferior aspect of the tunica vaginalis inserts upon the testicle, anchoring it and preventing it from rotating. In the “bell clapper” state, the tunica vaginalis does not insert upon the testicle, but rather higher up, permitting the testicle to freely rotate in the space this creates.
 >
 > Testicular microlithiasis (Answer A) is associated with testicular malignancy; Neisseria gonorrhoeae infection is associated with epididymo-orchitis (Answer C); and human immunodeficiency virus infection (Answer D) is associated with testicular lymphoma and opportunistic infections.
@@ -98,7 +104,9 @@ questions: 14
 > - **C.** Neisseria gonorrhoeae infection
 > - **D.** Renal agenesis
 
-> [!success]- Answer: A. Cryptorchidism
+> [!success]- Show answer
+> **Answer: A. Cryptorchidism**
+>
 > The images demonstrate a solid mass in the right testicle compatible with testicular malignancy, for which cryptorchidism (Answer A) is a strong risk factor. Although orchiopexy cannot eliminate this risk, early orchiopexy is performed to prevent other complications (subfertility) and permit surveillance. Uncomplicated undescended testicles are generally not removed because despite the increased risk, the vast majority of patients with cryptorchidism will not go on to develop testicular cancer.
 >
 > Vasectomy (Answer B) and Neisseria gonorrhoeae infection (Answer C) do not have a strong association with testicular malignancy. Neisseria gonorrhoeae is associated with infectious orchitis, but the images demonstrate a solid intratesticular mass, not an inflamed testicle (note the normal parenchyma “claw sign” in the upper left-hand corner and the lack of hypervascularity). Although renal agenesis (Answer D, as well as other urinary malformations) is associated with a variety of congenital genital conditions, it does not have a direct role in the development of testicular cancer.
@@ -120,7 +128,9 @@ questions: 14
 > - **C.** Echogenicity
 > - **D.** Location in or outside the testicle
 
-> [!success]- Answer: D. Location in or outside the testicle
+> [!success]- Show answer
+> **Answer: D. Location in or outside the testicle**
+>
 > The most important factor predicting malignancy within an intrascrotal mass is whether the mass is within (very likely cancer) or outside (unlikely cancer) the testicle. Of course, exceptions to both rules exist (e.g., benign “onion-skinned” testicular epidermoid, malignant inguinal canal liposarcoma), but the trend is strong enough to help govern management. The presence of calcification (Answer A), the degree of vascularity (Answer B), and the echogenicity (Answer C) of a solid intrascrotal mass are much less helpful.
 >
 > > [!quote]- References
@@ -144,7 +154,9 @@ questions: 14
 > - **C.** Varicocele
 > - **D.** Seminoma
 
-> [!success]- Answer: A. Spermatocele
+> [!success]- Show answer
+> **Answer: A. Spermatocele**
+>
 > The images demonstrate a heterogeneous cystic structure within the right epididymal head containing small echogenic foci and no internal Doppler flow signal. This likely represents a benign spermatocele containing nonviable sperm. Spermatoceles can also be anechoic and resemble epididymal head cysts (epididymal cysts do not contain sperm), but both have similar clinical management, and therefore differentiating the two on imaging is not required.
 >
 > Adenomatoid tumors (Answer B) are common, often benign, extratesticular masses. Both adenomatoid tumors and varicoceles (Answer C) typically would show flow on Doppler imaging. Seminoma (Answer D) is an intratesticular mass, not an extratesticular mass.
@@ -166,7 +178,9 @@ questions: 14
 > - **C.** Paracaval and para-aortic lymph nodes
 > - **D.** Paraceliac and gastrohepatic lymph nodes
 
-> [!success]- Answer: C. Paracaval and para-aortic lymph nodes
+> [!success]- Show answer
+> **Answer: C. Paracaval and para-aortic lymph nodes**
+>
 > The gonadal lymphatics follow the gonadal veins. The right gonadal vein drains into the inferior vena cava below the level of the right renal vein(s) (i.e., paracaval), and the left gonadal vein drains into the left renal vein (i.e., para-aortic). These landing zones are important to remember because the nodal spread of testicular cancer is different from that of many other pelvic malignancies. Testicular cancer does not typically spread to the pelvic lymph nodes (Answers A and B). Incidentally detected lymph node enlargement near the insertion of one or both gonadal veins should prompt a scrotal ultrasound to determine if the lymph node enlargement is secondary to a testicular malignancy.
 >
 > > [!quote]- References
@@ -188,7 +202,9 @@ questions: 14
 > - **C.** Needle aspiration
 > - **D.** Operative debridement
 
-> [!success]- Answer: D. Operative debridement
+> [!success]- Show answer
+> **Answer: D. Operative debridement**
+>
 > Gas within the inguinal and perineal soft tissues in the setting of cellulitis is suggestive of Fournier gangrene, which is a surgical emergency. This rapidly progressive necrotizing infection can result in severe morbidity or death if not managed aggressively (Answers A, B, and C are incorrect). It is most commonly associated with immune-compromised states (e.g., diabetes mellitus).
 >
 > CT is the most sensitive modality for detection of soft tissue gas. Gas on ultrasound may produce a so-called “dirty shadow.” The differential diagnosis for pelvic soft tissue gas includes Fournier gangrene, enterocutaneous fistula, sinus tract, abscess, a recent operation or percutaneous procedure, and inferiorly tracking subcutaneous emphysema from a pneumothorax or pneumomediastinum.
@@ -214,7 +230,9 @@ questions: 14
 > - **C.** Femoral hernia
 > - **D.** Obturator hernia
 
-> [!success]- Answer: B. Indirect inguinal hernia
+> [!success]- Show answer
+> **Answer: B. Indirect inguinal hernia**
+>
 > Indirect inguinal hernias enter the inguinal canal from the deep inguinal ring lateral to the inferior epigastric vasculature and course inferomedially into the scrotal sac (Answer B). Direct inguinal hernias (Answer A) bulge anteriorly, arising medial to the inferior epigastric vasculature. Femoral hernias (Answer C) enter the femoral canal along an inferolateral course and often compress the ipsilateral femoral vein. Obturator hernias (Answer D) enter the obturator fossa cephalad to the obturator internus. Examples of these hernias are provided below. All are presented in the coronal plane except for the obturator hernia (axial plane).
 >
 > Note the location of the inferior epigastric vasculature in relation to the direct and indirect hernias. Direct hernias arise medial to the vessels, and indirect hernias arise lateral to the vessels.
@@ -254,7 +272,9 @@ questions: 14
 > - **C.** Percutaneous biopsy
 > - **D.** Operative management
 
-> [!success]- Answer: D. Operative management
+> [!success]- Show answer
+> **Answer: D. Operative management**
+>
 > The images demonstrate disruption of the tunica albuginea along the inferior margin of the left testicle, with hemorrhage and herniation of testicular contents into the scrotal sac compatible with testicular rupture. The best next step is operative organ salvage. Delays in operative management can result in loss of the testicle, which can have an effect on potency, cosmesis, and hormonal status. Prompt diagnosis and repair result in excellent salvage rates (>80%). Ultrasound has excellent test characteristics for the diagnosis of testicular rupture (>90% sensitivity and specificity). The key imaging finding is loss of the normal circumscribed margin around the testicle indicative of tunica albuginea disruption.
 >
 > > [!quote]- References
@@ -276,7 +296,9 @@ questions: 14
 > - **C.** Surgical detorsion
 > - **D.** Prostatectomy
 
-> [!success]- Answer: B. Antibiotic therapy
+> [!success]- Show answer
+> **Answer: B. Antibiotic therapy**
+>
 > Acute epididymo-orchitis is characterized on Doppler ultrasound by hypervascularity and enlargement of the testicle and ipsilateral epididymis. It is best managed with antibiotics (Answer A). Common causes include sexually transmitted infections (e.g., Neisseria gonorrhoeae, Chlamydia trachomatis) and Escherichia coli infection. It is a known complication of transrectal ultrasound (TRUS)-guided prostate biopsy. Occasionally, testicular hypervascularity can be seen soon after a torsion–detorsion episode, but that is much less common. Grayscale images can be used to ensure that the hypervascularity is not due to a solid testicular mass.
 >
 > > [!quote]- References
@@ -298,7 +320,9 @@ questions: 14
 > - **C.** Follow-up ultrasound every 6 months
 > - **D.** Prophylactic bilateral orchiectomy
 
-> [!success]- Answer: B. Regular scrotal self-examination
+> [!success]- Show answer
+> **Answer: B. Regular scrotal self-examination**
+>
 > Testicular microlithiasis has been associated with testicular cancer in both adults and children. As a result, current guidelines advocate routine testicular self-examinations in asymptomatic patients with this condition. The cost-effectiveness of serial imaging follow-up (Answer C) has been questioned and is not universally recommended. Prophylactic orchiectomy (Answer D) is not indicated because the majority of patients with testicular microlithiasis will not develop a testicular malignancy. Although benign and incidental in the majority of patients, it is not an ignorable finding (Answer A).
 >
 > > [!quote]- References
@@ -320,7 +344,9 @@ questions: 14
 > - **C.** Scrotal ultrasound
 > - **D.** Metaiodobenzylguanidine (MIBG) study
 
-> [!success]- Answer: C. Scrotal ultrasound
+> [!success]- Show answer
+> **Answer: C. Scrotal ultrasound**
+>
 > The image demonstrates an enlarged low-attenuation interaortocaval lymph node near the insertion of the right gonadal vein. In a young male patient, isolated lymph node enlargement in this location is suggestive of metastatic testicular cancer. Of course, other etiologies are possible, and if the scrotal ultrasound is normal, the node would require further workup. Percutaneous biopsy (Answer A) is not the best first step because access to the node is challenging, and there are potentially noninvasive means of establishing the diagnosis (e.g., scrotal ultrasound). PET-CT (Answer B) is premature and probably unnecessary. An extra-adrenal paraganglioma, though possible, is less likely than a malignant lymph node, and therefore MIBG scan is not the best first step (Answer D).
 >
 > Remember that in most patients, the right gonadal vein inserts upon the inferior vena cava just below the insertion of the right renal vein. The left gonadal vein inserts directly into the left renal vein. Nodal enlargement adjacent to either gonadal vein insertion site in an at-risk population is suggestive of testicular cancer, and scrotal ultrasound should be considered.
@@ -346,7 +372,9 @@ questions: 14
 > - **C.** T-cell lymphoma
 > - **D.** B-cell lymphoma
 
-> [!success]- Answer: D. B-cell lymphoma
+> [!success]- Show answer
+> **Answer: D. B-cell lymphoma**
+>
 > In men over the age of 50, testicular lymphoma (Answer D) is more common than seminomatous (Answer A) and nonseminomatous (Answer B) germ cell malignancies. Testicular lymphoma is usually an aggressive diffuse large B-cell lymphoma (>75%) with a poor prognosis and a high rate of extranodal recurrence, particularly in the contralateral testicle and central nervous system. Treatment usually consists of ipsilateral orchiectomy, radiation to the contralateral testicle, and systemic therapy.
 >
 > > [!quote]- References

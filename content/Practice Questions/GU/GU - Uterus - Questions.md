@@ -12,7 +12,7 @@ questions: 18
 **18 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -27,7 +27,9 @@ questions: 18
 > - **D.** Magnetic resonance imaging
 > - **E.** FDG PET
 
-> [!success]- Answer: B. Transvaginal ultrasound
+> [!success]- Show answer
+> **Answer: B. Transvaginal ultrasound**
+>
 > In a woman with postmenopausal bleeding, further evaluation is required with endometrial biopsy or transvaginal ultrasound to assess for malignancy using the following algorithm:
 >
 > If an endometrial biopsy is performed first and yields diagnostic tissue, transvaginal ultrasound is not required. If a transvaginal ultrasound is performed first and the endometrial stripe is ≥5 mm, endometrial biopsy is required. If a transvaginal ultrasound is performed first and the endometrial stripe is <5 mm, endometrial biopsy is not required.
@@ -54,7 +56,9 @@ questions: 18
 > - **D.** Endometrial cancer
 > - **E.** Cesarean-section scar
 
-> [!success]- Answer: C. Adenomyosis
+> [!success]- Show answer
+> **Answer: C. Adenomyosis**
+>
 > The image demonstrates a diffusely thickened junctional zone compatible with adenomyosis. A junctional zone measurement >12 mm is specific for the diagnosis. A junctional zone measurement 9 to 12 mm is equivocal for adenomyosis, and a junctional zone measurement ≤8 mm is normal. The diagnosis of adenomyosis is important because adenomyosis is more resistant to catheter-directed embolic treatment compared to fibroids, the operative approach for fibroids and adenomyosis differs, and diffuse adenomyosis can be mistaken for malignancy on imaging.
 >
 > The imaging findings of fibroids (Answer B) can overlap with those of adenomyosis, but fibroids are typically more well defined with circumscribed margins. Adenomyosis tends to be a diffuse process though focal adenomyomas do occur. Endometrial cancer (Answer D) is not the best choice because the endometrium is normal. A cesarean-section scar (Answer E) would be inferiorly located along the anterior lower uterine segment and would manifest as a thin signal abnormality associated with myometrial volume loss.
@@ -80,7 +84,9 @@ questions: 18
 > - **E.** Line B
 > - **F.** Line C
 
-> [!success]- Answer: A. Line A + Line B
+> [!success]- Show answer
+> **Answer: A. Line A + Line B**
+>
 > The endometrial stripe should be measured in the long-axis view of the uterus during transvaginal scanning. It should encompass the maximum anteroposterior thickness of the endometrium including the anterior and posterior layers and excluding any endometrial fluid. Inaccurate measurement technique can result in an over- or underestimation of the true endometrial thickness and lead to inappropriate management.
 >
 > > [!quote]- References
@@ -100,7 +106,9 @@ questions: 18
 > - **C.** ≥5 mm
 > - **D.** ≥6 mm
 
-> [!success]- Answer: C. ≥5 mm
+> [!success]- Show answer
+> **Answer: C. ≥5 mm**
+>
 > An endometrial stripe measurement ≥5 mm in the setting of postmenopausal bleeding is an indication for endometrial biopsy. An endometrial stripe measurement ≤4 mm in this setting has a negative predictive value for endometrial cancer >99%, and therefore can be used to select patients who may not benefit from endometrial biopsy.
 >
 > There is not an established endometrial stripe measurement threshold for triggering endometrial biopsy in asymptomatic postmenopausal women. This is because asymptomatic women (i.e., those without postmenopausal bleeding) have a very low likelihood of endometrial cancer. Thus, the positive predictive value of any stripe measurement in this setting is low (2.4% for stripe measurements >6 mm in one study of 1,750 asymptomatic women [Fleischer, 2001]).
@@ -126,7 +134,9 @@ questions: 18
 > - **A.** Less than IIB
 > - **B.** IIB or greater
 
-> [!success]- Answer: A. Less than IIB
+> [!success]- Show answer
+> **Answer: A. Less than IIB**
+>
 > There is no evidence of invasion through the endocervical stroma into the parametrium. Note the intact low-signal intensity ring bounding the mass on the short axis T2-weighted images. The soft tissue structure posterior to the cervix is a diminutive retroverted uterus.
 >
 > Detection of parametrial invasion on MRI (i.e., invasion into the tissues lateral to the cervix) is clinically important because it determines surgical candidacy. Cervical cancer invading the parametrium is consistent with FIGO (International Federation of Gynecology and Obstetrics) stage IIB disease. Patients who traditionally are treated with radiation and chemotherapy (instead of surgery) include those with: (1) invasive disease (IIB or higher FIGO stage) and/or (2) large tumors (>4 cm in diameter). The critical features on MRI are therefore detection of parametrial invasion and an accurate diameter measurement.
@@ -152,7 +162,9 @@ questions: 18
 > - **C.** >12 mm
 > - **D.** >16 mm
 
-> [!success]- Answer: C. >12 mm
+> [!success]- Show answer
+> **Answer: C. >12 mm**
+>
 > The most widely validated criterion for the noninvasive diagnosis of adenomyosis is a junctional zone thickness measurement >12 mm. This has a reported specificity >95% and a reported sensitivity of 60% to 65%. Junctional zone thickness measurements 9 to 12 mm are considered indeterminate for adenomyosis and junctional zone thickness measurements ≤8 mm are considered normal. Approximately 20% of patients have a nonmeasurable junctional zone on MRI, and therefore, this criterion cannot be used for all patients.
 >
 > Other signs of adenomyosis unrelated to the junctional zone thickness measurement include: (1) focal adenomyoma (T2-hypointense mass similar to a fibroid but lacking peripheral hypervascularity and containing small microcysts; the imaging findings of fibroids and adenomyomas overlap) and (2) subcentimeter submucosal microcysts (cysts of ectopic endometrial tissue) embedded within the junctional zone or outer myometrium.
@@ -176,7 +188,9 @@ questions: 18
 > - **C.** Line A + Line C − Line B
 > - **D.** Line A or Line C
 
-> [!success]- Answer: D. Line A or Line C
+> [!success]- Show answer
+> **Answer: D. Line A or Line C**
+>
 > Unlike the endometrial stripe measurement, the junctional zone measurement is only measured on a single wall of the uterus (i.e., anterior and posterior measurements are not summed). Junctional zone measurements should be made on the midsagittal image along the uterine long axis, and at multiple locations along the anterior and posterior wall. Adenomyosis can be focal or diffuse and therefore can occur at any location. A junctional zone measurement >12 mm on the midsagittal image is specific (>95%) for the diagnosis; measurements 9 to 12 mm are equivocal and measurements ≤8 mm are normal.
 >
 > > [!quote]- References
@@ -198,7 +212,9 @@ questions: 18
 > - **C.** IIIA
 > - **D.** IIIB
 
-> [!success]- Answer: D. IIIB
+> [!success]- Show answer
+> **Answer: D. IIIB**
+>
 > The images demonstrate a bulky cervical cancer obstructing the right ureter resulting in hydronephrosis. Note the dilated ureter on the axial T2-weighted fat-suppressed image. These findings are compatible with FIGO stage IIIB disease. In this case, the tumor is so large that no normal cervical tissue can be identified. Management of IIIB disease consists of radiation and chemotherapy. Hydronephrosis is a typical complication of advanced invasive cervical cancer because the distal ureter courses near the parametrial tissues lateral to the cervix.
 >
 > > [!quote]- References
@@ -222,7 +238,9 @@ questions: 18
 > - **C.** Bicornuate bicollis uterus
 > - **D.** Septate uterus
 
-> [!success]- Answer: A. Normal examination
+> [!success]- Show answer
+> **Answer: A. Normal examination**
+>
 > The image at the level of the cervix demonstrates normal folds indenting the endocervical canal. Endocervical folds can be mistaken for a fibrous septum, and therefore, it is important to recognize them as a normal finding. The differentiating feature between normal endocervical folds and a congenital septum is connectivity to the uterine fundus. A septum will generally always begin at the fundus and extend inferiorly. If an apparent septum is identified only at the level of the cervix, it is much more likely to be a normal fold than a true septum.
 >
 > Uterus didelphys (Answer B) is a Müllerian duct fusion anomaly resulting in two separate uterine horns and two separate cervices. The two uterine horns and two cervices are completely separate in this condition. Uterus didelphys generally does not require specific treatment.
@@ -248,7 +266,9 @@ questions: 18
 > - **C.** II
 > - **D.** IIIA
 
-> [!success]- Answer: B. IB
+> [!success]- Show answer
+> **Answer: B. IB**
+>
 > Endometrial cancer invading more than 50% of the myometrial thickness is considered FIGO (International Federation of Gynecology and Obstetrics) stage IB disease. Because the majority (~80%) of patients with endometrial cancer present with clinical stage I disease (IA or IB), the primary role of MR imaging is to determine the depth of myometrial invasion—in particular, discriminating clinical stage IA disease (<50% myometrial invasion) from clinical stage IB disease (>50% myometrial invasion). This is important because patients with clinical stage IA disease have a much lower likelihood of having nodal metastases than patients diagnosed with clinical stage IB disease. In patients with clinical stage IA disease and small (<2 to 3 cm) low-grade tumors, lymph node dissection should not be routinely performed. In patients with clinical stage IB disease, lymph node dissection should be routinely performed.
 >
 > An abbreviated version of the FIGO staging of endometrial cancer is shown below. The most important decision point for the radiologist is discriminating clinical stage IA from IB disease.
@@ -288,7 +308,9 @@ questions: 18
 > - **C.** Endometrial cancer
 > - **D.** Uterine sarcoma
 
-> [!success]- Answer: A. Leiomyoma
+> [!success]- Show answer
+> **Answer: A. Leiomyoma**
+>
 > The images demonstrate a large fat-containing mass arising from the uterus and splaying the endometrial canal consistent with a lipoleiomyoma (i.e., a fat-containing fibroid). Note the India ink artifact on the opposed-phase T1-weighted GRE sequence indicating macroscopic fat. Fibroids have a diverse appearance with variable degrees of necrosis, enhancement, vascularity, fat, lipid, myxoid tissue, hemorrhage (i.e., “red” degeneration), etc. In general, regardless of the imaging appearance, a circumscribed mass within the myometrium is more likely to be a fibroid than any other entity.
 >
 > A dermoid (Answer B) can also contain fat, but this mass is in the uterus and does not arise from the ovary. Endometrial cancer (Answer C) and uterine sarcoma (Answer D) do not typically contain fat. Endometrial cancer (Answer C) arises from the endometrium and may infiltrate the myometrium, but a rounded myometrial mass would be a strange presentation for endometrial cancer.
@@ -310,7 +332,9 @@ questions: 18
 > - **C.** 2D T2w FSE without fat saturation
 > - **D.** 2D T2w FSE with fat saturation
 
-> [!success]- Answer: A. 3D T1w fat-saturated GRE postcontrast
+> [!success]- Show answer
+> **Answer: A. 3D T1w fat-saturated GRE postcontrast**
+>
 > The ideal sequence for measuring the depth of myometrial invasion is a dynamic contrast-enhanced 3D T1w GRE with fat saturation. This has improved diagnostic ability over anatomic T2w FSE imaging. Early time-point imaging (≤1 minute) is ideal for early myometrial invasion, equilibrium timepoint imaging (2 to 3 minutes) is ideal for deep myometrial invasion, and delayed timepoint imaging (4 to 5 minutes) is ideal for cervical stromal invasion. 3D imaging is important because the depth of invasion should be assessed in multiple planes. A 2D sequence would not allow easy postprocessing into off-axis orientations (due to nonisotropic voxels and stair-stepping artifact).
 >
 > Although 2D T2w FSE (Answers C and D) is a routine part of endometrial cancer staging protocols, it is less accurate than dynamic post–contrast imaging for determining the depth of myometrial invasion. When performed, it should be done without fat saturation to improve visualization of the relationship between the primary tumor and the surrounding fat.
@@ -340,7 +364,9 @@ questions: 18
 > - **C.** Oral contraceptive pills
 > - **D.** Endometrial ablation
 
-> [!success]- Answer: A. Operative resection
+> [!success]- Show answer
+> **Answer: A. Operative resection**
+>
 > Rudimentary horns associated with unicornuate uteri are usually surgically removed because of their association with cyclic pelvic pain, endometriosis, ectopic pregnancy, and pregnancy-associated uterine rupture. Rudimentary horns often have functioning endometrial tissue but may not communicate with the primary endometrial canal. When pregnancies occur within a rudimentary horn, it can lead to uterine rupture. Therefore, it is important to look for a rudimentary horn when a unicornuate uterus is identified. In an asymptomatic woman who is unable to become pregnant, the rudimentary horn can be left in situ. Pelvic MRI is the best noninvasive tool for the detection of rudimentary horns and the characterization of Müllerian duct anomalies.
 >
 > > [!quote]- References
@@ -360,7 +386,9 @@ questions: 18
 > - **C.** Retrospective histologic analysis after surgical removal
 > - **D.** Prospective histologic analysis with percutaneous biopsy
 
-> [!success]- Answer: C. Retrospective histologic analysis after surgical removal
+> [!success]- Show answer
+> **Answer: C. Retrospective histologic analysis after surgical removal**
+>
 > Unfortunately, there are no validated reliable imaging-based methods to distinguish the rare leiomyosarcoma from the common leiomyoma (i.e., fibroid). Therefore, the diagnosis is usually made retrospectively after a presumed fibroid has been surgically removed. Some features that have been suggested for discriminatory purposes include large size, rapid growth, hemorrhage, necrosis, irregular margins, heterogeneous enhancement, and hyperintensity on T2-weighted images. However, each of these findings can also be seen with benign uterine fibroids, and fibroids are much more common than leiomyosarcoma. As a result, the positive predictive value of these characteristics is very low. Many leiomyosarcomas of the uterus are only diagnosed histologically after removal of a presumed fibroid. Recently, diffusion-weighted imaging has been explored as a way to improve imaging-based differentiation, but at the current time, this approach has not been validated. Because fibroids are so much more common than leiomyosarcoma, and the positive predictive value of any imaging discriminatory marker is poor, percutaneous biopsy (Answer D) is typically not a feasible option for establishing the diagnosis (i.e., it is unclear which masses would benefit from biopsy).
 >
 > > [!quote]- References
@@ -380,7 +408,9 @@ questions: 18
 > - **C.** ≥7 mm
 > - **D.** ≥8 mm
 
-> [!success]- Answer: A. ≥5 mm
+> [!success]- Show answer
+> **Answer: A. ≥5 mm**
+>
 > Although tamoxifen use is associated with endometrial hyperplasia, there is no allowance made for symptomatic postmenopausal women receiving tamoxifen therapy relative to their need for endometrial biopsy. Therefore, the endometrial stripe thickness threshold for symptomatic postmenopausal women on tamoxifen therapy is the same as the threshold used for the general symptomatic postmenopausal population: ≥5 mm.
 >
 > > [!quote]- References
@@ -402,7 +432,9 @@ questions: 18
 > - **C.** Pull back the catheter
 > - **D.** Drain the contrast material
 
-> [!success]- Answer: C. Pull back the catheter
+> [!success]- Show answer
+> **Answer: C. Pull back the catheter**
+>
 > The images demonstrate a hypoplastic leftward-deviated endometrial canal communicating with a hydrosalpinx. The differential diagnosis includes the following: (1) unicornuate uterus with or without a rudimentary horn, (2) bicornuate unicollis uterus in which the balloon is too deep and effectively cannulated only one of the uterine horns, (3) bicornuate bicollis uterus in which only one of the cervices was cannulated, (4) complete septate uterus in which only one side of the septum was cannulated (unlikely given the banana-shaped appearance), and (5) uterus didelphys in which only one of the cervices was cannulated. The best next step is to pull back the catheter to determine if there is another communicating uterine horn. Once the catheter has been pulled back, additional contrast material should be injected. If the differential diagnosis remains in doubt, or if a unicornuate uterus with no communicating rudimentary horn is demonstrated, a pelvic MRI should be considered for further evaluation of the pelvic anatomy.
 >
 > > [!quote]- References
@@ -425,7 +457,9 @@ questions: 18
 > - **D.** Endometrial cancer
 > - **E.** Adenomyosis
 
-> [!success]- Answer: E. Adenomyosis
+> [!success]- Show answer
+> **Answer: E. Adenomyosis**
+>
 > Small flask-shaped projections of contrast material external to the endometrial canal is consistent with adenomyosis. Adenomyosis is characterized by ectopic in-growth of endometrial glands into the myometrium. The condition is associated with endometriosis. On pelvic MRI, typical adenomyosis appears as focal or diffuse thickening of the junctional zone with or without internal subcentimeter myometrial cysts. Occasionally, adenomyosis can present as a focal mass that resembles a fibroid (i.e., adenomyoma).
 >
 > > [!quote]- References
@@ -445,7 +479,9 @@ questions: 18
 > - **C.** Oral contraceptive use
 > - **D.** Uterus didelphys
 
-> [!success]- Answer: B. Intrauterine device placement
+> [!success]- Show answer
+> **Answer: B. Intrauterine device placement**
+>
 > Though it is a rare complication, intrauterine device placement is a risk factor for tubal Actinomyces israelii infection. Like Actinomyces infection elsewhere, tubal Actinomyces is characterized by a locally aggressive infection that destroys tissue planes. Abscesses, fistulae, and sinus tracts are common, and it can resemble tuberculosis and malignancy. Due to its rarity, routine antibiotic prophylaxis for patients with intrauterine devices is not recommended.
 >
 > > [!quote]- References

@@ -12,7 +12,7 @@ questions: 30
 **30 questions** · Cardiac Imaging: A Core Review (Hsu, Shah & Jeudy, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 30
 > - **C.** Closed tricuspid valve
 > - **D.** Ventricular contraction
 
-> [!success]- Answer A: B. Open mitral valve
+> [!success]- Show answer (part A)
+> **Answer: B. Open mitral valve**
+>
 > The image shows the EKG tracing from a cardiac CTA acquisition. The gray box corresponds to late ventricular diastole, just prior to ventricular contraction. During late diastole, the mitral and tricuspid valves are open. During the late phase of diastole, the atrial has a minimal contraction allowing to fill the ventricles. The ventricles contract during systole, which corresponds to the QRS complex.
 >
 > > [!quote]- References
@@ -44,7 +46,9 @@ questions: 30
 > - **C.** Lower impact of elevated heart rate
 > - **D.** Reduces radiation dose
 
-> [!success]- Answer B: D. Reduces radiation dose
+> [!success]- Show answer (part B)
+> **Answer: D. Reduces radiation dose**
+>
 > The patient was imaged using prospective triggering in order to reduce the radiation dose. During prospective triggering only a short segment of the cardiac cycle, usually diastole, is imaged resulting in no imaging in the remainder of the cardiac cycle and as a result no radiation being given. This method contrasts to retrospective gating during which the entire cardiac cycle is imaged resulting in a higher radiation dose since both systole and diastole are imaged.
 >
 > > [!quote]- References
@@ -58,7 +62,9 @@ questions: 30
 > - **C.** Increasing mAs
 > - **D.** Reducing kVp
 
-> [!success]- Answer C: D. Reducing kVp
+> [!success]- Show answer (part C)
+> **Answer: D. Reducing kVp**
+>
 > Radiation dose can be reduced by decreasing the mAs, decreasing the kVp, using prospective triggering, and reducing the scan length. Reducing the pitch will increase the amount of radiation to the imaged area.
 >
 > > [!quote]- References
@@ -82,7 +88,9 @@ questions: 30
 > - **C.** Left ventricular wall thickening
 > - **D.** Wall motion abnormalities
 
-> [!success]- Answer A: D. Wall motion abnormalities
+> [!success]- Show answer (part A)
+> **Answer: D. Wall motion abnormalities**
+>
 > The image shows delayed enhancement along the left anterior descending coronary artery territory from an acute myocardial infarction with microvascular obstruction and no myocardial thinning indicating an acute infarction. Myocardial infarction and delayed enhancement are associated with wall motion abnormalities and decreased ventricular function.
 >
 > > [!quote]- References
@@ -97,7 +105,9 @@ questions: 30
 > - **D.** 40%
 > - **E.** 35%
 
-> [!success]- Answer B: E. 35%
+> [!success]- Show answer (part B)
+> **Answer: E. 35%**
+>
 > A severly decreased ejection measures less than 35%. Patients with a severly decreased ejection fractions are at higher risk for arrhythmia and may require device placements (AICD's).
 
 - [ ] Done
@@ -114,7 +124,9 @@ questions: 30
 > - **C.** Exerts positive inotropic effects
 > - **D.** It is a cardioselective beta blocker
 
-> [!success]- Answer: D. It is a cardioselective beta blocker
+> [!success]- Show answer
+> **Answer: D. It is a cardioselective beta blocker**
+>
 > Metoprolol is a type of beta blocker that can be administered orally or intravenously to patients undergoing cardiac CTA. Metoprolol acts by selectively blocking the beta-1 receptor. As a result, the heart rate and blood pressure will decrease and it will have a net negative ionotropic effect on the heart.
 >
 > > [!quote]- References
@@ -134,7 +146,9 @@ questions: 30
 > - **C.** Shifts the Frank-Starling curve upward and to the left
 > - **D.** Shifts the Frank-Starling curve downward and to the left
 
-> [!success]- Answer: B. Shifts the Frank-Starling curve downward and to the right
+> [!success]- Show answer
+> **Answer: B. Shifts the Frank-Starling curve downward and to the right**
+>
 > Beta blockers are negative inotropic agents. As a result, once beta blockers are administered, they will decrease myocardial contractility. The Frank-Starling curve is a graphical tool that shows how cardiac output changes in response to changes in heart rate or stroke volume. The administration of beta blockers will reduce contractility and heart rate resulting in a shift of the curve down and to the right. A positive inotrope would shift the curve up and to the left.
 >
 > > [!quote]- References
@@ -157,7 +171,9 @@ questions: 30
 > - **D.** Left circumflex and right coronary arteries
 > - **E.** Left circumflex coronary artery, left anterior descending coronary, artery and right coronary artery
 
-> [!success]- Answer: C. Left anterior descending coronary artery and left circumflex coronary artery
+> [!success]- Show answer
+> **Answer: C. Left anterior descending coronary artery and left circumflex coronary artery**
+>
 > The patient has a prior cardiac stent in the right coronary artery. The left main coronary artery contains noncalcified plaque, which narrows the lumen by 50%. Stenosis of 50% or greater in the left main coronary artery or of either coronary ostia will cause a significant reduction in flow (significant stenosis). The left main coronary artery gives rise to the left anterior descending and left circumflex coronary arteries. Given that the stenosis is proximal to these vessels, these territories will have perfusion defects.
 >
 > > [!quote]- References
@@ -182,7 +198,9 @@ questions: 30
 > - **D.** Right coronary artery
 > - **E.** Left circumflex coronary artery, left anterior descending coronary artery, and right coronary artery
 
-> [!success]- Answer A: D. Right coronary artery
+> [!success]- Show answer (part A)
+> **Answer: D. Right coronary artery**
+>
 > The image shows noncalcified plaque in the proximal right coronary artery. The plaque causes more than 70% narrowing of the proximal right coronary artery indicating a significant stenosis and the territory likely to contain a perfusion defect.
 >
 > > [!quote]- References
@@ -196,7 +214,9 @@ questions: 30
 > - **C.** 60%
 > - **D.** 70%
 
-> [!success]- Answer B: D. 70%
+> [!success]- Show answer (part B)
+> **Answer: D. 70%**
+>
 > A flow-limiting stenosis by CTA that does not involve the ostium or left main correlates with stenosis >70%. Plaque causing 70% on CCTA are likely to cause compromised flow when evaluated by invasive coronary angiography.
 >
 > > [!quote]- References
@@ -216,7 +236,9 @@ questions: 30
 > - **C.** Improves ventricular function
 > - **D.** Reduces radiation exposure
 
-> [!success]- Answer: B. Improves visualization of the coronary arteries
+> [!success]- Show answer
+> **Answer: B. Improves visualization of the coronary arteries**
+>
 > Sublingual nitroglycerin is given to dilate the coronary arteries thereby improving their visualization. In particular, sublingual nitroglycerin helps improve the visualization of the distal divisions of the coronary arteries. Beta blockers are given to decrease motion of the coronary arteries. No medication is routinely given to improve ventricular function or decrease radiation dose.
 >
 > > [!quote]- References
@@ -238,7 +260,9 @@ questions: 30
 > - **C.** Right dominant coronary artery
 > - **D.** Wrap around left anterior descending coronary artery
 
-> [!success]- Answer: D. Wrap around left anterior descending coronary artery
+> [!success]- Show answer
+> **Answer: D. Wrap around left anterior descending coronary artery**
+>
 > The image shows a two-chamber view of the left ventricle. There is delayed enhancement along the anterior wall from the base to the apex and along the inferior wall at the apex. The remainder of the inferior wall is normal. This distribution of infarction can occur if the left anterior descending coronary artery wraps around the apex. A right coronary artery territory infarct could not cause the extensive involvement of the anterior wall. An anomalous left circumflex coronary artery infarct would involve the inferolateral wall, which is not shown on this image.
 >
 > > [!quote]- References
@@ -262,7 +286,9 @@ questions: 30
 > - **C.** RCA occlusion
 > - **D.** ST elevation myocardial infarction (STEMI)
 
-> [!success]- Answer: B. Significant restriction of blood flow to the inferior wall
+> [!success]- Show answer
+> **Answer: B. Significant restriction of blood flow to the inferior wall**
+>
 > The curved multiplanar reformat of the RCA (right-dominant system) demonstrates mixed plaque within the proximal vessel resulting in severe (roughly 80%) stenosis. A more proximal lesion consisting of noncalcified plaque causes 40% to 50% stenosis. A lesion is considered hemodynamically significant if it causes >70% stenosis. This is based on myocardial blood flow studies. The lateral wall is perfused by the circumflex, not the RCA. Contrast is noted throughout the lumen indicating partial patency. STEMI is caused by acute plaque rupture and acute total occlusion.
 >
 > > [!quote]- References
@@ -282,7 +308,9 @@ questions: 30
 > - **C.** Diltiazem
 > - **D.** Atorvastatin
 
-> [!success]- Answer: B. Sildenafil
+> [!success]- Show answer
+> **Answer: B. Sildenafil**
+>
 > During coronary CTA, sublingual nitroglycerin (SL NTG) is given for coronary artery dilation. Use of phosphodiesterase inhibitors serves as a contraindication for SL NTG administration because of possible hypotension. A review of the patient's medication list is mandatory prior to performing coronary CTA.
 >
 > > [!quote]- References
@@ -304,7 +332,9 @@ questions: 30
 > - **C.** At least 2
 > - **D.** At least 3
 
-> [!success]- Answer: C. At least 2
+> [!success]- Show answer
+> **Answer: C. At least 2**
+>
 > The image shows a “nubbin” from an occluded vein graft arising from the aorta. Additionally, the left internal mammary artery (LIMA) is not along the chest wall like the right one, indicating that the LIMA has been used as a graft to (most likely) the LAD.
 >
 > > [!quote]- References
@@ -324,7 +354,9 @@ questions: 30
 > - **C.** LIMA = SVG
 > - **D.** Indeterminate
 
-> [!success]- Answer: A. LIMA > SVG
+> [!success]- Show answer
+> **Answer: A. LIMA > SVG**
+>
 > Graft at 10 years was 61% for saphenous vein grafts compared with 85% for internal mammary artery grafts (p < 0.001).
 >
 > > [!quote]- References
@@ -346,7 +378,9 @@ questions: 30
 > - **C.** The patient is at low risk for a coronary event.
 > - **D.** Aortic stenosis is likely.
 
-> [!success]- Answer: A. The patient has atherosclerotic plaque.
+> [!success]- Show answer
+> **Answer: A. The patient has atherosclerotic plaque.**
+>
 > Coronary artery calcification occurs in proportion to underlying plaque burden but not degree of stenosis. While it has been shown that a calcium score of >100 AU carries a 5× increased risk of a coronary event than a score <100, the presence of high-grade stenosis cannot be accurately determined on a calcium score image alone, as this does not account for occult noncalcified plaque. Additionally, it is possible that calcium is mostly intramural and does not cause significant luminal narrowing.
 >
 > > [!quote]- References
@@ -367,7 +401,9 @@ questions: 30
 > - **C.** The lesion was most likely in the left circumflex coronary artery.
 > - **D.** The septum is normokinetic.
 
-> [!success]- Answer: B
+> [!success]- Show answer
+> **Answer: B**
+>
 > Infarcted tissue demonstrates subendocardial enhancement or (when extensive) transmural enhancement. If less than 50% of the affected wall demonstrates scarring/enhancement, it is deemed viable, and revascularization has been shown to improve postinfarction ejection fraction and clinical outcome.
 >
 > > [!quote]- References
@@ -391,7 +427,9 @@ questions: 30
 > - **C.** Bypass grafting
 > - **D.** Lifestyle modification and statin therapy
 
-> [!success]- Answer: C. Bypass grafting
+> [!success]- Show answer
+> **Answer: C. Bypass grafting**
+>
 > The curved multiplanar reformat of the left main and LAD shows mixed plaque within the LM resulting in greater than 50% stenosis. A lesion is considered hemodynamically significant if it causes >50% stenosis in the left main. This is based on myocardial blood flow studies. A greater than 50% lesion in the left main is an indication for coronary artery bypass grafting.
 >
 > > [!quote]- References
@@ -413,7 +451,9 @@ questions: 30
 > - **C.** It represents hibernating myocardium.
 > - **D.** It indicates that a suboptimal inversion time was used during acquisition.
 
-> [!success]- Answer: B. It represents an area without reflow and carries a less favorable prognosis.
+> [!success]- Show answer
+> **Answer: B. It represents an area without reflow and carries a less favorable prognosis.**
+>
 > Microvascular obstruction (MVO), also known as no-reflow phenomenon is a focus of infracted myocardium where obstruction of the microvasculature does not allow contrast to perfuse the tissue. Following infarction, administered contrast resides in the interstitium and creates the scar seen on delayed enhancement images. In areas where the microvasculature is obstructed, the contrast never reaches the interstitium, and this tissue appears as very dark signal surrounded by an enhancing scar on both sides. MVO is recognized as a poor prognostic indicator and marker of subsequent adverse LV remodeling.
 >
 > > [!quote]- References
@@ -433,7 +473,9 @@ questions: 30
 > - **C.** Persistent symptoms (chest pain) with a normal ECG stress test
 > - **D.** Coronary CTA in a patient with a known 2.0-mm stent in the LAD to assess disease
 
-> [!success]- Answer: C. Persistent symptoms (chest pain) with a normal ECG stress test
+> [!success]- Show answer
+> **Answer: C. Persistent symptoms (chest pain) with a normal ECG stress test**
+>
 > Coronary CTA has a negative predictive value greater than 95% and is an excellent test to exclude coronary artery disease. In particular, it has been shown to be of value when evaluating low risk patients with atypical chest pain, low risk patients with negative or equivocal stress testing an in the emergency room setting to evaluate patients with acute chest pain who are of low- to medium-risk (shown in ACRIN-PA and ROMICAT-II clinical trials).
 >
 > > [!quote]- References
@@ -453,7 +495,9 @@ questions: 30
 > - **C.** Catheter angiography
 > - **D.** Evaluate for possible noncardiac causes of chest pain.
 
-> [!success]- Answer: D. Evaluate for possible noncardiac causes of chest pain.
+> [!success]- Show answer
+> **Answer: D. Evaluate for possible noncardiac causes of chest pain.**
+>
 > Long-term data is now available for patients who underwent coronary CTA in the emergency room. Current data suggests that a normal CTA in a low-risk patient presenting to the ER has a “warranty period” of up to 2 years meaning a rescan is not necessary as there has been no recorded incident of ACS within 2 years in this population.
 >
 > > [!quote]- References
@@ -479,7 +523,9 @@ questions: 30
 > - **C.** Stress test
 > - **D.** Cardiology consult for possible catheterization
 
-> [!success]- Answer: A. Discharge to home
+> [!success]- Show answer
+> **Answer: A. Discharge to home**
+>
 > Several clinical trials such as ACRIN-PA, CT-STAT, and ROMICAT have demonstrated the utility of coronary CTA for low-risk emergency room patients presenting with chest pain. Current data supports the position that a CCTA-based strategy for low- to intermediate-risk patients presenting with a possible acute coronary syndrome allows for the safe, expedited discharge home rather than admission and continued monitoring.
 >
 > > [!quote]- References
@@ -499,7 +545,9 @@ questions: 30
 > - **C.** Papillary muscle infarction
 > - **D.** Pericardial effusion
 
-> [!success]- Answer: C. Papillary muscle infarction
+> [!success]- Show answer
+> **Answer: C. Papillary muscle infarction**
+>
 > Myocardial infarction carries many associated complications that include apical aneurysm formation, decreased ejection fraction, ventriculoseptal defect formation and papillary muscle infarction. In one study, the incidence of rupture of the papillary muscle was found to be 0.9%. The clinical features usually occur during the first week after infarction. More common is slight mitral regurgitation without pulmonary edema from papillary muscle dysfunction.
 >
 > > [!quote]- References
@@ -522,7 +570,9 @@ questions: 30
 > - **C.** High attenuation centrally
 > - **D.** Thick fibrinous cap
 
-> [!success]- Answer: A
+> [!success]- Show answer
+> **Answer: A**
+>
 > Current interest in cardiac CTA centers on determining which plaque can be considered “high risk” for rupture and can lead to acute coronary syndrome. Certain morphologic features of plaque (even if it is not considered flow limiting) are considered adverse. These include low attenuation (fatty composition), positive remodeling, spotty calcifications, and plaque ulceration.
 >
 > > [!quote]- References
@@ -546,7 +596,9 @@ questions: 30
 > - **C.** Patent LAD stent and occluded RCA stent
 > - **D.** Occluded LAD stent and patent RCA stent
 
-> [!success]- Answer: C. Patent LAD stent and occluded RCA stent
+> [!success]- Show answer
+> **Answer: C. Patent LAD stent and occluded RCA stent**
+>
 > Image A shows low attenuation within the distal RCA stent placed remotely. The low attenuation material is secondary to thrombus, which has developed over time. Image B shows two patent stents in the LAD. In general, stents greater than 3.0 mm in size are readily evaluable, while stents measuring less than 2.5 mm can be difficult to evaluate.
 >
 > > [!quote]- References
@@ -566,7 +618,9 @@ questions: 30
 > - **C.** Beta-blocker therapy
 > - **D.** Dual antiplatelet therapy
 
-> [!success]- Answer: D. Dual antiplatelet therapy
+> [!success]- Show answer
+> **Answer: D. Dual antiplatelet therapy**
+>
 > After a successful procedure, coronary stents can fail to maintain vessel patency due to stent thrombosis or stent restenosis. Stent thrombosis can occur early, late or very late following stent placement and is more common with bare metal stent placment. The incidence of thrombosis has decreased following the development and use of drug eluting stents and anticoagulation therapy. Current guidelines for bare-metal stents require dual antiplatelet therapy for 1 month and for 1 year following placement of a drug-eluting stent.
 >
 > > [!quote]- References
@@ -586,7 +640,9 @@ questions: 30
 > - **C.** 5 mm
 > - **D.** 6 mm
 
-> [!success]- Answer: A. 3 mm
+> [!success]- Show answer
+> **Answer: A. 3 mm**
+>
 > The sensitivity for detecting stent patency increases from 54% in stents with a diameter of ≤3 mm to 86% in stents >3 mm. As a result, knowning stent size can be a key factor in determinig if the exam will be successful.
 >
 > > [!quote]- References
@@ -608,7 +664,9 @@ questions: 30
 > - **C.** Diffuse fatty deposition in the left ventricle
 > - **D.** Increased trabeculation in the left ventricle
 
-> [!success]- Answer: B. Mitral regurgitation
+> [!success]- Show answer
+> **Answer: B. Mitral regurgitation**
+>
 > The image demonstrates a dilated left ventricle. There is also secondary poor coaptation of the mitral valve leaflets and concurrent mitral regurgitation. The mitral regurgitation is shown as dephasing artifact (low signal) in the left atrium. A dilated left ventricle is defined by an enlarged left ventricular diastolic dimension (>112% of expected LV size given age and body surface area) and diminished left ventricular ejection fraction.
 >
 > > [!quote]- References
@@ -628,7 +686,9 @@ questions: 30
 > - **C.** 15% to 20%
 > - **D.** 25% to 30%
 
-> [!success]- Answer: B. 5% to 7%
+> [!success]- Show answer
+> **Answer: B. 5% to 7%**
+>
 > The majority of heart failure cases have no clear origin and are idiopathic. ischemic cardiomyopathy accounts for 5% of cases.
 >
 > > [!quote]- References
@@ -650,7 +710,9 @@ questions: 30
 > - **C.** Tachyarrhythmia
 > - **D.** Low voltage ECG
 
-> [!success]- Answer: B. Improper triggering
+> [!success]- Show answer
+> **Answer: B. Improper triggering**
+>
 > Optimal imaging of the coronary arteries is performed at approximately 60 to 80% of the R–R interval. Normal ECG tracing entails the highest voltage within the R wave. In the setting of high-voltage T waves, the scan may trigger incorrectly by interpreting the high T wave as another R wave. The resultant apparent heart rate will also be falsely elevated. This problem can be corrected by increasing the trigger threshold so that the higher R wave can serve as the only peak to register or changing leads so that the R wave is higher than the T wave. (It is important to ensure no underlying pathology is an organic cause of high T wave voltage. In the right clinical setting, the referring physician may need to be alerted.)
 >
 > > [!quote]- References
@@ -670,7 +732,9 @@ questions: 30
 > - **C.** It improves angina.
 > - **D.** It decreases survival.
 
-> [!success]- Answer: C. It improves angina.
+> [!success]- Show answer
+> **Answer: C. It improves angina.**
+>
 > Percutaneous coronary intervention (PCI) in symptomatic patients with stable CAD receiving optimal medical therapy has only been shown to improve angina. It has not been proven to improve survival nor decrease future myocardial infarctions. PCI in patients with stable CAD is only recommended if patients have unacceptable symptoms or cannot tolerate optimal medical therapy.
 >
 > > [!quote]- References
@@ -690,7 +754,9 @@ questions: 30
 > - **C.** 55-year-old female with history of smoking, atrial fibrillation, and atypical chest pain
 > - **D.** 76-year-old male with history of smoking and angina
 
-> [!success]- Answer: B. 47-year-old male with history of smoking, family history of CAD, and atypical chest pain
+> [!success]- Show answer
+> **Answer: B. 47-year-old male with history of smoking, family history of CAD, and atypical chest pain**
+>
 > Coronary CTA should be done in patients with low to moderate pretest probability for coronary artery disease. Of the choices given, the 47-year-old male with smoking and family history of coronary artery disease best fits this category. The 35-year-old female would have very low probability for coronary artery disease. The 55-year-old female could potentially be a good candidate but has atrial fibrillation, which is not ideal for coronary CTA. A 76-year-old with angina has high probability of coronary artery disease so should just get a cardiac catheterization.
 >
 > > [!quote]- References
@@ -719,7 +785,9 @@ questions: 30
 > - **D.** Sarcoid
 > - **E.** Noncompaction cardiomyopathy
 
-> [!success]- Answer A: B. Acute infarct
+> [!success]- Show answer (part A)
+> **Answer: B. Acute infarct**
+>
 > Perfusion image shows subendocardial perfusion abnormality in the anteroseptal region. On the b-SSFP image, there is persistent hypoperfusion in the anterior septal endocardium. On the late gadolinium enhancement image, there is evidence for microvascular obstruction with a subendocardial area of nonenhancement due to microvascular obstruction and enhancement of the infarct in the mid wall indicating mycoardial infarction.
 
 > [!question] Part B
@@ -730,7 +798,9 @@ questions: 30
 > - **C.** PDA
 > - **D.** PLV
 
-> [!success]- Answer B: A. LAD
+> [!success]- Show answer (part B)
+> **Answer: A. LAD**
+>
 > The anteroseptal region indicates the left anterior descending coronary artery territory.
 
 > [!question] Part C
@@ -740,7 +810,9 @@ questions: 30
 > - **B.** It is better than a regular infarct.
 > - **C.** It is the same as a regular infarct.
 
-> [!success]- Answer C: A. It is worse than regular infarct.
+> [!success]- Show answer (part C)
+> **Answer: A. It is worse than regular infarct.**
+>
 > Infarcts with microvascular obstruction has worse prognosis than infarcts without microvascular obstruction.
 >
 > > [!quote]- References

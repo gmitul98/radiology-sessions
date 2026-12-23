@@ -12,7 +12,7 @@ questions: 14
 **14 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 14
 > - **C.** Subdural hemorrhage
 > - **D.** All of the above
 
-> [!success]- Answer A: A. Nerve root clumping
+> [!success]- Show answer (part A)
+> **Answer: A. Nerve root clumping**
+>
 > Nerve root clumping. The images demonstrates nerve root clumping and abnormal enhancement that is often associated with arachnoiditis. This is caused by irritation and inflammation of the arachnoid matter resulting in abnormal adhesions of the nerve roots to each other and to the surface of the thecal sac.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 14
 > - **C.** Demyelination
 > - **D.** Advanced degenerative change
 
-> [!success]- Answer B: B. Surgery
+> [!success]- Show answer (part B)
+> **Answer: B. Surgery**
+>
 > Surgery. Historically, arachnoiditis has been associated with trauma and infection. In modern times, however, lumbar spine surgery is the most common cause.
 >
 > ![[CR NEURO 10-6b ans.jpg]]
@@ -75,7 +79,9 @@ questions: 14
 > - **C.** Guillain-Barre syndrome
 > - **D.** Transverse myelitis
 
-> [!success]- Answer A: C. Guillain-Barre syndrome
+> [!success]- Show answer (part A)
+> **Answer: C. Guillain-Barre syndrome**
+>
 > Guillain-Barre syndrome. Ascending weakness shortly after a viral illness with imaging features of smooth diffuse nerve root thickening and enhancement is highly suggestive of acute inflammatory demyelinating polyradiculoneuropathy (AIDP) or Guillain-Barre syndrome.
 
 > [!question] Part B
@@ -86,7 +92,9 @@ questions: 14
 > - **C.** Drop metastases
 > - **D.** Granulomatous inflammation
 
-> [!success]- Answer B: A. Autoimmune demyelination
+> [!success]- Show answer (part B)
+> **Answer: A. Autoimmune demyelination**
+>
 > Autoimmune demyelination. The pathologic mechanism for Guillain-Barre syndrome is thought to be autoimmune and related to cross-reactive antibodies against myelin; hence, the effectiveness of plasma exchange or intravenous immunoglobulin (IVIG) as treatment strategies.
 >
 > ![[CR NEURO 10-7b ans.jpg]]
@@ -122,7 +130,9 @@ questions: 14
 > - **C.** Recent URI
 > - **D.** Underlying primary malignancy
 
-> [!success]- Answer A: A. Family history
+> [!success]- Show answer (part A)
+> **Answer: A. Family history**
+>
 > Family history. There is diffuse fusiform enlargement of nerve roots. Many hereditary polyneuropathies can explain the imaging findings and clinical features in this patient. Therefore, a careful clinical history is extremely important.
 
 > [!question] Part B
@@ -133,7 +143,9 @@ questions: 14
 > - **C.** Charcot Marie tooth disease
 > - **D.** Lymphoma
 
-> [!success]- Answer B: C. Charcot Marie tooth disease
+> [!success]- Show answer (part B)
+> **Answer: C. Charcot Marie tooth disease**
+>
 > Charcot Marie tooth disease. The imaging and clinical features are most compatible with Charcot-Marie-Tooth disease, one of the hereditary motor and sensory neuropathy.
 >
 > ![[CR NEURO 10-12b ans.jpg]]
@@ -167,7 +179,9 @@ questions: 14
 > - **C.** MRI with contrast
 > - **D.** MRI without contrast
 
-> [!success]- Answer A: C. MRI with contrast
+> [!success]- Show answer (part A)
+> **Answer: C. MRI with contrast**
+>
 > MRI with contrast. Although a partially calcified mass of the spinal canal is clearly evident on the CT images, MRI with contrast is indicated for further evaluation given superior soft tissue contrast and also to evaluate the relationship of the mass to the spinal cord.
 
 > [!question] Part B
@@ -182,7 +196,9 @@ questions: 14
 > - **C.** Schwannoma
 > - **D.** Paraganglioma
 
-> [!success]- Answer B: A. Meningioma
+> [!success]- Show answer (part B)
+> **Answer: A. Meningioma**
+>
 > Meningioma. All choices are reasonable differential etiologies, however given intradural, extramedullary location, well-defined borders, broad-based dural attachment, calcifications, and relatively homogenous enhancement, meningioma is most likely. Meningioma is overall the second most common intradural, extramedullary lesion in the spine, with the thoracic spine being the most common location.
 >
 > ![[CR NEURO 11-3b ans.jpg]]
@@ -226,7 +242,9 @@ questions: 14
 > - **C.** Myxopapillary ependymoma
 > - **D.** Chordoma
 
-> [!success]- Answer A: C. Myxopapillary ependymoma
+> [!success]- Show answer (part A)
+> **Answer: C. Myxopapillary ependymoma**
+>
 > Myxopapillary ependymoma. This is the most common intradural extramedullary lesion of the cauda equina/filum terminale and is thus the most likely diagnosis in this case. Though imaging findings are nonspecific, hemorrhagic component and calcification, shown here, are commonly seen in myxopapillary ependymoma.
 
 > [!question] Part B
@@ -237,7 +255,9 @@ questions: 14
 > - **C.** Extradural
 > - **D.** Presacral
 
-> [!success]- Answer B: A. Intradural, extramedullary
+> [!success]- Show answer (part B)
+> **Answer: A. Intradural, extramedullary**
+>
 > Intradural, extramedullary. The lesion in question is intradural, extramedullary in location, which is most common for myxopapillary ependymoma. The other locations are possible, but far less likely.
 >
 > ![[CR NEURO 11-4b ans.jpg]]
@@ -271,7 +291,9 @@ questions: 14
 > - **C.** Nerve sheath tumor
 > - **D.** Perineural root sleeve cyst
 
-> [!success]- Answer A: C. Nerve sheath tumor
+> [!success]- Show answer (part A)
+> **Answer: C. Nerve sheath tumor**
+>
 > Nerve sheath tumor. Well-circumscribed T2 hyperintense mass centered in the neural foramen with bony expansion is most consistent with a diagnosis of nerve sheath tumor. Based on appearance, it would be impossible to distinguish between neurofibroma and Meningioma is a reasonable differential diagnosis, though is the second most common intradural extramedullary spinal lesion behind nerve sheath tumors. Abscess is unlikely given the lack of a clear source and lack of surrounding inflammatory change. Perineural root sleeve cyst is also excluded as this lesion demonstrates enhancement.
 
 > [!question] Part B
@@ -282,7 +304,9 @@ questions: 14
 > - **C.** Neurofibromatosis type 2
 > - **D.** Von Hippel-Lindau syndrome
 
-> [!success]- Answer B: B. Neurofibromatosis type 1
+> [!success]- Show answer (part B)
+> **Answer: B. Neurofibromatosis type 1**
+>
 > Neurofibromatosis type 1. Given the presence of a likely nerve sheath tumor and cutaneous lesion the patient most likely has neurofibromatosis type 1. Neurofibromatosis type 2 lacks the cutaneous lesions and is associated with intracranial schwannomas as well as meningioma and spinal ependymoma.
 >
 > ![[CR NEURO 11-5b ans.jpg]]
@@ -320,7 +344,9 @@ questions: 14
 > - **C.** Target sign
 > - **D.** Curtain sign
 
-> [!success]- Answer A: B. Flow voids
+> [!success]- Show answer (part A)
+> **Answer: B. Flow voids**
+>
 > Flow voids. Scattered flow voids are seen especially on the sagittal T2 sequence, which is suggestive of paraganglioma. Cap sign refers to a rim of T2 hypointensity or susceptibility artifact denoting hemorrhage, which is nonspecific and can be seen in both ependymoma and paraganglioma. The target sign refers to a targetoid appearance of neurofibroma on T2 imaging with a bright rim and dark core. Curtain sign refers to the appearance of a vertebral body lesion with anterior epidural extension, which causes a bilobed uplifting of the posterior longitudinal ligament.
 
 > [!question] Part B
@@ -331,7 +357,9 @@ questions: 14
 > - **C.** Meningioma
 > - **D.** Paraganglioma
 
-> [!success]- Answer B: D. Paraganglioma
+> [!success]- Show answer (part B)
+> **Answer: D. Paraganglioma**
+>
 > Paraganglioma. The presence of flow voids in this case is most suggestive of paraganglioma.
 >
 > ![[CR NEURO 11-6b ans.jpg]]
@@ -367,7 +395,9 @@ questions: 14
 > - **C.** Endplate cortical erosion
 > - **D.** Vertical fracture of the vertebral body
 
-> [!success]- Answer A: A. Nerve root enhancement and thickening
+> [!success]- Show answer (part A)
+> **Answer: A. Nerve root enhancement and thickening**
+>
 > Nerve root enhancement and thickening.
 
 > [!question] Part B
@@ -378,7 +408,9 @@ questions: 14
 > - **C.** Demyelinating disease
 > - **D.** Arachnoiditis
 
-> [!success]- Answer B: B. Leptomeningeal metastasis
+> [!success]- Show answer (part B)
+> **Answer: B. Leptomeningeal metastasis**
+>
 > Leptomeningeal metastasis. This should be the most likely diagnosis given the nodular enhancing and thickened appearance of nerve roots.
 >
 > ![[CR NEURO 11-8b ans.jpg]]
@@ -412,7 +444,9 @@ questions: 14
 > - **C.** Long-standing process with bone remodeling
 > - **D.** Postsurgical changes
 
-> [!success]- Answer A: C. Long-standing process with bone remodeling
+> [!success]- Show answer (part A)
+> **Answer: C. Long-standing process with bone remodeling**
+>
 > Long-standing process with bone remodeling. Note smooth undulating osseous remodeling with prominent dural ectasia seen on T2w MRI.
 
 > [!question] Part B
@@ -423,7 +457,9 @@ questions: 14
 > - **C.** Diastematomyelia
 > - **D.** Arachnoid cyst
 
-> [!success]- Answer B: B. Dural ectasia
+> [!success]- Show answer (part B)
+> **Answer: B. Dural ectasia**
+>
 > Dural ectasia. In this, there is prominent dural ectasia in this patient with neurofibromatosis type 1.
 >
 > ![[CR NEURO 11-15b ans.jpg]]
@@ -459,7 +495,9 @@ questions: 14
 > - **C.** Myelomeningocele
 > - **D.** Lipomyelomeningocele
 
-> [!success]- Answer A: B. Lipomyelocele
+> [!success]- Show answer (part A)
+> **Answer: B. Lipomyelocele**
+>
 > Lipomyelocele. Sagittal T1 and STIR images show fat signal compatible with a lipoma, which is located between the neural placode ventrally and a spinal dysraphic defect dorsally. There is intact skin overlying the defect making the lesion most compatible with a lipomyelocele.
 
 > [!question] Part B
@@ -470,7 +508,9 @@ questions: 14
 > - **C.** Skin overlying the spinal dysraphic defect is disrupted.
 > - **D.** Normally positioned conus medullaris
 
-> [!success]- Answer B: A. Neural placode lipoma interface lies within the spinal canal.
+> [!success]- Show answer (part B)
+> **Answer: A. Neural placode lipoma interface lies within the spinal canal.**
+>
 > Neural placode lipoma interface lies within the spinal canal. Because of the above explained relationship of the structures involved, the interface lies within the spinal canal.
 >
 > ![[CR NEURO 12-2b ans.jpg]]
@@ -516,7 +556,9 @@ questions: 14
 > - **C.** Tethered cord
 > - **D.** Myelomeningocele
 
-> [!success]- Answer A: A. Type 1 caudal regression syndrome
+> [!success]- Show answer (part A)
+> **Answer: A. Type 1 caudal regression syndrome**
+>
 > Type 1 caudal regression syndrome. Sagittal T2-weighted image demonstrates sacral agenesis beyond S1. The conus medullaris terminates at T11–T12 and appears blunted.
 
 > [!question] Part B
@@ -527,7 +569,9 @@ questions: 14
 > - **C.** Tethered cord
 > - **D.** Myelomeningocele
 
-> [!success]- Answer B: B. Type 2 caudal regression syndrome
+> [!success]- Show answer (part B)
+> **Answer: B. Type 2 caudal regression syndrome**
+>
 > Type 2 caudal regression syndrome. Sagittal T2-weighted images demonstrate low-lying conus terminating at inferior border of L3. There is agenesis of the coccyx.
 >
 > ![[CR NEURO 12-3b ans.jpg]]
@@ -571,7 +615,9 @@ questions: 14
 > - **C.** Tethered cord
 > - **D.** Lipomyelocele
 
-> [!success]- Answer A: A. Fibrolipoma
+> [!success]- Show answer (part A)
+> **Answer: A. Fibrolipoma**
+>
 > Fibrolipoma.
 
 > [!question] Part B
@@ -582,7 +628,9 @@ questions: 14
 > - **C.** Patients often have neurologic symptoms.
 > - **D.** Vertebral segmentation anomalies
 
-> [!success]- Answer B: A. Conus medullaris terminates at a normal position.
+> [!success]- Show answer (part B)
+> **Answer: A. Conus medullaris terminates at a normal position.**
+>
 > Conus medullaris terminates at normal position.
 >
 > ![[CR NEURO 12-4b ans.jpg]]
@@ -616,7 +664,9 @@ questions: 14
 > - **C.** Myxopapillary ependymoma
 > - **D.** Tethered cord
 
-> [!success]- Answer: B. Terminal ventricle
+> [!success]- Show answer
+> **Answer: B. Terminal ventricle**
+>
 > Terminal ventricle.
 >
 > ![[CR NEURO 12-5 ans.jpg]]
@@ -652,7 +702,9 @@ questions: 14
 > - **C.** Diastematomyelia
 > - **D.** Dural ectasia
 
-> [!success]- Answer: C. Diastematomyelia
+> [!success]- Show answer
+> **Answer: C. Diastematomyelia**
+>
 > Diastematomyelia.
 >
 > ![[CR NEURO 12-9 ans.jpg]]

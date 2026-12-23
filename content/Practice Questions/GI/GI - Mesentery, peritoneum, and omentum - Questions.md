@@ -12,7 +12,7 @@ questions: 16
 **16 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 16
 > - **G.** Gastrocolic ligament
 > - **H.** Small bowel mesentery
 
-> [!success]- Answer: A5; B8; C6; D4; E1; F3; G2; H7
+> [!success]- Show answer
+> **Answer: A5; B8; C6; D4; E1; F3; G2; H7**
+>
 > The peritoneum is the longest and most complex serous membrane in the body. The peritoneal cavity is a potential space that is surrounded by parietal peritoneum along the abdominopelvic body wall and by visceral peritoneum around the abdominopelvic organs. It is open in women at the ostia of the fallopian tubes and closed in men. The abdominal peritoneal cavity can be subdivided into the supramesocolic and inframesocolic compartments, which are located superior and inferior to the transverse mesocolon, respectively. The supramesocolic compartment can be subdivided into the subphrenic spaces, subhepatic spaces, and lesser sac, whereas the inframesocolic compartment can be subdivided into the infracolic and paracolic spaces. The subphrenic, subhepatic, infracolic, and paracolic spaces together comprise the greater sac of the abdominal peritoneal cavity.
 >
 > ![[CR GI 9-1 ans.jpg]]
@@ -58,7 +60,9 @@ questions: 16
 > - **C.** Whipple disease
 > - **D.** Graft versus host disease
 
-> [!success]- Answer: A. Retroperitoneal fibrosis
+> [!success]- Show answer
+> **Answer: A. Retroperitoneal fibrosis**
+>
 > Retractile mesenteritis is in the spectrum of sclerosing mesenteritis, a condition characterized by chronic mesenteric inflammation. It can be seen as part of the multisystemic IgG4-related inflammatory diseases, which includes retroperitoneal fibrosis, the correct answer choice in this question. There is a lobulated mass (arrows) with dense calcifications and spiculated margins tethering the ileal mesentery. The two primary considerations with these features are carcinoid tumor metastasis and retractile (fibrosing) mesenteritis. Both can occur with or without calcifications. The two entities are frequently indistinguishable with other malignancies also in the differential diagnosis, so further evaluation and/or biopsy is usually required. A clue to the diagnosis of carcinoid instead of retractile mesenteritis would be a hypervascular mass representing the primary neuroendocrine neoplasm within the adjacent small bowel, often a subtle finding. In this case, further evaluation was negative for neuroendocrine tumor or other malignancy, and subsequent stability for years without treatment was consistent with retractile mesenteritis.
 >
 > ![[CR GI 9-2 ans.jpg]]
@@ -86,7 +90,9 @@ questions: 16
 > - **C.** Ascites
 > - **D.** Bladder outlet obstruction
 
-> [!success]- Answer A: C. Ascites
+> [!success]- Show answer (part A)
+> **Answer: C. Ascites**
+>
 > The abdominal radiograph shows the bowel gathered toward the center of the abdomen, suggesting a large volume of surrounding ascites. There is no evidence of small bowel obstruction with scattered gas in nondilated small bowel and colon. No extraluminal lucencies to indicate pneumoperitoneum are shown, with the caveat that a single supine AP view is insensitive for pneumoperitoneum. There is increased density and absence of bowel gas in the pelvis, which can be seen with a distended bladder. However, in this case, the increased density is generalized and related to the large volume of ascites throughout the abdomen and pelvis.
 
 > [!question] Part B
@@ -99,7 +105,9 @@ questions: 16
 > - **C.** Spontaneous bacterial peritonitis
 > - **D.** Peritoneal carcinomatosis
 
-> [!success]- Answer B: D. Peritoneal carcinomatosis
+> [!success]- Show answer (part B)
+> **Answer: D. Peritoneal carcinomatosis**
+>
 > Axial contrast-enhanced CT images confirm a large volume of ascites. There is thickening and nodularity of the peritoneum (short black arrows) including nodularity at the liver surface. There is confluent enhancing soft tissue in the greater omentum (long white arrows) consistent with omental caking. In the United States, findings most likely represent peritoneal carcinomatosis.
 >
 > ![[CR GI 9-3b ans.jpg]]
@@ -129,7 +137,9 @@ questions: 16
 > - **C.** Colonic perforation
 > - **D.** Morgagni hernia
 
-> [!success]- Answer: A. Chilaiditi sign
+> [!success]- Show answer
+> **Answer: A. Chilaiditi sign**
+>
 > The Chilaiditi sign refers to interposition of bowel, usually a segment of the colon, between the liver and the diaphragm. This is usually an asymptomatic incidental finding. It can mimic pneumoperitoneum when it seen as radiographs as gas under the diaphragm. Chilaiditi sign is suggested by the presence of colonic haustra, as seen on the radiograph and confirmed on CT in this case. Patients would not have the peritoneal signs expected with pneumoperitoneum. Chilaiditi syndrome refers to symptomatic cases, which are rare. Patients with Chilaiditi syndrome may have vague abdominal symptoms and respond to conservative care. Regarding the other answer choices, no small bowel is shown in these images to indicate small bowel abnormality. In addition, oral contrast is seen in the normal-appearing colon, which suggests there is no small bowel obstruction. As reviewed above, there is no pneumoperitoneum to suggest perforation of the colon or other bowel. There is no intrathoracic herniation shown to indicate a Morgagni hernia. A Morgagni hernia is a congenital diaphragmatic hernia seen in the anteromedial abdomen that is right sided in the majority of cases. Most Morgagni hernias contain fat, but a small percentage contains bowel or other abdominal contents and can become symptomatic if strangulated. Bochdalek hernias, which are also congenital diaphragmatic hernias, are more common than Morgagni hernias but usually occur posterolaterally.
 >
 > > [!quote]- References
@@ -151,7 +161,9 @@ questions: 16
 > - **C.** Peritoneal carcinomatosis
 > - **D.** Jejunal diverticulitis
 
-> [!success]- Answer: A. Omental infarction
+> [!success]- Show answer
+> **Answer: A. Omental infarction**
+>
 > This patient had an area of postoperative omental infarction with subsequent evolution. The first CT shows an elongated area of fat stranding (long arrows) that appears encapsulated, representing fat necrosis. The abdominal wall surgical scar (short arrow) is seen nearby. The adjacent small bowel is unaffected by this omental process with no wall thickening. Subsequent CT image shows significant decrease in size (long arrow) and development of rim and internal calcifications. These findings are consistent with fat necrosis and secondary omental infarction related to the patient’s abdominal surgery.
 >
 > ![[CR GI 9-5 ans.jpg]]
@@ -183,7 +195,9 @@ questions: 16
 > - **C.** Intraperitoneal bladder rupture
 > - **D.** Sclerosing encapsulating peritonitis
 
-> [!success]- Answer: B. Appendiceal neoplasm
+> [!success]- Show answer
+> **Answer: B. Appendiceal neoplasm**
+>
 > This patient has pseudomyxoma peritonei, which is an uncommon condition most often caused by a ruptured appendiceal mucinous neoplasm. There is a large volume of low-density fluid, and the multifocal scalloping of the hepatic and splenic margins is a key observation that indicates complex fluid rather than simple ascites. In classic pseudomyxoma peritonei, cells disseminated from the rupture of a benign or low-grade neoplasm produces a large volume of mucin that accumulates in the peritoneal cavity. Rare epithelial cells may be identified in the mucin without overt malignancy. In this case, a benign villous adenoma was found at surgery in the ruptured appendix. A cystic ovarian mass in the setting of pseudomyxoma peritonei may represent a primary ovarian neoplasm responsible for the disease versus a peritoneal implant. Although classic pseudomyxoma peritonei tends to have an indolent clinical course due to its low-grade characteristics, there is high morbidity from the effects of the mucinous fluid on the organs. Management is predominantly surgical, and patients may require multiple surgeries for small bowel obstruction and other complications. In contradistinction to classic pseudomyxoma peritonei, peritoneal mucinous carcinomatosis is a high-grade neoplasm with an abundance of cells that are clearly malignant at pathology. The imaging appearance may be similar to classic pseudomyxoma peritonei because the malignancy also produces low-density mucinous ascites. However, peritoneal mucinous carcinomatosis is more aggressive and has a worse prognosis. Cirrhosis with portal hypertension would result in simple transudative ascites without organ scalloping. Intraperitoneal bladder rupture with urinary ascites would have relevant history of trauma and simple-appearing fluid without scalloping. Sclerosing encapsulating peritonitis (also known as abdominal cocoon) is a rare chronic inflammatory condition most often seen in patients with a longstanding history of peritoneal dialysis. Progressive collagen formation and an inflammatory infiltrate in sclerosing encapsulating peritonitis tether and encapsulate multiple small bowel loops resulting in bowel obstruction. Surgery is required to free the bowel from the capsule. The scalloping of the liver margin in the setting of pseudomyxoma peritonei or peritoneal carcinomatosis is distinct from the hepatic nodularity seen with cirrhosis. A subcapsular hepatic or splenic hematoma may scallop the liver contour, but there would be a history of trauma and hemoperitoneum rather than low-density fluid. The diaphragmatic slips (arrows on the following CT image), which are normal muscle bundles that can be seen at the liver margin, should not be confused with the liver scalloping caused by complex ascites.
 >
 > ![[CR GI 9-6 ans.jpg]]
@@ -211,7 +225,9 @@ questions: 16
 > - **E.** Perirenal space
 > - **F.** Posterior pararenal space
 
-> [!success]- Answer: A4; B1; C3; D5; E6; F2
+> [!success]- Show answer
+> **Answer: A4; B1; C3; D5; E6; F2**
+>
 > ![[CR GI 9-7 ans.jpg]]
 >
 > The retroperitoneum can be subdivided into the anterior pararenal space, the perirenal (or perinephric) space, and the posterior pararenal space, which are separated by fascial planes. The fascial trifurcation is the fusion site of the anterior renal fascia (Gerota fascia), posterior renal fascia, and lateroconal fascia and is typically located posterior to the ascending and descending colon. The multilayered fascia is potentially expansile, is normally 1 to 3 mm in thickness, and may either serve as conduits or barriers for disease spread in the abdomen and pelvis. The anterior pararenal space is bounded by the posterior parietal peritoneum anteriorly, the anterior renal fascia posteriorly, and the lateroconal fascia laterally. It is contiguous across the midline and contains the ascending colon, the descending colon, the 2nd to 4th portions of the duodenum, and the pancreas. The perirenal (or perinephric) space is bounded by the anterior renal fascia anteriorly and the posterior renal fascia posteriorly. It contains the kidneys, renal pelves, proximal ureters, adrenal glands, and fat. The septae of Kunin are fibrous lamellae located in the perirenal space, some of which extend from the renal capsule to the renal fasciae. They may serve as conduits of disease spread. The posterior pararenal space is bounded by the posterior renal fascia anteriorly, the transversalis fascia posteriorly, and the psoas muscle medially. It contains fat and is contiguous with properitoneal fat of the abdomen anteriorly and laterally.
@@ -235,7 +251,9 @@ questions: 16
 > - **C.** Pneumoperitoneum
 > - **D.** Loculated pleural effusion
 
-> [!success]- Answer: C. Pneumoperitoneum
+> [!success]- Show answer
+> **Answer: C. Pneumoperitoneum**
+>
 > There is a layer of lucency (arrows) between the abdominal wall and the right lateral margin of the liver on this left lateral decubitus radiograph. This is consistent with pneumoperitoneum.
 >
 > ![[CR GI 9-9 ans.jpg]]
@@ -263,7 +281,9 @@ questions: 16
 > - **C.** Findings are within expectations for the postoperative state.
 > - **D.** Findings are most likely related to mechanical ventilation.
 
-> [!success]- Answer A: C. Findings are within expectations for the postoperative state.
+> [!success]- Show answer (part A)
+> **Answer: C. Findings are within expectations for the postoperative state.**
+>
 > Pneumoperitoneum seen beneath the diaphragms on this upright radiograph is an expected finding in patients status post recent abdominal surgery and procedures. This patient whose colon was surgically absent also had dilated small bowel with air–fluid levels, representing postoperative ileus that eventually resolved along with the pneumoperitoneum. Postoperative gas seen within 10 days on radiographs or within 2 weeks on CT is likely acceptable after abdominal surgery and does not require surgical or percutaneous intervention. Pneumoperitoneum persisting beyond this time period raises concern for a bowel complication such as anastomotic leak. An increasing amount of gas after surgery is not expected and worrisome for a complication. As little as 1 mL may be detectable beneath the right hemidiaphragm with the proper technique on an upright chest or abdominal radiograph, which includes positioning the patient such that the x-ray beam strikes the diaphragm tangentially. Barotrauma in the setting of mechanical ventilation is an uncommon cause of pneumoperitoneum. It can be mistaken for a sign of bowel perforation and lead to unnecessary surgical exploration. It should be suspected in an intubated patient when there are other signs of barotrauma such as pneumothoraces, pneumomediastinum, and subcutaneous emphysema, which are not seen in this case.
 >
 > > [!quote]- References
@@ -279,7 +299,9 @@ questions: 16
 > - **C.** Football sign
 > - **D.** Inverted V sign
 
-> [!success]- Answer B: A. Rigler sign
+> [!success]- Show answer (part B)
+> **Answer: A. Rigler sign**
+>
 > Rigler sign (the double wall sign) is demonstrated on the image, with gas seen on both sides of the bowel wall (arrows) making the wall visible as a thin white line. This is a sign of pneumoperitoneum. This appearance is occasionally produced by overlapping segments of gas-filled bowel in the absence of pneumoperitoneum, limiting the accuracy of this sign. The Rigler sign should not be confused with Rigler triad, which indicates gallstone ileus with pneumobilia, small bowel obstruction, and gallstone.
 >
 > Rigler (double wall) sign.
@@ -313,7 +335,9 @@ questions: 16
 > - **C.** Prior bacterial peritonitis
 > - **D.** Hyperparathyroidism
 
-> [!success]- Answer: B. Ovarian carcinoma
+> [!success]- Show answer
+> **Answer: B. Ovarian carcinoma**
+>
 > There are nodular calcifications distributed throughout the peritoneal surfaces and mesentery, most likely peritoneal carcinomatosis from ovarian cancer in this female patient. Calcifications may be seen in both serous and mucinous ovarian neoplasms. In some cases such as this one, peritoneal carcinomatosis can be “dry” with little to no visible ascites. Mucinous colon cancer is the most common cause of calcified hepatic metastases, but is less common a cause of calcified peritoneal carcinomatosis than ovarian cancer. In the United States, tuberculosis and other causes of granulomatous peritonitis (e.g., fungal infection) should be considered in the setting of multinodular peritoneal calcifications in immunocompromised patients. The calcifications associated with other benign causes of peritoneal calcification (such as prior bacterial peritonitis, secondary hyperparathyroidism, and chronic peritoneal dialysis) are typically smooth and sheet-like rather than nodular.
 >
 > > [!quote]- References
@@ -335,7 +359,9 @@ questions: 16
 > - **C.** Hemoperitoneum most recently from liver
 > - **D.** Hemoperitoneum most recently from
 
-> [!success]- Answer: D. Hemoperitoneum most recently from
+> [!success]- Show answer
+> **Answer: D. Hemoperitoneum most recently from**
+>
 > This case illustrates the “sentinel clot” sign of hemoperitoneum. A hematoma is most dense soon after formation, with lysed blood becoming less dense, such that the densest clot is identified at the site of most recent bleeding. It is therefore more likely that the spleen is bleeding than the liver. Intraperitoneal bladder rupture would be expected to be near water density (except on CT cystogram when the bladder contents are substantially more because of contrast). Bowel contents could be fluid attention or denser, but when arising from the duodenum will usually be predominantly retroperitoneal.
 >
 > > [!quote]- References
@@ -357,7 +383,9 @@ questions: 16
 > - **C.** Pain exacerbated by hip extension
 > - **D.** Numbness in the saddle area
 
-> [!success]- Answer: C. Pain exacerbated by hip extension
+> [!success]- Show answer
+> **Answer: C. Pain exacerbated by hip extension**
+>
 > This patient has a colon cancer in the cecum which has perforated, resulting in a psoas abscess. A lobulated mass in the cecum representing the neoplasm is continuous with a rim-enhancing low-density collection within the enlarged right psoas muscle. It is also possible that tumor has extended into the psoas muscle as well, but imaging features overlap, and whether there is also tumor invasion may be difficult to determine by imaging. The iliopsoas muscles are primary hip flexors and are extraperitoneal in location. Patients may exhibit the “psoas sign,” which is pain with hip extension, a maneuver that stretches the psoas muscle. It can be difficult to distinguish among abscess, hematoma, and neoplasm by imaging alone, and clinical history is important. Abscess and neoplasm are most often secondary to direct extension from an adjacent process such as appendicitis, diverticulitis, Crohn disease, tuberculosis, or perforated colon cancer. Hematogenous spread of infection or metastases are less common than direct extension. Spontaneous psoas abscesses are uncommon but occur more often in the pediatric population and should be considered when a child presents with fever, abdominal pain, and limp. Primary mesenchymal tumors such as schwannomas and sarcomas can be found in the psoas muscle. Perforated colon cancers can fistulize to adjacent anatomy including skin, bladder, and vagina. In this case, there is no evidence of fistulization to the abdominal skin surface that would cause fluid to drain from the abdominal wall. Lower extremity edema may be seen in pelvic pathology that compresses or thromboses the IVC or iliac vessels, but the iliac vessels are normal on this image. Numbness in the saddle area (saddle anesthesia) is a sign of cauda equina syndrome, but there is no involvement of the lumbosacral spinal canal or nerve roots shown in this case.
 >
 > > [!quote]- References
@@ -379,7 +407,9 @@ questions: 16
 > - **C.** Lymphoma
 > - **D.** Sclerosing mesenteritis
 
-> [!success]- Answer: D. Sclerosing mesenteritis
+> [!success]- Show answer
+> **Answer: D. Sclerosing mesenteritis**
+>
 > Axial contrast-enhanced CT image reveals subtle infiltration of the mesenteric fat of the jejunal mesentery. There is sparing of the fat around the undisturbed mesenteric vessels (“fat halo” or “fat ring” sign), and there are multiple subcentimeter mesenteric lymph nodes in the fat. The area is circumscribed by a thin, curvilinear pseudocapsule, with slight mass effect upon adjacent small bowel loops. These are all typical features of mesenteric panniculitis, a subtype of sclerosing mesenteritis. A primary liposarcoma of this size and location would disturb mesenteric vessels. Desmoid tumor does not contain fat. The fat halo sign may be a clue to help distinguish sclerosing mesenteritis from other malignant processes such as lymphoma or carcinomatosis. The lymph nodes within mesenteric panniculitis are typically small, so larger nodes would raise suspicion for malignancy such as in the following CT image of lymphoma associated with “misty mesentery.” Causes of “misty mesentery” are listed in the table below. Although sclerosing mesenteritis is benign, a coexisting malignancy elsewhere may be discovered in some patients. If symptomatic, treatment for sclerosing mesenteritis may include surgical resection or immunosuppressive drugs such as steroids.
 >
 > ![[CR GI 9-21 ans.jpg]]
@@ -411,7 +441,9 @@ questions: 16
 > - **C.** Congenital mesothelial cyst
 > - **D.** Mature cystic teratoma
 
-> [!success]- Answer: B. Peritoneal inclusion cyst
+> [!success]- Show answer
+> **Answer: B. Peritoneal inclusion cyst**
+>
 > Imaging findings and clinical history are consistent with a peritoneal inclusion cyst (PIC), which is also known as a benign cystic mesothelioma. There is a multiseptated cystic structure (white arrows) in the left adnexa, which surrounds the normal left ovary (black arrow). The normal ovary can be identified by its small follicles. This is the classic “spider web” pattern of peritoneal inclusion cyst with an “entrapped ovary.” The cyst may have thin septations as seen best on the coronal image in this case, and its margins typically conform to the peritoneal cavity as shown.
 >
 > ![[CR GI 9-22 ans.jpg]]
@@ -437,7 +469,9 @@ questions: 16
 > - **C.** Pseudomyxoma peritonei
 > - **D.** Abdominal compartment syndrome
 
-> [!success]- Answer: D. Abdominal compartment syndrome
+> [!success]- Show answer
+> **Answer: D. Abdominal compartment syndrome**
+>
 > This patient has findings on CT suggestive of abdominal compartment syndrome (ACS), which is a life-threatening condition requiring urgent intervention. There is a large quantity of complex ascites representing the patient’s known hemoperitoneum as well as the sequela of fluid resuscitation. The rapid accumulation of fluid and blood in the peritoneal cavity in this patient after surgery has produced tension with significant mass effect on the visualized organs. There is distortion (black arrows) of the visualized liver, spleen, and stomach, which have unusual angular, flattened margins. The IVC (white arrow) is also flattened. The tension compresses vessels throughout the abdomen and pelvis and
 >
 > ![[CR GI 9-23 ans.jpg]]
@@ -471,7 +505,9 @@ questions: 16
 > - **C.** 31-year-old patient with numerous colonic polyps.
 > - **D.** 42-year-old patient with cyclical abdominal wall pain. Patient 1: Axial image from a CT Patient 2: Axial and coronal FS T1W postcontrast MR images. without IV contrast.
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: A. Rectus sheath hematomas Patient 2: D. Scar endometriosis Patient 3: B. Undescended testis Patient 4: C. Desmoid tumors Diagnoses to consider in patients with abdominal wall masses are listed below.
 >
 > Differential Diagnosis of Abdominal Wall Masses

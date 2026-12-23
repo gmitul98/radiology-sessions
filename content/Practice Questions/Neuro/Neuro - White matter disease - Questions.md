@@ -12,7 +12,7 @@ questions: 13
 **13 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 13
 > - **C.** Balo concentric sclerosis
 > - **D.** Metastatic disease
 
-> [!success]- Answer A: C. Balo concentric sclerosis
+> [!success]- Show answer (part A)
+> **Answer: C. Balo concentric sclerosis**
+>
 > Balo concentric sclerosis. Balo concentric sclerosis is the most appropriate diagnosis because of the classic concentric morphology of the lesion resulting from alternating rings of demyelination.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 13
 > - **C.** Central necrosis and hemorrhage
 > - **D.** Gray and white matter junction location.
 
-> [!success]- Answer B: A. Lamellar demyelination with concentric morphology
+> [!success]- Show answer (part B)
+> **Answer: A. Lamellar demyelination with concentric morphology**
+>
 > Lamellar demyelination with concentric morphology. Lamellar demyelination with concentric morphology is the characteristic feature for this entity. Option B, suggesting incomplete horseshoe shape enhancement, is a feature seen with many forms of demyelination including multiple sclerosis.
 >
 > ![[CR NEURO 2-1b ans.jpg]]
@@ -77,7 +81,9 @@ questions: 13
 > - **C.** Recent high-speed motor vehicle accident
 > - **D.** Immunocompromised state
 
-> [!success]- Answer A: A. Recent viral infection, fever, or immunization
+> [!success]- Show answer (part A)
+> **Answer: A. Recent viral infection, fever, or immunization**
+>
 > Recent viral infection, fever, or immunization. Recent viral infection, fever, or immunization within past 2 to 4 weeks
 
 > [!question] Part B
@@ -88,7 +94,9 @@ questions: 13
 > - **C.** Acute disseminated encephalomyelitis
 > - **D.** Multifocal GBM
 
-> [!success]- Answer B: C. Acute disseminated encephalomyelitis
+> [!success]- Show answer (part B)
+> **Answer: C. Acute disseminated encephalomyelitis**
+>
 > Acute disseminated encephalomyelitis.
 >
 > ![[CR NEURO 2-2b ans.jpg]]
@@ -134,7 +142,9 @@ questions: 13
 > - **C.** HIV encephalitis
 > - **D.** Toxoplasmosis
 
-> [!success]- Answer A: B. Progressive multifocal leukoencephalopathy (PML)
+> [!success]- Show answer (part A)
+> **Answer: B. Progressive multifocal leukoencephalopathy (PML)**
+>
 > Progressive multifocal leukoencephalopathy (PML). There are nonenhancing asymmetric confluent white matter lesions with periventricular and subcortical involvement typical for PML.
 
 > [!question] Part B
@@ -149,7 +159,9 @@ questions: 13
 > - **C.** Kaposi sarcoma
 > - **D.** Immune reconstitution inflammatory syndrome (IRIS)
 
-> [!success]- Answer B: D. Immune reconstitution inflammatory syndrome (IRIS)
+> [!success]- Show answer (part B)
+> **Answer: D. Immune reconstitution inflammatory syndrome (IRIS)**
+>
 > Immune reconstitution inflammatory syndrome (IRIS). Presence of enhancement in the PML lesions with worsening of FLAIR hyperintensity upon immune reconstitution is most compatible with IRIS.
 >
 > ![[CR NEURO 2-5b ans.jpg]]
@@ -191,7 +203,9 @@ questions: 13
 > - **C.** Low-grade astrocytoma
 > - **D.** Primary CNS lymphoma
 
-> [!success]- Answer A: B. Tumefactive demyelinating lesion
+> [!success]- Show answer (part A)
+> **Answer: B. Tumefactive demyelinating lesion**
+>
 > Tumefactive demyelinating lesion. The lack of restricted diffusion is atypical for abscess, and central nonenhancement is atypical for lymphoma. Low-grade astrocytoma is a differential possibility, but the age group, well-circumscribed nature, peripheral T2 hypointense ring, and thin rim of enhancement favor the diagnosis of demyelination.
 
 > [!question] Part B
@@ -202,7 +216,9 @@ questions: 13
 > - **C.** Routine clinical follow-up and an MRI within 6 to 8 weeks
 > - **D.** Surgical biopsy
 
-> [!success]- Answer B: C. Routine clinical follow-up and an MRI within 6 to 8 weeks
+> [!success]- Show answer (part B)
+> **Answer: C. Routine clinical follow-up and an MRI within 6 to 8 weeks**
+>
 > Routine clinical follow-up and an MRI within 6 to 8 weeks. Because of diagnostic overlaps, a short interval follow-up is prudent in such cases. In addition, because these patients can relapse into clinically definite multiple sclerosis or NMO, close clinical follow-up is also warranted. FDG-PET has been reported to be less intensely positive in tumefactive demyelination compared to neoplasm, but at this stage, with response to empiric treatment, this will not be the expected course of action.
 >
 > ![[CR NEURO 2-6b ans.jpg]]
@@ -240,7 +256,9 @@ questions: 13
 > - **C.** One or more lesion in at least two of four designated areas of CNS
 > - **D.** Presence of T1 hypointense lesions at the callososeptal interface
 
-> [!success]- Answer A: C. One or more lesion in at least two of four designated areas of CNS
+> [!success]- Show answer (part A)
+> **Answer: C. One or more lesion in at least two of four designated areas of CNS**
+>
 > One or more lesion in at least two of four designated areas of CNS. One or more lesion in at least two of four designated areas of CNS (periventricular, juxtacortical, infratentorial, or spinal cord).
 
 > [!question] Part B
@@ -251,7 +269,9 @@ questions: 13
 > - **C.** Fulminant renal failure
 > - **D.** Profound ototoxicity
 
-> [!success]- Answer B: B. Progressive multifocal leukoencephalopathy
+> [!success]- Show answer (part B)
+> **Answer: B. Progressive multifocal leukoencephalopathy**
+>
 > Progressive multifocal leukoencephalopathy. Progressive multifocal leukoencephalopathy, due to JC virus reactivation in the setting of immunosuppression, is a potentially lethal complication of natalizumab and requires close clinical monitoring.
 >
 > ![[CR NEURO 2-9b ans.jpg]]
@@ -289,7 +309,9 @@ questions: 13
 > - **C.** Marburg variant of multiple sclerosis
 > - **D.** Susac syndrome
 
-> [!success]- Answer: C. Marburg variant of multiple sclerosis
+> [!success]- Show answer
+> **Answer: C. Marburg variant of multiple sclerosis**
+>
 > Marburg variant of multiple sclerosis. The confluent tumefactive lesions shown are typical for this entity. NMO typically shows mild to no brain involvement. BCS lesions show a typical lamellated appearance. Susac syndrome shows small lesions unlike this case, including characteristic central corpus callosal lesions.
 >
 > ![[CR NEURO 2-10 ans.jpg]]
@@ -321,7 +343,9 @@ questions: 13
 > - **C.** Meningoencephalitis
 > - **D.** Primary CNS angiitis
 
-> [!success]- Answer A: A. CNS lupus
+> [!success]- Show answer (part A)
+> **Answer: A. CNS lupus**
+>
 > CNS lupus. The enhancing lesions shown here involving cortical/cortical–subcortical junction in the setting of autoantibodies are most compatible with neuropsychiatric manifestation of lupus. The other options can have similar imaging manifestations, but are not associated with the autoantibodies.
 
 > [!question] Part B
@@ -334,7 +358,9 @@ questions: 13
 > - **C.** Obstructive hydrocephalus
 > - **D.** Malignancy
 
-> [!success]- Answer B: B. Stroke
+> [!success]- Show answer (part B)
+> **Answer: B. Stroke**
+>
 > Stroke. CNS lupus is also associated with large vessel occlusive disease (LVOD) and can present with stroke. Therefore, it should be a differential consideration in a young patient with LVOD.
 >
 > ![[CR NEURO 2-12b ans.jpg]]
@@ -366,7 +392,9 @@ questions: 13
 > - **C.** Multiple sclerosis
 > - **D.** Ocular migraine
 
-> [!success]- Answer A: B. Susac syndrome
+> [!success]- Show answer (part A)
+> **Answer: B. Susac syndrome**
+>
 > Susac syndrome. The triad of encephalopathy, visual field abnormalities from branch retinal arterial occlusions, and hearing loss is classic of Susac syndrome. Lyme disease and multiple sclerosis can have similar white matter changes but typically do not affect hearing. Ocular migraine causes transient monocular blindness, but bilateral visual field fixed defects are not seen. Remember that all the four listed choices can cause the shown FLAIR signal abnormalities and only history and clinical examination can further narrow the differential diagnosis.
 
 > [!question] Part B
@@ -377,7 +405,9 @@ questions: 13
 > - **C.** Brain biopsy
 > - **D.** Fluorescein angiography of the eye
 
-> [!success]- Answer B: D. Fluorescein angiography of the eye
+> [!success]- Show answer (part B)
+> **Answer: D. Fluorescein angiography of the eye**
+>
 > Fluorescein angiography of the eye. This is the best way to assess for retinal arterial occlusions, essential for diagnosing this condition.
 
 > [!question] Part C
@@ -388,7 +418,9 @@ questions: 13
 > - **C.** Central corpus callosal lesion shown on image B
 > - **D.** Right medial thalamic lesion shown on image A
 
-> [!success]- Answer C: C. Central corpus callosal lesion shown on image B
+> [!success]- Show answer (part C)
+> **Answer: C. Central corpus callosal lesion shown on image B**
+>
 > Central corpus callosal lesion shown on image B.
 >
 > ![[CR NEURO 2-16c ans.jpg]]
@@ -426,7 +458,9 @@ questions: 13
 > - **C.** HSV IgM
 > - **D.** Cytoalbuminologic dissociation
 
-> [!success]- Answer A: B. Oligoclonal bands
+> [!success]- Show answer (part A)
+> **Answer: B. Oligoclonal bands**
+>
 > Oligoclonal bands. The diagnosis is right optic neuritis with MS. Oligoclonal bands may be seen in CSF. Cytoalbuminologic dissociation is seen with Guillain-Barré syndrome.
 
 - [ ] Done
@@ -449,7 +483,9 @@ questions: 13
 > - **C.** CADASIL
 > - **D.** Progressive multifocal leukoencephalopathy
 
-> [!success]- Answer A: C. CADASIL
+> [!success]- Show answer (part A)
+> **Answer: C. CADASIL**
+>
 > CADASIL. In a young patient with FLAIR abnormality most notably within the anterior temporal lobes and frontal subcortical white matter, CADASIL is the most likely diagnosis.
 
 > [!question] Part B
@@ -460,7 +496,9 @@ questions: 13
 > - **C.** Sporadic mutation in the p53 gene
 > - **D.** Inherited mutation in the NOTCH3 gene
 
-> [!success]- Answer B: D. Inherited mutation in the NOTCH3 gene
+> [!success]- Show answer (part B)
+> **Answer: D. Inherited mutation in the NOTCH3 gene**
+>
 > Inherited mutation in the NOTCH3 gene. CADASIL is a hereditary disease with mutation in the NOTCH3 gene. NF1 is a disease with an inherited mutation on chromosome 17, and p53 is an important tumor suppressor gene.
 >
 > ![[CR NEURO 6-1b ans.jpg]]
@@ -495,7 +533,9 @@ questions: 13
 > - **D.** MELAS
 > - **E.** Alexander disease
 
-> [!success]- Answer: A. Metachromatic leukodystrophy
+> [!success]- Show answer
+> **Answer: A. Metachromatic leukodystrophy**
+>
 > Metachromatic leukodystrophy.
 >
 > ![[CR NEURO 6-4 ans.jpg]]
@@ -535,7 +575,9 @@ questions: 13
 > - **C.** Lymphoma in immunocompetent individuals
 > - **D.** Multiple sclerosis
 
-> [!success]- Answer A: A. CNS vasculitis
+> [!success]- Show answer (part A)
+> **Answer: A. CNS vasculitis**
+>
 > CNS vasculitis. Presence of peripheral cortical/subcortical signal changes with presence of hemosiderin staining in the left frontal lobe, is most compatible with CNS vasculitis. The cortical extension is atypical with PML. Lymphoma can be multifocal and hemorrhagic in immunocompromised but very unlikely morphology in immunocompetent patients. Rare variant of tumefactive demyelination or ADEM can have this appearance; fulminant forms may hemorrhage but will not be a likely or usual consideration.
 
 > [!question] Part B
@@ -546,7 +588,9 @@ questions: 13
 > - **C.** High-resolution vessel wall imaging
 > - **D.** Surgical biopsy
 
-> [!success]- Answer B: D. Surgical biopsy
+> [!success]- Show answer (part B)
+> **Answer: D. Surgical biopsy**
+>
 > Surgical biopsy. The peripheral small-vessel involvement lowers the yield of diagnostic imaging in confirming the diagnosis. Often, these studies are normal despite path-proven primary CNS angiitis changes seen on cortical and meningeal biopsy.
 >
 > ![[CR NEURO 7-1b ans.jpg]]
@@ -592,7 +636,9 @@ questions: 13
 > - **C.** A contrast-enhanced MRI
 > - **D.** Magnetic resonance spectroscopy
 
-> [!success]- Answer A: C. A contrast-enhanced MRI
+> [!success]- Show answer (part A)
+> **Answer: C. A contrast-enhanced MRI**
+>
 > A contrast-enhanced MRI.
 
 > [!question] Part B
@@ -605,7 +651,9 @@ questions: 13
 > - **C.** Posterior reversible encephalopathy syndrome (PRES)
 > - **D.** Progressive multifocal leukoencephalopathy
 
-> [!success]- Answer B: C. Posterior reversible encephalopathy syndrome (PRES)
+> [!success]- Show answer (part B)
+> **Answer: C. Posterior reversible encephalopathy syndrome (PRES)**
+>
 > Posterior reversible encephalopathy syndrome (PRES).
 >
 > ![[CR NEURO 8-6b ans.jpg]]

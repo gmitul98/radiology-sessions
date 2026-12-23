@@ -12,7 +12,7 @@ questions: 2
 **2 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 2
 > - **C.** Herpes encephalitis
 > - **D.** Autoimmune paraneoplastic limbic encephalitis
 
-> [!success]- Answer A: D. Autoimmune paraneoplastic limbic encephalitis
+> [!success]- Show answer (part A)
+> **Answer: D. Autoimmune paraneoplastic limbic encephalitis**
+>
 > Autoimmune paraneoplastic limbic encephalitis. Autoimmune paraneoplastic limbic encephalitis, in view of the clinical history, is the most likely explanation for the T2/Flair hyperintensity in the bilateral medial temporal lobes (A and B) with restricted diffusion (C).
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 2
 > - **C.** Anti-Yo antibodies
 > - **D.** Anti-Ri antibodies
 
-> [!success]- Answer B: A. Anti–glutamic acid decarboxylase (GAD) antibodies
+> [!success]- Show answer (part B)
+> **Answer: A. Anti–glutamic acid decarboxylase (GAD) antibodies**
+>
 > Anti–glutamic acid decarboxylase (GAD) antibodies. Anti-glutamic acid decarboxylase antibodies have been implicated in nonneoplastic causes of autoimmune limbic encephalitis. The other antibodies mentioned in the answer choices have been associated with paraneoplastic encephalitis.
 >
 > ![[CR NEURO 2-4b ans.jpg]]
@@ -85,7 +89,9 @@ questions: 2
 > - **C.** Paraneoplastic limbic encephalitis
 > - **D.** HSV encephalitis
 
-> [!success]- Answer A: D. HSV encephalitis
+> [!success]- Show answer (part A)
+> **Answer: D. HSV encephalitis**
+>
 > HSV encephalitis. The imaging findings are most compatible with HSV encephalitis.
 
 > [!question] Part B
@@ -96,7 +102,9 @@ questions: 2
 > - **C.** PCR (polymerase chain reaction) of CSF
 > - **D.** MRA of the circle of Willis
 
-> [!success]- Answer B: C. PCR (polymerase chain reaction) of CSF
+> [!success]- Show answer (part B)
+> **Answer: C. PCR (polymerase chain reaction) of CSF**
+>
 > PCR (polymerase chain reaction) of CSF. The next step to confirm the diagnosis of HSV encephalitis is a lumbar puncture to obtain CSF for HSV PCR (option C).
 >
 > ![[CR NEURO 5-7b ans.jpg]]

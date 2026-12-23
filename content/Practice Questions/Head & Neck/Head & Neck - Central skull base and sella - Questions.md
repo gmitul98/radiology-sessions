@@ -12,7 +12,7 @@ questions: 20
 **20 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 20
 > - **C.** Pneumoventricle
 > - **D.** Subacute intraventricular hematoma
 
-> [!success]- Answer A: B. Intraventricular rupture of a dermoid cyst
+> [!success]- Show answer (part A)
+> **Answer: B. Intraventricular rupture of a dermoid cyst**
+>
 > Intraventricular rupture of a dermoid cyst.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 20
 > - **C.** Hemorrhagic contents
 > - **D.** Calcification
 
-> [!success]- Answer B: A. Fat
+> [!success]- Show answer (part B)
+> **Answer: A. Fat**
+>
 > Fat. Protein, calcification, and hemorrhage will show varying degree of hyperattenuation on CT unlike this case.
 >
 > ![[CR NEURO 3-1b ans.jpg]]
@@ -83,7 +87,9 @@ questions: 20
 > - **C.** Morning glory syndrome with bilateral optic nerve colobomas
 > - **D.** Overshunting
 
-> [!success]- Answer A: B. Pseudotumor cerebri
+> [!success]- Show answer (part A)
+> **Answer: B. Pseudotumor cerebri**
+>
 > Pseudotumor cerebri. Pseudotumor cerebri (or idiopathic intracranial hypertension, IIH). Partially empty sella may be a normal finding in elderly patients but should raise a red flag in a young patient, especially a female, whose pituitary is supposed to be very hormonally active.
 
 > [!question] Part B
@@ -94,7 +100,9 @@ questions: 20
 > - **C.** MR venogram
 > - **D.** CT venogram
 
-> [!success]- Answer B: C. MR venogram
+> [!success]- Show answer (part B)
+> **Answer: C. MR venogram**
+>
 > MR venogram. MR venogram shows bilateral transverse sinus stenosis in outer thirds of the sinuses in 90% of the cases.
 
 > [!question] Part C
@@ -107,7 +115,9 @@ questions: 20
 > - **C.** Lumbar puncture
 > - **D.** CT myelogram
 
-> [!success]- Answer C: C. Lumbar puncture
+> [!success]- Show answer (part C)
+> **Answer: C. Lumbar puncture**
+>
 > Lumbar puncture. Lumbar puncture, bedside or image guided, is performed to measure the elevated CSF pressure and confirm the diagnosis. It may also be used as a temporary therapeutic measure prior to lumboperitoneal shunt.
 >
 > ![[CR NEURO 3-19c ans.jpg]]
@@ -149,7 +159,9 @@ questions: 20
 > - **C.** Brown syndrome
 > - **D.** One-and-a-half syndrome
 
-> [!success]- Answer: A. Tolosa-Hunt syndrome
+> [!success]- Show answer
+> **Answer: A. Tolosa-Hunt syndrome**
+>
 > Tolosa-Hunt syndrome.
 >
 > ![[CR NEURO 15-12 ans.jpg]]
@@ -185,7 +197,9 @@ questions: 20
 > - **C.** Rathke cleft cyst
 > - **D.** Lymphocytic hypophysitis
 
-> [!success]- Answer A: B. Prolactinoma
+> [!success]- Show answer (part A)
+> **Answer: B. Prolactinoma**
+>
 > Prolactinoma. This sellar/suprasellar enhancing mass in the current clinical setting and complete response to cabergoline (a dopamine receptor agonist) is compatible with a prolactinoma.
 
 > [!question] Part B
@@ -196,7 +210,9 @@ questions: 20
 > - **C.** Visual abnormalities
 > - **D.** Speech abnormalities
 
-> [!success]- Answer B: C. Visual abnormalities
+> [!success]- Show answer (part B)
+> **Answer: C. Visual abnormalities**
+>
 > Visual abnormalities. Sellar/suprasellar adenomas can result in visual symptoms because of extrinsic compression of the optic chiasm. The superior edge of this lesion is contacting and upward displacing the optic chiasm (A and B); therefore, the patient is at risk for visual symptoms.
 >
 > ![[CR NEURO 16-1b ans.jpg]]
@@ -233,7 +249,9 @@ questions: 20
 > - **D.** Intrasellar dermoid cyst
 > - **E.** Arachnoid cyst
 
-> [!success]- Answer A: C. Rathke cleft cyst
+> [!success]- Show answer (part A)
+> **Answer: C. Rathke cleft cyst**
+>
 > Rathke cleft cyst.
 
 > [!question] Part B
@@ -246,7 +264,9 @@ questions: 20
 > - **C.** Infiltration of cavernous sinus with cranial nerve involvement
 > - **D.** Extrinsic compression of bilateral cavernous ICAs
 
-> [!success]- Answer B: B. Extrinsic compression of the optic chiasm
+> [!success]- Show answer (part B)
+> **Answer: B. Extrinsic compression of the optic chiasm**
+>
 > Extrinsic compression of the optic chiasm.
 >
 > ![[CR NEURO 16-2b ans.jpg]]
@@ -284,7 +304,9 @@ questions: 20
 > - **C.** Pituitary microadenoma
 > - **D.** Germinoma
 
-> [!success]- Answer A: B. Hypothalamic hamartoma
+> [!success]- Show answer (part A)
+> **Answer: B. Hypothalamic hamartoma**
+>
 > Hypothalamic hamartoma. The clinical presentation and imaging findings are consistent with hypothalamic hamartoma.
 
 > [!question] Part B
@@ -295,7 +317,9 @@ questions: 20
 > - **C.** Follows gray matter on all sequences without enhancement
 > - **D.** Precocious puberty is seen with intrahypothalamic location of the lesion
 
-> [!success]- Answer B: C. Follows gray matter on all sequences without enhancement
+> [!success]- Show answer (part B)
+> **Answer: C. Follows gray matter on all sequences without enhancement**
+>
 > Follows gray matter on all sequences without enhancement.
 >
 > ![[CR NEURO 16-3b ans.jpg]]
@@ -333,7 +357,9 @@ questions: 20
 > - **C.** Hippocampus
 > - **D.** Frontal lobe
 
-> [!success]- Answer A: B. Cavernous sinus
+> [!success]- Show answer (part A)
+> **Answer: B. Cavernous sinus**
+>
 > Cavernous sinus. The abnormality is located inside the cavernous sinus lateral to the sella turcica (choice A), medial to the temporal lobe and hippocampus (choice C), and inferior to the frontal lobe (choice D).
 
 > [!question] Part B
@@ -348,7 +374,9 @@ questions: 20
 > - **C.** Schwannoma
 > - **D.** Pituitary adenoma
 
-> [!success]- Answer B: C. Schwannoma
+> [!success]- Show answer (part B)
+> **Answer: C. Schwannoma**
+>
 > Schwannoma. The most likely diagnosis is a cavernous sinus schwannoma.
 >
 > ![[CR NEURO 16-4b ans.jpg]]
@@ -388,7 +416,9 @@ questions: 20
 > - **C.** Hippocampus
 > - **D.** Tectal plate
 
-> [!success]- Answer A: A. Hypothalamus
+> [!success]- Show answer (part A)
+> **Answer: A. Hypothalamus**
+>
 > Hypothalamus. The patient presents with symptoms consistent with central diabetes insipidus (CDI). which is seen with lesions of the hypothalamus and infundibulum.
 
 > [!question] Part B
@@ -399,7 +429,9 @@ questions: 20
 > - **C.** Hypothalamic hamartoma
 > - **D.** Pilocytic astrocytoma
 
-> [!success]- Answer B: B. Germinoma
+> [!success]- Show answer (part B)
+> **Answer: B. Germinoma**
+>
 > Germinoma. This is the most likely diagnosis in a young adult with CDI and enhancing lesions in the pineal gland and pituitary stalk.
 >
 > ![[CR NEURO 16-5b ans.jpg]]
@@ -437,7 +469,9 @@ questions: 20
 > - **C.** Cavernous sinus thrombosis
 > - **D.** Neurocysticercosis
 
-> [!success]- Answer: A. Pituitary microadenoma
+> [!success]- Show answer
+> **Answer: A. Pituitary microadenoma**
+>
 > Pituitary microadenoma.
 >
 > ![[CR NEURO 16-6 ans.jpg]]
@@ -477,7 +511,9 @@ questions: 20
 > - **C.** Recommend transsphenoidal surgery
 > - **D.** MRI of the pituitary with gadolinium
 
-> [!success]- Answer A: D. MRI of the pituitary with gadolinium
+> [!success]- Show answer (part A)
+> **Answer: D. MRI of the pituitary with gadolinium**
+>
 > MRI of the pituitary with gadolinium.
 
 > [!question] Part B
@@ -492,7 +528,9 @@ questions: 20
 > - **C.** Arachnoid cyst
 > - **D.** Rathke cleft cyst
 
-> [!success]- Answer B: A. Craniopharyngioma
+> [!success]- Show answer (part B)
+> **Answer: A. Craniopharyngioma**
+>
 > Craniopharyngioma.
 >
 > ![[CR NEURO 16-9b ans.jpg]]
@@ -534,7 +572,9 @@ questions: 20
 > - **C.** Lymphocytic hypophysitis
 > - **D.** Metastatic disease
 
-> [!success]- Answer A: C. Lymphocytic hypophysitis
+> [!success]- Show answer (part A)
+> **Answer: C. Lymphocytic hypophysitis**
+>
 > Lymphocytic hypophysitis.
 
 > [!question] Part B
@@ -545,7 +585,9 @@ questions: 20
 > - **C.** Calcification is common
 > - **D.** A normal but compressed pituitary gland can be identified in most cases
 
-> [!success]- Answer B: B. Can be related to medications
+> [!success]- Show answer (part B)
+> **Answer: B. Can be related to medications**
+>
 > Can be related to medications.
 >
 > ![[CR NEURO 16-10b ans.jpg]]
@@ -572,7 +614,9 @@ questions: 20
 >
 > ![[CR NEURO 17-1.jpg]]
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > ![[CR NEURO 17-1 ans.jpg]]
 >
 > Imaging findings: A: Pterygopalatine fossa; B: foramen ovale; C: foramen spinosum; D: carotid canal.
@@ -590,7 +634,9 @@ questions: 20
 >
 > ![[CR NEURO 17-2 2.jpg]]
 
-> [!success]- Answer: C
+> [!success]- Show answer
+> **Answer: C**
+>
 > ![[CR NEURO 17-2 ans.jpg]]
 >
 > Imaging findings: A: Optic canal; B: superior orbital fissure; C: foramen rotundum; D: vidian canal.
@@ -613,7 +659,9 @@ questions: 20
 >
 > ![[CR NEURO 17-4.jpg]]
 
-> [!success]- Answer: F
+> [!success]- Show answer
+> **Answer: F**
+>
 > Juvenile nasopharyngeal angiofibromas (JNAs) arise at the sphenopalatine foramen, choice F.
 >
 > ![[CR NEURO 17-4 ans.jpg]]
@@ -649,7 +697,9 @@ questions: 20
 > - **C.** Chordoma
 > - **D.** Pituitary adenoma
 
-> [!success]- Answer: C. Chordoma
+> [!success]- Show answer
+> **Answer: C. Chordoma**
+>
 > Chordoma.
 >
 > ![[CR NEURO 17-8 ans.jpg]]
@@ -685,7 +735,9 @@ questions: 20
 > - **C.** Ecchordosis physaliphora
 > - **D.** Plasmacytoma
 
-> [!success]- Answer: A. Chondrosarcoma
+> [!success]- Show answer
+> **Answer: A. Chondrosarcoma**
+>
 > Chondrosarcoma. Images depict a heterogeneously enhancing solitary soft tissue clival mass that is off midline with imaging features compatible with a chondrosarcoma.
 >
 > ![[CR NEURO 17-12 ans.jpg]]
@@ -729,7 +781,9 @@ questions: 20
 > - **C.** Invasive pituitary macroadenoma
 > - **D.** Plasmacytoma
 
-> [!success]- Answer: C. Invasive pituitary macroadenoma
+> [!success]- Show answer
+> **Answer: C. Invasive pituitary macroadenoma**
+>
 > Invasive pituitary macroadenoma. Images depict a mass that invades the central skull base that is inseparable from a soft tissue mass within the sella and most suggestive of an invasive pituitary macroadenoma.
 >
 > ![[CR NEURO 17-13 ans.jpg]]
@@ -763,7 +817,9 @@ questions: 20
 > - **C.** Hypothalamus
 > - **D.** Floor of the third ventricle
 
-> [!success]- Answer: B. Prepontine/retroclival region
+> [!success]- Show answer
+> **Answer: B. Prepontine/retroclival region**
+>
 > Prepontine/retroclival region. Based on these images, the mass epicenter is most accurately located in the prepontine cistern or retroclival location. The sella is anterior and largely spared. The hypothalamic region/tuber cinereum and floor of third ventricle are along the superior edge of the lesion.
 
 - [ ] Done
@@ -780,7 +836,9 @@ questions: 20
 > - **C.** This lesion does not arise from a notochordal remnant and is primarily a sellar mass.
 > - **D.** This lesion does not arise from a notochordal remnant and is primarily a pontine mass.
 
-> [!success]- Answer: A. This is a locally aggressive lesion arising from a notochordal remnant.
+> [!success]- Show answer
+> **Answer: A. This is a locally aggressive lesion arising from a notochordal remnant.**
+>
 > This is a locally aggressive lesion arising from a notochordal remnant. This lesion is most likely a chordoma. A benign notochordal remnant that may be seen in the same location but has no potential for local invasion or metastasis is ecchordosis physaliphora. Just based on the lesion location alone, sellar or pontine origin is unlikely.
 
 - [ ] Done
@@ -797,7 +855,9 @@ questions: 20
 > - **C.** Presence of calcifications or bone destruction on CT
 > - **D.** T2W hyperintensity and lobulated morphology
 
-> [!success]- Answer: A. Off-center location and relatively higher ADC measurements
+> [!success]- Show answer
+> **Answer: A. Off-center location and relatively higher ADC measurements**
+>
 > Off-center location and relatively higher ADC measurements. Off-center location and relatively higher ADC measurements have been reported with chondrosarcoma, a differential diagnosis for this lesion.
 >
 > ![[CR NEURO 17-17 ans.jpg]]

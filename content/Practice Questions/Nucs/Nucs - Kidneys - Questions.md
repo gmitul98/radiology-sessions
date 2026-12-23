@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 1
 > - **C.** Bilateral grade II vesicoureteric reflux
 > - **D.** Bilateral grade IV vesicoureteric reflux
 
-> [!success]- Answer: C. Bilateral grade II vesicoureteric reflux
+> [!success]- Show answer
+> **Answer: C. Bilateral grade II vesicoureteric reflux**
+>
 > The images demonstrate reflux into the pelvicalyceal systems without dilation. Therefore, this is grade II reflux. This study cannot be normal because the contrast material was instilled retrograde. In a native system, it is not normal for fluid to enter the upper tracts in a retrograde fashion. Vesicoureteric reflux grading has high interrater agreement (weighted kappa: 0.93 to 0.94) and is performed using the following scale:
 >
 > Grade I: Reflux into the ureter(s) only Grade II: Reflux into the pelvicalyceal system(s) without dilation Grade III: Reflux into the pelvicalyceal system(s) with mild dilation Grade IV: Reflux into the pelvicalyceal system(s) with moderate dilation Grade V: Reflux into the pelvicalyceal system(s) with severe dilation

@@ -12,7 +12,7 @@ questions: 56
 **56 questions** · Neuroradiology: A Core Review (Dubey, 2018), Pediatric Imaging: A Core Review (Blumer, Biko & Halabi, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 56
 > - **C.** Alobar holoprosencephaly
 > - **D.** Lobar holoprosencephaly
 
-> [!success]- Answer: B. Semilobar holoprosencephaly
+> [!success]- Show answer
+> **Answer: B. Semilobar holoprosencephaly**
+>
 > Semilobar holoprosencephaly. The interhemispheric fissure is seen posteriorly with partial fusion of the thalami. The septum pellucidum is absent and >50% of frontal lobes are not separated.
 >
 > ![[CR NEURO 3-4 ans.jpg]]
@@ -70,7 +72,9 @@ questions: 56
 > - **C.** Schizencephaly
 > - **D.** Dyke-Davidoff-Masson syndrome
 
-> [!success]- Answer A: B. Hemimegalencephaly
+> [!success]- Show answer (part A)
+> **Answer: B. Hemimegalencephaly**
+>
 > Hemimegalencephaly. There is enlargement of the right cerebral hemisphere with a dysmorphic right lateral ventricle and areas of abnormal cortical thickening and gyral pattern.
 
 > [!question] Part B
@@ -81,7 +85,9 @@ questions: 56
 > - **C.** Absence of cortical gyration
 > - **D.** Small ipsilateral ventricle
 
-> [!success]- Answer B: B. Hamartomatous overgrowth
+> [!success]- Show answer (part B)
+> **Answer: B. Hamartomatous overgrowth**
+>
 > Hamartomatous overgrowth. Hamartomatous overgrowth of one hemisphere or part of it with associated neuronal migration anomalies are characteristic abnormalities seen with this disorder. Cerebral hemiatrophy is seen with Dyke-Davidoff-Masson syndrome. Absence of cortical gyration is seen with lissencephaly (smooth cortical surface). This disorder can have enlargement of ipsilateral ventricle; however, some cases may show smaller ipsilateral ventricle.
 >
 > ![[CR NEURO 3-6b ans.jpg]]
@@ -117,7 +123,9 @@ questions: 56
 > - **C.** Formation of a cerebellar cleft
 > - **D.** Formation of a retrocerebellar cyst
 
-> [!success]- Answer A: A. Aplasia or hypoplasia of the cerebellar vermis
+> [!success]- Show answer (part A)
+> **Answer: A. Aplasia or hypoplasia of the cerebellar vermis**
+>
 > Aplasia or hypoplasia of the cerebellar vermis. This image shows wide opening of the fourth ventricle and absence of a cerebellar vermis. This appearance is characteristic of Dandy-Walker malformation.
 
 > [!question] Part B
@@ -128,7 +136,9 @@ questions: 56
 > - **C.** Craniofacial anomalies
 > - **D.** Macrocephaly
 
-> [!success]- Answer B: D. Macrocephaly
+> [!success]- Show answer (part B)
+> **Answer: D. Macrocephaly**
+>
 > Macrocephaly. Macrocephaly is the most common clinical feature associated with Dandy-Walker malformation present in >90% of infants with this condition.
 >
 > ![[CR NEURO 3-7b ans.jpg]]
@@ -158,7 +168,9 @@ questions: 56
 > - **C.** Subcortical band heterotopia
 > - **D.** Bifrontal focal cortical dysplasia
 
-> [!success]- Answer: C. Subcortical band heterotopia
+> [!success]- Show answer
+> **Answer: C. Subcortical band heterotopia**
+>
 > Subcortical band heterotopia.
 >
 > ![[CR NEURO 3-8 ans.jpg]]
@@ -194,7 +206,9 @@ questions: 56
 > - **C.** Closed-lip schizencephaly
 > - **D.** Cystic encephalomalacia
 
-> [!success]- Answer A: B. Open-lip schizencephaly
+> [!success]- Show answer (part A)
+> **Answer: B. Open-lip schizencephaly**
+>
 > Open-lip schizencephaly.
 
 > [!question] Part B
@@ -207,7 +221,9 @@ questions: 56
 > - **C.** Cleft without ependymal communication
 > - **D.** Presence of a cyst wall
 
-> [!success]- Answer B: A. Cleft lined by gray matter
+> [!success]- Show answer (part B)
+> **Answer: A. Cleft lined by gray matter**
+>
 > Cleft lined by gray matter. It is a key feature for diagnosis.
 >
 > ![[CR NEURO 3-9b ans.jpg]]
@@ -235,7 +251,9 @@ questions: 56
 > - **C.** White matter lining the cyst wall
 > - **D.** Scalloping of the calvarium
 
-> [!success]- Answer A: C. White matter lining the cyst wall
+> [!success]- Show answer (part A)
+> **Answer: C. White matter lining the cyst wall**
+>
 > White matter lining the cyst wall. The white matter lining is typically seen with porencephalic cyst as in this case, distinguishing it from schizencephaly.
 
 > [!question] Part B
@@ -246,7 +264,9 @@ questions: 56
 > - **C.** Closed-lip schizencephaly
 > - **D.** Hydranencephaly
 
-> [!success]- Answer B: A. Porencephalic cyst
+> [!success]- Show answer (part B)
+> **Answer: A. Porencephalic cyst**
+>
 > Porencephalic cyst. The lack of gray matter lining the cyst wall differentiates this from schizencephaly. Hydranencephaly on the other hand is much more severe with profound loss of brain tissue and a large fluid-filled cavity.
 >
 > ![[CR NEURO 3-10b ans.jpg]]
@@ -292,7 +312,9 @@ questions: 56
 > - **C.** Colpocephaly
 > - **D.** Tuberous sclerosis
 
-> [!success]- Answer A: B. Periventricular leukomalacia
+> [!success]- Show answer (part A)
+> **Answer: B. Periventricular leukomalacia**
+>
 > Periventricular leukomalacia.
 
 > [!question] Part B
@@ -303,7 +325,9 @@ questions: 56
 > - **C.** Antenatal CMV exposure
 > - **D.** Gestational diabetes
 
-> [!success]- Answer B: A. Hypoxic–ischemic white matter injury
+> [!success]- Show answer (part B)
+> **Answer: A. Hypoxic–ischemic white matter injury**
+>
 > Hypoxic–ischemic white matter injury.
 >
 > ![[CR NEURO 3-12b ans.jpg]]
@@ -343,7 +367,9 @@ questions: 56
 > - **C.** Agenesis of the corpus callosum
 > - **D.** Communicating hydrocephalus
 
-> [!success]- Answer A: C. Agenesis of the corpus callosum
+> [!success]- Show answer (part A)
+> **Answer: C. Agenesis of the corpus callosum**
+>
 > Agenesis of the corpus callosum. The images demonstrate classic imaging findings of agenesis of the corpus callosum (ACC).
 
 > [!question] Part B
@@ -354,7 +380,9 @@ questions: 56
 > - **C.** Easily diagnosed with prenatal US.
 > - **D.** Accurately diagnosed with fetal MRI at 17 weeks of gestation.
 
-> [!success]- Answer B: A. Highly associated with other CNS anomalies.
+> [!success]- Show answer (part B)
+> **Answer: A. Highly associated with other CNS anomalies.**
+>
 > Highly associated with other CNS anomalies.
 >
 > ![[CR NEURO 3-15b ans.jpg]]
@@ -396,7 +424,9 @@ questions: 56
 > - **C.** Rhombencephalosynapsis
 > - **D.** Joubert syndrome
 
-> [!success]- Answer A: D. Joubert syndrome
+> [!success]- Show answer (part A)
+> **Answer: D. Joubert syndrome**
+>
 > Joubert syndrome. The images demonstrate classic imaging findings of Joubert syndrome and related disorders.
 
 > [!question] Part B
@@ -407,7 +437,9 @@ questions: 56
 > - **C.** Results from lack of decussation of inferior cerebellar peduncles
 > - **D.** Describes the morphology of the cerebellar vermis
 
-> [!success]- Answer B: B. A sign predictive of hypotonia, ataxia, and developmental delay
+> [!success]- Show answer (part B)
+> **Answer: B. A sign predictive of hypotonia, ataxia, and developmental delay**
+>
 > A sign predictive of hypotonia, ataxia, and developmental delay. The imaging finding is characteristic of Joubert syndrome but can also be seen with other disorders such as oral–facial–digital syndrome type VI, COACH syndrome, and Dekaban-Arima syndrome; therefore, it is not specific. Patients typically present with hypotonia, ataxia, and developmental delay. The molar tooth appearance results from absence of decussation of the superior cerebellar peduncles. The cerebellar vermis is hypoplastic.
 >
 > ![[CR NEURO 3-17b ans.jpg]]
@@ -441,7 +473,9 @@ questions: 56
 > - **C.** Focal cortical dysplasia
 > - **D.** Subcortical gray matter heterotopia
 
-> [!success]- Answer A: B. Lissencephaly
+> [!success]- Show answer (part A)
+> **Answer: B. Lissencephaly**
+>
 > Lissencephaly. Smooth thick cortex is the typical imaging appearance for lissencephaly.
 
 > [!question] Part B
@@ -452,7 +486,9 @@ questions: 56
 > - **C.** The other associated anomalies
 > - **D.** The severity of clinical phenotype
 
-> [!success]- Answer B: B. The predilection for lobes involved
+> [!success]- Show answer (part B)
+> **Answer: B. The predilection for lobes involved**
+>
 > The predilection for lobes involved.
 >
 > ![[CR NEURO 3-18b ans.jpg]]
@@ -492,7 +528,9 @@ questions: 56
 > - **C.** Septooptic dysplasia
 > - **D.** Pituitary stalk interruption syndrome
 
-> [!success]- Answer A: C. Septooptic dysplasia
+> [!success]- Show answer (part A)
+> **Answer: C. Septooptic dysplasia**
+>
 > Septooptic dysplasia. The images demonstrate findings of septooptic dysplasia (SOD).
 
 > [!question] Part B
@@ -503,7 +541,9 @@ questions: 56
 > - **C.** Schizencephaly
 > - **D.** Polymicrogyria
 
-> [!success]- Answer B: C. Schizencephaly
+> [!success]- Show answer (part B)
+> **Answer: C. Schizencephaly**
+>
 > Schizencephaly.
 >
 > ![[CR NEURO 3-20b ans.jpg]]
@@ -541,7 +581,9 @@ questions: 56
 > - **C.** Coronal suture
 > - **D.** Metopic suture
 
-> [!success]- Answer A: D. Metopic suture
+> [!success]- Show answer (part A)
+> **Answer: D. Metopic suture**
+>
 > Metopic suture. The image demonstrates keel-like appearance or trigonocephaly. This is the classic appearance for metopic synostosis.
 
 > [!question] Part B
@@ -556,7 +598,9 @@ questions: 56
 > - **C.** Trigonocephaly
 > - **D.** Cloverleaf skull
 
-> [!success]- Answer B: A. Brachycephaly
+> [!success]- Show answer (part B)
+> **Answer: A. Brachycephaly**
+>
 > Brachycephaly. The image shows bicoronal suture synostosis. This typically results in increased transverse dimension of the skull (brachycephaly).
 >
 > ![[CR NEURO 3-21b ans.jpg]]
@@ -598,7 +642,9 @@ questions: 56
 > - **C.** Cephalohematoma
 > - **D.** Sinus pericranii
 
-> [!success]- Answer: C. Cephalohematoma
+> [!success]- Show answer
+> **Answer: C. Cephalohematoma**
+>
 > Cephalohematoma. Typical appearance limited by suture lines. Signal characteristics are that of late subacute blood and not that of CSF (option A) or venous structure (option D). This is an extracranial finding and not in epidural intracranial location (option B).
 >
 > ![[CR NEURO 4-12 ans.jpg]]
@@ -644,7 +690,9 @@ questions: 56
 > - **C.** Findings are suggestive of but not diagnostic for NF2.
 > - **D.** Findings are diagnostic for NF2.
 
-> [!success]- Answer A: D. Findings are diagnostic for NF2.
+> [!success]- Show answer (part A)
+> **Answer: D. Findings are diagnostic for NF2.**
+>
 > Findings are diagnostic for NF2. Neurofibromatosis 2. There are bilateral vestibular schwannomas meeting diagnostic criteria for NF2.
 
 > [!question] Part B
@@ -655,7 +703,9 @@ questions: 56
 > - **C.** 22
 > - **D.** Mitochondrial mutation
 
-> [!success]- Answer B: C. 22
+> [!success]- Show answer (part B)
+> **Answer: C. 22**
+>
 > 22. The mutation for NF2 is on chromosome 22. VHL mutation is on chromosome 3. NF1 mutation is on chromosome 17.
 >
 > ![[CR NEURO 6-11b ans.jpg]]
@@ -689,7 +739,9 @@ questions: 56
 > - **C.** TORCH infection
 > - **D.** Neurofibromatosis 1
 
-> [!success]- Answer A: B. Tuberous sclerosis
+> [!success]- Show answer (part A)
+> **Answer: B. Tuberous sclerosis**
+>
 > Tuberous sclerosis. The imaging findings of multiple cortical tubers, subependymal nodules, and an enhancing mass at the level of the foramen of Monroe concerning for SEGA are classic for tuberous sclerosis.
 
 > [!question] Part B
@@ -700,7 +752,9 @@ questions: 56
 > - **C.** Avid enhancement
 > - **D.** Calcifications
 
-> [!success]- Answer B: A. Serially growing mass or mass >1 cm in size
+> [!success]- Show answer (part B)
+> **Answer: A. Serially growing mass or mass >1 cm in size**
+>
 > Serially growing mass or mass >1 cm in size.
 >
 > ![[CR NEURO 6-12b ans.jpg]]
@@ -736,7 +790,9 @@ questions: 56
 > - **C.** MRI of the brain with contrast
 > - **D.** Dedicated cerebral angiogram
 
-> [!success]- Answer A: C. MRI of the brain with contrast
+> [!success]- Show answer (part A)
+> **Answer: C. MRI of the brain with contrast**
+>
 > MRI of the brain with contrast. CT shows right parietal gyral calcification suggestive of Sturge-Weber. MRI with contrast is the next best step.
 
 > [!question] Part B
@@ -749,7 +805,9 @@ questions: 56
 > - **C.** Arteriovenous malformation
 > - **D.** Meningitis
 
-> [!success]- Answer B: A. Encephalotrigeminal angiomatosis
+> [!success]- Show answer (part B)
+> **Answer: A. Encephalotrigeminal angiomatosis**
+>
 > Encephalotrigeminal angiomatosis. Another name for Sturge-Weber Syndrome is encephalotrigeminal angiomatosis.
 >
 > ![[CR NEURO 6-15b ans.jpg]]
@@ -787,7 +845,9 @@ questions: 56
 > - **C.** Low lying cerebellar tonsils
 > - **D.** Dandy walker malformation
 
-> [!success]- Answer: B. Chiari 2 malformation
+> [!success]- Show answer
+> **Answer: B. Chiari 2 malformation**
+>
 > Chiari 2 malformation.
 >
 > ![[CR NEURO 12-6 ans.jpg]]
@@ -823,7 +883,9 @@ questions: 56
 > - **C.** Agenesis of the corpus callosum
 > - **D.** Septo-optic dysplasia
 
-> [!success]- Answer: C. Agenesis of the corpus callosum
+> [!success]- Show answer
+> **Answer: C. Agenesis of the corpus callosum**
+>
 > The neonatal head ultrasound images demonstrate an echogenic midline mass superior to the third ventricle. There is dilation of the lateral ventricles, colpocephaly, and absence of the corpus callosum. Agenesis of the corpus callosum (ACC) is the most common developmental abnormality, resulting from failure of commissuration and can occur for a number of reasons including genetic, metabolic, or vascular abnormalities, but in most cases, the cause is not found. The term “ACC” implies that the entire structure has failed to form, but in other fetuses, the corpus callosum may fail to form in part leading to the term “hypoplasia of the corpus callosum.” In the context of the detection of antenatal malformations, ACC is much more common than hypoplasia of the corpus callosum.
 >
 > Imaging findings often include ventriculomegaly, colpocephaly (dilation of the trigones and occipital horns), and absent cavum septum pellucidum. In the sagittal plane, there is a radial, spoke-wheel, or sunray appearance of the gyri from the expected location of the corpus callosum. The echogenic midline mass in this case is consistent with an interhemispheric lipoma. Half of all midline intracranial lipomas are associated with ACC.
@@ -851,7 +913,9 @@ questions: 56
 > - **C.** Lissencephaly
 > - **D.** Gray matter heterotopia
 
-> [!success]- Answer: D. Gray matter heterotopia
+> [!success]- Show answer
+> **Answer: D. Gray matter heterotopia**
+>
 > Brain MRI images demonstrate right open lip schizencephaly with a cleft of CSF extending from the pial margin of the right frontoparietal lobe to the ependymal margin of the right lateral ventricle. This schizencephaly cleft is lined by polymicrogyria. Schizencephaly is a rare cortical malformation that manifests as a gray matter–lined cleft extending from the ependyma to the pia mater. This malformation is thought to be a result of an acquired in utero insult affecting the germinal zone prior to neuronal migration.
 >
 > There are two types of schizencephaly: type 1 or open lip and type 2 or closed lip. Closed-lip MRI findings include irregular tract of gray matter extending from cortical surface to ventricle. The gray matter lining can appear dysplastic (lumpy/bumpy on margin of cleft or at gray–white interface). Open lip can appear wide and wedge shaped or with nearly parallel walls. The gray matter lining cleft may be harder to discern than in closed lip. The most common signs/symptoms include seizures (more common with unilateral clefts), mild motor deficit (“congenital” hemiparesis), developmental delay, paresis, microcephaly, and spasticity.
@@ -887,7 +951,9 @@ questions: 56
 > - **C.** Lobar
 > - **D.** Septo-optic dysplasia
 
-> [!success]- Answer: A. Alobar
+> [!success]- Show answer
+> **Answer: A. Alobar**
+>
 > Head ultrasound and brain MRI demonstrate a monoventricle, large dorsal cyst, fused thalami, and fused anterior cerebral mantle. Alobar holoprosencephaly is the most severe form of holoprosencephaly and consists of complete lack of separation of the cerebral hemispheres with a large posterior monoventricle. Single midline structures such as the falx, interhemispheric fissure, septum pellucidum, and corpus callosum are absent, whereas paired midline structures are fused, including the thalami and basal ganglia. Affected patients suffer from dysmorphic facies, microcephaly, seizures, and developmental delay.
 >
 > ![[PEDS Blumer1e-ch005-unimage046.jpg]]
@@ -927,7 +993,9 @@ questions: 56
 > - **C.** Anterior communicating artery aneurysm
 > - **D.** Craniopharyngioma
 
-> [!success]- Answer: D. Craniopharyngioma
+> [!success]- Show answer
+> **Answer: D. Craniopharyngioma**
+>
 > On CT, there is a mildly hypodense nonenhancing sellar and suprasellar lesion. The sellar component of this mass has associated calcification. MRI demonstrates a T1/T2 hyperintense cystic-appearing sellar and suprasellar mass with peripheral enhancement. There is GRE hypointensity within the sellar component. The lesion causes deformity and displacement upon the optic apparatus. Craniopharyngioma is the most common suprasellar mass in children. Craniopharyngiomas arise from the metaplastic squamous epithelial rests along the hypophysis. They are more common in males. The vast majority arise within the suprasellar cistern; however, they may arise within the sella turcica and occasionally the third ventricle. There is a bimodal age distribution with children between the ages of 5 and 10 exhibiting the adamantinomatous type and second peak in the fifth and sixth decade. Clinical presentation includes visual disturbances related to compression of the optic chiasm, pituitary hypofunction related to compression of the gland or hypothalamus, and/or symptoms of increased intracranial pressure.
 >
 > Imaging findings typically include a cystic or solid and cyst mass. Approximately 80% to 90% of all craniopharyngiomas have a cystic component. Smaller lesions may be purely solid. The vast majority have calcification and enhance after administration of IV contrast. Rim enhancement may be seen around the cystic portions of these tumors, and the solid portions typically demonstrate more avid, solid enhancement. The cystic component is frequently hyperintense on T2 and may be hypointense, isointense, or hyperintense on T1.
@@ -959,7 +1027,9 @@ questions: 56
 > - **C.** Langerhans cell histiocytosis
 > - **D.** Germinoma
 
-> [!success]- Answer: B. Hypothalamic hamartoma
+> [!success]- Show answer
+> **Answer: B. Hypothalamic hamartoma**
+>
 > There is a nonenhancing mass associated with the tuber cinereum. The pituitary stalk and posterior pituitary bright spot are present. This case illustrates the characteristic appearance of a hamartoma of the tuber cinereum. The mass is isointense to gray matter on T1 imaging and sits just anterior to the mammary bodies at the level of the floor of the third ventricle.
 >
 > Hamartomas are benign nonneoplastic lesions that are likely congenital in origin. Many are symptomatic, but symptoms may be more common in children and typically include gelastic seizures, “fits of laughter,” and precocious puberty. Knowledge of this lesion and its radiologic and clinical presentations usually allows the diagnosis to be established in most cases. Atypical imaging findings including marked hyperintensity on T2 or lesion larger than 1.5 cm raise the possibility of hypothalamic glioma.
@@ -989,7 +1059,9 @@ questions: 56
 > - **C.** Meningioma
 > - **D.** Ependymoma
 
-> [!success]- Answer: A. Pineoblastoma
+> [!success]- Show answer
+> **Answer: A. Pineoblastoma**
+>
 > MR imaging demonstrates a lobulated mixed cystic and solid enhancing pineal region mass, isointense to gray matter on T2 and T1 images, and containing several small internal foci of GRE hypointensity. There is extension to the left splenium of the corpus callosum and possible involvement of the midbrain. There is associated expansion of the third and lateral ventricles as well as periventricular T2 hyperintensity, consistent with moderate hydrocephalus. There is mild downward displacement of the cerebellar tonsils.
 >
 > Tumors of pineal cell origin (pineoblastoma and pineocytoma) comprise only 15% of pineal region masses. Unlike germ cell tumors, which show a marked predilection in males, tumors of pineal cell origin occur equally among men and woman. Tumors of pineal origin frequently calcify. Calcification of the pineal gland in a child under 7 years of age should raise suspicion of tumor. After 7 years of age, the pineal gland begins to show calcification, which increases with age. Parinaud syndrome is a cluster of abnormalities of eye movement and pupil dysfunction with paralysis of upward gaze (downward gaze is usually preserved). This syndrome is associated with young patients with brain tumors in the pineal gland or midbrain.
@@ -1013,7 +1085,9 @@ questions: 56
 > - **C.** Gynecomastia
 > - **D.** Seborrheic dermatitis
 
-> [!success]- Answer: B. Parinaud syndrome
+> [!success]- Show answer
+> **Answer: B. Parinaud syndrome**
+>
 > Parinaud syndrome is a cluster of abnormalities of eye movement and pupil dysfunction with paralysis of upward gaze (downward gaze is usually preserved). This syndrome is associated with young patients with brain tumors in the pineal gland or midbrain.
 
 - [ ] Done
@@ -1040,7 +1114,9 @@ questions: 56
 > - **C.** Meningioma
 > - **D.** Dermoid cyst
 
-> [!success]- Answer: B. Pilocytic astrocytoma
+> [!success]- Show answer
+> **Answer: B. Pilocytic astrocytoma**
+>
 > On MRI, there is a large, round right cerebellar mass with T2 hyperintensity, internal mural nodules, and peripheral contrast enhancement. There is mass effect on the fourth ventricle and left midline shift. Astrocytomas are the most common brain tumors of childhood with 60% occurring in the posterior fossa (40% in the cerebellum, 20% in the brain stem). Most of them are juvenile pilocytic astrocytomas (JPA), which are WHO grade 1 benign tumors. Differential diagnosis of cystic cerebellar masses includes hemangioblastomas, which have similar appearance to JPA. These are more common in young adults and children and are usually part of von Hippel-Lindau disease. Medulloblastoma and ependymomas usually have a shorter clinical history. They are typically centered on the fourth ventricle, isodense or hyperdense on nonenhanced CT, and characteristically not cystic. However, purely solid JPAs do occur.
 >
 > As a rule, JPAs arise from the midline and can extend into the cerebellar hemispheres. Most are large at presentation (>5 cm). The tumor usually consists of a cyst with a solid nodule within the cyst wall. The cyst is most typically adjacent to the tumor (no peripheral enhancement), but in 40%, it may develop within it as a cyst-like necrotic center (peripheral enhancement). The frequency of JPA is equal in boys and girls usually occurring between birth and 9 years of age. The symptoms (headaches, early morning vomiting, ataxia) develop gradually over several months to become persistent and acute.
@@ -1078,7 +1154,9 @@ questions: 56
 > - **C.** Pilocystic astrocytoma
 > - **D.** Hemangioblastoma
 
-> [!success]- Answer: B. Medulloblastoma
+> [!success]- Show answer
+> **Answer: B. Medulloblastoma**
+>
 > On CT, there is a heterogeneous soft tissue mass centered at the fourth ventricle with foci of internal calcification. There is lateral and third ventriculomegaly. On MRI, there is an enhancing mass within the posterior fossa in the midline. The mass has restricted diffusion indicating that the mass is densely cellular. There is also GRE susceptibility, which indicates a component of hemorrhage or mineralization. There is extension of the mass out the left foramen of Luschka. There is mass effect on the fourth ventricle causing enlargement of the lateral ventricles. There is also periventricular edema. The major differential diagnostic consideration of a midline posterior fossa mass in children is a fourth ventricular ependymoma. These typically expand rather than compress the fourth ventricle. Less commonly, cerebellar astrocytomas may occur in the midline; however, they are typically hemispheric lesions.
 >
 > Medulloblastoma comprise up to one-third of all pediatric posterior fossa tumors. They occur more commonly in boys and arise from the medullary velum of the fourth ventricle from primitive neuroectoderm. In children, they are typically midline masses associated with the inferior vermis. Subarachnoid seeding of the leptomeninges is very common at presentation; therefore, screening of the spine is recommended to exclude spread. On unenhanced CT, medulloblastomas are typically hyperdense relative to brain parenchyma because of their dense cellularity. Calcification, cystic change and/or hemorrhage may be present in up to 10% to 20% of lesions. On MRI, most medulloblastomas are mildly hypointense to brain parenchyma on T1 and vary in signal intensity on T2 images. These masses avidly enhance after contrast administration. As CSF seeding is common at presentation, imaging with contrast of the whole neuraxis is recommended to identify drop metastases and leptomeningeal spread. Although rare, extraneural spread is reported. Treatment typically consists of surgical resection, radiation therapy, and chemotherapy, with the prognosis strongly influenced by surgical resection, presence of CSF metastases at the time of diagnosis, and expression of the c-erbB-2 (HER2/neu) oncogene.
@@ -1100,7 +1178,9 @@ questions: 56
 > - **C.** Chemotherapy
 > - **D.** Surgical resection
 
-> [!success]- Answer: A. Spine imaging to exclude drop metastases
+> [!success]- Show answer
+> **Answer: A. Spine imaging to exclude drop metastases**
+>
 > Spine imaging to exclude drop metastases. CSF seeding is common in the setting of medulloblastoma therefore imaging with contrast of the whole neuraxis is recommended to identify drop metastases and leptomeningeal spread.
 
 - [ ] Done
@@ -1127,7 +1207,9 @@ questions: 56
 > - **C.** Dandy-Walker malformation
 > - **D.** Subarachnoid cyst
 
-> [!success]- Answer: C. Dandy-Walker malformation
+> [!success]- Show answer
+> **Answer: C. Dandy-Walker malformation**
+>
 > Fetal MRI demonstrates bilateral ventriculomegaly. The septum pellucidum is absent. There is a small and upward tilted vermis and large posterior fossa CSF intensity space, which is continuous with the fourth ventricle. Postnatal MRI demonstrates marked lateral ventriculomegaly with moderate third ventricular enlargement and a large posterior fossa cyst. There is partial agenesis of the cerebellar vermis with upward tilted vermian remnant. There are bilateral small cerebellar hemispheres.
 >
 > The Dandy-Walker complex (which includes Dandy-Walker malformation [DWM] and its variants) is a congenital anomaly believed to be related to an in utero insult to the fourth ventricle leading to complete or partial outflow obstruction of CSF. As a result, there is cyst-like dilation of the fourth ventricle, which protrudes up between the cerebellar hemispheres to prevent their fusion, and there is incomplete formation of all or part of the inferior vermis. DWMs are associated with hydrocephalus in 75% of cases. In addition, a significant number of patients are associated with supratentorial anomalies including dysgenesis of the corpus callosum, migrational anomalies, and encephaloceles. The radiologic hallmark of DWM is communication of a retrocerebellar cyst with the fourth ventricle.
@@ -1153,7 +1235,9 @@ questions: 56
 > - **C.** Mega cisterna magna
 > - **D.** Joubert syndrome
 
-> [!success]- Answer: D. Joubert syndrome
+> [!success]- Show answer
+> **Answer: D. Joubert syndrome**
+>
 > MRI demonstrates a hypoplastic superior cerebellar vermis and dysplastic inferior cerebellar vermis. There is a dysmorphic fourth ventricle, which has “batwing” appearance. There is a hypoplastic cerebellar vermis with hypoplasia of the superior cerebellar peduncle resembling the “molar tooth sign” in the midbrain. There is an elongated and thinned superior cerebellar peduncle and interpeduncular fossa. The size of the brainstem is smaller than the normal appearance. There is a retrocerebellar mega cisterna magna with supracerebellar extension. There is partial agenesis of the septum pellucidum.
 >
 > Joubert syndrome (JS) is a very rare, autosomal recessive condition. It is characterized by agenesis of cerebellar vermis, abnormal eye movements with nystagmus, episodes of hyperpnea and apnea, delayed generalized motor development, retinal coloboma and dystrophy, and, sometimes, multicystic kidney disease. A spectrum of cerebellar developmental anomalies are categorized into compete or incomplete cerebellar agenesis, medial aplasia/hypoplasia, and lateral aplasia/hypoplasia. These anomalies in cerebellar development may result in prominent CSF spaces or CSF collections/cystic dilation of the fourth ventricle (giant cisterna magna, Dandy-Walker malformations) in the posterior fossa. The predominant abnormality in Joubert syndrome is aplasia or hypoplasia of the vermis, particularly the superior portion. These patients have dysplastic cerebellar tissue including heterotopic and dysplastic cerebellar nuclei; abnormal development of the inferior olivary nuclei; and incomplete formation of the pyramidal decussation. It is an autosomal recessive disorder.
@@ -1189,7 +1273,9 @@ questions: 56
 > - **C.** Lobar holoprosencephaly
 > - **D.** Septo-optic dysplasia
 
-> [!success]- Answer: D. Septo-optic dysplasia
+> [!success]- Show answer
+> **Answer: D. Septo-optic dysplasia**
+>
 > There is an absent septum pellucidum and dysmorphic appearance of the lateral ventricles. The corpus callosum is present but is dysmorphic. Right cerebral gray matter–lined cleft extending to the right lateral ventricle, compatible with closed-lip schizencephaly. There is extensive polymicrogyria in the left parietal occipital lobe and right occipital, parietal, and temporal lobes. The cerebellar vermis appears small and dysplastic. The optic nerves and chiasm appear small.
 >
 > Septo-optic dysplasia (SOD), also known as de Morsier syndrome, is a condition characterized by optic nerve hypoplasia and absence of septum pellucidum and, in two-thirds of patients, hypothalamic–pituitary dysfunction. It is best thought of as being part of the holoprosencephaly spectrum. Clinical presentation of septo-optic dysplasia is varied and mostly dependent of whether or not it is associated with schizencephaly (~50% of cases). This association is used to define two forms of the condition:
@@ -1215,7 +1301,9 @@ questions: 56
 > - **C.** Neurofibromatosis type 2
 > - **D.** Neurofibromatosis type 1
 
-> [!success]- Answer: B. Tuberous sclerosis
+> [!success]- Show answer
+> **Answer: B. Tuberous sclerosis**
+>
 > There are multiple calcified subependymal nodules and cortical thickening in all lobes of the brain. There are enhancing tubers in the left frontal lobe. There are enhancing subependymal nodules at the right foramen of Monro. Tuberous sclerosis was classically described as presenting in childhood with a triad (Vogt triad) of:
 >
 > Tuberous sclerosis has a significant number of manifestations, involving many organ systems. The most common manifestations are:
@@ -1241,7 +1329,9 @@ questions: 56
 > - **C.** Cardiovascular
 > - **D.** Pulmonary
 
-> [!success]- Answer: A. Genitourinary
+> [!success]- Show answer
+> **Answer: A. Genitourinary**
+>
 > Genitourinary. After the neurological manifestations of TS, renal manifestations are the second most common clinical feature; four types of lesions can occur: autosomal dominant polycystic kidney disease lesions, isolated renal cyst(s), angiomyolipomas (AMLs), and renal cell carcinomas.
 
 - [ ] Done
@@ -1266,7 +1356,9 @@ questions: 56
 > - **B.** Chiari II malformation
 > - **C.** Down syndrome
 
-> [!success]- Answer: C. Down syndrome
+> [!success]- Show answer
+> **Answer: C. Down syndrome**
+>
 > Aqueductal stenosis. Head ultrasound demonstrates that the lateral ventricles are moderately enlarged and very little extra-axial fluid is seen. The fourth ventricle is decompressed. Brain MRI demonstrates moderate to marked ventriculomegaly with enlargement of the lateral and third ventricles. The fourth ventricle is normal in size. The cerebral aqueduct is incompletely visualized and appears narrow. Aqueductal stenosis (AS) is the most common cause of congenital obstructive hydrocephalus but can also be seen in adults as an acquired abnormality. Antenatal ultrasound can show features of fetal hydrocephalus with a near-normal posterior fossa. There can be secondary thinning of the cortical mantle as well as secondary macrocephaly. MRI demonstrates enlargement of the lateral and third ventricles. The aqueduct may show narrowing and funnelling superiorly. The fourth ventricle is classically not dilated. One must exclude causes of secondary obstruction such as aqueductal or tectal plate tumor. An MRI CSF flow study is helpful, and the absence of a flow void signal intensity on sagittal T2 images at the aqueductal level has been suggested as a sign of aqueductal stenosis.
 >
 > > [!quote]- References
@@ -1298,7 +1390,9 @@ questions: 56
 > - **C.** Juvenile pilocytic astrocytoma
 > - **D.** Metastatic neuroblastoma
 
-> [!success]- Answer: A. Choroid plexus papilloma
+> [!success]- Show answer
+> **Answer: A. Choroid plexus papilloma**
+>
 > MRI images demonstrate a mass in the caudal aspect of the fourth ventricle. This rounded mass has high T1 signal, isointense T2 signal, areas of low signal on GRE, and homogeneous enhancement. Differential consideration for a mass centered in the fourth ventricle include:
 >
 > ![[PEDS Blumer-ch005-untbl001.jpg]]
@@ -1332,7 +1426,9 @@ questions: 56
 > - **C.** Myelodysplasia
 > - **D.** Craniosynostosis
 
-> [!success]- Answer: D. Craniosynostosis
+> [!success]- Show answer
+> **Answer: D. Craniosynostosis**
+>
 > There is mid to posterior sagittal synostosis as well as synostosis of the right lambdoid suture resulting in some scaphocephaly and asymmetric posterior brachycephaly. There is also likely synostosis of the transverse occipital suture/synchondrosis between the occipital portion of the basiocciput and the squamosal occipital bone. Craniostenosis or craniosynostosis refers to premature closure of one or more of the cranial sutures. Isolated premature closure of the sagittal suture is most common. Unilateral or bilateral premature closure of the coronal suture is the next most common followed by premature of the metopic suture. Depending on which suture prematurely fuses, there are characteristic deformities of the skull and orbits. For example, premature closure of the sagittal suture results in limited transverse growth of the skull, namely, dolichocephaly or scaphocephaly, which is an increased anterior–posterior dimension. Plagiocephaly refers to premature closure of a single coronal or lambdoid suture. In the majority of cases, plagiocephaly is seen with closure of a single coronal suture, resulting in elevation of the lesser wing of the sphenoid bone leading to the “harlequin” appearance of the orbit.
 >
 > Craniosynostosis is usually an isolated abnormality although it can be associated with a variety of syndromes. Such conditions include Apert syndrome, hypophosphatasia, Crouzon disease (craniofacial dysostosis), and Treacher Collins syndrome (mandibulofacial dysostosis).
@@ -1356,7 +1452,9 @@ questions: 56
 > - **C.** Langerhans cell histiocytosis
 > - **D.** ADEM
 
-> [!success]- Answer: B. Epidural hematoma
+> [!success]- Show answer
+> **Answer: B. Epidural hematoma**
+>
 > There is an 11-mm-wide crescent-shaped hyperdense extra-axial hematoma overlying the left posterior convexity parietal region. Extradural hematoma (EDH), also known as an epidural hematoma, is a collection of blood that forms between the inner surface of the skull and outer layer of the dura, which is called the periosteal layer. They are commonly associated with a history of trauma and associated skull fracture. The source of bleeding is usually a torn meningeal artery (most commonly, the middle meningeal artery). EDHs are typically biconvex in shape and can cause a mass effect with herniation. They are usually limited by cranial sutures, but not by venous sinuses. Both CT and MRI are suitable to evaluate EDHs. When the blood clot is evacuated promptly (or treated conservatively when small), the prognosis of EDHs is generally good.
 >
 > > [!quote]- References
@@ -1392,7 +1490,9 @@ questions: 56
 > - **C.** Trilateral retinoblastoma
 > - **D.** Vein of Galen aneurysmal malformation
 
-> [!success]- Answer: D. Vein of Galen aneurysmal malformation
+> [!success]- Show answer
+> **Answer: D. Vein of Galen aneurysmal malformation**
+>
 > US demonstrates an anechoic, vascular structure at the level of the tentorium with mild mass effect on the right lateral ventricle. MRI and MRA demonstrate prominent galenic/transfalcine perimesencephalic vein with associated hypogenesis of the corpus callosum posteriorly. Vein of Galen aneurysmal malformations (VGAM), probably better termed as median prosencephalic arteriovenous fistula, are uncommon intracranial anomalies that tend to present dramatically during early childhood with features of a left-to-right shunt and high-output cardiac failure. These malformations account for <1% to 2% of all intracranial vascular malformations but are the cause of 30% of cerebral vascular malformations presenting in the pediatric age group. It is also the most common antenatally diagnosed intracranial vascular malformation. There may be an increased male predilection.
 >
 > > [!quote]- References
@@ -1426,7 +1526,9 @@ questions: 56
 > - **C.** Congenital aqueductal stenosis
 > - **D.** Sturge-Weber syndrome
 
-> [!success]- Answer: A. Cytomegalovirus (CMV) infection
+> [!success]- Show answer
+> **Answer: A. Cytomegalovirus (CMV) infection**
+>
 > US demonstrates bilateral ventriculomegaly, bilateral periventricular hyperechogenicity with shadowing consistent with calcification, and bilateral complex but predominantly cystic changes in both germinal matrices consistent with subacute hemorrhage. The lenticulostriate arteries are hyperechogenic consistent with vasculopathy. MRI demonstrates moderate dysmorphic ventriculomegaly, periventricular calcifications, and subependymal cysts, including prominent bilateral subependymal cysts near the foramen of Monro. Abnormal gyration pattern with bilateral polymicrogyria as well as frontal predominant undersulcation.
 >
 > Congenital cytomegalovirus infection results from intrauterine fetal infection by cytomegalovirus (CMV). CMV is the most common cause of intrauterine infection and most common cause of congenital infective and brain damage. Antibodies to CMV are seen in 30% to 60% of pregnant women, but only 2.5% have a primary infection during pregnancy, and this can result in fetal infection in approximately 30% of cases. The vast majority (90%) of infected babies are asymptomatic at birth, but some may go on to develop symptoms after 6 to 9 months.
@@ -1460,7 +1562,9 @@ questions: 56
 > - **C.** Congenital syphilis
 > - **D.** Hemophilia
 
-> [!success]- Answer: A. Nonaccidental trauma (child abuse)
+> [!success]- Show answer
+> **Answer: A. Nonaccidental trauma (child abuse)**
+>
 > Chest radiography demonstrates bilateral healing rib fractures. Noncontrast head CT demonstrated intermediate density extra-axial (subdural) fluid at the frontal convexities and hyperdense extra-axial (subdural) hemorrhage along the posterior interhemispheric fissure and at the apex. The presence of skull fractures and/or intracranial hemorrhage particularly in infants in the absence of known trauma to explain such injuries should raise the suspicion of child abuse. Head injury is the leading cause of morbidity and mortality in these abused children. Brain injury may be the result of direct trauma, aggressive shaking, or strangulation/suffocation. There is little or no evidence of external trauma.
 >
 > The most common type of intracranial hemorrhage in the setting of child abuse is subdural hematoma although subarachnoid, epidural, intraventricular, and cortical hemorrhages are also manifestations of NAT. Bilateral retinal hemorrhages are highly suggestive of child abuse. Complex skull fractures and cerebral infarction are also diagnostic harbingers of child abuse.
@@ -1492,7 +1596,9 @@ questions: 56
 > - **C.** Acute disseminated encephalomyelitis
 > - **D.** TORCH infection
 
-> [!success]- Answer: C. Acute disseminated encephalomyelitis
+> [!success]- Show answer
+> **Answer: C. Acute disseminated encephalomyelitis**
+>
 > MRI demonstrates multifocal areas of FLAIR hyperintensity throughout the cerebral white matter, as well as left optic nerve thickening/hyperintensity, and extraocular muscle thickening. Acute disseminated encephalomyelitis is an immune-mediated demyelinating disease related to an antecedent viral infection or vaccination. The cause is believed to be an allergic or autoimmune (cell-mediated) response against the myelin basic protean because of cross-reaction with viral proteins. ADEM has most commonly been associated with measles; however, it has also been associated with chickenpox, rubella, mumps, and other viral agents.
 >
 > Both clinically and on MRI, ADEM may appear identical to the initial presentation of multiple sclerosis. Patients may present with symptoms and focal neurologic deficits typically within 2 to 3 weeks following a viral illness. In addition to focal neurologic deficits, unlike multiple sclerosis, ADEM is not infrequently associated with seizures. ADEM more common involved white matter especially in the subcortical region; however, gray matter may also be involved. MRI typically demonstrates multiple hyperintense foci on T2. These lesions may or may not enhance. ADEM is a monophasic process; therefore, no new lesions should develop after 6 months following initial presentation. The diagnosis of ADEM can usually be made by clinical history and CSF analysis.
@@ -1526,7 +1632,9 @@ questions: 56
 > - **C.** Chordoma
 > - **D.** Neuroblastoma
 
-> [!success]- Answer: C. Chordoma
+> [!success]- Show answer
+> **Answer: C. Chordoma**
+>
 > There is a well-circumscribed and heterogeneously enhancing extradural mass extending dorsally from the posterior sphenoid body and clivus. The mass is T2 bright and has some internal areas of mixed signal and areas of mineralization. Chordomas arise in locations where notochordal remnants are found. They occur most commonly at the sacrum although not infrequently found at the clivus or upper cervical spine. They are considered benign neoplasms; however, they grow quite invasively especially at the skull base where they can invade the neural foramen and cavernous sinus or extend into the middle cranial fossa.
 >
 > On CT, a calcified matrix may be present and regions of bony erosion or destruction are best visualized. On MRI, the signal characteristics of chordoma are variable. These tumors are typically hypointense on T1 and hyperintense on T2. Most chordomas enhance. The differential considerations include chondrosarcoma, metastatic disease, multiple myeloma, and lymphoma.
@@ -1558,7 +1666,9 @@ questions: 56
 > - **C.** Chiari I malformation
 > - **D.** Chiari II malformation
 
-> [!success]- Answer: D. Chiari II malformation
+> [!success]- Show answer
+> **Answer: D. Chiari II malformation**
+>
 > Fetal MRI demonstrates ventriculomegaly with the lateral ventricles measuring up to 14 mm in maximum dimension bilaterally at the level of the atria (10 mm and above is considered enlarged). There is a small posterior fossa with low-lying hindbrain elements. There is a large dorsal neural arch dysraphic defect starting near the T8–T9 level and extending from the lower thoracic to midlumbar spine associated with a fluid-filled sac. Spinal cord and neural elements course along the dorsal aspect of the thoracolumbar dysraphic defect.
 >
 > ![[PEDS Blumer1e-ch005-unimage043.jpg]]
@@ -1600,7 +1710,9 @@ questions: 56
 > - **C.** Sickle cell disease
 > - **D.** Gaucher disease
 
-> [!success]- Answer: B. Spondylolysis
+> [!success]- Show answer
+> **Answer: B. Spondylolysis**
+>
 > There is spondylolysis at L5 with associated 8 mm grade 2 anterolisthesis of L5 on S1.
 >
 > Spondylolysis is a defect in the pars interarticularis of the neural arch, the portion of the neural arch that connects the superior and inferior articular facets. It is commonly known as pars interarticularis defect or more simply as pars defect. Spondylolysis is present in approximately 5% of the population and higher in the adolescent athletic population. Spondylolysis is commonly asymptomatic. Symptomatic patients often have pain with extension and/or rotation of the lumbar spine. Approximately 25% of individuals with spondylolysis have symptoms at some time. It is a common cause of low back pain in adolescents and in particular athletes.
@@ -1642,7 +1754,9 @@ questions: 56
 > - **C.** Caudal regression syndrome
 > - **D.** Chordoma
 
-> [!success]- Answer: C. Caudal regression syndrome
+> [!success]- Show answer
+> **Answer: C. Caudal regression syndrome**
+>
 > Spine radiograph and MRI demonstrates midthoracic and lower lumbar segmentation/formation anomalies. There is a hydrosyringomyelia of the low-lying conus medullaris. Caudal regression syndrome (CRS) represents a spectrum of structural defects of the caudal region. Malformations vary from isolated partial agenesis of the coccyx to lumbosacral agenesis. In an antenatal setting, there are associations with maternal diabetes (type I or type II) and polyhydramnios.
 >
 > Imaging appearances can significantly vary depending on the severity of regression. In general, the following may be seen:
@@ -1674,7 +1788,9 @@ questions: 56
 > - **C.** Ewing sarcoma
 > - **D.** Sacrococcygeal teratoma
 
-> [!success]- Answer: D. Sacrococcygeal teratoma
+> [!success]- Show answer
+> **Answer: D. Sacrococcygeal teratoma**
+>
 > There is a mixed cystic solid heterogeneous mass in the presacral space closely associated with the sacrum, distal sigmoid colon, and rectum. There are heterogeneous cystic components of the mass, with several T1 hypointense and T2 hyperintense cysts and several T1 and T2 intermediate intensity cysts, possibly representing cysts containing hemorrhage or proteinaceous material.
 >
 > Sacrococcygeal teratoma (SCT) refers to a teratoma arising in the sacrococcygeal region. The coccyx is almost always involved. It is the most common congenital tumor in the fetus and neonate. The tumor is composed of the all three germ cells (i.e., ectoderm, mesoderm, and endoderm).
@@ -1722,7 +1838,9 @@ questions: 56
 > - **C.** Sturge-Weber
 > - **D.** Metachromatic leukodystrophy
 
-> [!success]- Answer: A. Neurofibromatosis type 1
+> [!success]- Show answer
+> **Answer: A. Neurofibromatosis type 1**
+>
 > There is an enhancing mass at the optic pathway and hypothalamic region consistent with glioma. There is also an enhancing exophytic mass arising from the right dorsolateral aspect of the medulla also consistent with glioma. Neurofibromatosis (NF) type 1 (NF1) is a disease characterized by the growth of noncancerous tumors called neurofibromas. These are located on or just underneath the skin, as well as in the brain and peripheral nervous system. They may also form in other body parts, including the eye and orbit.
 >
 > Ophthalmologic manifestations of NF-1 include the following:
@@ -1746,7 +1864,9 @@ questions: 56
 > - **C.** Facial angiofibroma
 > - **D.** Vitiligo
 
-> [!success]- Answer: B. Café au lait spot
+> [!success]- Show answer
+> **Answer: B. Café au lait spot**
+>
 > Café au lait spot. Flat pigmented lesions of the skin called café au lait spots are hyperpigmented lesions that may vary in color from light brown to dark brown; this is reflected by the name of the condition, which means “coffee with milk.” The borders may be smooth or irregular. These spots can grow from birth and can continue to grow throughout the person's lifetime. Having six or more café au lait spots > 5 mm in diameter before puberty, or > 15 mm in diameter after puberty, is a diagnostic feature of neurofibromatosis type I, but other features are required to diagnose NF-1.
 >
 > A port-wine stain (nevus flammeus), also commonly called a firemark, is almost always a birthmark; in rare cases, it can develop in early childhood. It is caused by a vascular anomaly (a capillary malformation in the skin). Port-wine stains are named for their coloration, which is similar in color to port-wine, a fortified red wine from Portugal. Port-wine stains may be part of a syndrome such as Sturge-Weber syndrome or Klippel-Trénaunay-Weber syndrome.
@@ -1776,7 +1896,9 @@ questions: 56
 > - **C.** Sturge-Weber
 > - **D.** Tuberous sclerosis
 
-> [!success]- Answer: C. Sturge-Weber
+> [!success]- Show answer
+> **Answer: C. Sturge-Weber**
+>
 > CT demonstrates pial and leptomeningeal vascular calcifications with a small left cerebral hemisphere and distortion of the left lateral ventricle. MRI redemonstrates postsurgical changes of left-sided craniotomy and hemispherectomy. There is left cerebral atrophy and gyriform susceptibility along the residual left cerebral hemisphere. Sturge-Weber syndrome, or encephalotrigeminal angiomatosis, is a phakomatosis characterized by facial port-wine stains and pial angiomas. The diagnosis is usually suspected with the presence of congenital facial cutaneous hemangioma (also known as port-wine stain or facial nevus flammeus). This feature is almost always present and usually involves the ophthalmic division (V1) of the trigeminal nerve. If the V1 territory of the trigeminal nerve is not involved, Sturge-Weber syndrome is unlikely. The differential is a combination of that for multiple intracranial calcifications, cerebral hemiatrophy, and leptomeningeal enhancement, and therefore includes the following:
 >
 > > [!quote]- References
@@ -1796,7 +1918,9 @@ questions: 56
 > - **C.** Facial angiofibroma
 > - **D.** Vitiligo
 
-> [!success]- Answer: A. Port-wine stain
+> [!success]- Show answer
+> **Answer: A. Port-wine stain**
+>
 > Port-wine stain. A port-wine stain (nevus flammeus), also commonly called a firemark, is almost always a birthmark; in rare cases, it can develop in early childhood. It is caused by a vascular anomaly (a capillary malformation in the skin). Port-wine stains are named for their coloration, which is similar in color to port-wine, a fortified red wine from Portugal. Port-wine stains may be part of a syndrome such as Sturge-Weber syndrome or Klippel-Trénaunay-Weber syndrome.
 >
 > Flat pigmented lesions of the skin called café au lait spots are hyperpigmented lesions that may vary in color from light brown to dark brown; this is reflected by the name of the condition, which means "coffee with milk." The borders may be smooth or irregular. These spots can grow from birth and can continue to grow throughout the person's lifetime. Having six or more café au lait spots > 5 mm in diameter before puberty, or > 15 mm in diameter after puberty, is a diagnostic feature of neurofibromatosis type I, but other features are required to diagnose NF-1.
@@ -1824,7 +1948,9 @@ questions: 56
 > - **C.** Tuberous sclerosis
 > - **D.** Sturge-Weber
 
-> [!success]- Answer: B. CHARGE
+> [!success]- Show answer
+> **Answer: B. CHARGE**
+>
 > There is bilateral microphthalmia and retro-ocular cyst-like structures consistent with coloboma. The bilateral olfactory apparatus are absent. CHARGE syndrome is an acronym that classically describes a combination of head and neck, cardiac, CNS, and genitourinary disorders:
 >
 > C: Coloboma
@@ -1858,7 +1984,9 @@ questions: 56
 > - **C.** X-linked recessive
 > - **D.** X-linked dominant
 
-> [!success]- Answer: B. Autosomal dominant
+> [!success]- Show answer
+> **Answer: B. Autosomal dominant**
+>
 > Autosomal dominant.
 
 - [ ] Done
@@ -1883,7 +2011,9 @@ questions: 56
 > - **C.** Plain film skeletal survey to evaluate for nonaccidental trauma (NAT)
 > - **D.** Plain film shunt series
 
-> [!success]- Answer: D. Plain film shunt series
+> [!success]- Show answer
+> **Answer: D. Plain film shunt series**
+>
 > The coronal image (A) from the patient's CT scan demonstrates interval development of marked ventriculomegaly when compared to the patient's prior MR (B) when the ventricles were not dilated. In addition, there is a small amount of low attenuation in the periventricular white matter surrounding the superior aspect of the right lateral ventricle compatible with transependymal flow of CSF. A high-attenuation structure is seen coursing through the right ventricle, which represents a portion of a shunt catheter. Therefore, these findings raise the concern for shunt malfunction.
 >
 > Conventional radiography is primarily performed to evaluate for breaks in the shunt, shunt disconnections, or distal catheter migration of the shunt. A typical shunt series includes frontal and lateral radiographs of the head and neck and frontal radiographs of the chest and abdomen and is indicated given the patient's history. The purpose of the shunt series is to image the entire course of the shunt.
@@ -1917,7 +2047,9 @@ questions: 56
 > - **C.** Fine needle aspiration is sometimes used to differentiate this lesion from ascites.
 > - **D.** The formation of this lesion is a contraindication for future use of the peritoneal cavity in CSF shunting.
 
-> [!success]- Answer: C. Fine needle aspiration is sometimes used to differentiate this lesion from ascites.
+> [!success]- Show answer
+> **Answer: C. Fine needle aspiration is sometimes used to differentiate this lesion from ascites.**
+>
 > The image provided from an ultrasound exam surrounding the tip of the VP shunt demonstrates a well-circumscribed anechoic cystic lesion with internal septations (Image B). In a patient with suspected shunt malfunction, the findings are most consistent with a CSF pseudocyst. In addition, the septated nature of the pseudocyst indicates the lesion may be infected.
 >
 > Pseudocyst formation is a common cause of distal VP shunt catheter obstruction. Pseudocysts are loculated collections of CSF that form around the terminal end of the catheter. In patients with ventriculoperitoneal shunts, pseudocysts are caused by peritoneal adhesions or migration of the greater omentum over the shunt tip. Pseudocysts can also develop around ventriculopleural shunts because of adhesions caused by chronic pleural irritation. Conventional radiography may show coiling of the distal catheter within an intra-abdominal soft tissue mass or loculated pleural effusion. Definitive diagnosis can be made by CT or ultrasound showing a loculated fluid collection surrounding the catheter tip. The time from the last shunting procedure to the development of an abdominal pseudocyst ranges from 3 weeks to 5 years and is usually not within the first week.
@@ -1943,7 +2075,9 @@ questions: 56
 > - **C.** Without intervention, this entity ultimately progress to cerebral atrophy and gliosis.
 > - **D.** This finding is pathognomonic for CSF shunt malfunction.
 
-> [!success]- Answer: C. Without intervention, this entity ultimately progress to cerebral atrophy and gliosis.
+> [!success]- Show answer
+> **Answer: C. Without intervention, this entity ultimately progress to cerebral atrophy and gliosis.**
+>
 > Interstitial, or hydrocephalic edema, occurs in the setting of increased intraventricular pressures, which cause rupture of the ventricular ependymal lining. This allows transependymal migration of CSF into the extracellular space, most commonly the periventricular white matter. Fluid composition is identical to CSF. Various causes of interstitial edema include obstructing masses, meningitis, subarachnoid hemorrhage, and normal pressure hydrocephalus. In contrast, ependymitis granularis refers to small triangular areas of abnormal signal around the anterolateral frontal horns. This normal anatomic variant results from regionally decreased myelin, increased extracellular fluid, or focal breakdown of the ependymal lining with gliosis. On CT, the combination of ventriculomegaly and increased periventricular hypodensity is suggestive of the diagnosis of interstitial edema. MRI is a more sensitive imaging modality for the detection of transependymal flow of CSF, showing hypointensity on T1-weighted imaging and periventricular hyperintensity on T2-weighted imaging/FLAIR.
 >
 > In symptomatic patients, decompression with resection of the obstructing lesion (noncommunicating hydrocephalus) or ventriculostomy catheter placement (communicating hydrocephalus) allows normalization of ventricular pressures. In turn, this enables normal antegrade resorption of interstitial fluid across the ependymal lining and back into the ventricular system. Without intervention, the findings ultimately progress to cerebral atrophy and gliosis.
@@ -1965,7 +2099,9 @@ questions: 56
 > - **C.** Empty sella
 > - **D.** Large ventricles
 
-> [!success]- Answer: A. Flattening of the posterior globes
+> [!success]- Show answer
+> **Answer: A. Flattening of the posterior globes**
+>
 > Flattening of the posterior globes reflects the transmission of elevated perioptic CSF pressure on the compressible posterior sclera. Studies have found it to be one of the most specific indicators of increased intracranial pressure. Low cerebellar tonsils is a finding seen with intracranial hypotension. An empty sella can be seen with increased intracranial pressure but is nonspecific and not the most common finding. Chronically shunted patients with stiff ventricles may not show significant change in ventricular size.
 >
 > > [!quote]- References
@@ -1985,7 +2121,9 @@ questions: 56
 > - **C.** Enlargement of the temporal horns of the lateral ventricles
 > - **D.** Venous expansion
 
-> [!success]- Answer: C. Enlargement of the temporal horns of the lateral ventricles
+> [!success]- Show answer
+> **Answer: C. Enlargement of the temporal horns of the lateral ventricles**
+>
 > The temporal horns of the lateral ventricles dilate sooner than the frontal horns, which may be because they are less resistant to pressure or because of CSF flow dynamics. Papilledema occurs with increased intracranial pressure and is not always present in hydrocephalus. Sutural splaying only occurs with unfused sutures. Venous expansion occurs with intracranial hypotension.
 >
 > > [!quote]- References

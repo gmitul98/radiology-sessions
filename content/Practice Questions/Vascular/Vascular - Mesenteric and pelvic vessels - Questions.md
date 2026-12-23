@@ -12,7 +12,7 @@ questions: 1
 **1 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -39,7 +39,9 @@ questions: 1
 > - **D.** Tumor thrombus
 > - **E.** Primary IVC sarcoma
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: B. Pseudolipoma Patient 2: D. Tumor thrombus Patient 3: A. Mixing artifact The IVC pseudolipoma in patient 1 represents fat that artifactually appears intraluminal in the upper IVC. This appearance may be mistaken for an IVC thrombus. The normal angulated course and tapering of the IVC just below the confluence with the right atrium makes this area susceptible to partial volume averaging artifact with the surrounding fat. In general, partial volume averaging artifacts are typically resolved by correlating with a different plane or acquiring images with thinner slices.
 >
 > ![[CR GI 9-14 ans.jpg]]

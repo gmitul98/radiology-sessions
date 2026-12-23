@@ -12,7 +12,7 @@ questions: 12
 **12 questions** · Genitourinary Imaging: A Core Review (Davenport, 2015)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -30,7 +30,9 @@ questions: 12
 > - **C.** T3b
 > - **D.** T4a
 
-> [!success]- Answer: C. T3b
+> [!success]- Show answer
+> **Answer: C. T3b**
+>
 > Seminal vesicle invasion signifies T3b disease according to the AJCC 2010 TNM classification system. The various T stages of prostate cancer are shown below. Of these, the most important to memorize for the radiologist is T2 versus T3.
 >
 > ![[CR GU 6-1 ans.jpg]]
@@ -52,7 +54,9 @@ questions: 12
 > - **C.** 50%
 > - **D.** 90%
 
-> [!success]- Answer: C. 50%
+> [!success]- Show answer
+> **Answer: C. 50%**
+>
 > The sensitivity of grayscale transrectal ultrasound for the detection of clinically significant prostate cancer is reported to be approximately 50%, though even this is probably an overestimation. Grayscale ultrasound is not a reliable method of detecting primary prostate cancer. Ultrasound is primarily used to guide transrectal ultrasound (TRUS)-guided biopsies. TRUS-guided biopsies are usually nontargeted and randomly directed (i.e., sextant biopsy). Sampling during a random TRUS-guided biopsy usually consists of 12 or more core biopsy specimens obtained using a template approach, with intentional oversampling of the peripheral zone. The anterior gland and transition zone are often undersampled or not sampled at all.
 >
 > > [!quote]- References
@@ -74,7 +78,9 @@ questions: 12
 > - **C.** Balanced gradient-recalled echo
 > - **D.** Echo planar imaging
 
-> [!success]- Answer: D. Echo planar imaging
+> [!success]- Show answer
+> **Answer: D. Echo planar imaging**
+>
 > Diffusion-weighted imaging is most commonly performed with echo planar imaging (EPI) using single-shot acquisitions (multishot EPI is possible but has technical limitations). Echo planar imaging is an extremely fast imaging modality that can acquire images in <100 msec. It is used for diffusion-weighted imaging, perfusion imaging, and functional MRI (e.g., BOLD [Blood Oxygen Level-Dependent] imaging). The speed of the technique is such that gross patient motion is essentially eliminated. Speed is important for diffusion-weighted imaging because diffusion-weighted imaging attempts to measure subvoxel Brownian motion. Any superimposed gross patient motion can destroy the sequence. A disadvantage of echo planar imaging is that it is exceptionally prone to susceptibility artifacts.
 >
 > > [!quote]- References
@@ -94,7 +100,9 @@ questions: 12
 > - **C.** 20%
 > - **D.** 50%
 
-> [!success]- Answer: A. <1%
+> [!success]- Show answer
+> **Answer: A. <1%**
+>
 > In patients with prostate cancer and a prostate-specific antigen (PSA) level <10 ng/mL, the likelihood of osseous metastatic disease is <1%. This information can be useful in managing incidental isolated small sclerotic osseous lesions detected in asymptomatic patients with prostate cancer and is the basis for prostate cancer staging guidelines. Indications for metastatic disease screening in patients with prostate cancer include bone pain, T3/T4 disease, Gleason score ≥8, high-volume Gleason score 7, and/or PSA ≥20 ng/mL.
 >
 > > [!quote]- References
@@ -118,7 +126,9 @@ questions: 12
 > - **C.** A pixel-by-pixel map of the slope of SI measured across different acquired b values
 > - **D.** A pixel-by-pixel map of the slope of ln(SI) measured across different acquired b values
 
-> [!success]- Answer: D. A pixel-by-pixel map of the slope of ln(SI) measured across different acquired b values
+> [!success]- Show answer
+> **Answer: D. A pixel-by-pixel map of the slope of ln(SI) measured across different acquired b values**
+>
 > The apparent diffusion coefficient (ADC) map is a pixel-by-pixel map of the slope of the plot of the natural logarithm of signal intensity (ln[SI]) measured on trace diffusion-weighted images with different b values. The formula used to calculate ADC is
 >
 > Where S is the signal intensity at a given b value (b) S0 is the signal intensity when b = 0 s/mm2 Therefore, ADC is the slope of the plot ln(SI) at various b values.
@@ -148,7 +158,9 @@ questions: 12
 > - **C.** ≥5 mm of capsular abutment
 > - **D.** Nonvisible T2-hypointense capsule
 
-> [!success]- Answer: A. Focal capsular bulge
+> [!success]- Show answer
+> **Answer: A. Focal capsular bulge**
+>
 > Specific signs of extracapsular disease include focal capsular bulge (Answer A), loss of the rectoprostatic angle, soft tissue ingrowth into the neurovascular bundle(s), and measurable extraprostatic extension. Low ADC values (Answer B) moderately correlate with high Gleason scores, and high Gleason score tumors are more likely to have extracapsular extension, but low ADC value(s) alone are not specific for extracapsular disease. Broad capsular contact (Answer C) and capsular obscuration (Answer D) are suggestive but not specific signs of extracapsular disease.
 >
 > > [!quote]- References
@@ -168,7 +180,9 @@ questions: 12
 > - **C.** Elevated choline:citrate ratio
 > - **D.** Elevated creatine:citrate ratio
 
-> [!success]- Answer: C. Elevated choline:citrate ratio
+> [!success]- Show answer
+> **Answer: C. Elevated choline:citrate ratio**
+>
 > Elevated choline:citrate ratio (Answer C) and elevated choline + creatine:citrate ratio are spectroscopic indicators of prostate cancer. Choline is a marker of cellular proliferation because it is incorporated into cell walls. Citrate is a marker of normal prostate tissue and benign prostatic hyperplasia. The spectroscopic peak of creatine is often inseparable from the spectroscopic peak of choline, and so they are often summed together (choline + creatine:citrate ratio). Elevated citrate:choline ratio (Answer A) and elevated citrate:creatine ratio (Answer B) are benign spectroscopic patterns. An elevated creatine:citrate ratio (Answer D) has no particular significance.
 >
 > Although MR spectroscopy has been shown to improve prostate cancer detection over anatomic imaging alone, it is often eschewed in the United States in favor of diffusion-weighted imaging (DWI) and dynamic contrast-enhanced imaging (DCE-MRI). This is because MR spectroscopy is time intensive, demanding, and prone to artifact. Additionally, the current value added beyond the combination of anatomic imaging, DWI, and DCE-MRI is small.
@@ -192,7 +206,9 @@ questions: 12
 > - **C.** Osseous metastatic disease
 > - **D.** Pulmonary metastatic disease
 
-> [!success]- Answer: A. Normal study
+> [!success]- Show answer
+> **Answer: A. Normal study**
+>
 > The images demonstrate physiologic uptake of In-111 capromab pendetide (ProstaScint, murine [mouse] monoclonal antibody), which can include liver, spleen, bone marrow, and blood pool. It is excreted into the bowel and urinary tract. In-111 capromab pendetide has been explored as an adjunct to CT and bone scan for the detection of metastatic prostate cancer, but its use has been limited by suboptimal positive predictive value and suboptimal specificity. In the United States, it is not part of any routine staging protocol, but it is sometimes used for problem solving in tertiary care centers.
 >
 > > [!quote]- References
@@ -214,7 +230,9 @@ questions: 12
 > - **C.** Antibiotic therapy and drain placement
 > - **D.** Salvage radiotherapy
 
-> [!success]- Answer: D. Salvage radiotherapy
+> [!success]- Show answer
+> **Answer: D. Salvage radiotherapy**
+>
 > The images demonstrate a small solid enhancing nodule anterior to the rectum near the urethral anastomosis. A solid enhancing nodule near the urethral anastomosis in a patient with a newly detectable prostate-specific antigen (PSA) level after radical prostatectomy likely represents recurrent prostate cancer. The best next step is salvage radiotherapy (Answer D). The PSA level is expected to be undetectable after radical prostatectomy; if the PSA level becomes detectable or is rising during the follow-up period, it indicates recurrent disease. Imaging is often performed to differentiate a local recurrence (as in this case) from metastatic disease. If a local recurrence is present, salvage local therapy is performed. If there is no local recurrence, systemic therapy is pursued instead.
 >
 > > [!quote]- References
@@ -236,7 +254,9 @@ questions: 12
 > - **C.** Signal intensity on ADC map >850 × 10−6 mm2/s
 > - **D.** Signal intensity on ADC map <850 × 10−6 mm2/s
 
-> [!success]- Answer: D. Signal intensity on ADC map <850 × 10−6 mm2/s
+> [!success]- Show answer
+> **Answer: D. Signal intensity on ADC map <850 × 10−6 mm2/s**
+>
 > Gleason score has been shown to have a significant moderate inverse correlation with ADC; in other words, low ADC is associated with higher Gleason score. This relationship is strongest for cancers in the peripheral zone.
 >
 > Although there is overlap at any given ADC, ADC <850 × 10−6 mm2/s has been shown to be a reliable predictor of Gleason sum ≥7 prostate cancer. ADC values between 850 × 10−6 mm2/s and 1150 × 10−6 mm2/s are indeterminate, and ADC values >1150 × 10−6 mm2/s are either benign or predict a lower Gleason score histology.
@@ -260,7 +280,9 @@ questions: 12
 > - **C.** 70%
 > - **D.** 90%
 
-> [!success]- Answer: A. 30%
+> [!success]- Show answer
+> **Answer: A. 30%**
+>
 > The approximate sensitivity of morphologic CT for the detection of prostate cancer nodal metastasis is 30%. This poor sensitivity is understandable because nodal metastatic disease is only detectable by CT when tumor expands the lymph node(s) beyond a certain size threshold (>1 cm in short axis is a commonly used threshold for most pelvic lymph node stations). In general, CT has a low sensitivity for nodal metastases, regardless of the primary tumor type.
 >
 > > [!quote]- References
@@ -284,7 +306,9 @@ questions: 12
 > - **C.** Osseous metastatic disease; partial response
 > - **D.** Osseous metastatic disease; stable disease
 
-> [!success]- Answer: A. Osseous metastatic disease; uncertain response
+> [!success]- Show answer
+> **Answer: A. Osseous metastatic disease; uncertain response**
+>
 > Increasing size of sclerotic bone metastases on CT imaging is nonspecific; it can represent disease progression (i.e., growing metastases) or response to therapy (i.e., so-called CT flare phenomenon). Therefore, Tc-99m MDP bone scintigraphy is used instead of CT to monitor treatment response in most patients with sclerotic osseous metastases. Notice that the Tc-99m MDP bone scintigraphy studies performed in the same patient show minimal change between the two study dates, in contradistinction to the CT findings.
 >
 > ![[CR GU 10-17 ans.jpg]]

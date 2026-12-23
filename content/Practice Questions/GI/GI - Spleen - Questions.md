@@ -12,7 +12,7 @@ questions: 16
 **16 questions** · Gastrointestinal Imaging: A Core Review (Hsu & Cummings, 2016)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 16
 > - **C.** Antifungal treatment
 > - **D.** No further workup or treatment
 
-> [!success]- Answer: D. No further workup or treatment
+> [!success]- Show answer
+> **Answer: D. No further workup or treatment**
+>
 > This lesion has imaging characteristics most consistent with a splenic hemangioma. There is a rim of enhancement in the arterial phase with centripetal fill-in in the venous phase, and enhancement remains greater than surrounding splenic tissue. This was an isolated incidental finding unrelated to the symptoms. In this setting, no further workup is required. Overall, most splenic lesions are benign. Splenic hemangioma is the most common benign primary neoplasm of the spleen. Suspicion for malignancy and active infection is low in this setting, so PET/CT, percutaneous biopsy, and antifungal treatment are not indicated. Patients with fungal microabscesses are immunocompromised and have multiple subcentimeter lesions. Microabscesses are usually identified as hypodense lesions relative to spleen on CT, although some can show early ring or central enhancement better appreciated on MRI. Splenic hemangiomas show a wider spectrum of appearances than hepatic hemangiomas do. Most splenic hemangiomas do not show the peripheral nodular discontinuous enhancement classically seen with hepatic cavernous hemangiomas. Lesions range from solid to cystic with variable internal complexity and enhancement. However, hemangiomas tend to be echogenic on ultrasound and on T2W MRI sequences, tend to be brighter than other splenic lesions.
 >
 > > [!quote]- References
@@ -50,7 +52,9 @@ questions: 16
 > - **C.** Pancreatitis
 > - **D.** Splenic torsion
 
-> [!success]- Answer: B. Embolic disease
+> [!success]- Show answer
+> **Answer: B. Embolic disease**
+>
 > Contrast-enhanced CT shows a geographic wedge-shaped area of hypoenhancement of the spleen extending from the hilum with the base toward the capsule. This finding is classic for a splenic infarct. Splenic infarcts may have an atypical round or mottled appearance or involve the entire spleen. A “rim” sign may be seen, with a thin line representing sparing of the capsule due to separate vascular supply from capsular arteries. The margins of an infarct usually become better defined over time and evolve into a residual scar with capsular retraction. The most common cause in patients 40 years or older is embolic disease such as atrial fibrillation and endocarditis. The most common cause in patients younger than 40 years is a hematologic disorder such as sickle cell disease and leukemia. Other causes of infarcts include thrombosis or aneurysm of the splenic vessels, splenomegaly, blunt trauma, and collagen vascular disease. Splenic torsion is an uncommon phenomenon seen in patients with wandering spleen due to a long vascular pedicle and underdeveloped ligamentous attachments.
 >
 > > [!quote]- References
@@ -72,7 +76,9 @@ questions: 16
 > - **C.** Bartonella henselae
 > - **D.** Pneumocystis jiroveci
 
-> [!success]- Answer: A. Candida species
+> [!success]- Show answer
+> **Answer: A. Candida species**
+>
 > This immunocompromised patient has a disseminated opportunistic fungal infection with multiple tiny hypodensities representing microabscesses in the spleen and liver. Microabscesses are usually fungal in etiology, most commonly Candida, Aspergillus, and Cryptococcus species. Microabscesses may be too small to visualize on any imaging modality, although MRI may be more sensitive than CT. On MRI, the lesions are T2 hyperintense and can show ring or central enhancement. Bacterial abscesses that occur in the spleen tend to be larger and are most often caused by septic emboli. Clinical history is important for suggesting the diagnosis of infection since other benign and malignant processes may present with multiple small hypoattenuating lesions in the spleen, including hemangiomas, lymphangiomas, sarcoid, lymphoma, and metastases. All of the other answer choices are infectious causes of multiple splenic hypodensities but less common. Mycobacterium avium complex (a group of atypical mycobacteria) and Pneumocystis jiroveci (a fungus) affect immunocompromised patients. Bartonella henselae is the bacterium responsible for cat-scratch disease. Patients with cat-scratch disease are usually young, and hepatosplenic involvement is uncommon. In immunocompromised patients, especially those with AIDS, Bartonella species can cause bacillary angiomatosis, a condition with multiple vascular peliosis-type lesions in the liver as well as the spleen. Treatment of these various disseminated infections is a drug regimen targeting the underlying organism.
 >
 > > [!quote]- References
@@ -96,7 +102,8 @@ questions: 16
 > - **C.** Sulfur colloid scan
 > - **D.** Hepatobiliary iminodiacetic acid (HIDA) scan
 
-> [!success]- Answer A: C. Sulfur colloid scan
+> [!success]- Show answer (part A)
+> **Answer: C. Sulfur colloid scan**
 
 > [!question] Part B
 > A Tc-99m sulfur colloid scan was performed. Based on the following image from the scan, what is the diagnosis?
@@ -108,7 +115,9 @@ questions: 16
 > - **C.** Tuberculosis
 > - **D.** Lymphoma
 
-> [!success]- Answer B: B. Splenosis
+> [!success]- Show answer (part B)
+> **Answer: B. Splenosis**
+>
 > This patient has splenosis with multiple smooth round foci of splenic tissue (arrows) in the abdomen and pelvis that show Tc-99m sulfur colloid uptake. The patient underwent a splenectomy as a child after a fall. The largest focus of residual splenic tissue is shown in the left upper quadrant. Splenosis is the sequela of splenic trauma, and patients often have a remote history splenectomy. Fragments of the shattered spleen scatter in the peritoneal cavity, recruit vascular supply, and slowly grow. Intrathoracic splenosis in the mediastinum or pleural space may be found if the diaphragm was breached. These foci have the characteristics of normal splenic tissue, appearing smooth, round, and homogeneous on venous phase CT and MRI. A Tc-99m sulfur colloid scan is usually adequate for confirmation of splenosis, although Tc-99m heat-damaged red blood cell scan is more sensitive and specific and can also be used for diagnosis. Splenosis is a benign condition that is asymptomatic but may be mistaken for malignancy. Recognition of splenosis can prevent unnecessary biopsy. Lymphoma, tuberculosis, and carcinomatosis can present with soft tissue masses in the peritoneal cavity but do not show uptake on Tc-99m sulfur colloid or heat-damaged red blood cell scans.
 >
 > ![[CR GI 7-4b ans.jpg]]
@@ -134,7 +143,9 @@ questions: 16
 > - **C.** Peritoneal carcinomatosis
 > - **D.** Aneurysm
 
-> [!success]- Answer: B. Splenule
+> [!success]- Show answer
+> **Answer: B. Splenule**
+>
 > There is a smooth, well-circumscribed mass at
 >
 > ![[CR GI 7-5 ans.jpg]]
@@ -160,7 +171,9 @@ questions: 16
 > - **C.** Lymphoma
 > - **D.** Blunt trauma
 
-> [!success]- Answer: C. Lymphoma
+> [!success]- Show answer
+> **Answer: C. Lymphoma**
+>
 > This patient was diagnosed with non-Hodgkin lymphoma (NHL). The spleen is diffusely heterogeneous with ill-defined hypodensities throughout the gland. Bulky abdominal lymphadenopathy is also seen. Together, these findings are highly suspicious for lymphoma. The PET/CT subsequently performed on this patient is shown below and demonstrates avid FDG uptake in the spleen and the lymphadenopathy.
 >
 > ![[CR GI 7-6 ans.jpg]]
@@ -190,7 +203,9 @@ questions: 16
 > - **C.** Surgery
 > - **D.** Continuation of supportive care without intervention
 
-> [!success]- Answer: C. Surgery
+> [!success]- Show answer
+> **Answer: C. Surgery**
+>
 > Surgery for splenectomy is indicated because of hemodynamic instability with systolic blood pressure <90 mm Hg, worsening tachycardia, and decreasing hematocrit. This patient sustained a blunt splenic injury with evidence of laceration, parenchymal hematoma, subcapsular hematoma (arrowheads), and hemoperitoneum. In addition, contrast blushes (arrows) are seen within the spleen indicating active extravasation and/or contained hemorrhage (i.e., pseudoaneurysm or arteriovenous fistula) on this single-phase exam.
 >
 > ![[CR GI 7-7 ans.jpg]]
@@ -224,7 +239,9 @@ questions: 16
 > - **C.** Pyogenic abscesses
 > - **D.** Metastases
 
-> [!success]- Answer: D. Metastases
+> [!success]- Show answer
+> **Answer: D. Metastases**
+>
 > The patient has melanoma metastases in the spleen. The CT image in the venous phase shows round, hypoenhancing, heterogeneous lesions with ill-defined margins. There are lower attenuation central components suggestive of central necrosis or cystic change. The spleen appears normal in size. Although the imaging appearance of the lesions is not specific, findings are highly suspicious for melanoma metastases given the clinical scenario. Metastases to the spleen are relatively uncommon but are more common than primary splenic malignancies. They are usually encountered in patients with widespread metastatic disease, and isolated splenic metastasis is rare. Among metastases found in the spleen, the most common primary neoplasm is lung cancer. Among primary neoplasms, the one that has the greatest predilection for metastases to the spleen is melanoma, with splenic metastases found in up to a third of patients at autopsy. On CT, typical imaging features of splenic metastases include solitary or multiple hypoenhancing lesions. There may be variable amounts of necrosis and cystic change. Melanoma metastases that produce melanin may appear hyperintense on T1W images. Hematogenous splenic metastases are also found with lung, breast, and colon cancer. Ovarian cancer involves the spleen predominantly via spread through the peritoneal cavity. Direct spread of cancer from adjacent organs to the spleen can occur with gastric, pancreatic, or renal cancer. Splenic littoral cell angioma, a primary benign vascular tumor of the spleen arising from cells in the red pulp sinuses, may present with multiple hypoenhancing splenic lesions, but it is rare and is almost always associated with splenomegaly. Splenic lymphangiomas are benign cystic tumors without enhancement. Splenic pyogenic abscesses are most commonly due to hematogenous spread of infection and can appear similar with low attenuation lesions but do not fit with this patient’s clinical scenario. Internal septations or foci of gas may be seen within a pyogenic abscess. When a mass has a nonspecific appearance and the patient has risk factors for malignancy or active infection, additional evaluation may be warranted. Follow-up CT scans showing stability would be reassuring. A PET/CT may confirm suspicion for metastases or lymphoma. Although traditionally percutaneous biopsy of the spleen was avoided due to concerns about the risk of hemorrhage, more recent evidence shows it may be a safe option with good diagnostic yield in certain clinical situations.
 >
 > > [!quote]- References
@@ -248,7 +265,9 @@ questions: 16
 > - **C.** Portal hypertension
 > - **D.** Hydatid disease
 
-> [!success]- Answer: C. Portal hypertension
+> [!success]- Show answer
+> **Answer: C. Portal hypertension**
+>
 > This patient has numerous tiny Gamna-Gandy bodies scattered throughout the spleen. Gamna-Gandy bodies are subcentimeter foci representing the sequela of microhemorrhages and are most commonly seen in the setting of portal hypertension. The lesions do not enhance and contain a combination of iron, fibrosis, and calcium. They are usually not visible on CT, but MRI sequences that are sensitive to iron make these lesions conspicuous. The MR images in this patient demonstrate the expected features of iron-containing lesions, with hypointensity on all sequences and additional loss of signal on the gradient-echo T1W in-phase compared to the out-of-phase images. On a 1.5-T magnet, the in-phase images are performed with a longer TE of about 4.8 msec compared to the out-of-phase TE of 2.4 msec, and therefore, the in-phase images are more sensitive to T2* susceptibility effects of the iron in the hemosiderin. Gamna-Gandy bodies are found in about 10% of patients with portal hypertension and also in patients with sickle cell disease. They are not a feature in lymphoma, myelofibrosis, or hydatid disease.
 >
 > > [!quote]- References
@@ -272,7 +291,9 @@ questions: 16
 > - **C.** Hamartoma
 > - **D.** Angiosarcoma
 
-> [!success]- Answer: C. Hamartoma
+> [!success]- Show answer
+> **Answer: C. Hamartoma**
+>
 > T1W and fat-saturated T2W MR images demonstrate a subtle ovoid lesion within the spleen that is nearly isointense to surrounding spleen and associated with a smooth contour bulge. Arterial phase T1W image reveals diffuse, mildly heterogeneous hyperenhancement relative to splenic parenchyma, and delayed phase image shows isointensity such that it is barely perceptible relative to splenic parenchyma. These features are most consistent with a splenic hamartoma.
 >
 > ![[CR GI 7-10 ans.jpg]]
@@ -298,7 +319,9 @@ questions: 16
 > - **C.** Splenic rupture
 > - **D.** Pancreatic necrosis
 
-> [!success]- Answer: C. Splenic rupture
+> [!success]- Show answer
+> **Answer: C. Splenic rupture**
+>
 > Patients with chronic leukemias usually have diffuse splenic involvement resulting in massive splenomegaly as seen in this patient with chronic lymphocytic leukemia. Patients with splenomegaly from any cause are at increased risk for traumatic and nontraumatic (“spontaneous”) splenic rupture. The enlarged spleen extends below the protection of the ribcage and is prone to injury. Spontaneous rupture with hemoperitoneum is a rare cause of acute abdomen but may occur with minor activities such as coughing or sneezing. Patients with splenomegaly are also prone to splenic infarcts as perfusion to parts of the enlarged organ may be suboptimal. An enlarged spleen may sequester platelets resulting in thrombocytopenia. A wandering spleen is associated with a congenitally elongated splenic vascular pedicle and underdevelopment of ligamentous attachments. This allows the organ greater mobility which places patient at risk for splenic torsion. The spleen in this case is in the correct position without evidence of wandering. Although an enlarged spleen may displace the left kidney, this is not typically associated with urinary obstruction. The splenic artery supplies branches to the pancreatic body and tail, which should be identified and preserved at the time of transcatheter embolization of the splenic artery, but splenomegaly in itself is not a risk factor for pancreatic necrosis. Various methods have been proposed to define splenomegaly. Practically, the easiest methods are subjective assessment or a single maximum measurement, for example, 13 cm or greater on cross-sectional imaging. Normal size varies depending on the individual. A broad spectrum of disease can cause splenomegaly, the most common of which is congestion from portal hypertension. Other categories of pathology causing splenomegaly include malignancy (e.g., lymphoma), hematologic disorders (e.g., polycythemia vera), infection (e.g., mononucleosis with Epstein-Barr virus), storage disease (e.g., Gaucher disease), and autoimmune disease (e.g., rheumatoid arthritis).
 >
 > > [!quote]- References
@@ -320,7 +343,9 @@ questions: 16
 > - **C.** Beckwith-Wiedemann syndrome
 > - **D.** Neurofibromatosis type I
 
-> [!success]- Answer: A. Klippel-Trenaunay syndrome
+> [!success]- Show answer
+> **Answer: A. Klippel-Trenaunay syndrome**
+>
 > The spleen is diffusely replaced with multiple lesions, which are predominantly hypoattenuating, although there is some variation from lesion to lesion. While the imaging appearance is not specific, these findings are compatible with hemangiomatosis in this patient with Klippel-Trenaunay syndrome (KTS). KTS is a syndrome of angiomatosis with a triad of limb hypertrophy, port wine stains, and varicose veins. Visceral angiomatosis with gastrointestinal and genitourinary vascular malformations may occur, including involvement of the spleen with hemangiomas and/or lymphangiomas. Visceral angiomatosis increases the risk of a life-threatening internal hemorrhage. Beckwith-Wiedemann syndrome and neurofibromatosis type I are associated with limb hypertrophy and hepatosplenomegaly but not port wine stains or multiple splenic lesions. Patients with von Hippel-Lindau syndrome develop multiple benign and malignant neoplasms, most importantly renal cell carcinoma and central nervous system hemangioblastomas, but the disease does not involve the spleen.
 >
 > > [!quote]- References
@@ -342,7 +367,9 @@ questions: 16
 > - **C.** Asplenia
 > - **D.** Polysplenia
 
-> [!success]- Answer: D. Polysplenia
+> [!success]- Show answer
+> **Answer: D. Polysplenia**
+>
 > This patient has polysplenia, which is within the spectrum of heterotaxy syndromes. In this case, multiple splenic nodules are seen in the right abdomen. The stomach is on the right, the liver is midline, and the IVC is on the left. Heterotaxy syndromes are a group of congenital disorders of abnormal positioning of internal organs. Organ positioning may be referred to as situs solitus (normal), situs inversus (mirror image), or situs ambiguus (variable). In situs inversus, the liver is on the left rather than midline, and the intact spleen is on the right. Situs ambiguus is a spectrum but generally subdivided into polysplenia and asplenia. In polysplenia, the multiple splenic nodules may exist on the left or right sides, usually accompanying the stomach. In the chest, there may be bilateral left-sidedness with two bilobed lungs. In asplenia, there may be bilateral right-sidedness with two trilobed lungs. The liver is also midline, but the spleen is absent. There is a higher association of congenital anomalies with asplenia compared to polysplenia, especially cardiovascular anomalies. Asplenia is more often fatal.
 >
 > > [!quote]- References
@@ -369,7 +396,9 @@ questions: 16
 > - **B.** Posttraumatic sequela
 > - **C.** Old healed granulomatous infection
 
-> [!success]- Answer: see explanation
+> [!success]- Show answer
+> **Answer: see explanation**
+>
 > Patient 1: C. Old healed granulomatous infection Patient 2: A. Sickle cell anemia Patient 3: B. Posttraumatic sequela This series of cases shows some patterns of calcification found in the spleen. Patient 1 has multiple bright foci scattered in the spleen on noncontrast CT and ultrasound consistent with the calcified sequela of old healed granulomatous infection. A few foci are demonstrated in the liver on CT as well. The ability of MRI to detect tiny calcifications of this size is limited, and they are not usually visualized on MRI even on T2* sequences such as T1W gradient-echo in- and out-of-phase series. These foci are often identified incidentally after the lesions have healed with no clinical implications at the time of discovery. The granulomatous infections that tend to heal with calcification like these are histoplasmosis, which is endemic in the central United States, and tuberculosis. In AIDS patients, disseminated infection with Pneumocystis jiroveci (a yeast-like fungus initially misclassified as a protozoa and formerly known as Pneumocystis carinii) can produce this appearance. Occasionally, treated healed vasculitis or lymphoma will show multiple small calcifications. Patient 2 has experienced an autosplenectomy and now has an end-stage nonfunctioning spleen. The spleen is very atrophic and diffusely calcified, seen as a small curved density posterior to the contrast-filled stomach on the CT image. This appearance is classic for sickle cell disease. It can be visible on radiographs as demonstrated on the following image from a different patient also with sickle cell disease (arrows).
 >
 > ![[CR GI 7-15 ans.jpg]]
@@ -395,7 +424,9 @@ questions: 16
 > - **C.** Multiple lymphangiomas
 > - **D.** Multiple hemangiomas
 
-> [!success]- Answer: A. Angiosarcoma
+> [!success]- Show answer
+> **Answer: A. Angiosarcoma**
+>
 > This patient has angiosarcoma, a rare and aggressive malignancy that may originate in the spleen or liver. Angiosarcomas typically have a complex cystic appearance with central necrosis and irregular foci of internal nodularity, as seen in this case in the lesions throughout the spleen and liver. Lesions may be hypervascular with arterial enhancement, but degree of enhancement can be variable. They may be mistaken for hemangiomas. There is a propensity for spontaneous hemorrhage as well as early metastasis to the liver, bone, and lung. Because angiosarcoma is very rare, the initial considerations in the differential diagnosis of complex cystic masses within the spleen that have PET/CT uptake should include metastatic disease and infection (not among the answer choices). Angiosarcoma is the most common primary nonhematopoietic malignancy of the spleen. Splenic and hepatic angiosarcomas are associated with Thorotrast exposure. Hepatic angiosarcoma has been linked to vinyl chloride and arsenic exposure, but these exposures have not been linked with splenic angiosarcoma. Patients with leukemia have elevated white blood cell counts and diffuse splenomegaly. The white blood cell count in this patient was normal. (Focal chloromas in the setting of leukemia are possible but uncommon and usually solid.) While lymphoma is the most common malignancy to involve the spleen, the appearance of lymphoma (not an answer choice) on CT and PET/CT is typically more uniform. Complex appearance is occasionally seen with treated lymphoma or larger lesions. Lymphangiomas and hemangiomas are benign entities that do not demonstrate uptake on PET/CT.
 >
 > > [!quote]- References
@@ -417,7 +448,9 @@ questions: 16
 > - **C.** The disease is characterized histologically by noncaseating granulomas.
 > - **D.** The most common cause of death from this disease is central nervous system involvement.
 
-> [!success]- Answer: C. The disease is characterized histologically by noncaseating granulomas.
+> [!success]- Show answer
+> **Answer: C. The disease is characterized histologically by noncaseating granulomas.**
+>
 > These imaging findings associated with elevation of serum angiotensin-converting enzyme (ACE) level are consistent with sarcoidosis. There is mediastinal and hilar adenopathy, symmetric nodular interstitial lung disease, and numerous small hypoattenuating hepatic and splenic nodules. Sarcoidosis is a systemic inflammatory disease characterized by the development of noncaseating (nonnecrotizing) granulomas. The disease has protean manifestations and appears in the differential diagnosis across multiple organ systems. The constellation of findings may be seen in other granulomatous disease including disseminated infection by mycobacterial and fungal organisms. Findings also overlap with lymphoma and metastatic disease, but malignancies are unlikely to be bilaterally symmetric or upper lobe predominant. An elevated ACE level is neither highly sensitive nor specific for sarcoidosis, but significant elevation along with these findings supports the diagnosis. The multisystemic manifestations of sarcoidosis are summarized in the table below. The most common radiologic finding is intrathoracic adenopathy, identified in up to 85% of patients. Lymphadenopathy may contain calcifications. Mortality from sarcoidosis occurs in 1% to 5% of cases, usually from severe pulmonary or cardiac involvement. Abdominal abnormalities may be seen with or without intrathoracic manifestations. The liver and spleen are the most commonly affected abdominal viscera with involvement in >50% of patients at autopsy, although involvement may not be appreciated on imaging and <5% are symptomatic. The nodules are hypoenhancing to surrounding parenchyma and hypointense on T1W and T2W MR images. Asymptomatic involvement of the liver and spleen does not require treatment. Sarcoidosis is of uncertain etiology, but may be the result of an exaggerated cellular response to an antigenic trigger. In the United States, the disease is most prevalent in African Americans. There is variability in disease manifestation and natural history, ranging from spontaneous remission to chronic progressive disease. The mainstay of treatment is corticosteroids, although in severe cases, immunosuppressive agents such as methotrexate and cyclophosphamide may be used.
 >
 > Manifestations of Sarcoidosis

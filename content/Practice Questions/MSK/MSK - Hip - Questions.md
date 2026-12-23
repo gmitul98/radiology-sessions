@@ -12,7 +12,7 @@ questions: 16
 **16 questions** · Musculoskeletal Imaging: A Core Review (Spicer)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -28,7 +28,9 @@ questions: 16
 > - **C.** C
 > - **D.** D
 
-> [!success]- Answer: C. C
+> [!success]- Show answer
+> **Answer: C. C**
+>
 > The image presented is a long-axis, or sagittal, image of the left hip using a curvilinear transducer. A marks the acetabulum, B marks the labrum, and D marks the proximal femur inferior to the joint capsule. The needle should not be placed onto the acetabular side of the joint, within the labrum, or inferior to the joint capsule on the proximal femur. C marks the anterior recess of the femoral head neck junction and represents the most appropriate position to place the needle for a hip aspiration or injection under ultrasound guidance.
 >
 > > [!quote]- References
@@ -48,7 +50,9 @@ questions: 16
 > - **C.** MRI
 > - **D.** Ultrasound
 
-> [!success]- Answer: C. MRI
+> [!success]- Show answer
+> **Answer: C. MRI**
+>
 > MRI offers the best contrast resolution for detection of nondisplaced hip fractures. Contrast resolution is the ability to detect differences in intensities in adjacent regions on an image. In the hip, this would allow the detection of a nondisplaced fracture line, bone marrow edema, and hemorrhage.
 >
 > > [!quote]- References
@@ -70,7 +74,9 @@ questions: 16
 > - **C.** Distal displacement of the trochanters
 > - **D.** Anteversion of the acetabulum
 
-> [!success]- Answer: B. Coxa magna
+> [!success]- Show answer
+> **Answer: B. Coxa magna**
+>
 > Coxa magna represents a broadened femoral head with a short and wide femoral neck. This is seen in developmental dysplasia of the hip (DDH). Coxa magna results in femoral shortening, which leads to proximal displacement of both the lesser and greater trochanters. The least severe acetabular change is upturning of the lateral acetabular roof. The most severe acetabular change is lack of formation of the acetabulum with the femoral head forming a pseudoarticulation with the iliac bone. The acetabulum is retroverted in 37% of cases. DDH is bilateral in 20% of cases; therefore, the contralateral hip should be imaged. In infants, imaging of DDH is performed with ultrasound to avoid radiation.
 >
 > > [!quote]- References
@@ -93,7 +99,9 @@ questions: 16
 > - **D.** Rectus abdominis
 > - **E.** Sartorius
 
-> [!success]- Answer: E. Sartorius
+> [!success]- Show answer
+> **Answer: E. Sartorius**
+>
 > The image depicts avulsion of the anterior superior iliac spine, the attachment site of the sartorius. This injury can commonly be seen in kicking athletes and can be the result of a single episode of forceful contraction or repetitive overuse. Other pelvic and hip avulsion injuries include anterior inferior iliac spine (rectus femoris), ischial tuberosity (semimembranosus and semitendinosus), greater trochanter (gluteus medius), and lesser trochanter (iliopsoas). Tear or detachment of the rectus abdominis aponeurosis from the anteroinferior pubic symphysis is one of the several causes of athletic pubalgia, formerly referred to as a sports hernia. A classic teaching is that, in the adult patient, avulsion of the iliopsoas from the lesser trochanter should raise concern for a pathologic fracture.
 >
 > > [!quote]- References
@@ -115,7 +123,9 @@ questions: 16
 > - **C.** Sartorius tendon tear
 > - **D.** Rectus femoris tendon tear
 
-> [!success]- Answer: D. Rectus femoris tendon tear
+> [!success]- Show answer
+> **Answer: D. Rectus femoris tendon tear**
+>
 > The images demonstrate extensive edema at the anterior inferior iliac spine. The sagittal image shows no normal rectus femoris tendon fibers extending from the anterior inferior iliac spine. The rectus femoris muscle is a long fusiform muscle with two heads. The direct head originates from the anterior inferior iliac spine, and the indirect head originates from the superior acetabular ridge. Most rectus femoris injuries occur at the myotendinous junction. However, tears at the origin can occur in kicking injuries.
 >
 > > [!quote]- References
@@ -135,7 +145,9 @@ questions: 16
 > - **C.** Anterior inferior
 > - **D.** Posterior inferior
 
-> [!success]- Answer: A. Anterior superior
+> [!success]- Show answer
+> **Answer: A. Anterior superior**
+>
 > Acetabular labral detachments are more common than tears. Most acetabular labral tears are located anterosuperiorly. The anterior superior portion of the acetabular labrum may be affected by femoroacetabular impingement. Posterior acetabular labral tears are much less common and are usually seen in young and athletic patients.
 >
 > > [!quote]- References
@@ -156,7 +168,9 @@ questions: 16
 > - **D.** Both column
 > - **E.** Transverse with the posterior wall
 
-> [!success]- Answer: D. Both column
+> [!success]- Show answer
+> **Answer: D. Both column**
+>
 > Several systems exist for classification of acetabular fracture, but the Judet-LeTournel system is the most widely accepted. This classification system uses the column principle of the acetabulum. The anterior column is longer and larger and extends from the superior pubic ramus to the iliac wing. The posterior column extends from the ischiopubic ramus to the ilium. There are 10 types of fractures in the Judet-LeTournel system, but the most common (90%) are the both column, T shaped, transverse, transverse with posterior wall, and isolated posterior wall. Both column and T shaped fractures disrupt the obturator ring, and only the both column fracture involves the iliac wing.
 >
 > > [!quote]- References
@@ -181,7 +195,9 @@ questions: 16
 > - **D.** Pubic symphysis
 > - **E.** Soft tissues
 
-> [!success]- Answer A: B. Left hip
+> [!success]- Show answer (part A)
+> **Answer: B. Left hip**
+>
 > The pelvic radiograph demonstrates a subtle fracture of the left posterior wall of the acetabulum.
 >
 > > [!quote]- References
@@ -197,7 +213,9 @@ questions: 16
 > - **C.** Internal rotation
 > - **D.** External rotation
 
-> [!success]- Answer B: B. Posterior dislocation
+> [!success]- Show answer (part B)
+> **Answer: B. Posterior dislocation**
+>
 > On MRI, there is a moderate left hip effusion and a mildly displaced fracture of the left posterior acetabular wall. These findings are consistent with prior posterior hip dislocation. When the femoral head dislocates posteriorly, the posterior rim of the acetabulum may be fractured. Posterior hip dislocations are more common than anterior dislocations. Femoral head fractures are common in the setting of hip dislocations.
 >
 > > [!quote]- References
@@ -217,7 +235,9 @@ questions: 16
 > - **C.** Trochanteric
 > - **D.** Subcapital
 
-> [!success]- Answer: D. Subcapital
+> [!success]- Show answer
+> **Answer: D. Subcapital**
+>
 > Proximal femur fractures can be classified as intracapsular or extracapsular. Intracapsular fractures include subcapital, transcervical, and basicervical. Examples of extracapsular fractures include intertrochanteric, subtrochanteric, and trochanteric. Intracapsular fractures are much more susceptible to femoral head avascular necrosis with an incidence of 10% to 35%. If the fracture is subcapital and is significantly displaced, there is a 66% to 88% incidence of avascular necrosis of the fragment as a result of disruption of blood flow to the femoral head fragment.
 >
 > > [!quote]- References
@@ -240,7 +260,9 @@ questions: 16
 > - **D.** Left-sided inguinal hernia
 > - **E.** Stress fracture of the pubis
 
-> [!success]- Answer: B. Acute left-sided athletic pubalgia
+> [!success]- Show answer
+> **Answer: B. Acute left-sided athletic pubalgia**
+>
 > The image demonstrates abnormal edema in the left adductor musculature. The adductor longus tendon on the left is avulsed from its insertion on the pubic symphysis. The right adductor longus insertion is abnormally thickened. The patient had prior adductor longus repair on the right side. Athletic pubalgia is a difficult clinical diagnosis. There are multiple overlapping pathologies in the hip and groin region. In patients with clinical athletic pubalgia, the most common injuries are at the lateral border of the rectus abdominis slightly cephalad to its pubic attachment or at the origin of the rectus abdominis. A spectrum of injuries can be seen from partial tearing at the rectus abdominis–adductor longus aponeurosis to complete avulsion of the adductor longus tendon.
 >
 > > [!quote]- References
@@ -265,7 +287,9 @@ questions: 16
 > - **D.** Gluteus maximus tendon
 > - **E.** Iliopsoas tendon
 
-> [!success]- Answer A: C. Hamstring muscle complex tendons
+> [!success]- Show answer (part A)
+> **Answer: C. Hamstring muscle complex tendons**
+>
 > Axial and sagittal T2-weighted fat-saturated MR images of the left thigh show fluid at the expected location of the tendinous origin of the hamstring muscles, at the ischial tuberosity. The gluteus medius arises from the ilium and inserts onto the lateral greater trochanter of the femur. The adductor longus arises from the anterior pubic bone and inserts on the medial lip of the linea aspera of the femur. The gluteus maximus arises in part from the posterior sacrum and coccyx and inserts onto the gluteal tuberosity of the femur. The iliopsoas arises in part from the iliac fossa and the sacral ala and inserts onto the lesser trochanter of the femur.
 >
 > > [!quote]- References
@@ -279,7 +303,9 @@ questions: 16
 > - **C.** Semitendinosus
 > - **D.** Sartorius
 
-> [!success]- Answer B: B. Semimembranosus
+> [!success]- Show answer (part B)
+> **Answer: B. Semimembranosus**
+>
 > The hamstring muscles include the biceps femoris, semitendinosus, and semimembranosus. Each of these originates from the ischial tuberosity. The biceps femoris and semitendinosus begin as a conjoint tendon on the ischial tuberosity, posterior and medial relative to the semimembranosus. The semimembranosus, however, has a separate origin on the superior lateral facet of the ischial tuberosity, located more anterior and lateral on the tuberosity with respect to the biceps femoris and semitendinosus. The distally retracted semimembranosus tendon is well visualized on the sagittal image. The conjoint origin of the biceps femoris and semitendinosus is intact at the posterior ischial tuberosity, as seen on the axial image.
 >
 > > [!quote]- References
@@ -299,7 +325,9 @@ questions: 16
 > - **C.** Lateral subtrochanteric region
 > - **D.** Medial subtrochanteric region
 
-> [!success]- Answer: D. Medial subtrochanteric region
+> [!success]- Show answer
+> **Answer: D. Medial subtrochanteric region**
+>
 > Looser zones represent pseudofractures. In the femur, they are characteristically noted inferior to the lesser trochanter on the medial side of the subtrochanteric region of the femur. They represent focal deposition of uncalcified osteoid, seen as an ill-defined horizontal linear lucency in the cortex that does not span the complete diameter of the bone. They may have sclerosis parallel to the margins. These are often bilaterally symmetric. In addition to the femur, they may also be seen in the pubic rami, axillary margin of the scapula, ribs, and the proximal ulna.
 >
 > > [!quote]- References
@@ -321,7 +349,9 @@ questions: 16
 > - **C.** An infectious process
 > - **D.** A histiocytic response
 
-> [!success]- Answer: D. A histiocytic response
+> [!success]- Show answer
+> **Answer: D. A histiocytic response**
+>
 > Particle disease is also known as aggressive granulomatosis. It is a histiocytic response of the bone to small polyethylene particles shed from the lining of the hardware. It causes localized osteolysis and may demonstrate a superiorly malpositioned femoral head component. The provided image demonstrates a large lucency around the femoral component of the arthroplasty, consistent with osteolysis. Treatment commonly requires revision. The collection around the hip can be distinguished clinically from infection by lack of night pain and fever, but hip aspiration may be required to confirm the diagnosis.
 >
 > > [!quote]- References
@@ -343,7 +373,9 @@ questions: 16
 > - **C.** Bloody material
 > - **D.** Serous material
 
-> [!success]- Answer: A. Gelatinous material
+> [!success]- Show answer
+> **Answer: A. Gelatinous material**
+>
 > The lucency surrounding the right hip prosthesis hardware is the important finding, suggesting hardware loosening. In the hip, hardware loosening can lead to distention of the iliopsoas bursa. The bursa becomes filled with debris-laden macrophages, which are associated with particle disease. When the iliopsoas bursa or joint fluid is aspirated, the material is thick and gelatinous. If this were an iliopsoas abscess, it might be purulent. If this were a hematoma or pseudotumor from hemophilia, it might be bloody.
 >
 > > [!quote]- References
@@ -363,7 +395,9 @@ questions: 16
 > - **C.** Stress shielding
 > - **D.** Polyethylene component wear
 
-> [!success]- Answer: B. Change in the position of the hardware
+> [!success]- Show answer
+> **Answer: B. Change in the position of the hardware**
+>
 > A change in the position of an implant is the most specific sign for arthroplasty loosening. This change may be seen as subsidence of a component into the underlying bone or tilting of a component. Positional change may be subtle and only detected when comparison is made with prior exams. A cemented component may show slight lucency at the interface between bone and cement, but is not considered by most to be a radiographic manifestation of loosening until it is >2 mm and surrounds the majority of the component. The presence of an implant alters the stress loading on the native bone. This alteration may lead to a reduction in bone mass and a loss of bone density, termed stress shielding. It characteristically occurs in the proximal femoral shaft in the setting of a total hip arthroplasty. Polyethylene wear is thinning of the component in the weight-bearing region as compared to other areas of the liner.
 >
 > > [!quote]- References
@@ -387,7 +421,9 @@ questions: 16
 > - **C.** Trauma
 > - **D.** Osteoarthrosis
 
-> [!success]- Answer A: B. Osteonecrosis
+> [!success]- Show answer (part A)
+> **Answer: B. Osteonecrosis**
+>
 > Osteonecrosis is also known as ischemic necrosis, aseptic necrosis, and avascular necrosis. It results in necrosis of the cellular elements of bone secondary to ischemia. This ischemia may be posttraumatic in nature, resulting in a disrupted blood supply. Alternatively, it may be the result of corticosteroid use, which causes enlargement of the intramedullary fat cells and consequently leads to increased intramedullary pressure and inhibition of blood flow. Patchy sclerosis of the femoral head is an early radiographic finding. Late radiographic findings in the hip include femoral head irregularity and fragmentation, collapse of the femoral head articular surface, and secondary osteoarthrosis.
 >
 > > [!quote]- References
@@ -403,7 +439,9 @@ questions: 16
 > - **C.** Increased T2 cortex signal sign
 > - **D.** Double-line sign
 
-> [!success]- Answer B: D. Double-line sign
+> [!success]- Show answer (part B)
+> **Answer: D. Double-line sign**
+>
 > On MR imaging, the double-line sign is classically seen in association with osteonecrosis. This finding is depicted by a low signal intensity line along the periphery of the infarct and a brighter signal line at the interface with the infarcted bone. The crescent sign is a radiographic finding in osteonecrosis indicating a subchondral fracture.
 >
 > > [!quote]- References

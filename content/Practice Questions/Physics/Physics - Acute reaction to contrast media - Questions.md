@@ -12,7 +12,7 @@ questions: 13
 **13 questions** · Musculoskeletal Imaging: A Core Review (Spicer), Genitourinary Imaging: A Core Review (Davenport, 2015), Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -26,7 +26,9 @@ questions: 13
 > - **C.** 0.3 mL of 1/10,000 dilution of epinephrine IM
 > - **D.** 0.3 mL of 1/10,000 dilution of epinephrine IV
 
-> [!success]- Answer: B. 1 to 3 mL of 1/10,000 dilution of epinephrine IV
+> [!success]- Show answer
+> **Answer: B. 1 to 3 mL of 1/10,000 dilution of epinephrine IV**
+>
 > Reactions to iodinated contrast for which epinephrine treatment should be considered include severe hives, diffuse erythema with hypotension, moderate or severe bronchospasm, all forms of laryngeal edema, persistent hypotension, and those who are unresponsive and pulseless. The correct dose of epinephrine is either 1 to 3 mL of 1/10,000 dilution IV or 0.3 mL of 1/1,000 dilution IM.
 >
 > > [!quote]- References
@@ -49,7 +51,9 @@ questions: 13
 > - **D.** 1.0 mg intramuscularly
 > - **E.** The pictured drug is contraindicated for the treatment of anaphylactic shock.
 
-> [!success]- Answer: A. 0.1 mg intravenously
+> [!success]- Show answer
+> **Answer: A. 0.1 mg intravenously**
+>
 > The pictured medication is 1:10,000 epinephrine. This concentration is used for intravenous administration. It is 10-fold less concentrated than doses used for intramuscular administration (1:1,000). The recommended dose of IV epinephrine (1:10,000) is 0.1 mg, which equals 1 mL of a 1:10,000 solution. A 1.0-mg dose (10 mL) is the dose used for the treatment of cardiopulmonary arrest (e.g., pulseless electrical activity) and should not be used for the treatment of anaphylaxis. Overdose of intravenous epinephrine has been associated with cardiovascular toxicity, including myocardial infarction and stroke.
 >
 > > [!quote]- References
@@ -69,7 +73,9 @@ questions: 13
 > - **C.** Heart rate
 > - **D.** Body temperature
 
-> [!success]- Answer: C. Heart rate
+> [!success]- Show answer
+> **Answer: C. Heart rate**
+>
 > Anaphylactic shock and vasovagal reactions can present with hypotension. In both, the oxygen saturation and body temperature may initially be relatively normal. The key factor discriminating the two is the patient's heart rate. Anaphylactic shock is accompanied by tachycardia (>100 bpm), which is a physiologic response to peripheral vasodilation, while vasovagal reactions are accompanied by bradycardia (<60 bpm), which is due to parasympathetic output by the vagus nerve.
 >
 > > [!quote]- References
@@ -91,7 +97,9 @@ questions: 13
 > - **C.** Administer atropine 0.6 mg intravenously.
 > - **D.** Administer methylprednisolone 125 mg intravenously.
 
-> [!success]- Answer: C. Administer atropine 0.6 mg intravenously.
+> [!success]- Show answer
+> **Answer: C. Administer atropine 0.6 mg intravenously.**
+>
 > The scenario (bradycardia [45 bpm] and hypotension [92/50]) describes a vasovagal reaction, which typically presents as bradycardia, hypotension, mental status changes and, occasionally, loss of consciousness. The presence of bradycardia (<60 bpm) distinguishes a vasovagal reaction from anaphylactic shock. Anaphylactic shock usually presents with tachycardia (>100 bpm). The management of a vasovagal reaction that is unresponsive to conservative measures (i.e., laying the patient supine, raising the patient's legs, administering isotonic intravenous fluids) is 0.6 to 1.0 mg intravenous atropine.
 >
 > Diphenhydramine (Answer B) and methylprednisolone (Answer D) are medications used in the treatment of an allergic-like reaction. Epinephrine (Answer A) is the treatment of choice for anaphylactic shock and other severe allergic-like reactions. Vasovagal reactions are physiologic reactions (non–allergic-like) and therefore should not be treated like an allergic-like reaction.
@@ -113,7 +121,9 @@ questions: 13
 > - **C.** 12 hours
 > - **D.** 20 hours
 
-> [!success]- Answer: C. 12 hours
+> [!success]- Show answer
+> **Answer: C. 12 hours**
+>
 > The shortest oral corticosteroid premedication regimen shown to be efficacious in the prevention of contrast reactions to iodinated contrast media is 12 hours. There are two widely used protocols, referred to as the “Lasser prep” (12-hour regimen using two doses of 32-mg oral methylprednisolone 12 and 2 hours prior to contrast material administration) and the “Greenberger prep” (13-hour regimen using three doses of 50-mg oral prednisone 13, 7, and 1 hours prior to contrast material administration combined with 50-mg oral diphenhydramine 1 hour prior to contrast material administration). The “Lasser prep” has the strongest evidence to support it, but both regimens see widespread clinical use. Shorter oral dosing 2 hours prior to contrast material administration has been shown to be not effective. Oral regimens between 2 and 12 hours prior to contrast material administration have not been rigorously tested.
 >
 > > [!quote]- References
@@ -136,7 +146,9 @@ questions: 13
 > - **D.** Quadriceps
 > - **E.** Epinephrine is not indicated.
 
-> [!success]- Answer: D. Quadriceps
+> [!success]- Show answer
+> **Answer: D. Quadriceps**
+>
 > The scenario describes the life-threatening condition of anaphylactic shock (hypotension, tachycardia). The treatment is epinephrine. 1:1,000 epinephrine is the concentration used for intramuscular and subcutaneous dosing, with subcutaneous doses discouraged for hypotensive patients due to poorer absorption and slower drug delivery. The optimal site for the intramuscular administration of 1:1,000 epinephrine is in the anterolateral thigh (quadriceps), which has been shown to have superior drug delivery compared to the shoulder (deltoid). 1:1,000 epinephrine should not be administered intravascularly because it can cause severe cardiovascular toxicity (e.g., myocardial infarction, stroke).
 >
 > > [!quote]- References
@@ -157,7 +169,9 @@ questions: 13
 > - **D.** 50%
 > - **E.** 100%
 
-> [!success]- Answer: A. <1%
+> [!success]- Show answer
+> **Answer: A. <1%**
+>
 > The risk of this patient developing a severe breakthrough contrast reaction (i.e., a severe allergic-like reaction that develops in spite of corticosteroid premedication) is <1%. In patients who have had a prior breakthrough reaction of any severity, the majority (88% [174/197]) will not experience a repeat breakthrough reaction on a future contrast-enhanced study using similar contrast media. When a breakthrough reaction does occur, breakthrough reactions are usually similar in severity or less severe than the original contrast reaction (92% [118/128]). In patients with a mild index reaction, severe breakthrough reactions are rare (0% [0/103]).
 >
 > > [!quote]- References
@@ -178,7 +192,9 @@ questions: 13
 > - **D.** 1.0 mg
 > - **E.** Epinephrine is not indicated.
 
-> [!success]- Answer: B. 0.3 mg
+> [!success]- Show answer
+> **Answer: B. 0.3 mg**
+>
 > The scenario describes the life-threatening condition of laryngeal edema. Stridor, which is an audible high-pitched noise during inspiration, is an indicator of upper airway constriction (i.e., laryngeal swelling). This is distinguished from wheezing, which is an audible high-pitched noise during end expiration, and is an indicator of lower airway constriction (i.e., bronchospasm). The treatment for laryngeal edema is epinephrine, and the dose is 0.3 mg (0.3 mL of 1:1,000 epinephrine). If the epinephrine is given intravenously, the dose would be 0.1 mg (1 mL of 1:10,000 epinephrine).
 >
 > The first-line pharmaceutical for the treatment of wheezing (lower airway constriction) is an inhaled β2-adrenergic agonist (e.g., albuterol). If bronchospasm progresses and is unresponsive to inhaled β2-adrenergic agonist therapy, epinephrine should be administered.
@@ -204,7 +220,9 @@ questions: 13
 > - **C.** CT angiogram
 > - **D.** Embolization
 
-> [!success]- Answer: A. Observation
+> [!success]- Show answer
+> **Answer: A. Observation**
+>
 > The clinical picture is most consistent with a vasovagal reaction, which is characterized by bradycardia and hypotension. Vasovagal reactions are uncommon, self-limited complications of minimally invasive procedures. They can be exacerbated by quick changes in position and are best managed by positional maneuvers, intravenous isotonic fluids, and observation.
 >
 > The best next step for this now-asymptomatic patient is observation with serial vital sign monitoring. Review of the intraprocedural images demonstrates correct placement of the needle between the inferior vena cava and aorta. If the patient's symptoms were from bleeding, they would likely be accompanied by abdominal pain and tachycardia and would likely persist despite changes in position.
@@ -226,7 +244,9 @@ questions: 13
 > - **C.** Administer flumazenil 0.1 mg IV, may repeat q1 min, goal is respiratory rate >10
 > - **D.** Administer flumazenil 1.0 mg IV, may repeat q1 min, goal is respiratory rate >10
 
-> [!success]- Answer: A. Administer naloxone 0.2 mg IV q2–3 min until his respiratory rate is >10
+> [!success]- Show answer
+> **Answer: A. Administer naloxone 0.2 mg IV q2–3 min until his respiratory rate is >10**
+>
 > The patient is suffering from iatrogenic opioid-induced respiratory depression. The best next step is to administer 0.2 mg naloxone IV over 30 seconds, with redosing every 2 to 3 minutes until the patient's respiratory rate is >10.
 >
 > Naloxone is the reversal agent for opioids (e.g., fentanyl), and flumazenil is the reversal agent for benzodiazepines (e.g., midazolam). The initial adult dose for the treatment of oversedation is 0.2 mg for naloxone (may repeat every 2 to 3 minutes) and 0.1 to 0.2 mg for flumazenil (may repeat every minute, maximum dose is 1 mg). The dose for both agents is lower for the treatment of oversedation compared to the treatment of a suspected overdose. Additionally, flumazenil is dosed more carefully because it can induce seizures in patients who are benzodiazepine dependent and/or who have a seizure history. Naloxone can be dosed more liberally, although patients who are opioid dependent can experience significant pain after its use.
@@ -248,7 +268,9 @@ questions: 13
 > - **C.** Methylprednisolone sodium succinate 40 mg IV 1 hour before contrast administration
 > - **D.** Dexamethasone sodium sulfate 30 mg IV 2 hours before contrast administration
 
-> [!success]- Answer: B. Prednisone 50 mg by mouth at 13 hours, 7 hours, and 1 hour before contrast media injection, plus diphenhydramine 50 mg, IV, IM, or PO 1 hour before
+> [!success]- Show answer
+> **Answer: B. Prednisone 50 mg by mouth at 13 hours, 7 hours, and 1 hour before contrast media injection, plus diphenhydramine 50 mg, IV, IM, or PO 1 hour before**
+>
 > Prednisone 50 mg by mouth at 13 hours, 7 hours, and 1 hour before contrast media injection, plus diphenhydramine 50 mg, IV, IM, or PO 1 hour before. Premedication may be used for patients at heightened risk for an allergic reaction to contrast. The two most frequently used protocols per the American College of Radiology Manual on Contrast Media are 1. Prednisone: 50 mg PO at 13 hours, 7 hours, and 1 hour before administration with diphenhydramine (Benadryl) 50 mg PO/IV/IM 1 hour before contrast media exposure 2. Methylprednisolone (Medrol) 32 mg by mouth 12 hours and 2 hours before
 >
 > In instances where contrast is required within a shorter time, the following options exist, which are ordered in decreasing desirability:
@@ -273,7 +295,9 @@ questions: 13
 > - **C.** Epinephrine IM
 > - **D.** Epinephrine IV
 
-> [!success]- Answer: A. No treatment is necessary in most cases.
+> [!success]- Show answer
+> **Answer: A. No treatment is necessary in most cases.**
+>
 > No treatment is necessary in most cases.
 
 - [ ] Done
@@ -290,7 +314,9 @@ questions: 13
 > - **C.** IV epinephrine (1:1,000) 1 to 3 mL
 > - **D.** IV epinephrine (1:10,000) 0.3 mL
 
-> [!success]- Answer: B. IM epinephrine (1:1,000) 0.3 mL
+> [!success]- Show answer
+> **Answer: B. IM epinephrine (1:1,000) 0.3 mL**
+>
 > IM epinephrine (1:1,000) 0.3 mL (= 0.3 mg).
 
 - [ ] Done

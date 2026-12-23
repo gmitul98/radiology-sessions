@@ -12,7 +12,7 @@ questions: 4
 **4 questions** · Neuroradiology: A Core Review (Dubey, 2018)
 
 > [!tip]- How to use this bank
-> Read the question and pick your answer, then tap **Answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
+> Read the question and pick your answer, then tap **Show answer** to open it. Each answer keeps the book's full explanation, including why the other choices are wrong. Tick **Done** when you finish a question.
 
 ---
 
@@ -32,7 +32,9 @@ questions: 4
 > - **C.** Cocaine abuse
 > - **D.** Uncontrolled hypertension
 
-> [!success]- Answer A: B. Oral contraceptive use
+> [!success]- Show answer (part A)
+> **Answer: B. Oral contraceptive use**
+>
 > Oral contraceptive use. The images show bilateral subarachnoid and small focus of parenchymal hemorrhage in superior convexities. This is seen in the setting of thrombus within the superior sagittal sinus seen on the CTA. Oral contraceptive use predisposes to sinus thrombosis.
 
 > [!question] Part B
@@ -43,7 +45,9 @@ questions: 4
 > - **C.** Sylvian vein
 > - **D.** Internal cerebral vein
 
-> [!success]- Answer B: D. Internal cerebral vein
+> [!success]- Show answer (part B)
+> **Answer: D. Internal cerebral vein**
+>
 > Internal cerebral vein. All the other veins are a part of the superficial venous drainage system. Note that the other names for these structures are superior anastomotic vein (Trolard), inferior anastomotic (Labbé), and superficial middle cerebral vein (sylvian vein).
 >
 > ![[CR NEURO 7-8b ans.jpg]]
@@ -77,7 +81,9 @@ questions: 4
 > - **C.** Creutzfeldt-Jakob disease
 > - **D.** Bithalamic glioma
 
-> [!success]- Answer: B. Deep venous sinus thrombosis
+> [!success]- Show answer
+> **Answer: B. Deep venous sinus thrombosis**
+>
 > Deep venous sinus thrombosis. There is bithalamic signal abnormality seen in the setting of complete occlusion of the straight sinus and vein of Galen.
 >
 > ![[CR NEURO 7-11 ans.jpg]]
@@ -106,12 +112,14 @@ questions: 4
 >
 > Which structure corresponds to the cavernous sinus? A. B. C. D. E. F.
 
-> [!success]- Answer A: F
+> [!success]- Show answer (part A)
+> **Answer: F**
 
 > [!question] Part B
 > Which structure corresponds to the internal cerebral vein? A. B. C. D. E. F.
 
-> [!success]- Answer B: B
+> [!success]- Show answer (part B)
+> **Answer: B**
 
 - [ ] Done
 
@@ -127,7 +135,9 @@ questions: 4
 > - **C.** Vein of Galen
 > - **D.** Vein of Trolard
 
-> [!success]- Answer: D. Vein of Trolard
+> [!success]- Show answer
+> **Answer: D. Vein of Trolard**
+>
 > Vein of Trolard
 >
 > ![[CR NEURO 19-4 ans.jpg]]
