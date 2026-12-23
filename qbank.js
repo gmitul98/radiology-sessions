@@ -1,8 +1,8 @@
 // Question bank mode for Practice Questions pages.
 // Turns "## Question N" sections (a [!question] callout + a [!success] answer callout) into
 // one-question-at-a-time cards: pick an answer, Submit, see right/wrong and the explanation.
-// Results are saved in this browser (localStorage) and summarised on every bank and on the
-// Practice Questions Home page.
+// Results are saved in this browser (localStorage) and synced to the site's Worker (/api/qbank),
+// so every device you sign in on shares them. Summarised on every bank and on Practice Questions Home.
 ;(function () {
   var STORE = "qbank:v1"
 
@@ -12,6 +12,76 @@
   function save(db) {
     try { localStorage.setItem(STORE, JSON.stringify(db)) } catch (e) {}
   }
+  // ---------- sync with the site's Worker (/api/qbank), behind Cloudflare Access ----------
+  var API = "/api/qbank"
+  var sync = { enabled: true, state: "idle", last: 0, timer: null, listeners: [] }
+  function mergeDb(a, b) {
+    var out = {}, pages = {}
+    Object.keys(a || {}).forEach(function (k) { pages[k] = 1 })
+    Object.keys(b || {}).forEach(function (k) { pages[k] = 1 })
+    Object.keys(pages).forEach(function (page) {
+      var pa = (a && a[page]) || {}, pb = (b && b[page]) || {}
+      var reset = Math.max(pa.__reset || 0, pb.__reset || 0), rec = {}, ids = {}
+      if (reset) rec.__reset = reset
+      Object.keys(pa).forEach(function (k) { ids[k] = 1 })
+      Object.keys(pb).forEach(function (k) { ids[k] = 1 })
+      Object.keys(ids).forEach(function (id) {
+        if (id.indexOf("__") === 0) return
+        var x = pa[id], y = pb[id]
+        var pick = x && y ? ((y.at || 0) > (x.at || 0) ? y : x) : x || y
+        if (pick && (pick.at || 0) > reset) rec[id] = pick
+      })
+      out[page] = rec
+    })
+    return out
+  }
+  function setSync(state) {
+    sync.state = state
+    if (state === "ok") sync.last = Date.now()
+    sync.listeners.forEach(function (f) { try { f() } catch (e) {} })
+  }
+  function pull() {
+    if (!sync.enabled) return Promise.resolve(false)
+    setSync("busy")
+    var ctl = typeof AbortController !== "undefined" ? new AbortController() : null
+    var t = setTimeout(function () { ctl && ctl.abort() }, 4000)
+    return fetch(API, { credentials: "same-origin", cache: "no-store", signal: ctl ? ctl.signal : undefined })
+      .then(function (r) {
+        clearTimeout(t)
+        if (r.status === 404 || r.status === 405) { sync.enabled = false; setSync("off"); return false }
+        if (!r.ok || (r.headers.get("content-type") || "").indexOf("json") < 0) throw new Error("sync " + r.status)
+        return r.json().then(function (remote) {
+          var merged = mergeDb(load(), remote)
+          save(merged)
+          setSync("ok")
+          return true
+        })
+      })
+      .catch(function () { clearTimeout(t); setSync("offline"); return false })
+  }
+  function push(keepalive) {
+    if (!sync.enabled) return
+    clearTimeout(sync.timer); sync.timer = null
+    setSync("busy")
+    fetch(API, { method: "PUT", credentials: "same-origin", keepalive: !!keepalive,
+      headers: { "content-type": "application/json" }, body: JSON.stringify(load()) })
+      .then(function (r) {
+        if (r.status === 404 || r.status === 405) { sync.enabled = false; setSync("off"); return }
+        if (!r.ok) throw new Error("sync " + r.status)
+        return r.json().then(function (merged) { save(mergeDb(load(), merged)); setSync("ok") })
+      })
+      .catch(function () { setSync("offline"); sync.dirty = true })
+  }
+  function schedulePush() {
+    sync.dirty = true
+    clearTimeout(sync.timer)
+    sync.timer = setTimeout(function () { sync.dirty = false; push(false) }, 2500)
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden" && sync.timer) { push(true) }
+  })
+  window.addEventListener("online", function () { if (sync.dirty) push(false) })
+
   function pageKey(path) {
     return decodeURIComponent(path || location.pathname).replace(/\.html$/, "").replace(/\/+$/, "").replace(/\/index$/, "")
   }
@@ -27,7 +97,7 @@
     return s === t
   }
   function bankSummary(rec) {
-    var ids = Object.keys(rec || {}), right = 0
+    var ids = Object.keys(rec || {}).filter(function (k) { return k.indexOf("__") !== 0 }), right = 0
     ids.forEach(function (k) { if (rec[k].correct) right++ })
     return { answered: ids.length, right: right }
   }
@@ -177,6 +247,7 @@
       save(db2)
       db = db2
       updateHeader()
+      schedulePush()
     }
 
     function reveal(item, r, scroll) {
@@ -226,6 +297,15 @@
     var retryB = el("button", "qb-btn qb-ghost", "Retry this question")
     var resetB = el("button", "qb-btn qb-ghost", "Reset bank")
     tools.appendChild(modeSel); tools.appendChild(retryB); tools.appendChild(listB); tools.appendChild(resetB)
+    var syncEl = el("span", "qb-sync")
+    tools.appendChild(syncEl)
+    function paintSync() {
+      var st = sync.state, t = sync.last ? new Date(sync.last).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""
+      syncEl.className = "qb-sync " + st
+      syncEl.textContent = st === "ok" ? "✓ Synced " + t : st === "busy" ? "Syncing…" : st === "offline" ? "Saved on this device · will sync when online" : st === "off" ? "Saved on this device only" : ""
+    }
+    sync.listeners = [paintSync]
+    paintSync()
     panel.appendChild(stats); panel.appendChild(dots); panel.appendChild(tools)
     first.parentNode.insertBefore(panel, first)
     var bottomNav = nav
@@ -297,8 +377,8 @@
     retryB.onclick = function () { var it = good[cur]; if (it) resetItem(it) }
     resetB.onclick = function () {
       if (!confirmReset()) return
-      var db2 = load(); delete db2[key]; save(db2); db = load(); db[key] = {}
-      good.forEach(resetItem); updateHeader(); show(0)
+      var db2 = load(); db2[key] = { __reset: Date.now() }; save(db2); db = db2
+      good.forEach(resetItem); updateHeader(); show(0); schedulePush()
     }
     function confirmReset() {
       if (resetB.dataset.armed) { delete resetB.dataset.armed; resetB.textContent = "Reset bank"; return true }
@@ -348,9 +428,17 @@
 
   function init() {
     var article = document.querySelector("article")
-    if (!article) return
-    buildBank(article)
-    decorateLinks(article)
+    if (!article || article.dataset.qbInit) return
+    article.dataset.qbInit = "1"
+    var isBank = Array.prototype.some.call(article.querySelectorAll("h2"), function (h) { return /^Question\s+\d+/i.test(h.textContent.trim()) })
+    var linksToBanks = article.querySelector('a.internal[href*="questions" i]')
+    if (!isBank && !linksToBanks) return
+    // fetch the latest results from the server first (max ~4 s), then draw
+    pull().then(function () {
+      if (!document.body.contains(article)) return
+      buildBank(article)
+      decorateLinks(article)
+    })
   }
 
   document.addEventListener("nav", init)

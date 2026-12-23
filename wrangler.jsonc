@@ -1,11 +1,18 @@
-// Cloudflare Workers config: serve the built Quartz site (the "public" folder) as static files.
+// Cloudflare Workers config for the Radiology Core Curriculum site.
+// - Serves the built Quartz site (./public) as static files.
+// - worker.js handles /api/* (question-bank results, saved per signed-in user in Workers KV).
 // "name" must match the Worker's name in the Cloudflare dashboard.
 {
   "name": "radiology-sessions",
+  "main": "./worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // Storage for question-bank results. Cloudflare creates it automatically on the first deploy.
+  "kv_namespaces": [{ "binding": "QBANK" }]
 }

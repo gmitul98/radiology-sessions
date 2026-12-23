@@ -38,3 +38,6 @@
 .qb-score { display: inline-block; margin-left: 0.4rem; font-size: 0.75rem; padding: 0 0.4rem; border-radius: 4px; color: #fff; }
 .qb-score.ok { background: #2e9d5a; }
 .qb-score.bad { background: #d24b4b; }
+.qb-sync { margin-left: auto; font-size: 0.75rem; color: var(--darkgray); }
+.qb-sync.ok { color: #2e9d5a; }
+.qb-sync.offline { color: #c07a00; }
