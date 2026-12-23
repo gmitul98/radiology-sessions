@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: en-US
-  baseUrl: gmitul98.github.io/radiology-sessions
+  baseUrl: radiology-sessions.mitulg98.workers.dev
   ignorePatterns:
     - private
     - templates
