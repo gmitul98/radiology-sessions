@@ -1,0 +1,11 @@
+// Cloudflare Workers config: serve the built Quartz site (the "public" folder) as static files.
+// "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "name": "radiology-sessions",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
