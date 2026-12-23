@@ -36,6 +36,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#7. Ovarian cancer|7. Ovarian cancer]]
 > - [[#8. Ovarian hyperstimulation and PCOS|8. Ovarian hyperstimulation and PCOS]]
 > - [[#9. Adnexal cystic lesions and the fallopian tube|9. Adnexal cystic lesions and the fallopian tube]]
+> - [[#Core Review points|Core Review points]]
 > - [[#10. Practice cases|10. Practice cases]]
 
 ---
@@ -83,6 +84,7 @@ The **cumulus oophorus** is a small mound of cells protruding into a mature domi
 ### Ovarian size, young vs old (CTC)
 - Normal ovarian volume is up to about **15 mL** (some say 20 mL). The **postmenopausal ovary should not exceed about 6 mL**; volume falls from about 8 mL at 40 to about 1 mL at 70.
 - Pediatric ovaries stay small until about age 8–9.
+- Postmenopausal (>1 year after menses stop) ovaries are atrophic, lack follicles, and can be hard to find on ultrasound *(CTC p. 419)*.
 - A postmenopausal ovary is abnormal if it is bigger than normal or **twice the size of the other ovary**, even with no visible mass.
 - **Premenopausal ovaries can be hot on PET** depending on the cycle (so do PET in the first week of the cycle). **Postmenopausal ovaries should not be hot.**
 - **Fertility drugs** like clomiphene make many follicles in both ovaries, often >20 mm by mid cycle.
@@ -114,6 +116,7 @@ The classic picture is an **enlarged, edematous ovary with abnormal Doppler and 
   - **Unusual position**, sometimes even on the opposite side of the pelvis
   - **Follicles pushed to the periphery** by central edema and hemorrhage
   - **Free fluid** in the pelvis
+  - **Peripheral cysts may show fluid–debris levels** *(CTC p. 427)*.
   - **Variable Doppler:** absent flow is not always seen and usually means necrosis/infarction. Flow can also be normal, intermittent, or show absent or reversed arterial diastolic flow.
 
 CT and MRI show the same things. **An enlarged ovary is the most common (nonspecific) finding**, and a twisted pedicle, when you see it, is pathognomonic.
@@ -146,7 +149,7 @@ Core Radiology sorts ovarian masses into three groups:
 - **Endometrioma**
 - **Neoplasms:** primary ovarian (germ cell, sex cord-stromal, epithelial, other) and metastatic
 
-In real practice the **great majority of ovarian masses are benign**: follicles, corpora lutea, hemorrhagic cysts, endometriomas, dermoids, and polycystic ovaries. Functional cysts change with the cycle and usually **disappear within about 6 weeks**; a cyst that persists or grows is no longer functional.
+In real practice the **great majority of ovarian masses are benign**: follicles, corpora lutea, hemorrhagic cysts, endometriomas, dermoids, and polycystic ovaries. Functional cysts change with the cycle and usually **disappear within about 6 weeks**; a cyst that persists or grows is no longer functional. Functioning cysts are usually ≤25 mm *(CTC p. 420)*.
 
 ### Follicular (simple) cyst
 A dominant follicle that fails to ovulate keeps growing and is called a follicular cyst once it is **>3 cm**. A **simple cyst** is round or oval, **anechoic**, has a smooth **imperceptibly thin wall**, shows **posterior acoustic enhancement**, and has **no solid parts, septations, or internal flow**.
@@ -171,7 +174,7 @@ A corpus luteum that fails to involute and keeps growing; like the follicular cy
 | RI (CTC) | 0.4–0.7 | **<0.4 or >0.7** (specific, not sensitive) |
 
 ### Theca lutein cysts
-Usually **multiple** and caused by **high hCG**. The ovary looks multilocular with large cysts, a **"spoke-wheel"** appearance. Causes:
+Usually **multiple** and caused by **high hCG**. The ovary looks multilocular with large cysts (~2–3 cm each, CTC p. 418), a **"spoke-wheel"** appearance. Causes:
 - **Molar pregnancy** (gestational trophoblastic disease)
 - **Multiple gestations**
 - **Fertility treatment** (gonadotropins or clomiphene) and ovarian hyperstimulation
@@ -218,6 +221,8 @@ The **Society of Radiologists in Ultrasound (SRU)** consensus (2010, updated 201
 ### General rules
 - Follow a simple cyst if it is **>7 cm premenopausal** or **>5 cm postmenopausal**.
 - On follow-up, regardless of age: a cyst **stable for 2 years**, or one that **shrinks by more than 10–15%** in average diameter, is benign and needs no more imaging.
+- CTC's simplified US rule: premenopausal <7 cm and postmenopausal <5 cm need no follow-up; above those sizes, follow up in 3 months *(CTC p. 419)*.
+- *The Core Review uses the 2010 SRU statement, under which a postmenopausal simple cyst >1 and ≤7 cm is called likely benign with yearly follow-up* ([[GU - Ovaries and adnexa - Questions#Question 7|CR Q 7]])*; the 2019 tables below drop that follow-up for well-seen cysts ≤5 cm.*
 
 ### Premenopausal simple cyst
 
@@ -338,7 +343,7 @@ About **1%** undergo malignant change (endometrioid or clear cell). Risk factors
 - Strictly, a teratoma has all three germ cell layers and a dermoid may have only two, but the terms are used interchangeably.
 - **Complications:** it is the classic **lead point for torsion**, especially when **>4 cm**. Rare: rupture into the peritoneum (chemical peritonitis) and malignant transformation (usually postmenopausal).
 
-**Ultrasound.** The classic picture is a complex cyst with an echogenic **Rokitansky nodule** (dermoid plug), a solid nodule projecting into the cyst from which hair or teeth may grow. Other signs:
+**Ultrasound.** The classic picture is a complex cyst with an echogenic **Rokitansky nodule** (dermoid plug), a solid nodule projecting into the cyst from which hair or teeth may grow. Septations in about 10% *(CTC p. 423)*. Other signs:
 - **Dot-dash pattern:** interrupted echogenic lines from hair and keratin fibers.
 - **Tip of the iceberg sign:** the bright near surface absorbs the beam and hides everything deeper.
 
@@ -363,10 +368,10 @@ About **1%** undergo malignant change (endometrioid or clear cell). Risk factors
 > **Rare cancers from benign lesions:** **dermoid → squamous cell carcinoma** (about 1%; risk factors size >10 cm and age >50). **Endometrioma → clear cell** (or endometrioid) carcinoma.
 
 ### Fibroma and fibrothecoma (CTC)
-A benign solid tumor of middle-aged women that behaves a lot like a fibroid: **hypoechoic and solid** on ultrasound, **dark on T1 and T2** on MRI, with calcification rare. The thecoma end of the spectrum can make estrogen.
+A benign solid tumor of middle-aged women that behaves a lot like a fibroid: **hypoechoic and solid** on ultrasound, **dark on T1 and T2** on MRI (with a dark T2 band around it in every plane, CTC p. 426), with calcification rare. The thecoma end of the spectrum can make estrogen.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Brenner tumor vs fibroma:** both are fibrous and **T2 dark**, but **Brenner tumors calcify often (about 80%)** and fibromas rarely do. Brenner is an epithelial tumor of women in their 50s–70s.
+> **Brenner tumor vs fibroma:** both are fibrous and **T2 dark**, but **Brenner tumors calcify often (about 80%)** and fibromas rarely do. Brenner is an epithelial tumor of women in their 50s–70s, sometimes called "ovarian transitional cell" tumor *(CTC p. 426)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Ovarian fibromatosis** is a zebra: tumor-like ovarian enlargement from fibrosis in young women (around 25), T1 and T2 dark with a **"black garland" sign** on T2. It is associated with omental fibrosis and sclerosing peritonitis.
@@ -388,7 +393,7 @@ Ovarian cancer is the **10th most common cancer in women but the 5th leading cau
 In order of frequency: **serous > endometrioid > mucinous > clear cell**.
 
 *Core Radiology lists mucinous second; that holds for mucinous tumors overall (most are benign), but among carcinomas endometrioid is second, as CTC and standard teaching have it.*
-- **Serous cystadenocarcinoma:** frequently **bilateral**, mixed solid and cystic with **avidly enhancing** solid parts, and often **ascites**. Typically unilocular with few septations and **papillary projections**. About 60% of serous tumors are benign and about 15% borderline. About 70% have peritoneal spread at diagnosis.
+- **Serous cystadenocarcinoma:** frequently **bilateral**, mixed solid and cystic with **avidly enhancing** solid parts, and often **ascites**. Typically unilocular with few septations and **papillary projections**. About 60% of serous tumors are benign and about 15% borderline. About 70% have peritoneal spread at diagnosis. Serous tumors favor reproductive age; the malignant ones occur in older women *(CTC p. 424)*.
 - **Mucinous cystadenocarcinoma:** **large**, usually **unilateral**, older patients than serous. **Multiloculated** with **T1-bright mucin-rich fluid** (low-level echoes on ultrasound). Papillary projections are less common. Can cause **pseudomyxoma peritonei** (scalloping of the liver and spleen). Smoking is a risk factor.
 - **Endometrioid and clear cell:** associated with **endometriosis**.
 
@@ -490,7 +495,7 @@ A clinical syndrome of **obesity, insulin resistance, anovulation, and hirsutism
 ### Paraovarian (paratubal) cyst
 A simple cyst **separate from the ovary**, thought to be a developmental remnant (CTC: a Wolffian duct remnant; up to 10–20% of adnexal masses).
 - **Normal if <5 cm.** The main differential is an ovarian cyst, which is reported and followed when >3 cm, whereas a paraovarian cyst only needs follow-up if >5 cm.
-- **Key finding:** it does **not distort the ovary**. With **gentle transducer pressure** on transvaginal ultrasound it **moves away from the ovary**.
+- **Key finding:** it does **not distort the ovary**. With **gentle transducer pressure** on transvaginal ultrasound it **moves away from the ovary**. It can indent the ovary and mimic an exophytic ovarian cyst *(CTC p. 428)*.
 
 > [!nextstep] Next step · Crack the Core
 > CTC goes further than Core Rad: a **simple paraovarian cyst that is clearly not ovarian doesn't need follow-up, no matter how big**, because the malignancy rate is so low.
@@ -522,7 +527,7 @@ A **septated fluid collection formed by adhesions**, almost always after **prior
 
 ### Dilated fallopian tube
 The tube can dilate from infection, inflammation, or traction by pelvic adhesions.
-- **Hydrosalpinx:** a fluid-filled tube with **no internal echoes**. Ultrasound shows a dilated, anechoic, tubular structure beside the ovary with **incomplete septations** (the folded tube wall).
+- **Hydrosalpinx:** a fluid-filled tube with **no internal echoes**. Ultrasound shows a dilated, anechoic, tubular structure beside the ovary with **incomplete septations** (the folded tube wall; "string sign" in CTC p. 427).
 - **Hematosalpinx:** blood in the tube, from a **ruptured ectopic pregnancy** or **endometriosis**. Internal echoes.
 - **Pyosalpinx:** pus in the tube from **PID**. Internal echoes.
 
@@ -544,6 +549,32 @@ Usually **postpartum**, with pelvic pain and fever within about 10 days of deliv
 > ![[CTC1 p428 d1.jpg|520]]
 >
 > Ovarian vein thrombophlebitis: axial CT drawing with a low-density thrombus and enhancing wall in the right ovarian vein (arrow) next to the psoas. <span class="fig-src">Crack the Core, p. 428</span>
+
+## Core Review points
+
+### Torsion
+- CT twisted pedicle, uterus pulled toward an enlarged ovary → surgery, even if the ovary looks nonviable ([[GU - Ovaries and adnexa - Questions#Question 2|CR Q 2]]).
+- Normal-sized symmetric ovaries with low flow → technical, not torsion ([[GU - Ovaries and adnexa - Questions#Question 12|CR Q 12]]).
+
+### Cyst management
+- Postmenopause after hysterectomy with ovaries retained → use age 50 ([[GU - Ovaries and adnexa - Questions#Question 5|CR Q 5]]).
+- Premenopausal asymptomatic simple cyst >3 to ≤5 cm → no follow-up ([[GU - Ovaries and adnexa - Questions#Question 6|CR Q 6]]).
+- Vascular solid nodule or thick septation (≥3 mm) → surgical evaluation at any age ([[GU - Ovaries and adnexa - Questions#Question 8|CR Q 8]]).
+- Symptomatic endometrioma unchanged at follow-up → gynecologic cystectomy; never percutaneous biopsy ([[GU - Ovaries and adnexa - Questions#Question 4|CR Q 4]]).
+- T1 shortening: fat, protein, blood, melanin, gadolinium, flow, calcium; T2 shading can also occur in hemorrhagic cysts/tumors ([[GU - Ovaries and adnexa - Questions#Question 15|CR Q 15]]).
+
+### Neoplasms
+- Complex adnexal mass + thick endometrium after menopause → granulosa cell tumor (estrogen) ([[GU - Ovaries and adnexa - Questions#Question 1|CR Q 1]]).
+- Dermoid malignant change is squamous cell carcinoma, not immature teratoma ([[GU - Ovaries and adnexa - Questions#Question 9|CR Q 9]]).
+- T2-dark solid ovarian mass + ascites + pleural effusions (± raised CA-125) → Meigs; resolves after oophorectomy ([[GU - Ovaries and adnexa - Questions#Question 10|CR Q 10]]).
+- CA-125/TVUS screening of average-risk women is not effective (low PPV) ([[GU - Ovaries and adnexa - Questions#Question 11|CR Q 11]]).
+
+### PCOS and OHSS
+- PCOS needs 2 of 3 criteria; polycystic ovaries on ultrasound are only supportive ([[GU - Ovaries and adnexa - Questions#Question 3|CR Q 3]]).
+- OHSS: capillary leak → ascites, pleural fluid, hemoconcentration, thromboembolism ([[GU - Ovaries and adnexa - Questions#Question 14|CR Q 14]]).
+
+### Fallopian tube
+- Hydrosalpinx mimics a multilocular cyst: extraovarian, incomplete folds, cogwheel ([[GU - Ovaries and adnexa - Questions#Question 13|CR Q 13]]).
 
 ---
 

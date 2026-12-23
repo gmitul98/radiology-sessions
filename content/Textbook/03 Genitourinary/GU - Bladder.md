@@ -39,7 +39,7 @@ cssclasses: [textbook, sys-gu]
 ## 1. Normal bladder and developmental anomalies (CTC)
 *CTC p. 387*
 
-The bladder is an **extraperitoneal** organ lined with transitional epithelium (urothelium). Only the **dome** is covered by peritoneum, which is why a dome tear spills into the peritoneal cavity.
+The bladder is an **extraperitoneal** organ with **four wall layers**, lined with transitional epithelium (urothelium) *(CTC p. 387)*. Only the **dome** is covered by peritoneum, which is why a dome tear spills into the peritoneal cavity.
 
 ### Urachal remnant
 The fetal urachus runs from the bladder dome to the umbilicus and should close after birth. A persistent remnant is covered in the pediatric section; in adults the concern is **urachal adenocarcinoma** (see below).
@@ -52,13 +52,14 @@ The fetal urachus runs from the bladder dome to the umbilicus and should close a
 - Congenital ones are more common in boys and occur in syndromes (**Ehlers-Danlos**).
 - A **Hutch diverticulum** sits at or just above the ureterovesical junction, is associated with reflux on the same side ("secondary reflux"), and is *not* associated with posterior urethral valves or neurogenic bladder.
 - A diverticulum at the anterior or superior bladder is more likely a urachal diverticulum.
+- The adjacent ureter is usually displaced **medially** by a diverticulum *(CTC p. 387)*
 - Urine stasis inside a diverticulum raises the risk of **stones, infection, and cancer**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Cancer in a diverticulum invades the fat early**, because the diverticulum wall has little or no muscle to slow it down.
+> **Cancer in a diverticulum invades the fat early**, because the diverticulum wall has little or no muscle to slow it down. A diverticulum carries a **2–10%** increased TCC risk from stasis *(CTC p. 389)*.
 
 ### Bladder ears
-Transient lateral bulging of the bladder into the inguinal canal in infants ("transitory extraperitoneal herniation"). Very common; some sources link them to inguinal hernias. **Smooth walls and a wide neck** separate them from diverticula.
+Transient lateral bulging of the bladder into the inguinal canal in infants ("transitory extraperitoneal herniation"). Very common; some sources link them to inguinal hernias (present in up to ~20%) *(CTC p. 387)*. **Smooth walls and a wide neck** separate them from diverticula.
 
 ### Prune belly (Eagle-Barrett) syndrome
 A triad in boys: **absent abdominal wall muscles, hydroureteronephrosis, and cryptorchidism** (the huge bladder blocks testicular descent). The babygram shows a wide, pear-shaped belly.
@@ -73,7 +74,7 @@ A triad in boys: **absent abdominal wall muscles, hydroureteronephrosis, and cry
 ## 2. Bladder stones
 *Core Rad p. 273 · CTC p. 392*
 
-**Risk factors** are **urinary stasis** (most often bladder outlet obstruction) and **chronic inflammation** (infection, a foreign body). Stones either drop down from the kidney or form in the bladder.
+**Risk factors** are **urinary stasis** (most often bladder outlet obstruction) and **chronic inflammation** (infection, a foreign body). Stones either drop down from the kidney or form in the bladder (stasis from outlet obstruction or **neurogenic bladder**) *(CTC p. 392)*.
 
 An **off-midline bladder stone** is a clue that something is pushing it: a **bladder mass or an enlarged prostate**, or the stone is inside a **ureterocele or a diverticulum**.
 
@@ -112,7 +113,7 @@ An **off-midline bladder stone** is a clue that something is pushing it: a **bla
 > [!pearl|margin] Pearl · Crack the Core
 > **Diffuse circumferential wall thickening is usually not cancer**: think cystitis or chronic outlet obstruction. Call cancer only with asymmetric nodular thickening on top of it.
 
-**MRI** stages local disease by showing whether the tumor breaks through the dark muscle layer (muscularis propria) on T2.
+**MRI** stages local disease by showing whether the tumor breaks through the dark muscle layer (muscularis propria) on T2. *(The Core Review notes MRI beats CT but neither is widely used; T stage is usually set by cystoscopic biopsy* ([[GU - Bladder - Questions#Question 6|CR Q 6]])*.)*
 
 > [!figure] Figure 25.3
 > ![[CR p273 fig2.jpg|520]]
@@ -123,7 +124,7 @@ An **off-midline bladder stone** is a clue that something is pushing it: a **bla
 > **Papillary ("frond-like") TCC is the most common subtype** and tends to be low grade; non-papillary tumors are more aggressive. TCC favors the bladder base, is **multiple in ~40%**, and goes with synchronous or later upper tract tumors.
 
 ### Squamous cell carcinoma
-The second most common type (~8%). Associated with **schistosomiasis** (heavily calcified bladder and distal ureters), **chronic suprapubic catheters**, recurrent infection, and stones. It favors the trigone and lateral walls.
+The second most common type (~8%). Associated with **schistosomiasis** (heavily calcified bladder and distal ureters), **chronic suprapubic catheters**, recurrent infection, and stones. It favors the trigone and lateral walls. Squamous cancers **not** related to schistosomiasis tend to be more aggressive *(CTC p. 389)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Squamous cell of the bladder: schistosomiasis and suprapubic catheter.** Classic picture: a calcified bladder wall on a radiograph.
@@ -145,8 +146,8 @@ Rare (~2%) and usually arises from a **urachal remnant**, so it's typically a **
 > Bladder cancer types by location: TCC as frond-like papillary masses at the base, often multiple (left); squamous cell carcinoma in a bladder with a calcified wall (middle); adenocarcinoma as a mass at the dome along the urachal tract (right, sagittal). <span class="fig-src">Crack the Core, p. 399</span>
 
 ### Other bladder tumors
-- **Rhabdomyosarcoma:** the **most common bladder tumor in children** (under 10). Infiltrative; the **botryoid** variant is a "bunch of grapes" polypoid mass.
-- **Leiomyoma:** the most common benign bladder tumor; smooth, solid, homogeneous, often at the trigone. Buzzword: **urinary hesitancy or dribbling** in a young or middle-aged adult.
+- **Rhabdomyosarcoma:** the **most common bladder tumor in children** (under 10). Infiltrative; the **botryoid** variant is a "bunch of grapes" polypoid mass. Buzzword **"paratesticular mass"**; spreads to lungs, bones, and nodes *(CTC p. 388)*.
+- **Leiomyoma:** the most common benign bladder tumor; smooth, solid, homogeneous, often at the trigone. Buzzword: **urinary hesitancy or dribbling** in a young or middle-aged adult. Often found incidentally ("bladder fibroid") *(CTC p. 388)*.
 
 <div class="tbl-cap"><b>Table 25.1</b></div>
 
@@ -163,7 +164,7 @@ Rare (~2%) and usually arises from a **urachal remnant**, so it's typically a **
 *Core Rad pp. 274–275 · CTC p. 393*
 
 ### How to image it
-- **CT cystography** (or fluoroscopic cystography) is the standard test for suspected bladder rupture.
+- **CT cystography** (or fluoroscopic cystography) is the standard test for suspected bladder rupture; retrograde cystography is the gold standard, reportedly near **100%** sensitive when the bladder is distended *(CTC p. 393)*.
 - **The bladder must be fully distended.** Delayed images after IV contrast don't distend it enough and are **not** adequate.
 - **Technique:** instill **at least 300 mL** (or as much as tolerated) of dilute water-soluble contrast (for example 50 mL IV contrast in 500 mL warm saline) by gravity, with the bag about 40 cm above the bladder.
 - **Men with bladder injuries can also have urethral injuries.** With **blood at the meatus** or gross hematuria, do a **retrograde urethrogram before placing a Foley**.
@@ -260,6 +261,7 @@ After a C-section through the lower uterine segment, blood from the uterine inci
 ### Urinary diversion after cystectomy
 A piece of bowel becomes a conduit or reservoir and the ureters are sewn into it.
 - **Early:** adynamic ileus (most common, ~25%); small bowel obstruction (~3%); **urine leak** (~5%, usually at the ureter–reservoir anastomosis, can form a urinoma); fistula (more after radiation).
+- SBO after diversion usually comes from adhesions near the **enteroenteric anastomosis**; obesity contributes to parastomal hernia, and ~10% of those need repair; recurrence can appear as a soft-tissue mass at the ureter, bladder, or pelvic nodes *(CTC p. 390)*
 - **Late:** infection; **stones** (check the non-contrast images); **parastomal hernia** (~15% of ileal conduits); **ureteral stricture** (left more than right, because the left ureter is brought under the mesentery); **tumor recurrence** (3–15%).
 
 ### Psoas hitch
@@ -277,6 +279,36 @@ When a long segment of the distal ureter is lost (stricture, injury, tumor) and 
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A bladder with a horn pointing up toward one psoas = psoas hitch**, done for long-segment distal ureteral disease.
+
+---
+
+## Core Review points
+
+### Hematuria workup and urothelial cancer
+- Young nonsmoking woman with microhematuria → exclude benign causes, repeat UA before CT urogram; full workup if >35, male, smoker, or gross hematuria ([[GU - Bladder - Questions#Question 1|CR Q 1]])
+- Aromatic hydrocarbons (aniline dyes) and smoking raise bladder and upper tract cancer risk; upper tract tumors are more often muscle invasive ([[GU - Bladder - Questions#Question 3|CR Q 3]])
+- CT cannot reliably T-stage bladder cancer ([[GU - Bladder - Questions#Question 6|CR Q 6]])
+- Chronic indwelling Foley, like schistosomiasis, predisposes to squamous cell carcinoma ([[GU - Bladder - Questions#Question 5|CR Q 5]])
+
+### Trauma
+- Venous-phase and delayed CT are nondiagnostic for bladder injury; only retrograde cystography distends the wall ([[GU - Bladder - Questions#Question 4|CR Q 4]])
+- Foley before RUG can create a false passage in a disrupted urethra ([[GU - Bladder - Questions#Question 8|CR Q 8]])
+
+### Infection, stasis, fistula
+- Emphysematous cystitis (and pyelitis) → antibiotics; gas in the wall means infection ([[GU - Bladder - Questions#Question 7|CR Q 7]])
+- Large diverticulum → stasis → recurrent UTI and stones ([[GU - Bladder - Questions#Question 10|CR Q 10]])
+- Colovesical fistula: most often diverticulitis ([[GU - Bladder - Questions#Question 11|CR Q 11]])
+- Vesicovaginal fistula: "double density" on urography, often post-hysterectomy; ureteral filling on antegrade urogram is normal ([[GU - Bladder - Questions#Question 12|CR Q 12]])
+
+### Urachus
+- Urachal remnant = median umbilical ligament (paired medial ligaments are umbilical arteries); risks infection and silent adenocarcinoma ([[GU - Bladder - Questions#Question 9|CR Q 9]])
+
+### Post-surgical bladder
+- Post-prostatectomy leak is usually at the vesicourethral anastomosis → prolonged Foley ([[GU - Bladder - Questions#Question 13|CR Q 13]])
+- Psoas hitch after distal ureterectomy: don't call it a contained leak ([[GU - Bladder - Questions#Question 14|CR Q 14]])
+
+### From other banks
+- Chemo patient with thick bladder wall and dense clot = hemorrhagic cystitis, classically cyclophosphamide (acrolein; mesna protects); also radiation, BK virus ([[GU - Ureter - Questions#Question 8|CR Q 8]])
 
 ---
 

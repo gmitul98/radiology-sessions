@@ -32,6 +32,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#4. Pedicle and pars anatomy|4. Pedicle and pars anatomy]]
 > - [[#5. Spondylolysis|5. Spondylolysis]]
 > - [[#6. Abnormal pedicles|6. Abnormal pedicles]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -116,6 +117,10 @@ DISH is ossification of the **anterior** longitudinal ligament.
 > [!pearl] Pearl · Crack the Core
 > **DISH = flowing anterior ossification over at least 4 levels with preserved disc spaces and normal SI joints.** The normal SI joints are what separate it from ankylosing spondylitis.
 
+- DISH patients often have bony proliferation at the **iliac crests, ischial tuberosities, and trochanters** *(CTC p. 119)*.
+- Other spine ossification patterns: **thin flowing syndesmophytes / bamboo spine** = AS; a **bulky bridging lateral osteophyte** = psoriatic arthritis *(CTC p. 119)*.
+- **Destructive spondyloarthropathy:** dialysis for ≥2 years, cervical spine, looks like severe degeneration or CPPD; blamed on amyloid *(CTC p. 119)*.
+
 ---
 
 ## 4. Pedicle and pars anatomy
@@ -152,6 +157,7 @@ On an **oblique lumbar radiograph** the posterior elements make the outline of a
 **Spondylolysis (pars defect)** is a break in the pars interarticularis. Core Radiology describes it as traumatic or degenerative failure of the pars; Crack the Core calls it a **fatigue (stress) fracture** from repetitive hyperextension microtrauma, probably starting in childhood. It is a classic cause of **back pain in an adolescent athlete**, although only about a quarter of defects cause symptoms.
 
 - **Level:** **L5 in about 90%**, L4 next.
+- L4 defects tend to slip more, with more degenerative change, than L5 defects *(CTC Vol 1 p. 257)*.
 - **Best test: CT**, which shows the break directly. It can be hard to see on MRI.
 - **Oblique radiograph:** a lucent line through the **neck of the Scotty dog** (a "collar").
 
@@ -219,6 +225,18 @@ On a frontal radiograph, compare each pedicle with the one on the other side. **
 
 > [!pearl] Pearl · Crack the Core
 > **Spine metastases:** the classic offenders are **prostate, breast, lung, lymphoma, and myeloma.** Think multiple T1-dark lesions; cortical breakthrough or a paravertebral soft-tissue component helps call them.
+
+---
+
+## Core Review points
+
+### Pars and segmentation
+- Pars defect = **chronic repetitive stress**, not congenital. Old defects have **sclerotic edges**; acute traumatic pars fractures don't ([[Spine - Miscellaneous spinal disorders - Questions#Question 5|CR Q 5]]).
+- Congenital scoliosis: look for a **segmentation anomaly** (hemivertebra, butterfly, block) ([[Spine - Miscellaneous spinal disorders - Questions#Question 6|CR Q 6]]).
+
+### Mimics in older adults
+- Elderly woman, sacral ala edema with a line parallel to the SI joint: **sacral insufficiency fracture** ([[Spine - Miscellaneous spinal disorders - Questions#Question 3|CR Q 3]]).
+- **Ankylosing spondylitis:** thin syndesmophytes plus fused SI joints; RF negative, CRP may be elevated ([[Spine - Miscellaneous spinal disorders - Questions#Question 4|CR Q 4]]).
 
 ---
 

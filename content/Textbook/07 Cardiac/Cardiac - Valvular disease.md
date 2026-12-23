@@ -113,7 +113,7 @@ The open valve has a characteristic **fishmouth** appearance.
 > Normal tri-leaflet aortic valve vs bicuspid valve as usually drawn (two equal cusps) vs the most common real-world bicuspid valve (fused cusps with a raphe, "type 1"). <span class="fig-src">Crack the Core, p. 125</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Most common congenital heart disease: bicuspid aortic valve**; excluding BAV, **VSD**. BAV is in roughly 2% of people.
+> **Most common congenital heart disease: bicuspid aortic valve**; excluding BAV, **VSD**. BAV is in roughly 2% of people. *(The Core Review quotes ~1–2%.)*
 
 > [!pearl] Pearl · Crack the Core
 > **BAV is an independent risk factor for aortic aneurysm even without stenosis**, and the severity of valve dysfunction doesn't predict aneurysm. Associations: **cystic medial necrosis, Turner syndrome, coarctation, ADPKD**. **"Bicuspid valve + coarctation" = Turner.**
@@ -137,6 +137,8 @@ AS causes **LV hypertrophy but the heart size stays normal** on radiographs. Lon
 
 ### Aortic regurgitation
 From disease of the **valve, annulus, or ascending aorta**: bicuspid valve, endocarditis, Marfan syndrome, hypertensive root dilation, dissection. **Long-standing AR enlarges the LV (cardiomegaly on radiographs)** and the ascending aorta; pulmonary vasculature is normal. Acute AR is worse hemodynamically because the LV can't adapt.
+
+- Classic bedside trivia for AR: the **Austin Flint murmur** *(CTC p. 125)*.
 
 <div class="tbl-cap"><b>Table 62.1</b></div>
 
@@ -180,7 +182,7 @@ Causes: degenerative disease, **mitral valve prolapse**, rheumatic disease, endo
 | Classic cause | Rheumatic | Papillary muscle rupture, endocarditis | Degenerative, MVP, DCM |
 
 ### Mitral annular calcification (MAC)
-A degenerative process: calcium along the **fibrous annulus** around the mitral valve. It is linked to **stroke, adverse cardiovascular events, and atrial fibrillation**, and counts as a cardiovascular risk factor. **MAC can cause MR but, unlike leaflet calcification, does not cause mitral stenosis.**
+A degenerative process: calcium along the **fibrous annulus** around the mitral valve. It is linked to **stroke, adverse cardiovascular events, and atrial fibrillation**, and counts as a cardiovascular risk factor. **MAC can cause MR but, unlike leaflet calcification, does not cause mitral stenosis.** *(The Core Review adds that annular calcification usually doesn't affect valve function at all.)*
 
 > [!figure] Figure 62.7
 > ![[CR p530 fig1.jpg|520]]
@@ -215,7 +217,7 @@ Pulmonary stenosis is valvular (most common), subvalvular, or supravalvular.
 > [!pearl|margin] Pearl · Crack the Core
 > **Noonan = valvular pulmonic stenosis. Alagille = peripheral pulmonary stenosis. Williams = supravalvular (aortic and pulmonic).**
 
-The classic **pulmonary regurgitation** patient is a **repaired tetralogy of Fallot**: relieving the RV outflow obstruction disrupts the pulmonary valve, which eventually fails. **Cardiac MRI times the valve repair**; outcomes are good if it's done before the RV is severely dilated (RV end-diastolic volume about 150 mL/m²). *CTC gives 150 mL; the usual threshold is indexed to body surface area.*
+The classic **pulmonary regurgitation** patient is a **repaired tetralogy of Fallot**: relieving the RV outflow obstruction disrupts the pulmonary valve, which eventually fails. **Cardiac MRI times the valve repair**; outcomes are good if it's done before the RV is severely dilated (RV end-diastolic volume about 150 mL/m²). *(corrected: CTC prints 150 mL; the threshold is an indexed volume.)*
 
 ### Ebstein anomaly and tricuspid atresia (CTC)
 - **Ebstein:** the tricuspid valve's **septal and posterior leaflets are displaced apically**, so the RV is "atrialized," the RA is huge, and there is TR. **Box-shaped heart** on CXR. Linked to **maternal lithium** (most cases are sporadic).
@@ -267,7 +269,7 @@ Not curative; done in **three stages** to protect the lungs and avoid right hear
 > Blalock-Taussig shunt: a graft from the subclavian artery to the right pulmonary artery. <span class="fig-src">Crack the Core, p. 147</span>
 
 - **Pulmonary artery banding:** lowers PA pressure (goal about one-third systemic), most often for **CHF in infancy before delayed repair**; single ventricle is the most common lesion banded.
-- **Atrial switch (Mustard, Senning)** for transposition: a **baffle in the atria** redirects inflow, so the **RV stays the systemic ventricle**. **Senning** uses the patient's own atrial wall and septum; **Mustard** resects the septum and uses pericardium or synthetic material.
+- **Atrial switch (Mustard, Senning)** for transposition: a **baffle in the atria** redirects inflow, so the **RV stays the systemic ventricle**. Usually done in the **first year of life** *(CTC p. 148)*. **Senning** uses the patient's own atrial wall and septum; **Mustard** resects the septum and uses pericardium or synthetic material.
 
 > [!figure] Figure 62.12
 > ![[CTC1 p148 d1.jpg|520]]
@@ -306,6 +308,50 @@ Not curative; done in **three stages** to protect the lungs and avoid right hear
 > **Orthotopic = the donor heart is sewn to the recipient's left atrial cuff.** Heterotopic = two hearts.
 
 ---
+
+## Core Review points
+
+### Anatomy and physiology
+- **Noncoronary sinus faces the interatrial septum**; right anterior; left by the LAA. Usual BAV fusion: **right + left** cusps ([[Cardiac - Valvular disease - Questions#Question 1|CR Q 1]]) ([[Cardiac - Valvular disease - Questions#Question 36|CR Q 36]])
+- **Isovolumetric contraction:** all valves closed, pressure rises, volume unchanged ([[Cardiac - Valvular disease - Questions#Question 2|CR Q 2]])
+
+### Aortic stenosis
+- **Severe AS:** velocity **≥4 m/s**, mean gradient ≥40 mmHg; symptoms drive surgical timing ([[Cardiac - Valvular disease - Questions#Question 3|CR Q 3]]) ([[Cardiac - Valvular disease - Questions#Question 7|CR Q 7]])
+- **Modified Bernoulli:** ΔP = **4v²** (4 m/s → 64 mmHg) ([[Cardiac - Valvular disease - Questions#Question 3|CR Q 3]]) ([[Cardiac - Valvular disease - Questions#Question 31|CR Q 31]])
+- Severe calcific AS in a young adult → **bicuspid valve** ([[Cardiac - Valvular disease - Questions#Question 20|CR Q 20]])
+- **Subaortic membrane** = second most common form of AS ([[Cardiac - Valvular disease - Questions#Question 33|CR Q 33]]) ([[Cardiac - Valvular disease - Questions#Question 29|CR Q 29]])
+- **TAVR:** new **LBBB** is frequent; access vessels need ≥**6 mm** ([[Cardiac - Valvular disease - Questions#Question 22|CR Q 22]]) ([[Cardiac - Valvular disease - Questions#Question 32|CR Q 32]])
+
+### Aortic regurgitation and the root
+- **Severe AR:** regurgitant fraction **>50%** or volume >60 mL; holodiastolic descending aortic reversal ([[Cardiac - Valvular disease - Questions#Question 4|CR Q 4]])
+- AR: **increased preload**, LV dilation, loss of isovolumetric relaxation ([[Cardiac - Valvular disease - Questions#Question 5|CR Q 5]])
+- **Annuloaortic ectasia** (effaced sinotubular junction): Marfan, Ehlers-Danlos, **Loeys-Dietz** ([[Cardiac - Valvular disease - Questions#Question 29|CR Q 29]])
+- Type A flap prolapsing into the root → **acute AR** ([[Cardiac - Valvular disease - Questions#Question 37|CR Q 37]])
+- **Heyde** = AS + GI angiodysplasia bleeding; **Shone** = supramitral ring, parachute mitral, subaortic stenosis, coarctation ([[Cardiac - Valvular disease - Questions#Question 27|CR Q 27]]) ([[Cardiac - Valvular disease - Questions#Question 29|CR Q 29]])
+
+### Mitral valve
+- Rheumatic MS: **commissural fusion**, thick leaflets, short fused chordae ([[Cardiac - Valvular disease - Questions#Question 23|CR Q 23]])
+- MS raises LA pressure → **blunted pulmonary vein waveforms**, PH, right heart failure; LV normal ([[Cardiac - Valvular disease - Questions#Question 16|CR Q 16]]) ([[Cardiac - Valvular disease - Questions#Question 24|CR Q 24]])
+- Rheumatic disease hits mitral first, then aortic; tricuspid uncommon, pulmonic rare ([[Cardiac - Valvular disease - Questions#Question 10|CR Q 10]]) ([[Cardiac - Valvular disease - Questions#Question 13|CR Q 13]]) ([[Cardiac - Valvular disease - Questions#Question 19|CR Q 19]])
+- **Functional MR:** LV dilation → annular dilation, normal leaflets ([[Cardiac - Valvular disease - Questions#Question 11|CR Q 11]])
+- **MVP** (myxomatous, Marfan) = most common cause of isolated MR needing surgery ([[Cardiac - Valvular disease - Questions#Question 14|CR Q 14]]) ([[Cardiac - Valvular disease - Questions#Question 21|CR Q 21]]) ([[Cardiac - Valvular disease - Questions#Question 27|CR Q 27]]) ([[Cardiac - Valvular disease - Questions#Question 6|CR Q 6]])
+- **Flail leaflet** (chordal rupture) → acute decompensation of chronic MR ([[Cardiac - Valvular disease - Questions#Question 18|CR Q 18]])
+- **Papillary muscle rupture** → acute MR, worst prognosis ([[Cardiac - Valvular disease - Questions#Question 9|CR Q 9]])
+- **MitraClip** creates a **double-orifice** mitral valve ([[Cardiac - Valvular disease - Questions#Question 40|CR Q 40]])
+
+### Endocarditis and valve masses
+- IV drug use → **tricuspid** vegetation ([[Cardiac - Valvular disease - Questions#Question 6|CR Q 6]])
+- **Perivalvular abscess** → conduction block; septic emboli come from right-sided valves ([[Cardiac - Valvular disease - Questions#Question 15|CR Q 15]]) ([[Cardiac - Valvular disease - Questions#Question 28|CR Q 28]])
+- **Papillary fibroelastoma** = most common valve tumor, aortic most often ([[Cardiac - Valvular disease - Questions#Question 17|CR Q 17]])
+
+### Right-sided valves
+- Pulmonic stenosis is **congenital** in ~95% ([[Cardiac - Valvular disease - Questions#Question 12|CR Q 12]])
+- Valvular PS on CXR: **enlarged main and left PA** ([[Cardiac - Valvular disease - Questions#Question 8|CR Q 8]])
+- **Carcinoid:** thick retracted tricuspid leaflets ([[Cardiac - Valvular disease - Questions#Question 30|CR Q 30]])
+
+### Prostheses
+- Prosthetic valves and rings are **safe at ≤1.5 T** ([[Cardiac - Valvular disease - Questions#Question 25|CR Q 25]])
+- **Stuck leaflet:** one bileaflet disc fails to open (pannus/thrombus) ([[Cardiac - Valvular disease - Questions#Question 39|CR Q 39]])
 
 ## 8. Practice cases
 

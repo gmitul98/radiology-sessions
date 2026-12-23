@@ -99,6 +99,7 @@ Present in **2–6% of women**, unilateral or bilateral, **most commonly in the 
 *Core Rad p. 431*
 
 A congenital disorder with **unilateral absence of the pectoralis major**, often with **absent breast tissue on the same side** and **ipsilateral syndactyly**. On a chest radiograph it causes a **hyperlucent hemithorax** on the affected side; on mammography or CT, the pectoralis is missing.
+- CTC lists it as a cause of a **unilateral hyperlucent chest**, with possible **small, malformed arm or hand** *(CTC Vol 1 p. 74)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Breast asymmetry in size is common and usually normal.** A *new* size difference, or asymmetric density, suggests cancer, especially the **"shrinking breast" of invasive lobular carcinoma**.
@@ -114,12 +115,19 @@ A congenital disorder with **unilateral absence of the pectoralis major**, often
 - **The lactiferous sinus**, the dilated major duct under the nipple, is normal and is not a mass.
 - **Chronic nipple inversion** is fine; **new** inversion or retraction needs a search for cancer.
 - **Bilateral increased density** can come from hormone replacement, a **prolactinoma**, or drugs that raise prolactin (antipsychotics).
+- **Nipple:** a ring of smooth muscle with **5–10 duct openings**; it should be **in profile** so it isn't mistaken for a mass. The **areola darkens** normally with puberty and parity. **Nipple enhancement on MRI is normal**, not Paget *(CTC p. 454)*.
+- **Cooper ligaments** are the thin white lines on mammography and echogenic lines on ultrasound; their straightening and tethering is what architectural distortion looks like *(CTC p. 454)*.
+- **Perimenopause** (50s): a shorter follicular phase means more progesterone exposure, so this is the **peak time for breast pain, fibrocystic change, and cysts** *(CTC pp. 458–459)*.
+- **Menopause:** lobules involute, ducts persist and may become ectatic; fibroadenomas degenerate and get **popcorn calcifications**; secretory calcifications come later *(CTC p. 458)*.
+- **Hormone replacement:** density rises (most with **estrogen–progestin combinations**), pain peaks in the **first year**, and fibroadenomas can grow *(CTC p. 458)*.
+- **Galactocele:** a benign fat-containing lesion (BR-2), usually **subareolar**, seen around **cessation of lactation**; may show a **fat–fluid level**; can become an abscess *(CTC p. 459)*.
+- **Lactating adenoma:** looks like a fibroadenoma (may be a stimulated one), often **multiple**, regresses quickly after lactation ends; follow with **ultrasound 4–6 months** after delivery or after stopping lactation *(CTC p. 459)*.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Don't biopsy a prepubescent breast.** A breast bud is normal, and biopsy can damage it and stunt breast development.
 
 > [!nextstep] Next step · Crack the Core
-> **Lactating breasts are very dense, so ultrasound is more sensitive than mammography.** You *can* biopsy a lactating breast; the risk to mention is a **milk fistula**.
+> **Lactating breasts are very dense, so ultrasound is more sensitive than mammography.** You *can* biopsy a lactating breast; the risk to mention is a **milk fistula**. A fistula means **stopping breastfeeding** until it closes; infection of it is uncommon *(CTC p. 459)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Bilaterally increased density is not always estrogen:** a **pituitary prolactinoma** or **antipsychotics** can do the same thing.

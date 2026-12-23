@@ -77,6 +77,9 @@ Almost always the recommendation matches the category. The 5th edition lets them
 ### Category 0 – need additional imaging
 More imaging (spot compression, magnification, special views, ultrasound) and/or old mammograms are needed before a final assessment. **Category 0 is only for screening**; every diagnostic mammogram must end with a final category of 1–6.
 
+- A suspicious finding on a **screener** is always BI-RADS 0; you **never assign 4 or 5 from a screening study**. *(CTC p. 453)*
+- After callback, a "finding" that **does not persist** on spot compression and matches priors → **BI-RADS 1**, back to screening. *(CTC p. 520)*
+
 > [!pearl|margin] Pearl · Crack the Core
 > BI-RADS 0 is also the answer for a **technical repeat**: blur, an inadequate posterior nipple line, or other positioning problems on a screener.
 
@@ -85,6 +88,8 @@ The breasts are normal.
 
 ### Category 2 – benign
 A finding is described, but it is **definitely benign**. No extra workup or follow-up is needed. Examples: **vascular and other typically benign calcifications, simple cysts, intramammary lymph nodes**. CTC adds **secretory calcifications** and **fat-containing lesions** (oil cysts, lipomas, galactoceles, hamartomas).
+
+- Also BI-RADS 2: **redemonstration of an unchanged, previously worked-up finding** (e.g., a known cyst), and a **global asymmetry** on a baseline exam after callback. *(CTC pp. 469–470)*
 
 Multiple masses: if there are **at least three, in both breasts, all circumscribed and similar**, it's benign:
 
@@ -107,6 +112,11 @@ Multiple masses: if there are **at least three, in both breasts, all circumscrib
 - **Palpable lesions** are generally not given BI-RADS 3, although some single-institution studies support it after a full workup.
 - **Follow-up:** typically **6 months**. After 12 months of stability the interval can stretch to a year. **Two to three years of stability = benign (BI-RADS 2).** Any interval change is suspicious and may need biopsy.
 
+*CTC simplifies BI-RADS 3 follow-up to 6-month intervals for 2 years (CTC pp. 468–469); Core Radiology allows the interval to lengthen after 12 months, out to 2–3 years.*
+
+- **Never BI-RADS 3 architectural distortion.** Once it persists on diagnostic views and isn't a known surgical scar, it is BI-RADS 4 or 5. *(CTC pp. 489–490)*
+- **MRI BI-RADS 3:** a **solitary focus (<5 mm) with persistent kinetics on a baseline MRI**. *(CTC p. 502)*
+
 > [!nextstep] Next step · Crack the Core
 > **"Can you BR-3 a new finding?" No.** BR-3 is for a baseline exam after callback. The typical story: a 45-year-old's first screener shows a focal asymmetry; workup finds a mass that looks like a fibroadenoma; it gets BR-3 and 6-month follow-up for 2 years. Any change → BR-4 and biopsy.
 
@@ -124,6 +134,13 @@ Probability of malignancy **>2% and <95%**. Subdivided into **4A** (least suspic
 
 ### Category 6 – known cancer
 For a lesion already **proven malignant by biopsy**, imaged before definitive treatment.
+
+### BI-RADS 0 on MRI
+- MRI is the end of the workup, so **avoid BI-RADS 0**: call it benign or biopsy it. Exceptions: a **technical failure** (e.g., inadequate fat saturation) or a likely **lymph node** that a quick mammogram/ultrasound could confirm. *(CTC pp. 501, 505)*
+
+### Audit targets tied to the categories
+- Screening **PPV1** (anything other than BI-RADS 1 or 2 on a screener) of about **4%**; about **3–8 cancers per 1000** screens. *(CTC p. 461)*
+- Recall rate: MQSA expects **<10%**; the audit table gives **5–7%** as the target range. *(CTC pp. 517–518)*
 
 <div class="tbl-cap"><b>Table 36.2</b></div>
 
@@ -144,7 +161,7 @@ Crack the Core's lexicon words; covered in more depth in the mammography, ultras
 - **Mammographic mass** (seen on two views): **shape** round, oval, irregular; **margin** circumscribed, obscured, microlobulated, indistinct, spiculated; **density** fat, low, equal, high.
 - **Asymmetries:** **asymmetry** (one view only), **global asymmetry** (≥ a quadrant of extra tissue), **focal asymmetry** (two views, less than a quadrant), **developing asymmetry** (new or larger).
 - **Ultrasound mass:** shape, **orientation** (parallel vs not parallel), margin (circumscribed, indistinct, angular, microlobulated, spiculated), echo pattern, posterior features (none, enhancement, shadowing).
-- **MRI:** background parenchymal enhancement (minimal, mild, moderate, marked, judged on the **first post-contrast** images); lesions are **foci (<5 mm), masses, or non-mass enhancement**.
+- **MRI:** background parenchymal enhancement (minimal, mild, moderate, marked, judged on the **first post-contrast** images; *CTC's list also starts with "none," CTC p. 471*); lesions are **foci (<5 mm), masses, or non-mass enhancement**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Margin is the single most reliable descriptor** for telling benign from malignant masses.

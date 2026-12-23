@@ -37,6 +37,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#7. Ocular masses|7. Ocular masses]]
 > - [[#8. Pediatric ocular and optic nerve disorders|8. Pediatric ocular and optic nerve disorders]]
 > - [[#9. Ocular trauma|9. Ocular trauma]]
+> - [[#Core Review points|Core Review points]]
 > - [[#10. Practice cases|10. Practice cases]]
 
 ---
@@ -176,7 +177,7 @@ The cavernous sinus is the **most common site of septic dural venous sinus throm
 Inflammation of the **lacrimal gland**, from viral or bacterial infection, idiopathic orbital inflammation, IgG4 disease, granulomatous disease, or Sjögren. The gland is **diffusely enlarged** (one or both sides), molds to surrounding structures, and may push the globe **inferomedially**.
 
 ### Dacryocystitis
-Inflammation of the **lacrimal sac**, usually from **nasolacrimal duct obstruction** followed by bacterial infection. In infants it usually complicates **congenital duct obstruction (dacryostenosis) or a dacryocystocele**; in older adults the obstruction is acquired. Imaging: a **round, rim-enhancing structure in the lacrimal fossa at the medial canthus** with preseptal stranding.
+Inflammation of the **lacrimal sac**, usually from **nasolacrimal duct obstruction** followed by bacterial infection (**staph and strep**, *CTC p. 277*). In infants it usually complicates **congenital duct obstruction (dacryostenosis) or a dacryocystocele**; in older adults the obstruction is acquired. Imaging: a **round, rim-enhancing structure in the lacrimal fossa at the medial canthus** with preseptal stranding.
 
 > [!figure|panels] Figure 98.7
 > ![[CR p771 fig1.jpg|520]] ![[CR p771 fig2.jpg|520]]
@@ -242,7 +243,7 @@ Looks like idiopathic inflammation on imaging but comes with a systemic disease.
 - **Granulomatosis with polyangiitis:** most often an **infiltrative mass in the orbital fat**, then dacryoadenitis, then myositis, usually **contiguous with sinonasal disease**.
 
 ### Thyroid-associated orbitopathy
-An autoimmune disease of the orbital soft tissues in thyroid disease, usually **Graves** (but also euthyroid or hypothyroid autoimmune thyroiditis). Muscles and fat are inflamed, fibroblasts overproduce glycosaminoglycans (hyaluronic acid), and new fat forms.
+An autoimmune disease of the orbital soft tissues in thyroid disease, usually **Graves** (but also euthyroid or hypothyroid autoimmune thyroiditis). Muscles and fat are inflamed, fibroblasts overproduce glycosaminoglycans (hyaluronic acid), and new fat forms. The TSH-receptor–stimulating antibodies also activate orbital fibroblasts and adipocytes *(CTC p. 276)*.
 
 - **The most common cause of proptosis and of extraocular muscle enlargement.**
 - Early: **proptosis with expanded orbital fat** and mild stranding. Later: **fusiform enlargement of the muscle bellies**.
@@ -292,7 +293,7 @@ Inflammation of the optic nerve. Causes:
 
 Typical patient: a **young adult with acute, painful loss of central vision**. In older patients, **ischemic optic neuropathy** is more likely.
 
-Imaging: acutely the nerve is **swollen, T2 bright, and enhancing**; chronically it **atrophies**. Brain white matter lesions support MS. The **optic nerve doesn't count** toward McDonald dissemination in space.
+Imaging: acutely the nerve is **swollen, T2 bright, and enhancing**; chronically it **atrophies**. Brain white matter lesions support MS. The **optic nerve doesn't count** toward McDonald dissemination in space. *(corrected: true for the 2017 McDonald criteria; the 2024 revision adds the optic nerve as a fifth dissemination-in-space region.)*
 
 > [!figure|panels] Figure 98.14
 > ![[CR p774 fig2.jpg|520]] ![[CR p774 fig1.jpg|520]]
@@ -311,7 +312,7 @@ Imaging: acutely the nerve is **swollen, T2 bright, and enhancing**; chronically
 Crack the Core only.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Papilledema** is mainly a fundoscopy diagnosis, but you may see a **distended optic nerve sheath**. **Optic disc drusen** are calcifications at the optic disc (a mimic of papilledema clinically, and of a calcified mass on CT).
+> **Papilledema** is mainly a fundoscopy diagnosis, but you may see a **distended optic nerve sheath**. **Optic disc drusen** are calcifications at the optic disc (a mimic of papilledema clinically, and of a calcified mass on CT). CTC notes a reported link with **age-related maculopathy** *(CTC p. 278)*.
 
 ---
 
@@ -341,7 +342,7 @@ The most common type of orbital neurofibroma and **almost always NF1**. It follo
 > **Plexiform neurofibroma is pathognomonic for NF1.** **Absent or dysplastic greater sphenoid wing** is the classic NF1 skull finding and can cause **pulsatile exophthalmos** (the same buzzword used for carotid-cavernous fistula).
 
 ### Venolymphatic malformation
-Combined venous-lymphatic malformations (old name **lymphangioma**) are congenital slow-flow malformations that **present in children and grow with the patient**.
+Combined venous-lymphatic malformations (old name **lymphangioma**) are congenital slow-flow malformations that **present in children and grow with the patient**. They are **ill-defined and unencapsulated** *(CTC p. 276)*.
 - Most often extraconal, but the key clue is that they are **transspatial**, crossing several compartments (preseptal, postseptal, extraconal, intraconal).
 - Imaging: a **multilocular cystic mass** with **fluid-fluid levels** from prior bleeding, and peripheral or septal enhancement.
 
@@ -491,6 +492,7 @@ An encapsulated slow-flow venous malformation and **the most common orbital mass
 ### Orbital varix
 A distended vein freely connected to the normal circulation, usually congenital but sometimes from an AVM or fistula.
 - **The most common cause of spontaneous orbital hemorrhage**, though patients usually present with **intermittent proptosis with straining or bending over**.
+- Mechanism per CTC: a weak **post-capillary venous wall** lets the **valveless orbital veins** balloon. *(CTC p. 276)*
 - An ovoid or tubular, **intensely enhancing** structure, often intraconal.
 - The giveaway: it **distends with Valsalva or prone positioning**. Doppler shows slow flow.
 
@@ -544,7 +546,7 @@ A distended vein freely connected to the normal circulation, usually congenital 
 > Retinoblastoma: noncontrast axial CT in a 20-month-old shows a normal-sized left globe with a coarse retinal calcification (arrow). <span class="fig-src">Core Radiology, p. 780</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Calcification in the globe of a child = retinoblastoma.** RB gene is on **chromosome 13**, the same one linked to osteosarcoma, which is why survivors get facial osteosarcoma after radiation. Usually seen **before age 3**. About **30% are bilateral**.
+> **Calcification in the globe of a child = retinoblastoma.** RB gene is on **chromosome 13**, the same one linked to osteosarcoma, which is why survivors get facial osteosarcoma after radiation. Usually seen **before age 3** (rare after 6). About **30% are bilateral**. The globe is normal-sized **or even enlarged** *(CTC p. 273)*.
 
 ---
 
@@ -693,6 +695,35 @@ An arteriovenous connection between the carotid circulation and the cavernous si
 
 > [!pearl] Pearl · Crack the Core
 > **Buzzword: pulsatile exophthalmos.** Direct = trauma (intracavernous ICA to sinus). Indirect = spontaneous dural shunt from ECA meningeal branches in an older woman. Look for a **big superior ophthalmic vein with proptosis**.
+
+---
+
+## Core Review points
+
+### Anatomy
+- Superior oblique (CN IV) intorts and abducts; **orbicularis oculi is CN VII**. ([[Head & Neck - Orbits - Questions#Question 4|CR Q 4]])
+- The superior ophthalmic vein passes through the **superior orbital fissure**, just below the anterior clinoid. ([[Head & Neck - Orbits - Questions#Question 17|CR Q 17]])
+
+### Infection and cavernous sinus thrombosis
+- Subperiosteal abscess: **bone erosion often absent** (venous spread); treat with **IV antibiotics ± drainage**; MRI for intracranial complications. ([[Head & Neck - Orbits - Questions#Question 12|CR Q 12]])
+- Septic cavernous sinus thrombosis: **S. aureus**, early **isolated CN III palsy**; equivocal CT → **post-gadolinium T1**. Mimic: bilateral CCF (flow voids, no clot). ([[Head & Neck - Orbits - Questions#Question 3|CR Q 3]]) ([[Head & Neck - Orbits - Questions#Question 16|CR Q 16]])
+
+### Thyroid eye disease
+- Inferior rectus is most often involved; TED **can be unilateral** and can enlarge the lacrimal gland. ([[Head & Neck - Orbits - Questions#Question 11|CR Q 11]])
+
+### Optic pathway glioma and NF1
+- NF1 gliomas favor the **orbital optic nerve**, sporadic ones the **chiasm**; prognosis NF1 > sporadic childhood > adult (worst). ([[Head & Neck - Orbits - Questions#Question 6|CR Q 6]]) ([[Head & Neck - Orbits - Questions#Question 2|CR Q 2]])
+- NF1 brain: nonenhancing T2 foci without mass effect that **fade by adulthood**. ([[Head & Neck - Orbits - Questions#Question 2|CR Q 2]]) ([[Head & Neck - Orbits - Questions#Question 5|CR Q 5]])
+
+### Masses
+- **Metastases** are the most common orbital malignancy overall. ([[Head & Neck - Orbits - Questions#Question 7|CR Q 7]])
+- Rhabdomyosarcoma: fast or benign-looking **extraconal enhancing** mass in a child (Core Review case superotemporal). ([[Head & Neck - Orbits - Questions#Question 8|CR Q 8]])
+- Optic nerve sheath meningioma **can be eccentric**; CT shows its calcification. ([[Head & Neck - Orbits - Questions#Question 15|CR Q 15]])
+- Destructive mass 5–10 years after irradiated retinoblastoma → **osteosarcoma**; CT for matrix; MRI for extraocular spread and the pineal. ([[Head & Neck - Orbits - Questions#Question 13|CR Q 13]]) ([[Head & Neck - Orbits - Questions#Question 14|CR Q 14]])
+
+### Trauma
+- Open globe → **no ocular ultrasound**, use CT. Partial lens dislocation stays anterior; complete falls posteriorly. ([[Head & Neck - Orbits - Questions#Question 9|CR Q 9]])
+- Child with head injury and retinal hemorrhage → **dilated indirect ophthalmoscopy** of both eyes; abusive pattern is bilateral, multilayered, to the periphery. ([[Head & Neck - Orbits - Questions#Question 1|CR Q 1]])
 
 ---
 

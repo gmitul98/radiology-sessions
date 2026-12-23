@@ -33,6 +33,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#3. Malignant salivary neoplasms|3. Malignant salivary neoplasms]]
 > - [[#4. Inflammatory salivary disease|4. Inflammatory salivary disease]]
 > - [[#5. Miscellaneous salivary lesions|5. Miscellaneous salivary lesions]]
+> - [[#Core Review points|Core Review points]]
 > - [[#6. Practice cases|6. Practice cases]]
 
 ---
@@ -112,7 +113,7 @@ Although benign, it carries a **risk of malignant transformation** (carcinoma ex
 - Malignant transformation is **rare**, much rarer than with pleomorphic adenoma.
 
 > [!pearl] Pearl · Crack the Core
-> **Warthin tumor takes up Tc-99m pertechnetate**: it is essentially the only parotid tumor that does (oncocytoma being the ultra-rare other one). It **only occurs in the parotid**. CTC quotes ~15% bilateral.
+> **Warthin tumor takes up Tc-99m pertechnetate**: it is essentially the only parotid tumor that does (oncocytoma being the ultra-rare other one). It **only occurs in the parotid**. CTC quotes ~15% bilateral and describes it as **usually cystic** *(CTC p. 262)*.
 
 <div class="tbl-cap"><b>Table 100.2</b></div>
 
@@ -152,7 +153,7 @@ Perineural spread looks like an **enlarged, enhancing nerve** and a **widened fo
 > Adenoid cystic carcinoma with perineural spread: axial post-contrast T1-weighted MRI (first image, top) shows a heterogeneously enhancing right parotid mass involving the superficial and deep lobes (yellow arrows). Coronal (first image, bottom) and axial (second image) post-contrast T1-weighted MRI through the skull base show asymmetric enlargement and enhancement of the right V3 division of the trigeminal nerve with enlargement of the right foramen ovale (red arrows), consistent with perineural tumor spread. <span class="fig-src">Core Radiology, p. 791</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Adenoid cystic = perineural spread.** A **widened neural foramen alone favors a schwannoma**, unless there is clear evidence of a primary tumor spreading along the nerve.
+> **Adenoid cystic = perineural spread.** A **widened neural foramen alone favors a schwannoma**, unless there is clear evidence of a primary tumor spreading along the nerve. The other classic "perineural spread" answer is **melanoma** *(CTC p. 266)*.
 
 ### Carcinoma ex pleomorphic adenoma
 A pleomorphic adenoma can turn malignant; risk builds over years. Typical history: an **elderly patient with a long-standing parotid mass** that suddenly **grows, becomes painful, or causes facial nerve palsy**.
@@ -169,7 +170,7 @@ Unlike pleomorphic adenoma, carcinoma ex pleomorphic adenoma is **T2 hypointense
 - **Any new dominant parotid mass in a Sjögren patient is lymphoma until proven otherwise.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> The parotid can get lymphoma because it is the only salivary gland with nodes. **Bilateral parotid lymphoma → think Sjögren**, which raises the risk of non-Hodgkin MALT lymphoma roughly **1000-fold**.
+> The parotid can get lymphoma because it is the only salivary gland with nodes. **Bilateral parotid lymphoma → think Sjögren**, which raises the risk of non-Hodgkin MALT lymphoma roughly **1000-fold**. Parotid lymphoma can be primary or secondary; appearance varies, e.g., **bilateral homogeneous masses** *(CTC p. 262)*.
 
 <div class="tbl-cap"><b>Table 100.3</b></div>
 
@@ -200,7 +201,7 @@ Unlike pleomorphic adenoma, carcinoma ex pleomorphic adenoma is **T2 hypointense
 > Sialolithiasis: **most common in the submandibular (Wharton) duct**, stones can cause an infected gland (**sialadenitis**), and **chronic obstruction leads to fatty atrophy of the gland**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Acute parotitis** is most often caused by obstruction; expect a stone in a dilated **Stensen duct**. Mumps is the most common viral cause. **Sialography is contraindicated in acute sialadenitis.**
+> **Acute parotitis** is most often caused by obstruction; expect a stone in a dilated **Stensen duct**. Mumps is the most common viral cause. **Sialography is contraindicated in acute sialadenitis.** Parotid duct stones are **calcium phosphate**, and post-infectious parotitis is usually **bacterial** *(CTC p. 262)*.
 
 ### Iodine-related sialadenopathy
 - **Radioiodine sialadenitis** is a common, **dose-dependent** side effect of **I-131 therapy** for thyroid cancer: transient swelling, pain, and decreased saliva.
@@ -233,7 +234,7 @@ HIV is frequently associated with **benign lymphoepithelial lesions**: reactive 
 > The **panda sign** is classic for **sarcoidosis**, but it can also be seen in **Sjögren syndrome and treated lymphoma**. Pair it with the **lambda sign** (bilateral hilar and right paratracheal nodes) for sarcoid.
 
 ### Sjögren syndrome
-**Sjögren syndrome** is an **autoimmune** disease of the salivary and lacrimal glands ("dry eyes and dry mouth"). The typical patient is a **middle-aged woman**. It can be primary or secondary to another autoimmune disease, most often **rheumatoid arthritis or lupus**.
+**Sjögren syndrome** is an **autoimmune** disease of the salivary and lacrimal glands ("dry eyes and dry mouth"). The typical patient is a **middle-aged woman** (*CTC says women in their 60s; the Neuro Core Review says 4th–5th decade*). It can be primary or secondary to another autoimmune disease, most often **rheumatoid arthritis or lupus**.
 
 MRI shows **bilateral parotids with a salt-and-pepper or honeycomb pattern**: many small bright foci mixed with low-signal foci on both T1 and T2. The pattern reflects benign lymphoepithelial lesions (lymphoepithelial sialadenitis) mixed with fibrosis, punctate calcifications, and fat.
 
@@ -298,6 +299,19 @@ MRI shows **bilateral parotids with a salt-and-pepper or honeycomb pattern**: ma
 | Pain | Painful | **Painless** | Usually painless |
 | Glands | Usually one (submandibular with stones) | Bilateral parotids | Bilateral parotids |
 | Imaging | Enlarged, enhancing, stranding ± stone | Diffusely large, otherwise normal | Honeycomb, small cysts |
+
+---
+
+## Core Review points
+
+### Warthin tumor
+- Warthin tumors can be **FDG-avid** on PET. ([[Head & Neck - Salivary glands - Questions#Question 1|CR Q 1]])
+
+### Sjögren syndrome
+- Sjögren also carries a significant **interstitial lung disease** risk. ([[Head & Neck - Salivary glands - Questions#Question 2|CR Q 2]])
+
+### Ranula
+- Plunging ranula: a **"tail sign"** tapers from the submandibular collection back to the sublingual space. ([[Head & Neck - Salivary glands - Questions#Question 3|CR Q 3]])
 
 ---
 

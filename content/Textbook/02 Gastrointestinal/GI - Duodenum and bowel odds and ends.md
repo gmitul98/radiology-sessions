@@ -60,6 +60,9 @@ Related duodenal ulcer facts are in [[GI - Stomach]]: duodenal ulcers are essent
 > [!pearl|margin] Pearl · Crack the Core
 > Thick duodenal folds in a **dialysis patient** with no pancreatitis: think uremic duodenitis before anything else.
 
+- **SMA syndrome:** the SMA pinches **D3** in the midline; stomach, D1, and D2 dilate. Patients have lost a lot of weight (lost mesenteric fat under the SMA) *(CTC p. 287)*.
+- SMA syndrome (Wilkie): also thin children and burn patients. Angle **6–22°**, distance **2–8 mm** (normal 28–65°, 10–34 mm). Conservative first; then lysis of the ligament of Treitz or duodenojejunostomy *(Core Rad p. 568)*.
+
 ---
 
 ## 3. Intestinal lymphangiectasia
@@ -84,7 +87,9 @@ What it causes and looks like:
 
 Duplication cysts can occur anywhere along the gut. The **ileum is the most common site** and the **esophagus is second**. They present in one of two ways: as an **incidental cyst in an adult**, or, when large, in an **infant** with obstruction, or (for esophageal ones) with dysphagia or breathing trouble.
 
-The imaging of the esophageal ones (a water-density cyst in the posterior mediastinum next to the esophagus, seen on CT because barium shows only mass effect) is in [[GI - Esophagus]]. Bowel duplication cysts have a gut wall, so ultrasound can show the layered **"gut signature"** (an echogenic inner mucosa and hypoechoic muscle layer) ([[Peds - Pediatric gastrointestinal]]).
+The imaging of the esophageal ones (a water-density cyst in the posterior mediastinum next to the esophagus, seen on CT because barium shows only mass effect) is in [[GI - Esophagus]].
+
+Bowel duplication cysts have a gut wall, so ultrasound can show the layered **"gut signature"** (an echogenic inner mucosa and hypoechoic muscle layer) ([[Peds - Pediatric gastrointestinal]]). Vertebral anomalies in ~30%; may obstruct/perforate in utero; cyst without gut signature = omental cyst *(CTC p. 211)*.
 
 ---
 
@@ -92,6 +97,8 @@ The imaging of the esophageal ones (a water-density cyst in the posterior medias
 *CTC pp. 290, 295, 299*
 
 - **A duodenal web does NOT increase the risk of small bowel adenocarcinoma.** The real risk factors are celiac disease, Crohn disease, and polyposis syndromes.
+- Adenocarcinoma favors the **proximal** small bowel (duodenum) and obstructs more often than lymphoma *(CTC p. 290)*.
+- Small bowel lymphoma **favors the ileum**; risk groups: celiac, Crohn, AIDS, SLE *(CTC p. 290)*.
 - Small bowel lymphoma is usually non-Hodgkin and soft (rarely obstructs). The **Hodgkin type is more likely to provoke a desmoplastic reaction**, so it can narrow the bowel.
 - **Inflammatory bowel disease is associated with a higher risk of melanoma** (independent of the skin cancer risk from immunosuppressive drugs).
 - **CMV colitis** (immunosuppressed patients, deep ulcers that can perforate) shows **Cowdry type A intranuclear inclusion bodies** ("owl's eye" cells).
@@ -119,6 +126,21 @@ It is a medicolegal "never event."
 When the block is **pre-hepatic** (portal vein thrombosis or tumor compression), the collaterals form differently from those in cirrhosis: they route blood **around the obstruction toward the liver**, through the porta hepatis and the **hepatogastric (gastrohepatic) ligament**, and paraesophageal veins **above the diaphragm**. The full portal hypertension discussion is in [[GI - Hepatic Doppler]] and [[GI - Liver]].
 
 ---
+
+## Core Review points
+
+### Duodenal filling defects
+- Polygonal plaques at the bulb base = **heterotopic gastric mucosa**; transient defects = pseudotumor or prolapsing antral mucosa ([[GI - Duodenum and bowel odds and ends - Questions#Question 2|CR Q 2]])
+
+### Obstruction
+- **SMA syndrome:** aortomesenteric angle **<28°**, distance <10 mm, after rapid weight loss ([[GI - Duodenum and bowel odds and ends - Questions#Question 3|CR Q 3]])
+- **NSAID diaphragm disease:** thin jejunal webs → **avoid capsule endoscopy** ([[GI - Duodenum and bowel odds and ends - Questions#Question 1|CR Q 1]])
+
+### Foreign bodies
+- Mesh anchors, seeds, coils expected; **needle or sponge marker** is a retained foreign body ([[GI - Duodenum and bowel odds and ends - Questions#Question 4|CR Q 4]])
+
+### From other banks
+- Intraluminal duodenal diverticulum: congenital web stretched into a barium-filled sac rimmed by a thin lucent line (windsock); young adults with pain and vomiting ([[GI - Stomach - Questions#Question 23|CR Q 23]])
 
 ## 8. Practice cases
 

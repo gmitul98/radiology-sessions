@@ -105,7 +105,7 @@ The radius and ulna form a **ring**, like the pelvis or mandible. Break a pretze
 > **Next step for a forearm fracture: image the joint at the other end.** **Ulna fracture → get an elbow film** (Monteggia). **Radius fracture → get a wrist film** (Galeazzi).
 
 ### Monteggia fracture-dislocation
-**Ulnar fracture + radial head dislocation at the elbow.** The radial head dislocates in the direction the ulnar fracture is angulated (usually anterior). **Mostly a pediatric injury; rare in adults.**
+**Ulnar fracture + radial head dislocation at the elbow.** The radial head dislocates in the direction the ulnar fracture is angulated (usually anterior). **Mostly a pediatric injury; rare in adults.** CTC describes the classic pattern as a **proximal ulnar** fracture with **anterior** radial head dislocation. *(CTC p. 26)*
 
 > [!figure] Figure 131.5
 > ![[CR p1066 fig3.jpg|520]]
@@ -146,7 +146,7 @@ The radius and ulna form a **ring**, like the pelvis or mandible. Break a pretze
 *Core Rad p. 1067 · CTC p. 21*
 
 ### Colles fracture
-**Distal radius fracture with dorsal angulation**, the **most common distal forearm injury**, from a **fall on an outstretched hand (FOOSH)**. The classic Colles is an **extra-articular** metaphyseal fracture. *Core Rad describes it as usually intra-articular; standard teaching (and CTC) defines the classic Colles as extra-articular.* The ulnar styloid is often broken too (~50%). It gives the **"dinner fork" deformity**.
+**Distal radius fracture with dorsal angulation**, the **most common distal forearm injury**, from a **fall on an outstretched hand (FOOSH)**. The classic Colles is an **extra-articular** metaphyseal fracture. *Core Rad describes it as usually intra-articular; CTC defines the classic Colles as extra-articular.* The ulnar styloid is often broken too (~50%). It gives the **"dinner fork" deformity**.
 
 > [!figure] Figure 131.8
 > ![[CTC2 p21 d1 crop.jpg|520]]
@@ -160,12 +160,13 @@ The radius and ulna form a **ring**, like the pelvis or mandible. Break a pretze
 The **"reverse Colles"**: **volar** angulation.
 - **Type I:** extra-articular transverse fracture (the most common).
 - **Type II:** intra-articular with volar displacement, the **"reverse Barton."**
+- About **85% are extra-articular**; the intra-articular ~15% is the reverse Barton. Smith fractures occur in **younger patients** than Colles and often break the **ulnar styloid** too. *(CTC p. 21)*
 
 > [!pearl|margin] Pearl · Crack the Core
 > A Smith fracture healed with residual volar displacement can cause **carpal tunnel syndrome**.
 
 ### Barton fracture
-An **intra-articular oblique fracture of the dorsal rim of the radius** with **dorsal subluxation or dislocation of the radiocarpal joint**. The radiocarpal dislocation is the hallmark. (Crack the Core notes the volar type is actually more common; it is called a reverse Barton.) Usually repaired surgically because it redislocates.
+An **intra-articular oblique fracture of the dorsal rim of the radius** with **dorsal subluxation or dislocation of the radiocarpal joint**. The radiocarpal dislocation is the hallmark. (Crack the Core notes the volar type is actually more common; it is called a reverse Barton.) Usually repaired surgically because it redislocates and tends to heal malaligned.
 
 ### Hutchinson (chauffeur's) fracture
 A fracture of the **radial styloid** running into the radiocarpal joint.
@@ -178,7 +179,7 @@ A fracture of the **radial styloid** running into the radiocarpal joint.
 | | Colles | Smith | Barton | Chauffeur |
 | --- | --- | --- | --- | --- |
 | Angulation / displacement | **Dorsal** | **Volar** | Dorsal (classic) or volar (reverse) rim fragment | Radial styloid |
-| Intra-articular | Variable | Type I no, type II yes ("reverse Barton") | **Yes**, with radiocarpal subluxation | **Yes** |
+| Intra-articular | Classically no (CTC); Core Rad: often yes | Type I no, type II yes ("reverse Barton") | **Yes**, with radiocarpal subluxation | **Yes** |
 | Remember | Dinner fork, older woman, DEXA | Reverse Colles, carpal tunnel | Rim fracture-dislocation, surgical | Scapholunate injury |
 
 ### Radial tilt
@@ -195,6 +196,8 @@ On a **true lateral**, the distal radial articular surface normally tilts **vola
 *Core Rad p. 1066 · CTC Vol 1 pp. 238–239*
 
 **Supracondylar fracture is the most common elbow fracture in children** (over 60%), followed by **lateral condyle** (~20%) and **medial epicondyle** (~10%). Most come from hyperextension in a FOOSH. A fall onto the point of the elbow or a flexion injury raises concern for **ulnar nerve** injury.
+- Ulnar nerve injury shows as numbness of the **little finger and ulnar half of the ring finger** and/or denervation of **flexor carpi ulnaris / flexor digitorum profundus**. *(CTC Vol 1 p. 239)*
+- **Common** pediatric elbow fractures: lateral condyle, medial epicondyle. **Uncommon:** lateral epicondyle, medial condyle. *(CTC Vol 1 p. 239)*
 
 ### Lines
 - **Anterior humeral line:** on a true lateral, a line along the front of the humerus should pass through the **middle third of the capitellum**. In a **supracondylar fracture** the capitellum shifts back, so the line passes through the **anterior third** (or misses it).
@@ -210,6 +213,8 @@ They appear in a fixed order (approximate ages): **C**apitellum 1, **R**adial he
 
 > [!pitfall] Pitfall · Crack the Core
 > **You should never see the trochlea without the medial (internal) epicondyle.** If a bone fragment sits where the trochlea should be and the medial epicondyle is missing, it is an **avulsed medial epicondyle trapped in the joint.** With any pediatric elbow dislocation, ask "where is the medial epicondyle?", including on the post-reduction films.
+
+- The trapped-fragment scenario is classic around **age 5**, when the medial epicondyle has just appeared; a trapped fragment can occur even without a dislocation. *(CTC Vol 1 p. 239)*
 
 ### Specific injuries
 - **Lateral condyle fracture:** the second most common distal humerus fracture. A fracture through the capitello-trochlear groove is unstable; **any displacement means surgery**, so ortho wants internal-oblique views.
@@ -275,6 +280,8 @@ Throwing loads the elbow three ways at once: **medial tension, lateral compressi
 | Lateral compression | **Osteochondral lesion (OCD) of the capitellum** |
 | Posterior shear | Posterior olecranon-humeral arthritis and osteophytes |
 
+- In valgus overload the UCL injury most often involves the **anterior band**. The UCL inserts on the **sublime tubercle** of the medial coronoid. *(CTC p. 28)*
+
 > [!pearl|margin] Pearl · Crack the Core
 > **Little League elbow** is chronic injury to the **medial epicondyle** apophysis in young throwers: stress fracture, avulsion, or delayed fusion, usually with a UCL injury.
 
@@ -316,7 +323,7 @@ The ulnar nerve runs behind the medial epicondyle under the **cubital tunnel ret
 *Core Rad p. 1069 · CTC p. 29*
 
 ### Triceps tear
-**Rare.** Athletic tears come from weightlifting and football; non-athletic tears usually have a predisposing factor such as **olecranon bursitis or steroid use**. All three heads insert on the **olecranon**, and **tears often pull off a flake of olecranon bone.**
+**Rare.** Even triceps tendinopathy is uncommon. When a triceps tear is tested, the classic association is a **Salter-Harris II fracture of the olecranon**. *(CTC p. 29)* Athletic tears come from weightlifting and football; non-athletic tears usually have a predisposing factor such as **olecranon bursitis or steroid use**. All three heads insert on the **olecranon**, and **tears often pull off a flake of olecranon bone.**
 
 > [!figure|panels] Figure 131.18
 > ![[CR p1069 fig1.jpg|520]] ![[CR p1069 fig2.jpg|520]]
@@ -341,6 +348,25 @@ The long and short heads insert side by side on the **radial tuberosity**. The *
 
 > [!pearl] Pearl · Crack the Core
 > **Partial distal biceps tears often come with bicipitoradial bursitis.** A complete tear presents as a painful rolled-up mass in the arm (the **Popeye deformity**); an intact lacertus can hold the tendon down. Biceps injuries can cause **median nerve** symptoms.
+
+- **Complete biceps tears are usually proximal** (at the shoulder: off the labrum or in the bicipital groove), not distal. A classic mechanism is a **deadlift with a mixed (over-under) grip**. *(CTC p. 29)*
+
+---
+
+## Core Review points
+
+### Normal variants and congenital
+- A cortical lucency in the proximal radius is usually a **nutrient channel**, not a fracture. ([[MSK - Elbow and forearm - Questions#Question 1|CR Q 1]])
+- **Nail-patella syndrome:** iliac horns (pathognomonic), nail dysplasia (most frequent), small patella, dysplastic radial head/capitellum. ([[MSK - Elbow and forearm - Questions#Question 4|CR Q 4]])
+- **Congenital** radial head dislocation: the radial head is **overgrown and dysplastic** (unlike a traumatic dislocation). ([[MSK - Elbow and forearm - Questions#Question 5|CR Q 5]])
+
+### Trauma and tendons
+- Effusion without visible fracture after trauma: **CT** is the emergent next study. ([[MSK - Elbow and forearm - Questions#Question 8|CR Q 8]])
+- **Nightstick fracture** = isolated ulnar shaft fracture. ([[MSK - Elbow and forearm - Questions#Question 9|CR Q 9]])
+- Distal biceps tear mimic: **brachialis tear** ("climber's elbow"); the sagittal view shows which tendon is gone. ([[MSK - Elbow and forearm - Questions#Question 6|CR Q 6]])
+
+### Nerves
+- **Posterior interosseous nerve syndrome:** extensor weakness with **preserved sensation**; compression at the **arcade of Frohse** (supinator). ([[MSK - Elbow and forearm - Questions#Question 10|CR Q 10]])
 
 ---
 

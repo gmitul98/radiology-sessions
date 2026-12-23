@@ -139,7 +139,7 @@ Two variably present ligaments run from the **posterior horn of the lateral meni
 > Meniscus myxoid degeneration: sagittal fluid-sensitive MRI shows increased globular signal (arrow) in the peripheral meniscus that does not extend to the articular surface. <span class="fig-src">Core Radiology, p. 1015</span>
 
 ### Magic angle
-Tendons and ligaments running at about **55° to the main magnetic field** show false intermediate signal on **short-TE** sequences (T1, PD, gradient echo). In the knee this classically affects the **PCL** and the **patellar tendon** on sagittal images. It **disappears on long-TE (T2)** sequences.
+Tendons and ligaments running at about **55° to the main magnetic field** show false intermediate signal on **short-TE** sequences (T1, PD, gradient echo). In the knee this classically affects the **PCL** and the **patellar tendon** on sagittal images. It **disappears on long-TE (T2)** sequences, and is less marked at higher field strength. *(CTC p. 50)*
 
 > [!figure] Figure 128.8
 > ![[CTC2 p50 d1.jpg|520]]
@@ -249,7 +249,7 @@ The deep (capsular) layer of the MCL complex is weak and tears first, which can 
 *Core Rad pp. 1018–1019 · CTC pp. 54–55*
 
 ### Parameniscal cyst
-A loculated fluid collection next to the meniscus, thought to form when joint fluid is pushed out through a tear. It is most strongly associated with **horizontal cleavage tears**. **Always mention it**: a cyst can keep causing symptoms after the meniscus is trimmed, and the arthroscopist can't always see it.
+A loculated fluid collection next to the meniscus, thought to form when joint fluid is pushed out through a tear. It is most strongly associated with **horizontal cleavage tears** and is most often seen next to the **lateral meniscus**. *(CTC p. 55)* **Always mention it**: a cyst can keep causing symptoms after the meniscus is trimmed, and the arthroscopist can't always see it.
 
 > [!figure] Figure 128.19
 > ![[CTC2 p55 d1.jpg|520]]
@@ -259,7 +259,7 @@ A loculated fluid collection next to the meniscus, thought to form when joint fl
 ### Discoid meniscus
 A congenital malformation ranging from a thick meniscus to a complete disc that covers the central tibial plateau. It is usually **lateral**, is prone to **tears and cystic degeneration**, and is a common cause of **joint-line pain, clicking, or locking in a child or teenager**. It can be symptomatic even without a tear.
 - **Sagittal rule:** a bow tie on **three or more contiguous 4 mm sagittal slices** (about 12 mm).
-- **Coronal rule:** the meniscus **extends into the notch**; a transverse width over about 15 mm on the midline coronal image is diagnostic (CTC).
+- **Coronal rule:** the meniscus **extends into the notch**; a transverse width over about 15 mm on the midline coronal image is diagnostic (CTC). *The Core Review uses >1.4 cm on coronal and 3+ bow ties on 5 mm slices* ([[MSK - Knee - Questions#Question 3|CR Q 3]]).
 
 > [!figure] Figure 128.20
 > ![[CR p1019 fig1.jpg|520]]
@@ -346,7 +346,8 @@ ACL tears are acute injuries, usually in people **stopping and pivoting**. On MR
 > **O'Donoghue's unhappy triad = ACL tear + MCL tear + medial meniscus tear.** ACL tears also go with posterolateral corner injuries, and a **missed posterolateral corner injury is a common cause of ACL graft failure**.
 
 ### Segond fracture and its relatives
-A **Segond fracture** is a small **avulsion of the lateral tibial plateau** (the lateral capsular ligament, or anterolateral ligament, with contributions from the iliotibial band near Gerdy's tubercle). It happens with **internal rotation and varus stress**. It is easy to miss on radiographs, but it is a strong marker of **ACL tear (about 75%)**, so **MRI should be recommended** whenever you see one.
+A **Segond fracture** is a small **avulsion of the lateral tibial plateau** (the lateral capsular ligament, or anterolateral ligament, with contributions from the iliotibial band near Gerdy's tubercle). It happens with **internal rotation and varus stress**. It is easy to miss on radiographs, but it is a strong marker of **ACL tear (about 75%)**, so **MRI should be recommended** whenever you see one. *The Core Review quotes a >90% ACL association* ([[MSK - Knee - Questions#Question 14|CR Q 14]]).
+- A **tibial spine avulsion** is another fracture associated with ACL injury. *(CTC p. 50)*
 
 > [!figure] Figure 128.29
 > ![[CR p1021 fig3.jpg|520]]
@@ -499,6 +500,8 @@ Presents with **loss of knee extension**. It usually tears **within 2 cm of the 
 >
 > Sagittal drawings: normal for comparison, **prepatellar bursitis** (fluid superficial to the patella), and **Hoffa fat pad impingement** (high T2 signal in Hoffa's fat pad just below the patella). <span class="fig-src">Crack the Core, p. 56</span>
 
+- **Prepatellar bursitis:** fluid superficial to the patella. **Hoffa fat pad impingement:** high T2 signal in the infrapatellar fat just below the patella. **Jumper's knee:** thick, T2-bright proximal patellar tendon at the inferior pole. *(CTC p. 56)*
+
 ### Lateral patellar dislocation
 Patellar dislocation is almost always **lateral**. Even after the patella pops back in, it leaves a recognizable pattern:
 - **Bone contusions of the medial patellar facet and the anterolateral femoral condyle** (where the patella strikes on the way back)
@@ -608,7 +611,8 @@ The knee has **three compartments and six cartilage surfaces**: patella and troc
 ### Pigmented villonodular synovitis (PVNS)
 A benign proliferation of the synovium, now considered a **tumor** (tenosynovial giant cell tumor). The same process in a tendon sheath is **giant cell tumor of the tendon sheath**. The **knee is by far the most common joint**. Patients have pain, swelling, and **recurrent dark brown (bloody) effusions**. It can be **diffuse or focal**; the focal form can mimic internal derangement.
 
-- **Radiograph:** a dense effusion or soft-tissue mass, sometimes **well-defined erosions** with **preserved joint space** and normal bone density. It **never calcifies**.
+- **Radiograph:** a dense effusion or soft-tissue mass, sometimes **well-defined erosions** with **preserved joint space** and normal bone density. It **never calcifies**. PVNS and synovial chondromatosis can look identical on radiographs; MRI blooming separates them. PVNS is unusual in children and then usually **polyarticular**. *(CTC p. 108)*
+- **Primary synovial chondromatosis:** usually one joint, the **knee (~70%)**, in the 40s–50s; multiple uniform loose bodies. The **secondary** (degenerative) form has fewer, larger fragments in older patients. *(CTC pp. 108–109)*
 - **MRI:** repeated bleeding leaves **hemosiderin**, which is **dark on T1 and T2** and **blooms on gradient echo**.
 
 > [!figure] Figure 128.48
@@ -673,6 +677,19 @@ Tears of either the **plantaris tendon** or the **medial head of the gastrocnemi
 
 > [!pitfall] Pitfall · Crack the Core
 > **"The Achilles seems ruptured but the patient can still plantar flex" = plantaris rupture.** About 10% of people don't have a plantaris. It has an association with ACL tears.
+
+---
+
+## Core Review points
+
+### Trauma patterns
+- **Anterior** kissing contusions (anterior tibia and anterior femoral condyle) = **hyperextension** injury. ([[MSK - Knee - Questions#Question 6|CR Q 6]])
+- A symptomatic **bipartite patella** causes anterior knee pain; MRI shows **edema in the bipartite fragment**. ([[MSK - Knee - Questions#Question 2|CR Q 2]])
+- Quadriceps tendon rupture (usually vastus intermedius portion): patella baja and **superior patellar avulsion fragments**; risk factors renal disease, RA, steroids. ([[MSK - Knee - Questions#Question 17|CR Q 17]])
+
+### Bursae and arthroplasty
+- **Prepatellar bursitis** = housemaid's knee; **superficial infrapatellar bursitis** (over the tibial tubercle) = preacher's knee. ([[MSK - Knee - Questions#Question 18|CR Q 18]])
+- Knee arthroplasty polyethylene spacer is radiolucent (sometimes marked by metal); watch for **spacer displacement**. ([[MSK - Knee - Questions#Question 20|CR Q 20]])
 
 ---
 

@@ -97,7 +97,7 @@ The leukodystrophies are genetic, mostly untreatable diseases of children's whit
 | **Metachromatic** (most common) | Normal | Periventricular and deep, frontal-leaning | **Tigroid** stripes; U-fibers spared |
 | **Alexander** | **Big** | **Frontal** | Can enhance; also cerebellum and middle cerebellar peduncles |
 | **Canavan** | **Big** | **Subcortical U-fibers** first | **Elevated NAA** on MRS |
-| **Krabbe** | **Small** | Centrum semiovale, periventricular, parieto-occipital | **Hyperdense** thalami and caudate on CT |
+| **Krabbe** | **Small** | Centrum semiovale, periventricular, parieto-occipital | **Hyperdense** thalami and caudate on CT; U-fibers spared early *(CTC p. 189)* |
 | **Pelizaeus-Merzbacher** | Normal | Diffuse total lack of myelination, including U-fibers | No enhancement, no restriction |
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -110,6 +110,7 @@ The leukodystrophies are genetic, mostly untreatable diseases of children's whit
 
 ### Multiple sclerosis (MS)
 **MS** is idiopathic, probably autoimmune, inflammatory destruction of myelin in the brain and spinal cord. Lymphocytes attack the **oligodendrocytes**, the cells that make CNS myelin. It can travel with other autoimmune diseases such as **Graves disease and myasthenia gravis**. It is the **most common chronic demyelinating disease** and often causes severe disability. Classic patient: a **woman aged 20–40** of Northern European descent from a northern latitude.
+- In children there is **no sex predilection** *(CTC p. 178)*.
 
 **Clinical forms:**
 - **Relapsing-remitting** (most common, ~85%): each attack partly or completely resolves.
@@ -121,7 +122,7 @@ The diagnosis rests on **dissemination in space and time**, shown clinically and
 - **Dissemination in time:** **enhancing and non-enhancing lesions on the same scan**, or a **new T2 or enhancing lesion** on a later scan.
 - **Clinically isolated syndrome (CIS)** and **radiologically isolated syndrome (RIS)** are the in-between labels when not all criteria are met.
 
-*Crack the Core still quotes the 2010 version of the criteria; the 2017 revision (cortical lesions count toward dissemination in space) is the current standard.*
+*Crack the Core quotes the 2010 criteria (periventricular, juxtacortical, infratentorial, cord; no cortical lesions). Core Radiology uses the 2017 revision, which adds cortical lesions.*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Dissemination in time on one scan:** one T2-bright lesion that **enhances** (active) plus one that **doesn't** (inactive) means lesions of different ages.
@@ -158,6 +159,7 @@ Cord lesions are not required for the diagnosis, but they are common. The **cerv
 An active plaque can be big, mass-like, and ring enhancing. Two clues say demyelination instead of tumor or abscess:
 - **Little or no mass effect** for its size.
 - The ring is **incomplete** (an "open ring" or horseshoe), with the open side facing the cortex. The enhancing arc is the leading edge of demyelination.
+- **Number of rings:** a solitary ring-enhancing lesion favors tumor; abscesses and MS plaques are usually multiple (~75–85%) *(CTC p. 220)*.
 
 > [!figure] Figure 93.3
 > ![[CR p733 fig1.jpg|520]]
@@ -176,7 +178,7 @@ An active plaque can be big, mass-like, and ring enhancing. Two clues say demyel
 - **Concentric (Baló) sclerosis:** a rare variant with **alternating concentric rings** of demyelinated and normal myelin, an onion-skin look that is pathognomonic. More often in younger patients.
 - **Marburg variant (acute MS):** a **fulminant** form leading to death within months.
 
-*Crack the Core calls Marburg a "childhood variant." Standard teaching is that it is a fulminant form of MS seen mostly in young adults; the testable point is that it is rapidly fatal.*
+*Crack the Core calls Marburg a "childhood variant"; Core Radiology presents it simply as fulminant acute MS. Either way, the testable point is that it is rapidly fatal.*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Marburg = death.** If the stem describes a febrile prodrome followed by rapidly progressive, fatal demyelination, that's the answer.
@@ -192,7 +194,7 @@ A **monophasic** demyelinating illness, mostly in **children**, that follows a *
 
 **Hurst variant (acute hemorrhagic leukoencephalitis):** a rapidly fatal form of ADEM, death within days. Imaging shows multifocal T2 prolongation with **white matter hemorrhage**, which can become confluent hematomas.
 
-*Crack the Core says the hemorrhage of Hurst disease is only seen at autopsy. Core Radiology describes hemorrhage visible on imaging (GRE/SWI and even confluent hematomas); learn the Core Radiology version.*
+*Crack the Core says the hemorrhage of Hurst disease is only seen at autopsy. Core Radiology describes white matter hemorrhage visible on imaging, sometimes as confluent hematomas; learn the Core Radiology version.*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **ADEM:** child or teen after a virus or vaccine, **large** T2-bright lesions that may enhance in a nodular or open-ring pattern, and **no callososeptal involvement** (that favors MS).
@@ -255,6 +257,8 @@ A group of inflammatory disorders mainly of the **small leptomeningeal and paren
 
 ### Microangiopathy (chronic small vessel ischemia)
 Age-related axonal loss, gliosis, and ischemic change, seen in **up to 80% of the elderly**. **It never involves the corpus callosum**; if the callosum is involved, think MS or tumor.
+
+*Core Radiology says microangiopathy never involves the callosum; CTC's vascular-pattern table (Table 93.1) calls callosal involvement rare.*
 
 **Binswanger disease** (subcortical arteriosclerotic encephalopathy) is **dementia plus severe microangiopathy**.
 
@@ -346,11 +350,13 @@ Three phases, defined by how long after treatment they appear:
 > After brain radiation expect **T2-bright white matter and atrophy matching the radiation portal**, after a **latent period of about 2 months**. The classic pattern **spares the U-fibers and the corpus callosum**.
 
 ### Radiation necrosis
-Usually appears months to years after treatment; **80% occur within 3 years**. It looks like a **peripherally enhancing, centrally necrotic** mass, so it mimics recurrent tumor. Treatment is usually **corticosteroids**. See [[Neuro - Brain tumors]] for how MRS and perfusion help (necrosis: lipid and lactate, low rCBV; recurrence: rising choline, high rCBV).
+Part of the late delayed phase: usually **9–15 months** after treatment (rarely before 6 months); **80% occur within 3 years**. *(Core Rad's figure caption says "weeks to months", which conflicts with its own text and table.)* It looks like a **peripherally enhancing, centrally necrotic** mass, so it mimics recurrent tumor. Treatment is usually **corticosteroids**. See [[Neuro - Brain tumors]] for how MRS and perfusion help (necrosis: lipid and lactate, low rCBV; recurrence: rising choline, high rCBV).
 
 ### Other late radiation effects
 - **Mineralizing microangiopathy:** calcification in the **basal ganglia and dentate nuclei** (and subcortical white matter) more than 6 months after radiation, more common in **children**.
 - **Radiation vasculopathy:** focal narrowing of large vessels on angiography; involvement of the distal ICAs can cause a **moyamoya pattern** and strokes.
+- **Hemosiderin deposition** can also be seen after brain radiation *(CTC p. 177)*.
+- *CTC places mineralizing microangiopathy later, about 2 years after treatment, and calls the late delayed phase ("mosaic" deep white matter signal, can look mass-like) progressive but mostly reversible; Core Radiology (Table 93.7) calls it irreversible.* *(CTC p. 177)*
 - **Vascular malformations:** **capillary telangiectasias and cavernous malformations**. Classic case: a child who had whole brain radiation for ALL, now with dots that **bloom on GRE/SWI**.
 
 > [!nextstep] Next step · Crack the Core
@@ -385,6 +391,21 @@ Chemotherapy can cause focal, multifocal, or diffuse white matter disease, espec
 > Post-chemo injury has two looks: **PRES** (often non-classic) and **treatment-induced leukoencephalopathy**, which is **bilateral, symmetric, confluent periventricular** T2 signal. Calcifications = **mineralizing microangiopathy**. **Disseminated necrotizing leukoencephalopathy** is severe, ring-enhancing white matter disease in leukemia patients getting radiation plus chemo, and can be fatal.
 
 ---
+
+## Core Review points
+
+### Demyelination
+- **Baló** lesions show alternating concentric rings of restricted diffusion; abscess restricts centrally. Responds well to early steroids. ([[Neuro - White matter disease - Questions#Question 1|CR Q 1]])
+- **ADEM** involves deep gray matter in about half of cases; periventricular and callosal lesions are less common than in MS. ([[Neuro - White matter disease - Questions#Question 2|CR Q 2]])
+- **Tumefactive demyelination:** T2-dark rim, open ring toward gray matter. Treat with steroids and repeat MRI in 6–8 weeks; defer biopsy unless lymphoma is suspected. ([[Neuro - White matter disease - Questions#Question 4|CR Q 4]])
+- **PML-IRIS:** after antiretrovirals restore immunity, PML lesions worsen and newly enhance, often with mass effect. ([[Neuro - White matter disease - Questions#Question 3|CR Q 3]])
+
+### Vasculitis and microangiopathies
+- **CNS lupus:** enhancing cortical/subcortical lesions with ANA/dsDNA; also raises stroke risk (large vessel occlusion). ([[Neuro - White matter disease - Questions#Question 7|CR Q 7]])
+- **Primary angiitis of the CNS:** small-vessel disease is often invisible on CTA, MRA, and catheter angiography; **biopsy** confirms. ([[Neuro - White matter disease - Questions#Question 12|CR Q 12]])
+- **Susac syndrome:** encephalopathy, branch retinal artery occlusions, hearing loss; **central** callosal lesions. Confirm with fluorescein angiography. ([[Neuro - White matter disease - Questions#Question 8|CR Q 8]])
+- **CADASIL** also involves the external capsules and often shows microbleeds on GRE. ([[Neuro - White matter disease - Questions#Question 10|CR Q 10]])
+- **PRES:** after a suggestive CT, next step is contrast MRI. Core Review: bilateral asymmetric, U-fibers involved. ([[Neuro - White matter disease - Questions#Question 13|CR Q 13]])
 
 ## 6. Practice cases
 > [!question]- A 30-year-old woman has ovoid FLAIR lesions perpendicular to the lateral ventricles along the undersurface of the corpus callosum. One enhances and two don't.

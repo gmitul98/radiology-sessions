@@ -110,8 +110,6 @@ The routine, practiced on every question bank item until it is automatic:
 5. **Pick the first answer that fits.**
 6. **On review, change it only if** (a) you misread the stem or image, or (b) you can state a specific reason another option is correct. A vague uneasy feeling is not a reason.
 
-*Correction: the book says never to change answers. Studies of test takers repeatedly find that most answer changes go from wrong to right, so the useful rule is "change only for a concrete reason," not "never change."*
-
 > [!pearl] Pearl · Crack the Core
 > Practice makes permanent, not perfect. If you rush question bank items, you will rush on test day. Time yourself at about one minute per item and use the full routine every time.
 
@@ -136,7 +134,7 @@ As knowledge grows, scores rise, then can dip: once you know enough case reports
 | 4 | If it looks too easy, reread once, then accept it. |
 | 5 | Weigh what you are sure of above what you think you remember. |
 | 6 | Stuck between two? Ask which one is wrong; working backwards often breaks the tie. |
-| 7 | Change answers only for a concrete reason (see the correction in Section 3). |
+| 7 | Don't change answers; the book's only exceptions are a misread item or a stated, certain reason (Section 3). |
 | 8 | Stay calm. Panic costs more points than any single gap in knowledge. |
 
 ---
@@ -332,7 +330,7 @@ Read the 1–2 page list repeatedly until you must put it away.
 > **As likely distractors.** If they cannot be told apart, they cannot both be the single best answer.
 
 > [!question]- On review you feel uneasy about an answer but cannot say why. Should you change it?
-> **No.** Change only if you misread something or can name a specific reason the other option is correct. (When you do have such a reason, change it: most deliberate changes go from wrong to right.)
+> **No.** Change only if you misread something or can name a specific reason the other option is correct.
 
 > [!question]- A linked item warns your answer will be locked. You are split between two options. What tie-breaker does the book suggest?
 > **Pick the option that a sensible follow-up question could be written about**, and if the follow-up shows you were wrong, drop it and move on.

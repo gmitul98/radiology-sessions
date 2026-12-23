@@ -69,6 +69,7 @@ Lung ablation and its follow-up are in [[IR - Oncologic interventions]].
 - **Lung abscess** (pus inside the lung) → **generally do not drain it percutaneously.** Most respond to antibiotics and postural drainage through the airway, and a tube through lung parenchyma can create a **bronchopleural fistula**.
 
 Some centers do drain selected abscesses that fail medical treatment; the default is no.
+- **Empyema by stage:** free-flowing exudate → aspiration or a simple drain; fibrous strands → **large-bore tube + fibrinolytics**; solid, jelly-like → usually **surgery** *(Core Rad p. 22)*.
 
 ---
 
@@ -106,6 +107,7 @@ CTC algorithm for a pneumothorax seen during or right after a lung biopsy:
 | Indication | Typical choice |
 | --- | --- |
 | Parapneumonic effusion or empyema (inpatient) | **12–14 Fr** |
+| Parapneumonic effusion or empyema (outpatient) | **10 Fr** |
 | Malignant effusion, inpatient | About **14 Fr** |
 | Malignant effusion, outpatient | **Tunneled indwelling catheter** (for example PleurX, 15.5 Fr) |
 
@@ -121,7 +123,7 @@ General thoracentesis and pleural drainage points (re-expansion edema, trapped l
 | Problem | How it shows up | What it means | Next step |
 | --- | --- | --- | --- |
 | **No swing** | The water-seal column doesn't move with breathing or coughing (drainage on gravity) | Either the **lung is fully expanded** or the **tube is clogged** | **CXR** tells the two apart |
-| **Air leak** | **Bubbling** in the water-seal chamber | Air is still entering the pleura. Expected right after insertion for a pneumothorax; a problem if **new or persistent** | **CXR** to check position (are all the **side holes inside the pleura**?), check the dressing and connections. If all is well, think **bronchopleural fistula** |
+| **Air leak** | **Bubbling** in the water-seal chamber | Air is still entering the pleura. Expected right after insertion for a pneumothorax; a problem if **new or persistent** | **CXR** to check position (are all the **side holes inside the pleura**?), check the dressing (usually petrolatum gauze over the site) and connections. If all is well, think **bronchopleural fistula** |
 | **Subcutaneous emphysema** | Crepitus on exam, or gas in the chest wall on CXR | Usually a **side hole outside the pleura** | Confirm position and **reposition** if needed. If the tube is correctly placed, it is self-limited: **do nothing** |
 
 > [!pearl|margin] Pearl · Crack the Core

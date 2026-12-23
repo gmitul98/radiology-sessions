@@ -143,7 +143,7 @@ One or more (but not all) pulmonary veins drain to the right side. It usually ha
 > **Right upper lobe PAPVR into the SVC → sinus venosus ASD. Right PAPVR + right lung hypoplasia → scimitar syndrome.** PAPVR is acyanotic; TAPVR is cyanotic.
 
 ### Ventricular septal defect (VSD)
-The **most common congenital heart disease** overall (CTC). It is found **earlier than an ASD**, often after the first month as pulmonary resistance falls. About **70% are membranous** (just below the aortic valve); the rest are muscular. Many small ones close spontaneously.
+The **most common congenital heart disease** overall (CTC). It is found **earlier than an ASD**, often after the first month as pulmonary resistance falls. About **70% are membranous** (just below the aortic valve); the rest are muscular. Many small ones close spontaneously (about **70%** of small VSDs, *CTC p. 132*).
 
 Shunting happens in **systole**, and the extra blood goes through the lungs and back into the **left atrium and left ventricle**, so a VSD **enlarges the left heart**. A large left atrium can **splay the carina**. The full picture of shunt vascularity and cardiomegaly takes years to develop, though there may be mild changes soon after birth. Unrepaired, it can progress to Eisenmenger syndrome.
 
@@ -234,7 +234,7 @@ Adding an **ASD** makes a **pentalogy** of Fallot. **How cyanotic the child is d
 **Treatment:** primary repair in infancy (**VSD closure and relief of the RVOT obstruction**). Shunts such as the Blalock-Taussig are only used if the baby can't have primary repair yet.
 
 > [!pearl] Pearl · Crack the Core
-> **The most common complication after TOF repair is pulmonary regurgitation**, because opening the outflow tract disrupts the pulmonary valve. **Cardiac MRI** follows RV size to time pulmonary valve replacement; CTC quotes an RV end-diastolic volume of about 150 (*in practice this threshold is indexed to body surface area, roughly 150–160 mL/m²*). Repair before the RV gets too big, or it won't recover.
+> **The most common complication after TOF repair is pulmonary regurgitation**, because opening the outflow tract disrupts the pulmonary valve. **Cardiac MRI** follows RV size to time pulmonary valve replacement; CTC quotes an RV end-diastolic volume of about 150 (*corrected: the threshold is indexed to body surface area, roughly 150–160 mL/m²*). Repair before the RV gets too big, or it won't recover.
 
 ### Tricuspid atresia (variable)
 The tricuspid valve is **absent or dysplastic**, so there is **no flow from the right atrium to the right ventricle**, and the RV is hypoplastic. Blood leaves the right atrium through an **ASD or PFO** (almost always present) and reaches the lungs through a **VSD**. The film depends on that VSD:
@@ -266,7 +266,7 @@ Cyanotic lesions with **increased** pulmonary flow survive by **mixing** systemi
 ### Transposition of the great arteries (TGA)
 The **most common cause of cyanosis in newborns** (CTC: the most common cause of cyanosis in the **first 24 hours**). It is seen most often in **infants of diabetic mothers**. The ventricles and great arteries are wrongly paired (**ventriculoarterial discordance**): the morphologic **RV pumps to the aorta** and the morphologic **LV pumps to the pulmonary artery**. You identify the morphologic RV by its **moderator band**.
 
-- **D-TGA:** ventriculoarterial discordance with **normal atrioventricular pairing**. The two circulations run in parallel, so without an ASD, VSD, or PDA to mix blood it is **incompatible with life ("D = death")**. The aorta sits **anterior and to the right** of the PA.
+- **D-TGA:** ventriculoarterial discordance with **normal atrioventricular pairing**. The two circulations run in parallel, so without an ASD, VSD, or PDA to mix blood it is **incompatible with life ("D = death")**; the mixing lesion is **most often a VSD** *(CTC p. 135)*. The aorta sits **anterior and to the right** of the PA.
 - **L-TGA, "congenitally corrected":** **double discordance** (atria to wrong ventricles *and* ventricles to wrong arteries), so blood ends up going the right way. **Compatible with life ("L = life")**. The aorta is **anterior and to the left**.
 
 > [!figure] Figure 136.9
@@ -318,7 +318,7 @@ A **single great artery** leaves the base of the heart and supplies the **system
 **All** pulmonary veins drain to the systemic venous side instead of the left atrium. To reach the left heart, blood **must cross an interatrial connection**, a **large PFO or an ASD**. The types are named by where the veins drain relative to the heart:
 
 - **Supracardiac (type 1, ~40%, most common):** the pulmonary venous confluence drains up a **vertical vein** into the **left innominate vein** and SVC. In older children without obstruction this makes the **snowman sign** (the dilated vertical vein forms the left border of the "head").
-- **Cardiac (type 2, ~20%):** drains into the **coronary sinus** or right atrium.
+- **Cardiac (type 2, ~20%):** drains into the **coronary sinus** or right atrium. *CTC calls the cardiac type the second most common; Core Rad's figures put infracardiac second.*
 - **Infracardiac (type 3, ~35%):** the common vein runs **down through the esophageal hiatus** into the IVC, hepatic veins, or **portal vein**. It is commonly **obstructed at the diaphragm**, which causes **pulmonary edema in a newborn**.
 - **Mixed (<5%).**
 
@@ -389,7 +389,7 @@ A congenital focal narrowing of the aorta **near the ductus arteriosus**: **pred
 Coarctation is easy to confuse with **pseudocoarctation**, a kinked, elongated arch without a pressure gradient or collaterals (covered in the adult vascular notes).
 
 ### Cor triatriatum sinistrum (CTC)
-A rare **fibromuscular membrane splits the left atrium** into two chambers, with the pulmonary veins draining into the upper one. It **acts like mitral stenosis** and can cause **pulmonary edema** or unexplained pulmonary hypertension in a child. Outcomes are poor without surgery.
+A rare **fibromuscular membrane splits the left atrium** into two chambers, with the pulmonary veins draining into the upper one. It **acts like mitral stenosis** and can cause **pulmonary edema** or unexplained pulmonary hypertension in a child. Outcomes are poor without surgery (often **fatal within 2 years**, *CTC p. 136*).
 
 > [!figure] Figure 136.12
 > ![[CTC1 p136 d1 crop.jpg|520]]
@@ -500,7 +500,7 @@ A stenosis or occlusion of the **proximal subclavian artery, before the vertebra
 > Subclavian steal: occlusion of the left subclavian proximal to the left vertebral artery (circled) makes blood flow down the vertebral (arrows) into the distal subclavian. <span class="fig-src">Crack the Core, p. 129</span>
 
 > [!pearl] Pearl · Crack the Core
-> Almost always **atherosclerosis** in adults (a teenager or young adult → **Takayasu**); other causes: **preductal coarctation** and a **Blalock-Taussig shunt**, which takes over the subclavian.
+> Almost always **atherosclerosis** in adults (a teenager or young adult → **Takayasu**); other causes: **preductal coarctation**, **radiation**, and a **Blalock-Taussig shunt**, which takes over the subclavian. Atherosclerosis accounts for ~**98%**; the classic exam image is an **angiogram** *(CTC p. 129)*.
 
 ---
 
@@ -537,7 +537,7 @@ The **mirror image** of normal: left atrium, spleen, and stomach on the right; r
 Neither normal nor a clean mirror image. "Isomerism" means both sides look like the same side. There are two flavors:
 
 - **Right isomerism (asplenia), "bilateral right-sidedness":** a horizontal (midline) liver, **no spleen**, **bilateral trilobed lungs** (a minor fissure on both sides). **Severe congenital heart disease**, classically **TAPVR**. The aorta and IVC end up on the **same side** (reversed relationship).
-- **Left isomerism (polysplenia), "bilateral left-sidedness":** **multiple splenules**, bilateral bilobed lungs (no minor fissure), and an **interrupted IVC with azygos or hemiazygos continuation**. **Less severe heart disease** (ASD, VSD). Associated with **biliary atresia**.
+- **Left isomerism (polysplenia), "bilateral left-sidedness":** **multiple splenules**, bilateral bilobed lungs (no minor fissure), and an **interrupted IVC with azygos or hemiazygos continuation**. **Less severe heart disease** (ASD, VSD). Associated with **biliary atresia** (~10%, *CTC p. 218*).
 
 > [!figure|panels] Figure 136.23
 > ![[CR p1121 fig2.jpg|520]] ![[CR p1121 fig3.jpg|520]]
@@ -627,8 +627,8 @@ The **most common primary cardiac tumor in infants and children** (and in the fe
 A rare benign tumor of infancy and early childhood made of fibroblasts and myofibroblasts (CTC: the **second most common cardiac tumor in childhood**). It also causes arrhythmias and outflow obstruction. The **interventricular septum** is the most common site, where it is especially likely to cause **arrhythmia** by disrupting the conduction system.
 - **Film:** cardiomegaly.
 - **CT:** **central calcification is pathognomonic** and separates it from rhabdomyoma.
-- **MRI:** a well-defined mass, T1 hypo- to isointense, **T2 hypointense**, with **progressive enhancement** and a poorly perfused, hypoenhancing core (CTC emphasizes bright late gadolinium enhancement).
-- **Usually single and does not involute**, so it is **resected**.
+- **MRI:** a well-defined mass, T1 hypo- to isointense, **T2 hypointense**, with **progressive enhancement** and a poorly perfused, hypoenhancing core (CTC: dark on T1 and T2, enhancing **very brightly on perfusion and late gadolinium**, *CTC p. 143*). *The Core Review describes no first-pass perfusion but strong delayed enhancement.*
+- **Usually single and does not involute**, so it is **resected**. *The Core Review notes fibromas can stay stable for years or even regress; symptomatic ones are resected.*
 
 > [!figure|panels] Figure 136.27
 > ![[CR p1122 fig1.jpg|520]] ![[CR p1122 fig2.jpg|520]]
@@ -673,7 +673,7 @@ The goal is to turn the heart into an effective **single (right) ventricle** tha
 
 **Stage 1: Norwood**, in the first few days of life. Three parts:
 1. **Make the RV the systemic pump:** build a **neoaorta from the main pulmonary artery** (joined to the tiny native aorta, with the arch augmented).
-2. **Excise the atrial septum** (and ligate the PDA) so pulmonary venous blood can reach the right heart.
+2. **Excise the atrial septum** (and ligate the PDA) so pulmonary venous blood can reach the right heart. The ductus is taken down to prevent **overshunting** to the lungs; part of the **thymus** is sometimes removed for access *(CTC p. 146)*.
 3. **Supply the lungs** with a **modified Blalock-Taussig shunt**: a prosthetic graft from the **right subclavian artery to the right pulmonary artery**.
 
 > [!figure] Figure 136.29
@@ -693,7 +693,7 @@ The BT shunt can cause **coronary steal**: in diastole, blood runs off from the 
 >
 > Sano shunt: a tube graft running from the right ventricle up to the pulmonary artery. BT and Sano shunts are also used as palliative treatment for pulmonary arterial flow obstruction, such as in TOF, pulmonary atresia, and tricuspid atresia. <span class="fig-src">Core Radiology, p. 1118</span>
 
-*Core Radiology's figure label reads "RV to RA conduit." The Sano shunt is a right ventricle to pulmonary artery conduit.*
+*Core Radiology's figure label reads "RV to RA conduit." The Sano shunt is a right ventricle to pulmonary artery conduit (corrected).*
 
 > [!figure] Figure 136.32
 > ![[CTC1 p147 d1 crop.jpg|520]]
@@ -703,7 +703,7 @@ The BT shunt can cause **coronary steal**: in diastole, blood runs off from the 
 > [!pearl] Pearl · Crack the Core
 > **Classic BT shunt** = subclavian to PA on the side **opposite** the arch (original TOF operation; distorts the PA). **Modified BT shunt** = Gore-Tex graft on the **same** side as the arch. Norwood failures usually come from coronary problems or **overshunting to the lungs (pulmonary edema)**.
 
-**Stage 2: bidirectional Glenn**, about 3–6 months after stage 1, once pulmonary resistance has fallen. The **BT shunt is removed** and the **SVC is sewn to the right pulmonary artery** (end-to-side, so blood reaches both lungs). This starts separating the systemic and pulmonary circulations.
+**Stage 2: bidirectional Glenn**, at about 3–6 months of age, once pulmonary resistance has fallen. The **BT shunt is removed** and the **SVC is sewn to the right pulmonary artery** (end-to-side, so blood reaches both lungs). This starts separating the systemic and pulmonary circulations.
 
 > [!figure] Figure 136.33
 > ![[CR p1119 fig1.jpg|520]]
@@ -715,7 +715,9 @@ The Glenn can cause **acquired pulmonary AVMs**, thought to be from **hepatic ve
 > [!pearl|margin] Pearl · Crack the Core
 > **Classic Glenn** = SVC to RPA **end-to-end**, with the proximal RPA closed (right lung only). **Bidirectional Glenn** = **end-to-side**, RPA left open, both lungs perfused.
 
-**Stage 3: modified Fontan**, usually between **17 months and 4 years**, once the child can't keep up oxygen delivery. A tunneled conduit connects the **IVC to the right pulmonary artery**; the Glenn stays, so **all systemic venous blood now flows passively to the lungs** without passing through a ventricle. A small **fenestration** between the conduit and right atrium is often added.
+**Stage 3: modified Fontan**, usually between **17 months and 4 years** (Core Rad; CTC gives 1½–5 years), once the child can't keep up oxygen delivery. A tunneled conduit connects the **IVC to the right pulmonary artery**; the Glenn stays, so **all systemic venous blood now flows passively to the lungs** without passing through a ventricle. A small **fenestration** between the conduit and right atrium is often added.
+
+- The **old-style Fontan** was a classic Glenn plus ASD closure plus a **right atrium-to-PA** connection *(CTC p. 147)*.
 
 > [!figure] Figure 136.34
 > ![[CR p1119 fig2.jpg|520]]
@@ -736,7 +738,7 @@ The Glenn can cause **acquired pulmonary AVMs**, thought to be from **hepatic ve
 ### D-transposition repairs
 D-TGA isn't survivable without mixing, so it needs surgery early.
 
-**Atrial switch (Mustard, Senning):** the older operations. A **baffle in the atria** redirects systemic venous blood to the morphologic LV (and on to the PA), and pulmonary venous blood to the morphologic RV (and on to the aorta). The **RV stays the systemic ventricle**. They have fallen out of favor because of **baffle complications and RV failure**.
+**Atrial switch (Mustard, Senning):** the older operations. A **baffle in the atria** redirects systemic venous blood to the morphologic LV (and on to the PA), and pulmonary venous blood to the morphologic RV (and on to the aorta). The **RV stays the systemic ventricle**. They have fallen out of favor because of **baffle complications and RV failure**. Usually done in the **first year** of life *(CTC p. 148)*.
 
 > [!figure] Figure 136.35
 > ![[CTC1 p148 d1.jpg|520]]
@@ -785,6 +787,49 @@ Designed for **D-TGA with a VSD and left ventricular outflow obstruction**; also
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Glenn = vein to artery, Blalock-Taussig = artery to artery.** Banding is for the overcirculated single ventricle.
+
+## Core Review points
+
+### Systemic veins and situs
+- **Persistent left SVC**: most common congenital thoracic venous anomaly; usually drains to the **coronary sinus** and needs no treatment ([[Peds - Pediatric cardiac - Questions#Question 1|CR Q 1]]) ([[Peds - Pediatric cardiac - Questions#Question 57|CR Q 57]]).
+- Small incidental **unroofed coronary sinus** → leave it; surgery only for a large shunt (Qp/Qs >2), never catheter closure ([[Peds - Pediatric cardiac - Questions#Question 42|CR Q 42]]).
+- **Situs ambiguous** carries the strongest link with congenital heart disease ([[Peds - Pediatric cardiac - Questions#Question 55|CR Q 55]]).
+- **Situs inversus**: right bronchus hyparterial, left eparterial (the reverse of normal) ([[Peds - Pediatric cardiac - Questions#Question 60|CR Q 60]]).
+
+### Shunts
+- Adult ASD: big PA trunk and shunt vascularity; device closure needs **adequate septal rims**; early risk is device **embolization/malposition**, late risk **erosion** ([[Peds - Pediatric cardiac - Questions#Question 40|CR Q 40]]).
+- **Sinus venosus ASD** (including the inferior type with right lower vein PAPVR) needs **surgery**, not a device ([[Peds - Pediatric cardiac - Questions#Question 41|CR Q 41]]).
+- **Muscular** VSDs are the type most likely to close spontaneously ([[Peds - Pediatric cardiac - Questions#Question 44|CR Q 44]]).
+- **Eisenmenger**: adult VSD with **bidirectional shunting** and marked RV hypertrophy ([[Peds - Pediatric cardiac - Questions#Question 46|CR Q 46]]).
+- PAPVR is a **left-to-right** shunt; treat (surgically) when Qp/Qs is significant (>2) with right heart enlargement ([[Peds - Pediatric cardiac - Questions#Question 47|CR Q 47]]) ([[Peds - Pediatric cardiac - Questions#Question 56|CR Q 56]]).
+- Scimitar vein in an adult → **CTA**; scimitar syndrome associations include **horseshoe lung** and sinus venosus ASD ([[Peds - Pediatric cardiac - Questions#Question 45|CR Q 45]]) ([[Peds - Pediatric cardiac - Questions#Question 18|CR Q 18]]).
+- In a child with suspected PAPVR, **echo** follows the chest film ([[Peds - Pediatric cardiac - Questions#Question 19|CR Q 19]]).
+- **Mitral valve cleft** goes with **primum ASD / AV canal** (Down syndrome) ([[Peds - Pediatric cardiac - Questions#Question 58|CR Q 58]]).
+
+### Cyanotic lesions and their repairs
+- After **arterial switch**: most common serious complication is **coronary obstruction** (first months); neoaortic root dilation is common ([[Peds - Pediatric cardiac - Questions#Question 13|CR Q 13]]).
+- **Branch PA stenosis** after arterial switch is treated with a stent, which projects **anteriorly** on the lateral film ([[Peds - Pediatric cardiac - Questions#Question 48|CR Q 48]]).
+- **Ebstein**: apically displaced septal leaflet plus a redundant **sail-like anterior leaflet**; repair is tricuspid valvuloplasty (cone) or replacement ([[Peds - Pediatric cardiac - Questions#Question 59|CR Q 59]]) ([[Peds - Pediatric cardiac - Questions#Question 16|CR Q 16]]).
+- **TOF**: coronary anomaly in ~5% (CR: RCA from the LAD); report it, since a vessel crossing the RVOT changes surgery ([[Peds - Pediatric cardiac - Questions#Question 29|CR Q 29]]).
+- After TOF repair: pulmonary regurgitation, RV dilation/dysfunction, residual VSD or PS, LV dysfunction; **not aortic insufficiency** ([[Peds - Pediatric cardiac - Questions#Question 30|CR Q 30]]).
+- **Pulmonary atresia with VSD**: TOF-like heart with **MAPCAs** supplying the lungs (formerly "pseudotruncus") ([[Peds - Pediatric cardiac - Questions#Question 65|CR Q 65]]).
+- **Truncal valve** is most often **tricuspid**; a **quadricuspid** valve suggests truncus and causes regurgitation ([[Peds - Pediatric cardiac - Questions#Question 51|CR Q 51]]) ([[Peds - Pediatric cardiac - Questions#Question 52|CR Q 52]]).
+
+### Left heart obstruction and the aorta
+- Coarctation: **MRI phase contrast** quantifies gradient and collateral flow; infants are repaired by **end-to-end anastomosis** ([[Peds - Pediatric cardiac - Questions#Question 6|CR Q 6]]) ([[Peds - Pediatric cardiac - Questions#Question 7|CR Q 7]]).
+- **Shone complex**: supravalvular mitral membrane, **parachute mitral valve**, subaortic stenosis, coarctation ([[Peds - Pediatric cardiac - Questions#Question 53|CR Q 53]]).
+- **Middle aortic syndrome**: narrowed abdominal aorta (Williams, Alagille, NF1, Takayasu); **Doppler US** first in children ([[Peds - Pediatric cardiac - Questions#Question 2|CR Q 2]]) ([[Peds - Pediatric cardiac - Questions#Question 3|CR Q 3]]).
+- **Marfan**: root dilation at the sinuses; surgery considered at about **45 mm** with risk factors ([[Peds - Pediatric cardiac - Questions#Question 35|CR Q 35]]) ([[Peds - Pediatric cardiac - Questions#Question 36|CR Q 36]]).
+- **Sinus of Valsalva aneurysm**: right or noncoronary cusp; ruptures most often into the **RVOT/right ventricle** ([[Peds - Pediatric cardiac - Questions#Question 64|CR Q 64]]).
+
+### Coronary arteries
+- **Kawasaki**: infant with fever and coronary aneurysms; **echo** first; gallbladder hydrops; later diffuse calcified coronary ectasia in young adults ([[Peds - Pediatric cardiac - Questions#Question 8|CR Q 8]]) ([[Peds - Pediatric cardiac - Questions#Question 9|CR Q 9]]) ([[Peds - Pediatric cardiac - Questions#Question 10|CR Q 10]]) ([[Peds - Pediatric cardiac - Questions#Question 66|CR Q 66]]).
+- **Interarterial** course (RCA from left cusp or LCA from right cusp) is the malignant one → surgery; confirm with **ECG-gated CTA** ([[Peds - Pediatric cardiac - Questions#Question 23|CR Q 23]]) ([[Peds - Pediatric cardiac - Questions#Question 24|CR Q 24]]) ([[Peds - Pediatric cardiac - Questions#Question 26|CR Q 26]]) ([[Peds - Pediatric cardiac - Questions#Question 62|CR Q 62]]).
+- Benign courses: **prepulmonic** and **retroaortic**; high origin = >1 cm above the sinotubular junction ([[Peds - Pediatric cardiac - Questions#Question 54|CR Q 54]]) ([[Peds - Pediatric cardiac - Questions#Question 25|CR Q 25]]).
+
+### Tumors
+- Fibroma on MRI: dark on SSFP, **no first-pass perfusion**, strong **delayed enhancement** (rhabdomyoma lacks delayed enhancement) ([[Peds - Pediatric cardiac - Questions#Question 20|CR Q 20]]) ([[Peds - Pediatric cardiac - Questions#Question 21|CR Q 21]]).
+- Multiple cardiac rhabdomyomas → look for other **tuberous sclerosis** findings such as renal AMLs ([[Peds - Pediatric cardiac - Questions#Question 39|CR Q 39]]).
 
 ---
 

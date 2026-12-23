@@ -22,7 +22,7 @@ cssclasses: [textbook, sys-head-neck]
 > - **Microcalcifications = papillary thyroid cancer**, the most common and best-prognosis type. It spreads by **lymphatics** (cystic, calcified, or hypervascular nodes). **Follicular** spreads by **blood**. **Medullary** goes with **MEN 2** (calcitonin). **Anaplastic** is the worst.
 > - **High-suspicion ultrasound features:** **microcalcifications, hypoechoic with irregular margins, taller-than-wide.** Spongiform and mostly cystic nodules are low risk.
 > - **Incidental nodule on CT or MRI** with no suspicious features: ultrasound if **≥1 cm under age 35** or **≥1.5 cm at 35 and older**.
-> - **Parathyroid adenoma** (most common cause of primary hyperparathyroidism) is a **hypoechoic oval "bean" behind the thyroid**. **4D CT:** darker than thyroid without contrast, **brighter on the arterial phase, washes out on delay**. Only about half follow the classic pattern.
+> - **Parathyroid adenoma** (most common cause of primary hyperparathyroidism) is a **hypoechoic oval "bean" behind the thyroid**. **4D CT:** darker than thyroid without contrast, **brighter on the arterial phase, washes out on delay**. Fewer than half follow the classic pattern.
 
 > [!contents] In this chapter
 > - [[#1. Diffuse thyroid disease|1. Diffuse thyroid disease]]
@@ -117,6 +117,7 @@ cssclasses: [textbook, sys-head-neck]
 
 > [!pitfall] Pitfall · Crack the Core
 > **Complete peripheral halo and peripheral flow lean benign; central flow leans malignant.** Pure cystic or spongiform nodules are likely benign. **Macrocalcifications** are the most common calcification in **medullary** cancer; in a solitary nodule they raise risk, but in a multinodular gland they don't. A **cold nodule on I-123** is still usually benign but is cancer about 15% of the time.
+> - Risk multipliers: **microcalcifications ~3×, macrocalcifications ~2×** *(CTC p. 484)*.
 
 <div class="tbl-cap"><b>Table 107.2</b></div>
 
@@ -186,6 +187,7 @@ Following the ACR white paper, if a nodule found on CT or MRI has **no suspiciou
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Causes of hyperparathyroidism: adenoma about 85–90%, multigland hyperplasia about 10%, carcinoma about 1–3%.** Carcinoma is only diagnosable on imaging if you see **invasion or adenopathy**.
+> *CTC's nuclear medicine section gives 85% / 12% / 3% (p. 520); its endocrine section gives adenoma ~90% and carcinoma ~1% (p. 488).*
 
 ### Ultrasound
 **First line.** An adenoma is a **round/oval, well-circumscribed, homogeneous, hypoechoic** nodule **behind the thyroid**, darker than thyroid.
@@ -216,6 +218,11 @@ A **noncontrast, arterial, and delayed** CT that uses the adenoma's blood flow.
 ### Nuclear medicine and MRI
 - **Tc-99m sestamibi** is taken up by abnormal parathyroid tissue. *Core Rad calls it a PET tracer; it is actually a single-photon (planar/SPECT) agent.* Details are in [[Nucs - Parathyroid]].
 - **MRI** is occasionally a second-line test when other studies fail to localize.
+- **Dual-phase (single tracer):** Tc-99m sestamibi with **early (~10 min) and delayed (~3 h)** images; abnormal parathyroid stays avid after thyroid washes out; SPECT localizes better *(CTC p. 520)*.
+- **Dual-tracer (subtraction):** one agent taken up by thyroid and parathyroid (**sestamibi or Tl-201**) minus one taken up only by thyroid (**I-123 or pertechnetate**); what remains may be an adenoma. Weak points: **motion** and anything that blocks thyroid tracer uptake (e.g., recent **iodinated contrast**) *(CTC p. 521)*.
+- **Lymph nodes should not take up MIBI**; an avid node is suspicious (next step ultrasound). Focal breast uptake is also suspicious *(CTC p. 521)*.
+- Surgical trivia: in hyperplasia, 3½ glands may be removed and tissue **autotransplanted to the forearm**; surgical success is often defined as an **intraoperative PTH drop of ≥50%** *(CTC p. 521)*.
+- A **negative sestamibi with abnormal labs** should raise concern for a small adenoma or multigland hyperplasia *(CTC p. 521)*.
 
 > [!figure] Figure 107.8
 > ![[CTC1 p520 d1 crop.jpg|520]]
@@ -223,7 +230,7 @@ A **noncontrast, arterial, and delayed** CT that uses the adenoma's blood flow.
 > Dual-phase sestamibi: on the initial image both thyroid and parathyroid take up tracer; on the delayed image the thyroid has washed out and abnormal parathyroid tissue (arrows) retains it. <span class="fig-src">Crack the Core, p. 520</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Sestamibi uptake depends on mitochondrial density and blood flow.** **False positives:** thyroid adenoma (most common), thyroid cancer, nodes. **False negatives:** **small adenomas** (most common) and **four-gland hyperplasia**.
+> **Sestamibi uptake depends on mitochondrial density and blood flow.** **False positives:** thyroid adenoma (most common), thyroid cancer, parathyroid cancer, other head and neck cancers, nodes. **False negatives:** **small adenomas** (most common) and **four-gland hyperplasia**.
 
 <div class="tbl-cap"><b>Table 107.4</b></div>
 

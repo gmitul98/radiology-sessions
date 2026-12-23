@@ -39,6 +39,7 @@ cssclasses: [textbook, sys-vascular]
 *Core Rad p. 555 · CTC p. 319*
 
 An **abdominal aortic aneurysm (AAA)** is an aortic **diameter ≥3 cm**. (In general an aneurysm is dilation to 1.5 times the expected diameter.) Most aortic aneurysms are **infrarenal**, and **atherosclerosis** is the most common cause.
+- CTC aneurysm thresholds: **>4 cm** ascending/transverse, **>3.5 cm** descending, **>3 cm** abdominal. *(CTC p. 319)*
 
 - **Who gets it:** older men (up to **5.9% of men by age 80**), less often women. Risk factors: **age, male sex, smoking, family history**. Rupture is the 13th leading cause of death in older men.
 - **Measurement:** as in the chest, use **double-oblique reformats** to get a true cross-sectional diameter.
@@ -120,7 +121,7 @@ Rupture must be excluded in a patient with **acute abdominal or chest pain, hypo
 
 ### Imaging and repair
 - **CTA** should have **non-contrast and contrast phases** with **thin (1 mm) slices** for reformats and surgical planning.
-- **Repair** if **>5.5 cm**, growing fast (**>5 mm/year**), or **symptomatic**.
+- **Repair** if **>5.5 cm**, growing fast (**>5 mm/year**), or **symptomatic**. *(GU Core Review phrases the growth trigger as ≥5 mm within 6 months; CTC lists ≥10 mm/year as a sign of impending rupture.)*
 - **Mortality:** elective open repair >3%, urgent repair 19%, rupture **at least 50%**.
 - **Endovascular repair (EVAR)** is preferred for everyone regardless of surgical risk; it reduces major morbidity and hospital stay. Open repair is used mainly when the aneurysm shape won't allow EVAR. Long-term outcomes are equivalent, but EVAR more often needs repeat procedures.
 - **EVAR complications:** endoleak, endotension, stent migration or limb breakdown, delayed rupture, infection, end-organ ischemia, and aortoenteric fistula.
@@ -150,7 +151,7 @@ An **endoleak** is persistent flow into the excluded aneurysm sac after stent gr
 > [!pearl|margin] Pearl · Crack the Core
 > **Type II is the most common endoleak (about 80%)**, usually from the **IMA or a lumbar artery**. Most IR and vascular surgeons watch it for at least a year as long as the sac is not enlarging.
 
-**Type III: device failure**, with leakage through the graft fabric or between modular segments. Also high-pressure.
+**Type III: device failure**, with leakage through the graft fabric or between modular segments. Also high-pressure. CTC: usually from components that fail to overlap. *(CTC p. 370)*
 - **IIIa:** at the junction of aortic–aortic or aortic–bifurcated components
 - **IIIb:** at the junction of bifurcated–iliac limb or iliac limb–iliac limb components
 - **IIIc:** at an aortic side branch or side branch–side branch junction
@@ -229,7 +230,7 @@ CTC adds: they are usually **saccular**, usually **pseudoaneurysms**, and prone 
 > Mycotic aneurysm due to *Staphylococcus aureus*: Sagittal (top image) and coronal (bottom image) contrast-enhanced CT show marked periaortic inflammatory change (red arrows) around a saccular aortic aneurysm (yellow arrows). <span class="fig-src">Core Radiology, p. 559</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A saccular aneurysm of the abdominal aorta = infection first.** Saccular aneurysms above the diaphragm are more often from a penetrating ulcer.
+> **A saccular aneurysm of the abdominal aorta = infection first.** Saccular aneurysms above the diaphragm are more often from a penetrating ulcer. Buzz phrase: **ugly saccular aneurysm without intimal calcification = mycotic.**
 
 ### Inflammatory aneurysm (CTC)
 - Usually **symptomatic**, more common in **young men**, and at **higher risk of rupture regardless of size**.
@@ -318,6 +319,17 @@ Mentioned by Core Radiology as a rare route of rupture and as a complication of 
 | Perigraft gas | Yes | Yes | Gone by **4 weeks** |
 | Fat plane with duodenum | Lost | Lost | Present |
 | Contrast from aorta into bowel | **Yes (the only distinguishing sign)** | No | No |
+
+---
+
+## Core Review points
+
+### AAA measurement and repair
+- Measure **perpendicular to the vessel centerline**, outer wall to outer wall at maximum width; not on raw axial slices. ([[Vascular - Abdominal aorta - Questions#Question 3|CR Q 3]])
+- Type II endoleak with a **shrinking or stable sac** → observe; treat if persistent >6 months with sac growth ≥5 mm. ([[Vascular - Abdominal aorta - Questions#Question 2|CR Q 2]])
+
+### Trauma
+- **Lap-belt injury:** abdominal aortic intimal injury + duodenal/bowel injury + flexion–distraction spine fracture at the same level. ([[Vascular - Abdominal aorta - Questions#Question 5|CR Q 5]])
 
 ---
 

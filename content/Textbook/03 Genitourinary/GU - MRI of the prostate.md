@@ -32,6 +32,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#4. Prostate cancer on MRI|4. Prostate cancer on MRI]]
 > - [[#5. PI-RADS|5. PI-RADS]]
 > - [[#6. Staging prostate cancer|6. Staging prostate cancer]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -60,7 +61,9 @@ The TZ and CZ together are called the **central gland**. In young men the centra
 > [!pitfall] Pitfall · Crack the Core
 > **Where adenocarcinoma arises: peripheral zone ~70%, transition zone ~20%, central zone ~10%.** Don't confuse "zones" with "glands."
 
-*The books disagree on the number: Core Radiology's text says 90% of cancers arise in the peripheral zone, but its own anatomy diagram and Crack the Core both say 70%. About 70% is the standard teaching.*
+*The books disagree on the number: Core Radiology's text says 90% of cancers arise in the peripheral zone, but its own anatomy diagram and Crack the Core both say 70%. About 70% is the standard teaching. CTC itself also says transition zone cancer is ~10% in its BPH section (p. 434) vs 20% in its zone diagram (p. 431).*
+
+- Indications for prostate MRI: high-risk screening (high or rising PSA with a negative biopsy) and staging (extracapsular extension) *(CTC p. 431)*.
 
 ---
 
@@ -146,6 +149,8 @@ On MRI, BPH nodules are in the **transition zone** and are **heterogeneous on T2
 ### The basics
 - Most prostate cancers arise in the **peripheral zone** (see the note on percentages above).
 - **Gleason grading** uses histologic patterns from 1 to 5. The **score** adds the most common pattern (written first) and the second most common.
+- About 1 in 6 men are diagnosed and ~3% die of it; much low-grade disease is indolent. Death risk factors: Gleason 8–10, advanced stage (mets), PSA >20. Gleason ≤6, PSA <10, and stage below 2b (less than half a lobe) rarely kill *(CTC p. 433)*.
+- PSA is made by normal prostate; it rises with cancer, prostatitis, BPH, and local trauma (cycling, instrumentation). Screening usually starts at 50 *(CTC p. 433)*.
 - **The main job of MRI is to separate surgical from non-surgical disease.** Cancer confined to the gland (**T2**) can be treated with **radical prostatectomy**. Cancer outside the gland is usually treated with **androgen deprivation and radiation**.
 
 > [!pearl] Pearl · Crack the Core
@@ -179,7 +184,7 @@ DWI is usually read by eye rather than by ADC number. **MR spectroscopy** shows 
 ### Pitfalls that look like cancer
 - **Prostatitis**: T2 dark, restricts a bit, enhances (see above).
 - **Androgen-deprivation therapy**: the whole gland involutes and turns dark on T2.
-- **Post-biopsy hemorrhage**: dark on T2 but **bright on T1**.
+- **Post-biopsy hemorrhage**: dark on T2 but **bright on T1**; ADC dark but less so than tumor; no enhancement *(CTC p. 434)*.
 
 ### Hemorrhage exclusion sign
 After biopsy, normal prostate bleeds more because it contains a lot of **citrate** (a natural anticoagulant), so normal tissue turns **T1 bright**. Cancer makes less citrate, bleeds less, and stays dark. A dark spot that the blood "avoids" is suspicious.
@@ -259,7 +264,7 @@ MRI can help with N and M, but **CT or PET/CT** is more commonly used for nodes.
 | Treatment | **Radical prostatectomy** possible | Usually non-surgical | Non-surgical |
 
 ### Example of a surgical cancer (T2a)
-A small cancer confined to the gland, involving **less than half of one lobe**. Because it's small, DWI and DCE add specificity.
+A small cancer confined to the gland, involving **less than half of one lobe**. (T2b = more than half of one lobe; hormone therapy is often added from about this stage, per CTC p. 433.) Because it's small, DWI and DCE add specificity.
 
 > [!figure] Figure 27.7
 > ![[CR p283 fig1.jpg|520]]
@@ -283,6 +288,25 @@ Here the tumor has replaced most of the peripheral zone, grown out of the gland,
 > ![[CR p284 fig2.jpg|520]]
 >
 > Same patient: axial T2 through the bladder base above the prostate (left image) shows abnormal T2-dark signal in the medial parts of both seminal vesicles (arrows), making it T3b (extension through the capsule with the seminal vesicles spared would be T3a). Another axial T2 (right image) shows several regional lymph nodes (arrows), N1. <span class="fig-src">Core Radiology, p. 284</span>
+
+## Core Review points
+
+### Imaging technique
+- Grayscale TRUS misses ~half of significant cancers; template biopsy undersamples anterior and transition zone tumors ([[GU - MRI of the prostate - Questions#Question 2|CR Q 2]]).
+- DWI uses single-shot echo planar imaging: fast, motion-freezing, but prone to susceptibility artifact ([[GU - MRI of the prostate - Questions#Question 3|CR Q 3]]).
+- ADC map = slope of ln(signal) versus b value ([[GU - MRI of the prostate - Questions#Question 5|CR Q 5]]).
+- ADC correlates inversely with Gleason score; <850 × 10⁻⁶ mm²/s predicts Gleason ≥7 ([[GU - MRI of the prostate - Questions#Question 10|CR Q 10]]).
+- MR spectroscopy: cancer raises choline-to-citrate ratio ([[GU - MRI of the prostate - Questions#Question 7|CR Q 7]]).
+
+### Staging
+- Specific ECE signs: focal capsular bulge, lost rectoprostatic angle, neurovascular bundle invasion; broad capsular contact is only suggestive ([[GU - MRI of the prostate - Questions#Question 6|CR Q 6]]).
+- PSA <10 → <1% bone mets; image for mets with bone pain, T3/T4, Gleason ≥8, or PSA ≥20 ([[GU - MRI of the prostate - Questions#Question 4|CR Q 4]]).
+- CT is size-based, so nodal sensitivity is only ~30% ([[GU - MRI of the prostate - Questions#Question 11|CR Q 11]]).
+- ProstaScint (In-111 capromab): murine antibody, limited by poor specificity ([[GU - MRI of the prostate - Questions#Question 8|CR Q 8]]).
+
+### Recurrence and follow-up
+- Detectable PSA + enhancing nodule at the urethrovesical anastomosis after prostatectomy = local recurrence → salvage radiotherapy ([[GU - MRI of the prostate - Questions#Question 9|CR Q 9]]).
+- Enlarging sclerotic bone mets may be healing (CT flare) → follow with bone scan; sclerotic lesions are never RECIST targets ([[GU - MRI of the prostate - Questions#Question 12|CR Q 12]]).
 
 ---
 

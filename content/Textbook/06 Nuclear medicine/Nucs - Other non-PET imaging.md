@@ -41,6 +41,7 @@ cssclasses: [textbook, sys-nucs]
 ### Sentinel lymph node mapping
 Cancers that spread first to regional nodes, mainly **melanoma** and **breast carcinoma**, are staged by finding the **sentinel node**: the node that receives drainage directly from the tumor.
 
+- CTC names the agent as **10–50 nm Tc-99m sulfur colloid** *(CTC p. 557)*.
 - **Filtered Tc-99m sulfur colloid** is injected **around the tumor** (peritumoral; for melanoma, intradermal at four points around the lesion or excision scar).
 - Serial images map the lymphatic drainage. **The first node visualized is the sentinel node.**
 - A **gamma probe** in the operating room finds the hot node for excision during **same-day surgery**.
@@ -78,7 +79,7 @@ Lymphoscintigraphy also diagnoses **lymphedema**. Tracer is injected **between t
 - **Normal breast:** low, homogeneous or patchy uptake. Density does not change the distribution.
 - **Focal uptake in the breast or axilla is suspicious for malignancy.** Visible **axillary nodes are not normal**; think metastases.
 - **Sensitivity and specificity are high (80–90%)**, but the **breast radiation dose** is a disadvantage.
-- CTC's technique: **20–30 mCi** sestamibi injected in the **arm opposite** the suspicious breast (or a **foot** if both breasts are imaged), imaging at about 20 minutes. *Modern low-dose MBI protocols use considerably less activity.*
+- CTC's technique: **20–30 mCi** sestamibi injected in the **arm opposite** the suspicious breast (or a **foot** if both breasts are imaged), imaging at about 20 minutes.
 
 <div class="tbl-cap"><b>Table 56.2</b></div>
 
@@ -125,6 +126,7 @@ Radioiodine therapy for thyroid disease is covered in [[Nucs - Thyroid#5. I-131 
 ### Bone pain from osteoblastic metastases
 Three agents are approved for painful **bone metastases from breast and prostate cancer**. Sr-89 and Sm-153 **bind to hydroxyapatite where bone turnover is highest**; Ra-223 behaves like **calcium** and is taken into the bone matrix at sites of active mineralization.
 
+- Why metastases hurt: a tumor-derived factor drives **osteolysis**, causing fractures, osteopenia, and **hypercalcemia of malignancy** *(CTC p. 565)*.
 - **External beam radiation is not a contraindication**; it can be used along with these agents.
 - **Absolute contraindications (Sr and Sm):** **pregnancy, breastfeeding, renal failure (GFR <30)**. Treating a patient with a superscan is controversial.
 
@@ -165,7 +167,7 @@ Used for **unresectable liver tumors** (primary or metastatic). **Y-90 is a pure
 - **Optimal particle size 20–40 µm**: big enough to lodge in tumor arterioles but not completely embolize them. Some blood flow is needed, because the treatment works through oxygen free radicals.
 - Delivered dose is typically **100–1000 Gy**; lesions need at least about **70 Gy** for monotherapy.
 
-*CTC says Y-90 has 175 and 185 keV emissions to image; that is not correct. Y-90 has no useful gamma: post-treatment imaging uses **bremsstrahlung SPECT** or **Y-90 PET** (from rare internal pair production).*
+*(Corrected) CTC lists 175 and 185 keV emissions for imaging, which contradicts its own "pure beta emitter" description. Y-90 has no useful gamma; post-treatment imaging uses **bremsstrahlung SPECT** or **Y-90 PET**.*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Lung shunt fraction >20% = no Y-90.** **Tc-MAA** for the shunt study is the same agent (10–100 µm particles) used for V/Q perfusion.
@@ -190,8 +192,6 @@ Used for **unresectable liver tumors** (primary or metastatic). **Y-90 is a pure
 | **Sm-153** | Beta + 103 keV gamma | 46 h | Bone metastasis pain |
 | **Ra-223** | **Alpha** | 11.4 days | Bone metastases, prostate cancer |
 | **Y-90** | Beta | 64 h | Liver radioembolization; Zevalin |
-
-*Since CTC was written, lutetium-177 therapies have become standard: **Lu-177 DOTATATE** (Lutathera) for somatostatin-receptor-positive neuroendocrine tumors and **Lu-177 PSMA-617** (Pluvicto) for metastatic prostate cancer. Patients are selected with Ga-68 DOTATATE or PSMA PET.*
 
 ---
 

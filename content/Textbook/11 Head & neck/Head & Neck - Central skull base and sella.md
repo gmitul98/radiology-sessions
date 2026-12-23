@@ -35,6 +35,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#5. Suprasellar and parasellar masses|5. Suprasellar and parasellar masses]]
 > - [[#6. Clivus|6. Clivus]]
 > - [[#7. Pterygopalatine fossa|7. Pterygopalatine fossa]]
+> - [[#Core Review points|Core Review points]]
 > - [[#8. Practice cases|8. Practice cases]]
 
 ---
@@ -75,7 +76,7 @@ The posterior pituitary normally migrates down from the diencephalon. If that de
 The gland enhances in the order of its blood supply: **first the stalk and posterior pituitary** (direct arterial supply), **then the anterior pituitary** (via the hypophyseal portal system). The whole gland is homogeneously enhanced by **30–60 seconds** and then washes out.
 
 > [!pearl] Pearl · Crack the Core
-> **Newborn pituitary:** at birth both the anterior and posterior pituitary are **T1 bright**; the anterior lobe stays bright only until about **2 months**. A bright, convex anterior pituitary in a neonate is normal.
+> **Newborn pituitary:** at birth both the anterior and posterior pituitary are **T1 bright**; the anterior lobe stays bright only until about **2 months**. A bright, convex anterior pituitary in a neonate is normal. In adults the anterior lobe is T1/T2 isointense and the posterior lobe is T1 bright, T2 dark *(CTC p. 150)*.
 
 ---
 
@@ -142,7 +143,7 @@ The **cavernous sinuses** are paired dural venous sinuses on either side of the 
 ### Suprasellar cistern
 The **suprasellar cistern** is the pentagon-shaped basal cistern above the sella, below the hypothalamus, between the temporal lobe unci, and in front of the interpeduncular cistern. It contains the **optic nerves and chiasm, the infundibulum, and the circle of Willis**.
 - **Uncal herniation** effaces the cistern from the side.
-- **Spontaneous intracranial hypotension** decreases the height of the cistern (the brain sags).
+- **Spontaneous intracranial hypotension** decreases the height of the cistern (the brain sags). Subdural hematomas or hygromas are another classic finding (volume compensation) *(CTC p. 168)*.
 
 > [!pitfall] Pitfall · Crack the Core
 > In **intracranial hypotension** the pituitary becomes **engorged** ("pituitary pseudomass"), along with dural enhancement and venous sinus distention. Don't call it an adenoma. In **idiopathic intracranial hypertension** the opposite happens: the pituitary flattens into a **partially empty sella**.
@@ -158,6 +159,7 @@ The **suprasellar cistern** is the pentagon-shaped basal cistern above the sella
 - **Hormone type:** the most common are **lactotroph (prolactinoma)** and **nonfunctioning** adenomas.
 - **Presentation:** endocrine problems (hypogonadism, acromegaly, Cushing disease, hyperthyroidism) or, with macroadenomas, **mass effect** (bitemporal visual field loss from chiasm compression, headache).
 - Most are sporadic; the main syndrome is **MEN1**.
+- About **97% occur in adults**; microadenomas arise in the adenohypophysis (anterior two-thirds) *(CTC p. 207)*.
 
 ### Microadenoma: finding it
 Microadenomas may only cause subtle signal change on routine sequences; contrast improves sensitivity. **Most microadenomas enhance later than the normal gland**, so on standard post-contrast timing they appear as a **hypoenhancing** focus. A small subset is only visible on **dynamic** imaging with early and delayed phases.
@@ -186,7 +188,7 @@ Microadenomas may only cause subtle signal change on routine sequences; contrast
 **Pituitary apoplexy** is sudden **hemorrhage (or infarction) of the pituitary**, usually into an adenoma: severe headache, visual loss, and hypopituitarism. Acutely the gland is enlarged and may be **T1 bright** from blood. Over time it shrinks to a partially empty sella. **Sheehan syndrome** is apoplexy in a **postpartum** woman (the gland is enlarged in pregnancy and infarcts after hemorrhage-related hypotension), with hypopituitarism.
 
 > [!pearl] Pearl · Crack the Core
-> Apoplexy: associated with **bromocriptine** (and other prolactin drugs), **postpartum (Sheehan)**, and **cerebral angiography**. The gland is **T1 bright** (a plain adenoma is T1 dark). It is an emergency because sudden loss of ACTH/cortisol causes **hypotension**. Late Sheehan looks like **an empty sella**.
+> Apoplexy: associated with **bromocriptine** (and other prolactin drugs), **postpartum (Sheehan)**, and **cerebral angiography**. The gland is **T1 bright** (a plain adenoma is T1 dark). It is an emergency because sudden loss of ACTH/cortisol causes **hypotension**. Late Sheehan looks like **an empty sella**, sometimes with ring enhancement around it *(CTC Vol 1 p. 467)*.
 
 ---
 
@@ -248,7 +250,8 @@ Inflammation of the pituitary, often including the stalk. By histology:
 - **Secondary empty sella:** after pituitary disease: treated tumors, apoplexy, **Sheehan syndrome**, trauma.
 
 ### Idiopathic intracranial hypertension (pseudotumor cerebri)
-Raised CSF pressure without a mass or hydrocephalus. Patients are typically **obese women** with headache, transient visual obscurations, and pulsatile tinnitus. Imaging findings:
+Raised CSF pressure without a mass or hydrocephalus. Patients are typically **obese women** with headache, transient visual obscurations, and pulsatile tinnitus. Associations: **hypothyroidism, Cushing, vitamin A toxicity** *(CTC p. 168)*. Imaging findings:
+- Slit-like ventricles and compressed-looking venous sinuses *(CTC p. 168)*
 - **Empty sella**
 - **Papilledema with flattening of the posterior sclera**
 - **Distended optic nerve sheaths** (vertical tortuosity of the nerves)
@@ -429,7 +432,7 @@ Benign (**WHO grade I**) tumors from **keratin-producing Rathke pouch remnants**
 - The **clivus** is the sloping midline central skull base made of the **sphenoid body** above and the **basiocciput** below, joined at the **spheno-occipital synchondrosis**, which fuses in **adolescence** (don't call it a fracture in a child).
 - **Persistent hypophyseal canal** (<1.5 mm) or **craniopharyngeal canal** (>1.5 mm): a midline canal in the upper sphenoid body connecting the **nasopharynx and sella**.
 - Two **notochord-derived** variants lower down: the **canalis basilaris medianus** (a long midline channel in the basiocciput) and the **fossa navicularis magna** (a notch on the front of the basiocciput).
-- **Marrow conversion:** the clivus goes from **red marrow (T1 dark)** in children to **fatty marrow (T1 bright)** in adults. **Low T1 signal in an adult clivus is abnormal**: tumor or a diffuse marrow process.
+- **Marrow conversion:** the clivus goes from **red marrow (T1 dark)** in children to **fatty marrow (T1 bright)** in adults. **Low T1 signal in an older adult's clivus is abnormal**: tumor or a diffuse marrow process.
 
 ### Ecchordosis physaliphora
 A benign **ectopic notochordal remnant** projecting from the **back (dorsum) of the clivus** into the prepontine cistern. It is a small **T2-bright retroclival lesion** that **doesn't enhance**, often with a **stalk** or a small bony defect in the clivus. **Stability over time** separates it from chordoma.
@@ -526,6 +529,38 @@ Imaging signs, in order:
 
 > [!pearl] Pearl · Crack the Core
 > **"Perineural spread" → think adenoid cystic carcinoma (minor salivary glands) and melanoma.** Watch for spread through the **PPF to the orbital apex and cavernous sinus**. An **expanded foramen alone favors a schwannoma** over perineural tumor.
+
+## Core Review points
+
+### Pituitary adenoma
+- Prolactinoma → dopamine agonist (cabergoline) first; microadenoma enhances later than normal gland ([[Head & Neck - Central skull base and sella - Questions#Question 4|CR Q 4]]).
+- Hormonally active adenoma with repeatedly negative MRI → inferior petrosal sinus sampling ([[Head & Neck - Central skull base and sella - Questions#Question 9|CR Q 9]]).
+- ICA encasement >270° → cavernous sinus invasion ([[Head & Neck - Central skull base and sella - Questions#Question 17|CR Q 17]]).
+
+### Other sellar/suprasellar lesions
+- Rathke cleft cyst: T2-dark intracystic nodule, no calcification or wall enhancement; can compress the chiasm ([[Head & Neck - Central skull base and sella - Questions#Question 5|CR Q 5]]).
+- Diffuse gland + stalk enlargement, no separate normal gland, on ipilimumab → hypophysitis ([[Head & Neck - Central skull base and sella - Questions#Question 11|CR Q 11]]).
+- Craniopharyngioma: bimodal age, benign histology but adherent and often recurs ([[Head & Neck - Central skull base and sella - Questions#Question 10|CR Q 10]]).
+- Hypothalamic hamartoma: pedunculated → precocious puberty; sessile → gelastic seizures ([[Head & Neck - Central skull base and sella - Questions#Question 6|CR Q 6]]).
+- DI + pineal and stalk lesions → germinoma; check β-hCG/AFP and image the neuraxis ([[Head & Neck - Central skull base and sella - Questions#Question 8|CR Q 8]]).
+- Subarachnoid fat droplets with fat–fluid levels → ruptured dermoid ([[Head & Neck - Central skull base and sella - Questions#Question 1|CR Q 1]]).
+
+### Cavernous sinus
+- Painful ophthalmoplegia resolving within 72 h on steroids → Tolosa-Hunt ([[Head & Neck - Central skull base and sella - Questions#Question 3|CR Q 3]]).
+- T2-bright avidly enhancing lateral-wall nodule with cranial nerve deficit → schwannoma ([[Head & Neck - Central skull base and sella - Questions#Question 7|CR Q 7]]).
+
+### Idiopathic intracranial hypertension
+- Partially empty sella in a young woman → MR venogram (transverse sinus stenosis), then LP ([[Head & Neck - Central skull base and sella - Questions#Question 2|CR Q 2]]).
+
+### Skull base foramina
+- Foramen ovale: V3, accessory meningeal artery, lesser petrosal nerve ([[Head & Neck - Central skull base and sella - Questions#Question 12|CR Q 12]]).
+- Vidian nerve = greater superficial + deep petrosal nerves ([[Head & Neck - Central skull base and sella - Questions#Question 13|CR Q 13]]).
+- Optic canal is medial to the anterior clinoid; JNA arises at the sphenopalatine foramen ([[Head & Neck - Central skull base and sella - Questions#Question 14|CR Q 14]]).
+
+### Clivus
+- Midline very T2-bright destructive clival mass with CN VI palsy → chordoma ([[Head & Neck - Central skull base and sella - Questions#Question 15|CR Q 15]]) ([[Head & Neck - Central skull base and sella - Questions#Question 20|CR Q 20]]).
+- Off-midline (petro-occipital fissure) and higher ADC → chondrosarcoma; homogeneous T2-isointense mass → plasmacytoma ([[Head & Neck - Central skull base and sella - Questions#Question 16|CR Q 16]]).
+- Small nonenhancing retroclival lesion with a stalk into the clivus → ecchordosis physaliphora ([[Head & Neck - Central skull base and sella - Questions#Question 18|CR Q 18]]) ([[Head & Neck - Central skull base and sella - Questions#Question 19|CR Q 19]]).
 
 ---
 

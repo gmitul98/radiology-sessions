@@ -194,7 +194,7 @@ Abdominal contents herniate into the chest, most often through a **left posterio
 - **The main problem is pulmonary hypoplasia** of the same side, and of the other side too if the mediastinum is pushed far enough. **Mortality tracks the degree of hypoplasia.**
 - Right-sided hernias with liver in the chest are rare and do worse.
 - **Imaging:** a chest mass pushing the mediastinum away. At birth the bowel may be **fluid-filled and look solid**; once air gets in, you see the typical gas-filled loops.
-- **Associations:** **malrotation (~95%, essentially all)**, congenital heart disease, neural tube defects, Turner syndrome, trisomy 21.
+- **Associations:** **malrotation (~95%, essentially all)**, congenital heart disease (CTC: **most** have it, *p. 183*), neural tube defects, Turner syndrome, trisomy 21.
 
 > [!figure] Figure 135.7
 > ![[CR p1098 fig1.jpg|520]]
@@ -271,7 +271,7 @@ Stocker types (prognosis depends more on **size** than type):
 - **Type III:** looks solid, with innumerable tiny cysts (<5 mm).
 - **Type IV:** a single large cyst that can't be told from **cystic pleuropulmonary blastoma**.
 
-CPAMs can cause mass effect and get infected. **Most (~90%) shrink in the third trimester.** They are usually **resected** because they can't be reliably separated from pleuropulmonary blastoma (and a small theoretical malignancy risk).
+CPAMs can cause mass effect and get infected. **Most (~90%) shrink in the third trimester.** They are usually **resected** because they can't be reliably separated from pleuropulmonary blastoma (and a small theoretical malignancy risk: **pleuropulmonary blastoma, rhabdomyosarcoma**, *CTC p. 185*).
 
 > [!figure|panels] Figure 135.12
 > ![[CR p1100 fig1.jpg|520]] ![[CR p1100 fig2.jpg|520]]
@@ -452,7 +452,7 @@ A common pediatric finding. The two **acute** diagnoses not to miss are an **end
 - Chest wall abnormal on exam or lateral film, arm or hand anomalies → **Poland syndrome**
 
 ### Poland syndrome
-Congenital absence (partial or complete) of the **pectoralis major** on one side, so the chest wall is thinner and that hemithorax looks lucent. Ipsilateral hand anomalies (short metacarpals, **syndactyly**) may come with it. *(Core Radiology calls it autosomal recessive; it is usually described as sporadic.)*
+Congenital absence (partial or complete) of the **pectoralis major** on one side, so the chest wall is thinner and that hemithorax looks lucent. Ipsilateral hand anomalies (short metacarpals, **syndactyly**) may come with it. *(Core Radiology calls it autosomal recessive; it is usually described as sporadic. Corrected.)*
 
 <div class="tbl-cap"><b>Table 135.7</b></div>
 
@@ -518,7 +518,7 @@ Red flags that a "thymus" is a tumor: too big for age (e.g., a big thymus in a 1
 | Primary TB | Unilateral **right hilar / right paratracheal** nodes, lower or middle lobe consolidation |
 | Histoplasmosis | Midwest/Southeast US; chest film often normal |
 | Coccidioidomycosis | Southwest US; consolidation, nodules |
-| Mononucleosis (EBV) | Teenager with hilar nodes, splenomegaly, fatigue; no contact sports for 3 weeks |
+| Mononucleosis (EBV) | Teenager with hilar nodes, splenomegaly, fatigue; no contact sports for 3 weeks; EBV ~90%, CMV ~10%; rash after amoxicillin *(CTC p. 193)* |
 | Lymphoma | Hodgkin, often bilateral hila |
 | Sarcoid | Uncommon in children (usually 20s) |
 
@@ -526,7 +526,7 @@ Red flags that a "thymus" is a tumor: too big for age (e.g., a big thymus in a 1
 **Neurogenic tumors make up ~90%** of posterior masses. **Neuroblastoma** is the **most common under age 2**, followed by ganglioneuroblastoma and ganglioneuroma (the least common, most mature). Thoracic neuroblastoma does better than abdominal. Look for rib splaying and erosion.
 
 - **Ganglioneuroma** compared with neuroblastoma: less aggressive, more circumscribed, less often calcified, older children (2nd decade). Imaging can't reliably separate them.
-- **Neurenteric cyst:** water density, well defined, **with vertebral anomalies** (hemivertebra, butterfly vertebra, split cord, scoliosis). Doesn't communicate with CSF.
+- **Neurenteric cyst:** water density, well defined, **with vertebral anomalies** (hemivertebra, butterfly vertebra, split cord, scoliosis). Doesn't communicate with CSF. Favors the **lower cervical and thoracic** spine *(CTC p. 194)*.
 - **Extramedullary hematopoiesis:** smooth, bilateral paraspinal masses (usually below T6) in chronic anemia (sickle cell, thalassemia) or marrow replacement. Clue: coarse bone trabeculae.
 - **Askin tumor** (Ewing sarcoma of the chest wall): heterogeneous enhancing mass that displaces before it invades; look for a destroyed rib.
 
@@ -551,7 +551,7 @@ Free air in the mediastinum lifts the two thymic lobes up and out, like the sail
 
 ### Support devices
 - **Endotracheal tube:** the tip should be **in the chest** (below the thoracic inlet, above the carina). Neck flexion moves the tip down and extension moves it up, so note neck position when it's borderline.
-- **Umbilical venous catheter (UVC):** umbilical vein → **left portal vein** → **ductus venosus** → middle or left hepatic vein → IVC. It runs **straight up**, to the right of midline. The ideal tip is the **IVC–right atrium junction**. A tip in the portal vein can cause portal vein thrombosis (later lobar atrophy) and liver infarct; erosion into the liver can form a "cystic liver mass" (hematoma).
+- **Umbilical venous catheter (UVC):** umbilical vein → **left portal vein** → **ductus venosus** → middle or left hepatic vein → IVC. It runs **straight up**, to the right of midline. The ideal tip is the **IVC–right atrium junction**. A tip in the portal vein can cause portal hypertension *(CTC p. 187)*, portal vein thrombosis (later lobar atrophy) and liver infarct; erosion into the liver can form a "cystic liver mass" (hematoma).
 - **Umbilical artery catheter (UAC):** umbilical artery → **down** into the internal iliac → up the common iliac → aorta, so it **dips down first** and stays **left of midline**. Tip goes **high (T6–T10)** or **low (L3–L5)** to avoid the celiac, SMA, and renal arteries (renal artery thrombosis is the main risk). *(CTC gives the high position as T8–T10.)* An omphalocele is a contraindication.
 - **PICC:** from the arm, tip in the distal SVC; from the leg, tip in the IVC just below the right atrium.
 
@@ -582,6 +582,31 @@ A last resort for neonatal sepsis, severe SDD, and meconium aspiration.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **White lungs right after going on ECMO = expected, not worse disease.** And find the **metal marker** to judge the venous tip, not the lucent end.
+
+## Core Review points
+
+### Diaphragm and chest wall
+- CDH: **liver herniation** is the most reliable prenatal predictor of survival ([[Peds - Pediatric chest - Questions#Question 3|CR Q 3]]).
+- **Morgagni hernia**: anterior, usually right-sided, contains omentum or liver; associated with **trisomy 21** ([[Peds - Pediatric chest - Questions#Question 4|CR Q 4]]).
+- **Pectus excavatum**: **Haller index** (transverse ÷ AP diameter) selects surgical candidates; the **Nuss bar** is the repair ([[Peds - Pediatric chest - Questions#Question 18|CR Q 18]]) ([[Peds - Pediatric chest - Questions#Question 19|CR Q 19]]).
+
+### Lung malformations and tumors
+- **Type 2 CPAM** is the subtype most associated with other congenital anomalies ([[Peds - Pediatric chest - Questions#Question 7|CR Q 7]]).
+- **Pleuropulmonary blastoma**: think of it with a **DICER1** mutation or cystic nephroma history ([[Peds - Pediatric chest - Questions#Question 13|CR Q 13]]).
+
+### Neonatal lungs and mediastinum
+- Meconium aspiration: **persistent pulmonary hypertension** drives the morbidity and mortality ([[Peds - Pediatric chest - Questions#Question 23|CR Q 23]]).
+- Normal **thymus on US**: homogeneous, echogenicity similar to liver and spleen ([[Peds - Pediatric chest - Questions#Question 14|CR Q 14]]).
+- Pediatric primary **TB**: low-density (necrotic) hilar and mediastinal nodes with consolidation ([[Peds - Pediatric chest - Questions#Question 17|CR Q 17]]).
+
+### Vascular and trauma
+- Teen with sepsis, **jugular vein thrombus** and peripheral nodules = **Lemierre syndrome** ([[Peds - Pediatric chest - Questions#Question 22|CR Q 22]]).
+- Widened mediastinum after high-speed trauma → **CTA**; classic injury is **pseudoaneurysm at the aortic isthmus** ([[Peds - Pediatric chest - Questions#Question 24|CR Q 24]]) ([[Peds - Pediatric chest - Questions#Question 25|CR Q 25]]).
+- Pediatric PE: **central venous catheter** is the top risk factor; older children present with pleuritic **chest pain**; late risk is pulmonary hypertension ([[Peds - Pediatric chest - Questions#Question 29|CR Q 29]]) ([[Peds - Pediatric chest - Questions#Question 30|CR Q 30]]) ([[Peds - Pediatric chest - Questions#Question 31|CR Q 31]]).
+
+### Sickle cell
+- Sickle clues include an **absent splenic shadow** and cholecystectomy clips; acute chest is treated inpatient (fluids, transfusion, oxygen, analgesia) ([[Peds - Pediatric chest - Questions#Question 32|CR Q 32]]) ([[Peds - Pediatric chest - Questions#Question 33|CR Q 33]]).
+- Children with sickle cell get **transcranial Doppler** screening for stroke risk ([[Peds - Pediatric chest - Questions#Question 34|CR Q 34]]).
 
 ---
 

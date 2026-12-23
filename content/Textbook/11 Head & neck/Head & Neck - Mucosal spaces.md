@@ -37,6 +37,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#7. Larynx anatomy|7. Larynx anatomy]]
 > - [[#8. Laryngeal disease|8. Laryngeal disease]]
 > - [[#9. Other mucosal malignancies|9. Other mucosal malignancies]]
+> - [[#Core Review points|Core Review points]]
 > - [[#10. Practice cases|10. Practice cases]]
 
 ---
@@ -74,6 +75,7 @@ The nasopharynx sits behind the nasal cavity and runs from the top of the pharyn
 - **T stage depends on extent, not size.** T1 is confined to the nasopharynx. Spread into the parapharyngeal space, the surrounding muscles, the bony skull base, or the brain raises the T stage. Because skull base and intracranial spread matter so much, **MRI is the preferred staging tool.**
 - **Nodal metastases are common**, first to the **retropharyngeal** and **high jugular (level II)** nodes.
 - Treatment is usually **chemotherapy and/or radiation**, not surgery.
+- **Parapharyngeal space involvement carries a worse prognosis than spread into the nasal cavity or oropharynx.** *(CTC p. 269)*
 
 > [!figure] Figure 103.1
 > ![[CTC2 p269 d1 crop.jpg|520]]
@@ -104,7 +106,6 @@ A **notochordal remnant** in the **midline nasopharynx**. It is usually an incid
 >
 > Thornwaldt cyst: axial T1-weighted (top image) and T2-weighted (bottom image) MRI show a well-circumscribed, T1 hyperintense, T2 hypointense lesion in the midline nasopharynx, consistent with a Thornwaldt cyst containing proteinaceous material. <span class="fig-src">Core Radiology, p. 835</span>
 
-*This example is T1 bright and T2 dark because of high protein; in standard teaching most Thornwaldt cysts are T2 bright (fluid) with variable T1 signal. The location (midline, between the longus colli muscles) is what makes the diagnosis.*
 
 <div class="tbl-cap"><b>Table 103.1</b></div>
 
@@ -257,6 +258,9 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 - Usually presents in **childhood** as a growing neck mass that **rises when the tongue sticks out**.
 - **About 65% are infrahyoid**; the rest are at or above the hyoid. Most are **midline**, though infrahyoid ones can sit slightly off midline (embedded in the strap muscles).
 - **Papillary thyroid carcinoma** develops in about **1%**.
+- **Classic locations:** tongue base and midline in front of the hyoid. Infrahyoid ones may drift slightly lateral, but for exam purposes the buzzword is **midline**. *(CTC p. 171)*
+- **Infected TDC:** rim enhancement with surrounding fat stranding. *(CTC p. 171)*
+- The **pyramidal lobe** of the thyroid is a persistent lower end of the thyroglossal duct, which is why its appearance varies. *(CTC p. 171)*
 
 > [!figure|panels] Figure 103.14
 > ![[CR p838 fig1.jpg|520]] ![[CR p838 fig2.jpg|520]]
@@ -276,9 +280,11 @@ The mylohyoid line on the inner mandible also decides where a dental infection g
 - **Often it is the only functioning thyroid tissue**, so check the neck for an absent normal gland before anyone resects it.
 - **Much more common in females.**
 - It can get any normal thyroid disease, including thyroiditis and cancer.
+- Newborn thyroid screening (Guthrie test) showing low thyroid function triggers a search for ectopic tissue or an enzyme defect. *(CTC p. 171)*
+- Ultrasound before resecting **any midline neck mass** is to prove a normal thyroid is in its normal place. *(CTC p. 171)*
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Nuclear medicine (I-123 or Tc-99m pertechnetate) is the best test for ectopic thyroid**. On CT the tissue is **dense before contrast** because of its iodine.
+> **Nuclear medicine (I-123 or Tc-99m pertechnetate) is the best test for ectopic thyroid** (CTC lists I-123 or Tc-MIBI; nukes beat ultrasound here). On CT the tissue is **dense before contrast** because of its iodine.
 
 ### Lymphatic malformations
 - Embryologic lymphatics that fail to connect to the developing veins. **Three types, classified by cyst size:**
@@ -346,6 +352,8 @@ Jaw lesions are either **odontogenic** (from a tooth) or **non-odontogenic** (th
 
 > [!pearl] Pearl · Crack the Core
 > **Ameloblastoma is the most aggressive-looking of the jaw cysts.** Hallmark: **extensive tooth root resorption**, plus mandibular expansion and a **solid component** on CT or MRI. **About 5% arise from dentigerous cysts.**
+>
+> *CTC gives about 5% arising from dentigerous cysts; the Neuro Core Review gives about 20%.*
 
 ### Odontogenic keratocyst (keratocystic odontogenic tumor)
 - A benign, expansile lucency, most often in the **body and ramus of the mandible**.
@@ -363,7 +371,7 @@ Jaw lesions are either **odontogenic** (from a tooth) or **non-odontogenic** (th
 > Odontogenic keratocyst: a lucency extending along the length of the mandibular body and ramus with little cortical expansion. <span class="fig-src">Crack the Core, p. 260</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Multiple odontogenic keratocysts = Gorlin syndrome** (basal cell nevus syndrome). CTC: classically multilocular with **daughter cysts**.
+> **Multiple odontogenic keratocysts = Gorlin syndrome** (basal cell nevus syndrome). CTC: classically multilocular with **daughter cysts**. Bulky **dural calcification** plus jaw cysts is the other Gorlin clue *(CTC Vol 2 p. 233)*.
 
 ### Two more from Crack the Core
 - **Odontoma:** a "tooth hamartoma" and actually the **most common odontogenic tumor**. It starts lucent; mature: **dense with a lucent rim**, sometimes large with fluffy calcification.
@@ -427,7 +435,7 @@ The **aryepiglottic folds** separate the hypopharynx from the supraglottic laryn
 
 ### Three levels
 - **Supraglottis:** from the epiglottis down to the ventricle. Subsites: **false cords, aryepiglottic folds, suprahyoid and infrahyoid epiglottis, arytenoids.**
-- **Glottis:** the **true vocal cords** plus the **anterior and posterior commissures**, extending **1 cm below** the cords. The cords are mostly **thyroarytenoid and vocalis muscle** with the vocal ligament innermost. On axial CT or MRI, **the true cords are where the paraglottic fat turns into muscle.**
+- **Glottis:** the **true vocal cords** plus the **anterior and posterior commissures**, extending about **1 cm below the ventricle** (i.e., down to the subglottis). The cords are mostly **thyroarytenoid and vocalis muscle** with the vocal ligament innermost. On axial CT or MRI, **the true cords are where the paraglottic fat turns into muscle.**
 - **Subglottis:** from 1 cm below the ventricle to the **first tracheal ring**. The cricoid ring is at this level.
 
 > [!figure] Figure 103.26
@@ -478,6 +486,7 @@ Crack the Core walks through the same levels on axial images, top to bottom:
 ### Laryngocele
 - A dilated **laryngeal ventricle (saccule)**, from high pressure inside the larynx: **trumpet players, glassblowers, COPD**. It can hold **air or fluid**.
 - **Always think about an obstructing tumor at the ventricle** (usually SCC), which typically makes a **fluid-filled** laryngocele.
+- The **saccule** is a blind pouch off the front/top of the laryngeal ventricle, normally collapsed or barely fluid-filled and not seen in adults. It dilates mainly from **ball-valve obstruction at its neck**; the forceful-blower (trumpet/glassblower) link is inconsistent across sources. *(CTC p. 271)*
 
 > [!figure] Figure 103.31
 > ![[CTC2 p271 d1 crop.jpg|520]]
@@ -490,6 +499,8 @@ Crack the Core walks through the same levels on axial images, top to bottom:
 ### Laryngeal SCC
 - **The most common laryngeal malignancy** (about 85%+). Less common tumors (lymphoma, chondrosarcoma) are **submucosal**, so the endoscopist can't see them.
 - **Most arise from the glottis.** There are separate staging schemes for the supraglottis, glottis, and subglottis.
+- **Risk factors:** smoking, alcohol, prior radiation, laryngeal keratosis, HPV, and GERD. *(CTC p. 272)*
+- The radiologist stages; the endoscopist makes the diagnosis. *(CTC p. 272)*
 
 > [!figure|panels] Figure 103.32
 > ![[CR p843 fig1.jpg|520]] ![[CR p843 fig2.jpg|520]]
@@ -501,11 +512,14 @@ Crack the Core walks through the same levels on axial images, top to bottom:
 - Treatment ranges from laser epiglottectomy to supraglottic laryngectomy to total laryngectomy.
 - **Contraindications to supraglottic laryngectomy:** involvement of the **laryngeal ventricle**, **thyroid cartilage**, **postcricoid region**, **anterior commissure**, or **both arytenoids**.
 - Also report the paraglottic space, inner cortex of the thyroid cartilage, prevertebral space, carotid encasement, and mediastinal spread.
+- **Always define the inferior margin** of a supraglottic mass. CTC: partial laryngectomy generally requires tumor confined to the supraglottis, sparing the **arytenoids and the ventricle**. *(CTC p. 272)*
+- **Epiglottic tumors** go **anterior** into the lymphatic-rich pre-epiglottic fat (across the hyoepiglottic ligament into the valleculae); **false cord/fold tumors** go **posterolateral** into the paraglottic fat. Paraglottic involvement = **T3 and transglottic**, best seen on **coronal** images. *(CTC p. 272)*
 
 **Glottic SCC**
 - Presents **early** because the voice changes. Staged by **cord mobility, cartilage involvement**, and adjacent spread.
 - Key questions: **contralateral cord involvement** (rules out sparing that side) and **vertical extent**.
 - **Transglottic tumors cross the ventricle** to involve both false and true cords, and do worse.
+- Glottic tumors usually start on the **anterior cord** and spread to the **anterior commissure**. **Cord fixation** (≥ T3) is judged at endoscopy but suggested on imaging by tumor in the **cricoarytenoid joint**. *(CTC p. 272)*
 
 **Subglottic SCC**
 - **Under 5%** of laryngeal cancers. Hard to see on endoscopy because the true cords hide it. **Presents late with a poor prognosis.**
@@ -540,7 +554,9 @@ Crack the Core walks through the same levels on axial images, top to bottom:
 > Frontal neck radiographs: (1) croup with symmetric subglottic narrowing (steeple sign); (2) subglottic hemangioma narrowing only one side. <span class="fig-src">Crack the Core, p. 178</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Croup narrows both sides symmetrically; a subglottic hemangioma narrows one side (favors the left).** About **50% have cutaneous hemangiomas** and about 7% have **PHACES**.
+> **Croup narrows both sides symmetrically; a subglottic hemangioma narrows one side (favors the left).** About **50% have cutaneous hemangiomas** and about 7% have **PHACES**. **Hemangioma is the most common soft tissue mass of the trachea.** *(CTC Vol 1 p. 177)*
+>
+> **Laryngeal papilloma(tosis):** lobulated grape-like airway masses from **HPV** (usually perinatal transmission), typically multiple, often with solid and cavitary lung nodules and multifocal air trapping. *(CTC Vol 1 p. 177)*
 
 ### Laryngeal trauma
 - Blunt neck trauma squeezes the larynx against the spine, injuring the posterior soft tissues (**sandwich effect**).
@@ -569,6 +585,23 @@ Any sarcoma can occur in the larynx: synovial sarcoma, chondrosarcoma, rhabdomyo
 | --- | --- | --- |
 | Origin | Mucosa (visible on scope) | **Cartilage** (submucosal), usually **cricoid** |
 | CT | Enhancing mucosal mass | Expansile mass with **chondroid ("popcorn") calcification** |
+
+---
+
+## Core Review points
+
+### Vocal cord paralysis
+- Recurrent laryngeal/vagus palsy (not CN IX, XI, or XII); another sign is **medial rotation of the arytenoid**. ([[Head & Neck - Mucosal spaces - Questions#Question 1|CR Q 1]])
+
+### Floor of mouth
+- The **sublingual space is part of the floor of mouth**, which also holds the **Wharton ducts** and lingual vessels. ([[Head & Neck - Mucosal spaces - Questions#Question 2|CR Q 2]])
+
+### Ameloblastoma vs. dentigerous cyst
+- An **enhancing mural nodule** favors ameloblastoma over dentigerous cyst or keratocyst. ([[Head & Neck - Mucosal spaces - Questions#Question 3|CR Q 3]])
+- Dentigerous cyst surrounds the **crown**; a keratocyst tends to engulf the **whole** unerupted tooth. ([[Head & Neck - Mucosal spaces - Questions#Question 4|CR Q 4]])
+
+### From other banks
+- Ameloblastoma is typically painless; it is not mainly a childhood tumor, malignant change is uncommon, and most do not arise from dentigerous cysts ([[Head & Neck - Face - Questions#Question 6|CR Q 6]])
 
 ---
 

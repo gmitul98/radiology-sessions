@@ -102,7 +102,7 @@ cssclasses: [textbook, sys-neuro]
 - **Methanol**: see section 4.
 
 > [!pearl] Pearl · Crack the Core
-> **Corpus callosum lesions:** Marchiafava-Bignami (alcohol), metronidazole and other transient splenial lesions (drugs, seizure meds), plus the non-toxic causes: tumefactive MS, lymphoma, GBM, PML, diffuse axonal injury.
+> **Corpus callosum lesions:** Marchiafava-Bignami (alcohol), transient splenial lesions (drugs, seizure meds; metronidazole per Core Rad), plus the non-toxic causes: tumefactive MS, lymphoma, GBM, PML, diffuse axonal injury.
 
 ---
 
@@ -173,7 +173,7 @@ Also called **hyperglycemia-induced hemichorea-hemiballismus**: involuntary, fli
 >
 > Hypoxic ischemic encephalopathy: axial FLAIR (top image, labeled) shows symmetric T2 prolongation in both putamina and caudate heads and, to a lesser degree, the globi pallidi, with subtle FLAIR brightness of the whole cortical ribbon. DWI (bottom image) shows marked restricted diffusion in the globi pallidi (arrows). <span class="fig-src">Core Radiology, p. 740</span>
 
-> [!pearl] Pearl · Crack the Core
+> [!pearl] Pearl
 > **Global hypoxia restricts in the cortex and deep gray matter**; this is a cytotoxic edema pattern that involves gray matter, unlike PRES, which is vasogenic and favors white matter. CT: the **reversal sign / white cerebellum**.
 
 ---
@@ -254,7 +254,16 @@ Methotrexate, especially **intrathecal or high-dose IV** (classically in childre
 > Methotrexate toxicity in a patient receiving intrathecal methotrexate for lymphoblastic lymphoma who presented with left arm weakness: DWI (top image) and ADC map (bottom image) show focal restricted diffusion in the left perirolandic white matter along the corticospinal tract. <span class="fig-src">Core Radiology, p. 743</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Methotrexate**, especially in kids with ALL. Late treatment-induced leukoencephalopathy is **bilateral, symmetric, confluent periventricular** T2 signal; calcifications are called **mineralizing microangiopathy**; ring-enhancing severe disease in leukemia patients is **disseminated necrotizing leukoencephalopathy**. See [[Neuro - White matter disease]] for radiation and chemo injury.
+> **Methotrexate**, especially in kids with ALL. Late treatment-induced leukoencephalopathy is **bilateral, symmetric, confluent periventricular** T2 signal; calcifications are called **mineralizing microangiopathy**; ring-enhancing severe disease in leukemia patients is **disseminated necrotizing leukoencephalopathy**. **Chemotherapy-related PRES** is often atypical: it spares the occipital lobes and favors the **basal ganglia, brainstem, and cerebellum** *(CTC p. 176)*. See [[Neuro - White matter disease]] for radiation and chemo injury.
+
+---
+
+## Core Review points
+
+### Liver and metabolic
+- **Acute hyperammonemic encephalopathy** is often triggered by **GI bleeding**, infection, or valproate; insula and cingulate restrict symmetrically. ([[Neuro - Toxic and metabolic disorders - Questions#Question 10|CR Q 10]])
+- **Neonatal hypoglycemia:** restricted diffusion in **parieto-occipital cortex**; risk in preterm, large-for-dates, and infants of diabetic mothers. ([[Neuro - Toxic and metabolic disorders - Questions#Question 11|CR Q 11]])
+- **Wilson disease:** T2-bright putamen, caudate, and dorsal midbrain in a teen with tremor; the **eye** (Kayser-Fleischer ring) is the other classic organ. ([[Neuro - Toxic and metabolic disorders - Questions#Question 4|CR Q 4]])
 
 ---
 

@@ -69,6 +69,7 @@ Compression and **thrombosis of the subclavian vein as it enters the thorax**, u
 
 > [!pearl] Pearl · Crack the Core
 > **Thoracic outlet syndrome** is a spectrum: **nerve (~95%) ≫ subclavian vein > subclavian artery.** The anterior scalene is the most common culprit. The classic picture is **arms-up vs arms-down angiography**, with occlusion only when the arms are raised.
+> - Other compressors: **cervical rib**, hypertrophied muscle, fibrous bands, Paget disease, tumor. Usual treatment is surgical resection of the rib or muscle. *(CTC p. 324)*
 
 ### Nutcracker syndrome
 Compression of the **left renal vein between the aorta and the SMA**. Presentations vary: left flank pain, **hematuria**, orthostatic proteinuria, pelvic congestion, and a **left varicocele** in men (the left gonadal vein drains into the left renal vein). If the vein is compressed but the patient has no symptoms, call it the **nutcracker phenomenon**, not a syndrome.
@@ -87,6 +88,7 @@ There are no firm treatment guidelines. **Prolonged observation**, with or witho
 
 > [!pearl] Pearl · Crack the Core
 > **Classic patient:** a healthy woman in her 30s–40s with left flank pain and hematuria. **Gold standard for diagnosis = retrograde venography with renal-to-caval pressure measurements.** In men, think of it behind a left varicocele.
+> - Because the left gonadal vein drains into the left renal vein, it can cause **left testicular pain in men** and **LLQ pain in women**. *(CTC p. 328)*
 
 <div class="tbl-cap"><b>Table 78.1</b></div>
 
@@ -149,7 +151,9 @@ Thrombosis of the **left common iliac vein** caused by compression from the **cr
 > [!pearl] Pearl · Crack the Core
 > **Malignant SVC obstruction: lysis → angioplasty → stent.** Benign causes often need angioplasty alone, plus a stent only if the gradient (and collaterals) persist. The **pericardium covers the lower SVC**, so tearing it there can cause hemopericardium and tamponade.
 
-*Note: Crack the Core says self-expanding stents should not be used in the SVC because they migrate; in practice both balloon-expandable and self-expanding stents are used, and Core Radiology's example is a self-expanding Gianturco-Rosch stent.*
+- **Thrombolysis is usually the first step** but seldom fixes the problem on its own. *(CTC p. 436)*
+
+*Note: Crack the Core says self-expanding stents should not be used in the SVC because they tend to migrate; Core Radiology's example uses a self-expanding Gianturco-Rosch stent.*
 
 ---
 
@@ -161,6 +165,8 @@ An IVC filter lowers the risk of **PE from a lower extremity DVT**. It does not 
 - **DVT (or PE) and a contraindication to anticoagulation**, or a complication that forces anticoagulation to stop
 - **Recurrent PE despite adequate anticoagulation**
 - **High risk of DVT/PE** in a patient who can't be anticoagulated, such as a **multi-trauma** patient (a softer indication)
+
+**Why not always suprarenal?** A suprarenal filter carries a theoretical (unproven) risk of renal vein thrombosis. *(CTC p. 381)*
 
 Filters come as **permanent** (don't come out), **retrievable** (can come out but don't have to), and **temporary** (have a component outside the body for retrieval).
 
@@ -180,7 +186,7 @@ The procedure starts with an **inferior vena cavogram through a high-flow (pigta
 > **The four reasons for a cavogram before a filter:** (1) confirm the IVC is **patent** (no clot), (2) **measure** its diameter, (3) confirm there is **only one IVC**, (4) document **where the renal veins** enter. The renal veins may appear only as a **streaming inflow of unopacified blood** rather than opacified veins.
 
 ### Where it goes
-**Standard position: immediately below the lowest renal vein**, with the apex of a cone-shaped filter at the level of the renals. "Lowest renal vein" includes variants: a **circumaortic or retroaortic left renal vein** can bring clot around a filter placed above it, so the filter goes below that vein.
+**Standard position: immediately below the lowest renal vein**, with the apex of a cone-shaped filter at the level of the renals (the high flow there may help trapped clot dissolve; mild malposition is not a big deal, CTC pp. 382–383). "Lowest renal vein" includes variants: a **circumaortic or retroaortic left renal vein** can bring clot around a filter placed above it, so the filter goes below that vein.
 
 <div class="tbl-cap"><b>Table 78.3</b></div>
 
@@ -249,6 +255,16 @@ A **vascular emergency**: an acutely swollen, **blue (cyanotic), very painful li
 
 ### Post-thrombotic syndrome and catheter-directed lysis
 PTS is chronic pain, swelling, and venous ulcers after a DVT, usually diagnosed **6 months to 2 years** later. Risk factors: age >65, a **more proximal DVT**, recurrent or persistent DVT, and obesity.
+- **Main DVT complications:** acute PE and chronic PTS. **VEINES-QOL** grades PTS severity. *(CTC p. 380)*
+- **Wells score** is the best-known clinical predictor; on CT venography, a higher **thrombus density ratio** (clot HU ÷ normal vein HU) predicts coexisting PE. *(CTC p. 380)*
+
+**Catheter-directed lysis trivia** *(CTC p. 380)*
+- tPA infused into the proximal clot; **check angiography every 6–8 h**.
+- **Wire won't cross** the clot → organized clot, unlikely to lyse.
+- **No change on check angiogram** ("lytic stagnation") → stop.
+- **New confusion** on tPA → non-contrast head CT (hemorrhage).
+- **Tachycardia + hypotension** on tPA → inspect the access site, then CT abdomen/pelvis; likely stop tPA.
+- End point: clot cleared; going **beyond 48 h** is discouraged.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Catheter-directed lysis of iliofemoral DVT is done to prevent post-thrombotic syndrome.** Femoropopliteal DVT recanalizes more often and causes milder PTS, so it usually doesn't need it.
@@ -262,6 +278,9 @@ PTS is chronic pain, swelling, and venous ulcers after a DVT, usually diagnosed 
 A common cause of **chronic pelvic pain**, most often in **multiparous premenopausal women**. Incompetent ovarian vein valves (or nutcracker compression of the left renal vein) dilate the parauterine veins. The **left gonadal vein** is usually the culprit, because it joins the left renal vein at an acute angle that favors reflux.
 
 **Technique.** From internal jugular or femoral access, venography of the **left renal vein and internal iliac veins** looks for reflux or stenosis. With incompetent valves, **Valsalva** shows reflux, often with collaterals and cross-filling of the contralateral pelvic veins. Embolization uses a combination of **liquid embolic, foam sclerotherapy, metallic coils, or a vascular plug**. **Coils alone** have fallen out of favor because of a high recurrence rate. Coils are placed in the **lower ovarian vein, around the inguinal canal**, liquid embolic is injected above them, and a repeat venogram confirms the reflux is gone.
+
+- Other symptoms: menstrual irregularity and lower extremity varicose veins. **GnRH agonists** can help (estrogen dilates veins); the best results come from sclerosing the parauterine plexus plus coils/plugs in the ovarian and internal iliac veins. *(CTC p. 440)*
+- CTC frames it as a **controversial** diagnosis; classic patient is a multiparous premenopausal woman with chronic pelvic pain. *(CTC p. 330)*
 
 **Results and complications.** Embolization works very well. Rare complications are **coil migration to the pulmonary artery**, thrombophlebitis, and pain.
 
@@ -278,11 +297,14 @@ A collection of varicose veins in the **pampiniform plexus**.
 - **Primary varicocele** (most common): absent or incompetent valves in the proximal gonadal vein cause reflux.
 - **Secondary varicocele:** a **mass obstructs venous return**.
 
-Varicoceles are usually **left-sided** (the left gonadal vein joins the left renal vein at a right angle), sometimes bilateral. **An isolated right varicocele should prompt a search for an obstructing retroperitoneal mass.**
+Varicoceles are usually **left-sided** (the left gonadal vein joins the left renal vein at a right angle per CTC, an "acute angle" per Core Rad; either way it favors reflux), sometimes bilateral. **An isolated right varicocele should prompt a search for an obstructing retroperitoneal mass.**
+- Most varicoceles are **idiopathic**; the left vein is longer and enters the high-pressure left renal vein at a right angle; nutcracker compression is a second left-sided cause. *(CTC pp. 331, 440)*
+- **Non-decompressible** = worrisome: in men **over 40**, a neoplasm (left renal malignancy invading the renal vein) may be the most likely cause. A **new right** varicocele in an adult → think **RCC, retroperitoneal fibrosis, or adhesions**. *(CTC p. 331)*
+- **Anatomy:** the pampiniform (spermatic venous) plexus converges near the **femoral head level** into the internal spermatic vein; left → left renal vein, right → IVC. Variants: several right veins ending in the IVC or renal vein, or a single right vein entering the right renal vein. *(CTC p. 440)*
 
 **Ultrasound:** a plexus of veins **>2 mm**, a "**bag of worms**," that gets bigger with **Valsalva**.
 
-**Treat for:** **pain, infertility, or testicular atrophy.** **Coil embolization and surgical ligation** of the gonadal vein have equivalent outcomes.
+**Treat for:** **pain, infertility, or testicular atrophy** (CTC specifies atrophy in a child, p. 440). **Coil embolization and surgical ligation** of the gonadal vein have equivalent outcomes.
 
 **Access:** for a **left** varicocele, the **right femoral or right internal jugular vein**; for a **right** varicocele, the **internal jugular or basilic vein** (the right gonadal vein drains straight into the IVC at an acute downward angle, which is easier to catheterize from above).
 
@@ -303,11 +325,13 @@ Varicoceles are usually **left-sided** (the left gonadal vein joins the left ren
 
 | | Left varicocele | Right varicocele |
 | --- | --- | --- |
-| Frequency | ~90% (bilateral ~10%) | Rare in isolation |
+| Frequency | ~90% (bilateral ~10%)* | Rare in isolation |
 | Gonadal vein drains into | Left renal vein (right angle) | IVC (acute angle) |
 | Usual cause | Valve incompetence; nutcracker | **Worry about a retroperitoneal or renal mass** |
 | Next step | Treat if pain, infertility, atrophy | **CT abdomen** |
 | Embolization access | Right femoral or right IJ | IJ or basilic |
+
+*CTC gives two figures: 90% left / 10% bilateral (p. 440) and 98% left (p. 331).*
 
 ---
 

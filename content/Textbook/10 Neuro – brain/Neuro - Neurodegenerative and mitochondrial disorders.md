@@ -50,7 +50,8 @@ Structural imaging in a forgetful patient has two jobs. The first is to find som
 - **The primary sensorimotor cortex is spared** in the neurodegenerative dementias (Alzheimer, Lewy body, frontotemporal). A defect that crosses the motor strip points to **infarcts** (multi-infarct dementia), which ignore functional anatomy.
 - **Hyperglycemia lowers brain uptake.** With a glucose above roughly 200 mg/dL, plasma glucose competes with the tracer and the whole brain looks dim.
 - **Sensory input changes the map.** Bright light and noise during uptake raise occipital and temporal activity, so patients rest in a dim, quiet room.
-- **Amyloid PET** shows plaque burden directly. CTC names Pittsburgh compound B (C-11 PiB). *PiB is a research tracer; the agents in clinical use are F-18 florbetapir, florbetaben and flutemetamol, and F-18 flortaucipir images tau.* A negative amyloid scan makes Alzheimer unlikely; a positive one is common in healthy older people and is not a diagnosis by itself.
+- **Amyloid PET** shows plaque burden directly. CTC names Pittsburgh compound B (C-11 PiB), an amyloid-binding tracer. A negative amyloid scan makes Alzheimer unlikely; a positive one is common in healthy older people and is not a diagnosis by itself.
+- FDA-approved PET agents: **F-18 florbetapir, florbetaben and flutemetamol** for beta-amyloid; **F-18 flortaucipir** for tau *(Core Rad p. 452)*.
 
 > [!figure] Figure 175.1
 > ![[CTC2 p181 d1.jpg|420]]
@@ -69,11 +70,12 @@ Structural imaging in a forgetful patient has two jobs. The first is to find som
 | Rank | Most common | Second | Third | Less common, younger |
 | Who | Older age is the main risk; **Down syndrome** gets it early | Hypertension, smoking, diabetes, CADASIL | Older adult | Onset 40s–60s |
 | Clinical hook | Memory first | Stepwise decline | **Visual hallucinations, fluctuating alertness, parkinsonism**; dementia comes before or with the motor signs | **Behavior and personality change**, disinhibition, loss of judgment |
-| MRI | **Hippocampal atrophy out of proportion** to the rest; big temporal horns, wide choroidal fissures | Cortical and lacunar infarcts, white matter disease, generalized atrophy beyond age | **Mild generalized atrophy; hippocampi relatively normal** | **Frontal and anterior temporal atrophy**, often asymmetric, with thin "knife-blade" gyri |
+| MRI | **Hippocampal atrophy out of proportion** to the rest; big temporal horns, wide choroidal fissures | Cortical and lacunar infarcts, white matter disease, generalized atrophy beyond age | **Mild generalized atrophy; hippocampi relatively normal** | **Frontal and anterior temporal atrophy**, often asymmetric, with thin "knife-blade" gyri *(CTC: severe symmetric frontal atrophy, milder temporal)* |
 | FDG | Posterior temporoparietal cortex and **posterior cingulate** low first | Scattered defects, can hit motor cortex | Like Alzheimer **plus occipital**, posterior cingulate spared (**cingulate island**) | Frontal and anterior temporal low |
 
 ### Alzheimer disease
-Alzheimer disease is the most common dementia. Pathology: **amyloid plaques, neurofibrillary tangles and tau**. On MRI the earliest and most specific change is **medial temporal (hippocampal and entorhinal) atrophy** that is worse than the global atrophy. A secondary sign is enlargement of the temporal horns; CTC quotes a temporal horn width above about 3 mm, a finding reported in most patients. FDG goes down first in the **posterior cingulate gyrus and precuneus**, then the posterior temporal and parietal cortex.
+Alzheimer disease is the most common dementia. Pathology: **amyloid plaques, neurofibrillary tangles and tau**. On MRI the earliest and most specific change is **medial temporal (hippocampal and entorhinal) atrophy** that is worse than the global atrophy. A secondary sign is enlargement of the temporal horns; CTC quotes a temporal horn width above about 3 mm, a finding reported in more than 65% of cases. FDG goes down first in the **posterior cingulate gyrus and precuneus**, then the posterior temporal and parietal cortex.
+- FDG "headphones/ear muffs" look: low posterior temporoparietal uptake on both sides; the AD pattern is **identical to Parkinson disease dementia** *(CTC pp. 182–183)*.
 
 People with **trisomy 21** almost all develop Alzheimer pathology, decades earlier than usual, because the amyloid precursor protein gene sits on chromosome 21.
 
@@ -89,7 +91,7 @@ This is the second most common dementia and the one with modifiable risks. Expec
 The alpha-synuclein dementia. The triad is **visual hallucinations, spontaneous parkinsonism and fluctuating attention**. Parkinson disease dementia looks the same on imaging; the clinical difference is order. In Lewy body dementia the cognitive decline comes first or within a year of the movement problem; in Parkinson disease dementia the movement problem has been there for years. MRI shows **mild generalized atrophy with hippocampi that are relatively preserved**, which helps separate it from Alzheimer.
 
 ### Frontotemporal dementia (Pick disease)
-Frontotemporal lobar degeneration hits younger people than Alzheimer does, usually in their 40s to 60s, and starts with behavior: impulsive, socially inappropriate, compulsive acts, or a language variant with word-finding failure. Imaging shows **severe frontal and anterior temporal atrophy**, sparing the posterior brain, often more on one side.
+Frontotemporal lobar degeneration hits younger people than Alzheimer does, usually in their 40s to 60s, and starts with behavior: impulsive, socially inappropriate, compulsive acts, or a language variant with word-finding failure. Imaging shows **severe frontal and anterior temporal atrophy**, sparing the posterior brain, often more on one side. *CTC describes the frontal atrophy as symmetric, with milder temporal volume loss (CTC p. 182).*
 
 > [!pearl] Pearl · Crack the Core
 > Match the shrunken part to the disease. **Hippocampi gone first = Alzheimer. Hippocampi fine with hallucinations = Lewy body. Frontal and anterior temporal lobes gone in a 50-year-old with odd behavior = frontotemporal.** A **scattered** pattern of damage, especially if it crosses the motor strip, means **infarcts**.
@@ -102,7 +104,7 @@ Frontotemporal lobar degeneration hits younger people than Alzheimer does, usual
 Parkinsonism means rest tremor, rigidity, slowness and a shuffling gait. **Idiopathic Parkinson disease** is the common cause. The **Parkinson-plus** group (multiple system atrophy, progressive supranuclear palsy, corticobasal degeneration) looks similar early but responds poorly to levodopa and has its own atrophy patterns.
 
 ### Parkinson disease
-Parkinson disease is a loss of dopaminergic neurons in the substantia nigra, which starves the striatum of dopamine. **Routine CT and MRI are essentially normal**; CTC mentions mild midbrain volume loss that is too subtle to show.
+Parkinson disease is a loss of dopaminergic neurons in the substantia nigra, which starves the striatum of dopamine. **Routine CT and MRI are essentially normal**; CTC mentions mild midbrain volume loss in a "butterfly" pattern that is too subtle to show.
 - **DaT scan (I-123 ioflupane SPECT):** normal striatal uptake is a comma shape on each side. Uptake drops in Parkinson disease, MSA and PSP alike (it shrinks to a "period"), so an abnormal DaT scan says "parkinsonian syndrome" but not which one. A normal DaT scan supports **essential tremor** or drug-induced parkinsonism.
 - **Cardiac I-123 MIBG:** reduced heart-to-mediastinum ratio in **Parkinson disease** (postganglionic sympathetic loss), **normal in MSA**. This is the classic test to separate the two.
 - **What is spared:** the midbrain tegmentum and the superior cerebellar peduncles look normal, which separates Parkinson disease from PSP and MSA.
@@ -139,7 +141,7 @@ Another tauopathy. The patient has a markedly **asymmetric** movement disorder, 
 *CTC pp. 184–185*
 
 ### Huntington disease
-An autosomal dominant **CAG trinucleotide repeat** disease. *CTC quotes 38 repeats; the usual cut-offs are 40 or more for full penetrance and 36–39 for reduced penetrance.* Patients develop personality change and psychiatric illness, then chorea and dementia, usually starting in midlife. Imaging shows **caudate atrophy**: the heads of the caudate nuclei flatten, the distance between them grows, and the frontal horns lose their normal inward bulge and become **boxy or outwardly convex**. FDG uptake in the caudate falls, sometimes before the atrophy shows.
+An autosomal dominant **CAG trinucleotide repeat** disease (CTC quotes **38 CAG repeats**). Patients develop personality change and psychiatric illness, then chorea and dementia, usually starting in midlife. Imaging shows **caudate atrophy**: the heads of the caudate nuclei flatten, the distance between them grows, and the frontal horns lose their normal inward bulge and become **boxy or outwardly convex**. FDG uptake in the caudate falls, sometimes before the atrophy shows.
 
 > [!figure] Figure 175.3
 > ![[CTC2 p184 d2.jpg|420]]
@@ -150,7 +152,8 @@ An autosomal dominant **CAG trinucleotide repeat** disease. *CTC quotes 38 repea
 An autosomal recessive failure of copper excretion. Copper first loads the liver, then spills into the brain, cornea and other organs. **Kayser-Fleischer rings** at the corneal limbus are present in nearly all patients with neurologic disease.
 - **T2-bright putamen** (often the outer rim), caudate, **thalami (especially the ventrolateral and dorsomedial parts)** and brainstem.
 - **Face of the giant panda:** on axial T2 through the midbrain, the tegmentum is bright while the red nuclei and the lateral substantia nigra stay dark, so the midbrain looks like a panda's face.
-- **T1-bright basal ganglia** can occur, but that reflects the **liver disease** (manganese) rather than copper, as in any cirrhotic patient (see [[Neuro - Toxic and metabolic disorders]]).
+- **T1-bright basal ganglia** can occur, but that reflects the **liver disease** (manganese) rather than copper, as in any cirrhotic patient (see [[Neuro - Toxic and metabolic disorders]]). *CTC calls T1-bright basal ganglia the most common initial MR finding (CTC p. 185).*
+- **Kayser-Fleischer rings** in about **95%** *(CTC p. 185)*.
 - Cortical atrophy is the most common CT finding, and it is non-specific.
 
 ### Pantothenate kinase-associated neurodegeneration (Hallervorden-Spatz)
@@ -162,12 +165,16 @@ A genetic disorder of iron accumulation (PANK2 gene) in children and young adult
 > From top: dense symmetric calcification of the basal ganglia, thalami and dentate nuclei (Fahr type mineralization); then an axial T2 drawing with dark medial basal ganglia containing a bright central dot on each side (eye of the tiger), beside a normal comparison. <span class="fig-src">Crack the Core, p. 184</span>
 
 ### Amyotrophic lateral sclerosis (ALS)
-ALS destroys upper and lower motor neurons; most patients die within a few years. **There is usually no gross atrophy.** Imaging findings, when present, are:
+ALS destroys upper and lower motor neurons; most patients die within about 5 years *(CTC p. 184)*. **There is usually no gross atrophy.** Imaging findings, when present, are:
 - **T2/FLAIR hyperintensity along the corticospinal tracts**, best seen in the posterior limb of the internal capsule (non-specific, because this region is mildly bright in normal people too).
 - **Motor band sign:** a dark line along the precentral gyrus on GRE or SWI, from iron in the motor cortex.
+- CTC: T2/FLAIR is **usually normal**; posterior limb brightness is the rare exception *(CTC p. 184)*.
+
+### Hurler syndrome
+- Mucopolysaccharidosis (lysosomal storage): **macrocephaly with a metopic "beak," enlarged perivascular spaces ("Hurler holes")**, and an **inferiorly beaked L1** vertebral body *(CTC p. 184)*.
 
 ### Fahr disease (cross-reference)
-Extensive symmetric calcification of the basal ganglia (globus pallidus first), thalami and dentate nuclei with normal calcium and parathyroid labs. It is covered with the parathyroid disorders in [[Neuro - Toxic and metabolic disorders]].
+Extensive symmetric calcification of the basal ganglia (globus pallidus first), thalami and dentate nuclei with normal calcium and parathyroid labs. Alternate names: **bilateral striatopallidodentate calcinosis**, **primary familial brain calcification**; many patients are asymptomatic *(CTC p. 184)*. It is covered with the parathyroid disorders in [[Neuro - Toxic and metabolic disorders]].
 
 <div class="tbl-cap"><b>Table 175.3</b> Deep gray matter signal clues</div>
 
@@ -216,7 +223,20 @@ Deep brain stimulation treats Parkinson disease, essential tremor, dystonia and 
 
 For Parkinson disease the usual target is the **subthalamic nucleus**, just above the upper edge of the cerebral peduncle and below the thalamus. The internal globus pallidus is an alternative target, and the ventral intermediate nucleus of the thalamus is the target for essential tremor.
 
-*Correction: CTC places the subthalamic electrode tips 9 mm from the midline. Standard stereotactic coordinates put the subthalamic nucleus about 11–13 mm lateral to the midline (at the midpoint of the AC–PC line), so a tip only 9 mm from the midline would be too medial.*
+*CTC places the subthalamic electrode tips about 9 mm from the midline, just inside the top of the cerebral peduncle. Standard stereotactic atlases put the subthalamic nucleus about 11–13 mm lateral to the midpoint of the AC–PC line, so expect tips roughly in that range.*
+
+---
+
+## Core Review points
+
+### Hypertrophic olivary degeneration
+- **Enlarged, T2-bright inferior olive** with **palatal tremor**; find the causative lesion in the Guillain-Mollaret triangle (e.g. **contralateral dentate**). ([[Neuro - Neurodegenerative and mitochondrial disorders - Questions#Question 1|CR Q 1]])
+
+### ALS
+- Most ALS is **sporadic**; death is from **respiratory failure**. Corticospinal T2 signal does not track severity. ([[Neuro - Neurodegenerative and mitochondrial disorders - Questions#Question 6|CR Q 6]])
+
+### Dementia workup
+- **No white matter disease or lacunes** argues against vascular dementia; ventricles enlarged **out of proportion to sulci** suggests NPH. ([[Neuro - Neurodegenerative and mitochondrial disorders - Questions#Question 7|CR Q 7]])
 
 ---
 

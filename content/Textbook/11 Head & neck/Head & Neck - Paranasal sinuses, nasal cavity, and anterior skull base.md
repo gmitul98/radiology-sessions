@@ -38,6 +38,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#8. Congenital nasal masses|8. Congenital nasal masses]]
 > - [[#9. Fibro-osseous lesions|9. Fibro-osseous lesions]]
 > - [[#10. Sinonasal malignancies|10. Sinonasal malignancies]]
+> - [[#Core Review points|Core Review points]]
 > - [[#11. Practice cases|11. Practice cases]]
 
 ---
@@ -193,7 +194,7 @@ Fungal disease is split by whether the fungus invades the submucosa, vessels, or
 ### Allergic fungal rhinosinusitis
 The **most common form** of fungal sinusitis. It is a variant of chronic rhinosinusitis with nasal polyps, caused by a local hypersensitivity reaction to fungi in **atopic** patients (asthma is common).
 
-Imaging: **complete opacification of multiple sinuses**, usually bilateral, with secretions that are **hyperdense on CT** and **dark on T2**. The secretions cause **expansile remodeling and pressure erosion** of the sinus walls.
+Imaging: **complete opacification of multiple sinuses**, usually bilateral (CTC: favoring the **ethmoid and maxillary** sinuses, *CTC p. 253*), with secretions that are **hyperdense on CT** and **dark on T2**. The secretions cause **expansile remodeling and pressure erosion** of the sinus walls.
 
 > [!figure|panels] Figure 97.6
 > ![[CR p758 fig1.jpg|520]] ![[CR p758 fig2.jpg|520]]
@@ -225,7 +226,7 @@ On MRI, a **non-enhancing turbinate ("black turbinate" sign)** in an immunocompr
 | | Allergic fungal | Fungus ball | Acute invasive fungal |
 | --- | --- | --- | --- |
 | Patient | Immunocompetent, atopic, asthma | Immunocompetent | **Immunocompromised, diabetic** |
-| Sinuses | **Multiple**, usually bilateral | **One** (usually maxillary) | Usually unilateral |
+| Sinuses | **Multiple**, usually bilateral | **One** (usually maxillary) | Usually unilateral (*CTC: multiple sinuses*) |
 | CT density | **Hyperdense**, layered | Hyperdense, often calcified | Not hyperdense |
 | Bone | Expansion and pressure erosion | Sometimes eroded | May be intact |
 | Key sign | Expanded sinuses full of dense material | Dense mass with calcification | **Stranding of fat outside the sinus**, black turbinate |
@@ -371,7 +372,7 @@ The **most common benign tumor of the nasopharynx**. It arises from the back of 
 > Juvenile nasopharyngeal angiofibroma: axial contrast-enhanced CT in soft-tissue (left image) and bone (right image) windows shows an avidly enhancing mass in the left nasopharynx, pterygopalatine fossa, and sphenoid sinus. The pterygopalatine fossa is widened (arrows), pushing the posterior wall of the left maxillary sinus forward relative to the right (dotted blue line). <span class="fig-src">Core Radiology, p. 762</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Teenage boy + nosebleeds = JNA.** (Obstruction is actually more common.) It **remodels** bone rather than destroying it, is centered on the **sphenopalatine foramen**, and is embolized before surgery via the internal maxillary and ascending pharyngeal arteries. Don't biopsy it.
+> **Teenage boy + nosebleeds = JNA.** (Obstruction is actually more common.) It **remodels** bone rather than destroying it *(the Neuro Core Review notes it can erode bone, especially the medial pterygoid plate)*, is centered on the **sphenopalatine foramen**, and is embolized before surgery via the internal maxillary and ascending pharyngeal arteries. Don't biopsy it.
 
 ### Epistaxis
 > [!pitfall] Pitfall · Crack the Core
@@ -413,6 +414,7 @@ Ectodermal inclusions, usually with a **dermal sinus tract**, appearing as a rou
 
 ### Frontoethmoidal encephalocele
 Also called an anterior or **sincipital** cephalocele: meninges, CSF, and/or brain herniating through an anterior skull base defect. It can come out at the **glabella** (fonticulus nasofrontalis), into the **nasal cavity** (foramen cecum), or into the **medial orbit** (lacrimal bone). **MRI** best shows the mass connecting to intracranial contents.
+- Intranasal encephaloceles hang into the **superomedial nasal cavity**. Associations are midline: **facial clefts, callosal anomalies, interhemispheric lipomas**. *(CTC Vol 1 p. 169)*
 
 > [!figure] Figure 97.17
 > ![[CR p763 fig3.jpg|520]]
@@ -456,7 +458,7 @@ Not a tumor: a nest of dysplastic glial tissue on the nasal dorsum or in the nas
 >
 > Axial nasal anatomy at the level of the maxillary spines (MS): the pyriform aperture (PA) is the front opening of the nose and the posterior choanae (PC) the back, with the vomer (V) in the middle. <span class="fig-src">Crack the Core, p. 167</span>
 
-**Pyriform aperture stenosis** is narrowing of the front of the nose from overgrown medial nasal processes, with the maxillary processes bowing inward. Most references call it stenosis when the aperture is **under about 11 mm** in a term newborn. *Crack the Core quotes under 8 mm, a stricter cutoff than standard teaching.*
+**Pyriform aperture stenosis** is narrowing of the front of the nose from overgrown medial nasal processes, with the maxillary processes bowing inward. Stenosis is usually called when the aperture is **under about 11 mm** in a term newborn. *CTC quotes an aperture under 8 mm; the Neuro Core Review quotes under 4 mm. The cutoffs differ by source.*
 
 > [!figure] Figure 97.22
 > ![[CTC1 p167 d2.jpg|520]]
@@ -466,7 +468,8 @@ Not a tumor: a nest of dysplastic glial tissue on the nasal dorsum or in the nas
 > [!nextstep] Next step · Crack the Core
 > **Pyriform aperture stenosis + central mega-incisor** (75%) means a midline developmental problem: holoprosencephaly and **pituitary dysfunction**. **Next step: image the brain.**
 
-**Choanal atresia** blocks the back of the nose. It is usually unilateral, with posterior nasal narrowing and a thick vomer. Crack the Core gives the classic split of **bony 90%, membranous 10%**. *Newer CT series find most atresias are mixed bony-membranous (about 70%) and pure bony about 30%; either way, CT shows the bony narrowing.*
+**Choanal atresia** blocks the back of the nose. It is usually unilateral, with posterior nasal narrowing and a thick vomer. Crack the Core gives the classic split of **bony 90%, membranous 10%**. *The Neuro Core Review instead says there is always a bony component, usually with a membranous part too (mixed); pure membranous atresia is not the common form.*
+- Other associations besides CHARGE: **Crouzon, DiGeorge, Treacher Collins, fetal alcohol syndrome**. Unilateral stories also include **respiratory distress while feeding** and one-sided **rhinorrhea**. *(CTC Vol 1 p. 168)*
 
 > [!figure] Figure 97.23
 > ![[CTC1 p168 d1.jpg|520]]
@@ -499,7 +502,7 @@ The skull and face are among the most common sites of fibrous dysplasia (with th
 > Fibrous dysplasia: axial CT through the face shows a well-circumscribed, expansile osseous lesion with ground-glass matrix in the right maxilla. <span class="fig-src">Core Radiology, p. 764</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Ground glass in the skull: check the age.** Fibrous dysplasia is usually under 30; Paget is old. Fibrous dysplasia favors the **outer table** and classically **spares the otic capsule**; Paget favors the inner table.
+> **Ground glass in the skull: check the age.** Fibrous dysplasia is usually under 30; Paget is old (about 8% at age 80, *CTC p. 252*). Lytic-phase Paget in the skull = **osteolysis circumscripta**, large lucent areas favoring the frontal and occipital bones, involving both tables *(CTC p. 252)*. Fibrous dysplasia favors the **outer table** and classically **spares the otic capsule**; Paget favors the inner table.
 
 > [!figure] Figure 97.25
 > ![[CTC2 p252 d1 crop.jpg|520]]
@@ -513,7 +516,7 @@ The skull and face are among the most common sites of fibrous dysplasia (with th
 | Age | Usually <30 | Elderly |
 | Look | Expansile **ground glass** | Thick skull, coarse trabeculae, or osteolysis circumscripta |
 | Table | Outer table | Inner table |
-| Associations | McCune-Albright, Mazabraud | Deafness, basilar invagination, osteosarcoma |
+| Associations | McCune-Albright, Mazabraud | Deafness (most common complication), cranial nerve palsies, basilar invagination → hydrocephalus, secondary high-grade osteosarcoma *(CTC p. 252)* |
 
 ### Ossifying fibroma
 A benign bone tumor, most often in the **mandible**, then the maxilla. A **solitary, well-defined, expansile** lesion with variable density. Unlike fibrous dysplasia it is well marginated.
@@ -588,6 +591,34 @@ The **most common soft-tissue malignancy of the head and neck in children** and 
 | --- | --- | --- | --- | --- | --- |
 | Site | Maxillary sinus | Maxillary sinus | Superior nasal cavity, cribriform plate | Sinuses (B-cell), nasal cavity (T-cell) | Nasal cavity |
 | Clue | Smoker, T2 dark, less enhancement | **Perineural spread along V2** | **Dumbbell, peritumoral cysts** | Homogeneous, less bone destruction | **T1 bright** |
+
+---
+
+## Core Review points
+
+### Anatomy and surgical risk
+- The **inferior turbinate** is the largest turbinate. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 3|CR Q 3]])
+- Surgical risk: **lamina papyracea dehiscence → medial rectus**; **sphenoid wall dehiscence → ICA or optic nerve**; **low cribriform plate → brain**. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 5|CR Q 5]])
+
+### Fungal sinusitis
+- Hyperdense sinus contents **do not exclude** acute invasive fungal sinusitis when the periantral fat is infiltrated. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 6|CR Q 6]])
+
+### Osteoma and fibro-osseous lesions
+- **Giant osteomas** can expand the sinus and cause pneumocephalus or meningitis. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 7|CR Q 7]])
+- Bone lesion that looks alarming on MRI → **get CT**, often classic for fibrous dysplasia. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 2|CR Q 2]]) ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 16|CR Q 16]])
+- Paget skull → **multiple cranial neuropathies**; sarcomatous change in under 10%. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 1|CR Q 1]])
+
+### JNA
+- Main supply is the **sphenopalatine artery**, plus ICA branches (mandibulovidian, artery of foramen ovale); a JNA in a **female** → genetic testing. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 8|CR Q 8]]) ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 9|CR Q 9]]) ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 18|CR Q 18]]) ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 19|CR Q 19]])
+
+### Esthesioneuroblastoma
+- Esthesioneuroblastoma is **not** the most common sinonasal malignancy. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 10|CR Q 10]]) ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 11|CR Q 11]])
+
+### Congenital
+- Choanal atresia has other anomalies in **up to 50%** and may present later as rhinosinusitis. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 13|CR Q 13]]) ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 14|CR Q 14]])
+
+### Spontaneous lateral sphenoid cephalocele
+- Lateral sphenoid wall defect with **arachnoid pits and empty sella** → spontaneous cephalocele; **MRI** next to show herniated temporal lobe. ([[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base - Questions#Question 17|CR Q 17]])
 
 ---
 

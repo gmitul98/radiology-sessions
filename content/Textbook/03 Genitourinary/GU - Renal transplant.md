@@ -30,6 +30,7 @@ Questions: [[GU - Renal transplant - Questions|Question bank (5)]]
 > - [[#4. Graft dysfunction and rejection|4. Graft dysfunction and rejection]]
 > - [[#5. Vascular complications|5. Vascular complications]]
 > - [[#6. Cancer and other late problems|6. Cancer and other late problems]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -38,6 +39,8 @@ Questions: [[GU - Renal transplant - Questions|Question bank (5)]]
 *CTC p. 376*
 
 A kidney transplant goes into the **extraperitoneal iliac fossa**, where its vessels can be joined to the iliac vessels and its ureter to the bladder. Because it lies just under the skin, **ultrasound is the first-line test**.
+
+- Right iliac fossa more often than left. Pediatric donor kidneys are sometimes placed en bloc (both kidneys) into an adult *(Core Rad p. 267)*.
 
 How the artery is attached depends on the donor:
 
@@ -144,7 +147,7 @@ Two terms:
 | **Clinical clue** | Immediate graft dysfunction | Anuria | Pain, swelling, falling urine output | **Hypertension that won't respond to drugs** |
 
 ### Renal artery stenosis
-The commonest vascular complication. Criteria vary by source:
+The commonest vascular complication. *CTC gives two timings: "usually weeks to months, within the first year" (p. 379) and "3 months to 2 years" (p. 380).* Criteria vary by source:
 
 - **Peak systolic velocity >200–300 cm/s** (many use **250 cm/s**; some push to **340–400 cm/s** for higher specificity).
 - **Velocity ratio of 1.8–2.5 or more** between the stenosis and the artery upstream (or the iliac artery).
@@ -154,7 +157,7 @@ The commonest vascular complication. Criteria vary by source:
 Treatment is usually **angioplasty and stenting**. A stenosis right at the anastomosis may be safer to repair surgically.
 
 ### Renal vein thrombosis
-You rarely need to show the vein. The classic image is the **artery**, with **flow reversed below the baseline in diastole** (the "reverse M" look). The graft is enlarged.
+You rarely need to show the vein. The classic image is the **artery**, with **flow reversed below the baseline in diastole** (the "reverse M" look). The graft is enlarged. Less common than RAS but morbid: up to ~30% graft loss in children by some accounts *(CTC p. 380)*.
 
 > [!figure] Figure 155.1
 > ![[CTC1 p379 d1.jpg|520]]
@@ -184,7 +187,7 @@ Long-term immunosuppression raises the overall cancer risk dramatically (Crack t
 
 - **Skin cancer (non-melanoma)** is the commonest, which is why **yearly skin exams** are recommended for every renal transplant patient. Lymphoma and colon cancer are also more frequent.
 - **RCC:** risk is up, but about **90% arise in the native kidneys** (immunosuppression plus the effect of prior dialysis). A cancer in the graft itself is rarer (about 6× the general population) and is **usually papillary**.
-- **PTLD:** a B-cell proliferation driven by **EBV**, most common in the **first year**. It often involves several organs; in the graft, the typical look is a **soft-tissue mass at or encasing the hilum**. Treatment starts with **reducing immunosuppression**; rituximab is used too (for EBV-positive PTLD). More in [[GU - Kidneys]].
+- **PTLD:** a B-cell proliferation driven by **EBV**, most common in the **first year**. It often involves several organs; in the graft, the typical look is a **soft-tissue mass at or encasing the hilum**. Treatment starts with **reducing immunosuppression**; rituximab is used too (for EBV-positive PTLD). On ultrasound, renal PTLD is an amorphous hypoechoic mass that can pass for a fluid collection, but it has Doppler flow *(Core Rad p. 268)*. More in [[GU - Kidneys]].
 - **BK virus:** a polyomavirus most people carry silently, often brought in with the donor kidney, which reactivates under immunosuppression. It can mimic rejection, and it is linked to **urothelial carcinoma**.
 - **Cyclophosphamide** exposure (used less now) also raises the risk of urothelial cancer.
 
@@ -193,6 +196,14 @@ Long-term immunosuppression raises the overall cancer risk dramatically (Crack t
 
 ### Femoral head osteonecrosis
 Steroids after transplant used to cause **avascular necrosis of the femoral heads** in about 20% of recipients. With steroid-sparing drugs such as cyclosporine, it is now about 4–5%.
+
+## Core Review points
+
+### Spectral Doppler patterns
+- Dilated system with ipsilateral RI ≥0.08–0.10 higher than the other side → acute obstruction; dilation alone ≠ obstruction ([[GU - Renal transplant - Questions#Question 5|CR Q 5]]).
+- High-resistance waveform with absent/reversed diastolic flow → ATN (nonspecific); low RI with high velocity → AV fistula ([[GU - Renal transplant - Questions#Question 4|CR Q 4]]).
+- Holodiastolic reversal + absent venous flow → renal vein thrombosis (urgent thrombectomy/thrombolysis) ([[GU - Renal transplant - Questions#Question 1|CR Q 1]]).
+- Post-biopsy vascular tangle with high-velocity, low-resistance flow → AV fistula ([[GU - Renal transplant - Questions#Question 2|CR Q 2]]) ([[GU - Renal transplant - Questions#Question 3|CR Q 3]]).
 
 ---
 

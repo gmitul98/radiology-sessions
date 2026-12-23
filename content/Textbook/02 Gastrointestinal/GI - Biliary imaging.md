@@ -74,6 +74,9 @@ The gallbladder sits under the interlobar fissure, between the right and left lo
 > [!pearl] Pearl · Crack the Core
 > **Gallbladder variants:** **duct of Luschka** (an accessory duct draining the gallbladder bed) can cause a **persistent bile leak after cholecystectomy**. A **Phrygian cap** (fundus folded on itself) means nothing. The **intrahepatic gallbladder** is the most often recognized location variant. Duplicated gallbladders exist.
 
+- Duct of Luschka subtypes: **accessory subvesicular is the most common**; hepaticocystic is another *(CTC p. 326)*.
+- Intrahepatic gallbladders usually sit just above the interlobar fissure *(CTC p. 326)*.
+
 ### Low insertion of the cystic duct
 When the cystic duct joins low, the surgeon may mistake the common duct for the cystic duct during cholecystectomy and ligate it by accident. A low, parallel-running cystic duct also sets up **Mirizzi syndrome** (section 7).
 
@@ -167,6 +170,11 @@ On MRI, the same features show up as T2-bright wall edema and fluid around the g
 
 > [!pearl] Pearl · Crack the Core
 > **HIDA:** an obstructed cystic duct means the **gallbladder doesn't fill by 4 hours** (or by 1 hour after morphine). A **rim sign** (hot liver tissue around the gallbladder fossa) suggests a sicker gallbladder, such as gangrene or perforation.
+
+- Rim sign is seen in about **20% of gangrenous cholecystitis**; cause = regional hepatic hyperemia *(CTC p. 534)*.
+- **Cystic duct sign:** a nub of activity in the proximal cystic duct with the rest obstructed = acute cholecystitis *(CTC p. 534)*.
+- **Chronic cholecystitis:** gallbladder fills late (absent at 1 h, present by 4 h) or **CCK ejection fraction <30%**; low EF also occurs in acalculous cholecystitis *(CTC p. 535)*.
+- Prep: NPO ≥4 h but fed within 24 h; if fasting >24 h, give CCK first *(CTC p. 534)*.
 
 ### Acalculous cholecystitis
 Cholecystitis **without stones** in very sick patients: ICU, sepsis, prolonged TPN, trauma. It comes from bile stasis and poor perfusion. The ultrasound looks like ordinary cholecystitis without the stone, and the Murphy sign often can't be tested because the patient is ventilated or obtunded. **Percutaneous cholecystostomy is often the definitive treatment**, unlike calculous cholecystitis, where it is only a bridge.
@@ -482,6 +490,8 @@ A stone impacted in the **cystic duct** (or gallbladder neck) **compresses and i
 
 Gas is hard to see on MRI: it is dark on T1 and T2 and **blooms on in-phase images**.
 
+- Portal venous gas has benign causes too (e.g., **COPD**); the classic bad cause is **bowel necrosis** *(CTC p. 322)*.
+
 > [!figure] Figure 13.31
 > ![[CR p142 fig1.jpg|520]]
 >
@@ -530,11 +540,14 @@ Long-term complications: **cirrhosis** (often with a big caudate lobe), **cholan
 > [!pearl] Pearl · Crack the Core
 > **PSC buzzwords: "withered tree"** (abruptly pruned branches on MRCP) and **"beaded"** (strictures plus focal dilations). The cirrhosis pattern is **central regenerative hypertrophy**. It recurs in ~20% after transplant. **Gamesmanship:** a stem that mentions **ulcerative colitis** is telling you the patient has PSC.
 
+- **Intrahepatic duct dilation is very rare in cirrhosis except PSC** *(CTC p. 322)*.
+- Classic patient: **~40-year-old man with UC** *(CTC p. 325)*.
+
 ### Primary biliary cirrhosis (PBC)
 Autoimmune destruction of the **small (and medium) intrahepatic ducts**. Unlike PSC, it affects **middle-aged women** and often presents with **pruritus**. It also ends in cirrhosis with a large caudate.
 
 > [!nextstep] Next step · Crack the Core
-> **PBC: antimitochondrial antibodies (~95%).** Early on the ducts look normal, which helps separate it from PSC; later the intrahepatic ducts dilate irregularly while the extrahepatic ducts stay normal. Treated with ursodeoxycholic acid; increased HCC risk.
+> **PBC: antimitochondrial antibodies (~95%).** Early on the ducts look normal, which helps separate it from PSC; later the intrahepatic ducts dilate irregularly while the extrahepatic ducts stay normal. Treated with ursodeoxycholic acid; increased HCC risk. Classic **lace-like fibrosis** pattern; often asymptomatic *(CTC p. 323)*.
 
 ### AIDS cholangiopathy
 Biliary infection with **Cryptosporidium or CMV** in AIDS patients causes RUQ pain, fever, and high LFTs. It looks almost exactly like PSC (multiple strictures, beading), but **papillary stenosis** is the distinguishing feature.
@@ -553,7 +566,7 @@ Biliary infection with **Cryptosporidium or CMV** in AIDS patients causes RUQ pa
 | Extrahepatic strictures | Rarely >5 mm long | Long focal strictures (>2 cm) |
 | Saccular deformities | **Present** | Absent |
 | Papillary stenosis | No | **Yes (~60%)** |
-| Cancer risk | Cholangiocarcinoma | — |
+| Cancer risk | Cholangiocarcinoma | Not a standard association (CTC's summary table lists cholangiocarcinoma) |
 
 > [!pearl|margin] Pearl · Crack the Core
 > **AIDS cholangiopathy = PSC + papillary stenosis.**
@@ -572,7 +585,7 @@ It **raises cholangiocarcinoma risk**.
 > Recurrent pyogenic cholangitis: dilated ducts packed with pigment stones, more in the left lobe. <span class="fig-src">Crack the Core, p. 325</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Buzzword: "straight, rigid intrahepatic ducts."** It favors the **left lobe** (the longer, flatter left duct drains poorly). These patients often need surgical rather than endoscopic decompression.
+> **Buzzword: "straight, rigid intrahepatic ducts."** It favors the **left lobe** (the longer, flatter left duct drains poorly). These patients often need surgical rather than endoscopic decompression. *Left-lobe predominance is the opposite of hematogenous processes, which favor the right lobe (CTC p. 323).*
 
 > [!pitfall] Pitfall · Crack the Core
 > **If you don't know the association for a ductal disease, guess cholangiocarcinoma.** Caroli, PSC, recurrent pyogenic cholangitis, and choledochal cysts all carry it.
@@ -614,6 +627,9 @@ It tends to obstruct ducts, causing **upstream ductal dilation** and **capsular 
 - Familial adenomatous polyposis
 - ***Clonorchis sinensis*** infection
 - **Thorium dioxide (Thorotrast)**, an old alpha-emitting contrast agent, not used since the 1950s (also linked to angiosarcoma and HCC)
+- Also: **recurrent pyogenic cholangitis** (main risk factor in the East; PSC in the West), **Caroli disease**, hepatitis, HIV, prior cholangitis *(CTC p. 314)*.
+- Classic MCQ patient: **elderly man with PSC**; tumor marker **CA 19-9** *(CTC p. 314)*.
+- Surgical candidacy hinges on **proximal extent**; bilateral involvement (vessels one side, ducts the other) is bad news; imaging tends to underestimate disease *(CTC p. 314)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Cholangiocarcinoma (fibrotic tumor):** **delayed enhancement**, **peripheral ductal dilation**, **capsular retraction**, and no tumor capsule. **HCC invades the portal vein; cholangiocarcinoma encases it.**
@@ -650,6 +666,53 @@ It spreads mainly by **direct extension into the liver**, but lymphatic and bloo
 Uncommon. **HCC** can spread directly through the bile ducts, and **melanoma** spreads through the blood to the gallbladder mucosa (the classic metastasis to the gallbladder).
 
 ---
+
+## Core Review points
+
+### Anatomy, variants, and normal measurements
+- Porta hepatis US **"Mickey Mouse"**: portal vein head, CHD and hepatic artery ears; post-cholecystectomy CBD up to 10 mm ([[GI - Biliary imaging - Questions#Question 2|CR Q 2]])
+- Commonest variant: **right posterior duct draining into the left hepatic duct**; also low, medial, parallel cystic duct insertion ([[GI - Biliary imaging - Questions#Question 31|CR Q 31]])
+- **Phrygian cap:** folded fundus with normal thin wall — not adenomyomatosis ([[GI - Biliary imaging - Questions#Question 17|CR Q 17]])
+
+### Stones and imaging pitfalls
+- **MRCP** (~90%) beats US for CBD stones; stones are dark **dependent** filling defects ([[GI - Biliary imaging - Questions#Question 3|CR Q 3]])
+- MRCP mimics: **pneumobilia** (non-dependent), **flow artifact** (central dot on SSFSE), crossing hepatic artery ([[GI - Biliary imaging - Questions#Question 34|CR Q 34]])
+- Gas in a stone → **Mercedes Benz sign**; CT misses ~25% of stones ([[GI - Biliary imaging - Questions#Question 8|CR Q 8]])
+- **Vicarious excretion:** dense layering GB contrast hours after IV contrast, even with normal creatinine ([[GI - Biliary imaging - Questions#Question 32|CR Q 32]])
+- **Ring-down** = long non-tapering band from bowel gas; **twinkle** = color noise behind a rough stone ([[GI - Biliary imaging - Questions#Question 11|CR Q 11]]) ([[GI - Biliary imaging - Questions#Question 12|CR Q 12]])
+
+### Cholecystitis and complications
+- US first for acute cholecystitis; **CT** best for complications (gas, gangrene, perforation) ([[GI - Biliary imaging - Questions#Question 4|CR Q 4]])
+- **Acalculous:** ICU patient → **US first** ([[GI - Biliary imaging - Questions#Question 5|CR Q 5]])
+- **Emphysematous cholecystitis** favors **men** (unlike ordinary gallstone disease) ([[GI - Biliary imaging - Questions#Question 8|CR Q 8]])
+- **Gangrenous:** **discontinuous mucosal enhancement**, intramural collections; can mimic carcinoma or XGC ([[GI - Biliary imaging - Questions#Question 14|CR Q 14]])
+- **Rigler triad:** pneumobilia, obstruction, ectopic stone (gallstone ileus, stones >2.5 cm) ([[GI - Biliary imaging - Questions#Question 19|CR Q 19]])
+- **Mirizzi:** ERCP stent first, then **open** cholecystectomy ([[GI - Biliary imaging - Questions#Question 20|CR Q 20]])
+
+### Post-cholecystectomy
+- GB-fossa fluid with peritonitis → **bile leak**; confirm with HIDA or **gadoxetate MRCP** ([[GI - Biliary imaging - Questions#Question 6|CR Q 6]])
+- **Benign strictures are mostly iatrogenic** (post-cholecystectomy) → ERCP stenting ([[GI - Biliary imaging - Questions#Question 6|CR Q 6]]) ([[GI - Biliary imaging - Questions#Question 7|CR Q 7]])
+- **Remnant gallbladder** can harbor stones → recurrent choledocholithiasis ([[GI - Biliary imaging - Questions#Question 16|CR Q 16]])
+- **Dropped gallstone** in a perihepatic abscess must be removed or infection recurs ([[GI - Biliary imaging - Questions#Question 15|CR Q 15]])
+
+### Polyps and adenomyomatosis
+- Polyps can sit on the non-dependent wall; sludge balls and stones move ([[GI - Biliary imaging - Questions#Question 10|CR Q 10]])
+- Hyperplastic cholecystoses = **cholesterolosis and adenomyomatosis**; MRI pearl necklace is highly specific ([[GI - Biliary imaging - Questions#Question 18|CR Q 18]]) ([[GI - Biliary imaging - Questions#Question 12|CR Q 12]])
+
+### Cholangitis
+- PSC: most have **IBD**, overlaps autoimmune hepatitis; **IgG4 cholangitis** has longer strictures ([[GI - Biliary imaging - Questions#Question 13|CR Q 13]])
+- Post-transplant **non-anastomotic** strictures → think **hepatic artery thrombosis**; PSC can recur ([[GI - Biliary imaging - Questions#Question 33|CR Q 33]])
+- **AIDS cholangiopathy:** CD4 <100, **Cryptosporidium** most common; treat with sphincterotomy ([[GI - Biliary imaging - Questions#Question 24|CR Q 24]])
+- **RPC:** branching intrahepatic stones, **T1-bright pigment stones**, peripheral strictures ([[GI - Biliary imaging - Questions#Question 23|CR Q 23]])
+- **Ascariasis:** serpiginous tubular CBD filling defect ([[GI - Biliary imaging - Questions#Question 30|CR Q 30]])
+- **Periportal edema** = low density on both sides of portal vein; dilated duct alongside = double-barrel ([[GI - Biliary imaging - Questions#Question 21|CR Q 21]])
+
+### Cysts and tumors
+- Choledochal types **I and IV** carry highest cancer risk; **choledochocele (III) → sphincterotomy** ([[GI - Biliary imaging - Questions#Question 9|CR Q 9]])
+- **Caroli syndrome** = Caroli + congenital hepatic fibrosis; limited disease → segmental hepatectomy ([[GI - Biliary imaging - Questions#Question 26|CR Q 26]])
+- Unexplained segmental ductal dilation ± lobar atrophy → **cholangiocarcinoma**; image before stenting ([[GI - Biliary imaging - Questions#Question 27|CR Q 27]]) ([[GI - Biliary imaging - Questions#Question 28|CR Q 28]])
+- **Ampullary carcinoma:** CBD dilated to a polypoid duodenal mass; water distention helps ([[GI - Biliary imaging - Questions#Question 29|CR Q 29]])
+- GB carcinoma: **mass replacing the GB** most common; **porta hepatis nodes** favor it over perforation ([[GI - Biliary imaging - Questions#Question 22|CR Q 22]]) ([[GI - Biliary imaging - Questions#Question 25|CR Q 25]])
 
 ## 10. Practice cases
 

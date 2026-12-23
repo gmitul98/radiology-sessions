@@ -113,14 +113,14 @@ The normal hepatic artery waveform is **pulsatile, above the baseline (hepatopet
 In a transplanted liver the hepatic artery is the **only blood supply to the bile ducts**, so arterial problems matter much more than in a native liver.
 
 - **Normal transplant hepatic artery:** **rapid systolic upstroke** (acceleration time **<80 ms**), **RI 0.5–0.7**, peak velocity **<200 cm/s**.
-- **Hepatic artery thrombosis** is the most common vascular complication. Early thrombosis (<15 days) is the dangerous one.
+- **Hepatic artery thrombosis** is the most common vascular complication. Early thrombosis (<15 days) is the dangerous one. The **late** form (years) is linked to **chronic rejection and sepsis** *(CTC p. 321)*.
 - **The waveform deteriorates in a predictable order before thrombosis** (typically days 3–10): normal → **loss of diastolic flow** → **dampened, tardus-parvus systolic peaks (RI <0.5)** → **no arterial signal at all.**
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Tardus parvus in a transplant hepatic artery is more often from stenosis than thrombosis.** Losing diastolic flow, then systolic amplitude, is the "syndrome of impending thrombosis."
 
 ### Portal vein
-The normal portal vein flows **toward the liver (above the baseline)** with a **gently undulating, "phasic"** waveform from transmitted cardiac and respiratory changes. Normal velocity is **about 16–40 cm/s** (CTC: 20–40). It should **never cross below the baseline.**
+The normal portal vein flows **toward the liver (above the baseline)** with a **gently undulating, "phasic"** waveform from transmitted cardiac and respiratory changes. Normal velocity is **about 16–40 cm/s** (CTC: 20–40). It should **never cross below the baseline.** *(CTC calls portal flow "slow" below 15 cm/s; p. 334.)*
 
 ### Hepatic veins
 The hepatic vein waveform reflects pressure changes in the right atrium. Most flow is **antegrade (away from the liver toward the heart, below the baseline)**, with brief reversals. There are four parts:
@@ -173,7 +173,7 @@ On ultrasound there is **no portal flow**, often with **echogenic material in th
 > **Pitfall: very slow (<16 cm/s) or stagnant flow in portal hypertension can mimic thrombosis.** Turn down the scale and optimize the Doppler settings before calling a clot.
 
 ### Cavernous transformation
-Long-standing portal vein thrombosis leads to **cavernous transformation**: many small **collateral veins in the porta hepatis** replace the portal vein and may refill the right and left portal veins. It takes about **a year** to develop, so it proves the occlusion is **chronic**.
+Long-standing portal vein thrombosis leads to **cavernous transformation**: many small **collateral veins in the porta hepatis** replace the portal vein and may refill the right and left portal veins. It means the occlusion is **chronic** (CTC says ~12 months; collaterals can form within weeks).
 
 > [!figure] Figure 12.9
 > ![[CR p125 fig1.jpg|520]]
@@ -209,18 +209,23 @@ Long-standing portal vein thrombosis leads to **cavernous transformation**: many
 *Core Rad p. 126 · CTC pp. 308–309, 334 · CTC Vol 2 p. 389*
 
 ### Definition and causes
-Portal hypertension is increased pressure in the portal system. Core Rad defines it as a portal pressure **>5 mm Hg above systemic venous pressure** (CTC: portal pressure >10 mm Hg, or a portosystemic gradient >5 mm Hg, normal 3–6). The pressure is not measured directly on imaging. Causes are grouped by where the block is relative to the sinusoids:
+Portal hypertension is increased pressure in the portal system. Core Rad gives a portal pressure **>5 mm Hg** (in practice a portal–hepatic venous gradient >5 mm Hg) (CTC: portal pressure >10 mm Hg, or a portosystemic gradient >5 mm Hg, normal 3–6). *(CTC Vol 1 instead puts the threshold at portal pressure 6–8 mm Hg above hepatic venous pressure, with varices bleeding and ascites around >12; p. 308.)* The pressure is not measured directly on imaging. Causes are grouped by where the block is relative to the sinusoids:
 
 <div class="tbl-cap"><b>Table 12.3</b></div>
 
 | Level | Example |
 | --- | --- |
 | **Pre-sinusoidal** (before the liver) | **Portal vein thrombosis** |
-| **Sinusoidal** (in the liver) | **Cirrhosis** (most common in the US: alcohol; worldwide: schistosomiasis) |
+| **Sinusoidal** (in the liver) | **Cirrhosis** (alcohol is the most common US cause; worldwide the most common cause is schistosomiasis, an intrahepatic pre-sinusoidal process) |
 | **Post-sinusoidal** (after the liver) | **Budd-Chiari** (hepatic vein thrombosis), IVC thrombosis |
 
 ### Doppler findings
 When portal pressure exceeds forward pressure, portal flow **slows below 16 cm/s or reverses**. **Reversed (hepatofugal) flow** is **diagnostic of portal hypertension.** The artery and portal vein then flow in **opposite directions.** As portal flow falls, **hepatic artery velocity rises** (the hepatic arterial buffer response), and in hepatofugal flow the blood in the portal vein actually comes from the hepatic artery through arterioportal shunts.
+
+- Reversed portal flow occurs in about **5–25% of cirrhotics** *(CTC p. 309)*.
+- Liver inflow is ~**70% portal / 30% arterial** *(CTC p. 308)*.
+- **Pre-hepatic** obstruction: collaterals form **above the diaphragm and in the hepatogastric ligament** to get around the block *(CTC p. 308)*.
+- **Portal hypertensive colopathy:** edematous, colitis-like bowel, worse on the **right** (left side decompresses through splenorenal/short gastric/esophageal collaterals); resolves after transplant. **Portal hypertensive gastropathy:** thick gastric wall and upper GI bleeding without varices *(CTC p. 309)*.
 
 ### Secondary signs
 - **Dilated portal vein: >13 mm** in quiet respiration (CTC: >13–15 mm; splenic vein >12 mm)
@@ -252,6 +257,12 @@ A **transjugular intrahepatic portosystemic shunt** is a covered stent placed th
 
 > [!pearl] Pearl · Crack the Core
 > **Before a TIPS you need an echo** (heart failure, especially right-sided, is the main contraindication; the TIPS dumps more volume on the right heart) **and cross-sectional imaging to confirm the portal vein is open.** Other red flags: MELD >18 or Child-Pugh C, bilirubin >3 mg/dL, severe encephalopathy (TIPS worsens it), uncontrolled infection.
+
+- Right heart pressure is measured first; **10–12 mm Hg or more = stop** (normal ~5) *(CTC Vol 2 p. 389)*.
+- From the right hepatic vein, turn the needle **anterior** to reach the right portal vein; posterior risks pneumothorax and misses the vein *(CTC Vol 2 p. 390)*.
+- **MELD** (bilirubin, INR, creatinine) >18 = high early mortality after elective TIPS; **Child-Pugh B/C** = risk factor for variceal bleeding; bilirubin >3 mg/dL raises 30-day mortality *(CTC Vol 2 p. 390)*.
+- Relative contraindications: **cavernous transformation**, severe encephalopathy. **Isolated gastric varices from splenic vein occlusion are not a TIPS indication** *(CTC Vol 2 p. 391)*.
+- Acute complications: cardiac decompensation, accelerated liver failure, worse encephalopathy *(CTC Vol 2 p. 391)*.
 
 ### Normal flow in a patent TIPS
 Blood flows **through the TIPS into the hepatic veins**, and the portal branches drain **toward the stent**:
@@ -285,6 +296,8 @@ Ultrasound signs that the shunt is narrowing:
 
 ### TIPS occlusion
 When the TIPS occludes, there is **no flow in the stent**, and the right and left portal veins **"re-reverse" to hepatopetal flow**, now flowing away from the occluded stent. The main portal vein stays hepatopetal.
+
+- Revision: **occlusion → thrombolysis + angioplasty**; flow-limiting stenosis → angioplasty to <12 mm Hg; **severe encephalopathy → TIPS reduction** *(CTC Vol 2 p. 391)*.
 
 > [!figure] Figure 12.15
 > ![[CR p128 fig1.jpg|520]]
@@ -351,6 +364,14 @@ A **flattened (monophasic) hepatic vein waveform** means the veins are being nar
 
 ---
 
+## Core Review points
+
+### Transplant hepatic artery
+- Hepatic artery stenosis: velocity >200 cm/s at the anastomosis; ischemic graft can form bilomas. Angiography diagnoses and treats ([[GI - Hepatic Doppler - Questions#Question 1|CR Q 1]]).
+
+### Arterioportal shunt
+- Cirrhosis with pulsatile, arterialized hepatofugal portal flow and early arterial-phase portal opacification = arterioportal shunt ([[GI - Hepatic Doppler - Questions#Question 2|CR Q 2]]).
+
 ## 7. Practice cases
 
 > [!question]- A cirrhotic patient's main portal vein flows away from the liver, below the baseline, opposite to the hepatic artery.
@@ -360,7 +381,7 @@ A **flattened (monophasic) hepatic vein waveform** means the veins are being nar
 > **Tumor thrombus (tumor-in-vein) from HCC.** Bland thrombus has no internal flow.
 
 > [!question]- The porta hepatis shows a tangle of small tubular vessels with flow and no identifiable portal vein.
-> **Cavernous transformation of the portal vein**, which means the portal vein has been chronically occluded (about a year or more).
+> **Cavernous transformation of the portal vein**, which means the portal vein has been chronically occluded.
 
 > [!question]- Six months after a TIPS, the stent velocity is 45 cm/s, the main portal vein is 22 cm/s, and ascites has returned.
 > **TIPS stenosis** (stent <90 cm/s, main portal vein <30 cm/s). Next step: venography with pressure measurement and angioplasty.

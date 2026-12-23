@@ -158,13 +158,20 @@ A **very rare** anomaly in which the **fetal sciatic artery persists** and provi
 
 Revascularization shouldn't be attempted if the limb is no longer viable.
 
+**Bypass graft vocabulary *(CTC p. 378)*:**
+- **Primary patency:** graft never lost flow and needed no procedure on the graft itself (work on distal vessels or at the anastomoses doesn't count).
+- **Assisted primary patency:** never occluded, kept open by prophylactic intervention (e.g., stricture angioplasty).
+- **Secondary patency:** graft occluded, then reopened (thrombectomy, thrombolysis).
+
+**Access route by lesion *(CTC p. 379)*:** iliac → ipsilateral CFA (contralateral if that is occluded); CFA → contralateral CFA; SFA or fem-pop graft → ipsilateral CFA; fem-fem crossover graft → direct graft stick. Otherwise pick the shortest, most direct route; very obese patient → contralateral. **Antegrade** = toward the toes; **retrograde** = toward the heart.
+
 ### Ankle-brachial index (ABI)
 Every patient with suspected PAD should get an ABI.
 - **ABI = ankle systolic pressure ÷ brachial systolic pressure.** A low ABI means a significant stenosis somewhere between the great vessels and the ankle.
 - **<0.9 = abnormal.** **0.5–0.9 usually = claudication.** **<0.4 usually = rest pain.**
 - How it's done (CTC): take pressures in both arms and both ankles; divide the higher ankle pressure (dorsalis pedis or posterior tibial) by the **higher** arm pressure.
 
-*Cutoffs vary between sources. Crack the Core gives ~1.0 normal, 0.75–0.95 mild claudication, 0.5–0.75 moderate claudication, 0.3–0.5 severe claudication, and **<0.3 rest pain**.*
+*Cutoffs vary between sources. Crack the Core gives ~1.0 normal, 0.75–0.95 mild claudication, 0.5–0.75 moderate claudication, 0.3–0.5 severe claudication, and **<0.3 rest pain**.* *(CTC's vascular chapter simplifies to 0.5–0.3 = claudication, <0.3 = rest pain; normal is slightly above 1.)* *(CTC pp. 333, 377)*
 
 > [!pearl] Pearl · Crack the Core
 > **Calcified vessels in diabetics can't be compressed, so the ABI is falsely high.** An ABI around **1.3 is non-diagnostic**, not normal. Use **toe pressures** instead: normal toe pressure >50 mm Hg and toe-brachial index >0.6; **toe pressure <30 mm Hg means ulcers are unlikely to heal.**
@@ -209,6 +216,7 @@ Not a disease but an exuberant healing response to vessel wall injury, which thi
 - **Most common source: left atrial thrombus**, with atrial fibrillation a major risk factor, so **echocardiography** is part of the workup.
 - **CTA/MRA:** **abrupt cutoff with a filling defect at a vessel bifurcation**, often without much atherosclerosis elsewhere (no collaterals have had time to form). On MRA the clot is dark with mild enhancement around the vessel from inflammation.
 - **Treatment:** surgical embolectomy, bypass graft, or endovascular thrombolysis.
+- **Catheter-directed tPA trivia *(CTC p. 380)*:** check angiograms every 6–8 h; a wire that **can't cross** the clot = organized clot, unlikely to lyse; **no change on check angiogram (lytic stagnation)** = stop; **confusion** → non-contrast head CT (bleed); **tachycardia + hypotension** → look at the access site, then CT abdomen/pelvis, likely stop tPA; avoid running past **48 h**.
 
 > [!figure] Figure 72.8
 > ![[CR p582 fig1 crop.jpg|520]]
@@ -252,10 +260,10 @@ Thromboangiitis obliterans, a chronic inflammatory thrombotic arteritis of **mal
 - See the hand-angiogram strategy in [[Vascular - Upper extremity vessels#4. Hand pathology|Upper extremity vessels]].
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buerger and PAN are the two vasculitides that favor men.** Buerger buzzwords: **smoker, corkscrew collaterals, auto-amputation.**
+> **Buerger and PAN are the two vasculitides that favor men.** Buerger buzzwords: **smoker, corkscrew collaterals, auto-amputation.** CTC's classic exam picture: **smoker + hand angiogram with finger occlusions.**
 
 ### Popliteal entrapment syndrome
-**Compression of the popliteal artery by a muscle or fibrous band**, most often an **aberrant or hypertrophied medial head of the gastrocnemius**. **Bilateral involvement is common.**
+**Compression of the popliteal artery by a muscle or fibrous band**, most often an **aberrant or hypertrophied medial head of the gastrocnemius** (less often the **popliteus**; *CTC p. 332*). **Bilateral involvement is common.**
 - Six types, but by far the most common involve the medial head of the gastrocnemius with the artery **deviated medially (type I)** or **not deviated (type II)**.
 - **Dynamic MRA** is the most common test: images at rest and during **plantar flexion or dorsiflexion** show the artery narrowing or occluding.
 - **Treatment: surgical release** of the offending muscle. Angiography is for diagnosis only.
@@ -315,7 +323,8 @@ A **rare** cause of claudication in which **mucoid cysts in the adventitia** of 
 - **Paraplegics are at higher risk of VTE than tetraplegics**. Motor-complete injuries (AIS A) are at higher risk than incomplete ones.
 - **Phlegmasia alba dolens** ("painful white leg"): massive DVT with preserved collateral veins and no ischemia.
 - **Phlegmasia cerulea dolens** ("painful blue leg"): massive DVT occluding the deep veins **and the collaterals**, causing limb ischemia.
-- **Post-thrombotic syndrome:** chronic pain, swelling, and venous ulcers 6 months to 2 years after DVT. Risk factors are age >65, proximal DVT, recurrent DVT, and obesity. Catheter-directed lysis of **iliofemoral** DVT is done to prevent it.
+- **Post-thrombotic syndrome:** chronic pain, swelling, and venous ulcers 6 months to 2 years after DVT. Risk factors are age >65, proximal DVT, recurrent DVT, and obesity. Catheter-directed lysis of **iliofemoral** DVT is done to prevent it; **femoropopliteal** DVT recanalizes more often and usually doesn't need it. *(CTC p. 380)*
+- **Varicose vein ablation:** endoluminal heat ablation under **tumescent anesthesia** (dilute subcutaneous lidocaine); **DVT is a contraindication** (the superficial veins are needed). *(CTC p. 380)*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Alba = white, with collaterals open; cerulea = blue, with collaterals clotted too (ischemia).** Both can follow May-Thurner, pregnancy, malignancy, or a clotted IVC filter.

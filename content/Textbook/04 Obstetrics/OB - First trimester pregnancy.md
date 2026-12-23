@@ -46,7 +46,7 @@ cssclasses: [textbook, sys-ob]
 
 ### Gestational sac
 - First seen at about **5 weeks** gestational age on transvaginal ultrasound (TVUS).
-- Usually visible transvaginally once the **β-hCG is >2000 mIU/mL** (the "discriminatory level"). Use it with caution: multiple gestations, for example, break the rule.
+- Usually visible transvaginally once the **β-hCG is >2000 mIU/mL** (the "discriminatory level"; CTC p. 448 gives **1500–2000**). Use it with caution: multiple gestations, for example, break the rule.
 - **With a positive pregnancy test and normal adnexa, any round or oval fluid collection in the uterus is overwhelmingly likely to be a very early IUP.**
 - **Mean sac diameter (MSD)** = (length + width + height) / 3. It isn't routinely measured but helps with viability:
   - **MSD 8 mm:** a **yolk sac** should be visible. If not, the pregnancy is unlikely to succeed.
@@ -253,7 +253,7 @@ The ectopic implants in the part of the tube that runs **through the uterine wal
 - **Interstitial line sign:** a thin echogenic line running from the **endometrial canal to the center of the ectopic sac** (the medial, non-dilated interstitial tube).
 
 ### Heterotopic pregnancy
-An **IUP and an ectopic at the same time**. It is very rare in natural conception but much more common with **assisted reproduction**, so in these patients **check the adnexa even when you see an IUP**.
+An **IUP and an ectopic at the same time**. It is very rare in natural conception but much more common with **assisted reproduction**, so in these patients **check the adnexa even when you see an IUP**. CTC also links it to prior severe **PID** *(CTC p. 448)*.
 
 > [!figure|panels] Figure 33.12
 > ![[CR p329 fig1.jpg|520]] ![[CR p329 fig2.jpg|520]]
@@ -293,6 +293,7 @@ With no IUP, an extrauterine sac or tubal ring has a **PPV >95%**; an extrauteri
 | Wall echogenicity (CTC) | Less echogenic than ovary | **More echogenic** than ovary (thick bright ring) |
 | Ring of fire | Yes | Yes |
 | Contains yolk sac or embryo | Never | Diagnostic when present |
+| Resistive index *(CTC p. 420)* | 0.4–0.7 | **<0.4 or >0.7** (specific, not sensitive) |
 
 ### Following β-hCG
 Serial hCG:
@@ -332,6 +333,7 @@ A prior C-section scar sits in the **low anterior uterine segment**. Implantatio
 Gestational trophoblastic disease (GTD) is abnormal, neoplastic overgrowth of the **placental trophoblast**, ranging from benign to malignant. Core Radiology describes three stages: **complete hydatidiform mole → invasive mole → choriocarcinoma**.
 
 ### Complete hydatidiform mole
+- Hydatidiform mole is the most common, benign form of GTD: **complete ~70%, partial ~30%** *(CTC p. 429)*.
 - **No fetal parts.** The egg loses its DNA before a sperm fertilizes it, giving a **diploid** karyotype, **46,XX** (most often) or 46,XY.
 - Can become invasive and progress to metastatic choriocarcinoma.
 - **Classic presentation:** **hyperemesis**, **markedly high β-hCG**, a **uterus too big for dates**, and sometimes painless vaginal bleeding.
@@ -348,7 +350,7 @@ Gestational trophoblastic disease (GTD) is abnormal, neoplastic overgrowth of th
 > **Snowstorm vs grapes:** in the **first trimester** a complete mole is classically an **echogenic, solid-looking, very vascular "snowstorm"** mass; by the **second trimester** the vesicles enlarge into visible cysts (2–30 mm), the **"bunch of grapes."** Moles are more common **over age 40** and after a **prior mole**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Theca lutein cysts** (big multilocular ovaries) are the clue to look for a mole; they are usually **bilateral** and seen in the second trimester. See [[GU - Ovaries and adnexa]].
+> **Theca lutein cysts** (big multilocular ovaries) are the clue to look for a mole; they are usually **bilateral** and seen in the second trimester. Other causes: **multifetal pregnancy** and **ovarian hyperstimulation syndrome** *(CTC p. 418)*. See [[GU - Ovaries and adnexa]].
 
 ### Partial mole
 - A **triploid** pregnancy: usually **two sperm fertilize one egg** (69,XXX, 69,XXY, or 69,XYY).
@@ -501,6 +503,10 @@ One egg plus one sperm, which then splits. They are always the same sex but may 
 ### Conjoined twins
 Caused by **late (>13 days), incomplete division** of the embryo. Always mono/mono.
 
+### Twin growth and a dead twin
+- Standard growth charts work for twins in the first and second trimesters, not the third; **femur length** dates twins best late. **>15% discordance** in estimated weight or AC is significant *(CTC p. 469)*.
+- Death of one twin matters more for the survivor the **later** it occurs *(CTC p. 469)*.
+
 ### Twin embolization syndrome
 When one **monochorionic** twin dies in utero, the survivor is at risk of **CNS, bowel, and kidney infarcts** through the shared placenta. The surviving monochorionic twin's prognosis is generally **very poor**, while a surviving **dichorionic** twin usually does well.
 
@@ -598,7 +604,7 @@ It has to be measured properly:
 > Nuchal translucency: the anechoic space between the skin and the soft tissue over the cervical spine, measured with calipers (arrow) in a mid-sagittal view. <span class="fig-src">Crack the Core, p. 460</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **NT ≥3 mm = think trisomy 21** (or another aneuploidy). Don't confuse it with the **nuchal fold**, a second-trimester measurement that is abnormal at **≥6 mm**. CTC gives the NT window as 9–12 weeks; Core Rad gives **11–14 weeks (CRL 45–85 mm)**.
+> **NT ≥3 mm = think trisomy 21** (or another aneuploidy). Don't confuse it with the **nuchal fold**, a second-trimester measurement that is abnormal at **≥6 mm**. CTC gives the NT window as 9–12 weeks; Core Rad gives **11–14 weeks (CRL 45–85 mm)**; the Peds Core Review answer is **11–13 weeks**.
 
 ### Prosencephalon and rhombencephalon
 By **8 weeks** the forebrain (prosencephalon) and hindbrain (rhombencephalon) can be told apart. Both are hypoechoic, and the **rhombencephalon is much more prominent**, appearing as a cystic space in the posterior head. **Absence of these structures may be the earliest sign of anencephaly.**
@@ -608,8 +614,22 @@ By **8 weeks** the forebrain (prosencephalon) and hindbrain (rhombencephalon) ca
 >
 > Normal rhombencephalon: grayscale ultrasound of an embryo (calipers) shows a normal hypoechoic/anechoic rhombencephalon (arrow). <span class="fig-src">Core Radiology, p. 338</span>
 
+- **Physiologic midgut herniation** (midgut rotates 270° around the SMA) is normally back by **12–13 weeks**, so omphalocele or gastroschisis is generally not called before **13 weeks**. Cord-base fullness **≥7 mm** → recheck at 13 weeks *(Core Rad p. 339)*.
+- At **11–14 weeks** check the **falx, stomach, bladder, ventral wall and four limbs** when possible *(Core Rad p. 339)*.
+
 > [!pitfall] Pitfall · Crack the Core
-> **Two normal findings:** the **cystic rhombencephalon** (6–8 weeks) is normal; **don't call it Dandy-Walker**. **Physiologic midgut herniation** into the cord base (9–11 weeks, CTC; standard teaching says it should be back by about 12 weeks) is normal; **don't call it an omphalocele**.
+> **Two normal findings:** the **cystic rhombencephalon** (6–8 weeks) is normal; **don't call it Dandy-Walker**. **Physiologic midgut herniation** into the cord base (9–11 weeks, CTC) is normal; **don't call it an omphalocele**.
+
+---
+
+## Core Review points
+
+### Early sac and ectopic
+- Positive test + small endometrial fluid collection without yolk sac or embryo: report as likely early IUP and follow up to confirm. ([[OB - First trimester pregnancy - Questions#Question 1|CR Q 1]])
+- Interstitial ectopic: overlying myometrium **≤4 mm**; scar ectopic: no myometrium between sac and bladder. ([[OB - First trimester pregnancy - Questions#Question 5|CR Q 5]])
+
+### GTD
+- Multicystic uterine mass mimicking RPOC: a markedly high hCG (or no prior pregnancy) points to GTD. ([[OB - First trimester pregnancy - Questions#Question 3|CR Q 3]])
 
 ---
 

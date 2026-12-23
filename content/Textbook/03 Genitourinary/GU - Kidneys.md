@@ -23,7 +23,7 @@ cssclasses: [textbook, sys-gu]
 > - **Clear cell RCC** is T2 bright and enhances avidly. **Papillary RCC** is T2 dark and enhances weakly.
 > - **Oncocytoma** has a central scar but can't be reliably told from RCC, so it is treated like RCC.
 > - **An infarct spares the outer cortical rim; pyelonephritis runs all the way to the capsule.**
-> - **Bosniak IIF and above** need follow-up or surgery (III ≈ 50% malignant, IV ≈ 90%).
+> - **Bosniak IIF and above** need follow-up or surgery (III ≈ 50% malignant, IV ≈ 90%). *(CTC uses the older scheme: IIF <5%, IV ~100%.)*
 
 > [!contents] In this chapter
 > - [[#1. How the kidney looks on imaging|1. How the kidney looks on imaging]]
@@ -38,6 +38,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#10. Solid renal masses|10. Solid renal masses]]
 > - [[#11. Syndromes with renal tumors|11. Syndromes with renal tumors]]
 > - [[#12. Renal transplant|12. Renal transplant]]
+> - [[#Core Review points|Core Review points]]
 > - [[#13. Practice cases|13. Practice cases]]
 
 ---
@@ -47,6 +48,9 @@ cssclasses: [textbook, sys-gu]
 
 ### Normal ultrasound
 On ultrasound the renal cortex is about as bright as the liver. The medullary pyramids are darker triangles pointing into the center, and the renal sinus is bright because it is full of fat. You normally can't see the calyces unless the kidney is hydronephrotic.
+
+- Normal adult length 9–15 cm. Kidney brighter than liver = medical renal disease; liver much brighter than kidney = fatty liver *(CTC p. 355)*.
+- **Junctional parenchymal defect:** echogenic line in the upper third on longitudinal US; a pseudo-scar, not a real one *(CTC p. 356)*.
 
 > [!figure] Figure 23.1
 > ![[CR p241 fig1.jpg|520]]
@@ -60,6 +64,11 @@ A dedicated renal CT has several phases:
 - **Corticomedullary (arterial), 20–40 s:** the cortex is bright and the medulla dark. Good for vessels and surgical planning, but small central tumors can hide in the dark medulla.
 - **Nephrographic, ~100 s:** the whole parenchyma enhances evenly. **This is the best phase for finding and characterizing masses.**
 - **Excretory, 8–15 min:** contrast fills the collecting system, so this phase shows the urothelium (tumors, calyceal diverticula, papillary necrosis, leaks). It can hide stones.
+
+*Timings above are Core Radiology's; CTC gives 25–40 s, 70–180 s, and 3–8 min (see Figure 23.5).*
+
+- Corticomedullary phase: best for renal vein tumor invasion (staging); clear cell RCC enhances like cortex here, papillary less. Prolonged by renal failure, RAS, obstruction, or heart failure *(CTC p. 358)*.
+- Excretory phase: best phase to show the striated nephrogram of infection *(CTC p. 358)*.
 
 > [!figure] Figure 23.2
 > ![[CR p242 fig1.jpg|520]]
@@ -138,6 +147,10 @@ And a striated nephrogram from pyelonephritis:
 ### The retroperitoneal spaces
 The kidney sits in the **perirenal space**, wrapped by the anterior renal fascia (**Gerota**) and posterior renal fascia (**Zuckerkandl**). In front is the anterior pararenal space and behind is the posterior pararenal space.
 
+- Contents: posterior pararenal = fat only; perirenal = kidney, adrenal, proximal ureter; anterior pararenal = pancreas, duodenum, ascending/descending colon *(CTC p. 354)*.
+- Potential spaces: retromesenteric plane (anterior pararenal ↔ perirenal) and retrorenal plane (perirenal ↔ posterior pararenal) *(CTC p. 354)*.
+- Perirenal pathology: renal mass, hematoma, abscess, urine leak. Anterior pararenal: pancreatitis collections, duodenal hematoma *(CTC p. 355)*.
+
 > [!figure] Figure 23.10
 > ![[CTC1 p354 fig3.jpg|520]]
 >
@@ -157,6 +170,8 @@ The kidney sits in the **perirenal space**, wrapped by the anterior renal fascia
 - **Horseshoe kidney:** the lower poles fuse across the midline in front of the aorta.
 - **Crossed fused ectopia:** both kidneys are on one side and fused, but each ureter still inserts in its normal place in the bladder.
 - **Unilateral agenesis:** a single, hypertrophied kidney. A flat, elongated **"pancake" adrenal** on the empty side means the kidney never formed, rather than having been removed.
+  - Women: ~70% have a genital anomaly (unicornuate uterus; MRKH). Men: ~20% lack the ipsilateral epididymis/vas or have an ipsilateral seminal vesicle cyst *(CTC p. 357)*.
+  - Bilateral agenesis → Potter sequence (no urine → oligohydramnios → pulmonary hypoplasia) *(CTC p. 357)*.
 
 > [!figure] Figure 23.13
 > ![[CR p245 fig1.jpg|520]]
@@ -229,6 +244,7 @@ Calcium deposits in the **pyramids**, so on ultrasound the pyramids turn bright.
 - Sarcoidosis and other causes of hypercalcemia
 - **Furosemide (Lasix) in premature infants**
 - Papillary necrosis
+- Medullary sponge kidney: congenital tubular ectasia, usually asymmetric/unilateral and less dense; associations Ehlers-Danlos, Caroli, Beckwith-Wiedemann *(CTC p. 373)*.
 
 > [!figure] Figure 23.20
 > ![[CR p246 fig2.jpg|520]]
@@ -242,6 +258,8 @@ Calcium deposits in the **pyramids**, so on ultrasound the pyramids turn bright.
 
 ### Cortical nephrocalcinosis
 Calcium along the **outer cortex**, sparing the pyramids. It is much rarer and means the cortex has been diffusely injured. Causes: acute cortical necrosis, chronic glomerulonephritis, chronic transplant rejection, hyperoxaluria, Alport syndrome, ARPKD.
+
+- Starts as a non-enhancing hypodense rim that later calcifies thinly. Mimic: disseminated PCP (punctate cortical calcs); TB calcification is variable *(CTC p. 373)*.
 
 > [!figure] Figure 23.22
 > ![[CR p247 fig1.jpg|520]]
@@ -267,6 +285,8 @@ Calcium along the **outer cortex**, sparing the pyramids. It is much rarer and m
 
 ### Acute cortical necrosis
 Ischemia of the cortex from shock, sepsis, an obstetric catastrophe like abruption, or hemolytic-uremic syndrome. On CT the **cortex doesn't enhance while the medulla does**, the **reverse rim sign**. It can calcify later, and up to half of patients end up with chronic renal failure.
+
+- A very thin preserved subcapsular rim can persist; don't take it as adequate perfusion *(CTC p. 375)*.
 
 > [!figure] Figure 23.24
 > ![[CR p247 fig2.jpg|520]]
@@ -305,6 +325,8 @@ On excretory imaging, contrast pools where the papilla used to be, and calyces l
 *Core Rad pp. 249–250 · CTC pp. 382–383*
 
 Renal injuries are graded with the **AAST scale (2018)**. The higher the grade, the more likely it needs intervention.
+
+Renal injury occurs in ~10% of trauma. CT indications: gross hematuria, or microhematuria with SBP <90 *(CTC pp. 382–383)*.
 
 **Grade I: contusion or subcapsular hematoma.** By far the most common (~95%). Managed conservatively.
 
@@ -352,6 +374,9 @@ Crack the Core's drawings of the grades:
 - A **pseudoaneurysm or AV fistula** is a bright, aorta-density focus that **fades** on delayed images.
 - **Active bleeding** **grows or brightens** on delayed images.
 - A clot can plug a collecting system injury at first, so get **excretory images** to look for a urine leak.
+  - Delays at 5–15 min; a good "next step" after renal trauma or pelvic fracture *(CTC pp. 382–383)*.
+- **Fractured kidney:** laceration through the full thickness, joining two cortical surfaces. **Shattered kidney:** ≥3 fragments, the most severe form *(CTC p. 382)*.
+- A transplant kidney is more vulnerable to trauma (superficial, no rib protection) *(CTC p. 382)*.
 - Perfusion patterns give away the vessel injured:
 
 > [!figure] Figure 23.34
@@ -360,7 +385,7 @@ Crack the Core's drawings of the grades:
 > Renal trauma rapid pearls: wedge perfusion defect = segmental artery injury; diffuse nonperfusion = devascularized kidney; persistent nephrogram = renal vein injury/thrombosis. <span class="fig-src">Crack the Core, p. 382</span>
 
 ### Page kidney
-A subcapsular hematoma (or urinoma) squeezes the kidney, the kidney releases renin, and the patient develops **hypertension**, usually months after the injury. Draining the collection can fix it.
+A subcapsular hematoma (or urinoma) squeezes the kidney, the kidney releases renin, and the patient develops **hypertension**, usually months after the injury. The tough capsule is the reason; an organ without a capsule (pancreas) can't do this *(CTC p. 374)*. Draining the collection can fix it.
 
 > [!figure] Figure 23.35
 > ![[CTC1 p374 fig3.jpg|520]]
@@ -383,6 +408,10 @@ A subcapsular hematoma (or urinoma) squeezes the kidney, the kidney releases ren
 - About three-quarters contain **calcium** and are visible on radiographs.
 - **Invisible on radiographs:** uric acid, xanthine, matrix, pure struvite, indinavir.
 - **Invisible even on CT:** **indinavir** (HIV patients on that drug) and matrix stones. Clue: hydronephrosis with no stone on CT.
+- Calcium oxalate is the commonest (~75%); struvite: women, UTI; cystine: rare, inborn errors of metabolism *(CTC p. 372)*.
+- **Staghorn** stones are usually struvite: need alkaline urine from a urease-producing organism (Proteus, Klebsiella), so they present with fever and flank pain rather than colic; rarely pass *(CTC p. 372)*.
+- Size: ≤5 mm usually passes on its own; ≥1 cm usually doesn't *(CTC p. 372)*.
+- Uric acid stones: acidic urine (obesity, diabetes); dissolved by alkalinizing the urine (potassium citrate, sodium bicarbonate), so they rarely need intervention *(CTC p. 372)*.
 
 > [!figure|panels] Figure 23.36
 > ![[CR p250 fig1.jpg|520]] ![[CR p250 fig2.jpg|520]]
@@ -390,6 +419,7 @@ A subcapsular hematoma (or urinoma) squeezes the kidney, the kidney releases ren
 > Indinavir stone: Transverse grayscale ultrasound of the bladder shows a 4 mm non-shadowing stone (calipers on top image) at the right ureterovesicular junction (UVJ). There is upstream mild right hydroureteronephrosis and urothelial thickening (bottom image; arrows). No radiopaque stone was seen on CT performed two days prior to this ultrasound (CT not shown). <span class="fig-src">Core Radiology, p. 250</span>
 
 - **Dual-energy CT** separates uric acid from everything else. Uric acid barely changes in HU between low and high kVp (ratio ~1.1), while calcium stones change the most (>1.25). Uric acid is also usually <500 HU. This matters because uric acid stones can be dissolved medically.
+  - Non-uric acid stones measure higher at 80 kVp than at 140 kVp; low/high ratio ≈1.1 uric acid, ≈1.25 cystine, >1.25 calcium *(CTC p. 372)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Uric acid stones are usually <500 HU**, and they **barely change between 80 and 140 kVp** on dual-energy CT. Calcium stones change the most.
@@ -435,6 +465,8 @@ The **soft-tissue rim sign**, a thin halo of swollen ureteral wall around a calc
 ### Hydronephrosis vs renal sinus cysts
 Renal sinus cysts can look exactly like hydronephrosis. Delayed (excretory) images settle it, because only a dilated collecting system fills with contrast.
 
+- **Calyceal diverticulum:** on excretory CT, a round structure by the collecting system with a contrast–urine level. Unenhanced, the same level is milk of calcium (fluid–debris) *(CTC p. 365)*.
+
 > [!figure] Figure 23.42
 > ![[CTC1 p365 fig1.jpg|520]]
 >
@@ -455,6 +487,11 @@ Renal sinus cysts can look exactly like hydronephrosis. Delayed (excretory) imag
 
 ### Acute pyelonephritis
 A clinical diagnosis; imaging is for complications. CT is **normal in up to 75%**. When abnormal, it shows wedge-shaped or striated areas of low enhancement, a swollen kidney, and perinephric stranding. **Focal pyelonephritis** (old name: lobar nephronia) can look like a mass, so re-image after antibiotics.
+
+- Usually ascending infection; E. coli most common *(CTC p. 367)*.
+- Striated nephrogram DDx: acute obstruction, pyelonephritis, renal vein thrombosis, radiation, contusion; bilateral: hypotension, ARPKD *(CTC p. 367)*.
+- Spectrum vocabulary: pyelonephritis (poorly defined, striated) → lobar nephronia/acute focal nephritis (focal, not yet cystic; mostly peds) → abscess (well defined, cystic core, thick irregular wall) *(CTC p. 368)*.
+- **Chronic pyelonephritis:** small, scarred kidney with wedge defects, cortical thinning, and hypertrophied residual tissue *(CTC p. 368)*.
 
 > [!figure] Figure 23.43
 > ![[CR p253 fig1.jpg|520]]
@@ -495,8 +532,12 @@ Both make a wedge of low enhancement. Look at the outer edge:
 | Kidney size | Often swollen | Normal |
 | Story | Fever, positive urinalysis | Atrial fibrillation, embolic source, dissection |
 
+- Infarct "flip-flop" enhancement: an area dark on early phases becomes relatively bright on delayed images *(CTC p. 375)*.
+- **Native renal vein thrombosis:** nephrotic syndrome (adults), umbilical venous catheter (neonates), dehydration. Mimics a stone clinically (flank pain, big kidney, delayed nephrogram); Doppler shows absent venous flow and reversed arterial diastolic flow *(CTC p. 375)*.
+
 ### Abscess and pyonephrosis
 - The spectrum runs **pyelonephritis → focal nephritis → abscess**. An abscess has a defined thick wall. Small ones (<3 cm) get antibiotics; bigger ones get drained.
+- A subacute/chronic abscess can mimic a cystic neoplasm; clues are fever, leukocytosis, prior UTI, perirenal stranding and fascial thickening *(CTC p. 364)*.
 - **Pyonephrosis** is an infected, obstructed collecting system ("pus under pressure"). Ultrasound shows debris or a fluid–fluid level in a dilated system. **Next step: urgent decompression with a nephrostomy or stent.**
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -520,7 +561,9 @@ Gas-forming infection (usually E. coli) that **replaces the parenchyma with gas*
 >
 > Emphysematous pyelonephritis: gas in the renal parenchyma. Next step: urgent antibiotics, then nephrectomy. Gas in the perinephric space means a worse outcome. <span class="fig-src">Crack the Core, p. 368</span>
 
-Gas only in the collecting system is **emphysematous pyelitis**, which is much less dangerous:
+- Perinephric gas carries a worse outcome *(CTC p. 368)*.
+
+Gas only in the collecting system is **emphysematous pyelitis**, which is much less dangerous. More common in women, diabetics, and obstruction; gas outlines the ureter and dilated calyces *(CTC p. 368)*:
 
 > [!figure] Figure 23.51
 > ![[CTC1 p368 fig2.jpg|520]]
@@ -550,6 +593,9 @@ The urinary tract is the **most common site of TB outside the lungs**. Disease s
 3. Infundibular strictures, so a calyx stops filling (**phantom calyx**), and a kinked pelvis (**Kerr kink**)
 4. End stage: a shrunken, calcified, nonfunctioning kidney, the **putty kidney** (autonephrectomy)
 
+- Cavity formation from progressive papillary necrosis is the most characteristic sign; infundibular stenosis can be diffuse (caliectasis); ureteral stenosis → hydronephrosis *(CTC p. 370)*.
+- Supporting clue: multiple calcified mesenteric nodes, calcified adrenals *(CTC p. 370)*.
+
 > [!figure] Figure 23.54
 > ![[CTC1 p370 fig1.jpg|520]]
 >
@@ -564,7 +610,10 @@ The urinary tract is the **most common site of TB outside the lungs**. Disease s
 > **Earliest** sign of renal TB: calyceal irregularity. End stage: **putty kidney** (calcified autonephrectomy).
 
 ### HIV nephropathy
-The most common cause of renal failure in AIDS. Kidneys are **echogenic** and are classically enlarged.
+The most common cause of renal failure in AIDS. Kidneys are **echogenic**; enlarged + echogenic is specific, but the kidneys are big only ~20% of the time *(Core Rad p. 255)*.
+
+- CD4 <200, nephrotic-range proteinuria; renal sinus fat looks lost (edema); diagnosis by biopsy *(CTC p. 369)*.
+- Disseminated PCP → punctate, mainly cortical, calcifications *(CTC p. 369)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > Some sources say **normal echogenicity essentially excludes** HIV nephropathy. Enlarged = >12 cm.
@@ -577,9 +626,10 @@ The most common cause of renal failure in AIDS. Kidneys are **echogenic** and ar
 - **Ultrasound** is great for sorting out cysts; use color Doppler to check for flow (and to avoid calling a renal artery aneurysm a cyst).
 - **Renal mass protocol CT**: non-contrast + nephrographic, plus excretory if needed. Arterial phase only for surgical planning.
 - **MRI** is best for solid masses (fat, fluid, and enhancement) and is now part of the Bosniak system.
-- **Does it enhance?** CT: <10 HU no, 10–19 HU equivocal, ≥20 HU yes. MRI: ≥20% signal increase = yes.
+- **Does it enhance?** CT: <10 HU no, 10–19 HU equivocal, ≥20 HU yes. MRI: <15% no, 15–19% equivocal, ≥20% yes.
 - **Too small to characterize** = smaller than twice the slice thickness.
-- **Pseudoenhancement:** small cysts can rise up to ~10 HU from beam hardening, which doesn't count as enhancement.
+- **Pseudoenhancement:** small cysts can rise up to ~10 HU from beam hardening, which doesn't count as enhancement. Less of an issue once a cyst is >1.5 cm *(CTC p. 359)*.
+- *CTC uses >15 HU as the enhancement cutoff (p. 359); Core Radiology and the Core Review use ≥20 HU.*
 - A **hyperdense cyst** has to be called on the non-contrast scan (homogeneous, ≥70 HU) or with dual-energy CT.
 - **Size predicts malignancy:** about half of solid masses <1 cm are benign, while about three-quarters >3 cm are malignant.
 - **Always check the renal vein and IVC for tumor thrombus.**
@@ -592,6 +642,8 @@ The most common cause of renal failure in AIDS. Kidneys are **echogenic** and ar
 
 The **2019 Bosniak classification** grades cystic masses by how worrisome their walls, septa, and nodules look. Calcification no longer matters much, and MRI tends to upgrade lesions because it shows more septa.
 
+*CTC teaches the older version: I simple (<15 HU); II hyperdense <3 cm, thin calcs/septa (0%); IIF hyperdense >3 cm or minimally thick calcs (<5%); III thick septa/calcs or mural nodule (50%); IV any enhancement >15 HU (~100%, classic clear cell look) (CTC p. 364).*
+
 <div class="tbl-cap"><b>Table 23.5</b></div>
 
 | Class | What you see | Chance of cancer | What to do |
@@ -600,7 +652,7 @@ The **2019 Bosniak classification** grades cystic masses by how worrisome their 
 | **II** | 1–3 thin septa; homogeneous hyperdense cyst ≥70 HU and ≤3 cm; too small to characterize | <1% | Nothing |
 | **IIF** | Breaks a class II rule but isn't class III (e.g., more thin septa, minimally thickened 3 mm wall) | 0–38% | Follow-up imaging |
 | **III** | **Thick (≥4 mm) or irregular enhancing wall or septa** | ~50% | Surgery or surveillance |
-| **IV** | **Enhancing nodule** | ~90% | Surgery |
+| **IV** | **Enhancing nodule** (acute margins at any size, or obtuse ≥4 mm) | ~90% | Surgery |
 
 Core Radiology's examples, from class I to IV:
 
@@ -642,6 +694,7 @@ Core Radiology's examples, from class I to IV:
 - **Hemorrhagic or proteinaceous cyst:** bright on non-contrast CT (>70 HU), low-level echoes on ultrasound.
 - **Cystic RCC:** worrisome features are thick septa, wall nodularity, and a mural nodule.
 - **Multilocular cystic nephroma:** a benign multiloculated cyst that classically **herniates into the renal pelvis**. It shows up in **young boys and middle-aged women**. It can't be told apart from cystic RCC in adults or cystic Wilms in children.
+  - Non-communicating locules in a thick fibrous capsule, by definition no solid component or necrosis. Now called adult vs pediatric MLCN *(CTC p. 361)*.
 
 > [!figure] Figure 23.62
 > ![[CTC1 p361 fig2.jpg|520]]
@@ -679,16 +732,16 @@ Cysts should be bright on T2. A dark one has a short differential:
 ## 9. Kidneys full of cysts
 *Core Rad pp. 260–261 · CTC p. 365*
 
-**ADPKD (autosomal dominant polycystic kidney disease).** Huge kidneys packed with cysts of different densities (some have bled). Renal failure in the 30s–40s. Associations: **liver cysts in ~70%, berry aneurysms in ~15%**. It accounts for about 10% of dialysis patients. Cancer risk isn't clearly increased (dialysis itself is the risk).
+**ADPKD (autosomal dominant polycystic kidney disease).** Huge kidneys packed with cysts of different densities (some have bled). Renal failure in the 30s–40s. Associations: **liver cysts in ~70%, berry aneurysms in ~15%**, seminal vesicle cysts (up to ~60%) *(CTC p. 364)*. It accounts for about 10% of dialysis patients. Cancer risk isn't clearly increased (dialysis itself is the risk).
 
 > [!figure] Figure 23.66
 > ![[CR p260 fig1.jpg|520]]
 >
 > ADPKD: Axial enhanced CT shows bilateral enlarged kidneys with innumerable renal cysts of mixed attenuation. The liver is also enlarged and contains innumerable fluid- attenuation cysts. <span class="fig-src">Core Radiology, p. 260</span>
 
-**ARPKD (autosomal recessive).** A disease of infancy: big, uniformly **bright** kidneys, because the cysts are too small to see individually. Children who survive develop **hepatic fibrosis**.
+**ARPKD (autosomal recessive).** A disease of infancy: big, uniformly **bright** kidneys, because the cysts are too small to see individually. Children who survive develop **hepatic fibrosis**. Congenital hepatic fibrosis is always present; liver and kidney severity are inversely related; HTN and renal failure *(CTC p. 364)*.
 
-**Acquired cystic kidney disease.** Small, shrunken kidneys with small cysts in dialysis patients. **Cancer risk rises 3–6×**, so these patients are screened. The cysts regress after transplant.
+**Acquired cystic kidney disease.** Small, shrunken kidneys with small cysts in dialysis patients. **Cancer risk rises 3–6×**, so these patients are screened. The cysts regress after transplant. About 40% of ESRD patients develop cysts, ~90% after 5 years of dialysis *(CTC p. 365)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **ADPKD does not clearly raise RCC risk** unless the patient is on dialysis. Dialysis raises the risk (3–6×), and about 90% of patients have cysts after 5 years of dialysis.
@@ -696,6 +749,8 @@ Cysts should be bright on T2. A dark one has a short differential:
 **Localized cystic disease.** A one-sided cluster of cysts in an otherwise normal kidney. No follow-up needed.
 
 **Lithium nephropathy.** Normal-sized kidneys with **countless tiny, uniform cysts**, often seen as pinpoint bright dots on ultrasound. Patients may have nephrogenic diabetes insipidus.
+
+- Kidneys normal to small; usually shown on MRI with a history of bipolar disorder. *Cyst size: CTC 2–5 mm (p. 365); Core Review 1–2 mm, cortical* ([[GU - Kidneys - Questions#Question 14|CR Q 14]]).
 
 > [!figure] Figure 23.67
 > ![[CR p261 fig1.jpg|520]]
@@ -708,7 +763,7 @@ Cysts should be bright on T2. A dark one has a short differential:
 *Core Rad pp. 261–265 · CTC pp. 359–361*
 
 ### Renal cell carcinoma (RCC)
-The most common solid renal mass. Risk factors: smoking, long-term dialysis, von Hippel-Lindau, tuberous sclerosis. RCC likes to **grow into the renal vein and IVC**, which changes the surgery. On Doppler, **tumor thrombus has arterial flow**, while bland thrombus doesn't. Bone metastases are **always lytic**.
+The most common solid renal mass. Risk factors: smoking, long-term dialysis (>3 years), von Hippel-Lindau, tuberous sclerosis, family history *(CTC p. 359)*. Mets are hypervascular. RCC likes to **grow into the renal vein and IVC**, which changes the surgery. On Doppler, **tumor thrombus has arterial flow**, while bland thrombus doesn't. Bone metastases are **always lytic**.
 
 > [!figure] Figure 23.68
 > ![[CR p261 fig2.jpg|520]]
@@ -725,9 +780,16 @@ The subtypes behave differently on imaging:
 - **Papillary:** **T2 dark**, enhances **weakly**, homogeneous. Better survival (80–90%).
 - **Chromophobe:** **best prognosis**. Linked to Birt-Hogg-Dubé.
 - **Medullary carcinoma:** **young patients with sickle cell trait**; an infiltrative central mass that is extremely aggressive (survival ~15 months). **Collecting duct carcinoma** is similar and rare.
+- **Translocation RCC:** the most common RCC subtype in children; prior cytotoxic chemotherapy is the classic history *(CTC p. 359)*.
+- RCC in a transplanted kidney: ~6× risk, usually papillary *(CTC p. 359)*.
+- RCC can contain fat (especially clear cell); fat-containing RCC nearly always also calcifies or ossifies *(CTC p. 359)*.
+
+**Staging *(CTC p. 359)*:** 1 = confined, <7 cm; 2 = confined, >7 cm; 3 = within Gerota (3A renal vein, 3B IVC below diaphragm, 3C IVC above diaphragm); 4 = beyond Gerota, including ipsilateral adrenal.
 
 ### Renal lymphoma
-Usually spread from elsewhere (most often B-cell). The **most common pattern is multiple bilateral low-enhancing masses**, usually with retroperitoneal adenopathy. It can also be a single mass, a diffuse infiltration that enlarges the kidney but keeps its shape, or direct spread from retroperitoneal nodes.
+Usually spread from elsewhere (most often B-cell). The **most common pattern is multiple bilateral low-enhancing masses**, usually with retroperitoneal adenopathy. It can also be a single mass (about a quarter, per CTC p. 360), a diffuse infiltration that enlarges the kidney but keeps its shape, or direct spread from retroperitoneal nodes.
+
+- **Renal leukemia:** the kidney is the most commonly involved visceral organ; smooth enlarged kidneys, cortical hypodense lesions sparing the medulla *(CTC p. 360)*.
 
 > [!figure] Figure 23.70
 > ![[CR p263 fig1.jpg|520]]
@@ -754,7 +816,9 @@ A benign tumor of blood vessels, smooth muscle, and fat, and the most common ben
 - On ultrasound AML is bright, and about a third shadow, a fairly specific sign.
 - On MRI the fat follows fat on every sequence and drops out with fat suppression. There is **no** signal loss on opposed-phase imaging, because the fat is macroscopic rather than intracellular.
 - **Larger than 4 cm** → risk of spontaneous bleeding from small aneurysms; these get embolized.
-- About 4% are **fat-poor**: dense on non-contrast CT, homogeneous, **dark on T2**. These look like papillary RCC and usually need biopsy.
+- About 4% are **fat-poor**: dense on non-contrast CT, homogeneous, **dark on T2**. These look like papillary RCC and usually need biopsy. *(CTC: ~5% lipid-poor, ~95% have macroscopic fat; about 30% of AMLs in tuberous sclerosis are lipid-poor, p. 360, 366.)*
+- Pregnancy: whether AMLs grow/bleed more is debated; the older teaching (and the board answer) is yes *(CTC p. 360)*.
+- Fat can be confirmed with spectral fat-sat or in/opposed-phase India ink artifact at the interface *(CTC p. 360)*.
 
 > [!figure] Figure 23.73
 > ![[CR p264 fig1.jpg|520]]
@@ -785,10 +849,11 @@ The second most common benign renal tumor. Suggestive features are a **central s
 > Oncocytoma: well-defined solid mass with a central stellate scar (arrow). <span class="fig-src">Crack the Core, p. 361</span>
 
 > [!pearl] Pearl · Crack the Core
-> Oncocytoma has a central scar in about a third of cases. Three appearances: central scar (CT/MRI), spoke-wheel vessels (US), or hotter than cortex on PET. **Birt-Hogg-Dubé = bilateral oncocytomas + chromophobe RCC.**
+> Oncocytoma has a central scar in about a third of cases. Three appearances: central scar (CT/MRI), spoke-wheel vessels (US), or hotter than cortex on PET. RCC is usually colder than cortex on PET *(CTC p. 361)*. **Birt-Hogg-Dubé = bilateral oncocytomas + chromophobe RCC.**
 
 ### Things that mimic a solid mass
 - **Focal pyelonephritis or abscess:** re-image after antibiotics.
+- **Renal artery aneurysm:** a "hypervascular mass" that follows the blood pool on every phase ([[GU - Kidneys - Questions#Question 5|CR Q 5]]).
 - **Arteriovenous malformation:** enhances like a vascular tumor; the clue is **early filling of the renal vein**.
 
 ### Lookalikes: putting the solid masses side by side
@@ -812,11 +877,11 @@ The second most common benign renal tumor. Suggestive features are a **central s
 
 | Syndrome | Kidney | Elsewhere |
 | --- | --- | --- |
-| **Von Hippel-Lindau** (chromosome 3) | Multiple bilateral **clear cell RCCs**, cysts | Hemangioblastomas, pheochromocytoma, pancreatic neuroendocrine tumors and serous cystadenomas |
-| **Tuberous sclerosis** | **Multiple bilateral AMLs** (~50%), cysts, slightly more RCC | Cardiac rhabdomyoma, LAM-type lung cysts, seizures |
+| **Von Hippel-Lindau** (chromosome 3) | Multiple bilateral **clear cell RCCs** (25–50%), cysts (50–75%) | Hemangioblastomas, pheochromocytoma (often multiple), pancreatic neuroendocrine tumors and serous cystadenomas, endolymphatic sac tumors, epididymal cystadenomas *(CTC p. 365)* |
+| **Tuberous sclerosis** (Bourneville) | **Multiple bilateral AMLs** (~50%), cysts (~25%); RCC risk increased, ~2–3% *(Core Rad p. 266; CTC p. 365: same rate as the general population, at a younger age)* | Cardiac rhabdomyoma, LAM-type lung cysts, seizures, subependymal nodules, SEGA, cortical tubers |
 | **Birt-Hogg-Dubé** (chromosome 17) | **Chromophobe RCC and oncocytomas** | Lung cysts, skin lesions |
 | **Hereditary papillary RCC** (MET gene) | Multiple bilateral **papillary RCCs** | — |
-| **HLRCC** | Aggressive papillary-type RCC | Uterine and skin leiomyomas |
+| **HLRCC** | Aggressive papillary-type RCC (type II papillary) ([[GU - Kidneys - Questions#Question 2|CR Q 2]]) | Uterine and skin leiomyomas |
 | **Sickle cell trait** | **Medullary carcinoma** | (Sickle cell *disease* → papillary necrosis) |
 
 Tuberous sclerosis with fat-containing masses in both kidneys:
@@ -839,6 +904,8 @@ The transplant usually sits in the **right iliac fossa**, close to the skin, so 
 - **3–4 weeks:** abscess
 - **2 months and later:** **lymphocele**, the one most likely to compress the ureter and cause hydronephrosis
 
+*CTC timing: hematoma to ~1 week, urinoma ~day 10, abscess weeks to months, lymphocele typically 1–2 months (range 2 weeks–6 months); lymphocele buzzword = ipsilateral leg edema (p. 377).*
+
 > [!figure] Figure 23.79
 > ![[CR p267 fig1.jpg|520]]
 >
@@ -857,18 +924,64 @@ The transplant usually sits in the **right iliac fossa**, close to the skin, so 
 ### Medical complications: timing again
 - **Hyperacute rejection:** minutes to hours (ABO mismatch); rare.
 - **ATN:** first few days, from ischemia before implantation.
-- **Acute rejection:** within 3 months.
+- **Acute rejection:** within 3 months; CTC: usually weeks 1–3, rare in the first 3 days (p. 378).
 - **Chronic rejection:** after 3 months.
-- **Drug toxicity:** cyclosporine.
+- **Drug toxicity:** cyclosporine; around 1 month, never immediately post-op *(CTC p. 378)*.
 
 ### PTLD (post-transplant lymphoproliferative disorder)
 An EBV-driven lymphoma from immunosuppression. **Any new mass in a transplant patient should raise PTLD.** On ultrasound it can look like a fluid collection, but it **has Doppler flow**.
 
 ### Contrast-induced nephropathy (CTC p. 371)
-Risk factors: chronic kidney disease, diabetes (especially with CKD), heart failure, dehydration, myeloma. **Contrast allergy is not a risk factor.** IV normal saline before and after is the prevention; oral hydration works less well.
+Risk factors: chronic kidney disease, diabetes (especially with CKD), heart failure, dehydration, myeloma. **Contrast allergy is not a risk factor.** IV normal saline before and after is the prevention; oral hydration works less well. CTC timing: 6–12 h before and 4–12 h after contrast (p. 371).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Contrast allergy is NOT a risk factor** for contrast-induced nephropathy.
+
+## Core Review points
+
+### Solid mass: next step
+- Enhancing solid mass without macroscopic fat can't be called benign on imaging (central scar unreliable) ([[GU - Kidneys - Questions#Question 1|CR Q 1]]).
+- Echogenic renal mass on US → CT or MRI for macroscopic fat ([[GU - Kidneys - Questions#Question 2|CR Q 2]]).
+- Biopsy for suspected infection, known extrarenal primary, unresectable mass, or high surgical risk ([[GU - Kidneys - Questions#Question 13|CR Q 13]]).
+- Minimal-fat AML: hyperdense on unenhanced CT, homogeneous, small; ~20% of small solid masses are benign → biopsy if comorbid ([[GU - Kidneys - Questions#Question 22|CR Q 22]]).
+- "Mass" matching renal artery attenuation on every phase = aneurysm; never biopsy ([[GU - Kidneys - Questions#Question 5|CR Q 5]]).
+- Epithelioid AML is aggressive and imaging-indistinguishable → resect ([[GU - Kidneys - Questions#Question 23|CR Q 23]]).
+- Embolize AML ≥4 cm or symptomatic; fat plus calcification suggests RCC ([[GU - Kidneys - Questions#Question 24|CR Q 24]]).
+- RCC <3 cm rarely metastasizes → surveillance reasonable in elderly ([[GU - Kidneys - Questions#Question 26|CR Q 26]]).
+
+### Lymphoma
+- Multiple bilateral hypovascular endophytic masses = lymphoma until proven otherwise ([[GU - Kidneys - Questions#Question 3|CR Q 3]]).
+- Infiltrative reniform mass in a transplant recipient → PTLD ([[GU - Kidneys - Questions#Question 7|CR Q 7]]).
+
+### Cysts: characterization pitfalls
+- Unenhanced 20–70 HU lesion → renal mass CT or MRI ([[GU - Kidneys - Questions#Question 9|CR Q 9]]).
+- Pseudoenhancement affects small endophytic cysts on CT; MRI subtraction avoids it ([[GU - Kidneys - Questions#Question 6|CR Q 6]]).
+- Subtraction misregistration at a T1-bright cyst margin mimics enhancement and falsely upgrades Bosniak II ([[GU - Kidneys - Questions#Question 11|CR Q 11]]).
+- Bosniak IV = enhancing soft-tissue nodule ([[GU - Kidneys - Questions#Question 4|CR Q 4]]).
+
+### Infection
+- XGP: Proteus/E. coli; crosses tissue planes with fistulae. TB descends hematogenously; Schistosoma ascends ([[GU - Kidneys - Questions#Question 10|CR Q 10]]).
+- Emphysematous pyelitis → antibiotics (± nephrostomy); emphysematous pyelonephritis → drainage or nephrectomy ([[GU - Kidneys - Questions#Question 12|CR Q 12]]).
+- Pyonephrosis (debris in dilated system, sepsis) → emergent nephrostomy ([[GU - Kidneys - Questions#Question 16|CR Q 16]]).
+
+### Papillary necrosis
+- Causes (NSAID): NSAIDs, Sickle cell, Analgesics, Infection, Diabetes ([[GU - Kidneys - Questions#Question 15|CR Q 15]]).
+
+### Stones and urine leaks
+- Soft-tissue rim sign → ureteral stone; comet tail → phlebolith ([[GU - Kidneys - Questions#Question 17|CR Q 17]]).
+- Obstructing stone + moderate perinephric fluid = forniceal rupture; stent if obstruction persists ([[GU - Kidneys - Questions#Question 25|CR Q 25]]).
+
+### Trauma and blood
+- AAST grade best predicts intervention; active extravasation or pseudoaneurysm may need embolization ([[GU - Kidneys - Questions#Question 18|CR Q 18]]).
+- Unclotted blood 20–40 HU; clot 40–70 HU ([[GU - Kidneys - Questions#Question 20|CR Q 20]]).
+
+### Procedures and post-op
+- Ablation near psoas/quadratus risks genitofemoral or ilioinguinal nerves → hydrodissect with 5% dextrose during RFA ([[GU - Kidneys - Questions#Question 19|CR Q 19]]).
+- Surgical bolster after partial nephrectomy: packed gas bubbles, no wall; not an abscess ([[GU - Kidneys - Questions#Question 21|CR Q 21]]).
+
+### From other banks
+- Calyceal diverticulum (fills on excretory phase) needs no treatment unless stasis causes stones or recurrent infection ([[GU - Bladder - Questions#Question 2|CR Q 2]])
+- India ink along the mass–kidney border = macroscopic fat → AML; diffuse opposed-phase signal drop (intracellular lipid) occurs in clear cell RCC too ([[GU - Adrenal glands - Questions#Question 1|CR Q 1]])
 
 ---
 

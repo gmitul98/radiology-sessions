@@ -235,6 +235,20 @@ Age is the most powerful filter for an aggressive lytic lesion:
 
 ---
 
+## Core Review points
+
+### Specific lesions
+- Ewing sarcoma is most often **metadiaphyseal** (then diaphyseal); epiphyseal origin is rare. ([[MSK - Bone tumors - Questions#Question 1|CR Q 1]])
+- Telangiectatic osteosarcoma over ABC: thick nodular septa, soft-tissue component, matrix, **cortical destruction**. Expansile remodeling favors ABC. ([[MSK - Bone tumors - Questions#Question 7|CR Q 7]])
+- Enchondroma vs chondrosarcoma: **soft-tissue mass** and cortical destruction favor chondrosarcoma; scalloping, matrix, and fracture occur in both. ([[MSK - Bone tumors - Questions#Question 4|CR Q 4]])
+- Bone MFH (undifferentiated pleomorphic sarcoma): lytic, soft-tissue mass, **no periosteal reaction**, no sclerotic margin, no expansion. ([[MSK - Bone tumors - Questions#Question 9|CR Q 9]])
+- Adamantinoma: **expansile**, multilocular, narrow zone of transition, anterior tibial diaphysis cortex. ([[MSK - Bone tumors - Questions#Question 10|CR Q 10]])
+- Osseous lymphoma: permeative, no matrix, **soft-tissue mass characteristic**; periosteal reaction common. ([[MSK - Bone tumors - Questions#Question 14|CR Q 14]])
+- Cystic angiomatosis: multiple well-defined sclerotic-rimmed lytic lesions plus visceral angiomatous lesions. ([[MSK - Bone tumors - Questions#Question 12|CR Q 12]])
+- Hemangiopericytoma (solitary fibrous tumor): paraneoplastic **hypoglycemia** (also oncogenic osteomalacia). ([[MSK - Bone tumors - Questions#Question 11|CR Q 11]])
+
+---
+
 ## 8. Practice cases
 > [!question]- A 14-year-old has a femoral diaphyseal lesion with tiny holes throughout the bone, an onion-skin periosteal reaction, and a large soft-tissue mass.
 > **Aggressive lesion (Lodwick 3, permeative)** in a child: **Ewing sarcoma** leads, with **infection** and **eosinophilic granuloma** on the differential.

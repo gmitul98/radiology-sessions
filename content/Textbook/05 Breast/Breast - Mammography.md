@@ -46,7 +46,7 @@ cssclasses: [textbook, sys-breast]
 ## 1. Screening mammography
 *Core Rad p. 375 · CTC pp. 461, 510*
 
-The goal of screening is to find **pre-clinical cancer in women without symptoms**. Screening mammography finds **2–8 cancers per 1,000 women**, and its sensitivity drops in **dense breasts**. Breast cancer mortality has fallen about **2.2% per year since 1990**, credited to better adjuvant therapy and screening. Randomized trials show screening cuts breast cancer mortality by **at least 20% in women aged 40–74**, and modeling shows the biggest mortality reduction comes from **starting at 40**.
+The goal of screening is to find **pre-clinical cancer in women without symptoms**. Screening mammography finds **2–8 cancers per 1,000 women** *(CTC's audit target is 3–8; see section 12)*, and its sensitivity drops in **dense breasts**. Breast cancer mortality has fallen about **2.2% per year since 1990**, credited to better adjuvant therapy and screening. Randomized trials show screening cuts breast cancer mortality by **at least 20% in women aged 40–74**, and modeling shows the biggest mortality reduction comes from **starting at 40**.
 
 The downsides are a very small radiation risk and **overdiagnosis**: false positives, anxiety, and unnecessary biopsies.
 
@@ -62,10 +62,10 @@ The downsides are a very small radiation risk and **overdiagnosis**: false posit
 
 The current standard US recommendation for average-risk women is **annual screening from age 40** (ACR and SBI). The ACS and USPSTF agree that screening from 40 lowers mortality but start later because of the balance of benefits and harms in younger women.
 
-*Update beyond the book: in 2024 the USPSTF moved its start age to 40, recommending biennial screening from 40 to 74.*
-
 > [!pearl] Pearl · Crack the Core
-> **Screening by risk (ACR):** average risk (<15% lifetime) gets mammography or tomosynthesis; **MRI is not appropriate**. High risk (≥20%, BRCA, chest radiation) gets **mammo plus MRI**. Screening **transgender women** is reasonable from age 40 after at least 5 years of hormones (ACR 2021; older sources say 50); **transgender men** who still have breast tissue (even after reduction) are screened.
+> **Screening by risk (ACR):** average risk (<15% lifetime) gets mammography or tomosynthesis; **MRI is not appropriate** (rated 3). High risk (≥20%, BRCA, chest radiation) gets **mammo plus MRI**. **Transgender women:** annual mammogram if **>50 years old** with **>5 years** of past or current estrogen/progestin; BMI >35 adds risk. **Transgender men** who still have breast tissue (even after reduction) are screened.
+- **Medium risk** (personal history of breast cancer, ALH/LCIS, ADH, or 15–20% lifetime risk): mammo and tomo rated 9; **MRI rated 7**, as a supplement, never a replacement for mammography *(CTC p. 510)*.
+- **High risk start age:** mammo/tomo from **25–30**, or **10 years before** the age at which the first-degree relative was diagnosed; after chest radiation, **8 years after treatment but not before 25** *(CTC p. 510)*.
 
 ### Online vs offline screening
 Most screening is read **offline**: exams are batched and read later. **Online** screening (the patient waits for the result) leads to more imaging and more false positives **without finding more cancers**. Diagnostic mammography is always online.
@@ -123,6 +123,10 @@ The medial breast can fall off the MLO, and the inferior posterior breast can fa
 ### Artifacts
 - **Blur** from patient motion or a too-long or too-short exposure, usually in the inferior breast on the MLO from poor compression. Check Cooper ligaments: they should be thin white lines. If they look thick and fuzzy with normal skin, it's blur; with skin thickening, think edema.
 - **Grid lines.** Mammography always uses a moving grid, **except on magnification views** (which use an air gap instead).
+- Three causes of blur: **patient motion, exposure too long, exposure too short**. Motion blur clusters in the **inferior breast on the MLO**; techs use the **"sweep up and out"** maneuver to reduce it *(CTC pp. 462–463)*.
+- **CC coverage check:** a sliver of skin at the far medial edge confirms the medial tissue is included; the **CC is the view that best shows posterior medial tissue** (the area the MLO can miss) *(CTC p. 462)*.
+- **Spot compression technique:** leave the **collimator open** for a wider field of view; small paddles compress better, large paddles keep landmarks. **Magnification workup = CC plus true lateral (ML)**, the ML chosen so milk of calcium can be caught *(CTC p. 461)*.
+- Board vocabulary: **"nodule" is not a BI-RADS mammography term**; don't pick it as an answer *(CTC p. 462)*.
 
 > [!figure] Figure 37.5
 > ![[CTC2 p463 d1 crop.jpg|520]]
@@ -158,6 +162,8 @@ The abnormality is first **localized in 3D**, then worked up with problem-solvin
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Mammograms and MRI are best done in the follicular phase (days 7–14).** Breast tenderness and density peak late in the luteal phase. Comparison with studies **2 years old** is recommended.
+>
+> *CTC gives tenderness peaking at day 28–30 on p. 458 and day 27–30 on p. 459.*
 
 ---
 
@@ -294,7 +300,7 @@ Most mammograms show calcifications, and nearly all are benign. But **calcificat
 > Deodorant artifact: fine dense particles projecting over the axillary region (arrows). <span class="fig-src">Crack the Core, p. 472</span>
 
 ### Skin (dermal) calcifications
-Associated with **sweat glands**: usually **punctate or lucent-centered**, most common **medially**, in the **axilla**, and in skin folds. A cluster of skin calcifications can mimic grouped calcifications in the breast. To prove they're in the skin, put a **BB on the skin over them and take a tangential view**; they should be in the dermis. Tomosynthesis can also show that they're in the skin.
+Associated with **sweat glands**: usually **punctate or lucent-centered**, most common **medially**, in the **axilla**, and in skin folds. A cluster of skin calcifications can mimic grouped calcifications in the breast. To prove they're in the skin, put a **BB on the skin over them and take a tangential view**; they should be in the dermis. Tomosynthesis can also show that they're in the skin. Classic look: a group shaped like a **bear's paw or a baby's footprint** *(CTC p. 473)*.
 
 > [!figure] Figure 37.14
 > ![[CTC2 p473 d2 crop.jpg|520]]
@@ -321,7 +327,9 @@ Caused by **secretory disease (plasma cell mastitis)**, a benign inflammatory pr
 > Secretory calcifications: large, rod-like, sometimes lucent-centered calcifications oriented toward the nipple (arrows). <span class="fig-src">Crack the Core, p. 474</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Secretory calcifications:** "**cigar-shaped with a lucent center**," "**dashes but no dots**," usually **bilateral**, appearing **10–20 years after menopause**. Don't call them in a premenopausal woman.
+> **Secretory calcifications:** "**cigar-shaped with a lucent center**," "**dashes but no dots**," usually **bilateral**, appearing **10–20 years after menopause**. Don't call them in a premenopausal woman. They form because the **duct has involuted** *(CTC p. 474)*.
+>
+> *CTC p. 458 says 15–20 years after menopause; pp. 459 and 474 say 10–20.*
 
 ### Coarse "popcorn" calcifications
 From an **involuting (hyalinizing) fibroadenoma**. Not every fibroadenoma calcifies; when one does, the calcification **starts at the periphery** and coalesces into chunky popcorn. Early on, the small calcifications can look suspicious and lead to biopsy; classic popcorn is diagnostic.
@@ -419,7 +427,7 @@ Too small or hazy to see their shape ("powdered sugar"; you can't count them).
 | Suspicion | Intermediate | Intermediate | High | **Highest** |
 
 > [!pearl] Pearl · Crack the Core
-> **Tissue density around suspicious calcifications ("puff of smoke")** raises the chance of invasive cancer. **Ultrasound is not used for pure calcifications** unless there is an associated mass or a palpable finding.
+> **Tissue density around suspicious calcifications ("puff of smoke," "warning shot")** raises the chance of invasive cancer; here **ultrasound helps define extent**. **Ultrasound is not used for pure calcifications** unless there is an associated mass or a palpable finding.
 
 ---
 
@@ -475,7 +483,7 @@ Tissue prominent on **one view only**, most often **superimposed normal glandula
 > Asymmetry: the MLO view (top image) shows an asymmetry (arrow) that is not seen on the CC view (bottom image); it represented superimposition of fibroglandular tissue at middle to posterior depth. <span class="fig-src">Core Radiology, p. 390</span>
 
 ### Global asymmetry
-More tissue in one breast over **more than one quadrant**, usually just a larger volume of parenchyma on that side. A normal variant, unless it comes with a **mass, distortion, skin thickening, or a palpable abnormality**.
+More tissue in one breast over **more than one quadrant**, usually just a larger volume of parenchyma on that side. A normal variant, unless it comes with a **mass, distortion, skin thickening, or a palpable abnormality**. On a screener it gets called back, then **BR-2 on a baseline** *(CTC p. 470)*.
 
 > [!figure|panels] Figure 37.29
 > ![[CR p390 fig3.jpg|520]] ![[CR p390 fig4.jpg|520]]
@@ -541,6 +549,11 @@ Distortion vs summation of normal structures: true distortion converges on a poi
 
 > [!nextstep] Next step · Crack the Core
 > **Scar vs cancer:** a surgical scar should get **less dense over time** (lumpectomy scars last longer than biopsy scars). A "scar" that grows denser needs a needle. **Compound imaging on ultrasound can erase the soft shadowing of ILC**.
+
+- **Distortion vs summation:** summation of vessels, ducts, and ligaments is far more common; summation lines pass through each other instead of converging *(CTC p. 489)*.
+- A benign surgical scar is often hard to see by **5–10 years** *(CTC p. 489)*.
+- **Workup:** BR-0 on the screener → spot compression; if it persists it is **BR-4 or BR-5** unless known scar. **Ultrasound is still done** (it may decide 4 vs 5); a negative ultrasound doesn't stop the biopsy. Long-standing distortion still needs workup *(CTC pp. 489–490)*.
+- **Harmonic imaging** improves lesion conspicuity but can make a complicated cyst look simple by cutting superficial reverberation *(CTC p. 490)*.
 
 ---
 
@@ -693,8 +706,14 @@ The **Mammography Quality Standards Act (MQSA)**, enforced by the **FDA**, requi
 | Phantom dose (4.2 cm, 50% glandular) | **<3 mGy per view** (there is **no patient dose limit**) |
 | Typical dose | ~2 mGy per view, ~8 mGy for a 4-view screen |
 | Phantom image quality pass | 4 fibers, 3 speck groups, 3 masses |
+| Required resolution | **13 lp/mm** anode–cathode direction, **11 lp/mm** left–right *(CTC p. 517)* |
+| Average compressed breast | **6 cm**, **15–20%** glandular *(CTC p. 517)* |
 
 Other required items: a **consumer complaint mechanism**, patients' right to obtain their **original** mammograms, and patient notification if a facility's images are found substandard. The **interpreting physician** is ultimately responsible for the quality control program.
+- The audit grades each biopsy against the assessment category: a benign result is **not acceptable after BR-5** *(CTC p. 517)*.
+- **Digital** mammography uses higher beam quality (lower dose) and has no fixed dose, unlike screen-film *(CTC p. 517)*.
+- QA schedule: processor QC and darkroom cleanliness **daily**; viewbox and phantom **weekly**; repeat analysis **quarterly**; compression test, darkroom fog, and screen-film contrast **semi-annually** *(CTC p. 518)*.
+- Stereotactic unit **localization/accuracy test: daily** before patients *(CTC p. 516)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **There is no patient dose limit in mammography, only a phantom dose limit (3 mGy).** A dense breast can easily exceed 3 mGy per view.

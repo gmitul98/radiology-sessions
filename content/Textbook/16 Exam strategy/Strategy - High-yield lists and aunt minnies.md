@@ -202,7 +202,7 @@ cssclasses: [textbook, sys-physics]
 | Vas deferens calcification | **Diabetes** | [[GU - Male pelvic cysts and prostate pearls]] |
 | Fat plus calcification in a renal mass | **RCC, not AML** | [[GU - Kidneys]] |
 | Cystic mass herniating into the renal pelvis | **Multilocular cystic nephroma** | [[Peds - Pediatric genitourinary]] |
-| Non-functioning kidney of cysts | **Multicystic dysplastic kidney (check the other kidney: UPJO, reflux)** | [[Peds - Pediatric genitourinary]] |
+| Non-functioning kidney of cysts | **Multicystic dysplastic kidney (check the other kidney: UPJO, reflux; contralateral problems in ~50%, CTC p. 565)** | [[Peds - Pediatric genitourinary]] |
 | Emphysematous pyelonephritis | **Diabetic** | [[GU - Kidneys]] |
 | Xanthogranulomatous pyelonephritis | **Staghorn stone** | [[GU - Kidneys]] |
 | Papillary necrosis | **Diabetes (also analgesics, sickle cell)** | [[#9. Buzzwords the vault had not covered\|§9 below]] |
@@ -376,11 +376,11 @@ cssclasses: [textbook, sys-physics]
 | Tardus-parvus in one carotid vs both | **Innominate (or CCA) stenosis vs aortic stenosis** | [[Vascular - Vascular ultrasound]] |
 | Reversed diastolic flow in both carotids | **Aortic regurgitation** | [[Vascular - Vascular ultrasound]] |
 | No diastolic flow in the carotids | **Brain death (very high ICP)** | [[Vascular - Vascular ultrasound]] |
-| IVC wider than 28 mm | **Megacava: needs a bird's nest filter or bilateral iliac filters** | [[IR - Venous interventions]] |
+| IVC wider than 28 mm (Core Rad: >30 mm; most filters fit <28–30 mm, p. 623) | **Megacava: needs a bird's nest filter or bilateral iliac filters** | [[IR - Venous interventions]] |
 | Hairpin vessel on bronchial angiography | **Anterior spinal (medullary) artery: do not embolize** | [[IR - Arterial interventions]] |
 | Fever, pain, nausea after fibroid embolization | **Post-embolization syndrome (exclude infection)** | [[IR - Oncologic interventions]] |
 | Most medial calf artery on angiography | **Posterior tibial** | [[Vascular - Lower extremity vessels]] |
-| Main upper GI bleed source; bleeding duodenal ulcer | **Left gastric; gastroduodenal artery** | [[IR - Arterial interventions]] |
+| Main upper GI bleed source (~85%); bleeding duodenal ulcer | **Left gastric; gastroduodenal artery** | [[IR - Arterial interventions]] |
 | Pulmonary AVM | **HHT** | [[IR - Arterial interventions]] |
 | Worst complication of bronchial artery embolization | **Spinal cord infarction** | [[IR - Arterial interventions]] |
 | Liver biopsy with high bleeding risk | **Transjugular route** | [[IR - Hepatobiliary interventions]] |
@@ -534,7 +534,7 @@ cssclasses: [textbook, sys-physics]
 | Epiphyseal overgrowth | **JIA or hemophilia** | [[MSK - Arthritis]] |
 | Reducible hand deformities | **Lupus arthropathy** | [[MSK - Arthritis]] |
 | Bone mass in leukemia | **Chloroma (granulocytic sarcoma)** | [[MSK - Rare bone, marrow and calcification entities]] |
-| Extensor compartments 1 to 6 | **1 de Quervain; 1-2 crossing = intersection syndrome; 3 EPL rupture after distal radius fracture; 4 RA tenosynovitis; 5 then 4 = Vaughan-Jackson; 6 snapping ECU** | [[MSK - Wrist and hand]] |
+| Extensor compartments 1 to 6 | **1 de Quervain; 1-2 crossing = intersection syndrome; 3 drummer's wrist, or EPL rupture weeks after a nondisplaced distal radius fracture; 4 RA tenosynovitis; 5 then 4 = Vaughan-Jackson; 6 snapping ECU** | [[MSK - Wrist and hand]] |
 
 <div class="tbl-cap"><b>Table 193.18</b> Breast and miscellany</div>
 
@@ -552,10 +552,10 @@ cssclasses: [textbook, sys-physics]
 | Lines converging on one point | **Architectural distortion (with calcs: IDC+DCIS; without: ILC)** | [[Breast - Mammography]] |
 | Stepladder (US) / linguine (MRI) | **Intracapsular silicone implant rupture** | [[Breast - Postsurgical imaging]] |
 | New calcs in the lumpectomy bed | **Recurrence until proven otherwise** | [[Breast - Postsurgical imaging]] |
-| Calcs on mammogram but none on specimen radiograph | **Calcium oxalate (needs polarized light)** | [[#9. Buzzwords the vault had not covered\|§9 below]] |
+| Calcs on the specimen radiograph but none reported by pathology | **Calcium oxalate (needs polarized light); CTC words it as milk of calcium** | [[#9. Buzzwords the vault had not covered\|§9 below]] |
 | Axillary surgical clips on a chest film: woman vs man | **Prior breast cancer vs prior melanoma** | [[#9. Buzzwords the vault had not covered\|§9 below]] |
 
-*Corrections to the book's list:* the book's leg-ulcer line pairs plantar ulcers with "neutropenic" ulcers; plantar pressure-point ulcers are **neuropathic** (diabetic). It pairs diffuse panbronchiolitis with tree-in-bud "rather than centrilobular nodules"; tree-in-bud opacities *are* centrilobular, and the disease shows both. Crazy paving is classic for alveolar proteinosis but is nonspecific (COVID-19, edema, hemorrhage, infection). Mega cava is a diameter over 28 mm, so a standard filter will not anchor; options are a bird's nest filter or a filter in each common iliac vein.
+*(corrected) Corrections to the book's list:* the book's leg-ulcer line pairs plantar ulcers with "neutropenic" ulcers; plantar pressure-point ulcers are **neuropathic** (diabetic). It pairs diffuse panbronchiolitis with tree-in-bud "rather than centrilobular nodules"; tree-in-bud opacities *are* centrilobular, and the disease shows both. Crazy paving is classic for alveolar proteinosis but is nonspecific (COVID-19, edema, hemorrhage, infection). Mega cava is a diameter over 28 mm, so a standard filter will not anchor; options are a bird's nest filter or a filter in each common iliac vein.
 
 ---
 
@@ -582,7 +582,6 @@ A rare benign tumor of the renin-producing cells at the glomerular hilum. It usu
 ### Debris-filled tube: PID or primary fallopian tube carcinoma?
 - **Pelvic inflammatory disease / tubo-ovarian abscess:** a young, sexually active woman with fever and tenderness; a thick-walled, enhancing, fluid- or pus-filled tube, often a complex mass merging with the ovary, with surrounding fat stranding.
 - **Primary fallopian tube carcinoma:** rare, usually in postmenopausal women (50s–60s). Classic (but uncommon) triad: watery vaginal discharge, pelvic pain and an adnexal mass. Imaging shows a **sausage-shaped solid or solid-cystic adnexal mass**, often with hydrosalpinx, an enhancing solid component that restricts diffusion, a normal ovary separate from it, and sometimes fluid in the endometrial cavity.
-- Many high-grade serous "ovarian" cancers are now thought to start in the fimbriated tube, so a solid tubal component in an older woman is suspicious until proven otherwise.
 
 ### Yellow nail syndrome
 A rare disorder of lymphatic drainage, usually in middle-aged adults. The triad is **yellow, thickened, slow-growing nails; lymphedema; and recurrent pleural effusions** (often bilateral, exudative or chylous). Bronchiectasis and chronic sinusitis are common companions. On imaging expect bilateral recurrent effusions with lower-lobe bronchiectasis; lymphoscintigraphy shows abnormal lymphatic flow.
@@ -590,7 +589,7 @@ A rare disorder of lymphatic drainage, usually in middle-aged adults. The triad 
 ### Diffuse panbronchiolitis
 An idiopathic inflammatory disease of the respiratory bronchioles, seen mainly in **East Asian adults** (Japan, Korea, China), nearly always with **chronic sinusitis** and a productive cough.
 - **CT:** diffuse centrilobular nodules and branching tree-in-bud opacities, lower-lobe predominant, with bronchiolectasis and air trapping, progressing to bronchiectasis.
-- **Treatment:** long-term low-dose macrolide (erythromycin) therapy, which changed the prognosis dramatically.
+- **Treatment:** long-term low-dose macrolide (erythromycin) therapy.
 - **Differential:** cystic fibrosis and primary ciliary dyskinesia (also sinusitis plus bronchiectasis), infectious bronchiolitis, aspiration.
 
 ### Bronchorrhea: invasive mucinous adenocarcinoma
@@ -600,7 +599,7 @@ Bronchorrhea is coughing up large volumes (more than about 100 mL/day) of watery
 Diabetes is the commonest cause. Mnemonic **POSTCARDS**: pyelonephritis, obstruction, sickle cell disease (and trait), tuberculosis, cirrhosis/alcohol, analgesics (NSAIDs), renal vein thrombosis and transplant rejection, diabetes, systemic vasculitis. On urography or CT urography look for contrast tracking into the papilla (ball-on-tee, lobster claw), a ring shadow around a sloughed papilla, filling defects from sloughed tissue, and blunted calyces; necrotic papillae can calcify. See [[GU - Kidneys]] for the urographic patterns.
 
 ### Pulmonary vein stenosis after AF ablation
-Ablation near the pulmonary vein ostia can scar the veins weeks to months afterward (now uncommon with modern technique). Patients have dyspnea, cough, hemoptysis or recurrent pneumonia in one lobe.
+Ablation near the pulmonary vein ostia can scar the veins weeks to months afterward. Patients have dyspnea, cough, hemoptysis or recurrent pneumonia in one lobe.
 - **CT:** focal narrowing or occlusion of a pulmonary vein near the left atrium, with **interlobular septal thickening, ground glass or consolidation and effusion in the same lobe** (venous congestion or infarction).
 - **V/Q:** a lobar perfusion defect that mimics pulmonary embolism.
 - **Treatment:** balloon venoplasty and stenting.
@@ -625,7 +624,7 @@ Clips in the axilla mean a previous node dissection or sentinel node biopsy. In 
 A subacute pulmonary infarct is a peripheral wedge-shaped opacity whose center is necrotic. On PET it can show a **rim of uptake around a cold center** from the inflammation at the edge. Combined with a wedge shape, a pleural base and a known or likely embolus, this should not be called cancer; infarcts shrink from the outside in over weeks ("melting ice cube"). See [[Thoracic - Pulmonary vascular disease]].
 
 ### Sarcoid causing lobar collapse
-Sarcoid rarely causes atelectasis, but endobronchial granulomas or compressing nodes can collapse one or more lobes or segments. It is a recognized but uncommon presentation; in practice, lobar collapse in an adult still requires bronchoscopy to exclude an endobronchial tumor.
+Sarcoid rarely causes atelectasis, but endobronchial granulomas or compressing nodes can collapse one or more lobes or segments.
 
 ---
 

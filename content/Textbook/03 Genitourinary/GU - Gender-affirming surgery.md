@@ -60,7 +60,6 @@ The **second-line** option, used when there isn't enough genital skin to build a
 > [!pearl] Pearl
 > **The prostate is not removed in vaginoplasty.** On MRI it sits just anterior to the neovagina. It can still develop BPH or cancer; estrogen therapy lowers PSA, so a "normal" PSA is less reassuring.
 
-*Crack the Core does not mention the retained prostate; it is added here because it affects every pelvic MRI and CT in these patients.*
 
 ---
 
@@ -72,6 +71,7 @@ Hysterectomy (often with oophorectomy) is usually done **several months before**
 ### Phalloplasty
 - A neophallus is built from a **free or pedicled flap**. The **radial forearm free flap** is the most common; the anterolateral thigh flap is an alternative.
 - The flap is rolled **"tube within a tube"**: an inner skin tube becomes the neourethra and the outer tube becomes the shaft.
+- **Skin flaps often fail**; the radial forearm flap is probably the most common choice *(CTC p. 444)*
 - The native urethra is lengthened with vascularized **vaginal mucosa** at the time of **vaginectomy** and joined to the flap urethra.
 - Success is judged largely by the ability to **void standing up**; sexual function needs a later prosthesis.
 
@@ -96,6 +96,7 @@ Hysterectomy (often with oophorectomy) is usually done **several months before**
 | Phalloplasty | **Urethral strictures and fistulas** (the most common problems), flap loss, donor-site problems. With older techniques that left the vagina in place, a **fistula between the neourethra and the native vagina** was common |
 | Prosthesis | Infection, erosion, malposition, leak |
 | Any (on hormones) | **DVT / PE**, especially with estrogen |
+| Any | Bleeding, infection, urinary complications such as **urethral stenosis** *(CTC p. 444)* |
 
 > [!pitfall] Pitfall · Crack the Core
 > A post-operative transgender patient with leg swelling or acute dyspnea: hormone therapy is a **thrombosis risk factor**. Think DVT and PE first.

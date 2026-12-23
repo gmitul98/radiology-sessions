@@ -58,6 +58,11 @@ The individual entities are covered in depth in [[MSK - Bone tumors]], [[MSK - B
 > [!pearl] Pearl · Crack the Core
 > **Diffuse metastases on bone scan = superscan:** tracer goes to the bones so avidly that the **kidneys and soft tissues are barely seen**. A metabolic superscan from hyperparathyroidism is the other classic cause.
 
+- **Sickle cell on bone scan:** the auto-infarcted spleen takes up MDP, and bone infarcts give a patchwork of hot and cold foci. *(CTC Vol 1 p. 498)*
+- **Marked persistent skull-suture uptake** on bone scan suggests renal osteodystrophy. *(CTC Vol 1 p. 498)*
+- **Bone island vs prostate metastasis:** both sclerotic on radiograph/CT; the metastasis is very hot on bone scan, the bone island cold or only faintly warm. Osteopoikilosis is also cold, clusters at joints and largely spares the spine and skull. *(CTC Vol 1 p. 501)*
+- Osteopoikilosis inheritance, if forced to choose: **autosomal dominant**. *(CTC p. 97)*
+
 > [!pearl] Pearl · Crack the Core
 > **Multiple small dense spots rather than diffuse density:** **Osteopoikilosis** (bone islands) clusters **around joints and in the epiphyses**; sclerotic metastases are scattered randomly. Osteopoikilosis patients tend to form keloids.
 
@@ -88,6 +93,10 @@ Core Radiology's mnemonic is **GEIChA**:
 > [!pearl|margin] Pearl · Crack the Core
 > **Malignant epiphyseal lesion = clear cell chondrosarcoma.** Also: "chondroblastoma in an adult" is really **clear cell chondrosarcoma**.
 
+- Clear cell chondrosarcoma grows slowly and looks variable (lytic, calcified, lobulated or poorly defined). *(CTC p. 85)*
+- The **metaphysis** grows fastest and has the richest blood supply, so it is favored by **metastases and infection**; most cystic lesions can arise there. The diaphysis hosts the same entities, less often. *(CTC p. 85)*
+- Exception to "over 40 = mets/myeloma": **neuroblastoma metastases** occur in young children. *(CTC p. 84)*
+
 > [!pearl] Pearl · Crack the Core
 > **Age rules for a lucent lesion:** under 30 = EG, ABC, nonossifying fibroma, chondroblastoma, simple bone cyst. Any age = infection. Over 40 = **metastases and myeloma**. If no age is given, use the physes: open = child; closed without degenerative change = young adult; closed with degenerative change = over 40.
 
@@ -108,6 +117,9 @@ An ivory vertebra is a single, uniformly dense vertebral body. Three causes:
 
 > [!pitfall] Pitfall · Crack the Core
 > **Paget tends to be expansile; metastases and lymphoma don't enlarge the vertebra.** On bone scan Paget lights up the **whole vertebra including the posterior elements**.
+
+- Paget appears in the spine either as an **enlarged ivory vertebra** or as a **picture frame vertebra** (sclerotic rim with central lucency, mixed phase). *(CTC p. 101)*
+- Cortical thickening producing a picture frame can also be seen in **osteopetrosis**. *(CTC p. 100)*
 
 <div class="tbl-cap"><b>Table 123.4</b></div>
 
@@ -135,6 +147,16 @@ Core Radiology's mnemonic is **FAMEB**:
 
 > [!pearl] Pearl · Crack the Core
 > **On bone scan, rib hot spots lined up in a vertical row on consecutive ribs = fractures.** Three or more scattered hot spots, especially with lesions outside the ribs, = metastases. Cancer rarely goes **only** to the ribs.
+
+---
+
+## Core Review points
+
+### Epiphyseal equivalents
+- The **patella** is an epiphyseal equivalent; most patellar tumors are benign (chondroblastoma, GCT commonest). Fluid-fluid levels there suggest **ABC**. ([[MSK - Differential diagnosis of common bone lesions - Questions#Question 1|CR Q 1]])
+
+### Subchondral sclerosis
+- Focal **subchondral** sclerosis at the knee = **osteoarthritis**, not a diffuse dense-bone disease. ([[MSK - Differential diagnosis of common bone lesions - Questions#Question 2|CR Q 2]])
 
 ---
 

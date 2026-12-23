@@ -19,7 +19,7 @@ cssclasses: [textbook, sys-vascular]
 [[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - Vascular]] · Index: [[Catalog/CR 08 - Vascular Imaging#Thoracic aorta|Core Rad]] · [[Catalog/CTC2 - Vascular|CTC]] · Questions: [[Vascular - Thoracic aorta - Questions|Question bank (9)]]
 
 > [!summary] If you remember nothing else
-> - **TAA:** ascending **>4 cm**, descending **>3.5 cm**. Always measure on **double-oblique true short-axis** images. Repair ascending **>5.5 cm**, descending **>6 cm**, or growth **>1 cm/yr**; **4.5 cm** for connective tissue disease or bicuspid valve aortopathy.
+> - **TAA:** ascending **>4 cm**, descending **>3.5 cm**. Always measure on **double-oblique true short-axis** images. Repair ascending **>5.5 cm**, descending **>6 cm**, or growth **>1 cm/yr**; **4.5 cm** for connective tissue disease or bicuspid aortopathy needing valve replacement (thresholds differ by book; see §1).
 > - **Annuloaortic ectasia ("tulip bulb")** = Marfan (also Ehlers-Danlos, homocystinuria, osteogenesis imperfecta). **Loeys-Dietz** = very tortuous arteries, hypertelorism, bifid uvula.
 > - **Takayasu = young woman, aorta and its branches, occlusions. GCA = over 50, subclavian/axillary ("armpit") arteries, long smooth stenoses.** Imaging is similar; **age** tells them apart.
 > - **Coarctation:** bicuspid valve in about **75–80%**; **figure 3 sign**, **rib notching of ribs 4–8** (never 1–2). **Pseudocoarctation** = kink with **no gradient, no collaterals, no rib notching**.
@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-vascular]
 *Core Rad p. 549 · CTC pp. 319, 321–322*
 
 ### Definition and measurement
-A **thoracic aortic aneurysm (TAA)** is an **ascending aorta >4 cm** or a **descending thoracic aorta >3.5 cm**. Size can also be indexed to body surface area. By Framingham data, an **ascending aorta >5 cm** and **descending >4 cm** are more than 150% (two standard deviations) of normal and clearly aneurysmal.
+A **thoracic aortic aneurysm (TAA)** is an **ascending aorta >4 cm** or a **descending thoracic aorta >3.5 cm**. Size can also be indexed to body surface area. CTC: aneurysm = **1.5× the expected diameter** (>4 cm ascending and transverse arch, >3.5 cm descending, >3 cm abdominal) *(CTC p. 319)*. By Framingham data, an **ascending aorta >5 cm** and **descending >4 cm** are more than 150% (two standard deviations) of normal and clearly aneurysmal.
 
 **Always measure on double-oblique short-axis reformats** perpendicular to the lumen (true short axis). Axial slices through a tortuous aorta cut it obliquely and overestimate the diameter.
 
@@ -51,10 +51,11 @@ A **thoracic aortic aneurysm (TAA)** is an **ascending aorta >4 cm** or a **desc
 
 ### Causes
 - **Atherosclerosis** causes most TAAs, usually in the **descending** aorta. Almost **one-third** of patients with an atherosclerotic TAA also have an **abdominal aortic aneurysm**.
+- CTC: atherosclerosis is the most common cause **overall**, but **medial degeneration** is the most common cause in the **ascending** aorta *(CTC p. 319)*. *The Cardiac Core Review instead names atherosclerosis as the most common cause of ascending TAA ([[Vascular - Thoracic aorta - Questions#Question 1|CR Q 1]]).*
 - **Connective tissue disorders:** Marfan, Ehlers-Danlos, Loeys-Dietz.
 - **Bicuspid aortic valve** aortopathy.
 - **Vasculitis:** Takayasu, giant cell arteritis, ankylosing spondylitis, relapsing polychondritis.
-- **Cystic medial necrosis.**
+- **Cystic medial necrosis** (CTC: think **Marfan**) *(CTC p. 319)*.
 - **Infectious aortitis** (mycotic, syphilis).
 
 ### Annuloaortic ectasia and the connective tissue disorders
@@ -64,6 +65,7 @@ A **thoracic aortic aneurysm (TAA)** is an **ascending aorta >4 cm** or a **desc
 - **Aneurysm:** starts at the sinuses, then involves the sinotubular junction and finally the annulus. Root dilation causes **aortic regurgitation** and can progress to **dissection or rupture**. Mechanism: loss of elastic fibers in the media stiffens the aorta.
 - **Dissection:** recurrent dissections are common; a **"triple-barreled"** dissection (false channels on both sides of the true lumen) can be seen.
 - **Pulmonary artery root dilation.**
+- Associated valve lesion: **mitral valve prolapse** ([[Vascular - Thoracic aorta - Questions#Question 2|CR Q 2]]).
 
 > [!figure] Figure 68.2
 > ![[CTC2 p321 d1.jpg|520]]
@@ -104,6 +106,8 @@ Rare. More common in **Asian men**, usually involves the **right sinus**, and ca
 - **Ascending TAA >5.5 cm**, **descending TAA >6 cm**.
 - **Lower threshold of 4.5 cm** for connective tissue disorders and for bicuspid valve aortopathy when the valve itself needs replacing.
 - **Growth >1 cm per year** (or >5 mm in 6 months), regardless of size.
+
+*Thresholds differ by book. CTC: repair chest aneurysms at **6 cm** (**5.5 cm** with collagen vascular disease; Marfan roots typically around 5.5 cm) (CTC pp. 319, 321). Cardiac Core Review: prophylactic surgery in adult Marfan at **>5.0 cm** ([[Vascular - Thoracic aorta - Questions#Question 9|CR Q 9]]). Core Radiology: 4.5 cm.*
 
 **Complications of open or endovascular repair:** rupture, dissection, infection, endoleak, and **paraplegia from occluding the artery of Adamkiewicz**.
 
@@ -156,9 +160,9 @@ All vasculitides look about the same (wall thickening, stenosis or occlusion, di
 > Takayasu arteritis: sagittal CT (left), axial CT (middle, arrow), and coronal image (right) show circumferential wall thickening of the aorta. <span class="fig-src">Crack the Core, p. 335</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"The pulseless disease."** **Asian** patient or vasculitis **of the aorta itself** → Takayasu. The disease is classified into five types by which segments are involved; the widespread pattern (arch branches plus the descending and abdominal aorta) is the most common.
+> **"The pulseless disease."** **Asian** patient or vasculitis **of the aorta itself** → Takayasu. The disease is classified into five types by which segments are involved; CTC names **type 3 (arch plus abdominal aorta)** as the most common.
 
-*CTC says "type 3, arch plus abdominal aorta" is the most common. In the standard (Numano) classification, type V, the widespread combined pattern, is the most common; type III is the descending thoracic plus abdominal aorta and renals.*
+*Books differ: in the standard (Numano) classification, type V, the widespread combined pattern, is the most common; type III is the descending thoracic plus abdominal aorta and renals.*
 
 Crack the Core's "location strategy" drawing (central = Takayasu, mid-clavicle = thoracic outlet, armpit = GCA) and the other vasculitides are in [[Vascular - Upper extremity vessels#5. Vasculitis overview (CTC)|Upper extremity vessels]].
 
@@ -254,6 +258,7 @@ A **stenosis or occlusion of the proximal subclavian artery** (before the verteb
 - **Clinical:** vertebrobasilar insufficiency or **syncope brought on by exercising the arm**. Sometimes arm ischemia (cool hand, even fingertip necrosis).
 - **Diagnosis:** catheter angiography is best: early images show the subclavian lesion, later images show **retrograde vertebral filling** of the distal subclavian. But angiography is usually saved for treatment; **CTA or MRA** readily show the stenosis.
 - **Treatment:** angioplasty/stent or surgical bypass.
+- Whether arm exercise causes cerebral symptoms depends on intracranial collaterals (**PCOMs**) *(CTC Vol 1 p. 129)*.
 
 > [!figure] Figure 68.10
 > ![[CTC1 p129 d1.jpg|520]]
@@ -298,7 +303,7 @@ Normally the **right anterior cardinal vein** becomes the SVC and the left one r
 > [!figure|panels] Figure 68.12
 > ![[CR p554 fig1.jpg|520]] ![[CR p554 fig2.jpg|520]]
 >
-> Duplicated SVC: Axial CTA (top image) shows a vessel with mixing of contrast (yellow arrow) to the left of the aortic arch. The sagittal oblique reformat (bottom image) shows it draining into the coronary sinus (red arrow), consistent with a persistent left SVC in a patient with a normal right SVC. <span class="fig-src">Core Radiology, p. 554</span>
+> Duplicated SVC: Axial CTA (top image) shows a vessel with mixing of contrast (yellow arrow) to the left of the aortic arch. The coronal oblique reformat (bottom image) shows it draining into the coronary sinus (red arrow), consistent with a persistent left SVC in a patient with a normal right SVC. <span class="fig-src">Core Radiology, p. 554</span>
 
 > [!figure] Figure 68.13
 > ![[CR p554 fig3.jpg|520]]
@@ -324,10 +329,26 @@ Normally the **right anterior cardinal vein** becomes the SVC and the left one r
 
 ---
 
+## Core Review points
+
+### Aneurysm and Marfan
+- After **Bentall** root replacement in Marfan, the reimplanted **coronary buttons** can become aneurysmal. ([[Vascular - Thoracic aorta - Questions#Question 5|CR Q 5]])
+
+### Aortic thrombus
+- Mural thrombus in the thoracic aorta causing distal emboli: **medical anticoagulation**, not surgical or endovascular thrombectomy. ([[Vascular - Thoracic aorta - Questions#Question 6|CR Q 6]])
+
+### SVC obstruction
+- **Endovascular stenting** is now first-line treatment for SVC obstruction. ([[Vascular - Thoracic aorta - Questions#Question 7|CR Q 7]])
+
+### Pulmonary artery vasculitis
+- Pulmonary artery wall thickening and enhancement: **Takayasu** (usually <40) or **GCA** (>50); both large-vessel vasculitides can involve the pulmonary arteries. ([[Vascular - Thoracic aorta - Questions#Question 8|CR Q 8]])
+
+---
+
 ## 6. Practice cases
 
 > [!question]- A tall young man with a dislocated lens has a dilated aortic root with loss of the sinotubular junction.
-> **Marfan syndrome with annuloaortic ectasia** ("tulip bulb"). Repair threshold is lower (about 4.5–5 cm), and watch for dissection and aortic regurgitation.
+> **Marfan syndrome with annuloaortic ectasia** ("tulip bulb"). Repair threshold is lower (4.5–5.5 cm depending on the source; see §1), and watch for dissection and aortic regurgitation.
 
 > [!question]- A 25-year-old woman with fever, weight loss, and weak arm pulses has smooth wall thickening of the aorta with occlusion of the left subclavian.
 > **Takayasu arteritis.** Treat with steroids; delay any angioplasty until the inflammation (ESR) settles.

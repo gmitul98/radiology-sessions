@@ -95,6 +95,9 @@ PSIR acquires a reference phase image in the heartbeat after the magnitude image
 > [!pearl|margin] Pearl · Crack the Core
 > **Diastolic dysfunction → echo; systolic dysfunction → cardiac MRI.**
 
+- **VENC planes:** a flow void on one side of a valve suggests stenosis or regurgitation; use planes **orthogonal** to the valve to see the jet and a plane **through** the valve to see leaflet morphology *(CTC p. 124)*.
+- CTC draws the aliased pixels as **white** in a black jet; Core Radiology's example shows **black** pixels in a white jet. Either way the wrong-color center is aliasing *(CTC p. 124)*.
+
 ---
 
 ## 3. Perfusion, delayed enhancement, flow, and tagging
@@ -193,7 +196,7 @@ Ischemic LGE may stay subendocardial or extend across the full wall. **Transmura
 > [!figure] Figure 59.12
 > ![[CR p518 fig2.jpg|520]]
 >
-> Transmural delayed enhancement due to infarct: delayed contrast-enhanced short-axis MRI shows transmural LGE (arrows) through the full thickness of the anterior wall, septum, and inferior wall, consistent with transmural infarction in the LAD territory. *(The book's caption says "inferior wall" but calls it LAD. Inferior-wall involvement fits LAD only when a large "wraparound" LAD supplies the inferior apex; an isolated inferior-wall infarct would usually be RCA.)* <span class="fig-src">Core Radiology, p. 518</span>
+> Transmural delayed enhancement due to infarct: delayed contrast-enhanced short-axis MRI shows transmural LGE (arrows) through the full thickness of the anterior wall, septum, and inferior wall, consistent with transmural infarction in the LAD territory. *(Inferior-wall involvement fits the LAD only with a "wraparound" LAD supplying the inferior apex.)* <span class="fig-src">Core Radiology, p. 518</span>
 
 ---
 
@@ -242,10 +245,10 @@ LGE that **does not follow a vascular territory is not ischemic**.
 ### Circumferential subendocardial LGE (non-ischemic)
 - **Amyloidosis:** extracellular protein deposition thickens both ventricles and gives **diffuse subendocardial LGE**.
 - **Cardiac transplant:** circumferential subendocardial LGE that correlates with fibrosis.
-- **Hypereosinophilic syndrome (Loeffler endocarditis):** endomyocardial fibrosis with subendocardial LGE that can be circumferential. It **favors the apex** and comes with **biventricular thrombi**.
+- **Hypereosinophilic syndrome (Loeffler endocarditis):** endomyocardial fibrosis with subendocardial LGE that can be circumferential. It **favors the apex** and comes with **biventricular thrombi**. CTC: a **long TI** helps show the thrombus *(CTC p. 140)*.
 
 > [!pearl] Pearl · Crack the Core
-> **Amyloid buzzword: "difficult to suppress the myocardium."** Gadolinium builds up in the amyloid-filled myocardium, so on the TI scout the **myocardium nulls at the same time as or before the blood pool**. At the usual TI the blood pool can look darker than the myocardium. CTC phrases this as "a long TI is needed (about 350 ms vs ~200 ms)."
+> **Amyloid buzzword: "difficult to suppress the myocardium."** Gadolinium builds up in the amyloid-filled myocardium, so on the TI scout the **myocardium nulls at the same time as or before the blood pool**. At the usual TI the blood pool can look darker than the myocardium. CTC phrases this as "a long TI is needed (about 350 ms vs ~200 ms)," with the TI so long the blood pool can look darker than myocardium. *The two descriptions conflict on TI direction (early myocardial nulling vs "long TI"); for the exam, know the buzzword "difficult to suppress the myocardium."* CTC adds that amyloid LGE **can also be transmural** *(CTC pp. 140–141)*.
 
 > [!figure] Figure 59.17
 > ![[CTC1 p141 d4 crop.jpg|520]]
@@ -280,6 +283,39 @@ LGE that **does not follow a vascular territory is not ischemic**.
 
 > [!pearl] Pearl · Crack the Core
 > **Takotsubo cardiomyopathy has NO delayed enhancement**, despite looking like an MI clinically. **Constrictive pericarditis also has no abnormal myocardial LGE**, which helps separate it from restrictive cardiomyopathy.
+
+## Core Review points
+
+### Sequences and physics
+- **Double IR** exists to null flowing blood ([[Cardiac - Cardiac MRI - Questions#Question 1|CR Q 1]])
+- **bSSFP** contrast ≈ T2/T1, so a bright lesion on cine isn't characterized; gradient echo → **metal artifact** ([[Cardiac - Cardiac MRI - Questions#Question 3|CR Q 3]])
+- bSSFP steady state: **TR shorter than tissue T2**, so transverse magnetization persists between pulses ([[Cardiac - Cardiac MRI - Questions#Question 8|CR Q 8]])
+- **SPAMM tagging** is the reference method for **strain and torsion** ([[Cardiac - Cardiac MRI - Questions#Question 20|CR Q 20]])
+- **T2\*** quantifies myocardial iron; ferritin and liver iron don't predict it, and cardiac iron clears more slowly ([[Cardiac - Cardiac MRI - Questions#Question 19|CR Q 19]])
+- **Curved planar reformat** can create a **pseudostenosis** from a bad centerline or motion ([[Cardiac - Cardiac MRI - Questions#Question 4|CR Q 4]])
+- Ideal CTA bolus = **immediate plateau** of peak enhancement for the whole scan ([[Cardiac - Cardiac MRI - Questions#Question 6|CR Q 6]])
+
+### Phase contrast
+- Phase contrast uses a **bipolar gradient**; phase ∝ velocity. Used for **stenosis peak velocity** and **regurgitant fraction** ([[Cardiac - Cardiac MRI - Questions#Question 2|CR Q 2]])
+- Output = **magnitude image + phase (velocity) map**; aliasing when phase shift passes **180°** → raise VENC ([[Cardiac - Cardiac MRI - Questions#Question 9|CR Q 9]]) ([[Cardiac - Cardiac MRI - Questions#Question 10|CR Q 10]])
+
+### Delayed enhancement and TI
+- **TI too short** → infarct dark, myocardium bright; **too long** → both bright ([[Cardiac - Cardiac MRI - Questions#Question 5|CR Q 5]])
+- Later after gadolinium, myocardial T1 lengthens → **increase TI** ([[Cardiac - Cardiac MRI - Questions#Question 14|CR Q 14]])
+- LGE mechanism: **ruptured myocyte membranes** let gadolinium into and trap it in cells ([[Cardiac - Cardiac MRI - Questions#Question 7|CR Q 7]])
+- **Amyloid:** poor myocardial nulling plus diffuse subendocardial/transmural LGE ([[Cardiac - Cardiac MRI - Questions#Question 22|CR Q 22]])
+
+### Function and planes
+- **LV mass = (epicardial − endocardial volume) × 1.05 g/mL** ([[Cardiac - Cardiac MRI - Questions#Question 11|CR Q 11]])
+- LV dilated **>5.5 cm**; DCM may show midwall, subendocardial, or no LGE ([[Cardiac - Cardiac MRI - Questions#Question 12|CR Q 12]])
+- **Short axis** is prescribed parallel to the mitral valve, perpendicular to the septum ([[Cardiac - Cardiac MRI - Questions#Question 13|CR Q 13]])
+- **4-chamber** view best shows the **mitral and tricuspid valves** ([[Cardiac - Cardiac MRI - Questions#Question 23|CR Q 23]])
+- **Adenosine** stress dose: **140 μg/kg/min** ([[Cardiac - Cardiac MRI - Questions#Question 15|CR Q 15]])
+
+### Inflammatory and infiltrative disease
+- **Myocarditis:** subepicardial LGE after viral illness; most recover except **giant-cell**. **Lake Louise:** T2 edema, early enhancement, LGE — **2 of 3** ([[Cardiac - Cardiac MRI - Questions#Question 16|CR Q 16]]) ([[Cardiac - Cardiac MRI - Questions#Question 18|CR Q 18]])
+- **Loeffler endomyocarditis:** eosinophilia, biventricular subendocardial LGE, normal nulling elsewhere, **apical thrombi** ([[Cardiac - Cardiac MRI - Questions#Question 17|CR Q 17]])
+- **Chagas:** conduction abnormalities precede DCM; megacolon/megaesophagus extracardiac ([[Cardiac - Cardiac MRI - Questions#Question 21|CR Q 21]])
 
 ---
 

@@ -104,6 +104,8 @@ The pattern of SAH gives a clue to the location of the ruptured aneurysm. Two ca
 | **Perimesencephalic / interpeduncular cistern** | **Basilar tip** aneurysm (high morbidity) *or* benign perimesencephalic SAH | ~5% |
 | **4th ventricle, posterior fossa** | **PICA** aneurysm | — |
 
+- CTC's version: P-comm bleeds fill the **ipsilateral basal cistern**; basilar tip and PICA aneurysms can also present as mainly **intraventricular** blood *(CTC p. 231)*.
+
 Crack the Core gives slightly different percentages (A-comm/ACA ~35%, ICA/P-comm junction ~30%, basilar tip ~3%, PICA ~2%); the ranking is the same.
 
 > [!figure] Figure 87.3
@@ -190,7 +192,7 @@ Iron overload of the **pial membranes** from **chronic or repeated** subarachnoi
 ### Perimesencephalic subarachnoid hemorrhage
 A pattern of non-traumatic SAH that is probably **venous** in origin and has a **benign prognosis**. The presentation (thunderclap headache) is the same as an aneurysm, but patients usually recover without deficits; some get mild to moderate vasospasm.
 
-**The pattern that predicts no aneurysm:** blood **centered directly in front of the brainstem** in the **interpeduncular or prepontine cistern**. It may extend into the suprasellar, crural, ambient, or quadrigeminal cisterns or the cisterna magna. Some criteria also allow blood in the posterior suprasellar cistern, the medial Sylvian fissures or anterior interhemispheric fissure, and a little intraventricular blood. It should **not** fill the lateral Sylvian fissures or interhemispheric fissure.
+**The pattern that predicts no aneurysm:** blood **centered directly in front of the brainstem** in the **interpeduncular or prepontine cistern**. It may extend into the suprasellar, crural, ambient, or quadrigeminal cisterns or the cisterna magna. Some criteria also allow blood in the posterior suprasellar cistern, the medial Sylvian fissures or anterior interhemispheric fissure, and a little intraventricular blood. It should **not** fill the lateral Sylvian fissures or the whole anterior interhemispheric fissure.
 
 Because the pattern is reliable, the workup can be **less aggressive**: CTA alone, or a single catheter angiogram without follow-up.
 
@@ -226,6 +228,7 @@ A cause of **non-traumatic, nonaneurysmal SAH and ischemia**. It also presents w
 
 ### What they are
 A saccular (**berry**) aneurysm is a rounded focal outpouching of the arterial wall, **usually at a branch point of the circle of Willis**. The dome **points in the direction of blood flow** coming into that branch point. They are seen almost only in **adults**, slightly more in **women**, and come from hemodynamic stress plus acquired degeneration of the wall.
+- CTC frames the substrate as a **congenital deficiency of the internal elastic lamina and media at branch points**; most are idiopathic, and the **A-comm is the single most common site** *(CTC p. 230)*.
 
 **Size categories:** small **<1 cm**, medium **1–2.5 cm**, giant **>2.5 cm**. The bigger the aneurysm, the higher the rupture risk.
 
@@ -318,6 +321,16 @@ Traumatic aneurysms are usually **pseudoaneurysms**, lacking the three normal wa
 | Location | **Branch points**, circle of Willis | **Vertebrobasilar** | **Distal**, usually MCA | **Distal**, near fracture | Supraclinoid ICA, non-branch |
 | Cause | Hemodynamic stress, wall degeneration | Atherosclerosis, dissection | Septic emboli (endocarditis) | Penetrating or blunt trauma | Wall dissection |
 | Treatment clue | Narrow neck → coils | Hard (no neck, perforators) | Fragile, high rupture risk | Narrowing proximal | Angio often negative |
+
+---
+
+## Core Review points
+
+### RCVS
+- **RCVS:** multifocal segmental narrowing out of proportion to a small **convexity SAH**; symptoms and imaging **resolve within ~3 months**; triggers include postpartum state and vasoactive drugs. ([[Neuro - Subarachnoid hemorrhage and aneurysms - Questions#Question 1|CR Q 1]])
+
+### MRA artifacts
+- **TOF signal loss** where a vessel runs **in the imaging plane** (horizontal V3–V4, basilar) = **in-plane saturation**, not stenosis. ([[Neuro - Subarachnoid hemorrhage and aneurysms - Questions#Question 5|CR Q 5]])
 
 ---
 

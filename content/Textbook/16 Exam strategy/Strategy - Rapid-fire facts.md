@@ -16,9 +16,9 @@ cssclasses: [textbook, sys-physics]
 [[Core Curriculum Home|Curriculum home]]
 
 > [!summary] If you remember nothing else
-> - **Numbers that keep appearing:** pyloric muscle 3 mm or more and channel 15–17 mm; nuchal translucency 3 mm or more at 11–14 weeks; ICA PSV 125 and 230 cm/s; post-TIPS gradient under 12 mm Hg; RBC scan 0.1 vs angiography 1 mL/min; BI-RADS 3 at 2% or less and 5 at 95% or more; T-score -2.5.
+> - **Numbers that keep appearing:** pyloric muscle 3 mm or more and channel 15–17 mm (CTC: 4 mm and 14 mm); nuchal translucency 3 mm or more at 11–14 weeks; ICA PSV 125 and 230 cm/s; post-TIPS gradient under 12 mm Hg; RBC scan 0.1 vs angiography 1 mL/min; BI-RADS 3 at 2% or less and 5 at 95% or more; T-score -2.5.
 > - **Safety numbers:** major spill over 100 mCi (Tc-99m, Tl-201), over 10 mCi (In-111, Ga-67), over 1 mCi (I-131); public 100 mrem/yr; worker 5 rem/yr whole body, 50 rem/yr to any organ, skin or extremity; pregnancy 0.5 rem; Mo-99 under 0.15 microCi per mCi Tc-99m.
-> - **Several book "facts" are wrong or dated and are corrected here:** BPH arises in the transition zone, not the central zone; Senning and Mustard are atrial switches; McMurray tests the meniscus; meningioma is the commonest primary intracranial tumor; Takayasu type V is the commonest; PTU is a first-trimester drug.
+> - **Several book "facts" are wrong or dated and are corrected here:** BPH arises in the transition zone, not the central zone; Senning and Mustard are atrial switches; McMurray tests the meniscus; meningioma is the commonest primary intracranial tumor; PTU is a first-trimester drug. (Takayasu: CTC says type 3 is commonest; Numano series favor type V.)
 
 > [!contents] In this chapter
 > - [[#1. Pediatrics|1. Pediatrics]]
@@ -34,8 +34,8 @@ cssclasses: [textbook, sys-physics]
 > - [[#11. Facts the vault had not covered|11. Facts the vault had not covered]]
 > - [[#12. Practice cases|12. Practice cases]]
 
-> [!pitfall] Pitfall · Crack the Core
-> "Most common" facts change as practice changes (paraduodenal vs post-bypass hernias, In-111 octreotide vs Ga-68 DOTATATE). When the book's answer and current practice differ, both are given.
+> [!pitfall] Pitfall
+> A few of the book's one-liners are outdated or misprinted (for example In-111 octreotide vs Ga-68 DOTATATE). Where the book is clearly wrong, a short *(corrected)* note follows the fact.
 
 ---
 
@@ -53,17 +53,17 @@ cssclasses: [textbook, sys-physics]
 | Thymic rebound follows stress such as chemotherapy and can be FDG-avid. | [[Nucs - PET-CT]] |
 | Lymphoma is the commonest mediastinal mass in children over about 10; a calcified anterior mass is treated lymphoma or a thymic lesion. | [[Thoracic - Mediastinum]] |
 | Neuroblastoma is the commonest posterior mediastinal mass under 2; thoracic primaries do better than abdominal ones. | [[Peds - Pediatric chest]] |
-| Pyloric stenosis presents between about 3 weeks and 3 months, not at birth. <br>*Correction: Numbers: the book uses 4 mm wall and 14 mm length. Most current references call a single muscle wall of 3 mm or more and a channel of 15–17 mm or more abnormal.* | [[Peds - Pediatric gastrointestinal]] |
+| Pyloric stenosis presents between about 3 weeks and 3 months, not at birth. <br>*Books differ: CTC uses a 4 mm single wall and 14 mm length (CTC p. 573); Core Radiology uses wall >3 mm and channel >15 mm, age 2–12 weeks (Core Rad p. 1125).* | [[Peds - Pediatric gastrointestinal]] |
 | Annular pancreas: duodenal obstruction in a child, pancreatitis in an adult. | [[Peds - Pediatric gastrointestinal]] |
 | After about age 4, the commonest cause of pediatric small-bowel obstruction is appendicitis. | [[GI - Small bowel]] |
 | Ileocolic intussusception between 3 months and 3 years is usually idiopathic; outside that window look for a lead point. | [[Peds - Pediatric gastrointestinal]] |
 | Gastroschisis sits right of the cord insertion and rarely has other anomalies; omphalocele has many. | [[OB - Second and third trimesters]] |
-| Physiologic midgut herniation is normal in the first trimester and should be back by about 12 weeks. <br>*Correction: The book says 6–8 weeks; herniation is normal until roughly 11–12 weeks.* | [[OB - Second and third trimesters]] |
+| Physiologic midgut herniation is normal in the first trimester and should be back by about 12 weeks. <br>*(corrected) The book says 6–8 weeks; herniation is normal until roughly 11–12 weeks.* | [[OB - Second and third trimesters]] |
 | AFP rises with hepatoblastoma; infantile hepatic hemangioma raises VEGF, not AFP. | [[Peds - Pediatric gastrointestinal]] |
 | Trauma (handlebar or seatbelt) is the classic cause of pancreatitis in a child. | [[GI - Pancreas]] |
 | Weigert-Meyer: in a duplex kidney the upper-pole ureter inserts inferior and medial (and can end in a ureterocele); the lower pole refluxes. | [[GU - Ureter]] |
 | Sacrococcygeal teratoma is the commonest tumor of the fetus and newborn. | [[OB - Second and third trimesters]] |
-| Henoch-Schonlein purpura can cause marked scrotal edema; torsion of a testicular appendage is the usual cause of acute scrotal pain at 7–14. <br>*Correction: The book calls HSP the commonest cause of idiopathic scrotal edema; acute idiopathic scrotal edema is a separate diagnosis of exclusion, and HSP is one recognized cause of scrotal swelling.* | [[GU - Scrotum and testicle]] |
+| Henoch-Schonlein purpura can cause marked scrotal edema; torsion of a testicular appendage is the usual cause of acute scrotal pain at 7–14. <br>*(corrected) The book calls HSP the commonest cause of idiopathic scrotal edema; acute idiopathic scrotal edema is a separate diagnosis of exclusion, and HSP is one recognized cause of scrotal swelling.* | [[GU - Scrotum and testicle]] |
 | Testicular torsion results from the bell-clapper deformity. | [[GU - Scrotum and testicle]] |
 | SCFE is a Salter-Harris I injury. | [[Peds - Pediatric musculoskeletal]] |
 | Physiologic periosteal reaction appears around 1–6 months, not at birth. | [[Peds - Pediatric musculoskeletal]] |
@@ -95,16 +95,16 @@ cssclasses: [textbook, sys-physics]
 | Abscesses point to Crohn rather than UC. | [[GI - Large bowel]] |
 | Mesenteric nodes are common in active UC; nodes over 1 cm in Crohn raise concern for lymphoma or cancer. | [[GI - Small bowel]] |
 | Diverticulosis with enlarged nodes may be cancer: recommend colonoscopy. | [[GI - Large bowel]] |
-| Left paraduodenal hernia is the classic commonest congenital internal hernia. <br>*Correction: In practice, transmesenteric and Roux-en-Y-related hernias are now more common than congenital paraduodenal hernias.* | [[GI - Small bowel]] |
+| Left paraduodenal hernia is the classic commonest congenital internal hernia. | [[GI - Small bowel]] |
 | The rectovesical / rectouterine pouch is the commonest site of peritoneal implants. | [[GI - Mesentery, peritoneum, and omentum]] |
 | Injury to the bare area of the liver can bleed into the retroperitoneum. | [[GI - Liver]] |
 | PSC is linked to UC; PBC spares the extrahepatic ducts and is anti-mitochondrial antibody positive. | [[GI - Biliary imaging]] |
-| Mirizzi syndrome: a cystic duct or neck stone compresses the common hepatic duct; associated with gallbladder cancer. | [[GI - Biliary imaging]] |
-| Most benign bile duct strictures are iatrogenic, usually from laparoscopic cholecystectomy, and are first treated endoscopically. <br>*Correction: The book says dilation; first-line endoscopic therapy is usually balloon dilation plus multiple plastic stents, with hepaticojejunostomy for failures or complete transection.* | [[GI - Biliary imaging]] |
+| Mirizzi syndrome: a cystic duct or neck stone compresses the common hepatic duct; about 5× gallbladder cancer risk *(CTC p. 574)*. | [[GI - Biliary imaging]] |
+| Most benign bile duct strictures are iatrogenic, usually from laparoscopic cholecystectomy, and are first treated with endoscopic dilation. | [[GI - Biliary imaging]] |
 | Dorsal pancreatic agenesis goes with diabetes and polysplenia. | [[Peds - Pediatric gastrointestinal]] |
 | Hereditary and tropical pancreatitis start young and raise cancer risk. | [[GI - Pancreas]] |
 | Splenic artery aneurysms are more common in women and rupture more in pregnancy. | [[IR - Arterial interventions]] |
-| Insulinoma is the classic commonest functioning islet cell tumor; gastrinoma is the classic one in MEN1. <br>*Correction: In MEN1, nonfunctioning pancreatic NETs are now recognized as the most common pancreatic tumor overall; gastrinoma is the most common functioning one.* | [[GI - Pancreas]] |
+| Insulinoma is the classic commonest functioning islet cell tumor; gastrinoma is the classic one in MEN1. | [[GI - Pancreas]] |
 | On T2, normal liver is brighter than muscle; liver darker than muscle suggests iron. | [[GI - Liver]] |
 | Chemotherapy is a classic cause of hepatic steatosis. | [[GI - Liver]] |
 | Persistent small-bowel intussusception: adult = mucosal tumor lead point; child = lymphoid hyperplasia after a viral illness. | [[#11. Facts the vault had not covered\|§11 below]] |
@@ -136,7 +136,7 @@ cssclasses: [textbook, sys-physics]
 | Arcuate uterus is a normal variant without added infertility risk. | [[GU - Uterus]] |
 | T2-brighter fibroids respond better to embolization; hyaline degeneration is the commonest type. | [[GU - Uterus]] |
 | Adenomyosis favors the posterior wall and spares the cervix. | [[GU - Uterus]] |
-| Lynch syndrome (HNPCC) carries a high lifetime endometrial cancer risk; tamoxifen raises the risk of endometrial cancer and polyps. | [[GU - Uterus]] |
+| Lynch syndrome (HNPCC) carries a high (CTC: 30–50×) endometrial cancer risk; tamoxifen raises the risk of endometrial cancer and polyps. | [[GU - Uterus]] |
 | Cervical cancer: no parametrial invasion (up to IIA) is surgical; parametrial invasion (IIB) gets chemoradiation. | [[GU - Uterus]] |
 | Adult vaginal cancer is usually squamous; vaginal rhabdomyosarcoma is a disease of young children. | [[GU - Female genitourinary system]] |
 | Premenopausal ovaries can be FDG-avid depending on cycle phase; a hot postmenopausal ovary is abnormal. | [[GU - Ovaries and adnexa]] |
@@ -144,12 +144,12 @@ cssclasses: [textbook, sys-physics]
 | Postpartum fever can come from ovarian vein thrombophlebitis. | [[OB - Second and third trimesters]] |
 | After finding an endometrioma, search for deep implants and for a cesarean scar implant. | [[GU - Ovaries and adnexa]] |
 | Endometrial carcinoma is the commonest gynecologic malignancy in the US. | [[GU - Uterus]] |
-| Membrane disruption early in pregnancy predisposes to amniotic bands. | [[OB - Second and third trimesters]] |
+| Membrane disruption early in pregnancy (before about 10 weeks) predisposes to amniotic bands. | [[OB - Second and third trimesters]] |
 | The double bleb (yolk sac and amnion) is the earliest view of the embryo; a subchorionic hematoma over two-thirds of the sac circumference doubles pregnancy-loss risk. | [[OB - First trimester pregnancy]] |
-| BPD at the thalami, outer edge of near skull to inner edge of far skull; AC at the umbilical-left portal vein junction, skin edge; femur length excludes the epiphyses; AC is the first measurement to lag in asymmetric IUGR. | [[OB - Second and third trimesters]] |
-| Umbilical artery S/D ratio above 3 in the third trimester suggests placental insufficiency (preeclampsia, IUGR). <br>*Correction: The book gives 34 weeks; the commonly used cutoff is an S/D over 3 after about 30 weeks.* | [[OB - Second and third trimesters]] |
+| BPD at the thalami, outer edge of near skull to inner edge of far skull; AC at the umbilical-left portal vein junction, skin edge; femur length excludes the epiphyses; AC is the first measurement to lag in asymmetric IUGR. <br>*Books differ: CTC p. 575 says the AC excludes the subcutaneous tissue; standard technique traces the outer skin edge.* | [[OB - Second and third trimesters]] |
+| Umbilical artery S/D ratio above 3 in the third trimester (CTC: at 34 weeks) suggests placental insufficiency (preeclampsia, IUGR). | [[OB - Second and third trimesters]] |
 | An overdistended bladder can mimic placenta previa. | [[OB - Second and third trimesters]] |
-| Nuchal translucency of 3 mm or more raises aneuploidy risk. <br>*Correction: The book says 9–12 weeks; NT is measured at 11–14 weeks (CRL about 45–84 mm).* | [[OB - Second and third trimesters]] |
+| Nuchal translucency of 3 mm or more raises aneuploidy risk. <br>*(corrected) The book says 9–12 weeks; NT is measured at 11–14 weeks (CRL about 45–84 mm).* | [[OB - Second and third trimesters]] |
 | The lemon sign fades after about 24 weeks. | [[Strategy - Rapid-fire facts]] |
 | Aqueductal stenosis is the commonest cause of obstructive hydrocephalus in a neonate. | [[Peds - Pediatric neuroimaging]] |
 
@@ -158,9 +158,9 @@ cssclasses: [textbook, sys-physics]
 | Fact | Review in |
 | --- | --- |
 | Penile fracture = tear of the tunica albuginea around a corpus cavernosum. | [[GU - Male genitourinary system]] |
-| Prostate cancer arises mostly in the peripheral zone and is ADC dark; BPH arises in the transition zone. <br>*Correction: The book says BPH nodules are in the central zone; BPH arises in the transition zone (the central gland on older terminology).* | [[GU - MRI of the prostate]] |
+| Prostate cancer arises mostly in the peripheral zone and is ADC dark; BPH arises in the transition zone. <br>*(corrected) The book says BPH nodules are in the central zone; BPH arises in the transition zone (the central gland on older terminology).* | [[GU - MRI of the prostate]] |
 | Prostatic utricle cysts go with hypospadias; seminal vesicle cysts go with ipsilateral renal agenesis and ectopic ureter. | [[Peds - Pediatric genitourinary]] |
-| Cryptorchidism raises cancer risk in both testes; orchiopexy helps surveillance more than it lowers risk. Undescended testes are commoner in preterm boys. <br>*Correction: Early orchiopexy (before puberty) appears to lower the risk somewhat, but it never returns to normal.* | [[GU - Scrotum and testicle]] |
+| Cryptorchidism raises cancer risk in both testes; orchiopexy helps surveillance more than it lowers risk. Undescended testes are commoner in preterm boys. | [[GU - Scrotum and testicle]] |
 | Testicular lymphoma can relapse behind the blood-testis barrier in immunosuppressed or treated patients. | [[GU - Scrotum and testicle]] |
 | Varicocele is the commonest correctable cause of male infertility. | [[IR - Venous interventions]] |
 
@@ -180,21 +180,21 @@ cssclasses: [textbook, sys-physics]
 | In AIDS, bacterial pneumonia (S. pneumoniae) is commonest overall; PCP is the commonest opportunistic infection. | [[Thoracic - Pulmonary infection]] |
 | Aspergilloma lives in a cavity in an otherwise normal host; angioinvasive aspergillosis needs immunosuppression. | [[Thoracic - Pulmonary infection]] |
 | AIDS + bilateral ground glass + thin cysts + pneumothorax = PCP. | [[Thoracic - Pulmonary infection]] |
-| Lung screening CT should be reconstructed at 2.5 mm or thinner (1 mm or less preferred). | [[Thoracic - Lung cancer]] |
+| Lung screening CT should be reconstructed at 2.5 mm or thinner (CTC: 1.5 mm or thinner preferred). | [[Thoracic - Lung cancer]] |
 | Prevascular (3A) and AP window (5/6) nodes cannot be reached by cervical mediastinoscopy. | [[Thoracic - Lung cancer]] |
 | Fleischner nodule rules do not apply to known cancer, immunosuppression, or patients under 35. | [[Thoracic - Lung cancer]] |
 | Echinococcus: liver first, lung second. | [[GI - Liver]] |
-| Eccentric calcification in a nodule is suspicious; a part-solid nodule is the most worrisome morphology. | [[Thoracic - Lung cancer]] |
+| Eccentric calcification in a nodule is suspicious; a part-solid nodule is the most worrisome morphology. The commonest early presentation of lung cancer is a solitary nodule, often right upper lobe *(CTC p. 576)*. | [[Thoracic - Lung cancer]] |
 | Lung cancer in UIP/fibrosis tends to arise in the lower lobes. | [[Thoracic - Diffuse lung disease]] |
-| Stage IIIB/IIIC (N3: contralateral mediastinal or any supraclavicular/scalene nodes) is generally unresectable. <br>*Correction: The book lumps 'tumor in different lobes' into IIIB. In TNM-8, a separate nodule in another ipsilateral lobe is T4 and a nodule in the contralateral lung is M1a.* | [[Thoracic - Lung cancer]] |
+| Stage IIIB/IIIC (N3: contralateral mediastinal or any supraclavicular/scalene nodes) is generally unresectable. <br>*(corrected) The book lumps 'tumor in different lobes' into IIIB. In TNM-8, a separate nodule in another ipsilateral lobe is T4 and a nodule in the contralateral lung is M1a.* | [[Thoracic - Lung cancer]] |
 | Unilateral lymphangitic carcinomatosis is usually from a bronchogenic cancer. | [[Thoracic - Patterns of lung disease]] |
-| Asbestos disease appears after a long latency (20 years or more). Benign effusion is the earliest pleural finding; plaques are the commonest, and they spare the costophrenic angles and apices. <br>*Correction: The book calls effusion the earliest and most common finding; plaques are the most common manifestation.* | [[Thoracic - Pleura]] |
+| Asbestos disease appears after a long latency (20 years or more). Benign effusion is the earliest pleural finding; plaques are the commonest, and they spare the costophrenic angles and apices. <br>*(corrected) The book calls effusion the earliest and most common finding; plaques are the most common manifestation.* | [[Thoracic - Pleura]] |
 | Silicosis roughly triples TB risk; cavitation in silicosis means TB until proven otherwise. | [[Thoracic - Diffuse lung disease]] |
 | Silo filler's disease (nitrogen dioxide) gives a pulmonary edema pattern. | [[Thoracic - Diffuse lung disease]] |
 | Earliest plain-film clue to UIP: reticulation at the posterior costophrenic angles. | [[Thoracic - Diffuse lung disease]] |
 | Sarcoid is the primary disease that most often recurs in a transplanted lung. | [[Thoracic - Lung transplantation and loose ends]] |
 | Pleural effusion is the commonest sign of pleural metastases. | [[Thoracic - Pleura]] |
-| Mediastinal nonseminomatous germ cell tumors are associated with Klinefelter syndrome. <br>*Correction: The book ties Klinefelter to mature teratoma; the stronger link is with malignant nonseminomatous germ cell tumors.* | [[Thoracic - Mediastinum]] |
+| Mediastinal nonseminomatous germ cell tumors are associated with Klinefelter syndrome. <br>*(corrected) The book ties Klinefelter to mature teratoma; the stronger link is with malignant nonseminomatous germ cell tumors.* | [[Thoracic - Mediastinum]] |
 | Airway injury near the carina gives pneumomediastinum more than pneumothorax; tracheobronchial injury needs bronchoscopy. | [[Thoracic - Pleura]] |
 | Hodgkin spreads contiguously from the mediastinum; NHL is more often bilateral and abdominal. | [[Thoracic - Mediastinum]] |
 | Superior sulcus tumor: MRI for the brachial plexus. | [[#11. Facts the vault had not covered\|§11 below]] |
@@ -215,15 +215,15 @@ cssclasses: [textbook, sys-physics]
 
 | Fact | Review in |
 | --- | --- |
-| IVC defines the right atrium; the moderator band defines the RV; only the tricuspid valve has chordae inserting on the septum. | [[Cardiac - Chamber morphology and normal structures]] |
+| IVC defines the right atrium; the moderator band defines the RV; only the tricuspid valve has chordae inserting on the septum. The tricuspid is the most anterior valve, the pulmonic the most superior *(CTC p. 575)*. | [[Cardiac - Chamber morphology and normal structures]] |
 | Lipomatous hypertrophy of the interatrial septum can be FDG avid (brown fat). | [[Cardiac - Adult cardiac masses]] |
 | LAD gives diagonals; circumflex gives obtuse marginals; RCA gives acute marginals and usually the SA and AV nodal arteries. | [[Cardiac - Plain film imaging of heart disease]] |
-| Dominance = which artery gives the PDA; right in most people. | [[Cardiac - Plain film imaging of heart disease]] |
+| Dominance = which artery gives the PDA; right in about 85%. | [[Cardiac - Plain film imaging of heart disease]] |
 | Left coronary from the right cusp is repaired; right coronary from the left cusp is repaired if symptomatic (interarterial course is the danger). | [[Cardiac - Plain film imaging of heart disease]] |
 | Myocardial bridging is most often in the mid LAD. | [[Cardiac - Plain film imaging of heart disease]] |
 | Coronary aneurysm: atherosclerosis in adults, Kawasaki in children; giant aneurysms (over 8 mm) do not regress and cause infarcts. | [[Peds - Pediatric cardiac]] · [[Cardiac - Cardiac MRI]] |
 | A left SVC drains to the coronary sinus; an unroofed coronary sinus goes with a persistent left SVC. | [[Peds - Pediatric cardiac]] |
-| Rheumatic disease is the main cause of mitral stenosis; tricuspid regurgitation is usually functional from RV pressure overload. <br>*Correction: The OCR line about 'tricuspid atresia' from pulmonary hypertension is an error: pulmonary hypertension causes functional tricuspid regurgitation.* | [[Cardiac - Valvular disease]] |
+| Rheumatic disease is the main cause of mitral stenosis; tricuspid regurgitation is usually functional from RV pressure overload. <br>*(corrected) The book's line about 'tricuspid atresia' from pulmonary hypertension is a misprint: pulmonary hypertension causes functional tricuspid regurgitation.* | [[Cardiac - Valvular disease]] |
 | Commonest symptomatic vascular ring = double aortic arch; commonest congenital heart lesion = VSD; commonest ASD = secundum. | [[Vascular - Aortic anatomy and variants]] · [[Peds - Pediatric cardiac]] |
 | Newborn with pulmonary edema and a small heart: infracardiac (type III) TAPVR. | [[Peds - Pediatric cardiac]] |
 | L-transposition is congenitally corrected; D-transposition needs a shunt or switch. | [[Peds - Pediatric cardiac]] |
@@ -256,22 +256,22 @@ cssclasses: [textbook, sys-physics]
 | The 'coronary vein' is the left gastric vein; large splenorenal shunts cause encephalopathy. | [[#11. Facts the vault had not covered\|§11 below]] |
 | Hypertension drives most dissections and intramural hematomas; penetrating ulcers come from atherosclerosis; IMH with aorta over 5 cm is likely to progress. | [[Vascular - Acute aortic syndrome]] |
 | Leriche syndrome: claudication, weak femoral pulses, impotence. | [[Vascular - Abdominal aorta]] |
-| Coarctation most often comes with a bicuspid aortic valve. | [[Vascular - Thoracic aorta]] |
+| Coarctation most often comes with a bicuspid aortic valve (about 80%). | [[Vascular - Thoracic aorta]] |
 | Neurogenic thoracic outlet syndrome is the commonest type. | [[Vascular - Upper extremity vessels]] |
 | Median arcuate ligament compression worsens in expiration; first-line treatment is surgical release. | [[Vascular - Mesenteric and pelvic vessels]] |
 | Colonic angiodysplasia is associated with aortic stenosis (Heyde). | [[IR - Arterial interventions]] |
 | Popliteal aneurysms: about half bilateral; 30–50% have an AAA; about 10% of AAA patients have one. | [[Vascular - Lower extremity vessels]] |
 | Popliteal entrapment: artery pushed medially by the medial head of gastrocnemius. | [[Vascular - Lower extremity vessels]] |
-| Takayasu: the widespread form (Numano type V) is commonest. <br>*Correction: The book says type 3. In the Numano classification the combined type V is the most frequent.* | [[Strategy - Rapid-fire facts]] |
+| Takayasu: the widespread form (Numano type V) is commonest. <br>*Books differ: CTC p. 578 names type 3 (arch plus abdominal aorta); in the Numano classification the widespread type V is the most frequent.* | [[Strategy - Rapid-fire facts]] |
 | IgA vasculitis (HSP) is the commonest childhood vasculitis. | [[Vascular - Upper extremity vessels]] |
 | Tardus-parvus means stenosis upstream. | [[Vascular - Vascular ultrasound]] |
 | ICA PSV under 125 cm/s = under 50%; 125–230 = 50–69%; over 230 = 70% or more. | [[Vascular - Vascular ultrasound]] |
-| An 18 G needle takes a 0.035–0.038 inch wire; a 21 G needle takes 0.018. Wire diameters are in inches. | [[IR - Procedural tools]] |
+| An 18 G needle takes a 0.035–0.038 inch wire (CTC: 19 G takes 0.035); a 21 G needle takes 0.018. Wire diameters are in inches. | [[IR - Procedural tools]] |
 | French = 3 x diameter in mm; French is the outer size of a catheter and the inner size of a sheath. | [[IR - Procedural tools]] |
 | End-hole-only catheters: hand injection; side holes: power injection is fine but do not push coils. | [[IR - Procedural tools]] |
 | Double flush for neuro angiography; never let a bubble in. | [[IR - Procedural tools]] |
 | A hemodynamically significant lesion has a resting systolic gradient over 10 mm Hg. | [[IR - Arterial interventions]] |
-| Do not drain tumors, acute hematomas, or collections with free bowel perforation and peritonitis. | [[IR - Lines, tubes and drains]] |
+| Do not drain tumors, acute hematomas, or collections with free bowel perforation and peritonitis. A nondiagnostic thyroid biopsy is repeated after about 3 months *(CTC p. 579)*. | [[IR - Lines, tubes and drains]] |
 | Renal artery stenting rarely helps renal function once creatinine is above about 3. | [[#11. Facts the vault had not covered\|§11 below]] |
 | A persistent sciatic artery tends to form aneurysms. | [[Vascular - Lower extremity vessels]] |
 | Leave a cholecystostomy tube until the tract matures (several weeks) even if the patient improves at once. | [[IR - Hepatobiliary interventions]] |
@@ -285,7 +285,7 @@ cssclasses: [textbook, sys-physics]
 | Pulmonary angiography: LBBB needs a temporary pacer; never inject through a Swan-Ganz. | [[IR - Arterial interventions]] |
 | Treat pulmonary AVMs when the feeding artery is about 3 mm or larger. | [[IR - Arterial interventions]] |
 | In hemoptysis, active extravasation is rarely seen at angiography; embolize with particles larger than about 325 micrometers; the feared complication is spinal cord ischemia. | [[IR - Arterial interventions]] |
-| UAE: stop GnRH agonists ahead of time (they shrink the uterine arteries). | [[IR - Genitourinary interventions]] |
+| UAE: stop GnRH agonists ahead of time (CTC: about 3 months; they shrink the uterine arteries). | [[IR - Genitourinary interventions]] |
 | Transgluteal drainage: go through the sacrospinous ligament close to the sacrum, below the piriformis. | [[IR - Lines, tubes and drains]] |
 | Pull an abscess drain when the patient is well and output is under about 10–20 mL/day. | [[IR - Lines, tubes and drains]] |
 | Nephrostomy: posterolateral approach through the avascular plane of Brodel. | [[Strategy - Rapid-fire facts]] |
@@ -295,7 +295,7 @@ cssclasses: [textbook, sys-physics]
 | Venous rupture during fistula angioplasty: prolonged balloon tamponade with the wire left across. | [[IR - Procedural tools]] |
 | Phlegmasia alba dolens spares collateral veins; phlegmasia cerulea dolens occludes them too and threatens the limb. | [[IR - Venous interventions]] |
 | Circumaortic left renal vein: the anterior limb is higher, the posterior limb lower; put the filter below the lowest renal vein. | [[IR - Venous interventions]] |
-| IVC filters raise later DVT risk; a filter holding a large clot (about 1 cm3 or more) is left in. | [[IR - Venous interventions]] |
+| VTE is more likely in paraplegic than tetraplegic patients *(CTC p. 579)*. IVC filters raise later DVT risk; a filter holding a large clot (about 1 cm3 or more) is left in. | [[IR - Venous interventions]] |
 | Fulminant acute Budd-Chiari needs TIPS. | [[IR - Hepatobiliary interventions]] |
 | Acalculous cholecystitis: percutaneous cholecystostomy. | [[IR - Hepatobiliary interventions]] |
 | Encephalopathy after TIPS: reduce the shunt (constrained stent-in-stent or parallel stents); rebleeding afterward: balloon the constriction. | [[IR - Hepatobiliary interventions]] |
@@ -315,17 +315,17 @@ cssclasses: [textbook, sys-physics]
 | A Geiger counter saturates around 100 mR/h. | [[Physics - Physics quick review]] |
 | Major spill thresholds: over 100 mCi for Tc-99m and Tl-201; over 10 mCi for In-111 and Ga-67; over 1 mCi for I-131. | [[Strategy - Rapid-fire facts]] |
 | Dose limits: public 100 mrem/yr and 2 mrem in any hour in unrestricted areas; worker whole body 5 rem/yr, any organ, skin or extremity 50 rem/yr; declared pregnancy 0.5 rem for the gestation. | [[Physics - Physics quick review]] |
-| Mo-99 breakthrough limit: 0.15 microCi per mCi Tc-99m at administration; aluminum under 10 micrograms/mL, checked with a colorimetric spot test. <br>*Correction: The book says pH paper; the aluminum check is a colorimetric indicator test (aurintricarboxylic acid paper).* | [[Physics - Physics quick review]] |
+| Mo-99 breakthrough limit: 0.15 microCi per mCi Tc-99m at administration; aluminum under 10 micrograms/mL, checked with a colorimetric spot test. <br>*(corrected) The book says pH paper; the aluminum check is a colorimetric indicator test (aurintricarboxylic acid paper).* | [[Physics - Physics quick review]] |
 | Radiochemical purity (free pertechnetate) is checked by thin-layer chromatography; free Tc comes from too little stannous ion or air in the vial. | [[Physics - Physics quick review]] |
 | Prostate bone metastases are uncommon with PSA under 10. | [[Nucs - Musculoskeletal]] |
 | Flare on bone scan: 2 weeks to 3 months after therapy; skeletal survey beats bone scan for purely lytic disease. | [[Nucs - Musculoskeletal]] |
 | Osteonecrosis: cold early, hot during repair, cold or normal late. | [[Nucs - Musculoskeletal]] |
 | MAA particles 10–100 micrometers; with xenon, ventilation is done first. | [[Nucs - Pulmonary]] |
 | Amiodarone blocks thyroid uptake; Hashimoto raises lymphoma risk; a hot pertechnetate nodule must also be hot on I-123 (discordant nodule). | [[Nucs - Thyroid]] |
-| Prior antithyroid drugs make I-131 less effective; methimazole causes agranulocytosis; PTU is used in the first trimester. <br>*Correction: The book says PTU in pregnancy generally; current guidance uses PTU in the first trimester and methimazole after it.* | [[Nucs - Thyroid]] |
+| Prior antithyroid drugs make I-131 less effective; methimazole causes agranulocytosis; PTU is used in the first trimester. <br>*(corrected) The book says PTU in pregnancy generally; current guidance uses PTU in the first trimester and methimazole after it.* | [[Nucs - Thyroid]] |
 | Parathyroid sestamibi uptake depends on blood flow and mitochondria. | [[Nucs - Parathyroid]] |
 | PET timing after therapy: about 2–3 weeks after chemo, 8–12 weeks after radiation. | [[Strategy - Rapid-fire facts]] |
-| Somatostatin receptor imaging: In-111 pentetreotide was the classic agent for carcinoid; meningiomas take it up too. <br>*Correction: Ga-68 or Cu-64 DOTATATE PET has largely replaced In-111 pentetreotide.* | [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]] |
+| Somatostatin receptor imaging: In-111 pentetreotide was the classic agent for carcinoid; meningiomas take it up too. <br>*(corrected) Ga-68 or Cu-64 DOTATATE PET has largely replaced In-111 pentetreotide.* | [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]] |
 | In-111 oxine labels all leukocytes (and RBCs/platelets); Tc-HMPAO labels mainly neutrophils; WBCs collect at surgical sites for 2–3 weeks. | [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]] |
 | Block the thyroid (Lugol or perchlorate) before MIBG; MIBG is a norepinephrine analog. | [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]] |
 | Scrotal scintigraphy uses Tc-99m pertechnetate for both flow and blood pool. | [[#11. Facts the vault had not covered\|§11 below]] |
@@ -342,7 +342,7 @@ cssclasses: [textbook, sys-physics]
 | --- | --- |
 | NF2 tumors in order of frequency: schwannoma, meningioma, ependymoma. | [[Peds - Pediatric neuroimaging]] |
 | Sturge-Weber stems from failed development of cortical veins and is sporadic; the other phakomatoses are autosomal dominant. | [[Peds - Pediatric neuroimaging]] |
-| Adult brain tumors: meningioma is the commonest primary intracranial tumor; diffuse gliomas (GBM) are the commonest primary brain parenchymal tumors. <br>*Correction: The book says astrocytoma is the most common primary brain tumor; including extra-axial tumors, meningioma is the most common.* | [[Neuro - Brain tumors]] |
+| Adult brain tumors: meningioma is the commonest primary intracranial tumor; diffuse gliomas (GBM) are the commonest primary brain parenchymal tumors. <br>*(corrected) The book says astrocytoma is the most common primary brain tumor; including extra-axial tumors, meningioma is the most common.* | [[Neuro - Brain tumors]] |
 | Oligodendroglioma calcifies in most cases. | [[Neuro - Brain tumors]] |
 | A restricting choroid plexus nodule in the atrium is usually a benign xanthogranuloma. | [[Neuro - Brain tumors]] |
 | Sella: big T1-bright pituitary = apoplexy; normal bright spot = posterior pituitary; T2-bright cyst = Rathke cleft; calcified = craniopharyngioma. | [[Head & Neck - Central skull base and sella]] |
@@ -351,11 +351,11 @@ cssclasses: [textbook, sys-physics]
 | Myelination looks adult on T1 by about 1 year and on T2 by about 2 years; at birth, the brainstem and the back of the internal capsule (posterior limb) already show myelin. | [[Peds - Pediatric neuroimaging]] |
 | CN II and V3 do not run through the cavernous sinus. | [[Head & Neck - Central skull base and sella]] |
 | A persistent trigeminal artery raises aneurysm risk. | [[Neuro - Neurovascular anatomy]] |
-| Subfalcine herniation can infarct the ACA territory. | [[Neuro - Neuroimaging fundamentals]] |
+| Subfalcine herniation can infarct the ACA territory. PAN is the systemic vasculitis that most often involves the CNS *(CTC p. 581)*. | [[Neuro - Neuroimaging fundamentals]] |
 | ADEM spares the callososeptal interface; Marchiafava-Bignami starts in the body and spreads to genu and splenium. | [[Neuro - White matter disease]] |
-| Radiation injury has a latent period of months. | [[Neuro - White matter disease]] |
+| Radiation injury has a latent period (CTC: changes do not start for about 2 months). | [[Neuro - White matter disease]] |
 | Hippocampal atrophy is the earliest structural sign of Alzheimer disease. | [[Neuro - Neurodegenerative and mitochondrial disorders]] |
-| Beaked tectum = Chiari II; inferiorly beaked L1/L2 = Hurler. <br>*Correction: The book lists a 'beaked pons' for multiple system atrophy; the usual MSA sign is the hot cross bun pons with putaminal and middle cerebellar peduncle changes.* | [[Peds - Pediatric neuroimaging]] |
+| Beaked tectum = Chiari II; inferiorly beaked L1/L2 = Hurler. <br>*(corrected) The book lists a 'beaked pons' for multiple system atrophy; the usual MSA sign is the hot cross bun pons with putaminal and middle cerebellar peduncle changes.* | [[Peds - Pediatric neuroimaging]] |
 | CMV is the commonest TORCH infection; toxoplasma abscesses usually do not restrict. | [[Neuro - Brain infection]] |
 | Small cortical tumors may be visible only after contrast; pilocytic astrocytoma and ganglioglioma enhance yet are low grade. | [[Neuro - Brain tumors]] |
 | Nasal bone fractures are commonest; the ZMC (tripod) fracture is the commonest complex facial fracture. | [[Head & Neck - Face]] |
@@ -370,7 +370,7 @@ cssclasses: [textbook, sys-physics]
 | Esthesioneuroblastoma is octreotide avid. | [[#11. Facts the vault had not covered\|§11 below]] |
 | The sphenopalatine artery (end of the internal maxillary) supplies the posterior nose. | [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base]] |
 | Warthin tumors concentrate pertechnetate; Sjogren raises salivary lymphoma risk. | [[Head & Neck - Salivary glands]] |
-| Uveal melanoma is the commonest primary intraocular tumor of adults. <br>*Correction: Metastases are more common overall than any primary intraocular tumor.* | [[Head & Neck - Orbits]] |
+| Uveal melanoma is the commonest primary intraocular tumor of adults. <br>*(corrected) Metastases are more common overall than any primary intraocular tumor.* | [[Head & Neck - Orbits]] |
 | Lacrimal gland malignancy: adenoid cystic carcinoma is the commonest epithelial type. | [[#11. Facts the vault had not covered\|§11 below]] |
 | Postoperative nerve root enhancement is expected for about 6 weeks; persistent clumped enhancement later suggests arachnoiditis. | [[Spine - Postoperative spine imaging]] |
 | Cord hemorrhage is the strongest predictor of poor outcome after cord injury. | [[Spine - Intramedullary lesions]] |
@@ -406,7 +406,7 @@ cssclasses: [textbook, sys-physics]
 | Osteochondroma is the only benign bone tumor caused by radiation. | [[MSK - Bone lesions organized by cell of origin]] |
 | Mixed connective tissue disease needs anti-U1 RNP serology. | [[MSK - Arthritis]] |
 | Medullary bone infarcts keep fat in the middle. | [[#11. Facts the vault had not covered\|§11 below]] |
-| Anterior drawer = ACL; posterior drawer = PCL; valgus stress = MCL; McMurray = meniscus. <br>*Correction: The book pairs McMurray with the MCL; the McMurray test is for a meniscal tear.* | [[MSK - Knee]] |
+| Anterior drawer = ACL; posterior drawer = PCL; valgus stress = MCL; McMurray = meniscus. <br>*(corrected) The book pairs McMurray with the MCL; the McMurray test is for a meniscal tear.* | [[MSK - Knee]] |
 
 ---
 
@@ -424,17 +424,17 @@ cssclasses: [textbook, sys-physics]
 | About 60% of breast blood supply is from the internal mammary; about 97% of lymph goes to the axilla. | [[Breast - Anatomy, lymphatics, and hormonal life stages]] |
 | The sternalis muscle shows only on the CC view; ectopic breast tissue is commonest in the axilla. | [[Breast - Normal variants]] |
 | Image premenopausal women in the follicular phase (days 7–14); tenderness peaks just before menses. | [[Breast - Anatomy, lymphatics, and hormonal life stages]] |
-| Tyrer-Cuzick is the most comprehensive risk model. <br>*Correction: The book says it omits density; the current version (IBIS v8) can include it.* | [[Breast - Introduction to breast cancer]] |
-| Chest radiation of 10 Gy or more before age 30 qualifies for annual screening MRI. <br>*Correction: The book says more than 20 Gy as a child; the ACR threshold is 10 Gy or more before age 30.* | [[Breast - Introduction to breast cancer]] |
+| Tyrer-Cuzick is the most comprehensive risk model. <br>*(corrected) The book says it omits density; the current version (IBIS v8) can include it.* | [[Breast - Introduction to breast cancer]] |
+| Chest radiation of 10 Gy or more before age 30 qualifies for annual screening MRI. <br>*(corrected) The book says more than 20 Gy as a child; the ACR threshold is 10 Gy or more before age 30.* | [[Breast - Introduction to breast cancer]] |
 | BRCA2 is the main gene in male breast cancer; BRCA1 cancers are younger and often triple negative. | [[Breast - Introduction to breast cancer]] |
 | LMO view for kyphosis, pectus excavatum, or to avoid a pacemaker or port; true lateral (ML) to show layering milk of calcium. | [[Breast - Mammography]] |
-| Fine linear branching calcifications have the highest PPV, followed by fine pleomorphic. <br>*Correction: The book names fine pleomorphic as most suspicious; fine linear or fine linear branching carries the highest PPV.* | [[Breast - Mammography]] |
+| Fine linear branching calcifications have the highest PPV, followed by fine pleomorphic. <br>*(corrected) The book names fine pleomorphic as most suspicious; fine linear or fine linear branching carries the highest PPV.* | [[Breast - Mammography]] |
 | Intramammary nodes sit outside the fibroglandular tissue, usually upper outer. | [[Breast - Breast masses]] |
 | Surgical scars should fade over time; increasing density suggests recurrence. | [[Breast - Postsurgical imaging]] |
 | Intracapsular rupture can be isolated; extracapsular rupture always includes intracapsular; silicone in a node calls for MRI; implant age is the main rupture risk. | [[Breast - Postsurgical imaging]] |
 | Tamoxifen first reduces background parenchymal enhancement, then it can rebound. | [[Breast - Risk, prevention, and screening policy]] |
 | T2-bright masses are usually benign, but mucinous (colloid) carcinoma is T2 bright. | [[Breast - Breast MRI]] |
-| Suspected lymphoma: send core samples fresh/in saline for flow cytometry, not in formalin. | [[IR - Biopsy technique and solid-organ bleeding]] |
+| Suspected lymphoma: send core samples fresh/in saline for flow cytometry, not in formalin; lymphoma is the malignancy most often nondiagnostic on biopsy *(CTC p. 583)*. | [[IR - Biopsy technique and solid-organ bleeding]] |
 
 ---
 
@@ -464,7 +464,7 @@ The **coronary vein is the left gastric vein**, which drains into the portal or 
 The sclerosant used in BRTO (classically ethanolamine oleate) lyses red cells, so **hemoglobinuria (often called hematuria) is the commonest side effect**, occasionally with kidney injury; some protocols give haptoglobin. The other expected consequence is **higher portal pressure** after the shunt is closed, worsening ascites and esophageal varices.
 
 ### Renal artery stenting and advanced kidney failure
-Trials of atherosclerotic renal artery stenosis showed that stenting adds little to good medical therapy for most patients. Benefit is especially unlikely once **creatinine is above about 3 mg/dL or the kidney is small (under about 7–8 cm)**, because the parenchyma is already irreversibly damaged. Revascularization is reserved for flash pulmonary edema, rapidly worsening function or resistant hypertension; fibromuscular dysplasia is treated with angioplasty alone. See [[Vascular - Mesenteric and pelvic vessels]].
+Benefit is especially unlikely once **creatinine is above about 3 mg/dL or the kidney is small (under about 7–8 cm)**, because the parenchyma is already irreversibly damaged. Revascularization is reserved for flash pulmonary edema, rapidly worsening function or resistant hypertension; fibromuscular dysplasia is treated with angioplasty alone. See [[Vascular - Mesenteric and pelvic vessels]].
 
 ### Scrotal scintigraphy
 Tc-99m pertechnetate is given IV, with a dynamic **flow (angiographic) phase** followed by static **blood pool (tissue) images**.
@@ -472,7 +472,7 @@ Tc-99m pertechnetate is given IV, with a dynamic **flow (angiographic) phase** f
 - **Missed (late) torsion:** a cold center with a **hot rim** from reactive hyperemia of the scrotal wall.
 - **Epididymitis/orchitis:** increased flow and uptake, often curvilinear along the epididymis.
 
-It has been almost entirely replaced by Doppler ultrasound ([[GU - Scrotum and testicle]]).
+See [[GU - Scrotum and testicle]].
 
 ### Congenital piriform aperture stenosis
 Overgrowth of the nasal processes of the maxilla narrows the **front** of the nasal cavity. Newborns are obligate nose breathers, so they have cyclic distress that worsens with feeding and eases with crying. **CT: aperture width under about 11 mm in a term newborn.** It is associated with a **single central maxillary megaincisor**, the **holoprosencephaly** spectrum, and **pituitary and adrenal dysfunction**, so brain MRI and endocrine evaluation follow. The main differential is choanal atresia, which narrows the **back** of the nasal cavity.

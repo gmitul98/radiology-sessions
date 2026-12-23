@@ -113,7 +113,7 @@ Less common than left heart failure, and **left heart failure is its most common
 
 - The tip of a **central venous catheter, including a PICC**, should sit in the **lower SVC or at the cavoatrial junction**.
 - A **dialysis catheter** tip belongs in the **right atrium**.
-- **Azygos malposition** occurs in about **1% of bedside PICCs**. It raises the risk of **venous perforation and catheter-related thrombosis**, so the line should be repositioned. On the frontal view the catheter turns abruptly medially and posteriorly at the level of the azygos arch; on the lateral it curves forward and then dives backward into the azygos.
+- **Azygos malposition** occurs in about **1% of bedside PICCs**. It raises the risk of **venous perforation and catheter-related thrombosis**, so the line should be repositioned. On the frontal view the catheter turns medially at the brachiocephalic–SVC confluence; on the lateral it curves forward and then dives down and backward into the azygos.
 
 > [!figure] Figure 4.3
 > ![[CR p33 fig2.jpg|520]]
@@ -121,7 +121,7 @@ Less common than left heart failure, and **left heart failure is its most common
 > Peripherally inserted central catheter (PICC) in the azygos vein: Frontal radiograph (left image) shows a left-sided PICC coursing medially at the confluence of the brachiocephalic vein and the SVC (arrow). Lateral radiograph (right image) shows the PICC curves anteriorly before heading inferiorly and posteriorly into the azygos vein (arrow). <span class="fig-src">Core Radiology, p. 33</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **An abrupt bend at the tip near the cavoatrial junction = azygos.** A catheter that runs down the **left** side of the mediastinum/heart is either **arterial** or in a **duplicated (left) SVC**.
+> **An abrupt bend at the tip near the cavoatrial junction = azygos.** *(CTC places the bend near the cavoatrial junction; Core Rad shows the turn at the brachiocephalic–SVC confluence.)* A catheter that runs down the **left** side of the mediastinum/heart is either **arterial** or in a **duplicated (left) SVC**.
 
 Central lines are also a risk factor for **SVC occlusion**. Crack the Core pairs a contrast CT showing the **hot quadrate lobe sign** of SVC syndrome, with a radiograph showing a central line as the clue to the cause.
 
@@ -138,7 +138,7 @@ Central lines are also a risk factor for **SVC occlusion**. Crack the Core pairs
 ### Swan-Ganz (pulmonary artery) catheter
 Used to measure pressures (wedge pressure ≈ left atrial pressure) and cardiac output, and to separate cardiogenic edema from ARDS.
 - **Ideal position:** in the main, right, or left pulmonary artery, proximal to the interlobar arteries. On the radiograph the tip should be **at the edge of the mediastinal shadow**, and **no more than about 2 cm beyond it**.
-- **Too far out** (distal migration): risk of **pulmonary infarction** (and pulmonary artery injury).
+- **Too far out** (distal migration): risk of **pulmonary infarction**; Core Rad: tip beyond the proximal interlobar artery risks **PA rupture or pseudoaneurysm** *(Core Rad p. 34)*.
 - **Too far in** (pulled back into the right ventricle): risk of **arrhythmia**.
 
 > [!figure] Figure 4.5
@@ -152,6 +152,7 @@ Used to measure pressures (wedge pressure ≈ left atrial pressure) and cardiac 
 ### Intra-aortic balloon pump (IABP)
 Used in **cardiogenic shock**. It inflates in diastole ("diastolic augmentation"), which **lowers left ventricular afterload and increases coronary (myocardial) perfusion**.
 - **Correct position:** the radiopaque tip in the **proximal descending aorta just below the origin of the left subclavian artery**, which on a radiograph is around the level of the **left main bronchus**. The balloon ends above the splanchnic vessels.
+- *Cardiac Core Review gives the tip as 2–3 cm distal to the left subclavian origin, about at the carina; CTC uses the left main bronchus level.*
 - **Complications:** **dissection** during insertion; a tip that is too high **obstructs the left subclavian artery**; too low compromises the visceral branches.
 
 > [!figure] Figure 4.6
@@ -213,6 +214,20 @@ Positive pressure ventilation can rupture alveoli, letting air dissect along the
 | **IABP** | **Just below left subclavian origin** (left main bronchus level) | Too high → left subclavian occlusion; dissection |
 | **Chest tube** | All side holes **inside the pleura** | Side hole in chest wall; tube in lung parenchyma → BPF |
 | **RV pacer lead** | RV apex, **anterior** on lateral | Perforation (tip within 3 mm of epicardial fat) |
+
+---
+
+## Core Review points
+
+### IABP
+- Indications: cardiogenic shock after acute MI (often with a percutaneous LVAD), refractory angina, acute MR or VSD. ([[Thoracic - Pulmonary edema and ICU imaging - Questions#Question 1|CR Q 1]])
+- Contraindications: **aortic insufficiency** (worsens regurgitation), aortic dissection, large AAA. ([[Thoracic - Pulmonary edema and ICU imaging - Questions#Question 2|CR Q 2]])
+- Tip at or above the left subclavian origin is too proximal → retract. ([[Thoracic - Pulmonary edema and ICU imaging - Questions#Question 2|CR Q 2]])
+
+### Cardiac device leads
+- RV lead coursing below the diaphragm into the IVC = dislodged (misplaced) RV lead. ([[Thoracic - Pulmonary edema and ICU imaging - Questions#Question 4|CR Q 4]])
+- **Abandoned leads** heat more than connected ones in MRI → MRI contraindicated. ([[Thoracic - Pulmonary edema and ICU imaging - Questions#Question 6|CR Q 6]])
+- Lead following the aortic arch = arterial malposition → CT to define course. ([[Thoracic - Pulmonary edema and ICU imaging - Questions#Question 7|CR Q 7]])
 
 ---
 

@@ -57,8 +57,6 @@ From air to whole-person risk:
 - **Equivalent dose:** absorbed dose × **radiation weighting factor (WR)**, in **sievert (Sv)**. WR reflects the **linear energy transfer (LET)**. **X-rays, gamma rays, and electrons: WR = 1. Alpha particles (high LET): WR = 20.**
 - **Effective dose:** the sum over all exposed organs of absorbed dose × WR × **tissue weighting factor (WT)**, in **Sv**. It estimates the whole-body risk of a nonuniform exposure. WT ranges from **0.12 for sensitive organs** (bone marrow, colon, lung, breast, stomach) down to **0.01 for less sensitive tissues** (bone surface, brain, skin).
 
-*Core Rad lists bone as Z = 12 and soft tissue as ~7.6; the usual effective Z values are about 13.8 for bone and 7.4 for soft tissue. The numbers in its bone-vs-tissue example appear to have garbled units; the take-home is the ~4:1 ratio at diagnostic energies.*
-
 <div class="tbl-cap"><b>Table 144.1</b></div>
 
 | Quantity | What it measures | SI unit | Old unit | Conversion |
@@ -83,8 +81,6 @@ Electrons are accelerated from the cathode and hit a **target on the anode**. Fo
 - **~90% of X-rays are bremsstrahlung** ("braking radiation"): the electron is slowed by the electric field of a nucleus and gives off a photon. This makes a continuous spectrum. **The maximum photon energy (keV) equals the tube kV; the average is about one-third of the maximum.**
 - **~10% are characteristic X-rays.** An incoming electron knocks out a **K-shell electron**, an outer-shell electron drops in to fill the hole, and the energy difference leaves as a photon of a specific energy.
 - **No characteristic X-rays are produced if the kV is below the K-shell binding energy.** For tungsten the **K-edge is ~70 keV** (69.5 keV), so its K characteristic X-rays fall below 70 keV.
-
-*Core Rad lists tungsten's "atomic weight" as 74; 74 is its atomic number (Z).*
 
 <div class="tbl-cap"><b>Table 144.2</b></div>
 
@@ -248,8 +244,6 @@ Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumo
 - **No grid**, because the **air gap** between breast and detector lets scatter miss the detector.
 - **0.1 mm focal spot**, 25 mA, about 3 s, **~70 mAs** (less than the 100 mAs of contact views because there's no grid).
 
-*Core Rad writes SOD as "source-receptor distance"; SOD is the source-to-object distance.*
-
 > [!pearl|margin] Pearl · Crack the Core
 > **Mammography always uses a grid except on magnification views**, where the air gap does the job. A moving grid that fails shows up as fine **horizontal grid lines**.
 
@@ -302,7 +296,7 @@ Breast tissue has very **low subject contrast** (fat, glandular tissue, and tumo
 
 ### Technique
 - **Continuous fluoro runs at ~1–5 mA** (typically 3 mA), giving only **~0.01 µGy per frame** at the detector, about **500 times fewer photons** than a chest radiograph (5 µGy).
-- **Federal limit: 100 mGy/min entrance air kerma** **High-level mode** (with audible and visual alarms) allows **200 mGy/min** for large patients.
+- **Federal limit: 100 mGy/min entrance air kerma** (10 R/min). **High-level mode** (with audible and visual alarms) allows **200 mGy/min** for large patients.
 - Typical **skin dose rate is 10–30 mGy/min**. At the maximum high-level rate, **2 Gy (the threshold for skin erythema) can be reached in 10 minutes.** **Large patients are at higher risk** of skin injury.
 
 ### Electronic magnification
@@ -346,6 +340,7 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 - **CTDIvol = CTDIw / pitch.** **Pitch <1 overlaps (more dose); pitch >1 leaves gaps (less dose).** CTDIvol doesn't depend on scan length.
 - **DLP = CTDIvol × scan length** (mGy·cm). **DLP is the best CT number for estimating risk**, because it accounts for how much of the patient was scanned.
 - **Effective dose (mSv) ≈ DLP × region-specific conversion factor.**
+- **CTDIvol reference values:** adult head **75 mGy** (16 cm phantom), adult abdomen **25 mGy** (32 cm), pediatric abdomen **20 mGy** (16 cm) *(Core Rad p. 1210)*.
 
 <div class="tbl-cap"><b>Table 144.12</b></div>
 
@@ -414,7 +409,7 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 **Fringe field.** The stray field outside the magnet. **The 5 gauss line** marks the boundary of the controlled-access area; the general public must stay outside it.
 
 **FDA-regulated parameters ("significant risk" thresholds, per Core Rad):**
-- **Static field >4 T**
+- **Static field >4 T** (Core Rad). *Current FDA guidance: >8 T for adults and children over 1 month, >4 T for neonates.*
 - **Time-varying (gradient) fields** strong enough to cause severe discomfort or painful nerve stimulation
 - **RF power deposition** that raises **core temperature by 1 °C**
 - **Acoustic noise >140 dB**
@@ -440,7 +435,7 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 | **Asphyxia** | **Quench** (helium) | Vent pipe, oxygen monitor, evacuate |
 
 > [!pearl] Pearl · Crack the Core
-> **An aortic valve replacement and a mitral annuloplasty ring (the incomplete metal ring) are MRI safe** (in current labeling terms, almost all are "MR conditional" at 1.5 and 3 T). A valve on the scout is not a reason to cancel the MRI.
+> **An aortic valve replacement and a mitral annuloplasty ring (the incomplete metal ring) are MRI safe** *(CTC Vol 1 p. 124)*. A valve on the scout is not a reason to cancel the MRI.
 
 ### Signal-to-noise ratio
 **SNR ∝ voxel volume × √(NEX) / √(bandwidth) × f(field strength) × tissue signal**
@@ -448,8 +443,6 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 - **NEX (number of excitations):** scan time rises linearly; **SNR rises only with the square root**.
 - **Receiver bandwidth:** a **wider bandwidth** speeds acquisition and **reduces chemical shift artifact** but **adds noise → lowers SNR**.
 - **Field strength:** higher B₀ gives more SNR.
-
-*Core Rad's SNR formula is garbled in print; the version above is the standard one.*
 
 <div class="tbl-cap"><b>Table 144.17</b></div>
 
@@ -484,7 +477,7 @@ A **fan beam rotates** around the patient, and a reconstruction algorithm calcul
 > **Don't put air in a joint before MRI.** Air bubbles cause **susceptibility (blooming) artifact** that can hide pathology, which is why an MR arthrogram needle position is confirmed with a small amount of contrast, not air.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Phase-contrast velocity aliasing:** if the **VENC is set too low**, fast flow wraps around and shows up as aliasing. Fix it by **raising the VENC** above the expected peak velocity.
+> **Phase-contrast velocity aliasing:** if the **VENC is set too low**, fast flow wraps around and shows up as aliasing. Fix it by **raising the VENC** above the expected peak velocity. Set it **too high** and the image is too noisy for an accurate peak measurement *(CTC Vol 1 p. 124)*.
 
 ---
 
@@ -517,7 +510,7 @@ Axial resolution examples: **2 MHz → SPL ~2 mm, resolution ~1 mm; 4 MHz → ~0
 - The **near field (Fresnel zone)** is where the beam is narrow and converging.
 - The **far field (Fraunhofer zone)** is where the beam **diverges**.
 
-*Core Rad says imaging is "impossible" in the far field and that the near field sets the maximum imaging depth. Standard background teaching is that imaging continues in the far field but lateral resolution degrades as the beam spreads; the near field is where lateral resolution is best.*
+*Core Rad says imaging is "impossible" in the far field; imaging does continue there, with lateral resolution degrading as the beam spreads (corrected).*
 
 ### Pulse repetition frequency (PRF)
 - **PRF** = pulses per second. A higher PRF leaves **less listening time** between pulses, which **limits the maximum depth**.
@@ -726,7 +719,7 @@ Stable light nuclei have about **equal neutrons and protons**. As Z rises, stabl
 - Hard to measure, because cancer is common, background radiation is everywhere, and most people exposed to medical radiation have no ill effects.
 - **Solid tumors: linear no-threshold (LNT) model**, latency up to **~25 years**.
 - **Leukemia: linear-quadratic model**, latency **5–7 years**.
-- **Cancer risk (acute, from atomic bomb survivors): about 8% per Gy** (e.g., 4 Gy → ~24%). **Leukemia: about 1% per Sv** acute. **Chronic, low dose-rate exposure (radiation workers): about 4% per Gy.**
+- **Cancer risk (acute, from atomic bomb survivors): about 8% per Gy** (e.g., 3 Gy → ~24%; Core Rad's worked example pairs 24% with 4 Gy, an arithmetic slip). **Leukemia: about 1% per Sv** acute. **Chronic, low dose-rate exposure (radiation workers): about 4% per Gy.**
 - Core Rad calls the **thyroid** the most radiosensitive tissue in the body.
 
 
@@ -821,6 +814,63 @@ A **receiver operating characteristic (ROC) curve** plots **true-positive fracti
 
 > [!pearl] Pearl · Crack the Core
 > **Screening mammography PPV1** (anything other than BI-RADS 1 or 2 on a screen) should be **about 4%**, with **3–8 cancers found per 1,000 screens**.
+
+---
+
+## Core Review points
+
+### Radiography
+- Focal-spot blur rises with object-to-detector distance and falls with source-to-object distance; a longer SID sharpens edges. ([[Physics - Physics quick review - Questions#Question 12|CR Q 12]]) ([[Physics - Physics quick review - Questions#Question 14|CR Q 14]])
+- Entrance exposure ∝ kV² × mAs; raising kV while cutting mAs lowers dose. ([[Physics - Physics quick review - Questions#Question 13|CR Q 13]])
+- Heel effect: put the thicker part on the cathode side; intensity can vary ~45% across the field. ([[Physics - Physics quick review - Questions#Question 18|CR Q 18]])
+- As energy rises, bone and soft-tissue attenuation both fall and their difference narrows (basis of dual-energy subtraction). ([[Physics - Physics quick review - Questions#Question 16|CR Q 16]])
+- Nyquist: sample at twice the spatial frequency; 4 lp/mm needs 0.125 mm pixels. ([[Physics - Physics quick review - Questions#Question 39|CR Q 39]])
+- Radiation-induced sarcoma typically follows therapeutic doses of ~50–60 Gy. ([[Physics - Physics quick review - Questions#Question 20|CR Q 20]])
+
+### Fluoroscopy
+- Fewer pulses per second lowers dose, but halving frame rate (30 → 15) saves only ~25%. ([[Physics - Physics quick review - Questions#Question 46|CR Q 46]]) ([[Physics - Physics quick review - Questions#Question 67|CR Q 67]])
+- Removing the grid cuts dose by about one-third to one-half. ([[Physics - Physics quick review - Questions#Question 66|CR Q 66]])
+- Routine fluoro skin rates of 10–50 mGy/min reach 0.6–3 Gy in an hour; most skin injuries follow interventional procedures. ([[Physics - Physics quick review - Questions#Question 68|CR Q 68]])
+
+### CT
+- **Lower kVp**: iodine attenuation ↑ (nearer its 33 keV K-edge), noise ↑, dose ↓, pseudoenhancement ↓; the strongest dose lever. ([[Physics - Physics quick review - Questions#Question 21|CR Q 21]]) ([[Physics - Physics quick review - Questions#Question 25|CR Q 25]]) ([[Physics - Physics quick review - Questions#Question 37|CR Q 37]]) ([[Physics - Physics quick review - Questions#Question 58|CR Q 58]])
+- With filtered back projection, noise ∝ 1/√mAs: quadruple mAs to halve noise. ([[Physics - Physics quick review - Questions#Question 78|CR Q 78]]) ([[Physics - Physics quick review - Questions#Question 79|CR Q 79]])
+- Effective mAs = mA × rotation time ÷ pitch. ([[Physics - Physics quick review - Questions#Question 80|CR Q 80]])
+- Kernel choice trades resolution against noise, never dose; iterative reconstruction mainly lowers noise. ([[Physics - Physics quick review - Questions#Question 35|CR Q 35]]) ([[Physics - Physics quick review - Questions#Question 81|CR Q 81]])
+- CTDIvol is scanner output in a phantom, not patient dose; SSDE = CTDIvol × size factor; effective dose isn't on the exam card. ([[Physics - Physics quick review - Questions#Question 31|CR Q 31]]) ([[Physics - Physics quick review - Questions#Question 33|CR Q 33]]) ([[Physics - Physics quick review - Questions#Question 34|CR Q 34]])
+- Metal artifact: raise kVp, reconstruct thicker slices, or use monochromatic dual-energy images (less beam hardening). ([[Physics - Physics quick review - Questions#Question 15|CR Q 15]]) ([[Physics - Physics quick review - Questions#Question 17|CR Q 17]]) ([[Physics - Physics quick review - Questions#Question 19|CR Q 19]]) ([[Physics - Physics quick review - Questions#Question 71|CR Q 71]])
+- Dual-energy material separation (e.g., stone composition) exploits element-specific K-edges at two kVp settings. ([[Physics - Physics quick review - Questions#Question 29|CR Q 29]])
+- Streaks across the abdomen from arms at the sides = photon starvation; raise the arms. ([[Physics - Physics quick review - Questions#Question 69|CR Q 69]])
+- Concentric rings = miscalibrated or failed detector element. ([[Physics - Physics quick review - Questions#Question 70|CR Q 70]])
+- Gas-bubble motion artifact in a contrast-filled stomach arises from both acquisition and reconstruction. ([[Physics - Physics quick review - Questions#Question 64|CR Q 64]])
+- MIP displays the brightest voxel; dense calcium or stents can hide the lumen. ([[Physics - Physics quick review - Questions#Question 84|CR Q 84]])
+
+### MRI parameters and artifacts
+- Wider receiver bandwidth reduces metal susceptibility artifact. ([[Physics - Physics quick review - Questions#Question 1|CR Q 1]]) ([[Physics - Physics quick review - Questions#Question 10|CR Q 10]])
+- A receive coil farther from the anatomy lowers SNR. ([[Physics - Physics quick review - Questions#Question 2|CR Q 2]])
+- Wraparound: phase oversampling for 2D, slice oversampling for 3D slabs. ([[Physics - Physics quick review - Questions#Question 3|CR Q 3]]) ([[Physics - Physics quick review - Questions#Question 74|CR Q 74]])
+- Thin slices with usable SNR → 3D acquisition; motion-prone patients → radial (PROPELLER/BLADE) sampling. ([[Physics - Physics quick review - Questions#Question 4|CR Q 4]]) ([[Physics - Physics quick review - Questions#Question 5|CR Q 5]])
+- Gibbs (truncation) artifact: regularly spaced parallel bands next to sharp interfaces. ([[Physics - Physics quick review - Questions#Question 6|CR Q 6]])
+- Scan time = TR × phase steps × NEX ÷ ETL; frequency steps cost no time; parallel imaging drops phase steps using coil geometry. ([[Physics - Physics quick review - Questions#Question 7|CR Q 7]]) ([[Physics - Physics quick review - Questions#Question 47|CR Q 47]]) ([[Physics - Physics quick review - Questions#Question 88|CR Q 88]]) ([[Physics - Physics quick review - Questions#Question 89|CR Q 89]])
+- Voxel = (FOV ÷ phase steps) × (FOV ÷ frequency steps) × slice thickness. ([[Physics - Physics quick review - Questions#Question 55|CR Q 55]])
+- Fat–water shift 3.5 ppm ≈ 220 Hz at 1.5 T (440 Hz at 3 T). Type 1 chemical shift appears only in the frequency direction; type 2 (India ink) on opposed-phase GRE. ([[Physics - Physics quick review - Questions#Question 23|CR Q 23]]) ([[Physics - Physics quick review - Questions#Question 26|CR Q 26]]) ([[Physics - Physics quick review - Questions#Question 49|CR Q 49]]) ([[Physics - Physics quick review - Questions#Question 50|CR Q 50]]) ([[Physics - Physics quick review - Questions#Question 72|CR Q 72]])
+- GRE: no 180° pulse, more T2* and residual transverse magnetization; T1-weighted GRE = short TE, flip angle >45°. ([[Physics - Physics quick review - Questions#Question 27|CR Q 27]]) ([[Physics - Physics quick review - Questions#Question 40|CR Q 40]])
+- STIR nulls fat as its inverted magnetization crosses zero; never use it after gadolinium (unpredictable T1 shortening). ([[Physics - Physics quick review - Questions#Question 28|CR Q 28]]) ([[Physics - Physics quick review - Questions#Question 51|CR Q 51]])
+- Spin echo: 180° at TE/2; fast flow is dark (misses one pulse). GRE slab-edge vessels are bright from inflow (time-of-flight). ([[Physics - Physics quick review - Questions#Question 52|CR Q 52]]) ([[Physics - Physics quick review - Questions#Question 53|CR Q 53]]) ([[Physics - Physics quick review - Questions#Question 54|CR Q 54]])
+- Motion ghosts run in the phase direction: swap the phase axis or use respiratory navigators. ([[Physics - Physics quick review - Questions#Question 56|CR Q 56]]) ([[Physics - Physics quick review - Questions#Question 73|CR Q 73]]) ([[Physics - Physics quick review - Questions#Question 76|CR Q 76]])
+- Patchy fat saturation = field inhomogeneity; zipper = RF leak; bSSFP edge bands = moiré; central signal loss at 3 T = dielectric effect. ([[Physics - Physics quick review - Questions#Question 57|CR Q 57]]) ([[Physics - Physics quick review - Questions#Question 62|CR Q 62]]) ([[Physics - Physics quick review - Questions#Question 75|CR Q 75]]) ([[Physics - Physics quick review - Questions#Question 77|CR Q 77]])
+- b-value reflects diffusion gradient amplitude, duration, and spacing; bipolar gradients drive DWI (EPI) and phase contrast. ([[Physics - Physics quick review - Questions#Question 44|CR Q 44]]) ([[Physics - Physics quick review - Questions#Question 61|CR Q 61]])
+- USPIO: macrophages carry iron into normal nodes → susceptibility signal loss; replaced nodes stay bright. ([[Physics - Physics quick review - Questions#Question 22|CR Q 22]])
+
+### MRI safety
+- Whole-body SAR limit 4 W/kg (over 15 min); SAR roughly quadruples when field strength or flip angle doubles. ([[Physics - Physics quick review - Questions#Question 38|CR Q 38]]) ([[Physics - Physics quick review - Questions#Question 85|CR Q 85]])
+- Zones: I public, II screening, III control room, IV magnet. Cardiac arrest → move the patient out before CPR. ([[Physics - Physics quick review - Questions#Question 59|CR Q 59]]) ([[Physics - Physics quick review - Questions#Question 60|CR Q 60]]) ([[Physics - Physics quick review - Questions#Question 87|CR Q 87]])
+- MR conditional = safe only under specified scan conditions. Old metallic tattoo ink can heat. ([[Physics - Physics quick review - Questions#Question 9|CR Q 9]]) ([[Physics - Physics quick review - Questions#Question 90|CR Q 90]])
+
+### Ultrasound
+- Doppler shift rises toward the probe; power Doppler is direction-independent, slow-flow sensitive, and doesn't alias. ([[Physics - Physics quick review - Questions#Question 32|CR Q 32]]) ([[Physics - Physics quick review - Questions#Question 45|CR Q 45]])
+- "Dirty" shadowing behind gas is reverberation; posterior enhancement reflects low attenuation plus attenuation-correction (TGC) artifact. ([[Physics - Physics quick review - Questions#Question 42|CR Q 42]]) ([[Physics - Physics quick review - Questions#Question 48|CR Q 48]])
+- Bernoulli equation reflects conservation of energy. ([[Physics - Physics quick review - Questions#Question 92|CR Q 92]])
 
 ---
 

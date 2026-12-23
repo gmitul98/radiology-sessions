@@ -197,6 +197,12 @@ Shadowing with no definable mass is the classic look of lobular cancer:
 > [!pearl|margin] Pearl · Crack the Core
 > **Classic IDC on ultrasound:** an irregular, **antiparallel (taller-than-wide), shadowing** mass with an **echogenic halo**. **Classic ILC:** **shadowing without a mass**.
 
+**Other CTC ultrasound buzzwords**
+- **DCIS** on ultrasound, when visible: a **microlobulated, mildly hypoechoic mass with ductal extension** and **no posterior change** (normal through-transmission). *(CTC p. 481)*
+- **Suspicious axillary node:** cortex **>2.3 mm** (some use 3 mm), **loss of the fatty hilum** (most specific), irregular outer margin. *(CTC p. 491)*
+- **Silicone:** free (extracapsular) silicone gives a **snowstorm** pattern, also seen in silicone-laden nodes; intracapsular rupture can show a **stepladder** sign. *(CTC pp. 494–495)*
+- **Male breast:** gynecomastia can look like a suspicious shadowing mass on ultrasound, so a man's workup starts with (or must include) **mammography**. *(CTC pp. 520–521)*
+
 ---
 
 ## 5. Benign vs malignant solid masses
@@ -232,7 +238,7 @@ These specific findings have data supporting a **<2% risk of cancer** and can be
 - **An oval, hypoechoic, circumscribed, parallel mass**, most likely a **fibroadenoma**.
 - **A hyperechoic mass with a hypoechoic center**, most likely **fat necrosis**. (If the mammogram shows an oil cyst, call it benign.)
 
-Less well-supported BI-RADS 3 uses (no robust data) are **isolated shadowing without a mass** and **architectural distortion thought to be from a surgical scar**.
+Less well-supported BI-RADS 3 uses (no robust data) are **isolated shadowing without a mass** and **architectural distortion thought to be from a surgical scar**. *CTC is stricter: architectural distortion should never be BI-RADS 3, and isolated shadowing without a mass is the classic ILC look that gets biopsied (CTC pp. 482, 490).*
 
 <div class="tbl-cap"><b>Table 38.3</b></div>
 

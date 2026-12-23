@@ -52,22 +52,22 @@ cssclasses: [textbook, sys-physics]
 | Undifferentiated embryonal sarcoma | Over 5 (about 6–10) | AFP normal | Solid but looks cystic on CT/MRI (myxoid); can rupture |
 | Metastases | Any | | Neuroblastoma in infants, Wilms in older children |
 
-*Correction: the book says "Fanconi syndrome"; the pediatric HCC risk is Fanconi anemia (through androgen therapy), alongside tyrosinemia and glycogen storage disease.*
+*(corrected) The book says "Fanconi syndrome"; the pediatric HCC risk is Fanconi anemia (through androgen therapy), alongside tyrosinemia and glycogen storage disease.*
 
 <div class="tbl-cap"><b>Table 192.2</b> Benign adult liver masses</div>
 
 | Lesion | Ultrasound | CT | MRI | Trivia |
 | --- | --- | --- | --- | --- |
-| Hemangioma | Echogenic | Peripheral nodular discontinuous enhancement that fills in | Very T2 bright | Uncommon in cirrhotic livers; hot on delayed RBC scan |
+| Hemangioma | Echogenic (commonest liver tumor) | Peripheral nodular discontinuous enhancement that fills in | Very T2 bright | Uncommon in cirrhotic livers; hot on delayed RBC scan |
 | FNH | Spoke-wheel arterial flow | Homogeneous arterial enhancement; scar | Near-isointense on T1 and T2 ("stealth"), scar T2 bright and enhances late | **Iso or bright on the hepatobiliary phase** (gadoxetate) |
 | Hepatic adenoma | Variable | Variable | Intracellular fat drops on opposed phase (HNF-1-alpha type) | Oral contraceptives, anabolic steroids, glycogen storage disease, obesity; can bleed |
-| Hepatic AML | Echogenic | Macroscopic fat in many | T1/T2 bright fat | Tuberous sclerosis; many hepatic AMLs lack visible fat |
+| Hepatic AML | Echogenic | Macroscopic fat in many | T1/T2 bright fat | Tuberous sclerosis; about half of hepatic AMLs lack visible fat (unlike renal AML) *(CTC p. 540)* |
 
 <div class="tbl-cap"><b>Table 192.3</b> Sulfur colloid and other tracers in liver lesions</div>
 
 | Lesion | Sulfur colloid | Other tracer |
 | --- | --- | --- |
-| FNH | Often normal or increased (has Kupffer cells); about a third cold | |
+| FNH | Often normal or increased (has Kupffer cells); CTC: ~40% hot, ~30% warm, ~30% cold | |
 | Adenoma, HCC, cholangiocarcinoma, metastases | Cold | HCC is gallium avid |
 | Hemangioma | Cold | Hot on delayed Tc-RBC scan |
 | Abscess | Cold | Gallium avid |
@@ -91,6 +91,7 @@ cssclasses: [textbook, sys-physics]
 | AFP | Often raised | Normal | Normal |
 | Scar on T2 | | **Dark** | **Bright** |
 | Scar after contrast | | No delayed enhancement | **Delayed enhancement** |
+| Tracer clue | | Mass gallium avid | Mass sometimes sulfur colloid avid *(CTC p. 541)* |
 
 Review in [[GI - Liver]], [[Peds - Pediatric gastrointestinal]] and [[Nucs - Gastrointestinal]].
 
@@ -157,7 +158,7 @@ Review in [[GI - Liver]], [[GI - Spleen]] and [[GI - Biliary imaging]].
 
 | | AIDS cholangiopathy | PSC |
 | --- | --- | --- |
-| Extrahepatic strictures | Long (1–2 cm or more) | Short (a few mm) |
+| Extrahepatic strictures | Long (over 2 cm) | Short (rarely over 5 mm) |
 | Saccular outpouchings | Absent | Present |
 | Papillary stenosis | **Yes** (the key clue) | No |
 
@@ -182,7 +183,7 @@ Review in [[GI - Liver]], [[GI - Spleen]] and [[GI - Biliary imaging]].
 | Type | Clue |
 | --- | --- |
 | Autoimmune (IgG4) | Sausage-shaped gland, delayed-enhancing capsule-like rim, **no duct dilation, no calcification**, few attack symptoms, steroid responsive |
-| Groove | Soft tissue in the pancreaticoduodenal groove, duodenal wall cysts and narrowing; mimics head cancer but rarely obstructs the CBD |
+| Groove | Young men who drink heavily *(Core Rad p. 152)*; soft tissue in the pancreaticoduodenal groove, duodenal wall cysts and narrowing; mimics head cancer but causes less obstructive jaundice (duodenal stenosis or CBD stricture in about half, *CTC p. 544*) |
 | Tropical | Young, malnutrition, large ductal stones; higher cancer risk |
 | Hereditary | Young (PRSS1, SPINK1); looks like tropical; higher cancer risk |
 | Ascaris | Commonest parasitic cause; worm may be seen in the ducts |
@@ -193,11 +194,13 @@ IgG4-related disease also includes retroperitoneal fibrosis, sclerosing cholangi
 
 | Lesion | Patient | Site | Key features | Malignant risk |
 | --- | --- | --- | --- | --- |
-| Main-duct IPMN | 40s–60s | Main duct | Diffuse or segmental duct dilation | High (about 60%) |
-| Side-branch IPMN | 50s–60s | Head, uncinate | **Communicates with the duct** | Low |
-| Serous cystadenoma ("grandmother") | Women over 60 | Head | Microcystic honeycomb, central scar or calcification, VHL | Benign |
-| Mucinous cystic neoplasm ("mother") | Women in their 40s–50s | Body, tail | Few larger cysts, peripheral calcification, no communication | Premalignant |
+| Main-duct IPMN | 40s–50s | Main duct | Diffuse or segmental duct dilation | High (about 60%) |
+| Side-branch IPMN | 50s–60s | Head, uncinate | **Communicates with the duct** | Low (about 5%) |
+| Serous cystadenoma ("grandmother") | Women over 60 | Head | Microcystic honeycomb, central scar or calcification, glycogen rich, VHL | Benign |
+| Mucinous cystic neoplasm ("mother") | Women in their 40s–50s | Body, tail | Few larger cysts (sometimes unilocular), peripheral calcification, no communication | Premalignant |
 | Solid pseudopapillary ("daughter") | Young women (20s), often Asian or Black | Tail | Large (5–10 cm), solid and cystic, capsule, hemorrhage, gradual enhancement | Low grade |
+
+- Core Rad: IPMN is the "grandfather" tumor (usually elderly men); main-duct type = duct >5 mm, branch-duct type = communicating cysts >5 mm. MCN = fewer than 6 cysts over 2 cm; serous = more than 6 cysts under 2 cm *(Core Rad pp. 157–158)*.
 
 Review in [[GI - Pancreas]] and [[GI - Biliary imaging]].
 
@@ -281,18 +284,18 @@ Review in [[GI - Stomach]], [[GI - Large bowel]], [[GI - Small bowel]] and [[GI 
 | --- | --- | --- |
 | Mesoblastic nephroma | Newborn | Solid renal tumor of infancy; can be present at birth |
 | Nephroblastomatosis | Infants | Persistent nephrogenic rests; can turn into (often bilateral) Wilms; follow with ultrasound until about 7–8 years |
-| Wilms | About 3–4 | Commonest renal tumor of childhood; ball-like, invades veins; lung metastases |
+| Wilms | About 3–4 | Commonest renal tumor of childhood (over 90%; 95% before age 10); never congenital; ball-like, invades veins; lung metastases |
 | Clear cell sarcoma | About 3–4 | Bone metastases |
-| Rhabdoid tumor | Infants | Very aggressive; associated brain tumors (AT/RT) |
+| Rhabdoid tumor | Infants (CTC table lists ~4) | Very aggressive; associated brain tumors (AT/RT) |
 | Multilocular cystic nephroma | Young boys | See above |
-| RCC | Teens | Commonest renal cancer in adolescents; translocation type after chemotherapy, medullary with sickle trait, clear cell with VHL |
+| RCC | Teens | Commonest renal cancer in adolescents; translocation type after chemotherapy, medullary with sickle trait, clear cell with VHL (usually bilateral) |
 | Lymphoma | Teens | Non-Hodgkin, multifocal |
 
 <div class="tbl-cap"><b>Table 192.23</b> Neuroblastoma vs Wilms, and vs adrenal hemorrhage</div>
 
 | Neuroblastoma | Wilms |
 | --- | --- |
-| Usually under 2 (can be prenatal) | About age 4, rarely under 6 months |
+| Usually under 2 (can be prenatal) | About age 4, essentially never before 2 months *(CTC p. 548)* |
 | Calcifies in about 90% | Calcifies in under 10% |
 | Encases vessels | Invades veins |
 | Poorly marginated, crosses midline | Well circumscribed, claw sign |
@@ -309,10 +312,10 @@ Review in [[GI - Stomach]], [[GI - Large bowel]], [[GI - Small bowel]] and [[GI 
 | RCC subtype | Association |
 | --- | --- |
 | Clear cell | Commonest; VHL |
-| Papillary | Hereditary papillary RCC; dialysis/acquired cystic disease |
+| Papillary | Hereditary papillary RCC; dialysis/acquired cystic disease; transplant kidney (CTC) |
 | Chromophobe | Birt-Hogg-Dube |
 | Medullary | Sickle cell trait |
-| Translocation | Children; prior cytotoxic chemotherapy |
+| Translocation | Commonest in children; prior cytotoxic chemotherapy |
 
 | Cystic kidneys | Other organs | Kidney size |
 | --- | --- | --- |
@@ -351,7 +354,7 @@ ADPKD cysts are round and spread through cortex and medulla; ARPKD cysts are tin
 | Pheochromocytoma, renal artery stenosis, skin nodules, scoliosis | NF1 |
 | Liver vascular shunts, big hepatic artery, GI angiodysplasia, pulmonary AVMs, brain abscess | HHT (Osler-Weber-Rendu) |
 
-*Correction: the book lists Wilms tumor and AML under NF1. AMLs belong to tuberous sclerosis, and NF1's renal link is renal artery stenosis; an association with Wilms is weak.*
+*(corrected) The book lists Wilms tumor and AML under NF1. AMLs belong to tuberous sclerosis, and NF1's renal link is renal artery stenosis; an association with Wilms is weak.*
 
 Review in [[GU - Kidneys]], [[Peds - Pediatric genitourinary]], [[GU - Bladder]] and [[GU - Endocrine tumor syndromes]].
 
@@ -379,7 +382,7 @@ Review in [[GU - Kidneys]], [[Peds - Pediatric genitourinary]], [[GU - Bladder]]
 | UIP | Basal, subpleural **honeycombing** |
 | LAM | Evenly spread thin-walled round cysts; women; tuberous sclerosis |
 | LCH | Young smokers; upper zone nodules that cavitate, then bizarre cysts; spares the costophrenic angles |
-| LIP | Ground glass plus a few perivascular cysts; Sjogren, RA, HIV |
+| LIP | Ground glass (clears with treatment) plus a few thin-walled perivascular cysts; Sjogren, RA, HIV |
 | Chronic eosinophilic pneumonia | Peripheral upper zone consolidation ("reverse batwing"); asthma; steroid responsive |
 | Organizing pneumonia | Patchy peripheral and peribronchial consolidation; reverse halo (atoll) |
 | Angioinvasive aspergillosis | Nodules with a ground-glass halo; later air crescent as neutrophils recover |
@@ -413,20 +416,18 @@ Review in [[GU - Kidneys]], [[Peds - Pediatric genitourinary]], [[GU - Bladder]]
 | Below 200 | PCP; TB with a primary-type pattern |
 | Below 50–100 | CMV, disseminated fungi, MAC |
 
-*Correction: the book places atypical mycobacteria under 200; disseminated MAC (and CMV) usually appear with CD4 under about 50.*
+*(corrected) The book places atypical mycobacteria under 200; disseminated MAC (and CMV) usually appear with CD4 under about 50.*
 
 ### ACR appropriateness items the book singles out
-The book lists three chest items drawn from the ACR Appropriateness Criteria. Two need updating.
+<div class="tbl-cap"><b>Table 192.32</b> Chest imaging choices from the ACR criteria (as listed in CTC p. 552)</div>
 
-<div class="tbl-cap"><b>Table 192.32</b> Chest imaging choices from the ACR criteria</div>
+| Scenario | Book |
+| --- | --- |
+| Patient on a ventilator in the ICU | Daily chest film |
+| Chest pain with high suspicion of aortic dissection | Chest film first |
+| Suspected metastatic disease to the lungs | Chest film first |
 
-| Scenario | Book | Current ACR position |
-| --- | --- | --- |
-| Patient on a ventilator in the ICU | Daily chest film | **No routine daily film.** Image for a change in clinical status and after placing a tube or line. |
-| Chest pain with high suspicion of aortic dissection | Chest film first | A chest film is often obtained to look for other causes, but **CTA of the chest (or TEE/MRA if CT is contraindicated) is the test that answers the question**; a normal chest film does not exclude dissection. |
-| Suspected metastatic disease to the lungs | Chest film first | A chest film is a reasonable starting point for low-risk staging, but **chest CT** is used when the primary commonly spreads to the lung or the result changes management. |
-
-*Correction: the ACR stopped endorsing routine daily ICU chest films in 2015, and dissection is diagnosed with CTA, not radiography.*
+*(corrected) Routine daily ICU films are no longer recommended (image for clinical change or a new device), and a normal chest film does not exclude dissection; CTA is the diagnostic test.*
 
 Review in [[Thoracic - Mediastinum]], [[Thoracic - Diffuse lung disease]], [[Thoracic - Pulmonary infection]], [[Thoracic - Pulmonary edema and ICU imaging]] and [[Vascular - Acute aortic syndrome]].
 
@@ -442,8 +443,8 @@ Review in [[Thoracic - Mediastinum]], [[Thoracic - Diffuse lung disease]], [[Tho
 | Myxoma | T1 low to intermediate, T2 high (myxoid), heterogeneous enhancement |
 | Acute vs chronic infarct | T2: edema bright in acute, scar dark in chronic |
 | ARVC | Fat in a thin dilated RV wall on T1 (function and wall motion now matter more than fat) |
-| Microvascular obstruction | Dark core on first-pass and early post-contrast images |
-| Infarct | Late gadolinium enhancement about 10–20 minutes after contrast |
+| Microvascular obstruction | Dark core on first-pass (~25 s) and early post-contrast images |
+| Infarct | Late gadolinium enhancement about 10–12 minutes after contrast *(CTC p. 553)* |
 
 <div class="tbl-cap"><b>Table 192.34</b> LGE patterns</div>
 
@@ -464,6 +465,7 @@ Review in [[Thoracic - Mediastinum]], [[Thoracic - Diffuse lung disease]], [[Tho
 | Neck | Wide | Narrow |
 | Usual artery | LAD | Circumflex or RCA |
 | Location | Anterolateral wall, apex | Posterior or inferior wall |
+| Chest film | Focal bulge of the mid-LV wall or apex | Retrocardiac density on PA, abnormal posterior contour on lateral *(CTC p. 554)* |
 | Calcification | Common | Uncommon |
 | Rupture risk | Low; medical management | High; surgery |
 
@@ -478,10 +480,10 @@ Review in [[Thoracic - Mediastinum]], [[Thoracic - Diffuse lung disease]], [[Tho
 | Ross | Child with a diseased aortic valve: pulmonary autograft into the aortic position, homograft for the pulmonary valve |
 | Bentall | Composite graft replacing aortic root and valve (Marfan) |
 | Blalock-Taussig shunt | Subclavian artery to PA (artery to artery); raises lung flow; stenosis at the PA end |
-| Glenn | SVC to PA (vein to artery); SVC syndrome, pulmonary AVMs over time |
+| Glenn | SVC to PA (vein to artery); SVC syndrome, PA aneurysms (CTC), pulmonary AVMs over time |
 | Fontan | All systemic venous return to the PAs, bypassing the heart; atrial dilation and arrhythmia, plastic bronchitis, protein-losing enteropathy, liver fibrosis |
 
-*Correction: the book labels Senning and Mustard as arterial switches. They are atrial switches; Jatene is the arterial switch.*
+*(corrected) The book labels Senning and Mustard as arterial switches. They are atrial switches; Jatene is the arterial switch.*
 
 <div class="tbl-cap"><b>Table 192.37</b> Vasculitis by vessel size</div>
 
@@ -518,7 +520,7 @@ Review in [[Cardiac - Cardiac MRI]], [[Cardiac - Ischemic heart disease]], [[Car
 | Ga-67 | Iron | 93, 185, 300, 394 | 78 h (3.3 d) |
 | I-131 | Iodine | 364 | 8 d |
 | F-18 | (FDG is a glucose analog) | 511 | 110 min |
-| Sr-89 | Calcium | (beta) | 50.5 d |
+| Sr-89 | Calcium | (beta) | 50.5 d (about 14 d in bone) |
 | Sm-153 | | (beta, 103 gamma) | 46 h |
 | Ra-223 | Calcium | (alpha) | 11.4 d |
 | Y-90 | | (beta) | 64 h |
@@ -589,11 +591,11 @@ Review in [[Cardiac - Cardiac MRI]], [[Cardiac - Ischemic heart disease]], [[Car
 
 | Transplant problem | Timing | Perfusion | Excretion |
 | --- | --- | --- | --- |
-| ATN | First days | Preserved | Delayed |
+| ATN | First days (about 3–4 days post-op) | Preserved | Delayed |
 | Calcineurin-inhibitor (cyclosporine) toxicity | Weeks to months later | Preserved | Delayed |
 | Acute rejection | Usually after the first week | **Reduced** | Delayed |
 
-*Correction: the book times acute rejection immediately after surgery; that is hyperacute rejection (now rare). Acute rejection typically appears after about 5 days.*
+*(corrected) The book times acute rejection immediately after surgery; that is hyperacute rejection (now rare). Acute rejection typically appears after about 5 days.*
 
 <div class="tbl-cap"><b>Table 192.44</b> White cell and infection agents</div>
 
@@ -622,7 +624,7 @@ Review in [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]]
 | Ring enhancement | Ring enhancement |
 | Hemorrhage common | Hemorrhage less common |
 | Thallium cold, FDG cold | Thallium hot, FDG hot |
-| Low rCBV on perfusion | High rCBV |
+| Low rCBV on perfusion | High rCBV (occasionally low, *CTC p. 561*) |
 
 <div class="tbl-cap"><b>Table 192.46</b> Brain infections in AIDS</div>
 
@@ -660,12 +662,12 @@ Review in [[Nucs - Whole-body imaging of neoplasm, infection, and inflammation]]
 
 | Tumor | Who | Where | Key features |
 | --- | --- | --- | --- |
-| Inverted papilloma | Men 40–70 | Lateral nasal wall at the middle meatus, into the antrum | Convoluted cerebriform pattern on MRI; focal hyperostosis at the origin; about 10% harbor SCC |
+| Inverted papilloma | Men 40–70 (M:F about 4:1) | Lateral nasal wall at the middle meatus, into the antrum | Convoluted cerebriform pattern on MRI; focal hyperostosis at the origin; entrapped bone in ~40%; about 10% harbor SCC |
 | Esthesioneuroblastoma | Bimodal (20s and 60s) | Olfactory recess, through the cribriform plate | Dumbbell with a waist at the plate; avid homogeneous enhancement; octreotide avid |
-| SNUC | Wide range | Ethmoid more than maxilla | Large (over 4 cm), destructive, necrotic |
-| Squamous cell carcinoma | Over 40 | Maxillary antrum (about 80%) | Commonest sinonasal cancer; bone destruction; T2 low-intermediate (cellular), enhances less than other tumors |
-| Juvenile angiofibroma | Adolescent boys | Sphenopalatine foramen | Avid enhancement, flow voids, widens the pterygopalatine fossa; embolize before surgery |
-| Lymphoma | Older adults | Nasal cavity more than sinuses | Homogeneous, T2 low (cellular), bone remodeling or destruction |
+| SNUC | Wide range (30s–90s) | Ethmoid more than maxilla | Large (over 4 cm), destructive, necrotic |
+| Squamous cell carcinoma | Over 40 (95%) | Maxillary antrum (about 80%) | Commonest sinonasal cancer; bone destruction; T2 low-intermediate (cellular), enhances less than other tumors |
+| Juvenile angiofibroma | Adolescent boys (rare under 8 or over 25) | Sphenopalatine foramen | Avid enhancement, flow voids, widens the pterygopalatine fossa; embolize before surgery; radiation alone cures ~80% *(CTC p. 562)* |
+| Lymphoma | Older adults (peak 60s) | Nasal cavity more than sinuses | Homogeneous, T2 low (cellular), bone remodeling or destruction |
 
 Review in [[Neuro - Brain tumors]], [[Neuro - Brain infection]], [[Neuro - Subarachnoid hemorrhage and aneurysms]] and [[Head & Neck - Paranasal sinuses, nasal cavity, and anterior skull base]].
 
@@ -691,7 +693,7 @@ Review in [[Neuro - Brain tumors]], [[Neuro - Brain infection]], [[Neuro - Subar
 > **Cardiac amyloidosis.**
 
 > [!question]- A ventilated ICU patient is stable. Does he need a chest film every morning?
-> **No.** Current ACR guidance is to image for clinical change or after placing a device, not routinely every day.
+> **No.** Image for clinical change or after placing a device, not routinely every day. *(CTC p. 552 still lists "daily CXR"; that recommendation is outdated.)*
 
 > [!question]- A patient with AIDS has a ring-enhancing basal ganglia lesion that is cold on thallium SPECT.
 > **Toxoplasmosis** (lymphoma would be thallium and FDG hot).

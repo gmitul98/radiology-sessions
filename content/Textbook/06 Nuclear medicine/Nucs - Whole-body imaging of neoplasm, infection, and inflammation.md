@@ -63,9 +63,10 @@ cssclasses: [textbook, sys-nucs]
 > **I-123 vs I-131 MIBG:** I-123 images better (159 keV) and gives results within 24 hours; I-131 is cheaper and allows longer delays and therapy planning. **Faint symmetric adrenals** are seen in about **75% of I-123** but only **15% of I-131** studies.
 
 ### Indium-111 pentetreotide (Octreoscan)
-- **In-111:** **cyclotron-produced**, **electron capture**, two gammas at **171 and 245 keV**, **half-life 67 hours**. *Core Radiology prints 173 and 247 keV; the standard values are 171 and 245 keV.* Like gallium, In³⁺ behaves like iron and binds **transferrin**.
+- **In-111:** **cyclotron-produced**, **electron capture**, two gammas at **171 and 245 keV**, **half-life 67 hours**. *Core Radiology and CTC (p. 552) both print 173 and 247 keV; the standard values are 171 and 245 keV.* In-111 can be chelated (via DTPA) to almost anything, including DTPA for **cisternography** *(CTC p. 552)*. Like gallium, In³⁺ behaves like iron and binds **transferrin**.
 - **Pentetreotide = octreotide conjugated to DTPA**, which chelates the In-111. Octreotide is a **somatostatin analog**.
 - It finds tumors with **somatostatin receptors**, historically called **APUD tumors**. Most common uses: **carcinoid** and **islet cell tumors such as gastrinoma**. **Low sensitivity for insulinoma.** CTC also lists paraganglioma, Merkel cell tumor, small cell lung cancer, medullary thyroid cancer, lymphoma, and **meningioma**.
+- Octreotide binds only **2 of the 5 somatostatin receptor subtypes**; the scan works because ~80% of NETs express those two *(CTC p. 552)*.
 - **Paragangliomas (extra-adrenal pheos)** are seen better with pentetreotide than with MIBG, although it is rarely used for that.
 - **Normal distribution:** **intense kidneys and spleen**, slightly less **liver**; also thyroid, pituitary, gallbladder, bowel, bladder.
 - Imaging is done at about **4 hours** (before bowel activity) and **24 hours** (to prove abdominal activity is bowel). **SPECT-CT** is almost always added.
@@ -83,11 +84,11 @@ cssclasses: [textbook, sys-nucs]
 | Tumor | First-line nucs agent | Notes |
 | --- | --- | --- |
 | **Adrenal pheochromocytoma** | **I-123 MIBG** | Pentetreotide second line if MIBG negative (renal uptake can hide an adrenal lesion) |
-| **Extra-adrenal pheo / paraganglioma** | MIBG (63–100%) or **pentetreotide** | Pentetreotide more sensitive; most are also **FDG avid** |
-| **Neuroblastoma** | **MIBG** | Also finds bone metastases better than MDP |
-| **Carcinoid** | **Pentetreotide** (now Ga-68 DOTATATE) | MIBG inferior |
-| **Gastrinoma** | **Pentetreotide** | Good sensitivity (~85%) |
-| **Insulinoma** | Neither is good (~30%) | Watch for hypoglycemia |
+| **Extra-adrenal pheo / paraganglioma** | MIBG (63–100%) or **pentetreotide** | Pentetreotide more sensitive (CTC ~95%); MIBG only takes in functional subtypes; most are also **FDG avid** |
+| **Neuroblastoma** | **MIBG** | Also finds bone metastases better than MDP; CTC: MIBG ~95% vs octreotide ~64% |
+| **Carcinoid** | **Pentetreotide** (now Ga-68 DOTATATE) | MIBG inferior (CTC: ~50–70% vs 80–90%); the two are similar for liver mets |
+| **Gastrinoma** | **Pentetreotide** | Good sensitivity (~85%); gastrinoma is usually malignant |
+| **Insulinoma** | Neither is good (~30%) | Watch for hypoglycemia; insulinoma is usually benign |
 | **Non-functioning islet cell tumor** | **FDG PET** (CTC) | — |
 | **Medullary thyroid cancer** | Pentetreotide > MIBG | Negative with rising calcitonin → FDG PET |
 
@@ -137,7 +138,7 @@ cssclasses: [textbook, sys-nucs]
 - **Cyclotron-produced**, **electron capture**, **half-life 78 hours**. Multiple gammas at **93, 184, 300, and 393 keV** (roughly **90, 190, 300, 390**). *Core Radiology prints 296 and 388 keV; the standard values are about 300 and 393 keV.*
 - Ga³⁺ behaves like iron and **binds transferrin**, which collects in **infection, inflammation, and tumor**. Very nonspecific.
 - **Normal distribution:** **nasopharynx, lacrimal and salivary glands, liver, colon, bone marrow** (plus faint lungs early). **Bowel and liver activity limit abdominal use.**
-- **Kidneys still visible after 24 hours are never normal**: renal disease or obstruction.
+- **Kidneys still visible after 24 hours are never normal**: renal disease or obstruction. *(CTC p. 511 says the kidneys and bladder are seen in the first 24 h and may stay faintly visible up to 72 h.)*
 - **Diffuse lung uptake is abnormal:** **Pneumocystis pneumonia, IPF, sarcoidosis, lymphangitic carcinomatosis, miliary TB, fungal infection** (see [[Nucs - Pulmonary#4. Gallium lung imaging (CTC)]]).
 - Largely **replaced by FDG PET-CT**. Its remaining first-line use is **vertebral (discovertebral) osteomyelitis**.
 
@@ -152,7 +153,7 @@ cssclasses: [textbook, sys-nucs]
 - **Panda + lambda together strongly suggests sarcoidosis.**
 
 > [!nextstep] Next step · Crack the Core
-> **Gallium is still better than In-WBC for the spine; In-WBC is better than gallium for the abdomen and pelvis** (gallium has normal bowel uptake). **Malignant otitis externa** is hot on both gallium and bone scan (temporal bone). For **treatment monitoring**, get a **pre-treatment** gallium scan to prove the tumor is gallium avid.
+> **Gallium is still better than In-WBC for the spine; In-WBC is better than gallium for the abdomen and pelvis** (gallium has normal bowel uptake). **Malignant otitis externa** is hot on both gallium and bone scan (temporal bone). For **treatment monitoring**, get a **pre-treatment** gallium scan to prove the tumor is gallium avid. Historically gallium separated **residual lymphoma (Hodgkin and non-Hodgkin) from post-treatment fibrosis** *(CTC p. 556)*.
 
 ### Thallium-201
 - **Cyclotron-produced**, **electron capture**; imaged with low-energy **mercury daughter x-rays at 69–81 keV**. **Half-life 73 hours.** A **potassium analog**.
@@ -200,7 +201,7 @@ cssclasses: [textbook, sys-nucs]
 **I-123 MIBG is first line.** **In-111 pentetreotide** is second line if MIBG is negative, but **normal renal uptake** can hide an adrenal lesion.
 
 > [!pearl] Pearl · Crack the Core
-> **MIBG is better than octreotide for benign adrenal pheos** (about 90% of them); octreotide is better for the **malignant / extra-adrenal** minority. **MIBG is better than CT or MRI for finding extra-adrenal pheos.**
+> **MIBG is better than octreotide for benign adrenal pheos** (about 90% of them); octreotide is better for the **malignant / extra-adrenal** minority (FDG also works, but octreotide is cheaper, so it is used first when malignancy is suspected). **MIBG is better than CT or MRI for finding extra-adrenal pheos.**
 
 ### Extra-adrenal pheochromocytoma (paraganglioma, glomus tumor)
 - **I-123 MIBG sensitivity 63–100%**. Uptake can be lost with **dedifferentiation**, altered membrane transporters, or **interfering drugs**.

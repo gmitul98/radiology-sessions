@@ -32,6 +32,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#4. Recurrent disc herniation vs scar|4. Recurrent disc herniation vs scar]]
 > - [[#5. Failed back surgery syndrome (CTC)|5. Failed back surgery syndrome (CTC)]]
 > - [[#6. Lumbar puncture, myelography, and blood patch (CTC)|6. Lumbar puncture, myelography, and blood patch (CTC)]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -139,7 +140,7 @@ When pain comes back after a discectomy, the question is usually **recurrent (or
 > **Arachnoiditis buzzwords: "clumped nerve roots" and "empty thecal sac."** Enhancement in the first 6 weeks after surgery is expected.
 
 > [!nextstep] Next step · Crack the Core
-> **Conjoined nerve root** (two roots sharing one dural sleeve) is the **most common nerve root anomaly.** On axial T1 look for **asymmetry of the anterolateral corner of the dural sac**. If it is called a disc and resected, it becomes a cause of failed back surgery.
+> **Conjoined nerve root** (two roots sharing one dural sleeve) is the **most common nerve root anomaly.** On axial T1 look for **asymmetry of the anterolateral corner of the dural sac**. If it is called a disc and resected, it becomes a cause of failed back surgery. A variant on the theme: a root **absent at one level and duplicated** at the next *(CTC p. 283)*.
 
 ---
 
@@ -165,7 +166,7 @@ When pain comes back after a discectomy, the question is usually **recurrent (or
 > **Low-lying conus.** Before puncturing, check where the cord ends and move down if needed.
 
 ### Post-dural puncture headache (PDPH)
-A tiny dural hole leaks CSF and causes **intracranial hypotension**. The headache is **bilateral, worse sitting up, better lying down**, and worse with coughing or straining. It usually starts **24–48 hours** after the puncture.
+A tiny dural hole leaks CSF and causes **intracranial hypotension**. The headache is **bilateral, worse sitting up, better lying down**, and worse with coughing or straining. It usually starts **24–48 hours** after the puncture; larger leaks can present sooner *(CTC p. 285)*.
 
 To reduce the risk:
 - Use a **small needle** (25 G for myelography or injections; a 22 G may be needed for a diagnostic LP to get enough fluid and an accurate opening pressure).
@@ -177,6 +178,14 @@ To reduce the risk:
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Bevel parallel to the fibers, small non-cutting needle, stylet back in before withdrawing** are the three ways to prevent PDPH.
+
+---
+
+## Core Review points
+
+### Fusion and augmentation
+- Screw loosening: lucency **>2 mm** around the screw (or an enlarging one). **Interrupted bridging trabeculae** across the fusion mean motion / pseudarthrosis ([[Spine - Postoperative spine imaging - Questions#Question 1|CR Q 1]]).
+- After kyphoplasty or vertebroplasty, **branching dense material in the pulmonary arteries** = cement embolism ([[Spine - Postoperative spine imaging - Questions#Question 2|CR Q 2]]).
 
 ---
 

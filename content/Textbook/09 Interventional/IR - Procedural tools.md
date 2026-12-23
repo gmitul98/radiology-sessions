@@ -21,7 +21,7 @@ cssclasses: [textbook, sys-ir]
 > - **Sizing units:** needles in **gauge** (bigger number = smaller needle), wires in **inches** (diameter) and **cm** (length), catheters in **French by outer diameter**, **sheaths in French by inner diameter**. **3 Fr = 1 mm.**
 > - **A sheath's outside is ~2 Fr bigger than its name:** a 6 Fr sheath fits a 6 Fr catheter but makes an ~8 Fr (2.7 mm) hole.
 > - **Hydrophilic wire** = cross a stenosis or get into a tight spot. **Stiff wire** (Amplatz, Lunderquist) = push a sheath, drain, or stent graft over it.
-> - **Balloon 10–20% bigger than the normal vessel; stent 1–2 cm longer and 1–2 mm wider than the lesion.** Use **self-expanding** stents where they could be crushed (joints, superficial vessels); **balloon-expandable** for precise placement (renal ostium).
+> - **Balloon 10–20% bigger than the normal vessel; stent 1–2 cm longer than the lesion and 1–2 mm wider than the normal lumen.** Use **self-expanding** stents where they could be crushed (joints, superficial vessels); **balloon-expandable** for precise placement (renal ostium).
 > - **Coils = precise, permanent, but no re-access.** Coil **distal then proximal** to a lesion. **Never coil for hemoptysis** (except a Rasmussen aneurysm) and **always coil (never particles) a pulmonary AVM**.
 > - **Gelfoam is temporary (2–6 weeks)**; gas in a freshly embolized organ is expected and can mimic an abscess.
 > - **Post-embolization syndrome** (pain, fever, nausea in the first days) is expected and is not infection.
@@ -91,6 +91,8 @@ Standard wires have a **floppy straight tip or a J-tip**, which can be pushed bl
 
 The J matters: a J-tip doesn't dig up plaque and tends to skip past branches. The number on a J (3, 5, 10, 15 mm) is the **radius of the curve**; a bigger J skips bigger branches. The classic use is a **15 mm J to skip the profunda femoris during an antegrade femoral stick.**
 
+- CTC splits wires into **non-steerable** (supportive rails, not for crossing stenoses or selecting branches) and **steerable** (shaped tips; hydrophilic ones reach the tightest spots) *(CTC p. 351)*.
+
 ### Hydrophilic wires
 Hydrophilic wires are slick when wet and are used to **cross a stenosis**, or to get into a tight spot such as a small, tortuous vessel or the initial cannulation of an existing drain during a routine check and change. Examples: **Glidewire** (Terumo) and **Roadrunner** (Cook).
 
@@ -132,7 +134,7 @@ Crack the Core lines wires up from floppiest to stiffest: **Bentson → standard
 ### Catheter sizing
 Catheters are sized in **French (Fr) by outer diameter. 1 Fr = 0.33 mm, so diameter in mm = Fr ÷ 3** (a 6 Fr catheter is 2 mm across). The inner lumen is a little smaller. A standard 0.035 wire fits through a 4 Fr or larger catheter.
 
-A catheter package lists three numbers: **outer diameter in French, length in centimeters, and the largest wire it takes in inches** (e.g., "4, 110, 0.035" = a 4 Fr, 110 cm catheter that takes up to a 0.035 wire).
+Standard catheter lengths run about **45–125 cm** *(CTC p. 353)*. A catheter package lists three numbers: **outer diameter in French, length in centimeters, and the largest wire it takes in inches** (e.g., "4, 110, 0.035" = a 4 Fr, 110 cm catheter that takes up to a 0.035 wire).
 
 > [!pearl|margin] Pearl · Crack the Core
 > "4, 110, 0.035" on a package: it's a **4 Fr catheter**, which needs a **4 Fr sheath or larger** (sheaths are named by inner diameter) and accepts a **0.035 wire or smaller** (a 0.038 won't fit).
@@ -258,6 +260,7 @@ Crack the Core's indication: **>50% stenosis with symptoms** (symptoms are requi
 ### Sizing and risks
 - Pick a balloon **10–20% larger than the normal vessel diameter** (measure the normal segment, not a post-stenotic dilation).
 - Balloons are sized as **diameter (mm) × length (cm)**: a 10 × 6 balloon is 10 mm wide and 6 cm long.
+- **Popliteal balloon: about 4 mm.** Larger balloons dilate more forcefully but raise the risk of rupture and dissection *(CTC p. 367)*.
 - **Risks: distal emboli, vessel rupture, and dissection.** Give **anticoagulation (usually heparin)** during angioplasty.
 
 > [!figure] Figure 75.7
@@ -328,7 +331,7 @@ A stent **can't open a vessel any further than the balloon did; it only prevents
 - Rule of thumb: **oversize ~10% for arteries and ~20% for veins.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> Sizing numbers to memorize: **balloon 10–20% over the normal vessel; stent 1–2 cm longer and 1–2 mm wider than the lesion.**
+> Sizing numbers to memorize: **balloon 10–20% over the normal vessel; stent 1–2 cm longer than the lesion and 1–2 mm wider than the normal lumen.**
 
 ---
 
@@ -345,13 +348,15 @@ Embolics are either **permanent** (coils, plugs, particles, glue, sclerosants) o
 >
 > Embolic agents by vessel size and permanence. Large vessel permanent: coils, Amplatzer occluder. Large vessel temporary: Gelfoam pledget/sheet, autologous clot. Small vessel permanent: particles, liquid sclerosants, thrombin, Ethiodol. Small vessel temporary: microspheres, Gelfoam powder. <span class="fig-src">Crack the Core, p. 375</span>
 
-*Crack the Core files microspheres as temporary. Standard teaching is that the microspheres used in practice (trisacryl gelatin, as in fibroid embolization) are permanent, like PVA; only special resorbable spheres are temporary.*
+*Crack the Core's chart files microspheres as temporary; Core Radiology groups particles, including trisacryl gelatin microspheres, with the permanent agents.*
+- CTC's distal-embolic size: **small particles <250 µm** to infarct tissue *(CTC p. 371)*.
 
 ### Coils
 Coils occlude a vessel by **creating stasis and thrombosis**.
 - **Advantage:** **precise, quick placement with no distal embolization.**
 - **Disadvantage:** **you lose distal access.** Once coiled, the vessel can't be re-entered for retreatment.
 - **Technique for a focal lesion: coil distal to it first, then proximal** ("closing the back door, then the front door"), so it can't refill from retrograde collaterals.
+- Coils are **pushed** through a coaxial system, or **chased with a saline bolus** when precision isn't needed; they can be packed behind an Amplatzer plug or anchored with scaffolding coils *(CTC p. 372)*.
 - Standard coils go through a 4–7 Fr catheter; **microcoils** need a **microcatheter** (they ball up and jam a standard catheter). **"Accurate deployment" = detachable coils.**
 
 > [!pitfall] Pitfall · Crack the Core
@@ -385,7 +390,7 @@ Particles are **microscopic (sized in microns)** and flow distally to plug small
 ### Liquid embolics (glue)
 **Cyanoacrylate** (glue) and **ethylene vinyl alcohol (Onyx)** polymerize when they meet blood and can embolize a structure very quickly. Onyx sets slowly from outside in, allowing more controlled delivery; it is typically used for neuro procedures and hypervascular spine tumors.
 
-**Ethiodol (Lipiodol)** is an oily agent that blocks at the arteriole level. It is **radiopaque** and **flows preferentially into hepatocellular carcinoma**, which is why it is used in chemoembolization.
+**Ethiodol (Lipiodol)** is an oily agent that blocks at the arteriole level. It is **radiopaque** and **flows preferentially into hepatocellular carcinoma**, which is why it is used in chemoembolization. Its radiopacity also helps limit non-target embolization and lets you **follow tumor size** *(CTC p. 374)*.
 
 ### Sclerosants
 Sclerosants **destroy the endothelium**, so the vessel scars, shrinks, and disappears over weeks. Examples: **sodium tetradecyl sulfate, polidocanol, and ethanol** (absolute alcohol, the most painful). Uses: **lymphatic and venous malformations, varices, and small varicose veins.** Because nontarget injury is devastating, sclerotherapy relies on careful mapping, frequent angiograms, and **balloon occlusion** to protect normal territory.
@@ -412,7 +417,7 @@ Sclerosants **destroy the endothelium**, so the vessel scars, shrinks, and disap
 | --- | --- |
 | **Pulmonary AVM** | **Coils** |
 | **Hemoptysis (bronchial artery)** | **PVA particles >325 µm** |
-| Uterine fibroids | PVA or microspheres (~500–900 µm) |
+| Uterine fibroids | PVA or microspheres (~500–900 µm) *(CTC's quick-pick list says 500–1000 µm, p. 375; its UAE page says 500–900, p. 438)* |
 | Generic trauma, peripartum hemorrhage | **Gelfoam** |
 | **Diffuse splenic trauma** | **Amplatzer plug in the proximal splenic artery** (before the short gastrics) |
 | Post-traumatic high-flow priapism | **Autologous clot** |
@@ -420,7 +425,7 @@ Sclerosants **destroy the endothelium**, so the vessel scars, shrinks, and disap
 | Lower GI bleed | **Microcoils** (or particles 300–500 µm) |
 | Hypervascular spine tumor | Onyx |
 | Total renal ablation | **Absolute ethanol** |
-| Partial/selective renal embolization | Glue |
+| Partial/selective renal embolization | Glue (bucrylate–ethiodized oil) |
 | Segmental renal artery aneurysm | Coils |
 | Main renal artery aneurysm | **Covered stent** (or coils after a bare-metal stent) |
 | Upper GI bleed | **Endoscopy first**; then usually coils |

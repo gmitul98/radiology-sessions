@@ -52,6 +52,8 @@ The first question about any brain lesion is which compartment it lives in.
 - The **central sulcus** separates the **primary motor cortex** (precentral gyrus, frontal lobe) in front from the **primary somatosensory cortex** (postcentral gyrus, parietal lobe) behind.
 - The **Sylvian fissure (lateral sulcus)** separates the frontal and parietal lobes above from the temporal lobe below. The parts of those lobes that border the fissure and cover the **insula** are the **operculum**.
 - The **parieto-occipital sulcus** separates the medial parietal lobe (**precuneus**) from the medial occipital lobe (**cuneus**).
+- Neocortex has **6 layers**; the hippocampus has **3**, which is offered as the reason it can look slightly brighter on FLAIR than other cortex *(CTC p. 132)*.
+- Midbrain vocabulary: the **tectum** is behind the aqueduct; the **tegmentum** is in front of it, above the cerebral peduncles. These matter for the midbrain atrophy signs of the neurodegenerative disorders *(CTC p. 134)*.
 
 ### Finding the central sulcus
 **On a sagittal image** just off midline, follow the **cingulate sulcus** backward. It turns upward as the **marginal ramus (pars marginalis)**. The lobule directly in front of the marginal ramus is the **paracentral lobule**, the medial continuation of both the precentral and postcentral gyri, so the central sulcus notches into it just ahead of the marginal ramus.
@@ -139,6 +141,7 @@ The basal (subarachnoid) cisterns are CSF spaces around the base of the brain an
 
 ### Communicating vs noncommunicating
 - **Communicating hydrocephalus:** the ventricles enlarge because CSF volume rises **without a block inside the ventricular system**. Anything that clogs the arachnoid granulations does it: **subarachnoid hemorrhage, meningitis, leptomeningeal metastases** ("blood, pus, and cancer"). All the ventricles are big, although the fourth ventricle is normal in about a quarter of cases.
+- **Overproduction** without obstruction: **choroid plexus papilloma** secretes CSF and gives a communicating pattern *(CTC p. 169)*.
 - **Noncommunicating hydrocephalus:** a lesion **inside the ventricular system** blocks flow and only the ventricles upstream enlarge. Classic causes: a **colloid cyst** at the foramen of Monro, **aqueductal stenosis** (or a tectal glioma), a **posterior fossa mass** compressing the fourth ventricle.
 - **"Obstructive" hydrocephalus** usually means noncommunicating, but technically also covers communicating hydrocephalus from a block at the subarachnoid spaces or granulations.
 - **Hydrocephalus ex vacuo** is ventricular enlargement from **brain volume loss**, not from extra CSF.
@@ -155,6 +158,8 @@ The basal (subarachnoid) cisterns are CSF spaces around the base of the brain an
 > **Find the level by finding the normal ventricle.** Big lateral ventricles only = foramen of Monro (**colloid cyst**). Big lateral and third with a **normal fourth** = **aqueduct** (aqueductal stenosis, tectal glioma). Everything big down to the fourth = **fourth ventricle outlet** (posterior fossa tumor, cerebellar edema or bleed).
 
 **Aqueductal stenosis** is the most common cause of congenital obstructive hydrocephalus, usually from a web at the aqueduct.
+- **Big 4 congenital causes:** aqueductal stenosis, neural tube defect (usually **Chiari II**), **arachnoid cyst**, **Dandy-Walker**. Aqueductal stenosis can give macrocephaly with a thinned cortical mantle *(CTC p. 170)*.
+- **Arachnoid cyst:** CSF density/signal, no solid part, **no restricted diffusion**; matters only through mass effect or blocking a CSF pathway *(CTC p. 170)*.
 
 > [!figure] Figure 84.9
 > ![[CTC2 p170 d1.jpg|520]]
@@ -173,12 +178,19 @@ A form of communicating hydrocephalus with **normal CSF pressure** and the clini
 > [!nextstep] Next step · Crack the Core
 > **Buzz phrase: "ventricular size out of proportion to atrophy."** Elderly patient (60s), ataxia comes first and is worst, upward bowing of the corpus callosum, maybe an aqueductal flow void. **Communicating hydrocephalus + elderly + ataxia = NPH**; treated with a shunt.
 
+- The **frontal and temporal horns** enlarge most; **transependymal flow** can be present on MRI *(CTC p. 169)*.
+- **SHYMA** (syndrome of hydrocephalus in young and middle-aged adults): NPH-like communicating hydrocephalus in middle age, with **headache** in place of incontinence *(CTC p. 169)*.
+
 ### Shunt complications (CTC)
 CTC adds these shunt problems:
 - **Proximal obstruction** (more common than distal): choroid plexus or debris grows into the catheter. The ventricles get bigger compared with the last study.
 - **Distal obstruction:** a loculated **pseudocyst** around the peritoneal tip, or catheter migration.
 - **Overshunting:** slit-like ventricles and **subdural hygromas or hematomas** (less CSF, so more blood by Monro-Kellie).
 - **Infection:** usually within 6 months. **Debris that restricts diffusion in the ventricles** is the best sign of ventriculitis.
+- **Normal setup:** proximal tip in the **frontal horn just in front of the foramen of Monro**; distal tip in the peritoneum (or pleura, right atrium). **Distal migration is more common in children** *(CTC p. 171)*.
+- **Late infection:** ventricular loculations can **trap the 4th ventricle** *(CTC p. 171)*.
+- **Hydrothorax** matters only if large and symptomatic; VP-shunt **ascites** is usually silent but can cause **inguinal hernias and hydroceles** *(CTC p. 171)*.
+- A **pertechnetate shuntogram** (<0.4 mL into the reservoir, no aspiration) can show leak or block *(CTC p. 171)*.
 
 > [!figure] Figure 84.10
 > ![[CTC2 p171 d1.jpg|520]]
@@ -201,7 +213,7 @@ The skull is a closed box. Brain swelling has to be paid for by losing blood or 
 > Monro-Kellie: brain, blood, and CSF share a fixed volume. Losing CSF (leak) makes venous blood expand to compensate; raised CSF pressure (intracranial hypertension) squeezes the venous sinuses. <span class="fig-src">Crack the Core, p. 168</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Intracranial hypotension vs idiopathic intracranial hypertension are Monro-Kellie mirror images.** Low CSF: engorged meninges (dural enhancement), distended sinuses, big pituitary, subdural collections. High CSF (classically an obese middle-aged woman with headache): slit ventricles, partially empty sella, compressed (narrowed) transverse sinuses, tortuous optic nerves, flat posterior sclera; about a third have a **CN VI palsy** as the only deficit.
+> **Intracranial hypotension vs idiopathic intracranial hypertension are Monro-Kellie mirror images.** Low CSF: engorged meninges (dural enhancement), distended sinuses, big pituitary, subdural collections. High CSF (classically an obese middle-aged woman with headache): slit ventricles, partially empty sella, compressed (narrowed) transverse sinuses, tortuous optic nerves, flat posterior sclera; about a third have a **CN VI palsy** as the only deficit. IIH associations: **hypothyroidism, Cushing, vitamin A toxicity** *(CTC p. 168)*.
 
 ### Cytotoxic edema
 **Cell swelling from failed Na/K-ATPase pumps**, most often from **acute ischemia**. First water moves into the cells (**cellular edema**), then from the blood vessels into the extracellular space across an intact blood-brain barrier (**ionic edema**).
@@ -277,7 +289,7 @@ The **cingulate gyrus slides under the falx**; in practice, midline shift.
 Complications of downward herniation:
 - **Ipsilateral CN III palsy:** dilated pupil, eye "down and out."
 - **Ipsilateral PCA compression** → medial temporal and occipital infarct.
-- **Duret hemorrhages:** small bleeds in the **pons/midbrain** from shearing of **perforating basilar branches** as the brainstem is pushed down.
+- **Duret hemorrhages:** small bleeds in the **pons/midbrain** from shearing of **perforating basilar branches** as the brainstem is pushed down. They can also involve the **cerebellar peduncles** *(CTC p. 173)*.
 - **Kernohan notch phenomenon:** the **contralateral cerebral peduncle** is pressed against the tentorium, causing hemiparesis on the **same side as the mass** (a "false localizing" sign).
 
 > [!figure|panels] Figure 84.16
@@ -443,6 +455,11 @@ The main peaks run in **alphabetical order from left to right** on a reversed pp
 > [!pearl] Pearl · Crack the Core
 > **MRS:** **NAA very high = Canavan**; **alanine = meningioma**; **glutamine/glutamate up = hepatic encephalopathy**; **myoinositol up in Alzheimer disease and low-grade glioma**; NAA is a neuronal marker, so non-glial tumors (mets, meningioma) have little or none.
 
+- Minor peaks: **alanine 1.48 ppm**, **glutamine/glutamate (Glx) 2.2–2.4 ppm**, **myoinositol 3.5 ppm** *(CTC p. 188)*.
+- **Myoinositol** is also **up in PML** and **down in high-grade glioma and hepatic encephalopathy** (and in non-Alzheimer dementias) *(CTC p. 188)*.
+- **Higher grade** = less NAA, less creatine, more choline, lactate, and lipid; hence the NAA/Cho, Cho/Cr, and NAA/Cr ratios *(CTC p. 212)*.
+- **Demyelinating** (destroys normal myelin, e.g. MS) vs **dysmyelinating** (abnormal myelin formation, e.g. metachromatic leukodystrophy) *(CTC p. 188)*.
+
 Clinical uses in tumors:
 - **Big lipid/lactate peaks:** high-grade glioma (if non-enhancing) or **lymphoma** (if enhancing).
 - **High choline** favors **tumor over edema** in non-enhancing FLAIR signal, and **tumor progression over radiation necrosis** in an enhancing area.
@@ -564,11 +581,15 @@ Peripheral (ring) enhancement has a long differential, but **high-grade tumor an
 > [!pearl] Pearl · Crack the Core
 > **Abscess wall is thinner on the ventricular side** (less blood supply), which is why abscesses rupture into the ventricle; **intraventricular rupture is an ominous, pre-terminal event**. Atypical abscesses (toxo, fungal) may not restrict.
 
+- Abscess trivia: **high lactate on MRS** and **increased FDG uptake** *(CTC p. 218)*.
+- **Cerebritis** (early infection): vasogenic edema without a defined enhancing rim, maybe spotty restriction *(CTC p. 219)*.
+- **Ventriculitis** usually follows a **shunt or intrathecal chemotherapy**; the ependyma enhances and **fluid-fluid levels** may form *(CTC p. 219)*.
+
 > [!pearl] Pearl · Crack the Core
 > **How many rings?** A **single** ring favors **tumor** (about half of mets and three-quarters of gliomas are solitary); abscesses and MS plaques are **multiple** about 75–85% of the time. Abscesses are usually small (under ~10 mm).
 
 > [!pitfall] Pitfall · Crack the Core
-> **Crossing the corpus callosum:** **GBM and lymphoma** are classic; also radiation necrosis, tumefactive MS, Marchiafava-Bignami, PML, diffuse axonal injury, and transient splenial lesions. **Infarct almost never** does (rich, redundant blood supply).
+> **Crossing the corpus callosum:** **GBM and lymphoma** are classic; also radiation necrosis, tumefactive MS, Marchiafava-Bignami, PML, diffuse axonal injury, and transient splenial lesions. **Infarct almost never** does (rich, redundant blood supply). A **falx meningioma** can mimic a midline-crossing mass *(CTC p. 210)*.
 
 > [!figure] Figure 84.25
 > ![[CTC2 p220 d2.jpg|520]]
@@ -620,7 +641,7 @@ The **leptomeninges** ("lepto" = thin) are the **pia and arachnoid**. Leptomenin
 > Leptomeningeal metastasis: axial post-contrast T1-weighted MRI shows enhancement along the right CN VII/VIII complex in the internal auditory canal (arrow), from metastatic lung adenocarcinoma. <span class="fig-src">Core Radiology, p. 665</span>
 
 Causes:
-- **Meningitis** is the first thought; enhancement reflects BBB breakdown. **Fine, linear = bacterial or viral; thick, nodular = fungal.**
+- **Meningitis** is the first thought; enhancement reflects BBB breakdown. **Fine, linear = bacterial or viral; thick, nodular = fungal.** Complications: **venous thrombosis, vasospasm/stroke, empyema, ventriculitis, hydrocephalus, abscess** *(CTC p. 218)*.
 - **Viral encephalitis** can make cranial nerves enhance in the subarachnoid space.
 - **Leptomeningeal metastases (neoplastic meningitis)** from primary brain tumors (**medulloblastoma, choroid plexus tumors, lymphoma, ependymoma, glioblastoma, germinoma**) or from outside the CNS (**lymphoma, breast cancer**).
 - **Inflammatory amyloid angiopathy** often shows leptomeningeal enhancement with cortical edema and microbleeds.
@@ -650,6 +671,22 @@ Subarachnoid FLAIR signal overlaps with leptomeningeal enhancement:
 | FLAIR | Bright | Bright | Bright |
 | Enhancement | **Yes** | No | No |
 | GRE/SWI | No blooming | **Blooms** | Normal |
+
+---
+
+## Core Review points
+
+### Meninges
+- **IgG4-related disease** causes **hypertrophic pachymeningitis** ; look for autoimmune pancreatitis. ([[Neuro - Neuroimaging fundamentals - Questions#Question 1|CR Q 1]])
+
+### MRS
+- **Neuro-Behçet** favors the **mesodiencephalic junction**; MRS is the best noninvasive way to look for the marked choline rise of high-grade glioma. ([[Neuro - Neuroimaging fundamentals - Questions#Question 2|CR Q 2]])
+
+### Hydrocephalus
+- **NPH support:** high-volume (30–40 mL) **tap test**; **hyperdynamic aqueductal flow** on phase-contrast predicts shunt response. ([[Neuro - Neuroimaging fundamentals - Questions#Question 3|CR Q 3]])
+
+### Artifacts
+- Bright vessels on **noncontrast T1 spin echo** = **entry-slice phenomenon** (unsaturated inflowing spins), the effect TOF MRA exploits. ([[Neuro - Neuroimaging fundamentals - Questions#Question 7|CR Q 7]])
 
 ---
 

@@ -109,7 +109,7 @@ Medial temporal FLAIR signal in an encephalopathic patient is **HSV encephalitis
 | Sides | Often asymmetric, can be bilateral | Often **bilateral and symmetric** |
 | Extent | Medial temporal, insula, inferior frontal, cingulate | Limbic system; group I can add cerebellum, brainstem, deep gray |
 | Hemorrhage | **Common** in adults (blooms on GRE/SWI) | **Not typical** |
-| Diffusion | **Restricts early** | Variable; often no restriction |
+| Diffusion | **Restricts early** (DWI more sensitive than T2; *CTC p. 216*) | Variable; often no restriction |
 | CSF | **HSV PCR positive** | HSV negative, **autoantibodies** |
 | Next step | Acyclovir | Look for a tumor (chest CT for SCLC; testis, ovary) |
 
@@ -123,6 +123,12 @@ Medial temporal FLAIR signal in an encephalopathic patient is **HSV encephalitis
 > **HSV vs MCA infarct:** HSV **spares the basal ganglia**. Same for autoimmune encephalitis: limbic and cortical signal crossing the ACA-MCA-PCA borders with the lentiform nucleus spared is not a stroke.
 
 ---
+
+## Core Review points
+
+### Paraneoplastic syndromes
+- **Anti-Yo and anti-Ri** are paraneoplastic too; **paraneoplastic cerebellar degeneration** (breast, ovarian, Hodgkin) shows **cerebellar atrophy**. ([[Neuro - Autoimmune disorders - Questions#Question 1|CR Q 1]])
+- **FDG-PET** in limbic encephalitis: **hypermetabolic** mesial temporal lobes; CT is usually normal. ([[Neuro - Autoimmune disorders - Questions#Question 1|CR Q 1]])
 
 ## 3. Practice cases
 > [!question]- A 62-year-old smoker has had three months of memory loss and seizures. FLAIR shows bilateral symmetric swelling and brightness of the medial temporal lobes without hemorrhage. HSV PCR is negative.

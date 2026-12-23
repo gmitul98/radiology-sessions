@@ -51,7 +51,7 @@ cssclasses: [textbook, sys-ir]
 2. Catheterize the **gastrorenal shunt from the left renal vein**.
 3. **Inflate a balloon in the shunt outflow** and do a shunt venogram to map the anatomy.
 4. Inject sclerosant upstream into the varices.
-5. Leave the balloon inflated for **4–24 hours** until the sclerosant is static.
+5. Leave the balloon inflated for **4–24 hours** until the sclerosant is static. *(CTC instead aspirates the leftover sclerosant and deflates after 30–50 minutes, p. 392.)*
 
 Newer variations shorten the procedure by closing the shunt with **coils or a vascular plug** instead of a balloon.
 
@@ -65,7 +65,7 @@ Newer variations shorten the procedure by closing the shunt with **coils or a va
 > [!nextstep] Next step · Crack the Core
 > **The gastrorenal shunt is required; its absence is a contraindication.** The classic BRTO patient has **bleeding gastric varices that drain through a gastrorenal shunt**, often with encephalopathy that makes TIPS a poor choice. **Most common side effect: gross hematuria.**
 
-*Crack the Core names isolated gastric varices from splenic vein thrombosis as the classic BRTO case. Standard teaching is different: varices from splenic vein thrombosis (left-sided portal hypertension) are treated on the splenic side (splenectomy or splenic artery embolization). BRTO is for gastric varices from cirrhotic portal hypertension that drain through a gastrorenal shunt.*
+*Crack the Core names isolated gastric varices from splenic vein thrombosis as the classic BRTO case; Core Radiology frames BRTO for gastric varices from cirrhotic portal hypertension that drain through a gastrorenal shunt.*
 
 > [!pearl] Pearl · Crack the Core
 > A **splenorenal shunt** is a "desirable" collateral because it doesn't bleed into the GI tract, but a **large one causes hepatic encephalopathy**. CT shows an enlarged left renal vein and a bulging IVC at the renal vein level.
@@ -113,7 +113,7 @@ Percutaneous ablation is a safe alternative to surgery in carefully chosen patie
 > Radiofrequency ablation of renal cell carcinoma in a 51-year-old man. (A, top) Pre-procedure noncontrast CT shows a hyperdense lesion in the right kidney (arrow). (B, middle) Intraprocedural CT with three ablation probes in place; the ablation zone itself isn't visible during the procedure. (C, bottom) Contrast-enhanced CT at three years shows the expected ablation zone (arrow) with peripheral calcification. <span class="fig-src">Core Radiology, p. 637</span>
 
 > [!pearl] Pearl · Crack the Core
-> **RFA:** target is about **60°C**; **≥100°C carbonizes tissue** and lowers conductance (undertreatment). A **grounding pad** on the leg is required, with blankets between arms/body and between the legs to prevent arcing burns. "**Hot withdrawal**" burns the tract to reduce tumor seeding. Vessels **≥3 mm** cause heat sink.
+> **RFA** is indicated for **HCC and colorectal liver metastases** in non-surgical patients *(CTC p. 403)*. Target is about **60°C**; **≥100°C carbonizes tissue** and lowers conductance (undertreatment). A **grounding pad** on the leg is required, with blankets between arms/body and between the legs to prevent arcing burns. "**Hot withdrawal**" burns the tract to reduce tumor seeding. Vessels **≥3 mm** cause heat sink.
 
 ### Microwave ablation (MWA)
 **Mechanism.** An oscillating electromagnetic field makes **polar molecules (mostly water) keep flipping** to realign, which raises their kinetic energy and heats the tissue. The energy goes straight into the tissue around the antenna. Cell death above 55°C; tissue can exceed 100°C. The antenna is cooled with water or gas.
@@ -183,6 +183,8 @@ Percutaneous ablation is a safe alternative to surgery in carefully chosen patie
 - **Size:** it can look **bigger at 1–4 weeks** (edema); by **3 months** it should be the same size or smaller than the tumor was, and **smaller by 6 months**. Growth after that baseline = recurrence.
 - **Enhancement:** **central or nodular enhancement inside the zone is never normal.** A **smooth, thin, uniform, concentric peripheral rim** ("benign peri-ablational enhancement") is expected early. **Nodular, eccentric, scattered, or crescentic** enhancement = tumor.
 - **Timing:** multiphase CT or MRI at **1 month**; if residual tumor, **treat again**. Then every 3–6 months.
+- **Kidney (CTC):** after successful renal RFA, lesions **<3 cm may look larger at 1–2 months**, while lesions **>3 cm don't grow**; after that, any growth = recurrence *(CTC p. 427)*.
+- **Renal cryoablation follow-up:** at **3, 6, and 12 months**; a good result is **lower density than adjacent kidney** and shrinks faster than after RFA *(CTC p. 407)*.
 - **Vocabulary:** enhancement on the **first** post-treatment study = **residual tumor / incomplete treatment**; new enhancement on a **later** study = **recurrent tumor**.
 
 > [!pearl] Pearl · Crack the Core
@@ -224,6 +226,8 @@ Percutaneous ablation is a safe alternative to surgery in carefully chosen patie
 **Procedure.** Arterial access → **celiac arteriogram** to map anatomy → **selective or superselective** catheterization of the tumor's feeding branches with a microcatheter. With many lesions, treat from a lobar artery (**lobar embolization**). Inject until **stasis or near-stasis**, then document reduced or absent flow.
 
 **Don't do a CT right away**: normal post-procedure changes can look like an abscess.
+
+- In cTACE, particle embolization after the Lipiodol **slows washout** of the drug *(CTC p. 403)*.
 
 > [!figure] Figure 81.7
 > ![[CR p640 fig2.jpg|520]]

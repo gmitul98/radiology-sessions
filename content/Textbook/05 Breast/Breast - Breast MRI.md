@@ -73,8 +73,10 @@ Its main weakness: **MRI is not sensitive to microcalcifications.** Larger calci
 
 > [!pearl] Pearl · Crack the Core
 > **Which risk model should not be used to decide on MRI screening? Gail**, because it ignores detailed family history. If asked which to pick, **Tyrer-Cuzick** is the best general answer. Childhood **chest radiation of about 20 Gy** puts a woman in the high-risk group.
->
-> *CTC uses about 20 Gy; current ACR guidance counts chest radiation of 10 Gy or more before age 30 as high risk.*
+
+- CTC defines MRI-screening candidates as **lifetime risk >20–25%** *(CTC p. 502)*; Core Radiology uses **≥20%**.
+- **More than 20 Gy to the chest in childhood → annual screening MRI starting at age 25 or 8 years after the radiation, whichever is later.** *(CTC pp. 506, 508, 510)*
+- **ACR ratings for supplemental MRI** *(CTC p. 510)*: **high risk** (BRCA or untested first-degree relative of a carrier, chest radiation, ≥20% model risk) → MRI **9**, performed together with mammography/tomosynthesis (complementary, both done); **intermediate risk** (personal history of breast cancer, LCIS/ALH, ADH, or 15–20% model risk) → MRI **7**, never replacing mammography; **average risk** (<15%) → MRI **3** (not appropriate).
 
 ### Staging a known cancer
 MRI can change surgical management by showing the true extent of disease:
@@ -90,6 +92,8 @@ MRI can change surgical management by showing the true extent of disease:
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Contralateral cancer in a woman with a known breast cancer:** found in about **0.1–2% by mammography** but **3–5% by MRI**.
+
+*Related CTC figure: synchronous bilateral cancer is detected in about 2–3% of women by mammography, with a further 3–6% found by MRI; risk is higher with lobular histology and multicentric disease (CTC p. 481).*
 
 ### Residual or recurrent disease
 - **Positive margins after lumpectomy:** MRI maps residual tumor, which often looks like **small nodular enhancement around the lumpectomy cavity**.
@@ -126,11 +130,12 @@ Only after a full mammogram and ultrasound workup is still indeterminate. Exampl
 *Core Rad p. 407 · CTC pp. 471, 502*
 
 ### Background parenchymal enhancement (BPE)
-Normal fibroglandular tissue enhances, and how much it enhances depends on hormones. BPE is a BI-RADS descriptor graded **minimal, mild, moderate, or marked**, judged on the **first post-contrast** images.
+Normal fibroglandular tissue enhances, and how much it enhances depends on hormones. BPE is a BI-RADS descriptor graded **minimal, mild, moderate, or marked**, judged on the **first post-contrast** images. *(CTC p. 471 lists five grades, adding "none" before minimal.)*
 
 - BPE is **normal**. It is most common in the **posterior breast and upper outer quadrant**, and is strongest in the **luteal phase** (second half of the cycle).
 - To reduce it, scan in **days 7–14** of the cycle.
 - **Tamoxifen decreases BPE**; when it is stopped, BPE can rebound.
+- CTC places peak BPE in the **luteal phase, about days 14–28**. *(CTC p. 502)*
 - Interpret against priors with that in mind, ideally scanned with the same contrast agent and at the same point in the cycle.
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -161,7 +166,7 @@ Same words as mammography and ultrasound: **round, oval** (up to two or three ge
 > BI-RADS MRI mass shapes, each with a cartoon and an MRI example: round, oval, and irregular. <span class="fig-src">Core Radiology, p. 407</span>
 
 ### Margin
-**Margin is the MRI feature most predictive of malignancy.** The words are **circumscribed** (favors benign), **irregular**, and **spiculated** (not circumscribed = suspicious). A **spiculated** mass is cancer **84–91%** of the time.
+**Margin is the MRI feature most predictive of malignancy.** The words are **circumscribed** (favors benign), **irregular**, and **spiculated** (not circumscribed = suspicious). A **spiculated** mass is cancer **84–91%** of the time. *(CTC p. 505 rounds this to about 80% and calls spiculation the single most predictive feature.)*
 
 Note that **"irregular" is used for both shape and margin on MRI**, while on mammography it describes shape only.
 
@@ -182,6 +187,11 @@ These terms exist only on MRI:
 > [!pearl] Pearl · Crack the Core
 > **Retired words are distractors.** "Smooth" is no longer an MRI margin, and "enhancing internal septations" and "central enhancement" are no longer internal enhancement terms. **Dark (non-enhancing) internal septations** is the real term, and it means fibroadenoma.
 
+- **"Lobulated"** is no longer a shape term; expect it as a distractor. *(CTC p. 471)*
+- **T2 signal** is a lexicon feature. **Hyperintense** means brighter than parenchyma, as bright as or brighter than fat on T2, or as bright as or brighter than water on fat-saturated T2. *(CTC p. 471)*
+- **Associated findings** that may be reported: nipple retraction, skin thickening, edema, pectoralis invasion, pre-contrast high signal, artifacts. *(CTC p. 471)*
+- For **implants**, report type (silicone vs saline), location (retroglandular vs retropectoral), and intraluminal signs (radial folds, keyhole, linguine). *(CTC p. 471)*
+
 ### Which patterns go with which lesion
 
 <div class="tbl-cap"><b>Table 39.1</b></div>
@@ -201,6 +211,8 @@ These terms exist only on MRI:
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Invasive lobular carcinoma doesn't always enhance**, so a negative MRI doesn't fully exclude ILC.
+
+- When ILC does enhance, **washout is less common** than with IDC. *(CTC p. 483)*
 
 > [!nextstep] Next step · Crack the Core
 > **The "bad words" commit you to biopsy:** irregular shape, spiculated margin, heterogeneous enhancement, rim enhancement.
@@ -269,6 +281,8 @@ Tumors make leaky new vessels, so in theory they **enhance fast and wash out fas
 > ![[CR p410 fig1.jpg|520]]
 >
 > Enhancement kinetic curves: early phase (first 2 minutes) graded slow, medium, or rapid; delayed phase graded persistent (type I), plateau (type II), or washout (type III). <span class="fig-src">Core Radiology, p. 410</span>
+
+- CTC times the delayed (washout) portion at roughly **2 to 6 minutes** after injection. *(CTC p. 503)*
 
 ### Morphology beats kinetics
 - A mass with **malignant morphology** (spiculated, rim enhancing) and a **type I** curve is **still suspicious**.

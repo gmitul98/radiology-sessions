@@ -201,6 +201,7 @@ The **most common form**, from mechanical compression of the brachial plexus.
 **Repeated blunt trauma to the ulnar artery where it crosses the hook of the hamate** injures the wall, causing intimal injury, thrombus, aneurysm, or pseudoaneurysm. The classic story is a **jackhammer operator with ischemia of the 4th and 5th fingers**.
 - **Ultrasound first**, then CTA or MRA.
 - Classic findings: a **corkscrew, tortuous distal ulnar artery at the hook of the hamate**, aneurysmal dilation, and **embolic occlusions of the 4th and 5th digital arteries**.
+- CTC also lists **corkscrew superficial palmar arch** and **ulnar artery occlusion** (the injury involves the ulnar artery and superficial arch) *(CTC p. 334)*.
 - **Treatment is surgical**, because ulnar artery damage is often worse than angiography shows.
 
 > [!figure] Figure 71.8
@@ -311,6 +312,12 @@ The two big ones, **Takayasu arteritis** (young women, often Asian; the aorta an
 | **Buerger** | Small/medium | **Male smoker** | Hand angiogram: digital occlusions, corkscrew collaterals |
 
 Infectious aortitis and mycotic aneurysm are covered in [[Vascular - Thoracic aorta#Infectious aortitis and mycotic aneurysm|Thoracic aorta]] and [[Vascular - Abdominal aorta#Mycotic aneurysm|Abdominal aorta]].
+
+---
+
+## Core Review points
+
+*This bank's only question (pulmonary AVM feeding-artery size threshold for embolization) belongs with pulmonary vessels/HHT, not the arm; it is not taught here.*
 
 ---
 

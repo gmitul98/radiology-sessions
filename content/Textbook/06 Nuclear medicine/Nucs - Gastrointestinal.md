@@ -86,7 +86,7 @@ cssclasses: [textbook, sys-nucs]
 | Regenerating nodule, Budd-Chiari caudate | Hot | — |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Hemangioma on a Tc-99m RBC scan: cold or normal on flow and early images, then markedly hot on delayed blood-pool images (30 min–3 h).** The most common false negative is a **small lesion (<1.5 cm)**. Angiosarcoma can be hot on delays too, but it is **also hot on the flow phase**.
+> **Hemangioma on a Tc-99m RBC scan: cold or normal on flow and early images, then markedly hot on delayed blood-pool images (30 min–3 h).** The most common false negative is a **small lesion (<1.5 cm)**. Angiosarcoma can be hot on delays too, but it is **also hot on the flow phase**. A **partially fibrosed** hemangioma can be a false negative *(CTC p. 538)*.
 
 ### Colloid shift
 **More colloid goes to the spleen and bone marrow**, with the spleen becoming as bright as or brighter than the liver. It means **liver dysfunction**, most commonly **cirrhosis** (portal hypertension also plays a part).
@@ -137,6 +137,7 @@ Tc-99m **sulfur colloid** or **DTPA** is mixed into food or liquid and swallowed
 - After a **6-hour or overnight fast**, a standardized **solid meal**: up to **1 mCi Tc-99m sulfur colloid in scrambled egg whites**, with **toast, jam and water**, eaten within **10 minutes**.
 - Image the stomach **every 60 minutes up to 4 hours**.
 - **Normal: <10% retained at 4 hours.**
+- Gastric emptying is the **gold standard** for gastric motor function; main indication is **diabetic gastroparesis**. CTC: fast at least 4 h; some texts advise the **first 10 days of the menstrual cycle** (hormonal effects) *(CTC p. 530)*.
 - **Liquid-phase** study: **Tc-99m DTPA** in water; shorter imaging because liquids empty faster.
 
 > [!figure] Figure 51.3
@@ -195,13 +196,14 @@ Pertechnetate is taken up and secreted by **gastric mucosa** (mucin-secreting ce
 *Core Rad pp. 464–465 · CTC pp. 531–532*
 
 ### Tc-99m labeled RBCs
-- Pertechnetate must first be **reduced by stannous ion (tin)** before it binds to hemoglobin ("tinning").
+- Pertechnetate must first be **reduced by stannous ion (tin)** before it binds to hemoglobin ("tinning"); it tags the **beta chain** *(CTC p. 531)*.
+- **Modified in vivo/in vitro:** inject tin, draw 3–5 mL blood 15–30 min later into a syringe with pertechnetate and anticoagulant, reinject ~10 min later *(CTC p. 531)*.
 - **In vitro** (Core Radiology's standard): 1–3 mL anticoagulated blood + stannous chloride + oxidizing agent, then Tc-99m. **Labeling efficiency ~95%** (CTC: 98%); takes >20 minutes; most expensive.
 - **In vivo:** inject tin, then pertechnetate. Noisier (CTC: 60–80% labeling), with **free pertechnetate** (stomach, thyroid, salivary glands). Uncommonly used.
 - **Alternative: Tc-99m sulfur colloid** needs little preparation but clears the blood in **2–3 minutes**.
 
 > [!pearl] Pearl · Crack the Core
-> **Labeling efficiencies: in vivo 60–80%, modified in vivo/in vitro ~85%, in vitro ~98%.** Failures are usually from **drug interactions (heparin)** or recent IV contrast. Sulfur colloid bleed scans must be done within ~30 min and have blind spots at the **liver, spleen, and the hepatic and splenic flexures**.
+> **Labeling efficiencies: in vivo 60–80%, modified in vivo/in vitro ~85%, in vitro ~98%.** Failures are usually from **drug interactions (heparin)** or recent IV contrast. Sulfur colloid bleed scans must be done within ~30 min and have blind spots where colloid normally collects: CTC lists the **stomach and the hepatic and splenic flexures** (overlying liver and spleen). Its only advantages are less prep and good target-to-background.
 
 ### Acute GI bleed
 - The tagged RBC study helps pick patients for **angiography**. It detects bleeding as slow as **0.05–0.1 mL/min**, vs about **1 mL/min** for catheter angiography.
@@ -376,6 +378,11 @@ HIDA is an accurate way to show a **bile leak** after cholecystectomy, other sur
 > Severe hepatic dysfunction with cholangiocarcinoma: HIDA at 30 minutes (6.1 mCi Tc-99m disofenin) shows high background and blood-pool activity with minimal liver uptake. A large photopenic defect in the left lobe (arrows) is the cholangiocarcinoma. Some small bowel excretion is present. <span class="fig-src">Core Radiology, p. 467</span>
 
 ---
+
+## Core Review points
+
+### HIDA
+- At 60 min with no gallbladder, **morphine** (over 1–3 min) or a **CCK infusion** can replace delayed imaging; small duodenogastric bile reflux (≤15%) is normal. ([[Nucs - Gastrointestinal - Questions#Question 1|CR Q 1]])
 
 ## 6. Practice cases
 

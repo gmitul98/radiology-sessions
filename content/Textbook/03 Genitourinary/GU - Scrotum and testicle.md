@@ -36,6 +36,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#6. Extratesticular masses|6. Extratesticular masses]]
 > - [[#7. The -celes and cystic lesions|7. The -celes and cystic lesions]]
 > - [[#8. Male infertility (CTC)|8. Male infertility (CTC)]]
+> - [[#Core Review points|Core Review points]]
 > - [[#9. Practice cases|9. Practice cases]]
 
 ---
@@ -47,7 +48,7 @@ cssclasses: [textbook, sys-gu]
 The testes make sperm and androgens. On ultrasound the testicle is an **oval structure with homogeneous, medium-level echogenicity**. The fibrous capsule wrapped tightly around it is the **tunica albuginea**, and outside that is the **tunica vaginalis**, the serosal sac in which hydroceles collect.
 
 ### Epididymis
-The epididymis carries sperm from the testicle to the vas deferens. It has a **head, body, and tail**; the head sits at the upper pole and can measure **up to 10 mm**. Normally it is **hypoechoic to slightly isoechoic and has less blood flow than the testicle**.
+The epididymis carries sperm from the testicle to the vas deferens. It has a **head, body, and tail**; the head sits at the upper pole and can measure **up to 10 mm**. Normally it is **hypoechoic and has less blood flow than the testicle**.
 
 ### Rete testis and mediastinum testis
 - The **rete testis** is a network of tubules that collects sperm from the seminiferous tubules and carries it toward the epididymis, concentrating it along the way.
@@ -73,6 +74,7 @@ Torsion is twisting of the testicle around the spermatic cord and its vascular p
 The ultrasound picture changes with time:
 - **Hyperacute (first few hours):** a **hyperechoic, shadowing "torsion knot"** of twisted cord and epididymis, and **no flow in the testis**. The testis may still look normal on grayscale.
 - **Acute (hours to 24 h):** the testis is **enlarged and heterogeneous**.
+- CTC grayscale summary: the torsed testis is hypoechoic and asymmetrically enlarged, then shrinks when chronic *(CTC p. 437)*.
 - **Missed torsion (>24 h):** an enlarged, **mottled** testis, scrotal skin thickening, and **increased flow in the scrotal wall** (but not in the testis). A complex or septated hydrocele may be present. Over time the testis shrinks.
 
 > [!figure|panels] Figure 28.2
@@ -83,7 +85,7 @@ The ultrasound picture changes with time:
 **Torsion does not always mean zero arterial flow**. Partial or intermittent torsion can leave some arterial flow, so look at the **waveform**. The testicle is a low-resistance organ that should always have continuous forward flow in diastole. Torsion shows up as one of three patterns:
 1. **Absent arterial flow** (the classic picture)
 2. **High-resistance arterial flow**, with **decreased or reversed diastolic flow**
-3. **Monophasic (tardus-like, blunted) arterial waveform**
+3. **Monophasic (tardus-like, blunted) arterial waveform**, i.e. the dicrotic notch is gone *(CTC p. 437)*
 
 > [!figure] Figure 28.3
 > ![[CTC1 p437 d1 crop.jpg|520]]
@@ -101,6 +103,8 @@ Two things cause increased flow (low resistance, more diastolic flow): **epididy
 
 ### Torsion of the testicular appendage (CTC)
 The testicular appendage (appendix testis) is a small embryologic remnant at the upper pole. **Torsion of the appendage is the most common cause of acute scrotal pain at age 7–14.** Clinically there may be a **"blue dot sign"** on the skin. On ultrasound, an **appendage >5 mm** is a useful sign that it is torsed. It is treated conservatively.
+- The appendage is a vestigial mesonephric duct remnant; pain onset is sudden *(CTC p. 234)*.
+- **HSP** (vasculitis) is the most common cause of idiopathic scrotal edema *(CTC p. 234)*.
 
 > [!pearl] Pearl · Crack the Core
 > In a **child** with acute scrotal pain, the top three are **torsion of the appendage, testicular torsion, and epididymo-orchitis**. Appendage torsion is the most common at age 7–14 and gives the **blue dot sign**.
@@ -168,6 +172,7 @@ Infection of the epididymis, which almost always **ascends from the urinary trac
 - The main clinical differential is torsion. **Torsion decreases testicular flow; epididymitis leaves testicular flow normal.**
 
 The bug depends on the patient. In young, sexually active men it is usually **chlamydia or gonorrhea**; in older men it is usually **E. coli** from a urinary source.
+- In children epididymitis has two age peaks: under 2 and over 6 *(CTC p. 234)*.
 
 > [!figure] Figure 28.7
 > ![[CR p287 fig2.jpg|520]]
@@ -190,7 +195,7 @@ When infection spreads from the epididymis into the testicle, the testicle also 
 > **Isolated orchitis = mumps.** Multiple small hypoechoic nodules in an enlarged testis is the classic **miliary TB** picture.
 
 ### Fournier gangrene
-**Necrotizing fasciitis of the scrotum and perineum.** It is usually **polymicrobial**, highly morbid, and a **surgical emergency**. It favors diabetics, alcoholics, and immunocompromised patients.
+**Necrotizing fasciitis of the scrotum and perineum.** It is usually **polymicrobial**, highly morbid, and a **surgical emergency**. It favors diabetics, alcoholics, and immunocompromised patients (HIV, transplant). The non-polymicrobial form is Group A strep *(CTC Vol 2 p. 79)*.
 - **Key finding: gas in the subcutaneous tissues**, usually shown on CT.
 - On ultrasound, gas looks like multiple bright foci in the subcutaneous tissue with **"dirty" posterior shadowing**.
 
@@ -211,6 +216,8 @@ When infection spreads from the epididymis into the testicle, the testicle also 
 - **Intratesticular masses are usually malignant (90–95%).** Extratesticular masses in adults are usually benign (in children they can be malignant).
 - **Always check the retroperitoneum when you find a testicular mass**, and always ultrasound the testicles when a young man has unexplained retroperitoneal adenopathy.
 - Most masses are **hypoechoic** to normal testis.
+- Scrotal ultrasound uses a high-frequency (7–10 MHz) probe *(CTC p. 439)*.
+- Histology split: **germ cell ~90%, non-germ cell (Sertoli, Leydig) ~10%** *(CTC p. 439)*.
 - On Doppler most tumors are **hypervascular** with high diastolic flow (a **low-resistance** waveform). Doppler helps most when flow is **absent**, which pushes you toward hematoma or infarct.
 
 
@@ -220,13 +227,15 @@ When infection spreads from the epididymis into the testicle, the testicle also 
 > [!nextstep] Next step · Crack the Core
 > **Staging pearl:** spread to **pelvic, external iliac, or inguinal nodes is non-regional (M1)**, not N disease, unless the patient had prior scrotal or inguinal surgery.
 
-**Risk factors** (CTC): **cryptorchidism** (raises risk in *both* testicles, and orchiopexy doesn't remove the risk), gonadal dysgenesis, Klinefelter syndrome, prior cancer, and possibly microlithiasis.
+**Risk factors** (CTC): **cryptorchidism** (raises risk in *both* testicles, and orchiopexy doesn't remove the risk), gonadal dysgenesis, Klinefelter syndrome, prior cancer, **trauma, orchitis** *(CTC p. 439)*, and possibly microlithiasis.
 
 > [!pearl] Pearl · Crack the Core
 > A **"non-palpable testicle" = undescended testicle.** A young man with a pelvic mass whose draining vein goes to the IVC (right) or left renal vein (left) and only one testicle in the scrotum = **cancer in an undescended testis**.
 
 ### Seminoma
 **The most common testicular malignancy**, about half of all germ cell tumors, with the **best prognosis** because it is very **radiosensitive**. It occurs in somewhat older men than NSGCT (Core Rad: middle age; CTC: classic age ~25–35, and the "most classic" history is a man aged 18–35 with an undescended testis).
+- About **9× more common in white men** *(CTC p. 440)*.
+- *CTC gives seminoma as 50% of germ cell tumors on p. 439 and 40% on p. 235; CTC also says it is seen more in the 4th decade.*
 - **Uniformly hypoechoic and homogeneous**, often round, and it can replace the whole testis.
 - Often has **microcalcifications**. On MRI it is homogeneously T2 dark.
 - Tumor markers: **hCG is occasionally elevated; AFP is NOT** (raised AFP means a non-seminomatous component).
@@ -248,7 +257,8 @@ NSGCT includes **embryonal carcinoma, teratoma, yolk sac tumor, choriocarcinoma,
 - **Mixed germ cell tumor** is the most common NSGCT and the **second most common testicular cancer** (about a third). It usually contains embryonal carcinoma and teratoma and may contain seminoma.
 - **Embryonal carcinoma** in pure form is rare in adults. Its infantile cousin, the **yolk sac (endodermal sinus) tumor**, is the **most common testicular tumor of infancy**, with **elevated AFP**.
 - **Teratoma** is rare in pure form in adults but is in about half of mixed tumors. **In adults teratomas are usually malignant; in children they are usually benign (mature).** This is the opposite of the ovary.
-- **Choriocarcinoma** is the rarest and most aggressive. It metastasizes early **through the blood**, especially to **lung and brain**, and the metastases tend to **bleed**. **hCG is always elevated**, and the hCG can cause **gynecomastia**.
+- CTC: the two germ cell tumors of the **first decade** are **yolk sac tumor** (heterogeneous mass under age 2, AFP usually up) and **teratoma** (pure form only in children under 2; mixed forms around 25) *(CTC p. 235)*. *CTC adds that, unlike ovarian teratoma, testicular teratomas often behave aggressively.*
+- **Choriocarcinoma** is the rarest and most aggressive. It metastasizes early **through the blood**, especially to **lung and brain**, and the metastases tend to **bleed**. **hCG is always elevated**, and the hCG can cause **gynecomastia**. It peaks in the **second decade** and is highly vascular with high mortality *(CTC p. 235)*.
 
 > [!figure] Figure 28.11
 > ![[CTC1 p440 d2.jpg|520]]
@@ -285,7 +295,8 @@ A germ cell tumor that has outgrown its blood supply and **regressed in the test
 Multiple tiny, non-shadowing echogenic foci in the testis.
 - Definition: **at least 5 microcalcifications per image**. Fewer than 5 is called **limited microlithiasis**.
 - When there are many, the testis has a **starry sky** look. (Don't confuse it with the "starry sky" liver of acute hepatitis, where the bright dots are portal triads.)
-- The link to cancer is **controversial**: absolute risk stays very small, though relative risk may be increased. **Current guidelines do not support screening** with ultrasound or tumor markers; the patient should do self-exams and be seen as needed.
+- The link to cancer is **controversial**: absolute risk stays very small, though relative risk may be increased. **Routine screening with ultrasound or tumor markers is not supported**; the patient should do self-exams and be seen as needed.
+- *CTC suggests follow-up at 6 months then yearly, but calls this very controversial (CTC p. 235).*
 
 > [!figure] Figure 28.13
 > ![[CR p290 fig1.jpg|520]]
@@ -299,7 +310,7 @@ Multiple tiny, non-shadowing echogenic foci in the testis.
 **Leukemia and lymphoma** are the most common metastases to the testis because chemotherapy doesn't cross the **blood–testis barrier**, so the testis acts as a sanctuary. They occur in **older patients**, are often **bilateral**, and can infiltrate diffusely and enlarge the whole testis, or form multiple hypoechoic masses.
 
 > [!pearl] Pearl · Crack the Core
-> **Lymphoma is the most common testicular tumor over age 60** and the **most common bilateral testicular tumor**, yet most cases (~60%) are still unilateral. Usually diffuse large B-cell. Buzzword: **multiple hypoechoic masses**. Older man + bilateral masses + fever and weight loss = lymphoma.
+> **Lymphoma is the most common testicular tumor over age 60** and the **most common bilateral testicular tumor**, yet most cases (~60%) are still unilateral. Usually diffuse large B-cell. **Immunosuppressed patients** are at higher risk *(CTC p. 440)*. Buzzword: **multiple hypoechoic masses**. Older man + bilateral masses + fever and weight loss = lymphoma.
 
 ### Benign testicular tumors
 **Epidermoid cyst.** A keratin-filled cyst with a distinctive **onion skin** look: concentric alternating hypo- and hyperechoic rings. It has no internal flow and **no malignant potential**. Allows a **local excision (testis-sparing)** instead of an orchiectomy.
@@ -318,10 +329,11 @@ Multiple tiny, non-shadowing echogenic foci in the testis.
 > **Onion skin = epidermoid** — an Aunt Minnie. It is relatively avascular compared with the rest of the testis.
 
 **Sex cord–stromal tumors (Leydig and Sertoli).** About **90% are benign**, but they look like malignant tumors on ultrasound, so they still get orchiectomy.
-- **Leydig cell tumor** can secrete estrogen and cause **gynecomastia**.
+- **Leydig cell tumor** can secrete estrogen and cause **gynecomastia** (CTC lists gynecomastia with Sertoli–Leydig tumors, p. 441).
+- CTC describes Sertoli cell tumors as usually bilateral and sometimes "burned-out" (dense echogenic calcified scars) *(CTC p. 235)*.
 - **Sertoli cell tumor** is associated with **Peutz–Jeghers syndrome** (and Carney complex). (CTC: the Peutz–Jeghers subtype is often bilateral, with echogenic calcified foci.)
 
-*Core Radiology also links Sertoli cell tumor to Klinefelter syndrome; standard teaching links Klinefelter to Leydig cell lesions (and germ cell tumors), not Sertoli cell tumors.*
+*Core Radiology also links Sertoli cell tumor to Klinefelter syndrome; CTC lists Klinefelter only as a germ cell tumor risk factor (CTC p. 439).*
 
 > [!pearl|margin] Pearl · Crack the Core
 > If they show you **Peutz–Jeghers lips (perioral pigmentation) plus bilateral testicular masses**, the answer is **Sertoli cell tumor**.
@@ -380,6 +392,7 @@ A varicocele is a **dilated pampiniform venous plexus**.
 - **Secondary** varicoceles come from raised venous pressure due to obstruction, usually by a **retroperitoneal mass**.
 - They are a common cause of **male infertility** (found in 40–75% of men at infertility clinics) and the **most common correctable cause**.
 - **85% are left-sided** and 15% bilateral. The left gonadal vein drains into the **left renal vein at a right angle**, while the right drains obliquely straight into the IVC. **An isolated right varicocele should prompt a search for a retroperitoneal mass.**
+- Most are idiopathic and present in adolescents and young adults. Right-sided causes to exclude: **nutcracker syndrome, RCC, retroperitoneal fibrosis** *(CTC p. 234)*.
 
 On ultrasound, varicoceles are **multiple tubular, serpentine anechoic structures >2–3 mm** near the upper pole and the epididymal head. They follow the spermatic cord into the inguinal canal, compress with the transducer, and show **slow venous flow that increases with Valsalva**.
 
@@ -446,6 +459,34 @@ An undescended testis, usually found in the **inguinal canal**. It is seen in ab
 
 > [!pearl] Pearl · Crack the Core
 > **Syndromes with male infertility:** prolactinoma, **Kallmann** (can't smell + infertile), **Klinefelter** (tall + gynecomastia + infertile), and **Zinner** (renal agenesis + ipsilateral seminal vesicle cyst).
+
+## Core Review points
+
+### Varicocele
+- Varicocelectomy improves semen parameters but rarely achieves unassisted pregnancy ([[GU - Scrotum and testicle - Questions#Question 1|CR Q 1]]).
+
+### Torsion and infection
+- HIV → testicular lymphoma (distractor association in a bell-clapper question) ([[GU - Scrotum and testicle - Questions#Question 3|CR Q 3]]).
+- Hyperemic testis and epididymis after TRUS prostate biopsy → epididymo-orchitis, antibiotics ([[GU - Scrotum and testicle - Questions#Question 11|CR Q 11]]).
+- Fournier gangrene → operative debridement; CT most sensitive for gas ([[GU - Scrotum and testicle - Questions#Question 8|CR Q 8]]).
+
+### Trauma
+- Loss of the sharp testicular margin with extruded contents → rupture, surgery ([[GU - Scrotum and testicle - Questions#Question 10|CR Q 10]]).
+
+### Masses
+- Best malignancy predictor in a solid scrotal mass: intratesticular location ([[GU - Scrotum and testicle - Questions#Question 5|CR Q 5]]).
+- Orchiopexy does not remove cancer risk; uncomplicated undescended testes are not removed ([[GU - Scrotum and testicle - Questions#Question 4|CR Q 4]]).
+- Epididymal head cyst with mobile echoes, no flow → spermatocele ([[GU - Scrotum and testicle - Questions#Question 6|CR Q 6]]).
+- Tubular channels at the mediastinum with flow → intratesticular varicocele, not dilated rete testis ([[GU - Scrotum and testicle - Questions#Question 2|CR Q 2]]).
+- Microlithiasis alone → self-examination; no serial US or orchiectomy ([[GU - Scrotum and testicle - Questions#Question 12|CR Q 12]]).
+- Testicular lymphoma recurs in the contralateral testis and CNS → contralateral testicular radiation ([[GU - Scrotum and testicle - Questions#Question 14|CR Q 14]]).
+
+### Nodal spread
+- Right testis drains interaortocaval near the right renal vein level; left to left para-aortic at the left renal vein ([[GU - Scrotum and testicle - Questions#Question 7|CR Q 7]]) ([[GU - Scrotum and testicle - Questions#Question 13|CR Q 13]]).
+- Isolated node at a gonadal vein insertion in a young man → scrotal US first ([[GU - Scrotum and testicle - Questions#Question 13|CR Q 13]]).
+
+### Inguinal hernias
+- Indirect: lateral to inferior epigastric vessels into scrotum; direct: medial; femoral: compresses femoral vein ([[GU - Scrotum and testicle - Questions#Question 9|CR Q 9]]).
 
 ---
 

@@ -80,6 +80,7 @@ cssclasses: [textbook, sys-neuro]
 ### Cerebritis, ventriculitis, meningitis, and empyema (CTC)
 - **Cerebritis** is the earliest stage: vasogenic edema without a defined enhancing rim, sometimes spotty restriction.
 - **Ventriculitis** usually follows a shunt, intrathecal chemo, or abscess rupture. The ependyma enhances, and debris can form **fluid-fluid levels** in the ventricles. Intraventricular rupture of an abscess is an ominous, often pre-terminal event.
+  - Septations can form and cause **obstructive hydrocephalus**. *(CTC p. 219)*
 - **Meningitis** has four types: bacterial (pyogenic), viral (lymphocytic), chronic (**TB or fungal**), and non-infectious (**sarcoid**, carcinomatosis). Imaging shows **leptomeningeal enhancement** extending into the sulci and cisterns, and is mainly for complications: **venous thrombosis, vasospasm and infarct, empyema, ventriculitis, hydrocephalus, abscess**. Enhancement patterns are covered in [[Neuro - Neuroimaging fundamentals]].
 - **Empyema** can be subdural (more common, more complications) or epidural, following the same crossing rules as blood. Most come from **frontal sinusitis**. Look for an **enhancing rim and restricted diffusion**.
 
@@ -154,6 +155,7 @@ Several viruses favor the **basal ganglia and thalami** (Japanese encephalitis, 
 ### HIV encephalopathy
 **HIV encephalopathy is the most common CNS infection in AIDS.** It is a progressive neurodegenerative disease from **direct infection of CNS lymphocytes and microglia** by HIV.
 - **Imaging:** **diffuse atrophy** and **symmetric** T2 prolongation in the periventricular and deep white matter.
+- Affects about **half of AIDS patients** (CD4 <200); **T1 is normal** and lesions **don't enhance**. PML, by contrast, is **T1 dark**, T2 signal out of proportion to mass effect, and can cross the splenium (**"dumbbell sign"**). *(CTC p. 214)*
 - Unlike **PML**, it **spares the subcortical U-fibers** and is **symmetric**. The full HIV vs PML comparison is in [[Neuro - White matter disease]].
 
 ### CMV encephalitis
@@ -162,6 +164,8 @@ CMV affects the brain **only in the immunosuppressed**, usually with **CD4 <50**
 - **Neonates:** CMV is one of the most common **TORCH** infections, causing atrophy, encephalomalacia, ventriculomegaly, and **periventricular calcification**.
 
 > [!pearl] Pearl · Crack the Core
+> **TORCH infections do most harm in the first two trimesters**; calcification and microcephaly are seen in nearly all. **Rubella** (rare with vaccines): white matter T2 signal from vasculopathy, few calcifications. Congenital HIV can show faint basal ganglia enhancement before calcification appears. *(CTC p. 213)*
+>
 > **TORCH:** **CMV** is the most common (about 3× toxo), targets the germinal matrix, and gives **periventricular calcifications** and **polymicrogyria**. **Toxo** gives random **basal ganglia calcifications and hydrocephalus**. Congenital **HIV** gives **frontal-predominant atrophy** and basal ganglia calcification, and can cause fusiform aneurysms.
 
 ### Infections in AIDS: putting it together
@@ -302,6 +306,8 @@ The **most common parasitic CNS infection in immunocompetent patients**, caused 
 >
 > Toxoplasmosis: axial non-contrast CT (top image, left) shows a large area of edema in the left basal ganglia (yellow arrows) around a subtle hyperdense mass (red arrow); axial FLAIR (top image, right) shows extensive edema around a heterogeneous round mass. Post-contrast T1 (middle image) shows smooth ring enhancement (red arrow). FDG-PET (bottom image) shows relatively decreased metabolism in the left basal ganglia (blue arrows). <span class="fig-src">Core Radiology, p. 751</span>
 
+- Ring enhancement is typical once a lesion is **>1 cm**; T1 dark, T2 bright. *(CTC p. 215)*
+
 **Toxo vs CNS lymphoma** is the key differential for a basal ganglia mass in an immunocompromised patient:
 
 <div class="tbl-cap"><b>Table 96.7</b></div>
@@ -316,7 +322,9 @@ The **most common parasitic CNS infection in immunocompetent patients**, caused 
 | Hemorrhage | More common after treatment | Less common |
 | Response to anti-toxo therapy | **Improves in 2–3 weeks** | No |
 
-*Core Radiology says toxoplasmosis "does not demonstrate reduced rCBV." Standard teaching (and Crack the Core) is the opposite: toxo has **decreased** rCBV because it is avascular, and lymphoma has relatively increased rCBV.*
+*Core Radiology says toxoplasmosis "does not demonstrate reduced rCBV." Crack the Core (p. 215) and the Core Review both list toxo rCBV as **decreased** and lymphoma as increased (CTC: occasionally decreased).*
+
+*Restriction: CTC says toxo does not restrict; the Core Review notes both can restrict and toxo may restrict more on average. CD4 threshold: <100 here vs <200 in the Core Review.*
 
 > [!pearl] Pearl · Crack the Core
 > **Toxo is thallium COLD, lymphoma is thallium HOT.** Toxo is ring enhancing with lots of edema and **does not restrict**, the classic exception to "abscesses restrict." More on lymphoma in [[Neuro - Brain tumors]].
@@ -332,6 +340,7 @@ A rare, rapidly progressive, fatal **prion** disease causing dementia and myoclo
 - **Basal ganglia (caudate and putamen) and thalami** are involved too.
 - **Pulvinar sign:** bright DWI and FLAIR in the **pulvinar** (posterior thalamus).
 - **Hockey stick sign:** bright DWI and FLAIR in the **dorsomedial thalamus** plus pulvinar, shaped like a hockey stick.
+- Findings can be **unilateral or bilateral, symmetric or asymmetric**. *(CTC p. 217)*
 - No enhancement.
 
 > [!figure] Figure 96.9
@@ -357,6 +366,14 @@ A rare, rapidly progressive, fatal **prion** disease causing dementia and myoclo
 | Course | Relentless progression | Static then atrophy | Can reverse | **Reverses** |
 
 ---
+
+## Core Review points
+
+### Meningitis and abscess
+- **Basilar meningeal enhancement → multiple cranial neuropathies.** Basal predilection: TB (infectious); sarcoid, granulomatosis with polyangiitis, fungi. ([[Neuro - Brain infection - Questions#Question 1|CR Q 1]])
+- **Abscess MRS:** NAA, choline, and creatine fall; **amino acids and succinate rise**. Rim is dark on T2 and SWI. ([[Neuro - Brain infection - Questions#Question 7|CR Q 7]])
+- **Subdural empyema:** crescentic, crosses sutures, restricts; treat with **surgical drainage plus antibiotics**. ([[Neuro - Brain infection - Questions#Question 3|CR Q 3]])
+- **Miliary chest nodules + basilar leptomeningeal enhancement and hydrocephalus in a child = TB meningitis.** ([[Neuro - Brain infection - Questions#Question 6|CR Q 6]])
 
 ## 6. Practice cases
 > [!question]- A patient with a pulmonary AVM has a 2 cm ring-enhancing lesion with a thin, T2-dark rim that is thinnest toward the ventricle, and the center is bright on DWI and dark on ADC.

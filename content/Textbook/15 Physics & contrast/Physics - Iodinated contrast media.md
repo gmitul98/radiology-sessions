@@ -117,6 +117,7 @@ Often used interchangeably, but different:
 Iodinated contrast floods the body with stable iodine, which **competes with radioiodine for uptake by the thyroid**.
 - **I-131 uptake falls to about 50% one week after** iodinated contrast.
 - **If I-131 therapy is planned, avoid iodinated contrast for 1 month beforehand.**
+- Renal failure also lowers measured uptake (bigger stable iodine pool) *(CTC p. 515)*.
 
 > [!pearl] Pearl · Crack the Core
 > Radioiodine uptake is reduced by recent IV contrast, amiodarone, nitrates, and antithyroid drugs. If a patient had a recent contrast CT and needs a thyroid scan, **Tc-99m pertechnetate** (trapped, not organified) is the agent to choose.
@@ -132,7 +133,7 @@ Metformin lowers hepatic glucose production and increases peripheral glucose upt
 | Patient | What to do with metformin |
 | --- | --- |
 | **Normal renal function**, no AKI | **Continue.** No need to stop |
-| **Multiple comorbidities** | **Stop at the time of contrast** and **hold for 48 hours** |
+| **Multiple comorbidities** or **AKI** | **Stop at the time of contrast** and **hold for 48 hours** |
 | Receiving **gadolinium** | **No need to stop** |
 
 > [!pitfall] Pitfall · Crack the Core
@@ -152,7 +153,7 @@ Metformin lowers hepatic glucose production and increases peripheral glucose upt
 - **No need to stop breastfeeding.** If the mother is worried, she can pump and discard for **24 hours**, which brings the infant dose to effectively zero.
 
 > [!pearl] Pearl · Crack the Core
-> **Compare breastfeeding after radiotracers:** Tc-99m, resume in **12–24 hours**; I-123, **2–3 days**; **I-131, stop breastfeeding** (for this child). Iodinated and gadolinium contrast: **no interruption needed**.
+> **Compare breastfeeding after radiotracers:** Tc-99m, resume in **12–24 hours**; I-123, **2–3 days**; **I-131, stop breastfeeding** (for this child) *(CTC p. 514)*. Iodinated and gadolinium contrast: **no interruption needed** (Core Radiology).
 
 ---
 
@@ -178,6 +179,32 @@ Extravasation is the leak of contrast into the soft tissues at the injection sit
 | **Altered tissue perfusion** (slow capillary refill) | Vascular compromise |
 | **Change in sensation or strength** | Nerve compression |
 | **Skin ulceration or blistering** | Tissue necrosis |
+
+---
+
+## Core Review points
+
+### Agents and osmolality
+- Plasma ~290 mOsm/kg; "low-osmolality" agents ~600 (about double); high-osmolality ~1,200, now used mainly for cystograms and enemas. ([[Physics - Iodinated contrast media - Questions#Question 4|CR Q 4]]) ([[Physics - Iodinated contrast media - Questions#Question 5|CR Q 5]])
+- **Iodixanol (Visipaque)** is the iso-osmolar dimer: least pain and warmth in small-artery angiography; no proven renal advantage. ([[Physics - Iodinated contrast media - Questions#Question 6|CR Q 6]]) ([[Physics - Iodinated contrast media - Questions#Question 13|CR Q 13]])
+- **Intrathecal use: only approved nonionic agents**; ionic agents (including meglumine salts) can cause seizures and death. ([[Physics - Iodinated contrast media - Questions#Question 11|CR Q 11]])
+- **CO2 angiography** carries no nephrotoxic risk; air contamination can cause emboli. ([[Physics - Iodinated contrast media - Questions#Question 14|CR Q 14]])
+- Amiodarone and topical iodine do not cross-react with contrast; allergic-like reactions are not caused by iodine. ([[Physics - Iodinated contrast media - Questions#Question 2|CR Q 2]])
+
+### Kidney
+- Isotonic 0.9% saline beats hypotonic fluids; it is the only consistently proven preventive measure. ([[Physics - Iodinated contrast media - Questions#Question 10|CR Q 10]]) ([[Physics - Iodinated contrast media - Questions#Question 17|CR Q 17]])
+- Contrast vs non-contrast CT cohorts of CI-AKI are biased by **selection**: patients with renal concern get the unenhanced scan. ([[Physics - Iodinated contrast media - Questions#Question 16|CR Q 16]])
+
+### Extravasation
+- Compartment syndrome after extravasation is rare (<2%), even with >100 mL. ([[Physics - Iodinated contrast media - Questions#Question 3|CR Q 3]])
+- Post-contrast CT that shows no enhancement → suspect extravasation and examine the injection site first. ([[Physics - Iodinated contrast media - Questions#Question 8|CR Q 8]])
+
+### Pregnancy
+- Neonatal hypothyroidism after a single maternal IV contrast dose is negligible (<1%). ([[Physics - Iodinated contrast media - Questions#Question 7|CR Q 7]])
+
+### Bolus physics
+- Iodine flux = flow rate × iodine concentration; lowering flow rate lowers enhancement. ([[Physics - Iodinated contrast media - Questions#Question 19|CR Q 19]])
+- Deep inspiration pulls unopacified IVC blood into the right heart → transient bolus interruption on PE CT. ([[Physics - Iodinated contrast media - Questions#Question 20|CR Q 20]])
 
 ---
 

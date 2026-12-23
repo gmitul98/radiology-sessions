@@ -47,6 +47,8 @@ Bone tumors and infections each prefer a particular zone (see [[MSK - Bone tumor
 
 > [!pearl] Pearl · Crack the Core
 > **Only a few lesions arise in the epiphysis.** Mnemonic "AIG": **A**BC (after the physis closes), **I**nfection, **G**iant cell tumor, plus **chondroblastoma**. **Epiphyseal equivalents** (bones that get the same lesions): **carpals, patella, greater trochanter, calcaneus.**
+> - **Malignant epiphyseal lesion = clear cell chondrosarcoma** (slow growing, variable look). *(CTC p. 85)*
+> - **Diaphysis:** most lesions can occur here too, just less often than in the metaphysis. *(CTC p. 85)*
 
 ### Synovial joint
 - The bone ends are covered by **articular (hyaline) cartilage**.

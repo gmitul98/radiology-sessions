@@ -29,6 +29,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#2. Retroperitoneal masses|2. Retroperitoneal masses]]
 > - [[#3. Retroperitoneal fibrosis|3. Retroperitoneal fibrosis]]
 > - [[#4. Retroperitoneal hemorrhage|4. Retroperitoneal hemorrhage]]
+> - [[#Core Review points|Core Review points]]
 > - [[#5. Practice cases|5. Practice cases]]
 
 ---
@@ -128,8 +129,8 @@ Both are big fatty masses near the kidney. The question is whether the mass come
 Crack the Core adds:
 - **Lymphoma:** the **most common retroperitoneal malignancy overall** (liposarcoma is the most common *primary* one). Lots of big nodes or one confluent mass. Non-Hodgkin nodes tend to be larger, discontinuous, and involve the mesentery; Hodgkin nodes tend to be para-aortic and contiguous. PET/CT separates active disease from residual scar.
 - **Extramedullary hematopoiesis:** nonspecific paravertebral soft-tissue masses. Needs the history (hemoglobinopathy such as thalassemia, myelofibrosis).
-- **Pelvic lipomatosis:** overgrowth of benign fat around the rectum and bladder in obese patients, which squeezes the bladder into a **pear (inverted teardrop) shape**.
-- **Rhabdomyosarcoma:** the most common soft-tissue sarcoma in children; a soft-tissue mass around the bladder or testis in a child.
+- **Pelvic lipomatosis:** overgrowth of benign fat around the rectum and bladder in obese patients, which squeezes the bladder into a **pear (inverted teardrop) shape**. The bladder is pushed up and forward; classic history is incomplete bladder emptying *(CTC p. 363)*.
+- **Rhabdomyosarcoma:** the most common soft-tissue sarcoma in children; a soft-tissue mass around the bladder or testis in a child. About half arise in the neck and a quarter in the pelvis *(CTC p. 363)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Mantle of soft tissue around the aorta, IVC, or ureters: lymphoma, retroperitoneal fibrosis, or Erdheim-Chester.** Erdheim-Chester clue: symmetric sclerosis of the diaphyses and metaphyses of the long bones (sparing the epiphyses) on leg radiographs.
@@ -165,6 +166,8 @@ A rare inflammatory disorder in which fibrous tissue is laid down in the retrope
 
 > [!pearl|margin] Pearl · Crack the Core
 > **RP fibrosis classically shows medial deviation ("waisting") of the ureters.** Lateral deviation means something is pushing outward: adenopathy or an aneurysm.
+
+- Medial ureteral deviation DDx: RP fibrosis, retrocaval ureter (right), pelvic lipomatosis, psoas hypertrophy (distal ureter). Lateral: adenopathy, aortic aneurysm, psoas hypertrophy (proximal ureter) *(CTC p. 385)*.
 
 > [!figure] Figure 21.7
 > ![[CTC1 p385 d1.jpg|520]]
@@ -208,6 +211,43 @@ On MRI, blood products are bright on T1 because of methemoglobin. **Don't mistak
 > ![[CR p232 fig3.jpg|520]] ![[CR p232 fig4.jpg|520]] ![[CR p232 fig5.jpg|520]]
 >
 > Retroperitoneal hematoma due to a ruptured hemorrhagic renal cyst. Coronal T2-weighted MRI (top), coronal post-contrast fat-suppressed T1-weighted MRI (middle), and axial pre-contrast fat-suppressed T1-weighted MRI (bottom). There is a complex cystic mass of the right upper pole (yellow arrows) with internal foci of T1 hyperintense signal (red arrows) from blood products. A large retroperitoneal hematoma lies below the right kidney (blue arrows) with foci of blood products (green arrows). Comparing pre- and post-contrast images (and subtraction images, not shown) showed no enhancement; the T1 bright areas are methemoglobin, not active extravasation. <span class="fig-src">Core Radiology, p. 232</span>
+
+## Core Review points
+
+### Spaces and collections
+- Subcapsular collection flattens/deforms the kidney; perirenal fluid does not ([[GU - Retroperitoneum - Questions#Question 2|CR Q 2]]).
+- Pancreatitis fluid can dissect the interfascial plane between perirenal and posterior pararenal spaces ([[GU - Retroperitoneum - Questions#Question 3|CR Q 3]]).
+- Anterior pararenal gas (duodenum, pancreas, colon) → suspect duodenal perforation ([[GU - Retroperitoneum - Questions#Question 4|CR Q 4]]).
+- Retrocrural oval water-density (<20 HU) structure = cisterna chyli, normal variant ([[GU - Retroperitoneum - Questions#Question 14|CR Q 14]]).
+
+### Fat-containing processes
+- Symmetric fat pushing kidneys forward with a narrow vertical bladder → retroperitoneal lipomatosis, benign ([[GU - Retroperitoneum - Questions#Question 6|CR Q 6]]).
+- Large fatty RP mass with thick septa/nodularity → liposarcoma; most recur after resection ([[GU - Retroperitoneum - Questions#Question 15|CR Q 15]]).
+
+### Solid masses
+- Fat-free mass centered on the IVC → leiomyosarcoma ([[GU - Retroperitoneum - Questions#Question 12|CR Q 12]]).
+- T2-bright mass lateral to psoas tapering into the femoral nerve → nerve sheath tumor ([[GU - Retroperitoneum - Questions#Question 5|CR Q 5]]).
+- Paraganglioma: hypervascular, T2-bright para-aortic mass, MIBG positive; alpha/beta blockade before biopsy or surgery ([[GU - Retroperitoneum - Questions#Question 20|CR Q 20]]).
+- Lobular tubular mass with phleboliths respecting planes → venolymphatic malformation ([[GU - Retroperitoneum - Questions#Question 13|CR Q 13]]).
+- Thin-walled multilocular cyst that vessels cross undisturbed, ± negative HU → lymphangioma ([[GU - Retroperitoneum - Questions#Question 19|CR Q 19]]).
+
+### Lymph nodes and perirenal masses
+- Bulky nodes encasing vessels without narrowing, or lobular perirenal mass → lymphoma ([[GU - Retroperitoneum - Questions#Question 7|CR Q 7]]) ([[GU - Retroperitoneum - Questions#Question 17|CR Q 17]]).
+- Low-density RP nodes in a young man → testicular germ cell metastases ([[GU - Retroperitoneum - Questions#Question 18|CR Q 18]]).
+- Erdheim-Chester: bilateral perirenal soft tissue + retro-orbital masses, diabetes insipidus, metaphyseal sclerosis ([[GU - Retroperitoneum - Questions#Question 9|CR Q 9]]).
+- USPIO MRI: normal nodes go dark on T2*; malignant nodes stay bright ([[GU - Retroperitoneum - Questions#Question 1|CR Q 1]]).
+
+### Retroperitoneal fibrosis
+- RPF is part of IgG4 disease; surgical biopsy is most reliable; ureteric obstruction → stent or ureterolysis ([[GU - Retroperitoneum - Questions#Question 10|CR Q 10]]).
+- RPF spares the back of the aorta (behind it favors adenopathy); active T2 bright, chronic T2 dark; steroids ([[GU - Retroperitoneum - Questions#Question 16|CR Q 16]]).
+
+### Miscellaneous
+- Ruptured small AAA beside spondylodiscitis = mycotic aneurysm → open repair, avoid endograft ([[GU - Retroperitoneum - Questions#Question 8|CR Q 8]]).
+- Radiopaque marker strip after surgery = retained sponge ([[GU - Retroperitoneum - Questions#Question 11|CR Q 11]]).
+
+### From other banks
+- US psoas abscess: usually hematogenous Staph aureus; TB (Pott) less common; gut flora with perforated bowel. Image the spine for discitis ([[GU - Bladder - Questions#Question 15|CR Q 15]])
+- RECIST 1.1 progression: a new lesion, or summed target diameters up ≥20% (and ≥5 mm) from the smallest prior sum ([[GU - Adrenal glands - Questions#Question 20|CR Q 20]])
 
 ---
 

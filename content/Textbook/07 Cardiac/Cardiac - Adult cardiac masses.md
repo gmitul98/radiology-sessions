@@ -88,6 +88,7 @@ Intracardiac thrombus can mimic a tumor. Discriminators: **thrombus does not enh
 **Lipomas** are common benign tumors: spherical, well circumscribed, usually in the **right atrium**, arising from the endocardium and projecting into the chamber. They **follow fat on every sequence and don't enhance**.
 
 **LHIS** is **fat proliferating in the interatrial septum**, usually bulging along the lateral right heart border. **The fossa ovalis is spared, giving a dumbbell shape.** It's an **incidental finding that needs no treatment**. Unlike a lipoma it has **no capsule**. A **liposarcoma** is an exceedingly rare fatty mass to consider.
+- CTC's chart: lipoma is **T1 bright and drops out on fat sat**; **multiple lipomas → tuberous sclerosis** *(CTC p. 120)*.
 
 > [!figure|panels] Figure 64.3
 > ![[CR p536 fig2.jpg|520]] ![[CR p536 fig1.jpg|520]]
@@ -101,14 +102,14 @@ Intracardiac thrombus can mimic a tumor. Discriminators: **thrombus does not enh
 
 | | LHIS | Lipoma |
 | --- | --- | --- |
-| How common | Common | Uncommon |
+| How common | Common | Less common than LHIS (still a common benign tumor) |
 | Shape | **Dumbbell**, >2 cm septal fat | Round, **encapsulated** |
 | Fossa ovalis | **Spared** | **Not spared** (if septal) |
 | PET | Often hot (brown fat) | Usually not hot |
 | Clinical | Incidental; rare arrhythmia | Incidental; rare arrhythmia |
 
 ### Papillary fibroelastoma
-**The most common tumor of the cardiac valves.** Most common on the **aortic valve, on the aortic side**. **Low T2 signal** (fibrous). Usually small, but can **seed thrombus, embolize, or disturb valve function**.
+**The most common tumor of the cardiac valves.** Most common on the **aortic valve, on the aortic side**. **Low T2 signal** (fibrous). About **80% are on the aortic or mitral valve**; CTC lists it as the **second most common primary cardiac tumor in adults** *(CTC pp. 143–144)*. Usually small, but can **seed thrombus, embolize, or disturb valve function**.
 
 > [!figure] Figure 64.4
 > ![[CR p536 fig3.jpg|520]]
@@ -172,7 +173,7 @@ Metastases reach the heart by:
 > **Most common cardiac metastasis overall = lung cancer** (pericardium and epicardium), because lung cancer is common. **Highest percentage of patients with cardiac involvement = melanoma**, which can involve the myocardium.
 
 > [!pearl|margin] Pearl · Crack the Core
-> The **pericardium is by far the most common site**, and the **most common manifestation is a pericardial effusion**. Pericardial thickening means invasion.
+> The **pericardium is by far the most common site**, and the **most common manifestation is a pericardial effusion** (second: a **pericardial lymph node**). Pericardial thickening means invasion. Cardiac metastasis carries a poor prognosis *(CTC p. 143)*.
 
 ### Lookalikes, CTC's cardiac mass chart
 
@@ -187,7 +188,7 @@ Metastases reach the heart by:
 | Discriminator | Prolapses through the mitral valve | Spares the leaflet free edge (vegetations don't) | Pericardial nodularity + effusion | Pericardial thickening = invasion | **Doesn't enhance** |
 
 > [!pearl] Pearl · Crack the Core
-> **Pediatric discriminators:** **rhabdomyoma** (most common fetal/infant tumor, tuberous sclerosis, ventricular myocardium, **T2 bright**, regresses) vs **fibroma** (second most common in children, septum, **dark on T1 and T2**, enhances brightly).
+> **Pediatric discriminators:** **rhabdomyoma** (most common fetal/infant tumor, a **hamartoma**, tuberous sclerosis, ventricular myocardium with a **left ventricle** preference, often **multiple**, **T2 bright**, regresses; those **without TS are less likely to regress**) vs **fibroma** (second most common in children, septum, **dark on T1 and T2**, enhances brightly).
 
 ---
 
@@ -204,6 +205,41 @@ Metastases reach the heart by:
 | **Pericardium** | Pericardial cyst, metastases, mesothelioma |
 | **Myocardium** | Fibroma, rhabdomyoma (pediatric), metastases |
 | **Valves** | **Papillary fibroelastoma**, vegetations |
+
+## Core Review points
+
+### Thrombus and pseudomasses
+- **LV thrombus** sits on a post-infarct akinetic segment and does not enhance; treat with **anticoagulation**, not resection ([[Cardiac - Adult cardiac masses - Questions#Question 3|CR Q 3]]) ([[Cardiac - Adult cardiac masses - Questions#Question 5|CR Q 5]])
+- LAA filling defect that **fills in on delayed images** = slow flow, not thrombus; **TEE** is the standard pre-ablation test ([[Cardiac - Adult cardiac masses - Questions#Question 4|CR Q 4]])
+- Thrombus signal varies with age; **absent enhancement** is the deciding feature ([[Cardiac - Adult cardiac masses - Questions#Question 19|CR Q 19]])
+- Calcified, non-enhancing RA mass along the crista terminalis = old **central-line thrombus** ([[Cardiac - Adult cardiac masses - Questions#Question 24|CR Q 24]])
+- RA "filling defect" on PE CTA, absent on MRI = **unopacified IVC inflow** (transient interruption of contrast) ([[Cardiac - Adult cardiac masses - Questions#Question 26|CR Q 26]])
+
+### Benign tumors
+- Myxoma can obstruct pulmonary venous inflow → **pulmonary edema** ([[Cardiac - Adult cardiac masses - Questions#Question 1|CR Q 1]])
+- Enhancing T2-bright atrial mass (myxoma, LA or RA) → **surgical resection** ([[Cardiac - Adult cardiac masses - Questions#Question 11|CR Q 11]]) ([[Cardiac - Adult cardiac masses - Questions#Question 18|CR Q 18]])
+- **Carney complex** = myxomas (cardiac and extracardiac), endocrine tumors, skin pigmentation; **Gorlin** → cardiac **fibroma** ([[Cardiac - Adult cardiac masses - Questions#Question 14|CR Q 14]])
+- RA lipoma: fat signal, thin capsule, outside the septum → **no treatment** ([[Cardiac - Adult cardiac masses - Questions#Question 13|CR Q 13]])
+- Multiple fatty LV foci → **tuberous sclerosis** ([[Cardiac - Adult cardiac masses - Questions#Question 21|CR Q 21]])
+- **Fibroma** in a child doesn't regress (unlike rhabdomyoma); unresectable → observe or transplant ([[Cardiac - Adult cardiac masses - Questions#Question 15|CR Q 15]])
+- Fibroelastoma = **second most common primary tumor**; resect if symptomatic. Aortic cusps: right anterior, left by LAA, non-coronary by septum ([[Cardiac - Adult cardiac masses - Questions#Question 20|CR Q 20]]) ([[Cardiac - Adult cardiac masses - Questions#Question 2|CR Q 2]])
+
+### Malignancy and metastases
+- **Chloroma** = infiltrating myocardial mass in **AML**; primary cardiac lymphoma is almost always B-cell NHL ([[Cardiac - Adult cardiac masses - Questions#Question 2|CR Q 2]])
+- Angiosarcoma: male predominance, median survival about **6 months** ([[Cardiac - Adult cardiac masses - Questions#Question 17|CR Q 17]])
+- **Tumor thrombus enhances**, bland thrombus doesn't; metastases are T1 dark except **melanoma** ([[Cardiac - Adult cardiac masses - Questions#Question 22|CR Q 22]])
+- Nonspecific enhancing mass in an older patient → most useful history is **prior malignancy** ([[Cardiac - Adult cardiac masses - Questions#Question 23|CR Q 23]])
+- **HCC, RCC** can reach the RA via hepatic veins/IVC ([[Cardiac - Adult cardiac masses - Questions#Question 7|CR Q 7]])
+
+### Vascular and other mimics
+- Post-CABG para-aortic mass, no FDG uptake → **SVG aneurysm**; get **CTA**, never biopsy ([[Cardiac - Adult cardiac masses - Questions#Question 25|CR Q 25]]) ([[Cardiac - Adult cardiac masses - Questions#Question 8|CR Q 8]])
+- AV-groove "mass" after childhood febrile illness = **Kawasaki coronary aneurysm** → catheter angiography ([[Cardiac - Adult cardiac masses - Questions#Question 9|CR Q 9]])
+- Simple **pericardial cyst** (right cardiophrenic, T2 bright, no enhancement) → no follow-up ([[Cardiac - Adult cardiac masses - Questions#Question 10|CR Q 10]])
+- **Hydatid disease** can leave calcified cardiac masses ([[Cardiac - Adult cardiac masses - Questions#Question 24|CR Q 24]])
+
+### Physics and hemodynamics
+- **STIR** isn't fat-specific (nulls gadolinium); chemical fat sat is fat-specific but fails with field inhomogeneity ([[Cardiac - Adult cardiac masses - Questions#Question 13|CR Q 13]])
+- Wedge ~10 normal; ~20 → interstitial edema; >20 → alveolar edema ([[Cardiac - Adult cardiac masses - Questions#Question 1|CR Q 1]])
 
 ---
 

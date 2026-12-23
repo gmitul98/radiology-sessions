@@ -100,6 +100,9 @@ The coronary sinus is the **main vein that drains the heart muscle**. It runs in
 > [!pearl|margin] Pearl · Crack the Core
 > Round vessel in the posterior AV groove behind the mitral valve on a 2-chamber view = coronary sinus.
 
+- Cardiac MRI begins with **non-gated, wide-field localizers** covering the whole heart; standard views are prescribed from them, usually in **diastole** *(CTC p. 117)*.
+- The **2-chamber** view is a bisection of the LV **parallel to the septum**, showing LV and LA; it is used for **anterior and inferior wall motion**, global LV function, and **mitral valve** disease *(CTC p. 117)*.
+
 ## 4. Right ventricle vs left ventricle
 *CTC p. 117*
 
@@ -128,6 +131,40 @@ The moderator band (septomarginal trabecula) is a **muscle bundle that crosses t
 
 > [!pearl] Pearl · Crack the Core
 > The atrioventricular valve always belongs to its ventricle: a tricuspid valve means a morphologic RV and a mitral valve means a morphologic LV, whichever side they are on.
+
+## Core Review points
+
+### Valve positions and situs clues
+- **Mitral = most posterior valve**; **pulmonic = most superior, anterior, left** ("Pal Sal") ([[Cardiac - Chamber morphology and normal structures - Questions#Question 4|CR Q 4]]) ([[Cardiac - Chamber morphology and normal structures - Questions#Question 5|CR Q 5]])
+- Left side **hyparterial** (PA arches over bronchus); right **eparterial** (RUL bronchus above PA) — assigns sidedness ([[Cardiac - Chamber morphology and normal structures - Questions#Question 3|CR Q 3]])
+- Mitral valve has **two leaflets** (anterior, posterior), no septal leaflet ([[Cardiac - Chamber morphology and normal structures - Questions#Question 16|CR Q 16]])
+- **MVP:** leaflet bows **>2 mm behind the annular plane** on long-axis cine ([[Cardiac - Chamber morphology and normal structures - Questions#Question 15|CR Q 15]])
+
+### Veins, valves, and remnants
+- **Thebesian valve** = coronary sinus ostium; **Eustachian** = IVC; **Vieussens** = great cardiac vein–coronary sinus junction ([[Cardiac - Chamber morphology and normal structures - Questions#Question 6|CR Q 6]])
+- **Ligament of Marshall** (left SVC remnant) between LAA ostium and left superior pulmonary vein mimics thrombus ([[Cardiac - Chamber morphology and normal structures - Questions#Question 23|CR Q 23]]) ([[Cardiac - Chamber morphology and normal structures - Questions#Question 6|CR Q 6]])
+- **Middle cardiac vein** runs with the **PDA** in the posterior interventricular groove ([[Cardiac - Chamber morphology and normal structures - Questions#Question 19|CR Q 19]])
+- **Unroofed coronary sinus** → L-to-R shunt, associated with **left SVC**; **Qp/Qs ≥1.5** = significant ([[Cardiac - Chamber morphology and normal structures - Questions#Question 26|CR Q 26]])
+- Pulmonary veins from the **posterior lung are inferior** veins ([[Cardiac - Chamber morphology and normal structures - Questions#Question 8|CR Q 8]])
+- **LUL PAPVR** drains via vertical vein to the **left brachiocephalic vein** ([[Cardiac - Chamber morphology and normal structures - Questions#Question 10|CR Q 10]])
+- RA appendage is **anterior, conical**, beside the ascending aorta ([[Cardiac - Chamber morphology and normal structures - Questions#Question 14|CR Q 14]])
+- Thrombus can form on the **crista terminalis**, especially with a central line ([[Cardiac - Chamber morphology and normal structures - Questions#Question 7|CR Q 7]])
+
+### Coronary anatomy
+- **Codominance** ≈ 10–20% ([[Cardiac - Chamber morphology and normal structures - Questions#Question 1|CR Q 1]])
+- **SA nodal artery** usually from the **RCA** ([[Cardiac - Chamber morphology and normal structures - Questions#Question 11|CR Q 11]])
+- **Posteromedial papillary muscle** has single (RCA) supply → **ruptures more often** after MI; anterolateral is dual ([[Cardiac - Chamber morphology and normal structures - Questions#Question 12|CR Q 12]]) ([[Cardiac - Chamber morphology and normal structures - Questions#Question 25|CR Q 25]])
+- **Obtuse marginals** supply the **inferolateral wall** ([[Cardiac - Chamber morphology and normal structures - Questions#Question 21|CR Q 21]])
+- **LAO** view shows RCA branches; **RAO caudal** shows left main → LAD and LCx ([[Cardiac - Chamber morphology and normal structures - Questions#Question 22|CR Q 22]]) ([[Cardiac - Chamber morphology and normal structures - Questions#Question 24|CR Q 24]])
+- **Membranous septum** = most superior/posterior septum, below the right and non-coronary cusps ([[Cardiac - Chamber morphology and normal structures - Questions#Question 20|CR Q 20]])
+- **CABG graft aneurysm** can sit in the right AV groove compressing the RA/RV ([[Cardiac - Chamber morphology and normal structures - Questions#Question 17|CR Q 17]])
+
+### Planes, physiology, and devices
+- **Four-chamber** plane shows both AV valves, RV free wall, septum, and LV lateral wall ([[Cardiac - Chamber morphology and normal structures - Questions#Question 13|CR Q 13]])
+- **Athlete's heart:** LA, LV, RV dilation **with increased wall mass** ([[Cardiac - Chamber morphology and normal structures - Questions#Question 28|CR Q 28]])
+- **AF** foci arise at the **pulmonary vein ostia** ([[Cardiac - Chamber morphology and normal structures - Questions#Question 27|CR Q 27]])
+- **Pericardial calcification:** most often **prior infection** ([[Cardiac - Chamber morphology and normal structures - Questions#Question 18|CR Q 18]])
+- Disc device parallel to the interatrial septum = **atrial septal occluder** (PFO in ~25%) ([[Cardiac - Chamber morphology and normal structures - Questions#Question 29|CR Q 29]])
 
 ## 5. Practice cases
 

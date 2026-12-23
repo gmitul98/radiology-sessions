@@ -98,7 +98,9 @@ Some steps may be reversible, although that is controversial.
 ### The other high-risk lesions (CTC)
 - **Radial scar:** not a true scar, but fibrosis around ducts that makes **architectural distortion**. Associated with DCIS or IDC in **10–30%**, and classically with **tubular carcinoma**.
 - **LCIS:** classically **occult on mammography**, an "incidental finding" at biopsy. It is a **non-obligate precursor of ILC**. Pleomorphic LCIS behaves worse than classic LCIS.
-- **ALH:** like LCIS, but the lobule is **not distended**. Risk of later cancer is about **4–6×** with ALH and about **11×** with LCIS.
+- **ALH:** like LCIS, but the lobule is **not distended**. Risk of later cancer is about **4–6×** with ALH and about **11×** with LCIS. For the exam, ALH is **excised**, though real-world practice varies. *(CTC p. 485)*
+- LCIS is **less likely to progress** to invasive cancer than DCIS is. *(CTC p. 485)*
+- ADH is excised both because it is high risk and because the **DCIS burden is often underestimated** at core biopsy. *(CTC p. 485)*
 - **Papilloma:** the **most common intraductal mass** and the **most common cause of bloody nipple discharge**. Classically **subareolar** (within ~1 cm of the nipple in 90%) in women around 50. Mammogram is often normal; ultrasound shows a smooth hypoechoic intraductal mass with a dilated duct; galactography shows a **solitary filling defect**. **Multiple papillomas** tend to be peripheral.
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -121,8 +123,10 @@ Some steps may be reversible, although that is controversial.
 
 > [!nextstep] Next step · Crack the Core
 > **Chest radiation >20 Gy as a child** qualifies a woman for **annual screening MRI starting at age 25 or 8 years after treatment, whichever is later**. The risk peaks about 15 years after radiation.
->
-> *CTC uses about 20 Gy; current ACR guidance counts chest radiation of 10 Gy or more before age 30 as high risk.*
+
+- **Chest wall radiation** (usually for lymphoma) is a major risk factor, especially at a young age. *(CTC p. 506)*
+- **Exercise** (or not being obese) lowers risk; **tamoxifen and raloxifene** (SERMs) lower the incidence of **ER/PR-positive** cancers, though a mortality benefit is uncertain. *(CTC p. 508)*
+- **Gail model** inputs include personal factors, prior biopsy showing ADH, and family history, but **no genetics**; **Tyrer-Cuzick** includes biopsy history (ADH or LCIS) and family history. *(CTC p. 508)*
 
 ### Hereditary syndromes (CTC)
 
@@ -136,10 +140,11 @@ Some steps may be reversible, although that is controversial.
 | **Cowden** | PTEN | Breast cancer is its most common malignancy | **Follicular thyroid cancer**, endometrium, **Lhermitte-Duclos**, GI hamartomas |
 | **Hereditary diffuse gastric cancer** | CDH1 | **Lobular** breast cancer (~40%) | Diffuse gastric cancer (~70%); prophylactic gastrectomy |
 
+- **Cowden:** hamartomas in many organs with facial and oral papules; also more benign breast disease (fibroadenomas, ADH, fibrocystic change); **annual thyroid screening** is advised. *(CTC pp. 506–507)*
+- **Bannayan-Riley-Ruvalcaba** (also PTEN): breast cancer risk with developmental disorders in childhood. **NF1:** **moderate** breast cancer risk. *(CTC p. 506)*
+
 > [!pearl] Pearl · Crack the Core
 > **Risk models:** **Gail** is the oldest, uses personal factors only (no genetics). **Claus, BOADICEA, BRCAPRO** focus on family/genetics. **Tyrer-Cuzick is the most comprehensive** but **does not include breast density**. All of them underestimate lifetime risk.
->
-> *CTC says Tyrer-Cuzick leaves out density; the current version (IBIS v8) can include mammographic density.*
 
 ---
 
@@ -158,7 +163,7 @@ DCIS is cancer that stays **inside the duct with an intact basement membrane**. 
 > **Three classic presentations of DCIS:** (1) **fine linear branching or fine pleomorphic calcifications**, (2) **non-mass enhancement on MRI**, (3) **multiple intraductal filling defects on galactography**.
 
 > [!nextstep] Next step · Crack the Core
-> **DCIS numbers:** about **25%** of DCIS on core biopsy is upgraded to invasive cancer at surgery; about 8% present as a mass without calcifications. On ultrasound the usual look is a mildly hypoechoic, microlobulated mass with ductal extension.
+> **DCIS numbers:** about **10%** of imaging-detected DCIS already has an invasive component at biopsy, and about **25%** of DCIS on core biopsy is upgraded to invasive cancer at surgery; about 8% present as a mass without calcifications. On ultrasound the usual look is a mildly hypoechoic, microlobulated mass with ductal extension.
 
 ---
 
@@ -166,7 +171,7 @@ DCIS is cancer that stays **inside the duct with an intact basement membrane**. 
 *Core Rad pp. 370–371 · CTC pp. 480–481*
 
 ### IDC, not otherwise specified
-Breast cancer is a diverse group of diseases. **Invasive ductal carcinoma is the most common type, 70–80% of cases**, and most are "not otherwise specified" (NOS). It often presents as a **palpable mass**. The **classic mammogram is an irregular mass with spiculated margins and pleomorphic calcifications**.
+Breast cancer is a diverse group of diseases. **Invasive ductal carcinoma is the most common type, 70–80% of cases**, and most are "not otherwise specified" (NOS). *(CTC p. 480 gives IDC as 80–85% of invasive cancers, with IDC NOS about 65%.)* It often presents as a **palpable mass**. The **classic mammogram is an irregular mass with spiculated margins and pleomorphic calcifications**.
 
 > [!figure] Figure 35.1
 > ![[CR p371 fig1.jpg|520]]
@@ -186,6 +191,7 @@ The less common subtypes together make up **<10%** of breast cancers. Several ha
 - **Mucinous (colloid, mucoid, gelatinous) carcinoma:** ~2%; **older women**; a **circumscribed mass**. It can show **posterior acoustic enhancement** on ultrasound and **high T2 signal** on MRI, so it can be mistaken for something benign.
 - **Medullary carcinoma:** <5%; **younger women, often BRCA1**; a **circumscribed** mass on mammography and ultrasound. Even though it is triple-negative, it has a **favorable prognosis**.
 - **Encapsulated or solid papillary carcinoma:** <2%; **older women** (average ~70); palpable mass or nipple discharge. A round or oval, mostly circumscribed mass; **complex cystic and solid** on ultrasound.
+- CTC adds that papillary carcinoma favors **elderly, non-white** women, and that **mucinous** carcinoma is uncommon with better outcomes than IDC NOS. *(CTC p. 480)*
 - **Adenoid cystic carcinoma:** a salivary gland type cancer that is very rare in the breast (<0.1%); irregular mass, distortion, or asymmetry.
 
 <div class="tbl-cap"><b>Table 35.2</b></div>
@@ -236,6 +242,8 @@ On ultrasound the typical look is an ill-defined area of shadowing with no mass 
 > [!pearl] Pearl · Crack the Core
 > **ILC buzzwords:** **dark star** and **shrinking breast** on mammography, **shadowing without a mass** on ultrasound. It is often seen **only on the CC view**, because the CC view compresses the tissue better.
 
+- ILC tends to **present later** and in **older** women than IDC. *(CTC p. 483)*
+
 <div class="tbl-cap"><b>Table 35.3</b></div>
 
 | | IDC | ILC |
@@ -266,7 +274,7 @@ Inflammatory carcinoma is a very aggressive cancer in which **tumor invades the 
 > [!nextstep] Next step · Crack the Core
 > **IBC numbers:** about 30% have metastases at presentation; it is staged **T4d**, so at least stage III; IDC is the most common underlying type. Diagnosis needs **both tissue (skin punch biopsy) and the clinical picture**. Treatment is **neoadjuvant chemo, then mastectomy**.
 >
-> *CTC writes "IBC is stage 4"; the standard teaching is that it is a T4 (T4d) tumor, stage IIIB or higher unless there are distant metastases.*
+> *(corrected) CTC p. 484 lists "IBC is stage 4"; inflammatory cancer is a T4 tumor (CTC p. 500 also puts it in T4), so stage III unless distant metastases are present.*
 
 <div class="tbl-cap"><b>Table 35.4</b></div>
 
@@ -307,6 +315,8 @@ In non-metastatic invasive cancer, **axillary lymph node status is the most impo
 > ![[CR p372 fig1.jpg|520]] ![[CR p372 fig2.jpg|520]]
 >
 > Triple-negative invasive ductal carcinoma: tomosynthesis (top image) and targeted ultrasound (bottom image) show a large oval, circumscribed mass with heterogeneous echotexture. Although these are typically benign features, the mass had internal vascularity on Doppler and was growing rapidly per the patient's history, prompting a biopsy that showed triple-negative IDC. <span class="fig-src">Core Radiology, p. 372</span>
+
+- **Lymphoma and melanoma** are the most common tumors to metastasize to the breast. *(CTC p. 500)*
 
 ### T staging (CTC)
 - **T1:** ≤2 cm

@@ -121,6 +121,8 @@ Pelvic ring force patterns (CTC):
 > [!nextstep] Next step · Crack the Core
 > **Isolated fractures that are considered stable:** acetabular fracture, pubic ramus fracture, iliac wing fracture, and avulsion fractures. Pelvic and sacral fractures can injure arteries: **if the patient is hemodynamically unstable or the hematoma is growing, the next step is an angiogram.**
 
+- **Sacral insufficiency fracture:** commonest non-traumatic sacral answer; usually postmenopausal osteoporosis (also renal failure, RA, radiation, steroids). Often radiographically occult; bone scan **"Honda sign"** (H-shaped uptake). *(CTC p. 48)*
+
 ---
 
 ## 3. Hip dislocation and femoral head fractures
@@ -221,7 +223,7 @@ Core Radiology skips the classic eponyms (Garden, Pauwels), which have poor agre
 > Femoral neck fractures. Top image: valgus impacted fracture (arrows), with the distal femur directed laterally; treated with ORIF. Bottom image (different patient): varus displaced fracture (arrows), with the distal femur directed medially; treated with arthroplasty. <span class="fig-src">Core Radiology, p. 1036</span>
 
 ### Basicervical fracture
-A relatively uncommon fracture at the **base of the neck**, just proximal to the intertrochanteric crest and just **outside the capsule**. Because it is extracapsular, the AVN risk is low, and it can be fixed with **ORIF (usually a dynamic hip screw) whether or not it is displaced**.
+A relatively uncommon fracture at the **base of the neck**, just proximal to the intertrochanteric crest and just **outside the capsule**. Because it is extracapsular, the AVN risk is low, and it can be fixed with **ORIF (usually a dynamic hip screw) whether or not it is displaced**. *The Core Review groups basicervical with the intracapsular fractures (with subcapital and transcervical)* ([[MSK - Hip - Questions#Question 9|CR Q 9]]).
 
 > [!figure|panels] Figure 129.14
 > ![[CR p1037 fig1.jpg|520]] ![[CR p1037 fig2.jpg|520]]
@@ -337,7 +339,7 @@ A proximal shaft fracture in the **subtrochanteric region**, from the level of t
 - **Traumatic:** intracapsular proximal femur fractures (femoral neck fractures in the elderly) and **transient hip subluxation in athletes**.
 - **Systemic (tend to be bilateral):** red cell disorders (**sickle cell**), marrow packing (**Gaucher**), **steroids**, **alcohol**, and immunosuppression after transplant.
 
-> [!pearl|margin] Pearl · Crack the Core
+> [!pearl|margin] Pearl
 > **AVN plus splenomegaly → Gaucher. AVN plus a small calcified spleen → sickle cell.**
 
 **Treatment depends on whether the head has collapsed.** Early AVN gets medication or lifestyle changes and/or **core decompression** (drilling the subchondral bone to lower the pressure inside it). Once there is **subchondral collapse and secondary OA**, the treatment is **arthroplasty**. So the useful things to report are the **size** of the lesion, the state of the **subchondral bone plate**, and whether **secondary OA** is present.
@@ -372,7 +374,7 @@ Also called **transient osteoporosis of the hip**. It is a controversial **diagn
 - Because it may be a wastebasket diagnosis, always look for a subtle cause: a **subchondral low-T1 line** (fracture) or a small focus of **AVN**.
 
 > [!pearl] Pearl · Crack the Core
-> **Transient osteoporosis: classically a woman in the third trimester with left hip pain.** It is more common in men (and then often bilateral). The joint space stays normal, the bone scan is focally hot, and it resolves in months. **Regional migratory osteoporosis** is the same process moving from joint to joint.
+> **Transient osteoporosis: classically a woman in the third trimester with left hip pain.** It is more common in men (and then often bilateral). The joint space stays normal, the bone scan is focally hot, and it resolves in months. **Regional migratory osteoporosis** is the same process moving from joint to joint (also more common in men). *(CTC p. 71)*
 
 <div class="tbl-cap"><b>Table 129.3</b></div>
 
@@ -440,6 +442,8 @@ FAI is mainly a **clinical diagnosis**. Many people with "FAI morphology" have n
 
 > [!pearl] Pearl · Crack the Core
 > **The crossover sign only works on a well-positioned film: the coccyx must be centered over the pubic symphysis.** Pelvic rotation can create or hide it. Other overcoverage buzzwords: **coxa profunda**, **protrusio acetabuli**, and the **ischial spine sign**.
+
+- **Coxa profunda:** acetabular floor projects medial to the ilioischial line. **Protrusio:** the femoral head projects medial to it. **Ischial spine sign:** a prominent ischial spine projecting into the pelvis on the AP film. *(CTC p. 46)*
 
 > [!pitfall] Pitfall · Crack the Core
 > **Synovial herniation pit ("Pitt's pit")**: a small lucent lesion in the **anterosuperior femoral neck**, probably linked to FAI. It is a "don't touch" lesion; don't biopsy it.
@@ -529,6 +533,9 @@ Workup: radiograph first (look for degeneration or loose bodies). If negative, *
 > [!pearl|margin] Pearl · Crack the Core
 > **Snapping hip on ultrasound = dynamic (cine) iliopsoas or IT band snap.** The finding is movement, so it must be shown in real time.
 
+### IT band syndrome
+- Repetitive friction syndrome of **runners**: fluid on **both sides of the iliotibial band**, extending posterolaterally. Fluid around the band with none in the joint makes it the answer. *(CTC p. 45)*
+
 ### Iliopsoas bursitis
 - The iliopsoas bursa is the **largest bursa in the body**. It sits **anterior to the hip** and **communicates with the joint in about 15%** of people.
 - It distends in **OA, RA**, snapping hip, after trauma, and after **hip arthroplasty**.
@@ -585,7 +592,8 @@ A short orientation; these entities are covered fully with the pediatric MSK mat
 ### Developmental dysplasia of the hip (DDH)
 - Risk factors: **female**, **breech**, **oligohydramnios**. Bilateral in about a third. Exam clues: asymmetric skin folds, leg length difference, a clunk.
 - **Ultrasound** until the femoral head ossifies, then radiographs. Don't over-read measurements in the **first week of life** (laxity from maternal estrogen).
-- **Ultrasound alpha angle should be >60°.** The radiographic **acetabular angle should be <30°** at birth (falling to ~22° by age 1).
+- **Ultrasound alpha angle should be >60°.** The radiographic **acetabular angle should be <30°** at birth (falling to ~22° by age 1). Besides DDH, **neuromuscular disorders** can increase the acetabular angle. *(CTC Vol 1 p. 250)*
+- *Bilaterality: CTC says about a third; the Core Review says 20%. Either way, image the other hip* ([[MSK - Hip - Questions#Question 3|CR Q 3]]).
 - On radiographs, the femoral head (or where it will ossify) should be **below Hilgenreiner's line**, **medial to Perkin's line**, and **Shenton's line** should be continuous.
 
 > [!figure] Figure 129.37
@@ -618,7 +626,7 @@ A short orientation; these entities are covered fully with the pediatric MSK mat
 
 ### Slipped capital femoral epiphysis (SCFE) and Perthes
 - **SCFE** is a **Salter-Harris I** fracture through the proximal femoral physis, with a poor prognosis if not fixed. Classic patient: an **overweight adolescent (12–15)**. Bilateral in about a third. **Klein's line** drawn along the lateral neck should cut through the lateral epiphysis; if it doesn't, think SCFE.
-- **Legg-Calvé-Perthes** is **AVN of the femoral epiphysis** in **small boys aged 5–8**. Early signs: a small, dense epiphysis and a subchondral **crescent** (best on frog-leg); later the head flattens. Bilateral ~10%.
+- **Legg-Calvé-Perthes** is **AVN of the femoral epiphysis** in **small boys aged 5–8**. Early signs: a small, dense epiphysis and a subchondral **crescent** (best on frog-leg); later the head flattens. Bilateral ~10%. Boys outnumber girls about **4:1**; MRI is more sensitive than radiographs; a sterile effusion may accompany it. In bilateral SCFE the two hips usually present at different times. *(CTC Vol 1 p. 251)*
 
 > [!figure] Figure 129.40
 > ![[CTC1 p251 d2 crop.jpg|520]]
@@ -655,6 +663,27 @@ A short orientation; these entities are covered fully with the pediatric MSK mat
 
 > [!pearl] Pearl · Crack the Core
 > **Ultrasound can show an effusion but cannot tell septic from transient synovitis.** That decision is clinical (Kocher criteria) and ends in aspiration if in doubt. MRI is only for when aspiration can't be done.
+
+- **Negative CRP plus ability to bear weight** argues strongly against septic arthritis. *(CTC Vol 1 p. 252)*
+- **Air arthrogram sign:** traction under fluoroscopy draws gas into the joint, said to exclude an effusion when tapping is not wanted. *(CTC Vol 1 p. 252)*
+
+---
+
+## Core Review points
+
+### Anatomy, procedures, and fractures
+- Ultrasound-guided hip aspiration: aim for the **anterior recess at the femoral head–neck junction**, not the labrum or acetabulum. ([[MSK - Hip - Questions#Question 1|CR Q 1]])
+- Of the acetabular fracture types, only the **both-column** fracture involves the **iliac wing**. ([[MSK - Hip - Questions#Question 7|CR Q 7]])
+- **Looser zones** in the femur sit on the **medial subtrochanteric** cortex (contrast: atypical fractures are lateral). ([[MSK - Hip - Questions#Question 12|CR Q 12]])
+- Late DDH: **coxa magna** (broad head, short wide neck) with proximally displaced trochanters. ([[MSK - Hip - Questions#Question 3|CR Q 3]])
+
+### Muscle and tendon injuries
+- Kicking injury with edema at the **AIIS** and absent tendon = **rectus femoris origin tear** (direct head). ([[MSK - Hip - Questions#Question 5|CR Q 5]])
+- **Semimembranosus** has its own origin, anterolateral on the ischial tuberosity; biceps femoris and semitendinosus share a conjoint tendon. ([[MSK - Hip - Questions#Question 11|CR Q 11]])
+- **Athletic pubalgia:** injury of the **rectus abdominis–adductor longus aponeurosis** at the pubis, up to adductor longus avulsion. ([[MSK - Hip - Questions#Question 10|CR Q 10]])
+
+### Arthroplasty
+- A distended iliopsoas bursa from particle disease yields **thick gelatinous** aspirate. ([[MSK - Hip - Questions#Question 14|CR Q 14]])
 
 ---
 

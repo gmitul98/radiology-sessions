@@ -320,8 +320,8 @@ The signature is **atlantoaxial (C1–C2) subluxation**. It can be anterior (mos
 >
 > Lateral radiograph of the same patient in flexion shows marked widening of the atlanto-dental interval (calipers), indicating atlantoaxial instability. <span class="fig-src">Core Radiology, p. 917</span>
 
-> [!pearl|margin] Pearl · Crack the Core
-> **Atlantoaxial instability: think RA, Down syndrome, and juvenile RA.** **Dens erosions** are famously caused by **RA and CPPD**.
+> [!pearl|margin] Pearl
+> **Atlantoaxial instability: think RA, Down syndrome, and juvenile RA.** **Dens erosions** are famously caused by **RA and CPPD** *(CTC p. 119)*.
 
 ### RA associations
 Named syndromes and findings with RA:
@@ -330,6 +330,8 @@ Named syndromes and findings with RA:
 > - **Felty syndrome:** RA (>10 years) + **splenomegaly** + **neutropenia**.
 > - **Caplan syndrome:** RA + **pneumoconiosis** (lung nodules).
 > - **Rice bodies:** sloughed, infarcted synovium in end-stage RA (also in TB joints).
+> - **Extensor compartment 4 tenosynovitis** = RA; **Vaughan-Jackson syndrome** = sequential extensor tendon rupture beginning at compartment 5, usually from RA. *(CTC p. 572)*
+> - **"Unilateral RA with preserved joint spaces"** = reflex sympathetic dystrophy (RSD), not RA. *(CTC p. 571)*
 
 ---
 
@@ -407,9 +409,11 @@ The fused spine is brittle and **fractures with minor trauma**. **Any AS patient
 > **AS hits the SI joints first.** Normal SI joints with spine disease = not AS. Buzzwords: **shiny corners** (early), **bamboo spine** (late). The SI joint actually **widens a little before it narrows**. Peripheral AS favors the **hips** (more common, very disabling) and shoulders; **heterotopic ossification** after hip replacement is common enough that these patients often get prophylactic low-dose radiation and NSAIDs.
 
 ### Psoriatic arthritis
-Arthritis in a patient with skin psoriasis (seen in about 30% of psoriatics; the **skin comes first ~90% of the time**). It favors the **hands** (then feet). Unlike RA, **mineralization is preserved**. Sacroiliitis, when present, is **asymmetric**.
+Arthritis in a patient with skin psoriasis (seen in about 30% of psoriatics per CTC, ~5% per the Core Review; the **skin comes first ~90% of the time**). It favors the **hands** (then feet). Unlike RA, **mineralization is preserved**. Sacroiliitis, when present, is **asymmetric**.
 
 Patterns: oligoarthritis, polyarthritis, spondyloarthropathy (bulky asymmetric bridging), and **arthritis mutilans** (severe, usually hands).
+- **SI joint involvement in up to 40%** (asymmetric). Erosions begin at the joint margins and progress centrally ("pencil sharpening"). *(CTC p. 113)*
+- CTC distribution summary: psoriatic = hands, feet, thoracolumbar spine; reactive = feet, lumbar spine, SI joints; AS = SI joints and the whole spine. *(CTC p. 115)*
 
 In the hands:
 - **Sausage digit:** soft-tissue swelling of a whole finger.
@@ -447,7 +451,7 @@ The **calcaneus** is a favorite: erosions, enthesophytes, and fluffy periosteal 
 > **Reactive arthritis vs psoriatic:** both have bone proliferation, erosions, and asymmetric SI joints, and both are HLA-B27 associated. **Reactive is rare in the hands and favors things below the waist** (feet; urethritis). Classic triad: **urethritis, conjunctivitis, arthritis**.
 
 ### IBD-associated arthropathy
-Seen in about 20% of patients with Crohn disease or ulcerative colitis, in two forms: **axial** (SI joints and spine, symmetric like AS, often unrelated to bowel activity) and **peripheral** (tracks with bowel disease activity).
+Seen in about 20% of patients with Crohn disease or ulcerative colitis (CTC; the Core Review quotes 10–15%), in two forms: **axial** (SI joints and spine, symmetric like AS, often unrelated to bowel activity) and **peripheral** (tracks with bowel disease activity).
 
 ---
 
@@ -508,7 +512,7 @@ Collagen deposits in skin and soft tissues. The **fingertips go first**, with at
 - Pyknodysostosis
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Band-like" acro-osteolysis (through the mid-tuft) = Hajdu-Cheney.** Tuft resorption plus soft-tissue calcification = **scleroderma**.
+> **"Band-like" acro-osteolysis (through the mid-tuft) = Hajdu-Cheney** *(CTC p. 571)*. Tuft resorption plus soft-tissue calcification = **scleroderma** *(Core Rad p. 922)*.
 
 ### Polymyositis and dermatomyositis
 Idiopathic inflammation of muscle (polymyositis) or muscle and skin (dermatomyositis). Joint changes are rare (maybe periarticular osteopenia). **The hallmark is soft-tissue calcification, most often intramuscular** (subcutaneous calcification also occurs, as in scleroderma).
@@ -699,13 +703,13 @@ Excess growth hormone enlarges articular cartilage, which later degenerates. **U
 > Acromegaly: frontal hand radiograph shows spade-like enlargement of the tufts of the distal phalanges (yellow arrows). <span class="fig-src">Core Radiology, p. 929</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **"Widening of the joint space in an adult hip" = acromegaly / pituitary gigantism.** Eventually the cartilage outgrows its blood supply and collapses, causing **early-onset osteoarthritis**.
+> **"Widening of the joint space in an adult hip" = acromegaly / pituitary gigantism.** Eventually the cartilage outgrows its blood supply and collapses, causing **early-onset osteoarthritis**. Endochondral bone forming at existing chondro-osseous junctions also widens the bones. *(CTC p. 120)*
 
 ### Amyloid arthropathy
 A rare non-inflammatory arthropathy from amyloid (beta-pleated sheets) infiltrating bone, joints, and soft tissue. **Primary** amyloid goes with plasma cell dyscrasia; **secondary** with chronic inflammation or infection; and **β2-microglobulin** amyloid with **chronic hemodialysis**. The classic clinical sign is the **shoulder-pad sign**: bulky soft-tissue nodules over an atrophic shoulder. Imaging is nonspecific and can resemble RA: cartilage destruction, soft-tissue nodules, erosions.
 
 > [!pearl] Pearl · Crack the Core
-> **Amyloid arthropathy = dialysis patient** (rare before 5 years, ~80% after 10 years). Typical distribution: **bilateral shoulders, hips, carpals, and knees**; **carpal tunnel syndrome** is common. The joint space is preserved until late.
+> **Amyloid arthropathy = dialysis patient** (rare before 5 years, ~80% after 10 years); less often chronic inflammation such as RA. Destruction can be severe enough to mimic septic or neuropathic joints *(CTC p. 120)*. Typical distribution: **bilateral shoulders, hips, carpals, and knees**; **carpal tunnel syndrome** is common. The joint space is preserved until late.
 
 ### Ochronosis (alkaptonuria)
 A defect in homogentisic acid oxidase lets homogentisic acid polymers build up in organs, discs, and joints. **Urine turns black on standing.** **The specific finding is disc calcification at every level, with disc space narrowing.**
@@ -803,6 +807,34 @@ Two forms:
 | Location | **Midfoot** (Lisfranc, Chopart) | **Pressure points**: metatarsal heads, IP joints, posterior plantar calcaneus |
 | Ulcer / sinus tract | Usually absent | **Present** (adjacent ulcer implies infection) |
 | Look | Dislocation, debris, dense bone, rocker-bottom | Marrow replacement under the ulcer |
+
+---
+
+## Core Review points
+
+### Acro-osteolysis and soft-tissue calcification
+- Acro-osteolysis DDx also includes congenital insensitivity to pain, guitar players, meningococcemia, leprosy, and Lesch-Nyhan. ([[MSK - Arthritis - Questions#Question 1|CR Q 1]])
+- Thermal/electrical injury: physes are vulnerable (premature closure); dystrophic calcification or heterotopic ossification can follow. ([[MSK - Arthritis - Questions#Question 5|CR Q 5]])
+- Renal osteodystrophy periarticular soft-tissue calcifications are hydroxyapatite. ([[MSK - Arthritis - Questions#Question 6|CR Q 6]])
+- MCTD can show acro-osteolysis and soft-tissue calcification; erosions are uncommon. ([[MSK - Arthritis - Questions#Question 20|CR Q 20]])
+- Calcinosis circumscripta (dystrophic dermal/subcutaneous calcification) occurs in connective tissue disease; tumoral calcinosis is lobulated periarticular calcification. ([[MSK - Arthritis - Questions#Question 27|CR Q 27]])
+- Scleroderma bowel: dilated small bowel with closely spaced thin folds (hidebound). ([[MSK - Arthritis - Questions#Question 14|CR Q 14]])
+
+### Joints and spine
+- Hand OA also involves the scaphotrapeziotrapezoid (STT) joint. ([[MSK - Arthritis - Questions#Question 17|CR Q 17]])
+- Early RA wrist erosions: ulnar and radial styloids, scaphoid waist, capitate, 5th CMC. ([[MSK - Arthritis - Questions#Question 15|CR Q 15]])
+- Axial hip migration = any uniform cartilage loss: RA, CPPD, AS, acromegaly, ochronosis. ([[MSK - Arthritis - Questions#Question 32|CR Q 32]])
+- SI joint: upper two-thirds fibrous, lower one-third synovial; erosions on the iliac side of the inferior joint. ([[MSK - Arthritis - Questions#Question 24|CR Q 24]])
+- Osteitis condensans ilii: symmetric triangular iliac-side sclerosis, apex cephalad, intact joint; multiparous women. ([[MSK - Arthritis - Questions#Question 16|CR Q 16]])
+- Reactive arthritis classic GU trigger: Chlamydia trachomatis. ([[MSK - Arthritis - Questions#Question 23|CR Q 23]])
+- Klippel-Feil: narrow AP diameter of fused bodies separates it from surgical fusion; Sprengel deformity in about one-third. ([[MSK - Arthritis - Questions#Question 3|CR Q 3]])
+- JIA C-spine fusion is most common at C2–C3. ([[MSK - Arthritis - Questions#Question 33|CR Q 33]])
+- Ochronosis spine: annular disc calcification, vacuum discs, few osteophytes. ([[MSK - Arthritis - Questions#Question 19|CR Q 19]])
+
+### Deposition and hematologic arthropathies
+- Hemochromatosis vs CPPD: same distribution; osteoporosis favors hemochromatosis. ([[MSK - Arthritis - Questions#Question 26|CR Q 26]])
+- Amyloid arthropathy: thickened tendons, capsule, synovium and large erosions, low signal on all MRI sequences. ([[MSK - Arthritis - Questions#Question 36|CR Q 36]])
+- Hemophilia DDx: JIA, TB arthritis, PVNS. Joint order: knee > elbow > ankle. ([[MSK - Arthritis - Questions#Question 7|CR Q 7]])
 
 ---
 

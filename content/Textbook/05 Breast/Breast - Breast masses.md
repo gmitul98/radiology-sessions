@@ -186,6 +186,8 @@ A benign tumor of young women (**<35**), and the **most common palpable mass in 
 - **Ultrasound:** oval, circumscribed, parallel, **homogeneously hypoechoic**. Some benign fibroadenomas look worse (irregular margins, heterogeneous, shadowing) and get biopsied.
 - **MRI:** oval, circumscribed, iso- to **T2 bright**, **persistent (type I)** enhancement; **dark internal septations are specific**.
 - **BI-RADS 3** when all ultrasound criteria are met (false negative rate **0.5%**): **oval, parallel with width:height >1.4, all margins circumscribed, not markedly hypoechoic**. Otherwise BI-RADS 4.
+- CTC also describes the ultrasound look as homogeneous hypoechoic with a **central echogenic band**. *(CTC p. 479)*
+- Fibroadenomas are estrogen-sensitive: they can **grow on hormone replacement** and **degenerate (popcorn calcification) after menopause**; popcorn calcification starts at the periphery and coalesces over serial studies. *(CTC pp. 458, 474)*
 - Variants: **juvenile fibroadenoma** (adolescents, **very rapid growth**) and **giant fibroadenoma** (**>8 cm**). Large fibroadenomas can look identical to **phyllodes**.
 
 > [!figure|panels] Figure 40.11
@@ -228,6 +230,9 @@ A benign tumor of the ducts, usually in women **30–50**.
 
 > [!nextstep] Next step · Crack the Core
 > **Papilloma: the most common intraductal mass and most common cause of bloody discharge**, classically **within 1 cm of the nipple (90%)**. Galactography shows a **solitary filling defect with a dilated duct**. A **high-risk lesion that comes out** after biopsy.
+
+- CTC places the typical papilloma patient around **age 50** (late reproductive to early menopausal years). On ultrasound: a **smooth-walled hypoechoic** mass, sometimes cystic with solid parts, often with an **associated dilated duct**; mammography is often normal or shows only calcifications. *(CTC p. 485)*
+- Papillomas carry a **small malignant risk (~5%)**. *(CTC p. 488)*
 
 ### Circumscribed breast cancer
 Cancer is rarely circumscribed, but **a new circumscribed mass, especially after menopause, is suspicious**. Subtypes that can be round or oval and circumscribed: **triple-negative, medullary, mucinous, papillary** (see [[Breast - Introduction to breast cancer]]).
@@ -296,6 +301,7 @@ Definition: **at least three circumscribed masses, with at least one in each bre
 - Seen on up to **1.7% of screening mammograms** and 6.2% of screening ultrasounds.
 - Interval cancer rate is only **0–0.14%**, so they are **BI-RADS 2**.
 - **Any mass that differs** (spiculated or indistinct margin, growth) needs its own workup.
+- Rule of thumb: **no ultrasound** for multiple bilateral circumscribed masses **unless one is palpable** (or one differs). *(CTC p. 468)*
 - No management criteria yet exist for multiple masses found on MRI, contrast mammography, or nuclear imaging.
 
 > [!figure|panels] Figure 40.16
@@ -371,7 +377,7 @@ Terminology:
 > **IDC classic picture:** a hard, fixed, painless lump; an irregular high-density spiculated mass with pleomorphic calcifications; an anti-parallel shadowing mass with an echogenic halo on ultrasound.
 
 ### Invasive lobular carcinoma (ILC)
-About **10%** of breast cancers, and hard to find: mammography false negative rate up to **21%**, because the cells infiltrate around normal tissue without a desmoplastic mass.
+About **10%** of breast cancers (*CTC: 5–10%, second most common after IDC NOS, CTC p. 482*), and hard to find: mammography false negative rate up to **21%**, because the cells infiltrate around normal tissue without a desmoplastic mass.
 - A mass (spiculated or not) or **subtle distortion, often on one view only**.
 - **Rarely calcifies.**
 - **More often multifocal and bilateral** than IDC.
@@ -395,6 +401,12 @@ A **benign proliferative lesion**, **not** related to surgery or trauma. Called 
 
 > [!nextstep] Next step · Crack the Core
 > **Radial scar must come out:** it is associated with **DCIS and/or IDC in 10–30%** and with **tubular carcinoma**. Distortion with no central mass has a short differential: **ILC, radial scar, surgical scar, IDC.**
+
+**Working up architectural distortion** *(CTC pp. 489–490)*
+- Main mimic is **summation** of normal structures; summation lines **cross and continue past each other**, whereas true distortion **radiates to a point**.
+- Seen on screening → **BI-RADS 0** and spot compression; if it persists and isn't a known scar → **BI-RADS 4 or 5**. Still do ultrasound; it may help choose between 4 and 5.
+- **No ultrasound or MRI correlate → still biopsy.** Long-standing distortion still needs workup, because ILC can grow slowly.
+- **Spatial compounding** on ultrasound can erase soft posterior shadowing (e.g., ILC); **harmonic imaging** can make some lesions more conspicuous and can clean up reverberation in cysts.
 
 ### Post-lumpectomy or post-excisional biopsy scar
 Without the history, a scar can look exactly like cancer. Helpful clues: **volume loss**, **skin retraction**, and, after radiation, **dystrophic calcification and skin thickening**. **A scar should never get bigger**; recurrence does.
@@ -424,6 +436,8 @@ Without the history, a scar can look exactly like cancer. Helpful clues: **volum
 - **Cortex thicker than 3 mm**
 - **Eccentric cortical thickening**
 
+When a new cancer is found, **ultrasound the ipsilateral axilla**; about **one in three** patients has abnormal nodes. *(CTC p. 491)*
+
 **Bilateral** adenopathy suggests a **systemic** process: collagen vascular disease, **lymphoma, leukemia**, metastases from a non-breast primary, or infection.
 
 > [!figure|panels] Figure 40.25
@@ -442,7 +456,9 @@ CTC: dense specks from old **gold therapy** for rheumatoid arthritis, and the **
 > Left: gold deposits as high-density specks in an axillary node (prior gold therapy for rheumatoid arthritis). Right: silicone adenopathy, an echogenic "snowstorm" node on ultrasound. <span class="fig-src">Crack the Core, p. 491</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Dense calcific specks in a node with no cancer history → gold therapy (rheumatoid arthritis).** An echogenic "snowstorm" node with shadowing → **silicone**.
+> **Dense calcific specks in a node with no cancer history → gold therapy (rheumatoid arthritis).** An echogenic "snowstorm" node → **silicone** (leak, rupture, or gel bleed).
+
+*CTC describes the snowstorm pattern as intensely echogenic **without** posterior shadowing (CTC p. 495), whereas Core Radiology shows silicone granuloma as an echogenic **shadowing** snowstorm mass (Core Rad p. 434; see [[Breast - Postsurgical imaging]]).*
 
 ### Breast tissue in the axilla
 The **axillary tail of Spence** (normal extension of breast tissue) and **accessory breast tissue** can feel like a mass. Any breast disease, benign or malignant, can also arise there.
@@ -459,6 +475,8 @@ The **axillary tail of Spence** (normal extension of breast tissue) and **access
 Rare and aggressive. Two kinds:
 - **Primary:** arises in the parenchyma of a younger woman; a mass or diffuse enlargement without a mass.
 - **Radiation-associated (secondary):** after **breast conservation with radiation**. Arises in the **dermis and subcutis**; presents as **skin thickening and bruise-like discoloration**, which delays the diagnosis.
+
+- Secondary angiosarcoma develops on average about **6 years** after radiation; classic presentation is **red skin plaques or nodules**, easily mistaken for post-treatment skin thickening. *(CTC p. 499)*
 
 Mammography and ultrasound are nonspecific. On MRI it is **T2 bright** and **enhances intensely**.
 

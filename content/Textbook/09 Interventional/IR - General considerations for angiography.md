@@ -90,7 +90,13 @@ Radial access is standard in coronary work and is growing in IR, limited mostly 
 - **Reverse Barbeau test** for **ulnar** access: oximeter on the **fifth finger** while compressing the ulnar artery.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Radial access: no bed rest after compression**, and the hand's collateral flow must be confirmed before the stick (Allen or Barbeau test).
+> **Radial access: no bed rest after compression**, and the hand's collateral flow must be confirmed before the stick (Allen or Barbeau test). CTC's Allen test uses a pulse oximeter on the **middle finger**: it desaturates with both arteries compressed and recovers when the ulnar is released.
+
+### Peri-procedure checklist (CTC)
+- **Before:** stop heparin **2 h** before (PTT ≤1.2× control; normal 25–35 s); INR target **≤1.5**; stop warfarin **5–7 days** before (or vitamin K 25–50 mg IM 4 h before, or FFP/cryo); platelets **>50,000** (some say 75,000); hold aspirin/clopidogrel **5 days** (SIR) *(CTC p. 361)*.
+- Diagnostic angiography, routine angioplasty, and thrombolysis are **clean procedures** (ACR): **no antibiotic prophylaxis** *(CTC p. 361)*.
+- **After:** about **15 min** of manual compression; pull the sheath when **ACT <150–180 s**; heparin may restart **2 h** later; groin checks and pulse checks in the orders. **No closure device** if the access site may be infected *(CTC p. 361)*.
+- **Skin hole vs arterial hole:** with a **retrograde** puncture the arterial hole is **above** the skin entry; with an **antegrade** puncture it is **below** it (well below in an obese patient). Compress over the arterial hole *(CTC p. 363)*.
 
 ### Brachial access (CTC)
 Used when the femoral arteries are occluded or unusable, or for upper limb angioplasty.
@@ -102,6 +108,7 @@ Used when the femoral arteries are occluded or unusable, or for upper limb angio
 
 ### Translumbar aortic puncture (CTC)
 An old technique still used occasionally, classically to reach a **type II endoleak** sac. The patient lies **prone**, the needle goes in from the **left** (to avoid the IVC; from the right if there is a duplicated IVC) and passes **through the psoas**. A small psoas hematoma and mild backache are expected. A known supraceliac aneurysm is a contraindication.
+- Usually **"high" access near the T12 endplate** (a "low" stick near L3 is possible); the patient self-compresses by rolling supine afterward *(CTC p. 361)*.
 
 > [!figure] Figure 76.4
 > ![[CTC2 p361 d1.jpg|520]]
@@ -126,6 +133,9 @@ An old technique still used occasionally, classically to reach a **type II endol
 - **Treatment (Core Radiology):** **watchful waiting if <1 cm**; **ultrasound-guided thrombin injection is the treatment of choice if >1 cm.** Less often, ultrasound-guided compression of the neck.
 
 Crack the Core algorithm: small ones (<2 cm) often thrombose on their own; the ones that respond best to treatment have a **long, narrow neck**.
+- CTC flow: infection, active bleeding, skin necrosis, or a thrombotic event → **surgery**; combined **AV fistula** → probably a **covered stent**; sac <2 cm → **repeat US in 1 week**; sac >2 cm with neck <1 cm → **thrombin** *(CTC p. 364)*.
+- Thrombin vs compression first is test-writer dependent; modern bias is **thrombin** (less painful, likely more successful) *(CTC p. 365)*.
+- Best results if treated **within 2 weeks**. Failure of thrombin suggests an occult problem (large arterial laceration, infection). Compressing a pseudoaneurysm **above the inguinal ligament** can cause a retroperitoneal bleed, but thrombin injection there is still safe *(CTC p. 365)*.
 
 <div class="tbl-cap"><b>Table 76.2</b></div>
 
@@ -187,7 +197,10 @@ The shorthand for an angiographic run is **"rate for total"**: **"25 for 50" = 2
 | **Renal artery** | **5 for 15** |
 | Distal artery | 3 for 12 |
 
-Crack the Core gives ranges by vessel group: **bronchial and intercostal 1–2 mL/s** (4–10 mL); carotid, subclavian, renal, femoral 4–8 mL/s (8–15 mL); **celiac, SMA, IMA 5–7 mL/s with 30–40 mL** (larger volumes to see the portal venous phase); aorta, IVC, pulmonary artery 20–30 mL/s. The goal is to displace about a third of the blood flow per second.
+Crack the Core gives ranges by vessel group: **bronchial and intercostal 1–2 mL/s** (4–10 mL); carotid, subclavian, renal, femoral, **IMA** 4–8 mL/s (8–15 mL; the IMA gets a larger 15–30 mL); **celiac and SMA 5–7 mL/s with 30–40 mL** (larger volumes to see the portal venous phase); aorta, arch, IVC, pulmonary artery 20–30 mL/s (abdominal aorta a bit lower, 15–20 mL/s). *(corrected: CTC groups the IMA with the 4–8 mL/s vessels, not with celiac/SMA; CTC p. 357)* The goal is to displace about a third of the blood flow per second.
+
+- Rate also depends on catheter size and pressure tolerance, the size of the distal bed (the hand tolerates less displacement than the spleen), and whether veins need to be seen *(CTC p. 357)*.
+- **Maximum catheter flow** depends on internal diameter, length, and side holes; rule of thumb **~8 mL/s per French**: **3F ≈ 8, 4F ≈ 16, 5F ≈ 24 mL/s** *(CTC p. 357)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Mesenteric runs use larger volumes** than their rate suggests (celiac/SMA 30–40 mL) because you want to follow contrast into the **portal venous phase**. Bigger artery = higher rate.
@@ -288,10 +301,12 @@ About **75%** of people (Crack the Core says ~60%) have "classic" anatomy: the c
 
 | Variant | Source | Frequency | Why it matters |
 | --- | --- | --- | --- |
-| **Replaced right hepatic (RRHA)** | **SMA** | **10–18%** (CTC ~10%) | Courses near the gallbladder (Calot's triangle) → injury at **laparoscopic cholecystectomy**; runs **behind the portal vein** → at risk in pancreatic surgery. **Helpful in a living right-lobe donor** (longer, larger artery); **more arterial complications in a transplant recipient** (smaller common hepatic) |
+| **Replaced right hepatic (RRHA)** | **SMA** | **10–18%** (CTC ~10%) | Courses near the gallbladder (Calot's triangle) → injury at **laparoscopic cholecystectomy**; runs **behind the main portal vein** (a normal RHA runs in front of the right portal vein) → at risk in pancreatic surgery; it also has a **shorter cystic artery** *(CTC p. 304)*. **Helpful in a living right-lobe donor** (longer, larger artery); **more arterial complications in a transplant recipient** (smaller common hepatic) |
 | **Accessory right hepatic** | SMA | — | Normal RHA also present |
 | **Replaced left hepatic (RLHA)** | **Left gastric** | **11–12%** (CTC ~7%) | Can be cut at **gastrectomy** → liver injury |
 | **Accessory left hepatic** | Left gastric | (CTC ~10%) | Normal LHA also present |
+
+CTC: classic celiac anatomy is seen in only ~**60%**; variant hepatic anatomy changes how partial hepatectomy is planned for transplant or tumor resection *(CTC p. 304)*.
 
 With a replaced right hepatic, SMA stenosis could in theory make the right lobe ischemic, but this rarely matters because of intrahepatic collaterals and the portal venous supply.
 
@@ -332,6 +347,7 @@ These SMA–IMA connections open up when one vessel is occluded:
 
 > [!pearl] Pearl · Crack the Core
 > **The inferior pancreaticoduodenal is the first branch of the SMA**, and **the middle colic (SMA) to left colic (IMA) is the arc of Riolan.** SMA–IMA collaterals matter in chronic mesenteric ischemia and as the feeding route of type II endoleaks.
+> - **Arc of Bühler** (~4%): a direct celiac–SMA connection independent of the GDA and pancreaticoduodenal arcades; it can rarely form an aneurysm with **celiac stenosis** *(CTC p. 306)*.
 
 ### Inferior mesenteric artery (IMA)
 The IMA comes off the **left anterior aorta at about L3** and gives:
@@ -377,6 +393,8 @@ The visceral branches (prostatic or uterine/vaginal, superior/inferior vesical, 
 
 > [!pearl] Pearl · Crack the Core
 > **Posterior division = "I Love Sex": Iliolumbar, Lateral sacral, Superior gluteal.** Everything else, including the **uterine artery**, comes off the anterior division. The ovarian arteries usually arise from the aorta.
+> - The **inferior gluteal** sometimes comes off the posterior division. Ovarian arteries arise from the **anteromedial aorta in 80–90%** (rarely the internal iliac) and anastomose with the uterine artery *(CTC p. 305)*.
+> - **Persistent sciatic artery:** a continuation of the internal iliac running **behind the femur** to join the distal vessels; prone to **aneurysm** and early atherosclerosis. Classic vignette: **external iliac occluded but a strong foot pulse** *(CTC p. 305)*.
 
 ### Important pelvic collaterals and variants
 - **Pathway of Winslow:** subclavian → internal mammary → superior epigastric → inferior epigastric → external iliac. A route around **aortoiliac occlusion**, and one that can be cut in transverse abdominal surgery.
@@ -394,7 +412,7 @@ The visceral branches (prostatic or uterine/vaginal, superior/inferior vesical, 
 > Corona mortis: a vessel crossing over the superior pubic ramus connecting the obturator artery (internal iliac) with the external iliac/inferior epigastric system. <span class="fig-src">Crack the Core, p. 307</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Corona mortis = any vessel crossing the superior pubic rim** linking the obturator and external iliac systems. It can be torn in **anterior pelvic ring fractures** (some report 6–8% of pelvic trauma deaths) and is hard to ligate.
+> **Corona mortis = any vessel crossing the superior pubic rim** linking the obturator and external iliac systems. It can be torn in **anterior pelvic ring fractures** (some report 6–8% of pelvic trauma deaths) and is hard to ligate. It could in theory feed a **type II endoleak** *(CTC p. 307)*.
 
 ---
 

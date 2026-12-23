@@ -68,7 +68,7 @@ Also called **progressive diaphyseal dysplasia (PDD)**. It is a rare, usually **
 
 Also called **juxtacortical chondroma**. A benign hyaline cartilage tumor that grows **under the periosteum on the surface of the bone**, not in the marrow. It is rare, and it occurs mostly in **children and young adults**.
 
-**The look:** a small soft-tissue mass sitting against the cortex that **erodes a shallow, smooth scoop into the outer cortex (saucerization)**. The bone forms a **sclerotic rim at the base and a buttress of periosteal new bone at each edge**. About half show chondroid (ring-and-arc) calcification. The marrow is not involved.
+**The look:** a small soft-tissue mass sitting against the cortex that **erodes a shallow, smooth scoop into the outer cortex (saucerization)**. The bone forms a **sclerotic rim at the base and a buttress of periosteal new bone at each edge**. About half show chondroid (ring-and-arc) calcification. The marrow is not involved. *(The Core Review puts matrix mineralization at about 75% and notes a preference for long-bone metaphyses.)*
 
 **Where:** CTC: "a lesion in the finger of a kid". *Correction: the hands and feet are a common site, but the **proximal humerus** is the single most common location overall.*
 
@@ -135,6 +135,8 @@ Three conditions put calcium next to a joint. Tumoral calcinosis and synovial ch
 
 *Clarification: CTC words metastatic calcification as a disease of "people with hypercalcemia". In renal failure the serum calcium is often normal or low; it is the **raised calcium-phosphate product** (mostly from high phosphate) that drives the calcium into normal tissue. A dialysis patient can also grow big lobulated periarticular masses that look exactly like tumoral calcinosis ("secondary tumoral calcinosis"); the history and labs decide.*
 
+- **Synovial chondromatosis vs osteoarthritis loose bodies:** OA bodies are **fewer and vary in size and shape**; chondromatosis bodies are many and similar in size. Without calcification the diagnosis is hard. *(Core Rad p. 944)*
+
 **Dystrophic calcification** settles in **damaged tissue** (old trauma, necrosis, tumors, collagen vascular disease) while the blood calcium and phosphate are normal.
 
 > [!pearl] Pearl · Crack the Core
@@ -146,9 +148,23 @@ Three conditions put calcium next to a joint. Tumoral calcinosis and synovial ch
 *CTC p. 108*
 
 Pigmented villonodular synovitis (tenosynovial giant cell tumor) is a disease of adults; the main teaching is in [[MSK - Knee#9. Synovium|synovium]]. In children it is **unusual**, and CTC adds that when it does occur in a child it is **usually polyarticular**. In practice most pediatric cases still involve one joint, most often the knee, but involvement of several joints is much more likely in a child than in an adult and should prompt a search for an associated syndrome. The imaging is the same: synovial masses that are dark on T1 and T2 and **bloom on gradient echo**, with erosions on both sides of the joint and a preserved joint space.
+- **PVNS vs synovial chondromatosis:** PVNS bleeds (hemarthrosis) and **never calcifies**; synovial chondromatosis has no hemarthrosis and may calcify. PVNS recurs in 20–50% after synovectomy. *(CTC p. 108)*
 
 > [!pitfall] Pitfall · Crack the Core
 > **A child with blooming synovium in more than one joint is not necessarily a hemophiliac.** Hemophilia is far more common, but multifocal PVNS belongs on the list; check the history and labs.
+
+---
+
+## Core Review points
+
+### Bone and synovium
+- **Primary HOA (pachydermoperiostosis)** favors tuft **acro-osteolysis**; secondary HOA favors tuft hypertrophy. ([[MSK - Rare bone, marrow and calcification entities - Questions#Question 1|CR Q 1]])
+- **Langerhans cell histiocytosis:** most diagnosed age **1–10**; **skin** is the most common extraosseous site. ([[MSK - Rare bone, marrow and calcification entities - Questions#Question 3|CR Q 3]])
+- **PVNS vs amyloid:** both dark on T2, but PVNS is usually **monoarticular (knee)** while amyloid is systemic and polyarticular. ([[MSK - Rare bone, marrow and calcification entities - Questions#Question 5|CR Q 5]])
+
+### From other banks
+- Pachydermoperiostosis (primary HOA): young males, thick facial/scalp skin, symmetric periostitis of distal radius, ulna, tibia, fibula; no lung disease; self-limited ([[MSK - Arthritis - Questions#Question 38|CR Q 38]])
+- Fibrodysplasia ossificans progressiva (AD, onset ~5 y): bridging soft-tissue ossification starts in the sternocleidomastoid, then shoulders, arms, spine, pelvis ([[MSK - Bone lesions organized by cell of origin - Questions#Question 2|CR Q 2]])
 
 ---
 

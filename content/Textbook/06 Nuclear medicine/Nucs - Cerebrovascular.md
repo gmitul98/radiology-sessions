@@ -79,12 +79,14 @@ Brain nuclear medicine images **function** more than anatomy. Planar imaging is 
 ### Thallium-201
 - **Half-life 73 hours**; imaged with its mercury-201 daughter **x-rays (69–83 keV)**. Cyclotron produced, decays by electron capture.
 - A **potassium analog** that enters cells by the **Na/K ATPase**: a **viability marker**. Used with SPECT to separate **tumor recurrence from radiation necrosis**.
+- Given as a **chloride**, so it clears the blood quickly. Inflammation also raises uptake, but less than tumor *(CTC pp. 524–525)*.
+- **Normal distribution:** thyroid, salivary glands, lungs, heart, skeletal muscle, liver, spleen, bowel, kidneys, bladder; **twitching muscle turns hot** *(CTC p. 524)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > If thallium and gallium are both being given, **give thallium first**: gallium's higher-energy photons scatter down into thallium's energy window.
 
 ### PET agents
-- **F-18 FDG** is the most common brain PET agent.
+- **F-18 FDG** is the most common brain PET agent. PET can also image perfusion with **O-15 water**; PET resolution beats SPECT *(CTC p. 527)*.
 - **Beta-amyloid PET:** **F-18 florbetapir, florbetaben, flutemetamol** (FDA approved).
 - **Tau PET:** **F-18 flortaucipir** (FDA approved 2020).
 - Other neuroreceptor tracers are emerging, e.g., **F-18 DOPA** for the dopaminergic system.
@@ -147,6 +149,7 @@ Perfusion SPECT and FDG PET show **parallel patterns**, because blood flow follo
 - Reduced perfusion (SPECT) or **hypometabolism (FDG PET)** in the **posterior cingulate gyrus** and the **posterior temporal and parietal lobes**, symmetric or asymmetric.
 - **Spares the sensorimotor cortex, occipital lobes, and deep nuclei.**
 - The **frontal lobes** become involved later.
+- CTC: the Alzheimer pattern is **identical to Parkinson disease dementia** *(CTC p. 527)*.
 
 > [!figure] Figure 48.3
 > ![[CR p453 fig3.jpg|520]]
@@ -157,7 +160,7 @@ Perfusion SPECT and FDG PET show **parallel patterns**, because blood flow follo
 > **The posterior cingulate gyrus is the first area to become abnormal in Alzheimer disease.**
 
 ### Other dementias
-- **Lewy body dementia:** like Alzheimer **plus the occipital lobes**. CTC: preservation of the posterior cingulate (**cingulate island sign**); identical to Parkinson disease dementia.
+- **Lewy body dementia:** like Alzheimer **plus the occipital lobes** (lateral occipital cortex). CTC: preservation of the posterior cingulate (**cingulate island sign**). *(Corrected: CTC lists "identical to Parkinson disease dementia" under the Alzheimer pattern, not Lewy body; CTC p. 527.)*
 - **Multi-infarct dementia:** multiple **scattered, asymmetric** defects.
 - **Pick disease (frontotemporal dementia):** **frontal lobes and anterior temporal lobes**.
 - **Huntington disease:** decreased **basal ganglia** (caudate) uptake.
@@ -298,6 +301,8 @@ Images at **1 hour and 4 hours** after injection. Tumor keeps accumulating FDG o
 
 > [!pearl] Pearl · Crack the Core
 > **2–4 h basal cisterns; 4–24 h sylvian and interhemispheric fissures; by 24 h it clears the basal cisterns and lies over the convexities.** Tracer in the lateral ventricles is always abnormal.
+
+*The two books give different normal timings: Core Radiology (list above) has basal cisterns by 1 h and convexities by 12 h; CTC has basal cisterns at 2–4 h and convexities at 24 h.*
 
 ### Tc-99m DTPA
 With its **6-hour half-life**, Tc-99m DTPA is used for CSF studies that don't need long imaging: **CSF leak** and **shunt patency**.

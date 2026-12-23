@@ -96,6 +96,9 @@ Bone on the **compressive side** is pushed together with each step and heals wel
 > [!pearl|margin] Pearl · Crack the Core
 > **Calcaneal stress fracture = a sclerotic line at right angles to the trabeculae** in the posterior calcaneal body.
 
+> [!pearl|margin] Pearl · Crack the Core
+> Intense MDP uptake in the **thigh and calf muscles** of a marathon runner or recruit = **rhabdomyolysis**, not stress fracture. *(CTC Vol 1 p. 498)*
+
 ### High-risk vs low-risk stress fractures
 
 <div class="tbl-cap"><b>Table 125.2</b></div>
@@ -120,7 +123,7 @@ Bone on the **compressive side** is pushed together with each step and heals wel
 Insufficiency fractures happen in bone that is already weak. The commonest cause is **osteoporosis**; others include osteomalacia (Looser zones), renal failure, rheumatoid arthritis, steroids, and **pelvic radiation**. Common sites are the sacrum, pubic rami, femoral neck, vertebral bodies, and the medial femoral condyle. See [[MSK - Metabolic bone disease]] for the underlying diseases.
 
 ### Sacral insufficiency fracture
-The most likely answer for a non-traumatic sacral abnormality. Causes: postmenopausal osteoporosis (most common), renal failure, rheumatoid arthritis, pelvic radiation, altered mechanics after hip arthroplasty, and long-term steroids. These are usually **occult on radiographs**, so they are shown on **bone scan or MRI**.
+The most likely answer for a non-traumatic sacral abnormality (CTC's short list: SI degeneration, unilateral SI infection, chordoma, sacral agenesis, insufficiency fracture; CTC p. 48). Causes: postmenopausal osteoporosis (most common), renal failure, rheumatoid arthritis, pelvic radiation, altered mechanics after hip arthroplasty, and long-term steroids. These are usually **occult on radiographs**, so they are shown on **bone scan or MRI**.
 
 > [!figure] Figure 125.2
 > ![[CTC2 p48 d1.jpg|520]]
@@ -204,6 +207,17 @@ A **pathologic fracture** is a fracture through a **focal lesion**. The lesion i
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Fallen fragment sign:** a cortical fragment that has dropped to the dependent part of a fluid-filled lesion means a **simple (unicameral) bone cyst** with a pathologic fracture.
+
+---
+
+## Core Review points
+
+### Stress injury
+- MRI grading: 1 periosteal edema; 2 plus T2 marrow edema; 3 marrow change on T1 too; 4 visible fracture line. ([[MSK - Atraumatic fractures - Questions#Question 2|CR Q 2]])
+- Navicular stress reaction without a fracture line → immobilize, non-weight-bearing; complete or sclerotic fractures → screw fixation. ([[MSK - Atraumatic fractures - Questions#Question 3|CR Q 3]])
+
+### Atypical femoral fracture
+- Bisphosphonate fractures can be bilateral → radiograph the **contralateral femur** even if painless. ([[MSK - Atraumatic fractures - Questions#Question 4|CR Q 4]])
 
 ---
 

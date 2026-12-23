@@ -239,6 +239,7 @@ The radiographic differential of a Brodie abscess is **osteoid osteoma** (lucenc
 Chronic osteomyelitis is an indolent infection lasting **more than 6 weeks**. Dead bone forms a **sequestrum**, surrounded by granulation tissue and **involucrum**.
 
 - Radiographs show a **mixed lytic and sclerotic** bone with a **thickened cortex**.
+- **Osseous sequestrum DDx:** osteomyelitis, lymphoma, fibrosarcoma, eosinophilic granuloma; an osteoid osteoma nidus can mimic one. *(CTC p. 88)*
 - It is hard to tell **active** from **inactive** chronic osteomyelitis. On serial radiographs, **new periosteal reaction** suggests activity.
 - A chronically draining **sinus tract predisposes to squamous cell carcinoma** (Marjolin ulcer).
 
@@ -352,7 +353,7 @@ A Tc-99m MDP bone scan becomes positive **within 24–48 hours**.
 - It is very **sensitive but not specific**: fracture, tumor, Charcot joint, osteoid osteoma, and recent surgery are also three-phase hot.
 
 > [!pearl] Pearl · Crack the Core
-> **A normal flow (perfusion) phase makes infection very unlikely.** Also note: in neonates the bone scan is often falsely negative, and subperiosteal pus can make an infected bone cold on the early phases but hot on delays.
+> **A normal flow (perfusion) phase makes infection very unlikely.** An extended delayed ("4th phase") image can help localize. Also note: in neonates the bone scan is often falsely negative, and subperiosteal pus can make an infected bone cold on the early phases but hot on delays.
 
 ### WBC plus sulfur colloid
 Labeled WBCs and Tc-99m sulfur colloid both normally go to bone marrow, in matching distributions. Infection replaces marrow, so infected bone shows **increased WBC uptake with decreased sulfur colloid uptake** (discordant). Matching uptake means normal (or displaced) marrow, not infection.
@@ -370,6 +371,8 @@ Labeled WBCs and Tc-99m sulfur colloid both normally go to bone marrow, in match
 - **WBC scans are not sensitive for spinal osteomyelitis.** Leukocytes can't migrate well into the encapsulated infection, so the spine can look photopenic (false negative).
 - **In-111 WBC:** higher radiation dose, takes 24 hours, noisier images.
 - **Tc-99m HMPAO WBC:** the label tends to dissociate, so there is genitourinary excretion of tracer.
+- **Normal In-111 WBC distribution:** spleen > liver > marrow, no renal or bowel activity (gallium: liver > spleen, bowel activity possible). *(CTC Vol 1 p. 506)*
+- **Treatment response:** on bone scan, flow and pool stay abnormal ~2 months and delayed uptake up to ~2 years; **gallium or In-111 WBC** are better for monitoring response. *(CTC Vol 1 p. 505)*
 
 > [!pitfall] Pitfall · Crack the Core
 > **Spine infection: gallium (with bone scan) or MRI, not a WBC scan.** WBC scans give false negatives (cold spots) in the spine.
@@ -391,7 +394,7 @@ Three patterns of T1 marrow change have been described, and **only one means ost
 > [!figure] Figure 121.13
 > ![[CR p979 fig1.jpg|520]]
 >
-> Patterns of T1 marrow signal change: confluent intramedullary (left), a geographic area involving the medullary canal, is strongly associated with osteomyelitis, especially next to an ulcer; hazy reticular (middle), with interspersed normal marrow, cannot reliably diagnose osteomyelitis; subcortical (right), a thin line of signal change just under the cortex, cannot reliably diagnose osteomyelitis and is rarely associated with hematogenous osteomyelitis. <span class="fig-src">Core Radiology, p. 979</span>
+> Patterns of T1 marrow signal change: confluent intramedullary (left), a geographic area involving the medullary canal, is strongly associated with osteomyelitis, especially next to an ulcer; hazy reticular (middle), with interspersed normal marrow, cannot reliably diagnose osteomyelitis; subcortical (right), a thin line of signal change just under the cortex, cannot reliably diagnose osteomyelitis. <span class="fig-src">Core Radiology, p. 979</span>
 
 > [!figure] Figure 121.14
 > ![[CR p979 fig3.jpg|520]]
@@ -420,7 +423,7 @@ Three patterns of T1 marrow change have been described, and **only one means ost
 
 | | Radiograph | 3-phase bone scan | WBC + sulfur colloid | MRI |
 | --- | --- | --- | --- | --- |
-| Turns positive | 10–14 days | 24–48 hours | Days (sulfur colloid defect takes ~1 week) | 3–5 days |
+| Turns positive | 10–14 days | 24–48 hours | In-111 study takes 24 hours to perform | 3–5 days |
 | Strength | First test, other diagnoses | Very sensitive | More specific; good with hardware or Charcot | Sensitive **and** specific, shows abscess and extent; negative study excludes |
 | Weakness | Insensitive early | Nonspecific | Poor in the spine | Edema alone is nonspecific |
 
@@ -464,6 +467,23 @@ Bacterial infection of skeletal muscle, often with an intramuscular abscess.
 | Key finding | Subcutaneous stranding, skin thickening | **Soft-tissue gas**, thick enhancing deep fascia | Swollen muscle, **intramuscular abscess** |
 | Bone scan | Hot flow and pool, not delayed | n/a | n/a |
 | Treatment | Antibiotics | **Emergency debridement** | Drainage plus antibiotics |
+
+---
+
+## Core Review points
+
+### Bone
+- The **earliest osseous radiographic sign** of osteomyelitis is **cortical indistinctness**, before permeative destruction and periosteal reaction. ([[MSK - Musculoskeletal infection - Questions#Question 8|CR Q 8]])
+- Neuropathic foot: **sinus tract, abscess, replaced soft-tissue fat, or vanishing subchondral cysts** suggest superimposed osteomyelitis. ([[MSK - Musculoskeletal infection - Questions#Question 10|CR Q 10]])
+
+### Soft tissue
+- Soft-tissue abscess on MRI: fluid center with a **thick, enhancing** fibrous capsule. ([[MSK - Musculoskeletal infection - Questions#Question 6|CR Q 6]])
+- **Gangrene** on MRI: key sign is **non-enhancing** devitalized tissue. ([[MSK - Musculoskeletal infection - Questions#Question 8|CR Q 8]])
+- **Cellulitis enhances**; bland diabetic edema has similar T1/T2 signal but does not. ([[MSK - Musculoskeletal infection - Questions#Question 9|CR Q 9]])
+- **Wood** foreign bodies are often radiograph-occult; US shows a linear echogenic shadowing focus. ([[MSK - Musculoskeletal infection - Questions#Question 11|CR Q 11]])
+
+### From other banks
+- Earliest radiographic sign of septic arthritis is effusion; later periarticular osteopenia, joint-space loss, marginal erosions, osteomyelitis, ankylosis ([[MSK - Arthritis - Questions#Question 4|CR Q 4]])
 
 ---
 

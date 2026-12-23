@@ -242,6 +242,22 @@ Usually done with a **coaxial spring-loaded core needle**, most often under **ul
 
 ---
 
+## Core Review points
+
+### Arthrography
+- **CT arthrogram:** iodinated contrast about 1:1 with saline/anesthetic; choose CT for metal near the joint, MRI contraindication, or prior labral repair. ([[MSK - Musculoskeletal interventions - Questions#Question 1|CR Q 1]])
+- **MR arthrography** is preferred for cartilage defects and labral tears. ([[MSK - Musculoskeletal interventions - Questions#Question 2|CR Q 2]])
+- **Ultrasound** gives the best spatial resolution of superficial tendons such as the rotator cuff. ([[MSK - Musculoskeletal interventions - Questions#Question 5|CR Q 5]])
+
+### Biopsy
+- US-guided biopsy: Doppler shows **vascular (viable) tumor** to target and vessels to avoid throughout. ([[MSK - Musculoskeletal interventions - Questions#Question 3|CR Q 3]])
+- **Proximal humerus:** anterior route through the deltoid just lateral to the deltopectoral interval. ([[MSK - Musculoskeletal interventions - Questions#Question 7|CR Q 7]])
+- **Proximal tibia:** **anteromedial** route, avoiding muscle and popliteal neurovascular structures. ([[MSK - Musculoskeletal interventions - Questions#Question 9|CR Q 9]])
+- Characteristic benign lesions (e.g., **nonossifying fibroma**) are "don't touch": no biopsy. ([[MSK - Musculoskeletal interventions - Questions#Question 8|CR Q 8]])
+- The **iliac crest** is the most common cancellous bone graft donor site. ([[MSK - Musculoskeletal interventions - Questions#Question 6|CR Q 6]])
+
+---
+
 ## 8. Practice cases
 > [!question]- During a shoulder arthrogram, contrast fills the joint and then appears in the subacromial-subdeltoid bursa. The patient has never had surgery.
 > **Full-thickness rotator cuff tear.**

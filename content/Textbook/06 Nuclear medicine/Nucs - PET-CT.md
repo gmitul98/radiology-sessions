@@ -72,6 +72,8 @@ The SUV is a rough number for how much FDG a region takes up:
 > [!pearl|margin] Pearl · Crack the Core
 > **Obese patients have higher SUVs**, because fat takes up little glucose while the body-weight term in the formula is large.
 
+- **Ki-67** is a proliferation antigen reported by pathology: more Ki-67 = more aggressive tumor *(CTC p. 548)*.
+
 ---
 
 ## 2. Patient preparation, CT, and normal distribution
@@ -242,7 +244,7 @@ PET-CT is used for **initial staging** and for **treatment response**.
 > **Testicular cancer:** seminoma is FDG hot; non-seminomatous germ cell tumors tend to be cold or lukewarm. Spread goes straight to the retroperitoneum.
 
 > [!nextstep] Next step · Crack the Core
-> **Osteosarcoma:** use **SUVmax** (heterogeneous tumor); higher SUVmax = higher grade and worse survival. PET is too nonspecific to avoid biopsy (**giant cell tumor, fibrous dysplasia and osteomyelitis can be very hot**), but it does track response to neoadjuvant chemotherapy, the most important prognostic factor. **Symmetric periarticular uptake suggests rheumatoid arthritis.**
+> **Osteosarcoma:** use **SUVmax** (heterogeneous tumor); higher SUVmax = higher grade and worse survival. PET is too nonspecific to avoid biopsy (**giant cell tumor, fibrous dysplasia and osteomyelitis can be very hot**), but it does track response to neoadjuvant chemotherapy, the most important prognostic factor. **Secondary osteosarcomas** (Paget, radiation, multiple chondromas) do worst; metastases go to other bones and lungs (spontaneous pneumothorax = lung metastasis) *(CTC p. 551)*. **Symmetric periarticular uptake suggests rheumatoid arthritis.**
 
 ---
 
@@ -301,7 +303,7 @@ PET-CT is used for **initial staging** and for **treatment response**.
 > **Octreotide (In-111 pentetreotide)** binds somatostatin receptors **2, 3 and 5** (CTC simplifies this to "2 of the 5 subtypes"). Its classic look is a **hot spleen and hot kidneys**. Patients **on octreotide therapy stop it before the scan** (CTC: 3 days). Insulinomas may not show (only ~30% sensitivity) and octreotide can provoke hypoglycemia in them, so have glucose ready.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **A neuroendocrine tumor that is hot on FDG tends to be aggressive.** For a **non-functional islet cell tumor**, CTC calls **FDG PET** the test of choice.
+> **A neuroendocrine tumor that is hot on FDG tends to be aggressive.** CTC: insulinoma is usually benign, gastrinoma usually malignant; MIBG and octreotide are similar for liver metastases *(CTC p. 555)*. For a **non-functional islet cell tumor**, CTC calls **FDG PET** the test of choice.
 
 <div class="tbl-cap"><b>Table 47.4</b></div>
 
@@ -323,7 +325,7 @@ Because FDG does poorly in prostate cancer, several other tracers have been deve
 - **F-18 fluciclovine (Axumin):** an **amino acid analog** taken up by amino acid transporters overexpressed in prostate cancer. Imaging starts **only minutes after injection, before much urinary excretion**. FDA-approved for **biochemically recurrent prostate cancer**.
 - **F-18 sodium fluoride (NaF):** binds bone like the hydroxyl group in **hydroxyapatite**; a marker of **osteoblastic activity**. Very sensitive for prostate bone metastases but not routine (low specificity, cost, availability).
 
-*Note: ProstaScint is In-111 capromab pendetide, a SPECT (not PET) agent, and it has largely been retired. Since Core Radiology was written, Ga-68 PSMA-11 and F-18 PSMA agents (e.g., piflufolastat) have been FDA-approved and are now the standard for recurrent prostate cancer.*
+*(Corrected) ProstaScint is In-111 capromab pendetide, a SPECT (not PET) agent (CTC p. 556).*
 
 > [!figure] Figure 47.7
 > ![[CR p451 fig2.jpg|520]]

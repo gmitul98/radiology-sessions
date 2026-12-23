@@ -199,6 +199,14 @@ The thoracic aorta sends feeders to the spinal cord. The most important is the *
 
 ---
 
+## Core Review points
+
+### Arches and veins
+- Double arch vs look-alikes: right arch with aberrant left subclavian lacks the connecting left arch; mirror-image right arch lacks the retroesophageal vessel. ([[Vascular - Aortic anatomy and variants - Questions#Question 2|CR Q 2]])
+- Most common pulmonary vein variant: **common left pulmonary vein trunk**. ([[Vascular - Aortic anatomy and variants - Questions#Question 3|CR Q 3]])
+
+---
+
 ## 6. Practice cases
 
 > [!question]- A CTA shows a smooth bulge on the undersurface of the proximal descending aorta at the level of the ligamentum arteriosum in a patient with no trauma history.

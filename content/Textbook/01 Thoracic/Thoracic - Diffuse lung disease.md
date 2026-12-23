@@ -83,7 +83,8 @@ Pathology shows **fibroblastic foci** and chronic inflammation with **temporal a
 Imaging:
 - **Early:** reticulation in the **posterior subpleural lung bases**.
 - **Later:** **traction bronchiectasis** and **subpleural honeycombing**, worst at the bases (an **apical-to-basal gradient**).
-- When the CT pattern is typical (especially peripheral basal reticulation with honeycombing), **surgical biopsy can be avoided**. The ATS updated its CT criteria for UIP in 2018.
+- When the CT pattern is typical (especially peripheral basal reticulation with honeycombing), **surgical biopsy can be avoided**.
+- Honeycombing is seen in about **70%** of UIP; end-stage lung from sarcoid, RA, scleroderma or other CVD can look similar *(CTC p. 84)*.
 
 > [!figure] Figure 7.1
 > ![[CR p55 fig1.jpg|520]]
@@ -319,7 +320,8 @@ The two most common pneumoconioses. They come from different dusts (silica in mi
 - **Eggshell calcification of hilar and mediastinal nodes**, common in silicosis, less common in CWP.
 - **Complicated disease = progressive massive fibrosis (PMF):** the nodules coalesce into **large upper lobe conglomerate masses** with radiating strands and surrounding emphysema. Masses that cavitate should raise the question of TB.
 - Both raise the risk of **TB** (silicosis roughly 3×, "silicotuberculosis").
-- **Caplan syndrome:** **rheumatoid arthritis + pneumoconiosis** (more common with CWP). Larger **necrobiotic rheumatoid nodules** sit on top of the small pneumoconiosis nodules.
+- **Caplan syndrome:** **rheumatoid arthritis + pneumoconiosis** (more common with CWP). Larger **necrobiotic rheumatoid nodules** sit on top of the small pneumoconiosis nodules. They are **upper lobe**, can **cavitate**, and may come with a pleural effusion *(CTC p. 98)*.
+- CWP comes from "washed coal"; simple CWP nodules can calcify with a **central nodular dot** *(CTC p. 80)*.
 
 > [!figure|panels] Figure 7.16
 > ![[CR p60 fig1.jpg|520]] ![[CR p60 fig2.jpg|520]]
@@ -343,6 +345,7 @@ The two most common pneumoconioses. They come from different dusts (silica in mi
 - Unlike other inhaled diseases, it is **lower lobe** predominant, because the fibers are too large for macrophages and lymphatics to clear.
 - Advanced asbestosis can look exactly like IPF. **Pleural thickening and plaques are the clue.**
 - **Pleural plaques** (calcified or not) prove **exposure**, but they are **not** asbestosis, don't cause fibrosis, and are usually asymptomatic.
+- Asbestos also raises the risk of **extrapulmonary cancers**: peritoneal mesothelioma, GI, renal, laryngeal cancer and leukemia *(CTC p. 79)*.
 
 > [!figure] Figure 7.18
 > ![[CTC1 p79 d1.jpg|520]]
@@ -384,7 +387,8 @@ The **most common cause of pulmonary hemorrhage with rapidly progressive renal f
 ### Granulomatosis with polyangiitis (GPA, formerly Wegener)
 A systemic small-vessel vasculitis with the classic triad of **sinus disease, lung disease, and kidney disease**. **C-ANCA positive.**
 - **Upper airway:** nasal and eustachian tube obstruction, **nasal septal perforation**, and airway stenosis, most commonly **subglottic**.
-- **Lungs** (the most common organ involved): **multiple nodules**, often with a **ground glass halo** when acute, about half of which **cavitate**. Ground glass may be hemorrhage. Pleural effusions in ~15%.
+- The full triad is actually uncommon *(CTC p. 99)*.
+- **Lungs** (the most common organ involved, ~95%): **multiple randomly distributed nodules**, often with a **ground glass halo** when acute, about half of which **cavitate**. Ground glass may be hemorrhage. Pleural effusions in ~15%.
 
 > [!figure|panels] Figure 7.20
 > ![[CR p62 fig2.jpg|520]] ![[CR p62 fig3.jpg|520]]
@@ -397,7 +401,7 @@ A systemic small-vessel vasculitis with the classic triad of **sinus disease, lu
 > GPA: nasal septal perforation (arrow) on coronal sinus CT. <span class="fig-src">Crack the Core, p. 99</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Multiple cavitating nodules + sinus disease (septal perforation) + kidneys = GPA.** **Goodpasture** is the other pulmonary-renal syndrome: young men, bilateral airspace hemorrhage that looks like edema and **clears within about 2 weeks**; repeated bleeds cause fibrosis or hemosiderosis.
+> **Multiple cavitating nodules + sinus disease (septal perforation) + kidneys = GPA.** **Goodpasture** is the other pulmonary-renal syndrome: young men, bilateral airspace hemorrhage that looks like edema and **clears within about 2 weeks**; repeated bleeds cause fibrosis or hemosiderosis (iron deposits seen as small ill-defined nodules, *CTC p. 99*).
 
 <div class="tbl-cap"><b>Table 7.8</b></div>
 
@@ -482,7 +486,7 @@ The stages describe the **radiograph** (not CT), and patients don't necessarily 
 | 4 | **End-stage fibrosis** |
 
 ### Lymph nodes
-- **Symmetric adenopathy is the most common finding**, but sarcoid can occur **without** enlarged nodes.
+- **Symmetric adenopathy is the most common finding**, but sarcoid can occur **without** enlarged nodes. Mediastinal nodes are seen in **60–90%** *(CTC p. 87)*.
 - The **1-2-3 sign (Garland triad):** **right paratracheal (1), right hilar (2), left hilar (3)** nodes.
 - On the lateral view, nodes surrounding the bronchi make a **donut sign**.
 - Nodes calcify (**stippled or eggshell**) in up to half.
@@ -543,6 +547,7 @@ The alveoli fill with **proteinaceous, lipid-rich material (surfactant)**. Most 
 - **CT hallmark: crazy paving**, smooth septal thickening over patchy or geographic ground glass, often with sharp borders against normal lung. Crazy paving isn't specific (see [[Thoracic - Patterns of lung disease#Crazy paving|Patterns of lung disease]]).
 - Patients are prone to superinfection, classically **Nocardia**, which appears as consolidation.
 - **Treatment: whole-lung lavage.**
+- **Primary ~90%, secondary ~10%** (malignancy, or inhalation such as silicoproteinosis). PAP before age 1 → association with **alymphoplasia** *(CTC p. 89)*.
 
 > [!figure] Figure 7.30
 > ![[CR p66 fig1.jpg|520]]
@@ -595,12 +600,13 @@ The alveoli fill with **proteinaceous, lipid-rich material (surfactant)**. Most 
 >
 > Pulmonary Langerhans cell histiocytosis: in the top image, the chest radiograph (upper panel) shows multiple upper lobe cysts, a suggestion of small nodules, and a moderate left pneumothorax (yellow arrow), and CT (lower panel) shows the upper lobe cysts and nodules (red arrows) more clearly. CT at another level (bottom image) confirms the pneumothorax (yellow arrow). <span class="fig-src">Core Radiology, p. 67</span>
 
-> [!pearl|margin] Pearl · Crack the Core
+> [!pearl|margin] Pearl
 > **Lung + bone lesions differential:** LCH, malignancy, TB, fungal infection (blastomycosis, histoplasmosis, coccidioidomycosis), sarcoid, and Gaucher disease.
 
 ### Lymphangioleiomyomatosis (LAM)
 - Abnormal immature **smooth muscle cells** proliferate around small vessels, lymphatics, and bronchioles, blocking bronchioles and destroying lung.
-- **Sporadic LAM:** **women of childbearing age** (it is estrogen-dependent). **Tuberous sclerosis**: LAM is found in roughly 30–40% of women with TS (often subclinical, cysts on CT); TS-associated LAM is part of the same disease. *Correction: the book's ~1% figure understates it.*
+- **Sporadic LAM:** **women of childbearing age** (it is estrogen-dependent). **Tuberous sclerosis**: LAM is found in roughly 30–40% of women with TS (often subclinical, cysts on CT); TS-associated LAM is part of the same disease. *(Core Rad p. 68 gives ~1% of TS patients, which fits clinically apparent LAM, not CT-detected cysts.)*
+- LAM usually progresses despite hormonal therapy (tamoxifen) *(CTC p. 75)*.
 - **Associations:** **pneumothorax** and **chylous pleural effusion**.
 - CT: **numerous thin-walled, round, uniform cysts distributed diffusely** (unlike the upper lobe, bizarre cysts of LCH).
 - Treatment: **mTOR inhibitors** (sirolimus). The cysts don't go away.

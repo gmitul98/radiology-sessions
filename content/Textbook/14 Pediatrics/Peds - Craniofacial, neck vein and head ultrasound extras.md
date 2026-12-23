@@ -42,6 +42,7 @@ Treacher Collins syndrome, also called **mandibulofacial dysostosis**, is an inh
 - **Mandible:** hypoplastic, with a **retruded chin**. Seen from below, the lower border curves **upward (concave)** in front of the angle instead of running straight (antegonial notch).
 - **Maxilla:** also underdeveloped, but it can *look* relatively prominent and narrow because the jaw and cheeks behind it are so small.
 - **Ears:** microtia, external canal atresia and middle ear ossicle anomalies are common. The inner ear is usually spared because it comes from a different germ layer.
+- CTC lists Treacher Collins with **Crouzon and Apert** as the three craniofacial syndromes to know; the **concave horizontal ramus** is called unique to it *(CTC p. 170)*.
 - **Choanal atresia** is a recognized association (see [[Peds - Pediatric airway]]).
 
 Airway: the small, posteriorly placed jaw pushes the tongue back, so these infants are **difficult to intubate** and can obstruct during sleep.
@@ -56,7 +57,7 @@ Airway: the small, posteriorly placed jaw pushes the tongue back, so these infan
 | Ears | Bilateral microtia / atresia | Ear anomaly on the affected side, ± preauricular tags |
 | Extras | Lower lid notches (colobomas), downslanting eyes | Epibulbar dermoids and vertebral anomalies in Goldenhar |
 
-*Crack the Core says no other condition affects both the first and second arches; craniofacial microsomia and Goldenhar syndrome are also first- and second-arch disorders. Use symmetry to tell them apart.*
+*Crack the Core's "nothing else does that" refers to the concave curve of the horizontal mandibular ramus, not to first- and second-arch involvement; craniofacial microsomia and Goldenhar syndrome are also first- and second-arch disorders. Use symmetry to tell them apart. (corrected)*
 
 > [!pearl] Pearl · Crack the Core
 > A newborn with **flat cheeks (absent zygomatic arches) and a tiny, set-back jaw on both sides** is Treacher Collins until proven otherwise. **Airway**: intubation is hard.
@@ -87,7 +88,9 @@ Diagnostic features:
 | Vein | Filled with clot, wall inflamed | Wide open, compressible, swells with Valsalva |
 | Next step | Look at the lungs for septic emboli | Nothing more; reassure |
 
-> [!pitfall] Pitfall · Crack the Core
+- Lemierre can be tested in reverse: septic emboli plus a recent ENT infection or procedure → ask for **neck vein ultrasound** *(CTC p. 173)*.
+
+> [!pitfall] Pitfall
 > **Neck mass that enlarges with Valsalva** in a child = phlebectasia; a **laryngocele** also inflates with Valsalva but is an air-filled sac off the larynx, usually in adults (see [[Head & Neck - Mucosal spaces]]).
 
 ---
@@ -115,14 +118,15 @@ Slow-flow vascular malformations of the neck are common in children, and venous 
 ## 4. The newborn thyroid screen and the ectopic thyroid search
 *CTC p. 171*
 
-Developed countries screen every newborn for **congenital hypothyroidism** with a heel-prick blood test. A positive screen leads to imaging for the cause:
+Developed countries screen every newborn for **congenital hypothyroidism** with a heel-prick blood test. A positive screen (the **Guthrie test**) leads to imaging for the cause *(CTC p. 171)*:
 - **No thyroid** (agenesis).
 - **Ectopic thyroid**, tissue that stopped somewhere along its descent from the foramen cecum at the tongue base. The **lingual thyroid** at the back of the tongue is the most common ectopic site.
 - **A normally placed gland that can't make hormone** (an enzyme defect, dyshormonogenesis).
+- Lingual thyroid: much more common in **females**; can get any thyroid disease, including thyroiditis and cancer *(Core Rad p. 838)*.
 
-**Nuclear medicine is the best test for ectopic tissue**: I-123 or Tc-99m pertechnetate shows functioning thyroid wherever it sits. Ultrasound shows whether there is a gland in the normal bed. On non-contrast CT, thyroid tissue is dense because of its iodine content.
+**Nuclear medicine is the best test for ectopic tissue**: I-123 or Tc-99m pertechnetate shows functioning thyroid wherever it sits. Ultrasound shows whether there is a gland in the normal bed. On non-contrast CT, thyroid tissue is dense because of its iodine content; CT is the **second-best** test for ectopic tissue after nuclear medicine *(CTC p. 171)*.
 
-*Crack the Core names "Tc-MIBI" as a thyroid tracer for this purpose. The standard agents for finding ectopic thyroid are I-123 and Tc-99m pertechnetate; sestamibi is used for parathyroid imaging.*
+*Crack the Core names "Tc-MIBI" as a thyroid tracer for this purpose. The standard agents for finding ectopic thyroid are I-123 and Tc-99m pertechnetate; sestamibi is used for parathyroid imaging. (corrected)*
 
 > [!nextstep] Next step · Crack the Core
 > Before anyone removes a **midline neck mass** in a child, **confirm a normal thyroid in the normal place** with ultrasound (± nuclear scan). The "mass" may be the only thyroid tissue; removing it leaves the child hypothyroid.
@@ -134,7 +138,7 @@ The rest of the ectopic thyroid and thyroglossal duct story is in [[Head & Neck 
 ## 5. A head ultrasound mimic, frontal horn coarctation
 *CTC p. 166*
 
-On head US screening of premature infants for germinal matrix hemorrhage, some small cysts next to the frontal horns are normal. **Frontal horn coarctation** (also called **connatal cysts**) happens when the walls of the upper outer corner of each frontal horn touch and seal off a small pocket of CSF. It is a normal developmental variant, often bilateral, and it shrinks or disappears over the first months.
+On head US screening of premature infants for germinal matrix hemorrhage, some small cysts next to the frontal horns are normal. **Frontal horn coarctation** (also called **connatal cysts**) happens when the walls of the upper outer corner of each frontal horn touch and seal off a small pocket of CSF. It is a normal developmental variant, often bilateral, and it shrinks or disappears over the first months. CTC lists **ventricular coarctation** as a germinal matrix hemorrhage mimic to recognize *(CTC p. 166)*.
 
 **Location** separates a normal variant from a cyst left by a bleed or infection.
 
@@ -146,8 +150,20 @@ On head US screening of premature infants for germinal matrix hemorrhage, some s
 | Shape | Often a "string of beads" along the horn | Single or few round cysts |
 | Meaning | Normal variant, no follow-up needed | Old grade 1 germinal matrix hemorrhage, or infection (CMV) or metabolic disease |
 
-> [!pitfall] Pitfall · Crack the Core
+> [!pitfall] Pitfall
 > A small cyst **above and lateral to the frontal horn, in front of the foramen of Monro** is a coarctation, not a sign of prior hemorrhage. Check the **caudothalamic groove** for the real germinal matrix (see [[Peds - Pediatric neuroimaging]]).
+
+## Core Review points
+
+### Neck masses in infants and children
+- Neck mass with the same signal as the thymus, along the thymic descent path: **ectopic cervical thymus**, not a tumor ([[Peds - Craniofacial, neck vein and head ultrasound extras - Questions#Question 3|CR Q 3]]).
+- **Thyroglossal duct cyst**: most common congenital neck cyst; midline, often infrahyoid, within the strap muscles ([[Peds - Craniofacial, neck vein and head ultrasound extras - Questions#Question 5|CR Q 5]]).
+- **Fibromatosis colli**: infant with torticollis and fusiform enlargement of the sternocleidomastoid on US; self-limited, treated with physiotherapy ([[Peds - Craniofacial, neck vein and head ultrasound extras - Questions#Question 7|CR Q 7]]).
+
+### Vascular and lymphatic malformations
+- Prenatally detected transspatial multicystic neck mass = **lymphatic or venolymphatic malformation**; reserve "cystic hygroma" for the fetal posterior cervical lesion ([[Peds - Craniofacial, neck vein and head ultrasound extras - Questions#Question 6|CR Q 6]]).
+- Fetal posterior neck **cystic hygroma**: most associated with **Turner syndrome** ([[Peds - Craniofacial, neck vein and head ultrasound extras - Questions#Question 8|CR Q 8]]).
+- **Klippel-Trenaunay**: capillary plus venous (± lymphatic) malformation with limb overgrowth ([[Peds - Craniofacial, neck vein and head ultrasound extras - Questions#Question 9|CR Q 9]]).
 
 ---
 

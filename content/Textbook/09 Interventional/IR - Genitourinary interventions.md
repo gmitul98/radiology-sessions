@@ -42,6 +42,7 @@ cssclasses: [textbook, sys-ir]
 - **Most common: urinary diversion of an obstructed kidney** from a stone, malignancy, or stricture.
 - **Pyonephrosis** (pus in an obstructed collecting system) is an **emergent** indication.
 - **Less commonly:** access to place an **antegrade ureteral stent** when a retrograde (cystoscopic) stent can't be placed.
+- Historical diagnostic use: the **Whitaker test** (pressure-perfusion study through a nephrostomy) *(CTC p. 420)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Three reasons for a PCN:** (1) **relieve obstruction**, (2) **divert urine** (urine leak, fistula from pelvic cancer or inflammation, severe hemorrhagic cystitis), and (3) **access** for procedures (stone removal/PCNL, stricture dilation or stenting). **Absolute contraindications:** severe coagulopathy (**INR should be <1.5, platelets >50K**) and no safe path (colon, spleen, or liver in the way). Correct potassium above ~7 first, and hold antiplatelet drugs for 5 days.
@@ -50,6 +51,8 @@ cssclasses: [textbook, sys-ir]
 - **The collecting system must be visible.** Obstruction usually causes hydronephrosis, so **ultrasound** guides the puncture. If the system isn't dilated, **IV contrast** can opacify it for fluoroscopic guidance.
 - **Patient prone**; a **22-gauge needle** for direct posterior access.
 - Enter through **Brödel's avascular zone**, the plane between the ventral and dorsal branches of the renal artery. So the ideal entry is the **posterolateral kidney, aimed at a posterior calyx**.
+- A posterior-calyx entry also gives the **guidewire a straighter (less angled) course** into the pelvis and ureter than an anterior-calyx entry *(CTC p. 421)*.
+- Either the single-stick or double-stick technique can alternatively be done **entirely under CT** *(CTC p. 421)*.
 
 > [!figure] Figure 82.1
 > ![[CTC2 p421 d1 crop.jpg|520]]
@@ -107,6 +110,9 @@ cssclasses: [textbook, sys-ir]
 > **Tube fell out:** tract **<1 week old (fresh) → start over with a new stick.** Tract **>1 week (mature) → re-access it with a non-traumatic wire.** Tubes are exchanged every **2–3 months** (urine encrusts them). An **encrusted tube** that won't exchange → run a **hydrophilic wire alongside it** in the same tract to keep access.
 
 ### Choosing the right diversion (CTC)
+- A NUS can go in **retrograde** (from the bladder) or **antegrade** (from the kidney). Go **antegrade** when a **nephrostomy is already in place** or **retrograde placement failed** *(CTC p. 423)*.
+- **Suprapubic cystostomy indications:** acute bladder decompression, or long-term outlet obstruction (neurogenic bladder, obstructing prostate cancer, urethral destruction). Ultrasound-guided in the fluoro suite; small tube for temporary drainage, larger for long-term, upsized to a Foley once the tract matures *(CTC p. 424)*.
+
 A **nephroureteral stent (NUS)** crosses the obstruction and drains both externally and into the bladder. Its main use is **malignant ureteral obstruction**; also benign strictures, ureteral injury, and stones before lithotripsy. The ultimate goal is an **internal double-J stent** (no external bag), which requires the ability to do **retrograde exchanges through the bladder**. A NUS makes no sense if the bladder can't empty (outlet obstruction, neurogenic bladder, bladder tumor).
 
 > [!figure] Figure 82.7
@@ -151,7 +157,9 @@ A **nephroureteral stent (NUS)** crosses the obstruction and drains both externa
 ### Indications and agents
 The two main indications are **symptomatic fibroids** and **postpartum hemorrhage**.
 - **Fibroids:** **particles** (tris-acryl gelatin microspheres, PVA).
-- **Postpartum hemorrhage:** **Gelfoam** (temporary).
+- **Postpartum hemorrhage:** **Gelfoam** (temporary); **glue** is the other agent CTC lists for postpartum/vaginal bleeding *(CTC p. 438)*.
+- Fibroid particles are aimed at the **pre-capillary** level; occluding the small feeders infarcts the fibroid *(CTC p. 438)*.
+- UAE treats **bleeding or bulk symptoms**; its effect on fibroid-related infertility is uncertain *(CTC p. 437)*.
 
 **Goal for fibroids:** **hemorrhagic infarction of the hypervascular fibroids** while keeping enough perfusion to the endometrium and myometrium to preserve future fertility.
 
@@ -184,6 +192,7 @@ The two main indications are **symptomatic fibroids** and **postpartum hemorrhag
 
 ### Who responds (CTC)
 A **pre-procedure MRI/MRA** characterizes the fibroids and the vessels.
+- Most fibroids are the **hyaline** type, which is **T2-dark**; the T2-bright "cellular" type is the one that responds well *(CTC p. 437)*.
 
 > [!figure] Figure 82.16
 > ![[CTC2 p437 d1 crop.jpg|520]]
@@ -217,7 +226,11 @@ A **pre-procedure MRI/MRA** characterizes the fibroids and the vessels.
 > Uterine blood supply: the uterine artery arises from the internal iliac (anterior division), anastomoses with the ovarian artery, and gives twisty "corkscrew" helicine branches into the myometrium; the vaginal artery runs below. <span class="fig-src">Crack the Core, p. 438</span>
 
 > [!pearl] Pearl · Crack the Core
-> **On GnRH agonists? Wait 3 months** before UAE, because the drugs shrink the uterine arteries and make catheterization hard. **Premature menopause ~5%; DVT/PE ~5%** (the fibroid stops compressing the pelvic veins). **Contraindications:** pregnancy, uterine or cervical cancer, active pelvic infection, prior pelvic radiation, connective tissue disease.
+> **On GnRH agonists? Wait 3 months** before UAE, because the drugs shrink the uterine arteries and make catheterization hard. **Premature menopause ~5%; DVT/PE ~5%** (the fibroid stops compressing the pelvic veins). **Contraindications:** pregnancy, uterine or cervical cancer, active pelvic infection, prior pelvic radiation, connective tissue disease; prior surgery with adhesions is **relative** *(CTC p. 438)*.
+
+- Fibroids are **estrogen-responsive** (they grow in pregnancy); GnRH agonists are used to shrink them medically *(CTC p. 438)*.
+- **EMMY trial:** UAE has a **shorter hospital stay than hysterectomy** *(CTC p. 438)*.
+- Some texts give **antipyretics and antiemetics prophylactically** before UAE for post-embolization syndrome *(CTC p. 439)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Post-embolization syndrome** (pain, nausea, low-grade fever) is the classic UAE vignette. **≤3 days of low-grade fever = supportive care, no cultures. Fever >3 days = work it up** (cultures, antibiotics). A sloughed intracavitary fibroid should pass; if it is **retained it can get infected**.
@@ -271,6 +284,20 @@ A **pre-procedure MRI/MRA** characterizes the fibroids and the vessels.
 | AVS difficulty | **Harder** | Easier |
 
 ---
+
+## Core Review points
+
+### Adrenal vein sampling
+- Hyperaldosteronism with a unilateral nodule >1 cm: **age >40 → AVS** before surgery (incidentalomas common); **≤40 → adrenalectomy** without AVS ([[IR - Genitourinary interventions - Questions#Question 2|CR Q 2]]).
+
+### Uterine artery embolization
+- **Enlarged corkscrew ovarian arteries** feeding fibroids → embolize **both uterine plus the ovarian arteries**, or treatment is likely to fail ([[IR - Genitourinary interventions - Questions#Question 4|CR Q 4]]).
+- **No fibroid type absolutely contraindicates UAE**; intracavitary fibroids may be "birthed," pedunculated ones could detach ([[IR - Genitourinary interventions - Questions#Question 5|CR Q 5]]).
+
+### Renal biopsy
+- **Most common complication of renal mass biopsy: hemorrhage**, usually self-limited ([[IR - Genitourinary interventions - Questions#Question 9|CR Q 9]]).
+- Renal mass biopsy: cross **minimal normal parenchyma** and use a **throw shorter than the mass** to avoid the hilum ([[IR - Genitourinary interventions - Questions#Question 10|CR Q 10]]).
+- Renal core biopsy is **significant bleeding risk** (SIR 2012): target **INR <1.5** ([[IR - Genitourinary interventions - Questions#Question 11|CR Q 11]]).
 
 ## 5. Practice cases
 > [!question]- A febrile, septic patient has an obstructing ureteral stone with debris in a dilated collecting system. Next step?

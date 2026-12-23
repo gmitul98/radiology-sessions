@@ -41,6 +41,12 @@ Fibrocystic change is **essentially a normal pattern of breast physiology**, alm
 
 The imaging findings are nonspecific, and **the diagnosis is never made on imaging alone**. It produces findings that trigger workup: **cysts and calcifications** (often amorphous or coarse heterogeneous).
 
+**Calcification patterns that trace back to fibrocystic change** *(CTC pp. 474–476)*
+- **Round calcifications** form in lobules and, when scattered and bilateral, are usually fibrocystic; grouped round calcifications on a baseline study can be BI-RADS 3.
+- **Milk of calcium** is calcium-containing fluid layering in microcysts of fibrocystic change: powdery on CC, **"teacup" layering on the true lateral (ML)**. It may be invisible on the biopsy slide unless viewed under **polarized light** (birefringence).
+- Fibrocystic change is also on the differential of **coarse heterogeneous** and (less likely) **fine pleomorphic** calcifications.
+- **Cysts** are especially common as women approach menopause. *(CTC pp. 453, 458)*
+
 ### Sclerosing adenosis
 A **benign proliferative lesion**: lobular hyperplasia plus fibrous tissue that distorts the glands. Can **mimic DCIS with microcalcifications** (it can also produce distortion).
 
@@ -90,6 +96,9 @@ A **walled-off collection of pus**, most often **subareolar**. Clinically: focal
 
 > [!nextstep] Next step · Crack the Core
 > **The swollen red breast has a two-item differential:** (1) mastitis/abscess, (2) inflammatory breast cancer. If ultrasound shows a **multiloculated collection**, drain it and give antibiotics; if it shows **only skin thickening**, give antibiotics and **biopsy if there's incomplete response in 1–2 weeks**.
+
+- **Exam trap:** a non-lactating woman with a hot swollen breast should make you think **cancer first**, even if the stem mentions antibiotics or prior "recurrent infections." *(CTC p. 484)*
+- **Ultrasound in the red breast:** search for a **focal mass or fluctuant collection** to target. A **solid mass with suspicious features → biopsy it**. A punch biopsy usually, but not always, makes the IBC diagnosis; if it fails, consider **MRI to target biopsy**. *(CTC p. 484)*
 
 > [!pearl] Pearl · Crack the Core
 > **Bilateral, non-red breast edema and trabecular thickening is usually benign:** congestive heart failure or renal failure (worst in the dependent breast). On the exam it will be **bilateral**.

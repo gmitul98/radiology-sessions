@@ -40,6 +40,8 @@ cssclasses: [textbook, sys-neuro]
 ## 1. Who is a candidate for treatment
 *Core Rad p. 673 · CTC p. 229*
 
+Stroke is about **80% ischemic and 20% hemorrhagic**; it is a clinical diagnosis that imaging supports and helps separate from mimics such as tumor *(CTC p. 226)*.
+
 The goal of stroke imaging is to find the patients who will benefit from **restoring perfusion**. IV or intra-arterial thrombolysis, most often with **tPA (alteplase)**, improves outcomes in the right patients, but can cause **fatal hemorrhage** in the wrong ones. Exact tPA exclusions vary between institutions.
 
 Key points from the **2019 AHA/ASA guidelines**:
@@ -170,7 +172,9 @@ The border between the **lentiform nucleus** (putamen and globus pallidus) and t
 > Same patient. Left image: gradient echo axial image shows blooming artifact (red arrow) in the right proximal MCA, which is intraluminal thrombus, the MRI correlate of the CT hyperdense artery sign. Right image: axial oblique MIP from a time-of-flight MRA shows complete occlusion of the right MCA (red arrow), with marked venous contamination on the left. <span class="fig-src">Core Radiology, p. 676</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Restricted diffusion without FLAIR signal = hyperacute (under ~6 hours).** Acute infarcts are DWI-bright from about 30 minutes to about 2 weeks.
+> **Restricted diffusion without FLAIR signal = hyperacute (under ~6 hours).** Acute infarcts are DWI-bright from about 30 minutes to about 2 weeks. *(For tPA selection, Core Rad/AHA treat DWI-FLAIR mismatch as a marker of ≤4.5 hours.)*
+
+- CTC's simple MRI timeline: **0–6 h** DWI bright, T1 and T2 iso, FLAIR not bright; **6–24 h** T1 dark, T2/FLAIR bright; **1 day–1 week** T1 dark with possible **bright cortical necrosis** *(CTC p. 228)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Not everything that restricts is a stroke:** bacterial abscess, CJD (cortical), herpes, epidermoid, hypercellular tumors (classically lymphoma), acute MS plaques, oxyhemoglobin, post-ictal states, and artifacts (susceptibility, T2 shine-through).
@@ -202,13 +206,13 @@ The border between the **lentiform nucleus** (putamen and globus pallidus) and t
 
 ### Acute infarct (6–72 hours)
 - **Vasogenic edema and mass effect increase.** Damaged endothelium leaks, which raises the **risk of hemorrhage**.
-- More sulcal effacement and mass effect, peaking at about **3–4 days**.
+- More sulcal effacement and mass effect, peaking at about **3–5 days**.
 - **FLAIR/T2 bright, usually confined to gray matter.** DWI still restricted.
 - Some **arterial enhancement** from increased collateral flow.
 - Perfusion: the **core grows and the penumbra shrinks**.
 
 ### Early subacute infarct (1.5–5 days)
-- Flow returns through **leptomeningeal collaterals** and **new vessels**, which have an incomplete BBB, so vasogenic edema and mass effect keep growing to a **peak at 3–4 days**.
+- Flow returns through **leptomeningeal collaterals** and **new vessels**, which have an incomplete BBB, so vasogenic edema and mass effect keep growing to a **peak at 3–5 days** *(Core Rad's figure and CTC p. 227 say 3–5 days; Core Rad's text says 3–4)*.
 - **T2 bright in both gray and white matter** (the acute stage is mostly gray matter).
 - **ADC becomes less dark** and may normalize if edema is extensive, but **DWI usually stays bright from T2 shine-through**.
 - Perfusion: the core keeps expanding into the penumbra.
@@ -264,6 +268,8 @@ Infarcts at the **border zones** between territories (ACA–MCA, MCA–PCA, and 
 
 ### Venous infarcts
 Infarcts from **dural venous sinus or deep cerebral vein thrombosis**. They **don't follow an arterial territory**, have **heterogeneous** diffusion restriction, and are **more likely to bleed**. The **superior sagittal sinus** is the most common site of thrombosis. Clues: a **dense sinus** on noncontrast CT or an **empty delta** sign on contrast CT. Risk factors: dehydration in infants, mastoiditis in older children, coagulopathies (protein C/S deficiency) and oral contraceptives in adults.
+- With superior sagittal sinus thrombosis an infarct follows about **75%** of the time *(CTC p. 228)*.
+- Late sequelae of chronic venous thrombosis: **dural AVF** and **raised CSF pressure** *(CTC p. 228)*.
 
 <div class="tbl-cap"><b>Table 86.6</b></div>
 
@@ -280,6 +286,13 @@ Infarcts from **dural venous sinus or deep cerebral vein thrombosis**. They **do
 | --- | --- | --- | --- |
 | Pattern | Border zones, often a chain of white matter lesions | Scattered foci in multiple territories, both sides | Single small deep infarct |
 | Mechanism | Low flow (hypotension, carotid stenosis) | Emboli (A-fib, endocarditis) | Small vessel disease |
+
+---
+
+## Core Review points
+
+### Moyamoya
+- **Child with recurrent TIAs** and a "puff of smoke" of collaterals = **moyamoya**; **bimodal age** (early childhood, middle age); children infarct, adults bleed. ([[Neuro - Stroke - Questions#Question 2|CR Q 2]], [[Neuro - Stroke - Questions#Question 3|CR Q 3]])
 
 ---
 

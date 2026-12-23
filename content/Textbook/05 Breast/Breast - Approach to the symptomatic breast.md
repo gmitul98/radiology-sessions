@@ -46,6 +46,12 @@ Up to **80% of women** have breast pain at some point. Most of it is **cyclical*
 
 **MRI is never appropriate** as the first test for breast pain.
 
+**CTC's ACR appropriateness ratings for pain** *(CTC p. 511)*
+- **Cyclical** pain (one or both breasts), **under 40:** no imaging; ultrasound is the "least inappropriate" option at only **2**.
+- **Cyclical** pain, **40 or older:** no imaging; ultrasound, mammography and tomosynthesis all rate **2**.
+- **Non-cyclical** pain, **under 40:** ultrasound **may be appropriate (5)**.
+- Bilateral cyclical pain warrants a primary-care conversation rather than imaging; focal non-cyclical pain may warrant a workup. *(CTC p. 487)*
+
 > [!pearl] Pearl · Crack the Core
 > **Combined mammography and ultrasound for focal pain has a negative predictive value near 100%.** When cancer is found in a woman with pain, it is usually somewhere else in the breast, unrelated to the pain.
 
@@ -105,6 +111,8 @@ Up to **80% of women** have breast pain at some point. Most of it is **cyclical*
 - Add **targeted ultrasound** if the mammographic finding isn't clearly benign, **or if the mammogram is negative**.
 - **Biopsy anything suspicious.**
 - A mammogram that shows a **lipoma** (or another definitely benign fat-containing lesion) at the palpable site needs **no further imaging**.
+- General rule: a woman with a palpable finding gets an **ultrasound** as part of the diagnostic workup; a definitively benign fat-containing BI-RADS 2 lesion on mammography is the main exception. *(CTC pp. 452, 478)*
+- CTC ACR ratings, women 40 and older: palpable → **mammography 9**; mammogram suspicious for cancer → **ultrasound 9**; palpable with negative mammogram → **ultrasound 9**. *(CTC p. 513)*
 
 ### Women under 30
 - **Ultrasound first.**
@@ -113,12 +121,17 @@ Up to **80% of women** have breast pain at some point. Most of it is **cyclical*
 - **Benign** finding (e.g., a cyst) → no more imaging. **Probably benign** (e.g., probable fibroadenoma) → **short-interval ultrasound follow-up** (typically every 6 months for 2 years) or core biopsy.
 
 ### Women 30–39
-**Ultrasound or mammography** are both acceptable first tests.
+**Ultrasound or mammography** are both acceptable first tests (CTC: each rated **8**). *(CTC p. 513)*
+
+- CTC ACR ratings, women under 30: initial evaluation → **ultrasound 9**; suspicious ultrasound → **core biopsy 9** plus **mammography 8**; negative or benign ultrasound → no further imaging; BI-RADS 3 finding (e.g., fibroadenoma) → **6-month follow-up for 2 years**. *(CTC p. 513)*
 
 ### Men
 - **Exam consistent with gynecomastia:** no imaging.
 - **Under 25** with an indeterminate mass (not classic gynecomastia): **ultrasound**.
 - **25 or older,** or **any age with an exam suspicious for cancer:** **mammography and/or ultrasound** (mammography first in practice). See [[Breast - Male breast disease]].
+
+- **CTC's exam strategy for men** *(CTC pp. 520–521)*: if a question cites **ACR criteria** for a palpable lump in a man **under 25** with no clues to gynecomastia, pick **ultrasound**. If the stem gives gynecomastia risk factors (anabolic steroids, marijuana, psychiatric drugs), choose physical exam/no imaging or **mammography**. A cancer workup in a man is **never complete without a mammogram**, because gynecomastia can look like a suspicious shadowing mass on ultrasound but is obviously benign on mammography. An outside ultrasound showing a "suspicious" subareolar mass in a young man → **mammogram next**.
+- ACR ratings for men 25 and older: indeterminate palpable → **mammography 8** (ultrasound 5); indeterminate or suspicious mammogram → **ultrasound 9**; exam highly suspicious for cancer → **mammography 9** and **ultrasound 8** (to stage breast and axilla). *(CTC p. 512)*
 
 **Benign-appearing palpable cysts can be aspirated for symptom relief.**
 
@@ -143,6 +156,10 @@ Up to **80% of women** have breast pain at some point. Most of it is **cyclical*
 
 - **Bilateral non-red breast edema** (skin and trabecular thickening, worst dependently) is usually **systemic**: **congestive heart failure, renal failure**.
 - **A unilateral red, swollen breast** has two possibilities: **mastitis/abscess** (lactating, painful, sick) or **inflammatory breast cancer** (non-lactating, often painless, peau d'orange). Ultrasound looks for a drainable collection; **no response to antibiotics → skin punch biopsy**. Details in [[Breast - Benign breast disease]].
+
+- **Mastitis** is mainly a disease of **breastfeeding** women, more common in **smokers and diabetics**; abscesses are usually **Staphylococcus aureus**. *(CTC p. 487)*
+- **Inflammatory cancer** typically affects women in their **40s–50s**; the breast is often **not painful**; mammography may show a mass but the dominant finding is **diffuse skin and trabecular thickening**. *(CTC p. 487)*
+- IBC inflammation can **improve but not resolve** on antibiotics; **incomplete response within 1–2 weeks → presume IBC** and biopsy. *(CTC p. 484)*
 
 > [!nextstep] Next step · Crack the Core
 > **Inflammatory breast cancer is treated differently:** it is "cooled down" with **chemotherapy (± radiation) first**, then surgery.

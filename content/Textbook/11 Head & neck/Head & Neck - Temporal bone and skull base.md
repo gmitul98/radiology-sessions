@@ -23,7 +23,7 @@ cssclasses: [textbook, sys-head-neck]
 > - **Red retrotympanic mass:** glomus tympanicum (on the cochlear promontory, jugular plate intact) vs **aberrant ICA (do not biopsy)**. **Blue:** dehiscent jugular bulb or cholesterol granuloma.
 > - **Conductive hearing loss in a young woman = fenestral otosclerosis** (lucency at the fissula ante fenestram, just in front of the oval window).
 > - **Enlarged vestibular aqueduct** (bigger than the adjacent posterior semicircular canal) is the most common CT finding in congenital sensorineural hearing loss.
-> - **CPA masses:** vestibular schwannoma ~75% (ice cream cone, widens the porus) > meningioma ~10% (dural tail, calcifies, doesn't widen the porus) > epidermoid ~5% (follows CSF but restricts diffusion and doesn't null on FLAIR).
+> - **CPA masses:** vestibular schwannoma ~75% (ice cream cone, widens the porus) > meningioma ~10–15% (dural tail, calcifies, doesn't widen the porus) > epidermoid ~5% (follows CSF but restricts diffusion and doesn't null on FLAIR).
 > - **Temporal bone fractures:** the otic capsule–violating type predicts facial palsy, sensorineural hearing loss, and CSF leak. For the exam: longitudinal = common, conductive loss; transverse = more facial nerve injury and sensorineural loss.
 
 > [!contents] In this chapter
@@ -627,7 +627,7 @@ The CPA lies between the **pons, the cerebellum, and the back of the petrous bon
 > Normal CPA on axial heavily T2-weighted MRI: the clivus and basilar artery in front, the pons and cerebellum behind, and the CPA cistern with the facial and vestibulocochlear nerves running through the porus acousticus into the IAC. The AICA loop, flocculus, and lateral recess of the 4th ventricle are also labeled. <span class="fig-src">Core Radiology, p. 826</span>
 
 ### Vestibular schwannoma
-**By far the most common CPA mass (>75%).** Sporadic ones peak in the 5th–7th decades; with **NF2** they appear in the 2nd decade and are **bilateral**. Isodense to cerebellum on CT, **T2 bright, avidly (often heterogeneously) enhancing**, and cystic when large. The **ice cream cone**: the cone fills and **widens the porus acousticus** ("trumpeted" IAC), the scoop presses on the cerebellopontine junction. Calcification is rare.
+**By far the most common CPA mass (~75%).** *Core Rad gives >75% and CTC 75%; the Core Review explanation gives 85%.* Sporadic ones peak in the 5th–7th decades; with **NF2** they appear in the 2nd decade and are **bilateral**. Isodense to cerebellum on CT, **T2 bright, avidly (often heterogeneously) enhancing**, and cystic when large. The **ice cream cone**: the cone fills and **widens the porus acousticus** ("trumpeted" IAC), the scoop presses on the cerebellopontine junction. Calcification is rare.
 
 > [!figure|panels] Figure 102.39
 > ![[CR p826 fig3.jpg|520]] ![[CR p826 fig2.jpg|520]]
@@ -640,7 +640,9 @@ Schwannomas of other nerves here (facial, trigeminal) are less common; a **trige
 > **Bilateral vestibular schwannomas = NF2** ("one for each side").
 
 ### Meningioma
-The most common extra-axial mass overall in adults, but only **second in the CPA (~10–15%)**. Clues: a **short dural tail**, **hyperostosis**, **calcification (~20%)**, and it **seldom enlarges the porus acousticus**. It enhances more homogeneously than a schwannoma.
+The most common extra-axial mass overall in adults, but only **second in the CPA (~10–15%)**. *CTC gives 10%.*
+
+- More common in **women**; **prior head radiation** is a risk factor; takes up **octreotide and Tc-99m MDP** on nuclear medicine studies (a trick question) *(CTC p. 200)*. Clues: a **short dural tail**, **hyperostosis**, **calcification (~20%)**, and it **seldom enlarges the porus acousticus**. It enhances more homogeneously than a schwannoma.
 
 > [!figure|panels] Figure 102.40
 > ![[CR p827 fig1.jpg|520]] ![[CR p827 fig2.jpg|520]]
@@ -663,8 +665,12 @@ The most common extra-axial mass overall in adults, but only **second in the CPA
 - **Follows CSF on CT, T1, and T2**, but **does not fully null on FLAIR**.
 - **Bright on DWI** (restricted diffusion plus T2 shine-through). Post-op DWI is essential to find residual tumor.
 - Rare "**white epidermoid**" is T1 bright.
+- Usually congenital, but can be **acquired after trauma** (classically after lumbar puncture, in the spine); usually **off midline**, unlike a dermoid *(CTC p. 200)*.
 
 **Arachnoid cyst:** a benign, usually congenital CSF sac that **follows CSF on every sequence**, including **FLAIR (nulls)** and **DWI (no restriction)**.
+- More frequent in **mucopolysaccharidoses** (as are enlarged perivascular spaces) *(CTC p. 201)*.
+
+**Dermoid:** about **4× rarer than epidermoid**, kids and young adults (3rd decade), usually **midline**; most common site is the **suprasellar cistern** (posterior fossa second); hypodense on CT, very T1 bright *(CTC p. 201)*.
 
 > [!figure] Figure 102.41
 > ![[CR p828 fig1 crop.jpg|520]]
@@ -757,7 +763,7 @@ Much less common, usually from an **occipital blow**. It crosses the vestibule, 
 *Core Rad pp. 830–832 · CTC pp. 247–250*
 
 ### Anatomy and variants
-The petrous apex is the **most medial part of the temporal bone**, between the skull base below and the intracranial compartment above. Neighbors:
+The petrous apex is the **most medial part of the temporal bone**, between the suprahyoid neck below and the intracranial compartment above. Neighbors:
 - **Dorello canal:** CN VI
 - **Meckel cave:** trigeminal ganglion (CN V)
 - **Petrous ICA**
@@ -770,6 +776,7 @@ It is normally marrow and dense bone. It is **pneumatized in ~10%** of people, w
 
 ### Cholesterol granuloma (cholesterol cyst)
 The **most common primary petrous apex lesion**. A giant cell reaction to cholesterol crystals after an air cell becomes obstructed, with repeated bleeding causing expansion. Hearing loss is the most common symptom. CT shows **sharp, expansile margins**. MRI shows an expansile lesion with blood products that is **T1 bright and stays bright on fat saturation**, **T2 bright** with a dark hemosiderin rim, and **no restricted diffusion**.
+- Only **faint peripheral enhancement** *(CTC p. 250)*.
 
 > [!figure|panels] Figure 102.45
 > ![[CR p818 fig1.jpg|520]] ![[CR p818 fig2.jpg|520]]
@@ -827,7 +834,7 @@ A locally invasive **papillary cystadenomatous** tumor of the endolymphatic sac 
 > [!figure] Figure 102.48
 > ![[CR p831 fig1 crop.jpg|520]]
 >
-> Endolymphatic sac tumor: axial noncontrast CT (left image) shows a destructive mass with internal calcification (arrows) centered on the posterior wall of the right temporal bone in the region of the vestibular aqueduct, involving the IAC, semicircular canals, and middle ear. Axial T1-weighted MRI (right image) shows the mass is intrinsically T1 hyperintense; it was heterogeneously T2 hyperintense and did not enhance in this case. <span class="fig-src">Core Radiology, p. 831</span>
+> Endolymphatic sac tumor: axial noncontrast CT (left image) shows a destructive mass with internal calcification (arrows) centered on the posterior wall of the right mastoid air cells in the region of the vestibular aqueduct, involving the IAC, semicircular canals, and middle ear. Axial T1-weighted MRI (right image) shows the mass is intrinsically T1 hyperintense; it was heterogeneously T2 hyperintense and did not enhance in this case. <span class="fig-src">Core Radiology, p. 831</span>
 
 > [!figure] Figure 102.49
 > ![[CTC2 p247 d1.jpg|520]]
@@ -891,6 +898,8 @@ CPA tumors also involve the posterior skull base (see [[#8. Cerebellopontine ang
 
 > [!pearl] Pearl · Crack the Core
 > **Fibrous dysplasia vs Paget:** check the age. Fibrous dysplasia is usually under 30, ground glass, favors the outer table, and **classically spares the otic capsule**. Paget is older, favors the inner table, and its most common skull complication is **deafness**; others are cranial nerve palsies, basilar invagination, and secondary osteosarcoma. Lytic-phase Paget of the skull = **osteolysis circumscripta**.
+> - Osteolysis circumscripta: large well-defined lucency, favors the **frontal and occipital** bones, involves **both tables**; Paget affects ~8% of people by age 80 *(CTC p. 252)*.
+> - **McCune-Albright:** polyostotic fibrous dysplasia + café-au-lait spots + precocious puberty *(CTC p. 252)*.
 
 ### Jugular foramen masses
 The three to know are **glomus jugulare, schwannoma, and meningioma**.
@@ -913,9 +922,24 @@ The three to know are **glomus jugulare, schwannoma, and meningioma**.
 | Spread | Up into the middle ear (erodes the jugular plate) | Along the nerve, often dumbbell | En plaque along the dura |
 
 > [!pearl] Pearl · Crack the Core
-> **Permeative = paraganglioma, smooth = schwannoma, sclerotic = meningioma.** CTC also notes jugular paragangliomas can invade the occipital bone and petrous apex and that **hoarseness (vagal compression)** can be the presenting symptom.
+> **Permeative = paraganglioma, smooth = schwannoma, sclerotic = meningioma.** CTC also notes jugular paragangliomas can invade the occipital bone and petrous apex and that **hoarseness (vagal compression)** is the most common presenting symptom.
 
 ---
+
+## Core Review points
+
+### CPA, IAC, and jugular foramen
+- Expanded IAC on head CT bone windows → **contrast-enhanced MRI** (likely vestibular schwannoma). ([[Head & Neck - Temporal bone and skull base - Questions#Question 1|CR Q 1]])
+- Epidermoid can expand **Meckel cave** and cause **trigeminal neuralgia**. ([[Head & Neck - Temporal bone and skull base - Questions#Question 2|CR Q 2]])
+- Jugular foramen schwannoma: fusiform with a **waist**, **scalloped** margins, **no flow voids**. ([[Head & Neck - Temporal bone and skull base - Questions#Question 6|CR Q 6]])
+
+### Skull base and inner ear
+- **Atypical** skull base osteomyelitis starts from **sinusitis** in immunocompromised patients, not otitis externa. ([[Head & Neck - Temporal bone and skull base - Questions#Question 5|CR Q 5]])
+- Arrest timing: Michel aplasia **3rd week**, **common cavity 4th week**, IP-II 7th week. ([[Head & Neck - Temporal bone and skull base - Questions#Question 9|CR Q 9]])
+- A **persistent stapedial artery** accompanies up to 30% of aberrant ICAs; look for an **absent foramen spinosum**. ([[Head & Neck - Temporal bone and skull base - Questions#Question 18|CR Q 18]])
+
+### Fractures
+- **Pneumolabyrinth** after a fracture = **otic capsule violation**. ([[Head & Neck - Temporal bone and skull base - Questions#Question 20|CR Q 20]])
 
 ## 12. Practice cases
 > [!question]- A 40-year-old with chronic ear drainage. Coronal CT shows a soft-tissue mass lateral to the malleus head with a blunted scutum.

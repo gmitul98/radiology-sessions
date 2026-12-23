@@ -116,7 +116,7 @@ A **vasovagal reaction** (bradycardia plus hypotension) is uncommon with IV cont
 | Antihistamine | **Diphenhydramine 50 mg** IV, IM, or PO, 1 hour before | Diphenhydramine 50 mg, 1 hour before |
 | Key caveat | Total lead time 13 hours | **IV steroids given less than 4 hours ahead have not been shown to work** |
 
-*Standard background (ACR Manual): the current accelerated regimen is methylprednisolone 40 mg IV or hydrocortisone 200 mg IV immediately and then every 4 hours until the scan, plus diphenhydramine 50 mg IV 1 hour before. Core Radiology's 5-hour and 1-hour schedule fits within this.*
+*Core Review (Neuro): the accelerated IV option is methylprednisolone 40 mg or hydrocortisone 200 mg IV every 4 hours until the scan, plus diphenhydramine 50 mg IV 1 hour before; Core Radiology's 5-hour and 1-hour schedule fits within this.* ([[Physics - Acute reaction to contrast media - Questions#Question 11|CR Q 11]])
 
 > [!pearl] Pearl · Crack the Core
 > **Allergic patient who needs a joint injection:** if the "allergy" is to iodinated contrast and you only need to confirm needle position for a steroid injection, **inject a little air instead of contrast**. For an **MR arthrogram** you can't use air (it causes blooming susceptibility artifact), so the options are **premedicate** or place the needle without fluoroscopic confirmation.
@@ -145,7 +145,7 @@ A **vasovagal reaction** (bradycardia plus hypotension) is uncommon with IV cont
 | **Pulmonary edema** | Physiologic, moderate to severe | Monitor, O2, **elevate the torso** (sit up) | **Furosemide 20–40 mg IV** |
 | **Seizure** | Physiologic, moderate to severe | Monitor, O2, protect the patient | Consider **diazepam 5 mg IV** or **midazolam 2.5 mg IV** |
 
-*\*Standard background (ACR Manual): current ACR tables give atropine as 0.6–1 mg IV per dose, up to about 0.04 mg/kg (3 mg) total, and allow IM epinephrine to be repeated every 5–15 minutes up to 1 mg total. Core Radiology's 0.5 mg atropine dose is an older value. Newer ACR tables write epinephrine as mg/mL (1 mg/mL for IM, 0.1 mg/mL for IV) rather than 1:1,000 and 1:10,000.*
+*\*Core Radiology gives atropine 0.5 mg IV; the GU Core Review gives 0.6–1.0 mg IV.* ([[Physics - Acute reaction to contrast media - Questions#Question 4|CR Q 4]])
 
 ### Vasovagal vs anaphylaxis
 Both present with low blood pressure.
@@ -168,7 +168,7 @@ Two concentrations, two routes.
 
 | Route | Concentration | Volume | Dose | Maximum |
 | --- | --- | --- | --- | --- |
-| **IM** (thigh) | **1:1,000** (1 mg/mL) | **0.3 mL** | 0.3 mg | Repeat every 5–15 min, **1 mg total*** |
+| **IM** (thigh) | **1:1,000** (1 mg/mL) | **0.3 mL** | 0.3 mg | **1 mg total** |
 | **IV** (slow) | **1:10,000** (0.1 mg/mL) | 1 mL (1–3 mL for bronchospasm) | 0.1 mg (0.1–0.3 mg) | **1 mg total** |
 
 *Ratio check: 1:1,000 = 1 mg/mL; 1:10,000 = 0.1 mg/mL. Never give the 1 mg/mL concentration IV.*
@@ -181,13 +181,30 @@ Two concentrations, two routes.
 
 ---
 
+## Core Review points
+
+### Epinephrine
+- 1 mg IV epinephrine (10 mL of 1:10,000) is the cardiac-arrest dose, not for anaphylaxis. ([[Physics - Acute reaction to contrast media - Questions#Question 2|CR Q 2]])
+- IM site: anterolateral thigh (quadriceps), not deltoid; avoid subcutaneous dosing when hypotensive. ([[Physics - Acute reaction to contrast media - Questions#Question 6|CR Q 6]])
+- Stridor (inspiratory) = laryngeal edema → epinephrine; wheezing (expiratory) = bronchospasm → albuterol first. ([[Physics - Acute reaction to contrast media - Questions#Question 8|CR Q 8]])
+
+### Premedication and breakthrough
+- Shortest oral steroid regimen proven effective is 12 hours (methylprednisolone 32 mg at 12 and 2 h); 2-hour oral dosing does not work. ([[Physics - Acute reaction to contrast media - Questions#Question 5|CR Q 5]])
+- Breakthrough reactions are usually no worse than the index reaction; severe breakthrough after a mild one is <1%. ([[Physics - Acute reaction to contrast media - Questions#Question 7|CR Q 7]])
+
+### Procedures and sedation
+- Transient bradycardia and hypotension after standing post-biopsy that resolves = vasovagal → observe; bleeding gives tachycardia and pain. ([[Physics - Acute reaction to contrast media - Questions#Question 9|CR Q 9]])
+- Opioid oversedation: naloxone 0.2 mg IV every 2–3 min until respiratory rate >10 (flumazenil only for benzodiazepines). ([[Physics - Acute reaction to contrast media - Questions#Question 10|CR Q 10]])
+
+---
+
 ## 5. Practice cases
 
 > [!question]- A patient says she has a shellfish allergy and is scheduled for a contrast CT. No prior contrast exposure. Premedicate?
 > **No.** Shellfish and povidone-iodine allergies don't raise the risk more than any other allergy. Proceed without premedication.
 
 > [!question]- During a contrast CT a patient becomes pale and sweaty. BP 75/40, HR 45. Diagnosis and treatment?
-> **Vasovagal reaction** (hypotension with bradycardia). Monitor, oxygen, legs up, IV fluids, and **atropine** if poorly responsive (0.5 mg IV in Core Radiology; 0.6–1 mg in current ACR tables; up to 3 mg). No premedication needed next time.
+> **Vasovagal reaction** (hypotension with bradycardia). Monitor, oxygen, legs up, IV fluids, and **atropine** if poorly responsive (0.5 mg IV in Core Radiology; 0.6–1 mg in the Core Review; up to 3 mg). No premedication needed next time.
 
 > [!question]- Same setting, but BP 70/40 and HR 130 with diffuse hives.
 > **Anaphylaxis.** Oxygen, legs up, rapid fluid bolus, **epinephrine IM 1:1,000, 0.3 mL** (or IV 1:10,000, 1 mL, up to 1 mg). Call the code team.

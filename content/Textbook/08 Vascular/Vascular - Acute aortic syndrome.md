@@ -78,7 +78,7 @@ Dissection is the **most common acute aortic syndrome (about 70%)**.
 - **Bicuspid aortic valve** aortopathy.
 - **Cocaine**, **weight lifting**, sudden **deceleration** injury.
 - **Pregnancy**.
-- Dissection related to atherosclerosis is more often **type B**.
+- Dissection related to atherosclerosis is more often **type B**. *(CTC's exam take: atherosclerosis itself does not cause dissection, though a PAU may lead to one.)*
 
 > [!pearl|margin] Pearl · Crack the Core
 > A hypertensive patient with **substernal "tearing" pain**; a **young, healthy cocaine user**; or a **pregnant** patient. All point to dissection.
@@ -95,6 +95,7 @@ Dissection is the **most common acute aortic syndrome (about 70%)**.
 | Calcification | **Outlined by intimal calcification** (calcs on its outer wall) | No intimal calcs on its outer wall |
 | Signs | — | **Beak sign** (acute angle where the flap meets the outer wall); **cobweb sign** (thin strands of residual media) |
 | Usual branches | Celiac, SMA, **right** renal artery | **Left** renal artery |
+| Wrapping (CTC) | Wrapped by the other lumen | **Surrounds the true lumen** in type A |
 
 > [!pitfall] Pitfall · Crack the Core
 > **"False is left":** the false lumen usually supplies the **left renal artery**, and the true lumen supplies the celiac, SMA, and right renal artery. Beak and cobweb signs belong to the false lumen.
@@ -117,7 +118,7 @@ When a dissection reaches a branch artery it can cause ischemia in two ways:
 ### Stanford classification
 Dissection is classified by **time** (acute is **<2 weeks**, otherwise chronic) and by **location**:
 
-- **Stanford A:** involves the **ascending aorta**, with or without the descending aorta. Treated **surgically**. CTC says type A accounts for about **75%** of dissections.
+- **Stanford A:** involves the **ascending aorta**, with or without the descending aorta. Treated **surgically**. CTC says type A accounts for about **75%** of dissections *(Cardiac Core Review: 60–70%)*.
 - **Stanford B:** does **not involve the ascending aorta**. Core Radiology includes dissections that start in the arch between the brachiocephalic trunk and the left subclavian as long as the ascending aorta proximal to the brachiocephalic is spared. Treated **medically**, unless complicated by **organ ischemia (malperfusion)**, rupture, or rapid growth.
 
 *Core Radiology states that type B dissections do not cause organ ischemia. In practice they can cause malperfusion, and those "complicated" type B dissections are the ones that get endovascular repair, as CTC notes.*
@@ -251,6 +252,18 @@ Usually **medical**, like a type B dissection. Repair is for **hemodynamic insta
 | Background | Atherosclerosis | Atherosclerosis | IMH; patient may have no atherosclerosis |
 | Seen on first scan? | Yes | Yes | Usually **not**; develops later during IMH follow-up |
 | Acute aortic syndrome? | **Yes** | **No** (chronic disease) | Part of IMH |
+
+---
+
+## Core Review points
+
+### Workup
+- Non-gated CT with possible root wall thickening → **gated CTA**, then **non-contrast** to prove wall blood; ascending IMH = type A equivalent → surgery. ([[Vascular - Acute aortic syndrome - Questions#Question 1|CR Q 1]])
+- Dissection and PAU both disrupt the media; adventitia stays intact (adventitial breach = rupture). ([[Vascular - Acute aortic syndrome - Questions#Question 2|CR Q 2]], [[Vascular - Acute aortic syndrome - Questions#Question 5|CR Q 5]])
+
+### Lumens and postop
+- Outer-wall calcification marks the true lumen in **acute** dissection only; a chronic false lumen can calcify. ([[Vascular - Acute aortic syndrome - Questions#Question 7|CR Q 7]])
+- Flap in the arch continuous with an ascending graft = **elephant trunk repair** (normal postop). ([[Vascular - Acute aortic syndrome - Questions#Question 6|CR Q 6]])
 
 ---
 

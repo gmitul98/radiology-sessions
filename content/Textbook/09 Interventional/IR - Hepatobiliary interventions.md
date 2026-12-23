@@ -23,7 +23,7 @@ cssclasses: [textbook, sys-ir]
 > - **Rigors right after a contrast injection = cholangitis/biliary sepsis from injecting too hard.**
 > - **Cholecystostomy:** transhepatic is the usual route (less bile leak). Tube stays until the patient improves, the **cystic and common ducts are patent**, and the **tract has matured** (Core Rad: ≥6 weeks).
 > - **Portal hypertension = portosystemic gradient >5 mm Hg.** TIPS goal is a gradient **<12 mm Hg**.
-> - **TIPS contraindications: right heart failure, severe liver failure (MELD >18, bilirubin >3), severe encephalopathy.** TIPS treats **esophageal** varices and ascites; **BRTO** treats **gastric** varices with a **gastrorenal shunt**.
+> - **TIPS contraindications: right heart failure, severe liver failure (MELD >18, bilirubin >3), severe encephalopathy.** TIPS treats variceal bleeding (US/Europe first line, gastric varices included) and ascites; **BRTO** treats **gastric** varices with a **gastrorenal shunt**.
 
 > [!contents] In this chapter
 > - [[#1. Liver biopsy in chronic liver disease|1. Liver biopsy in chronic liver disease]]
@@ -44,6 +44,9 @@ On angiography the classic sign of cirrhosis is **"corkscrew" hepatic artery bra
 **Parenchymal (non-targeted) liver biopsy** grades fibrosis in cirrhosis, hepatitis, NAFLD, and primary biliary cholangitis. The results can start treatment for chronic hepatitis, show response to therapy, and help predict relapse of autoimmune hepatitis. It is usually done with **ultrasound guidance in the most peripheral part of the right or left lobe**, so no large vessels, dilated ducts, or gallbladder lie in the needle path.
 
 For a **targeted** biopsy of a peripheral lesion, go through **2–3 cm of normal liver** first and cross the capsule only once. A needle straight into a subcapsular lesion bleeds badly.
+- Also **avoid the diaphragm** in the needle path *(CTC p. 399)*.
+- Post-biopsy bleeding is **more common after biopsy of malignant lesions** than of diffuse liver disease *(CTC p. 399)*.
+- **Carcinoid metastasis biopsy is controversial**: fatal carcinoid crisis has been reported *(CTC p. 399)*.
 
 > [!figure] Figure 80.1
 > ![[CTC2 p399 d1 crop.jpg|520]]
@@ -62,7 +65,7 @@ The needle goes through a hepatic vein, so **the liver capsule is never puncture
 > Transjugular liver biopsy: sheath from the right internal jugular vein down the IVC into the right hepatic vein, where the biopsy needle is angled into the parenchyma. <span class="fig-src">Crack the Core, p. 400</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Go transjugular for severe coagulopathy, massive ascites**, failed percutaneous biopsy, massive obesity, mechanical ventilation, or when another vascular procedure (TIPS, pressures) is needed. **Right IJ is best.** Biopsy from the **right hepatic vein angled anteriorly**; never biopsy anteriorly from the middle hepatic vein (capsular perforation). Hepatic venous pressures can be measured.
+> **Go transjugular for severe coagulopathy, massive ascites**, failed percutaneous biopsy, massive obesity, mechanical ventilation, or when another vascular procedure (TIPS, pressures) is needed. **Right IJ is best** (better than left IJ or femoral) *(CTC p. 400)*. Biopsy from the **right hepatic vein angled anteriorly**; never biopsy anteriorly from the middle hepatic vein (capsular perforation). Hepatic venous pressures can be measured.
 
 <div class="tbl-cap"><b>Table 80.1</b></div>
 
@@ -100,12 +103,17 @@ Less common: percutaneous stone treatment (endoscopy is usually used) and pre-pl
 > [!nextstep] Next step · Crack the Core
 > **Most common variant: the right posterior duct drains into the left hepatic duct.** Second: **trifurcation** of the right anterior, right posterior, and left ducts. One drain may (or may not) drain the whole liver.
 
+- **Right vs left in practice:** diagnostic PTC and PTBD are usually done **from the right**. A hilar stricture often keeps the right and left systems from communicating *(CTC p. 394)*.
+- **Small amount of ascites:** if the liver still touches the peritoneum at the right-sided puncture site, go right; if not, go **left subxiphoid with ultrasound** *(CTC p. 396)*.
+
 ### Right-sided access
 - **Right midaxillary line, two-puncture technique.** Insert the needle **just over the top of a rib**, because the intercostal neurovascular bundle runs under each rib.
 - A **22-gauge (Chiba) needle** is passed parallel to the table and the lower edge of the liver. Contrast is injected as the needle is slowly withdrawn until a duct fills.
 - Leaving that needle in place as a road map, a **second puncture with a 21-gauge needle** targets a duct **as low (peripheral) as possible**.
 - A **0.018" wire** goes in, then a **5–6 Fr sheath**, then a **hydrophilic wire** (Roadrunner, Glidewire) is steered across the obstruction into the **small bowel**. It is swapped for a **stiff wire** (Amplatz) and the drain is placed.
 - Extra side holes can be cut so they span from the duct entry point to the bowel.
+- Once a duct opacifies, a **posterior duct** is the preferred target for drainage *(CTC p. 394)*.
+- **Non-dilated ducts:** an old trick is to puncture the **gallbladder** deliberately and fill the ducts retrograde; the downside is that the gallbladder then needs its own drain *(CTC p. 394)*.
 
 > [!figure] Figure 80.4
 > ![[CR p630 fig2.jpg|520]]
@@ -131,7 +139,7 @@ Less common: percutaneous stone treatment (endoscopy is usually used) and pre-pl
 > **Stay below the 10th rib** (avoid the pleura), confirm with a metal clamp under fluoro that you are over the liver, and **puncture at the top edge of a rib**. Fewer passes are better: ideally fewer than 5, and fewer than 15 is still acceptable. In a duct, contrast flows **toward the hilum**; in a vein, **toward the heart**; in an artery, **toward the periphery**.
 
 ### Left-sided access
-**Subxiphoid**, with ultrasound. Dilated left ducts are usually visible on ultrasound, so **one puncture** is often enough. Left drains are more comfortable (not between ribs) but technically harder.
+**Subxiphoid**, with ultrasound, usually aimed at the **anterior-inferior peripheral** left ducts *(CTC p. 395)*. Dilated left ducts are usually visible on ultrasound, so **one puncture** is often enough. Left drains are more comfortable (not between ribs) but technically harder.
 
 ### Drain care
 - Flushing is controversial; some centers flush forward routinely, others don't.
@@ -283,7 +291,7 @@ The **corrected sinusoidal gradient** (the hepatic venous pressure gradient) est
 **Portal hypertension = portosystemic gradient >5 mm Hg.**
 
 > [!pearl] Pearl · Crack the Core
-> The **normal portosystemic gradient is 3–6 mm Hg**. Portal hypertension = **portal pressure >10 mm Hg or gradient >5 mm Hg**. Most common cause in North America: **alcohol**. Ultrasound signs: portal vein >1.3 cm, splenic vein >1.2 cm, splenomegaly, ascites, a recanalized umbilical vein, and **slow (<16 cm/s) or reversed portal flow**.
+> The portal vein supplies **70–80%** of hepatic blood flow *(CTC p. 389)*. The **normal portosystemic gradient is 3–6 mm Hg**. Portal hypertension = **portal pressure >10 mm Hg or gradient >5 mm Hg**. Most common cause in North America: **alcohol**. Ultrasound signs: portal vein >1.3 cm, splenic vein >1.2 cm, splenomegaly, ascites, a recanalized umbilical vein, and **slow (<16 cm/s) or reversed portal flow**.
 
 ### Collateral pathways
 When portal pressure rises, portal blood returns to the systemic veins via:
@@ -323,13 +331,13 @@ A **transjugular intrahepatic portosystemic shunt** lowers portal pressure by cr
 - **Confirm portal vein patency** with cross-sectional imaging or ultrasound.
 - **Echocardiogram** to look for heart failure.
 
-**Absolute contraindications (Core Rad):**
+**Absolute contraindications (Core Rad):** *(CTC also lists these, plus uncontrolled systemic infection, but says some sources accept no absolute contraindication and most call severe encephalopathy relative; see the pearl below.)*
 - **Right heart failure**: TIPS sends more blood back to the right heart.
 - **Severe active liver failure**: blood bypasses the sinusoids, so liver function worsens.
 - **Severe hepatic encephalopathy**: TIPS makes it worse (ammonia-rich blood skips the liver).
 
 > [!pearl] Pearl · Crack the Core
-> **MELD >18** = high risk of early death after elective TIPS. **Child-Pugh B and C** are risk factors for variceal bleeding. **Simplest prognostic measure: serum bilirubin; >3 mg/dL** raises 30-day mortality after TIPS. Relative contraindications: cavernous transformation of the portal vein, severe encephalopathy, uncontrolled infection.
+> **MELD** was first built to predict **3-month mortality after TIPS** and is now used for transplant priority; **Child-Pugh** is the older score and less accurate for TIPS outcomes *(CTC p. 390)*. **MELD >18** = high risk of early death after elective TIPS. **Child-Pugh B and C** are risk factors for variceal bleeding. **Simplest prognostic measure: serum bilirubin; >3 mg/dL** raises 30-day mortality after TIPS. Relative contraindications: cavernous transformation of the portal vein, severe encephalopathy, uncontrolled infection.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **The first step of the TIPS is measuring right heart pressure.** If it is elevated (~10–12 mm Hg; normal is about 5), **stop**.
@@ -366,11 +374,22 @@ A **transjugular intrahepatic portosystemic shunt** lowers portal pressure by cr
 > [!nextstep] Next step · Crack the Core
 > **Post-TIPS problems:** cardiac decompensation, accelerated liver failure, and **worse hepatic encephalopathy** (if the gradient was dropped too low, the shunt can be narrowed with another stent). **TIPS malfunction:** in-stent velocity **>200 cm/s**, portal vein velocity **<30 cm/s**, a change of more than 50 cm/s from baseline, portal branch flow turning away from the stent, or new ascites. Stenosis is usually in the **hepatic vein end or the tract**. Next step: **venogram with pressures**, then angioplasty if the gradient is >12.
 
+### TIPS follow-up and revision (CTC)
+- **First ~2 weeks:** ultrasound is limited because **air in the graft can mimic occlusion**. Routine Doppler at **1, 3, and 6 months** *(CTC p. 391)*.
+- **Normal TIPS:** flow in the right and left portal veins **reverses toward the stent**; in-stent velocity about **90–190 cm/s** *(CTC p. 391)*.
+- Bare-metal TIPS: only about **50% primarily patent at 1 year**, so follow closely *(CTC p. 391)*.
+- **Revision:** occlusion → **thrombolysis + angioplasty**; flow-limiting stenosis → angioplasty to <12 mm Hg; **severe encephalopathy → TIPS reduction** *(CTC p. 391)*.
+- Rare alternative for refractory ascites: **peritoneovenous shunt** (tunneled from peritoneum to jugular), with high rates of **infection, thrombosis, and even DIC** *(CTC p. 392)*.
+
 ### BRTO, the mirror image of TIPS
-**Balloon-occluded retrograde transvenous obliteration (BRTO)** treats **gastric varices that drain through a gastrorenal shunt**. Where TIPS shunts blood **around** the liver (better varices and ascites, worse encephalopathy), BRTO blocks the shunt and drives blood **into** the liver (better encephalopathy, worse ascites and esophageal varices). **No gastrorenal shunt, no BRTO.** Core Radiology covers it in full with the oncologic interventions; see [[IR - Oncologic interventions#1. BRTO for gastric varices|BRTO for gastric varices]].
+**Balloon-occluded retrograde transvenous obliteration (BRTO)** treats **gastric varices that drain through a gastrorenal shunt**. Where TIPS shunts blood **around** the liver (better varices and ascites, worse encephalopathy), BRTO blocks the shunt and drives blood **into** the liver (better encephalopathy, worse ascites and esophageal varices). **No gastrorenal shunt, no BRTO.**
+- Technique: reach the shunt from the **left renal vein** (transjugular or transfemoral), **balloon-occlude** the outlet of the gastrorenal or gastrocaval shunt, venogram, then inject **sclerosant**; CTC describes aspirating the leftover sclerosant and deflating after **30–50 minutes** *(CTC p. 392)*. *(Core Radiology leaves the balloon up 4–24 hours, p. 636.)*
+- **Most common side effect: gross hematuria** *(CTC p. 392)*.
+
+Core Radiology's full BRTO notes (p. 636) are filed in [[IR - Oncologic interventions#1. BRTO for gastric varices|BRTO for gastric varices]].
 
 > [!pearl] Pearl · Crack the Core
-> **Isolated gastric varices from splenic vein occlusion are not a TIPS indication.** The varices come from left-sided (sinistral) portal hypertension, so decompressing the portal vein does nothing for them.
+> **Isolated gastric varices from splenic vein occlusion are not a TIPS indication.** The varices come from left-sided (sinistral) portal hypertension, so decompressing the portal vein does nothing for them. *CTC's TIPS-vs-BRTO table lists isolated gastric varices with splenic vein thrombosis as the classic BRTO scenario (p. 392).*
 
 ---
 

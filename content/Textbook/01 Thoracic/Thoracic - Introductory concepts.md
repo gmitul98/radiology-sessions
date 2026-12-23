@@ -119,7 +119,7 @@ On the lateral view the classic landmark is the **"dark hole"**: the left upper 
 **Right vs left hemidiaphragm.** Three ways to tell:
 1. **Stomach bubble:** the left hemidiaphragm sits directly on top of it.
 2. **Silhouette sign:** the heart sits on the left hemidiaphragm, so its anterior part disappears. The right hemidiaphragm can be followed all the way forward.
-3. **Height:** the right hemidiaphragm usually has the highest point.
+3. **Height:** the right hemidiaphragm usually has the highest point (over the stomach bubble, the left can sit slightly higher) *(CTC p. 46)*.
 
 > [!figure] Figure 1.6
 > ![[CTC1 p46 d1.jpg|520]]
@@ -210,6 +210,8 @@ Usually there are **four**: right superior and inferior, left superior and infer
 | **Adhesive** | Surfactant deficiency, alveoli become unstable | Neonatal respiratory distress syndrome, ARDS, pulmonary embolism |
 | **Cicatricial** | Fibrosis distorts and shrinks the lung | TB (classic), radiation, any fibrosis |
 
+- PE causes adhesive atelectasis because lost perfusion (and lack of CO2) degrades surfactant *(CTC p. 51)*.
+
 Key points about **obstructive atelectasis**:
 - It develops **faster on supplemental oxygen**, because oxygen is absorbed from the alveoli faster than nitrogen.
 - In **children**, the usual obstruction is an **aspirated foreign body**, and the affected side is often **hyperexpanded** rather than collapsed, from a **ball-valve** effect.
@@ -235,6 +237,7 @@ Key points about **obstructive atelectasis**:
 - Rib crowding on the side of volume loss.
 - Hilar displacement.
 - Mediastinal shift **toward** the collapse.
+- Example of pull: RUL collapse can lift the right hilar point **above** the left, reversing the normal relationship *(CTC p. 52)*.
 
 **Air bronchograms:** not seen when the cause is **central bronchial obstruction** (the bronchi are full of fluid or mucus too), but they can be seen with **compressive** atelectasis.
 
@@ -336,7 +339,7 @@ The **flat waist sign** is flattening of the left heart border and hilum, becaus
 > **Look behind the heart.** LLL collapse hides on the frontal; the lateral makes it obvious as a posterior triangle.
 
 ### Right lower lobe
-The mirror image of LLL collapse: a **triangular opacity in the right lower zone with its apex pointing at the hilum**, obscuring the **medial right hemidiaphragm**. The **right heart border is preserved**. Lower lobe collapse is not well seen on the lateral because the lobes collapse mostly medially.
+The mirror image of LLL collapse: a **triangular opacity in the right lower zone with its apex pointing at the hilum**, obscuring the **medial right hemidiaphragm**. The **right heart border is preserved**. Lower lobe collapse can be subtle on the lateral because the lobes collapse mostly medially. *(CTC instead stresses that the lateral makes lower lobe (LLL) collapse more obvious, as a posterior triangle.)*
 
 > [!figure|panels] Figure 1.24
 > ![[CR p6 fig4.jpg|520]] ![[CR p6 fig3.jpg|520]]
@@ -401,7 +404,7 @@ Obstruction of the **bronchus intermedius** collapses both lobes. Both the **rig
 | **LUL** | Anterior | Veil-like haze, left heart border/knob lost | Opacity in front of anteriorly displaced major fissure | Luftsichel, juxtaphrenic peak |
 | **RML** | Down and medial | Right heart border lost | Thin anterior wedge over the heart | — |
 | **RLL** | Posterior, medial, down | Triangle at right base, heart border preserved | Posterior opacity (subtle) | Superior triangle |
-| **LLL** | Posterior, medial, down | Retrocardiac triangle | Posterior opacity (subtle) | Flat waist |
+| **LLL** | Posterior, medial, down | Retrocardiac triangle | Posterior triangle (easier to see than on the frontal) | Flat waist |
 
 ---
 

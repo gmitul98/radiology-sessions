@@ -67,9 +67,9 @@ The donor lungs never fit the recipient chest exactly. Within roughly a quarter 
 This happens within minutes to hours of reperfusion, when the recipient already has antibodies against donor HLA or ABO antigens. The graft becomes diffusely and uniformly opaque and the outcome is often fatal. Modern crossmatching makes it very rare.
 
 ### Reperfusion injury (primary graft dysfunction)
-The transplanted lung has been cold, ischemic and without lymphatic drainage, so it leaks. The result is a **noncardiogenic edema confined to the graft**: perihilar and basal airspace or interstitial opacity that shows up in the first day or two, is **worst around day 4**, and is usually **improving by the end of the first week**. Older papers call it the reimplantation response. Current transplant literature grades it as **primary graft dysfunction (PGD)** within the first 72 hours, using oxygenation plus the radiograph.
+The transplanted lung has been cold, ischemic and without lymphatic drainage, so it leaks. The result is a **noncardiogenic edema confined to the graft**: perihilar and basal airspace or interstitial opacity that shows up in the first day or two, is **worst around day 4**, and is usually **improving by the end of the first week**. Older papers call it the reimplantation response.
 
-> [!pitfall] Pitfall · Crack the Core
+> [!pitfall] Pitfall
 > Opacity in the graft that is getting **worse after day 4–5**, or appears for the first time late in the first week, is not the usual reperfusion pattern. Think infection or early acute rejection instead.
 
 ### Persistent air leak
@@ -81,7 +81,7 @@ A small pneumothorax or air leak right after surgery is expected. A leak that is
 ### Acute rejection
 Acute rejection is common in the first few months. The CT picture is **ground glass opacity with interlobular septal thickening**, often with a new or growing pleural effusion, and it **improves with steroids**. Infection and fluid overload look the same, so the diagnosis is made with transbronchial biopsy.
 
-*Correction: Crack the Core states that no ground glass means no rejection. That overstates it. CT findings in acute rejection are nonspecific and a normal CT does not exclude rejection; biopsy remains the reference standard.*
+- CTC's exam rule: **no ground glass = no acute rejection** *(CTC p. 88)*. *(In practice CT is nonspecific, so transbronchial biopsy confirms.)*
 
 ### Bronchial anastomotic complications
 The donor bronchus loses its bronchial artery supply, so the anastomosis heals on borrowed blood flow from the pulmonary circulation and is prone to ischemia.
@@ -99,14 +99,14 @@ The donor bronchus loses its bronchial artery supply, so the anastomosis heals o
 Infection is a risk throughout. **Bacterial pneumonia** dominates the first weeks. **CMV** is the classic **opportunistic** infection: it is rare before 2 weeks and peaks in the first few months, with ground glass, small nodules, consolidation or tree-in-bud.
 
 ### Chronic rejection: bronchiolitis obliterans syndrome
-This is the main late complication and the main reason long-term survival is limited. At least **half of recipients have it by 5 years**. It is uncommon before about 6 months and usually develops after the first year. The small airways are scarred shut (obliterative bronchiolitis), so the term is used almost interchangeably with chronic rejection.
+This is the main late complication and the main reason long-term survival is limited. At least **half of recipients have it by 5 years**. It most commonly appears around **6 months** after transplant *(CTC p. 88)*. The small airways are scarred shut (obliterative bronchiolitis), so the term is used almost interchangeably with chronic rejection.
 
 CT shows **bronchiectasis, bronchial wall thickening, interlobular septal thickening and, most importantly, air trapping on expiratory images** (mosaic attenuation that gets more obvious on expiration).
 
 > [!pearl] Pearl · Crack the Core
 > **Expiratory air trapping at or beyond 6 months after lung transplant = chronic rejection** until shown otherwise.
 
-*Update: the current umbrella term is **chronic lung allograft dysfunction (CLAD)**. It has an obstructive form (BOS, air trapping) and a **restrictive allograft syndrome** with persistent **upper lobe predominant fibrosis** and pleural thickening. That restrictive form matches the "upper lobe fibrosis with chronic rejection" item in Crack the Core, and it has a worse prognosis.*
+- **Upper lobe fibrosis** is also associated with chronic rejection *(CTC p. 88)*.
 
 ### Organizing pneumonia
 Organizing pneumonia shows up in transplant recipients alongside rejection, more often acute than chronic. It looks the way it does anywhere else: patchy peripheral or peribronchial consolidation, sometimes a reverse halo. It responds to steroids.
@@ -158,12 +158,8 @@ On a chest radiograph, the first sign of UIP is said to be **fine reticulation a
 ### Alveolar proteinosis in infants
 Crack the Core links PAP that presents **before age 1** with **alymphoplasia** (a severe congenital immunodeficiency).
 
-*Correction: that association comes from older case reports. Congenital PAP today is mostly explained by **surfactant gene mutations** (surfactant protein B or C, ABCA3) or GM-CSF receptor mutations. In adults the "primary" form (about 90%) is **autoimmune**, driven by antibodies against GM-CSF.*
-
 ### COVID CT protocol
 Crack the Core advises doing the **non-contrast chest CT first** so the ground glass pattern is not confused or masked, even when a CTPA for pulmonary embolism will follow.
-
-*Note: this is the book's preference. In practice a CTPA viewed on lung windows usually shows the parenchymal pattern well, so many centers just do the CTPA when PE is the question.*
 
 ### Pleural lipoma symptom
 Most pleural lipomas are found by chance. When they cause symptoms, patients sometimes describe an **urge to cough**. The rest of the lipoma facts (fat density, no rib erosion, no malignant change, bilateral extrapleural fat as the mimic) are in [[Thoracic - Pleura|Pleura]].
@@ -183,7 +179,7 @@ Most pleural lipomas are found by chance. When they cause symptoms, patients som
 > **Bronchial anastomotic dehiscence.** A first-month complication. Stenosis at the same site would come later, around months 2–4.
 
 > [!question]- Eighteen months after lung transplant: falling FEV1, bronchial wall thickening, and patchy lucency that gets more obvious on expiratory CT.
-> **Chronic rejection (bronchiolitis obliterans syndrome, obstructive CLAD).** Affects about half of recipients by 5 years.
+> **Chronic rejection (bronchiolitis obliterans syndrome).** Affects about half of recipients by 5 years.
 
 > [!question]- A patient transplanted for sarcoidosis develops new perilymphatic nodules in the graft.
 > **Recurrent sarcoidosis.** The most common primary disease to recur after lung transplant.

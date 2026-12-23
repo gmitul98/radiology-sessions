@@ -293,7 +293,7 @@ A **high-grade** mesenchymal tumor of **adolescents and young adults (20–40)**
 > The **triple sign** (high, intermediate, and low T2 signal in one mass), the **bowl of grapes** (many fluid–fluid levels), or a radiograph with a soft-tissue mass plus **calcifications and bone erosion**. Unlike most sarcomas it **hurts** and can **invade bone**; it is slow-growing and small, so it often gets called benign. **90% carry the X;18 translocation.**
 
 > [!pitfall] Pitfall · Crack the Core
-> **"Soft-tissue tumor in the foot of a young adult" or "ball-like tumor in the extremity of a young adult" = synovial sarcoma.** It "never involves the joint" (about 10% invade secondarily).
+> **"Soft-tissue tumor in the foot of a young adult" or "ball-like tumor in the extremity of a young adult" = synovial sarcoma** (CTC: the most common malignancy of the foot, ankle, and lower extremity in teens and young adults). It "never involves the joint" (about 10% invade secondarily).
 
 <div class="tbl-cap"><b>Table 120.3</b></div>
 
@@ -368,6 +368,13 @@ Frond-like fatty proliferation of the synovium, usually in the **suprapatellar b
 > [!pitfall] Pitfall · Crack the Core
 > **Biopsy planning:** the route must be discussed with the surgeon so you don't contaminate compartments that won't be resected. Avoid crossing the gluteal muscles in the pelvis, the joint/suprapatellar bursa at the knee, and the posterior two-thirds of the deltoid at the shoulder (axillary nerve).
 
+### Don't-touch lesions (CTC)
+Benign lesions that can look aggressive and should not be biopsied (misleading pathology): *(CTC p. 110)*
+- **Myositis ossificans:** peripheral (circumferential) calcification with a lucent center; early MRI can look scary from edema and avid enhancement.
+- **Avulsion injury** (often around the pelvis): can show aggressive periosteal reaction and be hot on bone scan.
+- **Cortical desmoid:** posteromedial distal femoral metaphysis, bilateral ~30%.
+- **Synovial herniation pit:** lucency in the anterosuperior femoral neck, possibly linked to FAI.
+
 ---
 
 ## 8. Differential diagnosis cheat sheet
@@ -382,6 +389,29 @@ Frond-like fatty proliferation of the synovium, usually in the **suprapatellar b
 | **T2 hyperintense, large and aggressive** | Advanced synovial sarcoma, advanced MPNST (NF1), **myxoid liposarcoma**, **myxofibrosarcoma** |
 | **Helpful specific features** | Fibrolipomatous hamartoma (cable-like nerve), nerve sheath tumor (split fat, target, entering/exiting nerve), lipoma (all fat), ALT (mostly fat with complexity), Morton neuroma (plantar dumbbell at metatarsal heads), elastofibroma dorsi (striated fat and soft tissue under latissimus dorsi) |
 | **T2 dark mass** (CTC) | Desmoid, Morton neuroma, giant cell tumor of tendon sheath/PVNS, some UPS, plantar/palmar fibromatosis |
+
+---
+
+## Core Review points
+
+### Workup and management
+- **FDG PET/CT** is used for staging, metastases, and treatment response, not for initial differential. *(The Core Review also says it has no role in biopsy planning; Core Radiology uses PET-CT to pick the MPNST biopsy target in NF1.)* ([[MSK - Soft tissue tumors - Questions#Question 3|CR Q 3]])
+- A solid mass without a pathognomonic benign look should be **biopsied**: sarcomas can look bland. ([[MSK - Soft tissue tumors - Questions#Question 20|CR Q 20]])
+- Resected **ALT/well-differentiated liposarcoma** needs only local MRI surveillance; it does not metastasize unless dedifferentiated. ([[MSK - Soft tissue tumors - Questions#Question 19|CR Q 19]])
+
+### Specific lesions
+- Fatty mass red flags: **septa >2 mm, size >10 cm, nodular non-fat areas**. ([[MSK - Soft tissue tumors - Questions#Question 6|CR Q 6]])
+- **Fascicular sign** (small ring-like fascicles) is seen in both schwannoma and neurofibroma. ([[MSK - Soft tissue tumors - Questions#Question 8|CR Q 8]])
+- Synovial sarcoma mineralizes in about one-third (low-signal foci on MRI); T1 is usually at or below muscle. ([[MSK - Soft tissue tumors - Questions#Question 9|CR Q 9]])
+- **Plantar fibromatosis:** nodules along the medial, non-weight-bearing plantar fascia; often bilateral. ([[MSK - Soft tissue tumors - Questions#Question 5|CR Q 5]])
+- **Nodular fasciitis:** most often upper extremity; self-limited, so observation or marginal excision. ([[MSK - Soft tissue tumors - Questions#Question 18|CR Q 18]])
+- Hand/wrist masses: **ganglion** most common (cystic, often volar wrist); **GCT of tendon sheath** second (enhancing, on a tendon, erodes bone). ([[MSK - Soft tissue tumors - Questions#Question 10|CR Q 10]], [[MSK - Soft tissue tumors - Questions#Question 14|CR Q 14]])
+- **Glomus tumor:** subungual, T2 bright, avidly enhancing, may erode the dorsal distal phalanx; treated by excision. ([[MSK - Soft tissue tumors - Questions#Question 13|CR Q 13]])
+- **Lymphangioma:** mostly **head and neck**, usually found by age 2. ([[MSK - Soft tissue tumors - Questions#Question 11|CR Q 11]])
+- **Hemangioendothelioma** is a vascular (endothelial) sarcoma, less aggressive than angiosarcoma. ([[MSK - Soft tissue tumors - Questions#Question 21|CR Q 21]])
+
+### From other banks
+- NF1 with a large necrotic mesenteric mass → MPNST arising in a plexiform neurofibroma; dermal neurofibromas can mimic lung nodules on radiographs ([[GI - Stomach - Questions#Question 24|CR Q 24]])
 
 ---
 

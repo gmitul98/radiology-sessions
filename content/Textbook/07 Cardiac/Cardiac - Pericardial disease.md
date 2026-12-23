@@ -40,6 +40,7 @@ cssclasses: [textbook, sys-cardiac]
 *Core Rad p. 530 · CTC p. 145*
 
 The pericardium has a **visceral and a parietal layer**, separated by about **40 mL of fluid** (CTC says about 50 mL). The whole apparatus measures <1 mm in cadavers; on CT and MRI it is normally **<2 mm**, and **≥4 mm is abnormal**.
+- Fluid >50 mL between the layers = effusion *(CTC p. 145)*.
 
 ---
 
@@ -62,6 +63,14 @@ On the radiograph the heart may just look big. The classic plain film sign is th
 > [!pearl] Pearl · Crack the Core
 > Uremia is probably the most common cause; classic causes are **lupus** (young woman with a facial rash) and **Dressler syndrome** (recent MI). Shown as **a normal heart on a prior film that is now huge**, a **"water bottle" heart**, or the **oreo cookie sign**.
 
+- Lupus gives more pleural and pericardial effusions than the other connective tissue diseases *(CTC p. 98)*.
+- MUGA: a **photopenic halo around the cardiac blood pool** = pericardial effusion *(CTC p. 561)*.
+- Trauma with hemopericardium → suggest **blunt cardiac injury**; correlate with cardiac enzymes and EKG *(CTC p. 110)*.
+
+### Pneumopericardium
+- Gas limited to the pericardial sac. Causes: **positive-pressure ventilation (PEEP)**, thoracic surgery, penetrating trauma, infectious pericarditis with gas-forming organisms *(CTC p. 108)*.
+- **vs pneumomediastinum:** pericardial air **stops at the great vessels**; mediastinal air tracks **above** them *(CTC p. 108)*.
+
 ### Cardiac tamponade
 The main clinical worry with an effusion. **As little as 100–200 mL can impair diastolic filling if it accumulates quickly**; slow effusions let the pericardium stretch. The atria are compressed first, then the ventricles.
 
@@ -71,7 +80,7 @@ The main clinical worry with an effusion. **As little as 100–200 mL can impair
 > Tamponade: 4-chamber SSFP image in diastole (top image) shows the LV caved in (yellow arrows) by a loculated pericardial effusion (blue arrow) after recent mitral valve repair. A short-axis image from a different patient (bottom image) shows a concave rather than round LV contour (red arrow) from tamponade. <span class="fig-src">Core Radiology, p. 531</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Rate of accumulation is the key factor, not volume.** Short-axis imaging in **deep inspiration** shows the **septum flattening or inverting toward the LV** (augmented RV filling). On CT, an indirect sign is **reflux of contrast into the IVC and azygos**.
+> **Rate of accumulation is the key factor, not volume.** Tamponade is possible with as little as **100 mL** (CTC). Short-axis imaging in **deep inspiration** shows the **septum flattening or inverting toward the LV** (augmented RV filling). On CT, an indirect sign is **reflux of contrast into the IVC and azygos**.
 
 ---
 
@@ -106,6 +115,8 @@ Can follow any pericarditis; **most commonly viral or tuberculous**, uremia, **r
 - **Tagging:** the tag lines don't "break" between the visceral and parietal layers during the cardiac cycle, because adhesions stop them sliding.
 - Back-pressure signs: **tubular RV, dilated atria, dilated IVC**.
 - **Treatment: surgical pericardial stripping.**
+- Historically TB or viral; now often **iatrogenic (post-CABG)** or viral *(CTC p. 140)*.
+- Raised right-sided pressure backs up into the hepatic veins → **passive hepatic congestion (nutmeg liver)**: contrast reflux into the hepatic veins, mosaic enhancement *(CTC p. 320)*.
 
 > [!figure|panels] Figure 63.6
 > ![[CR p533 fig2.jpg|520]] ![[CR p533 fig1.jpg|520]]
@@ -126,7 +137,7 @@ Can follow any pericarditis; **most commonly viral or tuberculous**, uremia, **r
 | Pericardial thickness | **≥4 mm, ± calcification** | Normal |
 | Septum | **Bounce, worse with inspiration** | Normal motion |
 | LGE | **Pericardial** | Myocardial (amyloid, sarcoid) |
-| Treatment | **Pericardiectomy** | None effective |
+| Treatment | **Pericardiectomy** | Treat the underlying cause |
 
 ---
 
@@ -152,6 +163,9 @@ Imaging clues:
 > [!pearl] Pearl · Crack the Core
 > **The left atrial appendage is most at risk for strangulation.** Cardiac herniation and volvulus can also happen after **pneumonectomy with resection of part of the pericardium** (for example, extrapleural pneumonectomy).
 
+- Post-surgical herniation needs the **lung to be gone as well** as the pericardium *(CTC p. 145)*.
+- Pericardial defect is part of **pentalogy of Cantrell** (with diaphragmatic defect, sternal cleft, omphalocele) *(CTC p. 210)*.
+
 ---
 
 ## 6. Pericardial masses
@@ -168,6 +182,10 @@ Imaging clues:
 > [!pearl] Pearl · Crack the Core
 > **The pericardium is by far the most common site of cardiac metastasis**, and the most common manifestation is an **effusion** (second: a pericardial lymph node). Pericardial thickening with nodularity in a cancer patient = invasion.
 
+- Metastases to the heart/pericardium are about **30× more common** than primary cardiac tumors *(CTC p. 143)*.
+- **Lung cancer = most common cardiac metastasis overall** (pericardium, epicardium); **melanoma = highest rate** of cardiac spread and may involve the myocardium *(CTC p. 143)*.
+- **Angiosarcoma** (most common primary cardiac malignancy, RA) tends to invade the pericardium → right heart failure or tamponade *(CTC p. 143)*.
+
 <div class="tbl-cap"><b>Table 63.2</b></div>
 
 | | Pericardial cyst | Pericardial diverticulum | Pericardial metastasis |
@@ -178,6 +196,37 @@ Imaging clues:
 | Usual location | **Right cardiophrenic angle** | Variable | Anywhere |
 
 ---
+
+## Core Review points
+
+### Normal pericardium and measurement
+- Inner serous and outer fibrous layers; normally **10–50 mL** fluid ([[Cardiac - Pericardial disease - Questions#Question 1|CR Q 1]])
+- MRI **overestimates** thickness (chemical shift at the fat–fluid interface); CT normal <4 mm ([[Cardiac - Pericardial disease - Questions#Question 2|CR Q 2]]) ([[Cardiac - Pericardial disease - Questions#Question 22|CR Q 22]])
+- **CT** best for thickness and calcium; **MRI** for LGE, motion, and flow changes ([[Cardiac - Pericardial disease - Questions#Question 21|CR Q 21]])
+- Increased **epicardial fat** is linked to CAD and atrial fibrillation ([[Cardiac - Pericardial disease - Questions#Question 20|CR Q 20]])
+
+### Effusion, tamponade, hemopericardium, air
+- Large effusion on CXR: oreo cookie, big silhouette, **widened subcarinal angle** ([[Cardiac - Pericardial disease - Questions#Question 6|CR Q 6]])
+- Small rapid volume raises pressure because the pericardium is **acutely non-compliant** ([[Cardiac - Pericardial disease - Questions#Question 19|CR Q 19]])
+- **Beck triad:** hypotension, raised JVP, muffled heart sounds; **pulsus paradoxus** = inspiratory SBP drop; air can also tamponade ([[Cardiac - Pericardial disease - Questions#Question 12|CR Q 12]])
+- ~**50 HU** pericardial fluid with falling hematocrit = **hemopericardium** ([[Cardiac - Pericardial disease - Questions#Question 16|CR Q 16]])
+- **Pericardial window** (subxiphoid) is pointless if full pericardiectomy via sternotomy is planned ([[Cardiac - Pericardial disease - Questions#Question 13|CR Q 13]])
+
+### Pericarditis and constriction
+- Acute pericarditis EKG: diffuse **concave ST elevation + PR depression** ([[Cardiac - Pericardial disease - Questions#Question 15|CR Q 15]])
+- Pericardial **LGE = active inflammation**; thick without LGE = little activity ([[Cardiac - Pericardial disease - Questions#Question 10|CR Q 10]])
+- Calcific pericarditis: **TB**, prior inflammation, radiation, uremia; constriction → **small RV**, dilated cavae ([[Cardiac - Pericardial disease - Questions#Question 5|CR Q 5]])
+- **Ventricular interdependence:** inspiration exaggerates the septal bounce ([[Cardiac - Pericardial disease - Questions#Question 11|CR Q 11]])
+- Constrictive and restrictive both cause **diastolic dysfunction** with preserved systolic function ([[Cardiac - Pericardial disease - Questions#Question 14|CR Q 14]])
+- **Pericardiectomy** is definitive treatment for constriction ([[Cardiac - Pericardial disease - Questions#Question 9|CR Q 9]])
+
+### Masses and malignancy
+- **Pericardial cyst:** T2 bright, no septations, no enhancement; **septations exclude a simple cyst** ([[Cardiac - Pericardial disease - Questions#Question 7|CR Q 7]]) ([[Cardiac - Pericardial disease - Questions#Question 24|CR Q 24]])
+- **Pericardial lipoma:** encapsulated fat, usually incidental ([[Cardiac - Pericardial disease - Questions#Question 3|CR Q 3]])
+- **Lymphangioma:** septated low-density mass with calcifications, no nodular enhancement ([[Cardiac - Pericardial disease - Questions#Question 4|CR Q 4]])
+- **Epipericardial fat necrosis:** acute chest pain, fat lesion with stranding, self-limited ([[Cardiac - Pericardial disease - Questions#Question 23|CR Q 23]])
+- **Malignant effusion:** nodular enhancing thickening → cytology, then window/sclerosis ([[Cardiac - Pericardial disease - Questions#Question 8|CR Q 8]]) ([[Cardiac - Pericardial disease - Questions#Question 18|CR Q 18]])
+- Pericardial metastases spread mainly via **lymphatics** ([[Cardiac - Pericardial disease - Questions#Question 17|CR Q 17]])
 
 ## 7. Practice cases
 

@@ -64,7 +64,7 @@ The usual reason for an esophageal stent is **palliation of esophageal cancer** 
 ## 2. Vertebroplasty
 *CTC p. 441*
 
-Vertebroplasty injects bone cement into a fractured vertebral body. (Kyphoplasty first inflates a balloon to create a cavity.) Two sham-controlled trials published in 2009 found no benefit over a sham procedure, and later trials have had mixed results. The procedure is still done.
+Vertebroplasty injects bone cement into a fractured vertebral body. (Kyphoplasty first inflates a balloon to create a cavity.) A NEJM trial found no benefit, but the procedure is still done and is tested as an accepted treatment *(CTC p. 441)*.
 
 <div class="tbl-cap"><b>Table 183.2</b> Vertebroplasty facts</div>
 
@@ -85,8 +85,8 @@ The diagnostic HSG (normal findings, salpingitis isthmica nodosa, PID patterns) 
 
 ### HSG technique points
 - Speculum exam: prep with antiseptic, find the cervix, and cannulate it with a vacuum cup, tenaculum and cannula, or balloon catheter. Then inject contrast and take images.
-- **Timing: the proliferative phase** (about days 7–12), when the endometrium is thin and pregnancy is unlikely.
-- **Contraindications:** pregnancy, active pelvic infection, recent pregnancy or uterine/tubal surgery.
+- **Timing: the proliferative phase** (days 7–14 per CTC p. 439), when the endometrium is thin and pregnancy is unlikely.
+- **Contraindications:** pregnancy, active pelvic infection, **recent uterine or tubal pregnancy**. *(corrected to CTC p. 439 wording: "recent uterine/tubal surgery" is not in CTC's list.)*
 - **False occlusion:** a tube that looks blocked often opens on a repeat study (spasm, sedation, narcotics).
 - **Air bubbles** can mimic filling defects.
 - **Intravasation** (contrast running into the myometrial veins or lymphatics) used to matter when **oil-based contrast** could cause oil embolism. With water-soluble contrast it mostly means you are **injecting too hard**, or the cavity pressure is high because of an obstruction.
@@ -148,7 +148,7 @@ CTC's grid of common procedures.
 
 | Procedure | Indications | Contraindications |
 | --- | --- | --- |
-| **Diagnostic angiography** | Diagnosis and treatment of vascular disease | **Absolute:** an unstable patient with multisystem failure, unless the angiogram is lifesaving. **Relative:** can't lie flat, uncooperative, connective tissue disease, contrast reaction |
+| **Diagnostic angiography** | Diagnosis and treatment of vascular disease | **Absolute:** an unstable patient with multisystem failure, unless the angiogram is lifesaving. **Relative:** can't lie flat, uncooperative, connective tissue disease. *(corrected: CTC p. 447 lists contrast reaction under venography, not angiography.)* |
 | **Ascending venography** (contrast injected in a foot vein) | DVT, venous malformation, tumor encasement | Contrast reaction, pregnancy |
 | **Descending venography** (contrast injected from above) | Post-thrombotic syndrome, **valve incompetence** after DVT | Same as above |
 | **Upper limb / central venography** | Thoracic outlet syndrome, planning venous access or pacer placement, checking a fistula | Severe cardiopulmonary compromise |
@@ -160,7 +160,7 @@ CTC's grid of common procedures.
 | **Cholecystostomy** | Cholecystitis in a non-surgical patient; unexplained sepsis with other sources excluded; biliary access when other routes failed | No absolute. **Relative:** large ascites, coagulopathy |
 | **Nephrostomy** | Obstructive uropathy (an obstruction causing harm, not just hydronephrosis); urinary diversion for leak or fistula; access for stone or ureteral work | Uncorrectable coagulopathy; contrast reaction (relative) |
 
-*CTC's grid says sepsis, including septic thrombophlebitis, is not a contraindication to an IVC filter. Core Radiology lists bacteremia as a relative contraindication (see [[IR - Venous interventions]]).*
+*CTC's grid says sepsis, including septic thrombophlebitis, is not a contraindication to an IVC filter, yet its filter section calls bacteremia a relative contraindication (CTC p. 382; see [[IR - Venous interventions]]).*
 
 ---
 

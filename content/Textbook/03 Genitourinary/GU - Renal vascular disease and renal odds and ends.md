@@ -30,6 +30,7 @@ Questions: [[GU - Renal vascular disease and renal odds and ends - Questions|Que
 > - [[#4. Junctional parenchymal defect|4. Junctional parenchymal defect]]
 > - [[#5. Renal leukemia|5. Renal leukemia]]
 > - [[#6. Renal trauma: who gets scanned and the vocabulary|6. Renal trauma: who gets scanned and the vocabulary]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -139,6 +140,25 @@ Arterial phase through the chest, portal venous phase (~70 s) through the abdome
 ### Vocabulary
 - **Fractured kidney:** a laceration that goes **all the way through**, connecting two cortical surfaces.
 - **Shattered kidney:** **three or more fragments**, the worst form (grade V).
+- Renal injury is seen in ~10% of trauma; a transplant kidney is more exposed (superficial, no rib cover) *(CTC p. 382)*.
+- Perfusion pearls: wedge defect = segmental artery injury; global non-perfusion = devascularized kidney; persistent nephrogram = renal vein injury/thrombosis *(CTC p. 382)*.
+- On delays, a contrast focus that fades = pseudoaneurysm/AV fistula; one that grows denser = active bleeding. Grades 1–3 usually conservative, 4–5 usually intervention *(CTC p. 383)*.
+
+## Core Review points
+
+### Nephrogram patterns
+- Routine portal venous scans catch kidneys in corticomedullary phase; nephrographic phase (90–110 s) is best for masses ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 7|CR Q 7]]).
+- Delayed nephrogram: the side in the earlier phase is abnormal (blood in/out, urine in/out) ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 3|CR Q 3]]) ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 7|CR Q 7]]).
+- Persistent bilateral dense nephrogram + vicarious gallbladder excretion after contrast in hypotension → ATN ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 1|CR Q 1]]).
+- Post-traumatic striated nephrogram with intact vessels and collecting system → conservative ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 9|CR Q 9]]).
+
+### Infarct and venous thrombosis
+- Most specific sign of acute infarct: wedge-shaped defect with a cortical rim sign ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 5|CR Q 5]]).
+- Tumor vs bland thrombus: internal arterial waveform or enhancement = tumor ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 6|CR Q 6]]) ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 8|CR Q 8]]).
+
+### Intervention
+- Fibromuscular dysplasia → balloon angioplasty alone; ostial atherosclerotic stenosis → stent ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 2|CR Q 2]]).
+- Active renal extravasation on angiography → selective embolization ([[GU - Renal vascular disease and renal odds and ends - Questions#Question 4|CR Q 4]]).
 
 ---
 

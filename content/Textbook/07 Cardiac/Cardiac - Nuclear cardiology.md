@@ -80,7 +80,7 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 *Core Rad pp. 488–489 · CTC pp. 559, 562, 569*
 
 ### Thallium-201
-- **Cyclotron**-produced, half-life **73 hours**, decays by electron capture, emits **69–81 keV characteristic x-rays** (mercury daughter x-rays).
+- **Cyclotron**-produced, half-life **73 hours**, decays by electron capture, emits **69–81 keV characteristic x-rays** (mercury daughter x-rays). CTC also lists minor gamma photons at **135 keV (2%) and 167 keV (8%)** *(CTC p. 569)*.
 - The low energy means more **soft-tissue attenuation artifact**. The long half-life forces low doses, so counts are low and acquisitions are long.
 - Acts as a **potassium analog**, entering cells by the **ATP-dependent Na/K pump**. Uptake is proportional to perfusion.
 - **Redistribution:** thallium continuously washes out of cells and is re-extracted from the blood pool. **Only viable cells can extract it.** So ischemic but viable muscle has a defect on stress images that **fills in on redistribution images**, while scar stays a **persistent defect**.
@@ -107,8 +107,9 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 > **Thallium = Na/K pump, redistributes, image right away. Sestamibi/tetrofosmin = passive diffusion into mitochondria, no redistribution, image 30–90 min later.** Tetrofosmin: **faster liver clearance** (fewer hepatic artifacts).
 
 ### Rubidium-82 (PET)
-- Positron emitter **generated from strontium-82**. Half-life about **76 seconds**, so high doses are possible, but the half-life is too short for exercise; **pharmacologic stress only**.
+- Positron emitter **generated from strontium-82**. Half-life about **75 seconds**, so high doses are possible, but the half-life is too short for exercise; **pharmacologic stress only**.
 - Potassium analog, like thallium (Na/K pump).
+- Not used in most places because of **cost** *(CTC p. 562)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Rubidium-82 is the only PET agent made from a generator** ("generator" → Tc-99m and Rb-82). Its very short half-life gives somewhat noisier images than N-13 ammonia.
@@ -138,7 +139,7 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 > CTC's version of the prep: **fast for 4 hours** (less GI blood flow), and ideally stop **beta-blockers, calcium channel blockers, and long-acting nitrates for 24 hours**, because they reduce the sensitivity of the stress. *(Core Rad says 6 hours NPO.)*
 
 ### Dipyridamole (vasodilator)
-- Blocks **cellular reuptake of adenosine**, so **endogenous adenosine builds up**. *Core Radiology calls it an adenosine deaminase inhibitor; the standard teaching is that it blocks adenosine reuptake.* Adenosine increases coronary flow **3–5 times**.
+- Blocks **cellular reuptake of adenosine**, so **endogenous adenosine builds up**. *CTC (p. 564) and Core Radiology both describe it as blocking adenosine breakdown; either way endogenous adenosine accumulates.* Adenosine increases coronary flow **3–5 times**.
 - Arterioles beyond a critical stenosis are already maximally dilated and can't dilate further, so that territory looks relatively underperfused.
 - **Does not increase cardiac work or oxygen demand.**
 - **Hold caffeine and theophylline for at least 12 hours**; they competitively block the effect.
@@ -147,7 +148,7 @@ Ejection fraction from gated imaging: **EF = (EDC − ESC) / EDC**, where EDC an
 
 ### Adenosine (vasodilator)
 - Same effect as dipyridamole, faster onset. Side effects are worse.
-- Often causes **AV block**, usually resolved by light exercise during the infusion (hand grip, moving the legs). Wheezing, especially in asthmatics.
+- Often causes **AV block**, usually resolved by light exercise during the infusion (hand grip, moving the legs). CTC: the block resolves on its own as the **very short half-life** runs out *(CTC p. 564)*. Wheezing, especially in asthmatics.
 - Half-life **under 10 seconds**, so a reversal agent is usually unnecessary.
 
 ### Regadenoson (vasodilator)
@@ -461,6 +462,8 @@ Systemic noncaseating granulomas. In the heart it causes **arrhythmias, LV dysfu
 > Same patient. Tc-99m sestamibi rest perfusion images (top row) and F-18 FDG PET images (bottom row). Hypoperfused myocardium in the inferior wall and basal septum (arrows) shows mismatched FDG uptake, consistent with active myocardial inflammation, since obstructive CAD was excluded by coronary angiography. <span class="fig-src">Core Radiology, p. 498</span>
 
 > [!nextstep] Next step · Crack the Core
+> **The RV isn't normally seen on cardiac PET unless it is enlarged** *(CTC p. 549)*.
+>
 > **Mediastinal nodes are FDG-avid in most cases of cardiac sarcoid**, and they are a target for diagnostic biopsy (first-line or after a failed endomyocardial biopsy). On MRI, cardiac sarcoid typically involves the septum with midwall or epicardial, non-coronary late enhancement.
 
 <div class="tbl-cap"><b>Table 57.6</b></div>
@@ -498,6 +501,13 @@ Extracellular deposits of insoluble protein. Cardiac involvement means a **poor 
 > ![[CR p500 fig1.jpg|520]]
 >
 > Infective endocarditis of a bioprosthetic aortic valve (bicuspid valve history, inconclusive echo). FDG PET after a high-fat, low-carbohydrate diet: PET images (top row) and PET/CT (bottom row) show nonspecific myocardial uptake plus focal uptake at the aortic valve (arrows). Confirmed at surgery. <span class="fig-src">Core Radiology, p. 500</span>
+
+## Core Review points
+
+### FDG PET in cardiac sarcoidosis
+- FDG uptake marks **active inflammation** (glucose-hungry activated macrophages); the prep forces normal myocardium onto **free fatty acids** so only inflamed myocardium is hot ([[Cardiac - Nuclear cardiology - Questions#Question 2|CR Q 2]])
+- Active-sarcoid patterns: **focal** uptake and **focal-on-diffuse** uptake ([[Cardiac - Nuclear cardiology - Questions#Question 2|CR Q 2]])
+- **Uptake that disappears after steroid therapy = inflammation has resolved** (not ischemia, edema, or loss of viability) ([[Cardiac - Nuclear cardiology - Questions#Question 2|CR Q 2]])
 
 ---
 

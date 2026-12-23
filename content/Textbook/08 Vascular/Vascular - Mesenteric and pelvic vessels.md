@@ -115,7 +115,7 @@ Arises from the **left anterior aorta at L3**. Branches: **left colic** (descend
 > **Posterior division mnemonic: "I Love Sex" = Iliolumbar, Lateral sacral, Superior gluteal.** The **ovarian arteries** arise from the anterior-medial **aorta** in 80–90% (rarely from the internal iliac) and connect with the uterine artery.
 
 ### Persistent sciatic artery
-A variant continuation of the **internal iliac** that runs **behind the femur** and supplies the leg; it is prone to **aneurysm**. Covered with images in [[Vascular - Lower extremity vessels#Persistent sciatic artery|Lower extremity vessels]].
+A variant continuation of the **internal iliac** that runs **behind the femur** and supplies the leg; it is prone to **aneurysm** and early atherosclerosis. Classic boards stem: **acutely occluded external iliac yet a strong foot pulse** = persistent sciatic *(CTC p. 305)*. Covered with images in [[Vascular - Lower extremity vessels#Persistent sciatic artery|Lower extremity vessels]].
 
 ---
 
@@ -201,10 +201,11 @@ A vessel crossing the **superior pubic rim**, classically connecting the **obtur
 
 ### Segmental arterial mediolysis (SAM) (CTC)
 Not a true vasculitis: the media degenerates, causing **multiple splanchnic (celiac, SMA, IMA) aneurysms, dissections, and occlusions**, sometimes with spontaneous abdominal hemorrhage. Classically in the **elderly**.
+- Splanchnic arteries in the elderly; **coronary arteries in young adults** *(CTC p. 330)*.
 
 ### Splenic artery aneurysm
 - **The most common visceral artery aneurysm** (CTC: about 70% of visceral aneurysms; third most common abdominal aneurysm after aorta and iliac).
-- Risk factors: **multiparous women** and **portal hypertension** (also liver transplant, connective tissue disease). **Higher rupture risk in pregnancy.** Usually in the distal artery.
+- Risk factors: **multiparous women** and **portal hypertension** (also liver transplant, connective tissue disease, **alpha-1 antitrypsin deficiency** *(CTC p. 325)*). **Higher rupture risk in pregnancy.** Usually in the distal artery.
 - A splenic artery **pseudoaneurysm** comes from **trauma or pancreatitis**.
 - **Treat if** symptomatic (e.g., left upper quadrant pain), **>2 cm**, or **before an expected pregnancy** (CTC adds: any pseudoaneurysm).
 - **Endovascular coil embolization** is preferred: coils go **distal to the neck first** (to block back-filling from collaterals), then proximal ("front door and back door").
@@ -310,7 +311,7 @@ Presents with **catastrophic abdominal pain out of proportion**, often with **la
 - The **median arcuate ligament** (part of the diaphragmatic crura) compresses the **celiac artery**. **Compression worsens on expiration.**
 - Most people with some compression have no symptoms. Symptomatic patients have crampy abdominal pain and weight loss, typically **young, thin women** (CTC: age 20–40).
 - **CTA or MRA:** focal proximal celiac narrowing with a **"hooked" configuration**, post-stenotic dilation, and collaterals between GDA and SMA branches. **Dynamic inspiration/expiration imaging** grades it.
-- **Treatment: surgical release** of the ligament. **Angioplasty doesn't work** and stents fail (the ligament crushes them).
+- **Treatment: surgical release** of the ligament. **Angioplasty doesn't work**, and stents are controversial (high failure rate; the ligament crushes them).
 
 > [!figure] Figure 70.13
 > ![[CTC2 p325 d1.jpg|520]]
@@ -347,7 +348,7 @@ Presents with **catastrophic abdominal pain out of proportion**, often with **la
 *Core Rad pp. 568–569 · CTC pp. 320, 329*
 
 ### Atherosclerotic renal artery stenosis
-- **The most common cause of RAS in older adults** (CTC: about 75%). Chronic RAS causes **hypertension**; acute RAS does not.
+- **The most common cause of RAS in older adults** (CTC: about 75%). **FMD is second**; rarer causes are PAN, Takayasu, NF1, and radiation *(CTC p. 329)*. Chronic RAS causes **hypertension**; acute RAS does not.
 - Affects the **ostium/proximal** artery.
 - **CTA and MRA** are both highly sensitive and specific, though MRA is reliable only for the proximal segments.
 - **Angioplasty plus stenting** stays open longer than angioplasty alone. (CTC: medical therapy is preferred first, per the CORAL trial.)
@@ -360,7 +361,8 @@ Presents with **catastrophic abdominal pain out of proportion**, often with **la
 - **Young to middle-aged women.**
 - **Mid to distal** renal artery, **sparing the ostium** (vs atherosclerosis).
 - **Medial fibroplasia** (about 80%; CTC 95%) = the **"string of beads"**: alternating stenoses and small aneurysms. **Intimal fibroplasia** is rarer, seen in **children**, and makes a **smooth focal stenosis**. Perimedial and adventitial types are rare.
-- Also: dissection and aneurysms. Associated with **spontaneous coronary artery dissection (SCAD)**. Lower-extremity FMD favors the **external iliac**.
+- Also: dissection and aneurysms. Associated with **spontaneous coronary artery dissection (SCAD)**. Lower-extremity FMD favors the **external iliac**, usually bilateral and multifocal. Predisposes to **spontaneous dissection**.
+- Current classification is **angiographic: focal vs multifocal** (multifocal usually mid–distal) *(CTC p. 329)*.
 - **Workup:** CTA or MRA; angiography for treatment.
 - **Treatment: angioplasty alone** (BP improves in 97%, cure in 42%, 90% patent at 5 years). **Don't stent**: stents complicate re-treatment and cause in-stent stenosis.
 
@@ -415,6 +417,8 @@ NF1 can cause **hypertension in children** from renal artery stenosis (about 5% 
 | **Tc-99m tagged RBC scan** | **<0.1 mL/min** (most sensitive) |
 | **CTA** | **0.3–0.5 mL/min** |
 | **Catheter angiography (DSA)** | **0.5–1.0 mL/min** |
+
+*CTC quotes round numbers: bleed scan 0.1, CTA 0.4, angiography 1.0 mL/min (CTC pp. 411, 578).*
 
 CTA and RBC scans are about equally sensitive, but **CTA localizes better**. Intermittent bleeding is the main cause of a false-negative CTA.
 
@@ -500,7 +504,7 @@ CTA and RBC scans are about equally sensitive, but **CTA localizes better**. Int
 > [!pearl|margin] Pearl · Crack the Core
 > **Circumaortic collar: the anterior limb is superior, the posterior limb is inferior.**
 
-**Azygos continuation** (absent hepatic IVC): the hepatic veins drain directly into the right atrium and the infrahepatic IVC drains through a **dilated azygos**.
+**Azygos continuation** (absent hepatic IVC): the hepatic veins drain directly into the right atrium and the infrahepatic IVC drains through a **dilated azygos**. The IVC is often **duplicated** in these patients *(CTC p. 313)*.
 
 > [!figure] Figure 70.24
 > ![[CTC2 p313 d2.jpg|520]]
@@ -559,12 +563,12 @@ In portal hypertension, most **gastric varices** are fed by the **left gastric (
 
 ### Varicocele
 - Dilation of the **pampiniform plexus**. **Primary** (most common) = incompetent or absent valves in the gonadal vein with reflux; a common, **treatable cause of infertility**. **Secondary** = a mass blocking venous return.
-- **Mostly left-sided**, because the left gonadal vein drains into the left renal vein (at a right angle, and it is longer) while the right drains straight into the IVC.
+- **Mostly left-sided** (CTC: 98%), because the left gonadal vein drains into the left renal vein (at a right angle, and it is longer) while the right drains straight into the IVC.
 - **Ultrasound:** veins **>2 mm**, a "bag of worms," **enlarging with Valsalva**.
 - **Treatment:** coil embolization or surgical ligation of the gonadal vein (equivalent outcomes).
 
 > [!pearl] Pearl · Crack the Core
-> An **isolated right varicocele** or a **non-decompressible** varicocele → **image the abdomen** (CT, MR, or US) for a mass (RCC, retroperitoneal tumor, fibrosis). An isolated left or bilateral decompressible varicocele needs no cancer hunt.
+> An **isolated right varicocele** or a **non-decompressible** varicocele → **image the abdomen** (CT, MR, or US) for a mass (RCC, retroperitoneal tumor, fibrosis). An isolated left or bilateral decompressible varicocele needs no cancer hunt. In **men over 40**, a non-decompressible varicocele is most often from **tumor (left renal malignancy invading the renal vein)** *(CTC p. 331)*.
 
 ### Pelvic congestion syndrome
 - A potentially treatable cause of **chronic pelvic pain**, classically in **multiparous premenopausal women**.
@@ -574,6 +578,14 @@ In portal hypertension, most **gastric varices** are fed by the **left gastric (
 
 > [!nextstep] Next step · Crack the Core
 > **Uterine AVM:** can cause massive vaginal bleeding; congenital or acquired (after D&C, abortion, multiple pregnancies). Doppler shows serpiginous **myometrial** vessels with **high-velocity, low-resistance** flow; treat with **embolization**. Retained products are centered in the **endometrium** instead.
+
+---
+
+## Core Review points
+
+### IVC filling defects
+- **Tumor thrombus** (RCC most often) enhances and expands the vein; **bland thrombus** is non-enhancing with little expansion. Supradiaphragmatic extension changes surgical approach. ([[Vascular - Mesenteric and pelvic vessels - Questions#Question 1|CR Q 1]])
+- Pseudolipoma clears on another plane or thinner slices; mixing artifact clears on the 70–90 s venous phase. ([[Vascular - Mesenteric and pelvic vessels - Questions#Question 1|CR Q 1]])
 
 ---
 

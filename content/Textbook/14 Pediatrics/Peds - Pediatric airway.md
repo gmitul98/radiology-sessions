@@ -78,7 +78,7 @@ The **pyriform aperture** is the bony opening at the *front* of the nose, betwee
 > Axial nasal cavity at the level of the maxillary spines (MS) with the vomer (V) in the middle: the pyriform aperture (PA) is the front opening, the posterior choanae (PC) the back opening. <span class="fig-src">Crack the Core, p. 167</span>
 
 ### Choanal atresia
-Congenital closure of the posterior choanae. Neonates are obligate nose breathers, so **bilateral** atresia is an emergency.
+Congenital closure of the posterior choanae. **Usually unilateral**, sometimes bilateral *(CTC p. 168)*. Neonates are obligate nose breathers, so **bilateral** atresia is an emergency.
 
 - **Classic stories:** "can't pass an NG tube"; respiratory distress during feeding; **cyclical cyanosis that improves with crying** (the baby mouth-breathes while crying); continuous rhinorrhea on one side (unilateral).
 - **Types (Core Rad):** mixed membranous and osseous ~70%, purely osseous ~30%, purely membranous <1%; there is almost always some bony component. *(Crack the Core gives the older split of bony 90% and membranous 10%; the point of both is that bone is nearly always involved.)*
@@ -127,7 +127,7 @@ Rare but potentially lethal, and it **mimics choanal atresia** clinically. The m
 | Next step to remember | Secure the airway if bilateral | **Image the brain** |
 
 ### Juvenile nasopharyngeal angiofibroma (JNA)
-A highly vascular, benign hamartomatous lesion of **adolescent males**. It starts at the **sphenopalatine foramen** and spreads into the nasopharynx and pterygopalatine fossa, **remodeling** bone as it grows. The main differential is nasal rhabdomyosarcoma, which **destroys** bone. (Images are in the Neuro head and neck section.)
+A highly vascular, benign hamartomatous lesion of **adolescent males**. It starts at the **sphenopalatine foramen** and spreads into the nasopharynx and pterygopalatine fossa, **remodeling** bone as it grows. Classic story: teenage boy with **nosebleeds**; MRI shows **flow voids**, and **preoperative embolization** via the **internal maxillary** and ascending pharyngeal arteries is common *(CTC Vol 2 p. 255)*. The main differential is nasal rhabdomyosarcoma, which **destroys** bone. (Images are in the Neuro head and neck section.)
 
 ### Nasal rhabdomyosarcoma
 The **most common soft tissue sarcoma of childhood**; the head and neck is a common primary site. It is an aggressive, enhancing mass that destroys bone.
@@ -138,7 +138,7 @@ The **most common soft tissue sarcoma of childhood**; the head and neck is a com
 > Nasal rhabdomyosarcoma: axial contrast-enhanced CT (top image) and axial fat-suppressed post-contrast T1-weighted MRI at a higher level (bottom image) show a destructive, avidly enhancing mass invading the nasopharynx and destroying the left posterior wall of the maxillary sinus and the pterygoid plates (yellow arrows). MRI shows invasion into the left medial temporal lobe (red arrow). <span class="fig-src">Core Radiology, p. 1086</span>
 
 > [!pearl] Pearl · Crack the Core
-> Rhabdomyosarcoma is the **most common masticator space mass in a child**, but in the head and neck it is **most often in the orbit** (most common extraocular orbital malignancy of childhood). Classic story: an **8-year-old with painless proptosis** and no signs of infection.
+> Rhabdomyosarcoma is the **most common masticator space mass in a child**, but in the head and neck it is **most often in the orbit** (most common extraocular orbital malignancy of childhood). Classic story: an **8-year-old with painless proptosis** and no signs of infection. About **70% occur before age 12**; the most common *benign* orbital mass of childhood is a **dermoid** *(CTC p. 175)*.
 
 <div class="tbl-cap"><b>Table 134.2</b></div>
 
@@ -260,6 +260,8 @@ A benign vascular tumor that causes stridor in **infancy**. It is the **most com
 > [!pearl] Pearl · Crack the Core
 > **Grape-like lobulated mass in the airway + lungs full of solid and cavitary nodules = papillomatosis (HPV).** Because the lesions are multiple, expect **multiple areas of air trapping or atelectasis**, more than a single foreign body or carcinoid would cause. **~2% risk of SCC**, and instrumentation can spread them.
 
+- Also seen in **adult smokers**; the cysts and nodules can mimic **LCH**, but papillomatosis involves the trachea too *(CTC p. 191)*.
+
 ### Tracheobronchomalacia
 Weak tracheal or bronchial cartilage lets the airway **collapse too much on expiration**. It can be congenital or acquired (after intubation, infection, chronic inflammation).
 
@@ -280,7 +282,7 @@ Crack the Core's drawings of the main TEF types:
 > Esophageal atresia without fistula (blind upper pouch, no gas reaches the stomach) and H-type fistula (intact esophagus with a fistula to the trachea, so gas can fill the stomach). The most common type (N-type, ~85%) is a blind upper pouch with the distal esophagus connected to the trachea. <span class="fig-src">Crack the Core, p. 196</span>
 
 > [!nextstep] Next step · Crack the Core
-> **No gas in the stomach = esophageal atresia without a distal fistula. Excess gas in the stomach = H-type (or the common type).** Always look for the rest of **VACTERL**, and report a **right aortic arch** before TEF repair because it changes the surgical approach.
+> **No gas in the stomach = esophageal atresia without a distal fistula. Excess gas in the stomach = H-type (or the common type).** Always look for the rest of **VACTERL**, and report a **right aortic arch** (~4%) before TEF repair because it changes the surgical approach. Classic frontal film: **NG tube stopped in the upper chest/neck** in the blind pouch *(CTC p. 196)*.
 
 ### Tracheal stenosis
 - **Acquired (iatrogenic):** after prolonged intubation.
@@ -320,6 +322,8 @@ Swallowed objects stuck in the esophagus can also compress the trachea. Crack th
 > [!pearl] Pearl · Crack the Core
 > **Coronal (round) coin on the frontal film = esophagus. Turned (edge-on) coin = trachea.** Then check for **two rings** (a disc battery, which must come out of the esophagus within about 2 hours) instead of one (a coin).
 
+- Disc battery **in the stomach** must come out within about **4 days**; **two or more magnets** → surgical consult (they attract across bowel walls); lead objects → remove immediately *(CTC p. 198)*.
+
 ---
 
 ## 6. Vascular rings and sling
@@ -350,7 +354,7 @@ The **most common vascular ring**, and the most common **symptomatic** one. Two 
 ### Right arch with aberrant left subclavian artery
 The **second most common ring**. The right arch indents the front of the trachea, the aberrant left subclavian passes **behind the esophagus**, and the **ligamentum arteriosum** completes the ring. On fluoroscopy and plain films it **can't be reliably told apart from a double arch**; CT or MRI is needed.
 
-Don't confuse it with a **right arch with mirror-image branching**, which is the mirror image of a normal left arch. Mirror-image branching has **>90% association with congenital heart disease** (tetralogy of Fallot, truncus arteriosus, double outlet right ventricle). It usually isn't a ring, but can be if the ductal ligament runs from the descending aorta to the left pulmonary artery (a **circumflex aortic arch**).
+Don't confuse it with a **right arch with mirror-image branching**, which is the mirror image of a normal left arch. Mirror-image branching has **>90% association with congenital heart disease** (tetralogy of Fallot, truncus arteriosus, double outlet right ventricle). It usually isn't a ring, but can be if the ductal ligament runs from the descending aorta to the left pulmonary artery. *(corrected: this is not a circumflex arch.)* A **circumflex aortic arch** is a separate anomaly in which the arch crosses **behind the esophagus** to descend on the opposite side; it always forms a ring (see Core Review points).
 
 ### Left arch with aberrant right subclavian artery
 The **most common aortic arch anomaly**, and it is **not a ring** because the ligamentum doesn't wrap the trachea or esophagus. It does **not cause stridor**. When it causes symptoms at all, it is trouble swallowing: **dysphagia lusoria**. On the esophagram it makes a **small posterior esophageal impression**. A **Kommerell diverticulum** is aneurysmal dilation of the origin of the aberrant subclavian.
@@ -374,6 +378,7 @@ The **left pulmonary artery arises from the right pulmonary artery** and crosses
 - It is the **only vascular cause of stridor with a normal left arch** (branching is normal).
 - **Lateral esophagram:** **anterior** indentation on the esophagus and **posterior** indentation on the trachea (the tracheal one is often hard to see). It is the only lesion that indents the *front* of the esophagus.
 - **Associations:** tracheomalacia, **bronchus suis** (RUL bronchus off the trachea), and **complete cartilage rings** (**ring-sling complex**), which cause **tracheal stenosis**.
+- Treatment is usually **surgical reimplantation** of the left pulmonary artery *(CTC p. 199)*.
 
 > [!figure] Figure 134.23
 > ![[CTC1 p199 d1 crop.jpg|520]]
@@ -399,6 +404,20 @@ In infants, a large thymus can push the normal innominate artery against the **f
 | **Innominate artery compression** | Normal | **Anterior** impression | Left | Debated |
 
 The first two look **identical** on the lateral esophagram, so CT or MRI is needed to separate them.
+
+## Core Review points
+
+### Nasal cavity
+- **Nasal encephalocele**: newborn nasal mass extending up to the cribriform plate, CSF-like and non-enhancing; MRI plus CT to show the skull base defect ([[Peds - Pediatric airway - Questions#Question 5|CR Q 5]]).
+- Choanal atresia: about **two-thirds unilateral**; unilateral cases present later with rhinorrhea, often with fluid in the blocked side ([[Peds - Pediatric airway - Questions#Question 8|CR Q 8]]).
+
+### Airway and lungs
+- Papillomatosis nodules seed the **dependent posterior lungs**; a rapidly growing nodule suggests **squamous cell carcinoma** ([[Peds - Pediatric airway - Questions#Question 4|CR Q 4]]).
+
+### Vascular rings and sling
+- **Type II pulmonary sling**: **low carina at T6**, long-segment tracheal stenosis, T-shaped carina, bridging bronchus ([[Peds - Pediatric airway - Questions#Question 12|CR Q 12]]).
+- **Circumflex aortic arch**: arch crosses behind the esophagus to the opposite side; always a ring, completed by the ligamentum ([[Peds - Pediatric airway - Questions#Question 13|CR Q 13]]) ([[Peds - Pediatric airway - Questions#Question 14|CR Q 14]]).
+- **Double aortic arch** (right-dominant, codominant or left-dominant) is usually an **isolated** anomaly ([[Peds - Pediatric airway - Questions#Question 15|CR Q 15]]).
 
 ---
 

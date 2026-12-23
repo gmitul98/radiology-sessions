@@ -28,6 +28,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#1. Cysts in the male pelvis|1. Cysts in the male pelvis]]
 > - [[#2. Prostate abscess and vas deferens calcification|2. Prostate abscess and vas deferens calcification]]
 > - [[#3. Prostate cancer: epidemiology, PSA and a signal summary|3. Prostate cancer: epidemiology, PSA and a signal summary]]
+> - [[#Core Review points|Core Review points]]
 > - [[#4. Practice cases|4. Practice cases]]
 
 ---
@@ -46,6 +47,7 @@ Most male pelvic cysts are leftovers of one of three embryologic structures.
 - In males the **Müllerian ducts regress**; what's left is the **prostatic utricle** (and the appendix testis). A failed regression gives a **Müllerian duct cyst**.
 - The **Wolffian (mesonephric) duct** becomes the vas, seminal vesicle, ejaculatory duct and epididymis. It also gives rise to the ureteric bud, which is why **seminal vesicle anomalies travel with ipsilateral kidney and ureter anomalies**.
 - The **urogenital sinus** makes the prostate. (In females, a Wolffian leftover gives the Gartner duct cyst.)
+- In females the Müllerian ducts form the uterus, tubes, and upper two-thirds of the vagina; the urogenital sinus forms the lower third *(CTC p. 402)*.
 
 ### Start with midline vs lateral
 
@@ -89,6 +91,7 @@ Both are midline Müllerian remnants that can look like a simple cyst behind the
 | What it is | A dilated utricle: a pouch of the prostatic urethra | Persistent caudal end of the Müllerian duct (male counterpart of the upper vagina/cervix) |
 | Shape | **Pear-shaped**, usually small | **Teardrop**-shaped, can be large |
 | Height | **Does not rise above the prostate base** | **Extends above the prostate base** |
+| Age | Younger, 10–20 years *(Core Rad p. 280)* | 30–40 years *(Core Rad p. 280)* |
 | Urethral communication | **Yes**: can fill on a RUG as an outpouching of the prostatic urethra; causes post-void dribbling; prone to infection | **No**: does not opacify on RUG |
 | Associations | **Hypospadias** (most common), prune belly syndrome, Down syndrome, unilateral renal agenesis, imperforate anus | None in particular |
 
@@ -115,8 +118,6 @@ Usually a complication of bacterial prostatitis, most often **E. coli** and othe
 ### Calcified vas deferens
 Symmetric, bilateral, tubular ("tram-track") calcification of the vasa deferentia, running from behind the bladder toward the seminal vesicles. It is **classically diabetes**, and it can show on a plain film or CT. The calcium sits in the **wall** of the duct.
 
-*Crack the Core mentions only diabetes. Calcification that is irregular or intraluminal and less symmetric points instead to old infection (TB, schistosomiasis) or simple aging.*
-
 ---
 
 ## 3. Prostate cancer: epidemiology, PSA and a signal summary
@@ -125,7 +126,7 @@ Symmetric, bilateral, tubular ("tram-track") calcification of the vasa deferenti
 ### Common, but usually not lethal
 Prostate cancer is very common, often found only on screening, and most men with it die of something else. When PSA screening became widespread, the number of diagnoses jumped, mostly low-grade disease that would never have caused harm.
 
-*Crack the Core quotes about 1 in 6 men diagnosed and about 3% dying of it; current US estimates are closer to 1 in 8 diagnosed and roughly 1 in 40–45 dying of it.*
+Crack the Core quotes about 1 in 6 men diagnosed and about 3% dying of it *(CTC p. 433)*.
 
 <div class="tbl-cap"><b>Table 161.4</b> Who is likely to die of it</div>
 
@@ -135,14 +136,14 @@ Prostate cancer is very common, often found only on screening, and most men with
 | PSA **<10** | PSA **>20** |
 | Small organ-confined tumor (≤ half of one lobe, T2a or less) | Advanced clinical stage or metastases |
 
-*Crack the Core writes "Gleason less than 6"; the usual low-risk definition is 6 or lower.* Treatment intensity rises with risk: low-risk men are often watched (active surveillance), and androgen deprivation is added to radiation for intermediate- and high-risk disease.
+*Crack the Core writes "Gleason less than 6"; the usual low-risk definition is 6 or lower.* Management varies; most add hormone therapy at about stage T2b (more than half of one lobe) *(CTC p. 433)*. Gleason totals below 6 are not usually reported *(CTC p. 433)*.
 
 ### PSA
 - **What it is:** a protease made by normal prostate epithelium and secreted into semen, where it **liquefies the ejaculate**. A little leaks into the blood normally; more leaks when the gland is disturbed.
 - **Things that raise it:** cancer, **BPH**, **prostatitis**, biopsy or other instrumentation, recent ejaculation, and pressure on the perineum such as **cycling**.
 - **Numbers** (normal <4, low risk <10, high risk >20, recurrence thresholds after surgery or radiation, and "PSA <20 makes bone metastases unlikely"): see [[GU - MRI of the prostate#The basics|Chapter 27]].
 
-*Crack the Core says screening starts at 50. Current US guidance (USPSTF) is a shared decision for men aged 55–69, starting earlier (40–45) for Black men and those with a strong family history.*
+- Screening (per CTC) starts at age 50 *(CTC p. 433)*.
 
 ### Signal summary of prostate lesions
 Common prostate findings across the three mpMRI sequences.
@@ -158,6 +159,18 @@ Common prostate findings across the three mpMRI sequences.
 
 > [!pearl] Pearl · Crack the Core
 > **Restricted diffusion and early enhancement are shared by cancer and BPH nodules.** In the transition zone it's the **T2 margin** that separates them: an encapsulated nodule is BPH; a smudgy lens without a capsule is cancer.
+
+## Core Review points
+
+### Midline structures
+- Verumontanum: ovoid filling defect in the prostatic urethra on RUG, where ejaculatory ducts and utricle open ([[GU - Male pelvic cysts and prostate pearls - Questions#Question 1|CR Q 1]]).
+- Midline, T2-bright, non-enhancing cyst between ejaculatory duct insertions in an older man = utricle cyst, usually incidental ([[GU - Male pelvic cysts and prostate pearls - Questions#Question 3|CR Q 3]]).
+
+### Seminal vesicle cyst
+- Also seen with vas agenesis, ectopic ureter, and ADPKD (often bilateral); DDx is a bladder diverticulum ([[GU - Male pelvic cysts and prostate pearls - Questions#Question 4|CR Q 4]]).
+
+### Bone scan
+- Superscan: diffuse skeletal uptake, faint/absent kidneys; with high-grade prostate cancer = diffuse sclerotic mets ([[GU - Male pelvic cysts and prostate pearls - Questions#Question 2|CR Q 2]]).
 
 ---
 

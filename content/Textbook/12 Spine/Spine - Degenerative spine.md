@@ -90,6 +90,7 @@ CTC frames degeneration as two processes:
 - **Asymmetric bulge:** between **90° and 180°**.
 - **Intravertebral herniation (Schmorl node):** disc pushed through a gap in the cartilaginous endplate into the vertebral body.
 - **Sequestered fragment:** disc material that has separated from the parent disc; it can migrate up or down.
+  - A sequestered fragment can look like an **extradural mass**, and is more likely than a tumor; on contrast MRI the fragment generally doesn't enhance, a tumor typically does *(Core Rad p. 880)*.
 
 > [!figure] Figure 111.2
 > ![[CR p882 fig1.jpg|520]]
@@ -128,6 +129,7 @@ CTC frames degeneration as two processes:
 - **Thoracic and lumbar:** each root exits **below** its vertebra (L4 exits at L4–L5).
 - **Cervical:** each root exits **above** its vertebra (C7 exits at C6–C7).
 - At the cervicothoracic junction, **C8 exits below C7** (at C7–T1) and T1 exits below T1. Hence 8 cervical nerves but 7 cervical vertebrae.
+- **31 pairs** of spinal nerves; C8 is the one without a matching vertebra *(CTC p. 283)*.
 
 <div class="tbl-cap"><b>Table 111.1</b></div>
 
@@ -141,6 +143,8 @@ CTC frames degeneration as two processes:
 ### Conjoined nerve root (CTC)
 > [!nextstep] Next step · Crack the Core
 > **Conjoined nerve root** (two roots in one dural sleeve) is the **most common developmental anomaly** of the nerve roots. On axial images it shows as an **asymmetric anterolateral corner of the dural sac**. It matters because it can be **mistaken for a disc fragment** and resected, or be a cause of failed back surgery.
+> - The anomaly itself usually isn't painful; it becomes relevant when foraminal narrowing (bulge, facet disease) involves it *(CTC p. 283)*.
+> - Variant on the same theme: a root **absent at one level and duplicated at the adjacent level** *(CTC p. 283)*.
 
 > [!figure] Figure 111.5
 > ![[CTC2 p283 d3 crop.jpg|520]]
@@ -155,6 +159,7 @@ CTC frames degeneration as two processes:
 ### Annular fissure
 - A **linear T2-bright signal in the annulus**, thought to reflect annular injury and a possible pain source.
 - **"Fissure" is preferred over "tear"**, because it's usually degenerative, not traumatic.
+- Fissuring can be asymptomatic, part of normal disc aging; discography is more sensitive than MRI but still not 100% *(CTC p. 281)*.
 
 > [!figure] Figure 111.6
 > ![[CTC2 p281 d1.jpg|520]]
@@ -363,6 +368,18 @@ Facets matter because they narrow the canal, recess, and foramen, and can themse
 - **Facet effusion = possible instability.** If decompression is planned in an unstable segment, an **instrumented fusion** is usually the better operation.
 - Signs of **active** facet arthropathy: effusion, **reactive bone edema extending into the pedicle**, and soft tissue edema.
 - Active facet disease can be treated with **intra-articular steroid injection, medial branch block, and radiofrequency ablation**.
+
+---
+
+## Core Review points
+
+### Developmental
+- Scheuermann: ≥5° anterior wedging of ≥3 consecutive bodies, Schmorl nodes, disc-space narrowing, increased AP vertebral diameter. ([[Spine - Degenerative spine - Questions#Question 1|CR Q 1]])
+- Limbus vertebra: triangular ossicle, most often at the **anterosuperior** corner; don't call it a fracture. ([[Spine - Degenerative spine - Questions#Question 2|CR Q 2]])
+
+### Degeneration
+- Facet degeneration shows first in the **superior articular process**. ([[Spine - Degenerative spine - Questions#Question 3|CR Q 3]])
+- Discs above and below a fusion take extra stress → accelerated **adjacent-segment degeneration**. ([[Spine - Degenerative spine - Questions#Question 4|CR Q 4]])
 
 ---
 

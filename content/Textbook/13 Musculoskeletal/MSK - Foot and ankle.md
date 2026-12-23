@@ -23,7 +23,7 @@ cssclasses: [textbook, sys-msk]
 > - **Lisfranc injury:** the medial base of the 2nd metatarsal must line up with the medial edge of the middle cuneiform. A **fleck** of bone between the 1st and 2nd metatarsal bases = Lisfranc ligament avulsion. Get **weight-bearing** films; treatment is surgical.
 > - **Calcaneus is the most commonly fractured tarsal bone.** Boehler angle <20° = fracture. A fall from height → look at the **lumbar spine** (and aorta, renal pedicles).
 > - **Hawkins sign** (subchondral lucent band in the talar dome at 6–8 weeks) means the talus has a blood supply, a good sign after a talar neck fracture.
-> - **Ankle sprain = ATFL** (most commonly torn ligament). **Ankle fracture = syndesmosis** (most commonly torn ligament). About 90% of ankle fractures are **supination-external rotation**.
+> - **Ankle sprain = ATFL** (most commonly torn ligament). **Ankle fracture = syndesmosis** (most commonly torn ligament). **Supination-external rotation** is the most common ankle fracture mechanism.
 > - **Widened mortise or medial malleolus fracture with no fibular fracture at the ankle → image the proximal fibula (Maisonneuve).**
 > - **Acute flat foot = posterior tibial tendon tear.** Talocalcaneal coalition = **C sign** and talar beak; calcaneonavicular coalition = **anteater sign**.
 
@@ -277,7 +277,7 @@ The **calcaneus is the most commonly fractured tarsal bone** (about 60% of tarsa
 >
 > Boehler angle (normal 20–40°; flatter than 20° = calcaneal fracture) and the critical angle of Gissane (gets wider when the posterior facet is depressed). <span class="fig-src">Crack the Core, p. 59</span>
 
-*Crack the Core gives 95–105° as normal for the Gissane angle; most references quote about 120–145°. An intra-articular fracture runs through the angle of Gissane, and depression of the posterior facet makes it wider.*
+*Crack the Core gives 95–105° as normal for the Gissane angle and labels an angle over 130° as posterior-facet depression; published normal values vary, so learn the direction of change.* An intra-articular fracture runs through the angle of Gissane, and depression of the posterior facet makes it wider. *(CTC p. 59)*
 
 > [!nextstep] Next step · Crack the Core
 > **Bilateral calcaneal fractures → next step: look at the spine (T12–L2)** for a compression or burst fracture from the same axial load (the "Casanova fracture").
@@ -329,7 +329,7 @@ Talar fractures are divided into lateral process, posterior process, head, body,
 >
 > Hawkins sign: frontal radiograph shows a subtle subchondral lucent band of the talar dome (arrows), indicating healing with an intact blood supply. <span class="fig-src">Core Radiology, p. 1002</span>
 
-> [!pearl] Pearl · Crack the Core
+> [!pearl] Pearl · Core Radiology
 > **Hawkins sign present = good** (no AVN). Absence of the lucent band (a dome that stays sclerotic while the rest of the foot is osteopenic) raises concern for AVN. The talus is also on the high-risk stress fracture list.
 
 ---
@@ -356,7 +356,7 @@ An abnormal fusion of two tarsal bones that causes hindfoot pain, usually showin
 
 - **Talocalcaneal coalition**, most often at the **middle subtalar facet** (talus fused to the sustentaculum tali).
   - **C sign:** a continuous C-shaped line on the lateral view formed by the fused medial talus and sustentaculum. Not sensitive, but helpful when present.
-  - **Talar beak:** a triangular spur on the anterior-superior talus (seen in about 25%).
+  - **Talar beak:** a triangular spur on the anterior-superior talus.
 - **Calcaneonavicular coalition**, between the **anterior process of the calcaneus** and the navicular.
   - **Anteater sign:** the long anterior process of the calcaneus looks like an anteater's nose on the lateral view. The bridge itself is best seen on the **oblique** view.
 
@@ -388,6 +388,11 @@ Coalition is a cause of a **rigid flat foot**, which means **hindfoot valgus**. 
 
 > [!pearl] Pearl · Crack the Core
 > **Rigid flat foot in a child or teen = tarsal coalition or vertical talus.** Vertical talus ("rocker-bottom foot") is the one associated with **myelomeningocele**. Club foot (talipes equinovarus) = hindfoot varus, equinus, forefoot adducted.
+
+- **Flexible vs rigid flat foot:** flexible (commoner in children) corrects on plantar-flexion stress views; rigid does not. *(CTC Vol 1 p. 249)*
+- Talocalcaneal and calcaneonavicular coalitions occur with **roughly equal frequency**. *(CTC Vol 1 p. 249)*
+- **Vertical talus:** fixed plantar-flexed talus with **dorsal dislocation of the navicular**. *(CTC Vol 1 p. 249)*
+- **Club foot:** more common in **boys**, bilateral in about half; commonest surgical complication is **overcorrection to a rocker-bottom foot**. *(CTC Vol 1 p. 249)*
 
 ---
 
@@ -502,7 +507,7 @@ The **Danis-Weber** system is the simplest. It is based on where the **fibular f
 - **Weber C:** above the syndesmosis; **syndesmosis functionally disrupted**. Usually **surgical**.
 
 ### Lauge-Hansen classification and the SER pattern
-**Lauge-Hansen** classifies ankle fractures by the position of the foot at injury and the direction of force on the talus. It looks complicated, but **about 90% of ankle fractures are supination-external rotation (SER)**, so learn that one. The stages go around the ankle in order, which lets you **predict which ligaments are torn**:
+**Lauge-Hansen** classifies ankle fractures by the position of the foot at injury and the direction of force on the talus. It looks complicated, but **supination-external rotation (SER) is by far the most common pattern** (about 90% here; *the Core Review quotes 40–70%*, [[MSK - Foot and ankle - Questions#Question 10|CR Q 10]]), so learn that one. The stages go around the ankle in order, which lets you **predict which ligaments are torn**:
 
 1. **SER I:** tear of the **anterior tibiofibular** (anterior syndesmotic) ligament.
 2. **SER II:** **oblique fibular fracture**, running from **high posterior to low anterior**. On the frontal view it is **at the level of the joint** (a Weber B).
@@ -610,7 +615,7 @@ The **Achilles** is the **largest tendon** in the body (fused gastrocnemius and 
 | Clinical clue | Weekend warrior, fluoroquinolones | **Very high cholesterol** (familial hyperlipidemia) |
 
 > [!pearl] Pearl · Crack the Core
-> **Plantaris rupture ("tennis leg")**: "the Achilles looks ruptured but the patient can still plantar flex." MRI shows a fluid collection **between the soleus and the medial head of the gastrocnemius**. The plantaris is absent in about 10% of people.
+> **Plantaris rupture ("tennis leg")**: "the Achilles looks ruptured but the patient can still plantar flex." MRI shows a fluid collection **between the soleus and the medial head of the gastrocnemius**. The plantaris is absent in about 10% of people. Plantaris rupture is **associated with ACL tears**. *(CTC p. 66)*
 
 ### Tendons on ultrasound
 Normal tendons are **bright and fibrillar**. **Anisotropy** is the big pitfall: if the beam isn't perpendicular to the tendon, a normal tendon looks **dark** and can be mistaken for tendinosis or a tear. Re-angle the probe before calling it abnormal. A real tear is a focal hypoechoic gap. **Tenosynovitis** is **fluid in the tendon sheath**, often with hyperemia on Doppler.
@@ -680,7 +685,7 @@ Compression of the **posterior tibial nerve** in the tarsal tunnel behind the me
 > Tarsal tunnel: axial (left) and medial (right) drawings show the flexor retinaculum covering the posterior tibial, FDL and FHL tendons and the posterior tibial artery and nerve behind the medial malleolus. <span class="fig-src">Crack the Core, p. 64</span>
 
 ### Sinus tarsi syndrome
-The **sinus tarsi** is the fat-filled space between the lateral talus and calcaneus. It carries ligaments and proprioceptive nerves. Sinus tarsi syndrome is **hemorrhage or inflammation of the synovial recess**, with or without tears of the talocalcaneal ligaments. It is linked to inflammatory arthritis and abnormal loading, especially **flat foot from a PTT tear**. **MRI: the normal bright T1 fat in the sinus tarsi is replaced by scar or fluid.**
+The **sinus tarsi** is the fat-filled space between the lateral talus and calcaneus. It carries ligaments and proprioceptive nerves. Sinus tarsi syndrome is **hemorrhage or inflammation of the synovial recess**, with or without tears of the talocalcaneal ligaments (or the inferior extensor retinaculum). It is linked to inflammatory arthritis and abnormal loading, especially **flat foot from a PTT tear**. **MRI: the normal bright T1 fat in the sinus tarsi is replaced by scar or fluid.**
 
 > [!figure] Figure 127.56
 > ![[CTC2 p62 d1.jpg|520]]
@@ -754,6 +759,23 @@ Also called the Mulholland deformity. The **deformity** is the bony bump of a **
 > ![[CTC2 p65 d2.jpg|520]]
 >
 > Haglund syndrome: retrocalcaneal bursitis (black arrow) between the Achilles and calcaneus, and retro-Achilles (adventitial) bursitis (white arrow) behind the tendon. <span class="fig-src">Crack the Core, p. 65</span>
+
+---
+
+## Core Review points
+
+### Normal variants
+- Most common accessory ankle muscle = **peroneus quartus**; only the **accessory soleus** lies outside the tarsal tunnel. ([[MSK - Foot and ankle - Questions#Question 1|CR Q 1]])
+
+### Infection and nerves
+- Diabetic osteomyelitis favors pressure points: **1st and 5th metatarsal heads**, phalanges, calcaneus; Charcot favors the midfoot. ([[MSK - Foot and ankle - Questions#Question 3|CR Q 3]])
+- Anterior compartment denervation edema = **common peroneal nerve** injury at the fibular head (foot drop). ([[MSK - Foot and ankle - Questions#Question 8|CR Q 8]])
+
+### Trauma
+- Widened medial clear space + posterior malleolar fracture, intact distal fibula (pronation–external rotation): **image the whole tibia/fibula**. ([[MSK - Foot and ankle - Questions#Question 4|CR Q 4]])
+- Achilles tear risk: steroids and **fluoroquinolones**. ([[MSK - Foot and ankle - Questions#Question 7|CR Q 7]])
+- **Turf toe** = plantar plate tear, often with **proximal sesamoid migration**. ([[MSK - Foot and ankle - Questions#Question 11|CR Q 11]])
+- **Hallux rigidus** = 1st MTP osteoarthritis with dorsal osteophytes limiting motion. ([[MSK - Foot and ankle - Questions#Question 14|CR Q 14]])
 
 ---
 

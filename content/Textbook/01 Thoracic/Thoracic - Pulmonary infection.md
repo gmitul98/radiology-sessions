@@ -66,11 +66,11 @@ Crack the Core's bug-by-bug list:
 | **Staph aureus** | Bronchopneumonia, often bilateral, abscesses | Septic emboli in endocarditis |
 | **Klebsiella** | **Bulging fissure**; effusion, empyema, cavitation more common | Alcoholics, nursing home ("currant jelly sputum") |
 | **H. influenzae** | Bronchitis or bilateral lower lobe bronchopneumonia | COPD, asplenia |
-| **Pseudomonas** | Patchy opacities with abscesses, small effusions | Ventilated ICU patients, CF |
+| **Pseudomonas** | Patchy opacities with abscesses, small effusions | Ventilated ICU patients, CF, primary ciliary dyskinesia |
 | **Legionella** | Peripheral sublobar airspace opacity; cavitates only if immunosuppressed | COPD, air conditioners; CXR lags behind clinical recovery |
 | **Anaerobes (aspiration)** | Dependent airspace disease, can cavitate | Location depends on position (see below) |
-| **Actinomyces** | Peripheral lower lobe; invades the chest wall and ribs | Bad dental procedure |
-| **Mycoplasma** | Fine reticular pattern, patchy opacity, tree-in-bud | Most common CAP at ages 5–20; Swyer-James |
+| **Actinomyces** | Peripheral lower lobe; invades the chest wall and ribs (rib osteomyelitis) | Bad dental procedure → mandible osteomyelitis → aspiration |
+| **Mycoplasma** | Fine reticular pattern, patchy opacity, tree-in-bud | Most common CAP at ages 5–20; Swyer-James (unilateral lucent lung) |
 | **Anthrax** | Mediastinal widening, hemorrhagic nodes, effusion | Bioterrorism |
 
 > [!pearl] Pearl · Crack the Core
@@ -141,6 +141,14 @@ A **thin-walled gas-filled cyst** after trauma or pneumonia, typically **Staph a
 ### Bronchopleural fistula (BPF)
 An abnormal connection between the airway and the pleural space from rupture of the visceral pleura. **By far the most common cause is surgery**; others are abscess, empyema, and trauma. Imaging shows **new or increasing gas in a pleural effusion**. The actual tract is not always visible but is helpful when seen. Treatment is individualized.
 
+### Septic emboli (CTC)
+Infected material reaches the lungs through the pulmonary arteries: infected tricuspid valve, catheters, teeth, or another body source. *(CTC p. 62)*
+- **Lower-lobe predominant** (more flow); **peripheral nodules and wedge-shaped opacities** (infarcts). *(CTC p. 62)*
+- Nodules **cavitate** (expect cavities if a CT is shown); **feeding vessel sign** (also seen with hematogenous mets). *(CTC p. 62)*
+- Complications: **empyema and pneumothorax**. *(CTC p. 62)*
+- **Lemierre syndrome:** internal jugular vein thrombosis with septic emboli after oropharyngeal infection or ENT surgery; usual organism **Fusobacterium necrophorum**. *(CTC p. 62)*
+- **Cavity differential ("CAVITY"):** cancer (usually squamous), autoimmune (GPA, rheumatoid/Caplan), vascular (septic or bland emboli), infection (TB), trauma (pneumatocele), young/congenital (CPAM, sequestration). *(CTC p. 62)*
+
 ---
 
 ## 4. Tuberculosis
@@ -151,6 +159,7 @@ In the U.S., TB mostly affects **immigrants, institutionalized people, and the i
 2. **Primary TB:** the host can't contain it. More common in **children and the immunocompromised**.
 
 **Reactivation (post-primary) TB** is reactivation of a latent infection years later.
+- Reactivation occurs in about **5%**; primary infection tends to heal, post-primary tends to progress. *(CTC p. 58)*
 
 ### Primary TB
 Infection from the first exposure. It can involve the lung, the airways, and the pleura, and it **often causes adenopathy**. Up to **15% have a normal radiograph**, and the appearance is nonspecific.
@@ -207,6 +216,7 @@ Reactivation of a dormant infection in adolescents and adults: chronic cough, lo
 The pattern depends on the CD4 count:
 - **CD4 >200:** reactivation pattern (**cavitation**).
 - **CD4 <200:** primary-progressive pattern (**adenopathy, consolidation, miliary spread**) even in reactivation.
+- **TB does not usually cause a lobar pattern in HIV.** *(CTC p. 58)*
 - **Immune reconstitution inflammatory syndrome (IRIS):** a patient with TB and AIDS gets **worse after starting antiretroviral therapy**. Treatment is steroids.
 
 > [!pearl] Pearl · Crack the Core
@@ -222,6 +232,7 @@ Apical scarring with **upper-lobe volume loss** and **superior hilar retraction*
 
 ### Miliary TB
 **Innumerable tiny nodules in a random distribution** from hematogenous spread. It can happen in **primary or reactivation** TB.
+- CTC: usually in the setting of reactivation, but also in primary progressive disease. *(CTC p. 58)*
 
 > [!figure] Figure 3.6
 > ![[CR p25 fig2.jpg|520]]
@@ -240,7 +251,9 @@ Most commonly **Mycobacterium avium-intracellulare complex (MAC)** and **M. kans
 
 1. **Classic (cavitary):** upper-lobe cavitary disease that **mimics reactivation TB**, usually in an older man (smoker) with COPD or other chronic lung disease.
 2. **Non-classic (bronchiectatic):** the more common form. **Lady Windermere syndrome**: an **elderly woman** with cough, low-grade fever, and weight loss. **Bronchiectasis and tree-in-bud** in the **right middle lobe and lingula**.
+   - *CTC notes these women are often asymptomatic and may not cough; the bronchiectasis is cylindrical.* *(CTC p. 59)*
 3. **Disseminated:** in the immunocompromised (usually **AIDS, CD4 <100**); **lymphadenopathy** is the main finding.
+   - A GI infection spread through the blood, with **hepatosplenomegaly**; often mixed with other infections (PCP), so the lungs can look like anything. *(CTC p. 59)*
 
 > [!figure] Figure 3.7
 > ![[CR p26 fig1.jpg|520]]
@@ -305,7 +318,7 @@ These can infect people with normal immunity, and each has its own geography.
 Viral and bacterial pneumonias overlap a lot on imaging. Classic CT findings of viral pneumonia: **centrilobular or tree-in-bud nodules**, **patchy ground glass**, and **bronchopneumonia** (peribronchial consolidation).
 
 ### COVID-19 (SARS-CoV-2)
-The pandemic respiratory virus that emerged in early 2020. Findings are nonspecific, but the classic picture is **bilateral, peripheral, lower-lobe predominant ground glass and/or consolidation**. **Pleural effusions, centrilobular nodules, and tree-in-bud are typically absent.**
+The pandemic respiratory virus that emerged in early 2020. Findings are nonspecific, but the classic picture is **bilateral, peripheral, lower-lobe predominant ground glass and/or consolidation** (Core Rad text says "dependent"; its figure and CTC show peripheral). **Pleural effusions, centrilobular nodules, and tree-in-bud are typically absent.**
 
 > [!figure|panels] Figure 3.9
 > ![[CR p27 fig1.jpg|520]] ![[CR p27 fig2.jpg|520]]
@@ -313,12 +326,14 @@ The pandemic respiratory virus that emerged in early 2020. Findings are nonspeci
 > COVID-19 infection: Chest radiograph (top image) shows bilateral peripheral opacities (arrows). Chest CT (bottom image) in a different patient shows peripheral ground glass and consolidations in both lungs (arrows). <span class="fig-src">Core Radiology, p. 27</span>
 
 > [!pearl] Pearl · Crack the Core
-> **COVID: bilateral, peripheral, lower-zone ground glass**, with crazy paving if the septa thicken; the second most classic look is the **reverse halo**. Late (>14 days) it leaves **fibrous stripes**. Effusions are uncommon. Imaging is **not used for screening**; patients have more arterial and venous clots and more barotrauma on the ventilator. "Severe disease" = **>50% lung involvement** within 24–48 h.
+> **COVID: bilateral, peripheral, lower-zone ground glass**, with crazy paving if the septa thicken; the second most classic look is the **reverse halo**. Late (>14 days) it leaves **fibrous stripes**. Effusions are uncommon. Imaging is **not used for screening**; patients have more arterial and venous clots and more barotrauma on the ventilator. "Severe disease" = **>50% lung involvement** within 24–48 h. Do a **non-contrast CT first** to show the ground glass, even if a CTPA is also needed. *(CTC p. 61)*
 
 Other viruses (CTC):
-- **CMV:** multiple nodules, ground glass, or consolidation in **bone marrow transplant** patients, typically in the **early period (30–90 days)**.
-- **Varicella:** multiple peripheral nodules that heal into **tiny calcified nodules**. Pneumonia is more common in immunocompromised adults.
-- **Measles:** multifocal ground glass with small nodules.
+- **CMV:** multiple nodules, ground glass, or consolidation in **bone marrow transplant** patients, typically in the **early period (30–90 days)**. Two settings: reactivation of latent virus after prolonged immunosuppression, or CMV-positive marrow/blood products. *(CTC p. 61)*
+- **Varicella:** multiple peripheral nodules that heal into **tiny calcified nodules**. Pneumonia is more common in immunocompromised adults (AIDS, lymphoma). *(CTC p. 61)*
+- **Measles:** multifocal ground glass with small nodules. Pneumonia can precede or follow the rash; complications are worse in pregnancy and immunocompromise. *(CTC p. 61)*
+- **SARS-CoV-1:** lower-lobe predominant ground glass. *(CTC p. 61)*
+- **EBV:** rarely involves the lung; may enlarge nodes; **splenomegaly** is the most common imaging finding. *(CTC p. 61)*
 - **Influenza:** coalescent lower lobe opacity; effusion is rare.
 
 ### Halo vs reverse halo
@@ -349,6 +364,7 @@ Other viruses (CTC):
 Immunocompromised patients get the usual organisms plus opportunists.
 - A **focal** airspace opacity is still most likely **bacterial pneumonia** (pneumococcus). Consider **TB** if the CD4 is low.
 - **Multifocal** opacities have a wider differential: **Pneumocystis**, and opportunistic fungi such as **Cryptococcus** or **Aspergillus**.
+- A **chronic focal** opacity in AIDS → lymphoma or Kaposi. **Ground glass** → PCP; if PCP isn't offered and CD4 <100, think **CMV**. *(CTC p. 57)*
 
 ### AIDS by CD4 count
 <div class="tbl-cap"><b>Table 3.7</b></div>
@@ -386,6 +402,7 @@ The **most common fungal infection in AIDS**, usually with **CD4 <100**; lung in
 
 ### Bone marrow transplant
 Infections by time after transplant (CTC):
+- Pulmonary infection occurs in nearly **half** of marrow transplant recipients and is often cited as the leading cause of death. *(CTC p. 57)*
 
 <div class="tbl-cap"><b>Table 3.8</b></div>
 
@@ -396,7 +413,7 @@ Infections by time after transplant (CTC):
 | **Late (>90 days)** | **Bronchiolitis obliterans**, cryptogenic organizing pneumonia |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Chronic pulmonary graft-versus-host disease** (>100 days) shows as **bronchiolitis obliterans**: air trapping (mosaic attenuation on expiratory imaging).
+> **Chronic pulmonary graft-versus-host disease** (>100 days) shows as **bronchiolitis obliterans**: air trapping (mosaic attenuation on expiratory imaging). **Acute GVHD (20–100 days)** rarely involves the lung; it favors skin, liver, and GI tract. *(CTC p. 57)*
 
 ---
 

@@ -36,6 +36,7 @@ cssclasses: [textbook, sys-gi]
 > - [[#7. Colonic volvulus and pseudo-obstruction (CTC)|7. Colonic volvulus and pseudo-obstruction (CTC)]]
 > - [[#8. Colorectal carcinoma and other colon masses|8. Colorectal carcinoma and other colon masses]]
 > - [[#9. Polyposis syndromes|9. Polyposis syndromes]]
+> - [[#Core Review points|Core Review points]]
 > - [[#10. Practice cases|10. Practice cases]]
 
 ---
@@ -61,9 +62,9 @@ cssclasses: [textbook, sys-gi]
 > The sigmoid colon loses its mesentery and becomes the rectum at **S3**; about **15 cm** later, near the coccyx tip, the rectum becomes the anus. <span class="fig-src">Crack the Core, p. 301</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The sigmoid becomes the rectum at S3**, and the rectum is about 15 cm long. Retroperitoneal structures to know: duodenum (D2 and D3), pancreas (except the tail), ascending and descending colon, and the rectum.
+> **The sigmoid becomes the rectum at S3**, and the rectum is about 15 cm long. Retroperitoneal structures to know: duodenum (D2 and D3), pancreas (except the tail), ascending and descending colon, and the **proximal third** of the rectum *(corrected: CTC lists only the proximal third; the distal third is extraperitoneal)*.
 
-*Books differ slightly on the rectum: Core Radiology describes the upper and middle rectum as partly covered by peritoneum and the lower third as extraperitoneal (the standard teaching). Crack the Core simplifies this for multiple choice as "proximal third retroperitoneal, distal third extraperitoneal."*
+*Books differ slightly on the rectum: Core Radiology describes the upper and middle rectum as partly covered by peritoneum and the lower third as extraperitoneal. Crack the Core simplifies this for multiple choice as "proximal third retroperitoneal, distal third extraperitoneal."*
 
 ---
 
@@ -85,6 +86,9 @@ Causes: acute arterial thrombus or embolus, chronic arterial stenosis, low-flow 
 - The **rectum is almost never ischemic**: it has a **dual blood supply** (superior rectal from the IMA, plus middle and inferior rectal from the internal iliac), which form collaterals.
 - **CT: segmental wall thickening in a vascular distribution, sparing the rectum.**
 - Look for the source: aortic atherosclerosis, a **left atrial thrombus with atrial fibrillation** (embolic), or atherosclerosis of the mesenteric vessels (chronic stenosis).
+- **Griffiths point** is the single most common site of colonic ischemia; **Sudeck point** is the IMA–internal iliac watershed and is also very prone to ischemia *(CTC Vol 2 p. 327)*.
+- **Non-occlusive (low-flow) ischemia** favors the watershed zones (splenic flexure, rectosigmoid). Clinical clues: hypotension, blood loss, recent MI or major surgery, **cocaine/amphetamine** or **digitalis** vasospasm *(CTC Vol 2 p. 327)*.
+- Chronic mesenteric ischemia can be silent with good collaterals or symptomatic with one bad vessel if collaterals are poor *(CTC Vol 2 p. 326)*.
 
 <div class="tbl-cap"><b>Table 19.1</b></div>
 
@@ -103,6 +107,7 @@ Causes: acute arterial thrombus or embolus, chronic arterial stenosis, low-flow 
 Bacterial, mycobacterial, viral, fungal, and amebic infections overlap a lot. In general infectious colitis has **pericolonic stranding and ascites** on top of wall thickening.
 - **Right colon:** Yersinia, Salmonella, **TB**. TB likes the **ileocecal valve** and causes a desmoplastic reaction that mimics Crohn disease.
 - **Pancolitis:** E. coli, CMV, C. difficile.
+- Infections that favor the **terminal ileum: TB and Yersinia**; those that favor the duodenum/proximal small bowel: Giardia and Strongyloides *(CTC p. 299)*.
 
 ### Pseudomembranous colitis (C. difficile)
 Overgrowth of Clostridioides difficile, usually after **antibiotics** changed the gut flora. It also happens without antibiotics in hospitalized or nursing home patients and in transplant recipients.
@@ -122,7 +127,7 @@ Overgrowth of Clostridioides difficile, usually after **antibiotics** changed th
 ### Other infections from Crack the Core
 - **Amebiasis (Entamoeba histolytica):** bloody diarrhea, flask-shaped ulcers on endoscopy, liver abscess. Involves the cecum and ascending colon and **spares the terminal ileum**. Barium: a **coned cecum**. A cause of toxic megacolon.
 - **TB:** **involves the terminal ileum** and also cones the cecum, which gets pulled up out of the right lower quadrant by scarring.
-- **CMV:** immunosuppressed patients; **deep ulcers that can perforate**.
+- **CMV:** immunosuppressed patients; **deep ulcers that can perforate**. Histology trivia: **Cowdry type A** intranuclear inclusions *(CTC p. 299)*.
 - **Typhlitis** is covered below.
 
 > [!figure] Figure 19.5
@@ -140,13 +145,14 @@ Overgrowth of Clostridioides difficile, usually after **antibiotics** changed th
 
 An idiopathic inflammatory bowel disease that **starts in the rectum and spreads proximally without skips**. The rectum can look normal if the patient was treated with **steroid enemas**. UC never goes past the cecum, but **backwash ileitis** (reflux of inflammation into a wide-open terminal ileum) can mimic Crohn disease.
 
-**Associations:** **primary sclerosing cholangitis**, cholangiocarcinoma, and **colon cancer**. Outside the abdomen: symmetric bilateral **sacroiliitis**, iritis, erythema nodosum, pyoderma gangrenosum.
+**Associations:** **primary sclerosing cholangitis**, cholangiocarcinoma, and **colon cancer**. Slight **male** predominance; terminal ileum involved in **5–10%** (backwash); the arthritis resembles ankylosing spondylitis *(CTC p. 296)*. Outside the abdomen: symmetric bilateral **sacroiliitis**, iritis, erythema nodosum, pyoderma gangrenosum.
 
 **Imaging:**
 - Circumferential wall thickening with a **granular mucosa**, best seen on barium enema.
 - **Pseudopolyps** in acute flares: islands of spared mucosa among ulcerated mucosa.
 - **Collar-button ulcers**: nonspecific; ulcers undermined by submucosal spread.
 - **Chronic:** a **featureless (ahaustral), shortened "lead pipe" colon**, and **submucosal fat** in the wall.
+- **Filiform polyps** = long, worm-like **post-inflammatory** polyps *(CTC p. 295)*.
 
 > [!figure|panels] Figure 19.6
 > ![[CR p216 fig1.jpg|520]] ![[CR p216 fig2.jpg|520]]
@@ -184,7 +190,7 @@ An idiopathic inflammatory bowel disease that **starts in the rectum and spreads
 A severe complication of UC (less often Crohn or C. diff) in which inflammation goes through the muscle layer. **Colon >6 cm** with an adynamic ileus. It can perforate, so **colonoscopy and barium enema are contraindicated**.
 
 > [!pearl|margin] Pearl · Crack the Core
-> Toxic megacolon dilates the **transverse colon on an upright film**. You see **loss of haustra and pseudopolyps**; normal haustra argue against it. **Peritonitis can happen even without perforation.**
+> Toxic megacolon dilates the **transverse colon on an upright film** (the right and left colon on a supine film *(CTC p. 297)*). You see **loss of haustra and pseudopolyps**; normal haustra argue against it. **Peritonitis can happen even without perforation.**
 
 **Behçet disease** (CTC) can also mimic Crohn: oral and genital ulcers, ileocecal disease, and **pulmonary artery aneurysms**.
 
@@ -215,6 +221,8 @@ Inflammation from **pressure of impacted stool** on the colon or rectal wall. It
 ### Diversion colitis and other rarities
 - **Diversion colitis / pouchitis:** inflammation in a surgically bypassed loop that no longer carries stool, classically in patients with prior IBD.
 - **Colitis cystica:** cystic dilation of mucous glands; **superficial** (small cysts through the whole colon) or **profunda** (larger cysts in the rectum and pelvic colon).
+  - Superficial type associations: vitamin deficiency, **tropical sprue**, terminal leukemia, uremia, thyrotoxicosis, mercury poisoning *(CTC p. 298)*.
+- **Gossypiboma:** retained surgical sponge/cotton that provokes inflammation; an **abscess mimic** *(CTC p. 298)*.
 - **Rectal cavernous hemangioma:** many **phleboliths** in the pelvis; associated with **Klippel-Trenaunay-Weber** and **blue rubber bleb nevus** syndromes.
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -282,7 +290,7 @@ A benign mimic of diverticulitis: a normal fatty appendage on the colon **twists
 | Usual side | Left (sigmoid) | Left more than right |
 | Treatment | Antibiotics; drain abscess | **NSAIDs**; self-limited |
 
-Omental infarct, the other fat-centered mimic, is in [[GI - Mesentery, peritoneum, and omentum]].
+Omental infarct, the other fat-centered mimic, is in [[GI - Mesentery, peritoneum, and omentum]]. Compared with epiploic appendagitis it is **bigger**, oval with central low density, and usually **right-sided**; both are self-limited *(CTC p. 297)*.
 
 ---
 
@@ -307,6 +315,8 @@ Omental infarct, the other fat-centered mimic, is in [[GI - Mesentery, peritoneu
 
 **Colonic pseudo-obstruction (Ogilvie syndrome):** marked diffuse dilation of the colon **without a transition point**, in very sick or nursing home patients. It can persist or progress to necrosis and perforation.
 
+*Books differ: CTC p. 298 describes no discrete transition point; the Core Review says the dilation usually stops at an apparent transition at the **splenic flexure**, sometimes more distal or absent* ([[GI - Large bowel - Questions#Question 12|CR Q 12]]).
+
 <div class="tbl-cap"><b>Table 19.4</b></div>
 
 | | Sigmoid volvulus | Cecal volvulus | Ogilvie syndrome |
@@ -326,7 +336,7 @@ Omental infarct, the other fat-centered mimic, is in [[GI - Mesentery, peritoneu
 *Core Rad p. 220 · CTC pp. 300–301*
 
 ### Colorectal carcinoma
-About **98% are adenocarcinoma**. It is the **most common GI malignancy** and the second most common cancer diagnosed in adults, mostly in older adults with a slight male predominance. Most arise in the **rectosigmoid**, but they can occur anywhere from cecum to rectum. Rare subtypes: mucinous carcinoma and neuroendocrine carcinoma.
+About **98% are adenocarcinoma**. It is the **most common GI malignancy** and the second most common cancer diagnosed in adults *(Core Radiology; the Core Review calls it the third most common cancer and the second leading cause of cancer death, and CTC p. 300 calls it the #2 cause of cancer death)*, mostly in older adults with a slight male predominance. Most arise in the **rectosigmoid**, but they can occur anywhere from cecum to rectum. Rare subtypes: mucinous carcinoma and neuroendocrine carcinoma.
 
 - **Risk factors:** IBD, low-fiber/high-fat diet, obesity, prior radiation, family history.
 - **Syndromes:** FAP and its variants (Gardner, Turcot), Peutz-Jeghers, HNPCC (Lynch).
@@ -346,7 +356,7 @@ About **98% are adenocarcinoma**. It is the **most common GI malignancy** and th
 > Apple core lesion on barium enema: a short circumferential narrowing with shouldered, overhanging edges, the classic look of colon cancer. <span class="fig-src">Crack the Core, p. 300</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Right-sided cancers bleed** (anemia); **left-sided cancers obstruct.** **Colocolic intussusception in an adult = malignancy until proven otherwise.** Colon cancer spreads to the **liver** (T1 dark, mildly T2 bright, sometimes target-like).
+> **Right-sided cancers bleed** (anemia); **left-sided cancers obstruct.** **Colocolic intussusception in an adult = malignancy until proven otherwise.** Colon cancer spreads to the **liver** (T1 dark, mildly T2 bright "evil grey," heterogeneous, non-progressive enhancement, sometimes target-like *(CTC p. 300)*).
 
 ### Rectal cancer
 - Nearly always (98%) adenocarcinoma. **Squamous cell = anal origin, HPV.**
@@ -377,7 +387,7 @@ About **98% are adenocarcinoma**. It is the **most common GI malignancy** and th
 ### Familial adenomatous polyposis (FAP)
 Autosomal dominant. **Innumerable adenomatous polyps** in the colon (and to a lesser degree the small bowel). **Colon cancer risk is 100%**, at an average age of 39, so **prophylactic colectomy** is standard. The stomach also has polyps, but these are not premalignant.
 
-*Core Radiology calls the gastric polyps hyperplastic. Most standard sources describe them as fundic gland polyps (low malignant potential); the duodenal and periampullary adenomas are the premalignant upper GI lesions in FAP.*
+*Books differ: Core Radiology calls the gastric polyps hyperplastic; the GI Core Review (stomach) says FAP gastric polyps are **fundic gland polyps** (seen in up to 84% of FAP patients), multiple and at a young age, with very low malignant risk.* ([[GI - Stomach - Questions#Question 4|Stomach CR Q 4]])
 
 > [!figure] Figure 19.20
 > ![[CR p221 fig1.jpg|520]]
@@ -386,16 +396,21 @@ Autosomal dominant. **Innumerable adenomatous polyps** in the colon (and to a le
 
 **Variants:**
 - **Gardner syndrome:** colon polyps plus **Desmoid tumors, Osteomas, Papillary thyroid cancer, Epidermoid cysts**. Mnemonic: **DOPE Gardner**.
+  - **"Desmoid tumors + bowel polyps" = Gardner** *(CTC Vol 2 p. 564)*. Increased **ampullary carcinoma** risk *(CTC p. 343)*.
 - **Turcot syndrome:** colon polyps plus **CNS tumors** (gliomas, medulloblastomas). Mnemonic: **TURbans go over your head**.
+  - CTC lists **GBM and medulloblastoma**; "brain tumors + bowel polyps" = Turcot *(CTC Vol 2 pp. 211, 564)*.
 
 ### HNPCC (Lynch syndrome)
 Autosomal dominant **DNA mismatch repair** defect (microsatellite instability). Polyps are **adenomatous**, and colon cancer risk is lower than in FAP. Other cancers: **endometrial**, gastric, small bowel, liver, and biliary.
+- **30–50× endometrial cancer risk** *(CTC Vol 2 p. 575)*; also a hereditary syndrome for **pancreatic adenocarcinoma** *(CTC p. 343)*.
 
 ### Peutz-Jeghers syndrome
 Autosomal dominant. Multiple **hamartomatous, pedunculated polyps, mostly in the small bowel**, which act as **lead points for intussusception**. **Blue-brown pigmented spots on the lips and gums.** Increased risk of gynecologic, gastric, duodenal, and colon cancers.
+- Also linked to **pancreatic adenocarcinoma** *(CTC p. 343)* and a subtype of **Sertoli cell testicular tumor** (bilateral, calcified; "Peutz-Jeghers lips + bilateral scrotal masses") *(CTC p. 235)*.
 
 ### Cowden syndrome
 Autosomal dominant hamartomatous polyps, mostly in the **skin and mucous membranes**, also the GI tract. Increased risk of **thyroid (usually follicular)**, breast, uterine, skin, and oral cancers.
+- **"Breast cancer + bowel hamartomas" = Cowden.** Brain association: **Lhermitte-Duclos** (dysplastic cerebellar gangliocytoma, "tiger stripe" cerebellar mass) → get a mammogram *(CTC Vol 2 pp. 211, 564)*.
 
 ### Cronkhite-Canada syndrome
 The **only non-inherited** syndrome on this list. Hamartomatous polyps throughout the GI tract, with skin **hyperpigmentation, alopecia, and nail dystrophy (onychodystrophy)**.
@@ -411,6 +426,63 @@ The **only non-inherited** syndrome on this list. Hamartomatous polyps throughou
 | **Peutz-Jeghers** | AD | **Hamartomatous**, pedunculated | **Small bowel** | **Lip and gum pigmentation**, intussusception, gyn cancers |
 | **Cowden** | AD | Hamartomatous | Skin, mucosa, GI | **Follicular thyroid**, breast, uterine cancer |
 | **Cronkhite-Canada** | **Not inherited** | Hamartomatous | Whole GI tract | Alopecia, nail dystrophy, pigmentation |
+
+---
+
+## Core Review points
+### Diverticular disease
+- Uncomplicated diverticulitis → outpatient oral antibiotics; colonoscopy relatively contraindicated acutely (perforation risk) ([[GI - Large bowel - Questions#Question 1|CR Q 1]])
+- Colovesical fistula: diverticulitis most common, then colorectal cancer, Crohn; usually at the bladder dome ([[GI - Large bowel - Questions#Question 16|CR Q 16]])
+- Diverticular bleeding usually stops spontaneously → supportive care if stable ([[GI - Large bowel - Questions#Question 19|CR Q 19]])
+- Giant sigmoid diverticulum: gas-filled sac off the sigmoid, usually an inflammatory pseudodiverticulum ([[GI - Large bowel - Questions#Question 23|CR Q 23]])
+
+- Epiploic appendagitis (afebrile, normal WBC) → analgesics and outpatient observation, no antibiotics ([[GI - Large bowel - Questions#Question 21|CR Q 21]])
+
+### Ischemic colitis
+- Short smooth splenic flexure stricture = ischemic; Griffiths point is absent in ~40% ([[GI - Large bowel - Questions#Question 3|CR Q 3]])
+- Long IMA-territory segment in elderly patient after arrhythmia/cardioversion → embolic ischemia ([[GI - Large bowel - Questions#Question 24|CR Q 24]])
+
+### Infectious colitis
+- C. difficile: gram-positive anaerobe, toxin B drives symptoms; rectum involved in 90–95% ([[GI - Large bowel - Questions#Question 7|CR Q 7]])
+- Right-sided: TB, amebiasis, Salmonella; left-sided: Shigella, LGV; diffuse: CMV, E. coli ([[GI - Large bowel - Questions#Question 27|CR Q 27]])
+- Neutropenic colitis is managed conservatively, even with pneumatosis ([[GI - Large bowel - Questions#Question 30|CR Q 30]])
+- Young patient with bloody diarrhea and colitis → stool cultures, empiric antibiotics before IBD steroids ([[GI - Large bowel - Questions#Question 38|CR Q 38]])
+
+### Inflammatory bowel disease
+- Collar-button ulcers = advanced UC; cobblestoning, rose-thorn ulcers, comb sign, fistulas = Crohn; fat halo = chronic IBD ([[GI - Large bowel - Questions#Question 31|CR Q 31]])
+- Filiform post-inflammatory polyps on smooth inactive mucosa differ from pseudopolyps between ulcers ([[GI - Large bowel - Questions#Question 32|CR Q 32]])
+- Toxic megacolon also from C. diff, amebiasis, shigellosis; surgery if medical therapy fails ([[GI - Large bowel - Questions#Question 34|CR Q 34]])
+
+### Obstruction, volvulus, and pseudo-obstruction
+- Neoplasm causes ~60% of colonic obstruction; water-soluble enema separates true from pseudo-obstruction ([[GI - Large bowel - Questions#Question 25|CR Q 25]])
+- Competent ileocecal valve → closed loop; cecum perforates first (Laplace), risk rising beyond ~10 cm ([[GI - Large bowel - Questions#Question 26|CR Q 26]])
+- Normal right colon on CT excludes cecal volvulus ([[GI - Large bowel - Questions#Question 5|CR Q 5]])
+- Stable sigmoid volvulus → endoscopic reduction; peritonitis or ischemia → surgery ([[GI - Large bowel - Questions#Question 15|CR Q 15]])
+- Cecal volvulus → surgery (often necrotic); no endoscopic or enema reduction ([[GI - Large bowel - Questions#Question 17|CR Q 17]])
+- Ogilvie: debilitated inpatient, proximal colon and cecum dilated without obstruction ([[GI - Large bowel - Questions#Question 12|CR Q 12]])
+- Ogilvie treatment: colonoscopic decompression or neostigmine; never barium ([[GI - Large bowel - Questions#Question 13|CR Q 13]])
+- Chronic pseudo-obstruction: recurrent dilation to the rectum, fewer ganglion cells; decompress if cecum >12 cm ([[GI - Large bowel - Questions#Question 14|CR Q 14]])
+
+### Pneumatosis
+- Asymptomatic pneumatosis with benign cause (steroids, endoscopy, CT colonography) → no further workup ([[GI - Large bowel - Questions#Question 6|CR Q 6]])
+- Pseudopneumatosis appears only where bowel abuts stool; widen the window ([[GI - Large bowel - Questions#Question 36|CR Q 36]])
+
+### Polyps, colorectal cancer, and CT colonography
+- Polyp cancer risk: <1 cm <1%, 1–2 cm ~10%, >2 cm >25% ([[GI - Large bowel - Questions#Question 8|CR Q 8]])
+- Pedunculated polyp >1 cm → snare polypectomy (not biopsy); evaluate whole colon for synchronous lesions ([[GI - Large bowel - Questions#Question 4|CR Q 4]])
+- After incomplete colonoscopy → CT colonography; annular mass = C-RADS C4 ([[GI - Large bowel - Questions#Question 9|CR Q 9]])
+- Rectal T3 on T2 MRI: dark muscularis lost with nodular or broad extension into fat ([[GI - Large bowel - Questions#Question 10|CR Q 10]])
+- Low rectal cancer drains to systemic veins → isolated lung metastases ([[GI - Large bowel - Questions#Question 11|CR Q 11]])
+- Annular rectosigmoid "cancer" with normal mucosa in a young woman → pelvic MRI with T1 fat-sat for endometriosis ([[GI - Large bowel - Questions#Question 28|CR Q 28]])
+- Colorectal lymphoma: cecum/terminal ileum, bulky but rarely obstructs ([[GI - Large bowel - Questions#Question 39|CR Q 39]])
+
+### Intussusception
+- Adult intussusception has a lead point in 70–90% (e.g., Peutz-Jeghers hamartoma) ([[GI - Large bowel - Questions#Question 29|CR Q 29]])
+
+### Polyposis and hereditary syndromes
+- Lynch is the most common hereditary CRC syndrome; endometrial cancer is the top extracolonic tumor ([[GI - Large bowel - Questions#Question 33|CR Q 33]])
+- Osteomas, dental anomalies, epidermoid cysts, desmoids → Gardner → colonoscopy ([[GI - Large bowel - Questions#Question 35|CR Q 35]])
+- APC = FAP/Gardner; PTEN = Cowden; STK11 = Peutz-Jeghers ([[GI - Large bowel - Questions#Question 37|CR Q 37]])
 
 ---
 

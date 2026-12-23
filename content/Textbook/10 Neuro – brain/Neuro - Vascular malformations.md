@@ -62,7 +62,7 @@ First: **does it shunt arterial blood directly into veins?**
 *Core Rad pp. 686–687 · CTC pp. 231–232*
 
 ### What it is
-An **AVM is a congenital high-flow malformation** in which arteries connect directly to veins with **no capillary bed in between**. It is **intra-axial**, and **85% are supratentorial**.
+An **AVM is a congenital high-flow malformation** in which arteries connect directly to veins with **no capillary bed in between**. It is **intra-axial**, and **85% are supratentorial**. It is the **most common high-flow malformation** *(CTC p. 232)*.
 
 **Presentation:** **seizures or hemorrhage**. The bleed is usually **parenchymal**, rarely subarachnoid. Aneurysms on the **feeding arteries** or **inside the nidus** are common and raise the bleeding risk.
 
@@ -119,7 +119,7 @@ The **Spetzler-Martin scale** grades **surgical risk** using three things: **siz
 *Core Rad p. 687 · CTC pp. 228, 232, 276; Vol 1 p. 131*
 
 ### Dural arteriovenous fistula (dAVF)
-A complex group of high-flow lesions with **shunts between meningeal arterioles and dural venules**, usually in the wall of a dural sinus. Unlike AVMs there is **no nidus**, and they are **acquired**, not congenital.
+A complex group of high-flow lesions with **shunts between meningeal arterioles and dural venules**, usually in the wall of a dural sinus. *(CTC notes the flow rate is variable, high or low.)* Unlike AVMs there is **no nidus**, and they are **acquired**, not congenital.
 
 **The key prognostic feature is cortical venous drainage.** The **Cognard classification** grades lesions by how the fistula drains, with bleeding risk rising at each step:
 
@@ -144,7 +144,7 @@ A complex group of high-flow lesions with **shunts between meningeal arterioles 
 A subtype of dAVF. It is **often traumatic**, creating a fistula between the **cavernous ICA and the cavernous sinus**. Arterialized flow backs up into the **superior ophthalmic vein**, which enlarges, and the cavernous sinus bulges. Symptoms are ocular: **proptosis** and **cranial nerve palsies**.
 
 > [!pearl] Pearl · Crack the Core
-> **CCF has two types.** **Direct:** traumatic, a hole between the cavernous ICA and the sinus. **Indirect:** spontaneous, classically in a **postmenopausal woman**, a dural shunt from ECA meningeal branches into the cavernous sinus. Buzzword: **pulsatile exophthalmos** with an **enlarged superior ophthalmic vein**.
+> **CCF has two types.** **Direct:** traumatic, a hole between the cavernous ICA and the sinus. **Indirect:** spontaneous, classically in a **postmenopausal woman**, a dural shunt from ECA meningeal branches into the cavernous sinus. Buzzword: **pulsatile exophthalmos** with an **enlarged superior ophthalmic vein**. Pulsatile exophthalmos is also a buzzword for **NF1 sphenoid wing dysplasia** *(CTC p. 276)*.
 
 ### Vein of Galen malformation
 A malformation made of **arteriovenous fistulas from thalamoperforator (choroidal) branches into the deep venous system**. The huge midline "vein of Galen" is actually an enlarged **median prosencephalic vein**, an embryonic precursor.
@@ -257,6 +257,14 @@ An **asymptomatic** lesion of **dilated capillaries with normal brain in between
 | Enhancement | None (or very delayed) | **Faint, brush-like** | Solid or ring |
 | Mass effect | Minimal (unless bled) | **None** | Yes |
 | Bleeds | Small risk, ooze | Usually not | Depends |
+
+---
+
+## Core Review points
+
+### AVM associations
+- AVM is the **most common cause of intracranial hemorrhage in young patients**; syndromic links are **HHT (Osler-Weber-Rendu)** and **Wyburn-Mason**. ([[Neuro - Vascular malformations - Questions#Question 2|CR Q 2]])
+- **HHT:** autosomal dominant; **nasal mucosa** is most often involved (recurrent epistaxis); look for **brain and pulmonary AVMs**. ([[Neuro - Vascular malformations - Questions#Question 4|CR Q 4]], [[Neuro - Vascular malformations - Questions#Question 5|CR Q 5]])
 
 ---
 

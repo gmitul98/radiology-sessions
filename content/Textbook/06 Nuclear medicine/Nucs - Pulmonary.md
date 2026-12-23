@@ -68,7 +68,8 @@ The V/Q scan gives two tracers: one for **ventilation** and one for **perfusion*
 
 ### Xenon-133 (ventilation)
 - **Inhaled gas; physical half-life 5.3 days**, **81 keV gamma** plus beta emission. **Critical organ: the trachea.** Biologic half-life is very short (~30 s) because it is exhaled, so the dose is low despite **10–20 mCi**.
-- **Imaged posteriorly** to avoid breast attenuation of the low-energy photons. Usually only one view.
+- **Imaged posteriorly** to avoid breast attenuation of the low-energy photons. Usually only one view (a dual-head camera can add anterior) *(CTC p. 508)*.
+- **Wash-in** is a single maximal inspiration and breath-hold; **equilibrium** is rebreathing the xenon-air mix; **washout** is breathing room air *(CTC p. 508)*.
 - **Wash-in, equilibrium, and washout** phases. **Persistent activity on washout = air trapping (COPD).**
 - Needs a **cooperative patient** breathing on a closed spirometer for minutes. Exhaled gas goes to an **exhaust or charcoal trap**, and the room must be at **negative pressure**.
 - **Fat soluble**, so it accumulates in the liver, especially a **fatty liver**.
@@ -82,6 +83,7 @@ The V/Q scan gives two tracers: one for **ventilation** and one for **perfusion*
 ### Tc-99m DTPA aerosol (ventilation)
 - A **Tc-labeled aerosol**. **No wash-in/washout dynamics.** Particles stay ~**45–60 min** (only ~**20 min in smokers**, whose alveolar membranes are leakier). About **30 mCi** in the nebulizer (only a small fraction is delivered).
 - **Advantages over xenon:** **multiple projections**, little patient cooperation, **no exhaust system**, **portable**, can go through a **ventilator**.
+- *CTC instead stresses that DTPA aerosol needs cooperation (several minutes through a mouthpiece with a nose clip) and, like xenon, should be done before perfusion (CTC p. 508).*
 - **Swallowed activity** shows in the esophagus and stomach; **central airway clumping** in COPD.
 
 > [!pearl] Pearl · Crack the Core
@@ -186,9 +188,10 @@ A V/Q scan is read against a **same-day chest radiograph**. Defects are describe
 
 ### Gallium-67 basics
 - The body treats **Ga³⁺ like Fe³⁺**: it binds **transferrin and lactoferrin** and collects in **inflammation, infection, and rapidly dividing tumor**. Very nonspecific. Unlike In-111 WBCs, it can still bind neutrophil membranes after the cells die, which helps in **chronic infection**.
-- **Cyclotron produced**, electron capture, **half-life ~78 hours**. Photopeaks **93 (40%), 184 (20%), 300 (17%), 393 keV (5%)**.
+- **Cyclotron produced** (zinc target), given as **gallium citrate**; electron capture, **half-life ~78 hours**. Photopeaks **93 (40%), 184 (20%), 300 (17%), 393 keV (5%)**.
 - Images are usually **not taken before 24 hours** (background too high). **Critical organ: the colon.**
-- **Normal distribution:** **liver (highest)**, **bone marrow** ("poor man's bone scan"), spleen, **salivary and lacrimal glands**, breasts (especially lactating), kidneys/bladder in the first 24 h, faint lungs before 24 h, **bowel after 24 h**; growth plates and thymus in children.
+- **Normal distribution:** **liver (highest)**, **bone marrow** ("poor man's bone scan"), spleen, **salivary and lacrimal glands**, breasts (especially lactating), kidneys/bladder in the first 24 h (CTC: faintly up to 72 h), faint lungs before 24 h, **bowel after 24 h**; growth plates and thymus in children.
+- **"Poor man's bone scan":** gallium goes to cortex and marrow, so degenerative change, fractures and growth plates are hot as on MDP *(CTC p. 511)*.
 
 > [!figure] Figure 52.2
 > ![[CTC1 p511 d1.jpg|520]]

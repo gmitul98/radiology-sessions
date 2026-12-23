@@ -70,7 +70,7 @@ Head measurements are taken on an axial image at the level of the **thalami and 
 > **The BPD is fooled by head shape:** a round (brachycephalic) head gives a falsely large BPD and a long, narrow (dolichocephalic) head a falsely small one. The HC is less affected, which is why it is preferred when the head is oddly shaped.
 
 ### Abdomen measurements
-The abdomen is measured skin to skin (AP and transverse) at the level of the **junction of the umbilical vein and the left portal vein, with the stomach in view**. The abdomen should look round (AP and transverse within 1 cm of each other) with the skin seen all the way around. Angling the AP axis about **45°** keeps spine shadowing out of the way. The abdominal circumference does **not** include the subcutaneous soft tissues.
+The abdomen is measured skin to skin (AP and transverse) at the level of the **junction of the umbilical vein and the left portal vein, with the stomach in view**. The abdomen should look round (AP and transverse within 1 cm of each other) with the skin seen all the way around. Angling the AP axis about **45°** keeps spine shadowing out of the way. Calipers go on the **outer skin edge** *(CTC's table says the AC excludes subcutaneous tissue; Core Rad and standard practice measure skin to skin)*.
 
 > [!figure] Figure 34.2
 > ![[CR p340 fig1.jpg|520]]
@@ -117,7 +117,7 @@ A small fetus with **normal Doppler** is often just constitutionally small. A sm
 - **Umbilical artery:** resistance falls as the pregnancy goes on, so the S/D ratio drops (roughly 2–3 at 32 weeks, and it should not be above 3 at 34 weeks). A high S/D ratio (pre-eclampsia, IUGR) is bad; **absent or reversed diastolic flow is much worse** (see also [[#4. Umbilical cord]]).
 - **Middle cerebral artery:** normally a **high-resistance** waveform. When the fetus is hypoxic it dilates its cerebral vessels (the **brain-sparing reflex**), so MCA diastolic flow **rises**. Measure in the proximal third of the vessel.
 - **Cerebroplacental ratio** (MCA vs umbilical artery pulsatility) should be **>1**. High MCA diastolic flow plus low umbilical diastolic flow predicts a poor outcome.
-- **Fetal anemia** (alloimmunization, parvovirus): the **MCA peak systolic velocity rises**, often before hydrops appears.
+- **Fetal anemia** (alloimmunization, parvovirus): the **MCA peak systolic velocity rises**, often before hydrops appears; the liver and spleen may also enlarge *(CTC p. 451)*.
 
 > [!figure] Figure 34.4
 > ![[CTC1 p452 d1.jpg|520]]
@@ -180,7 +180,7 @@ Don't confuse the nuchal fold with the **nuchal translucency**, which is measure
 | Abnormal | **≥3 mm** | **≥6 mm** |
 | Meaning | Aneuploidy risk, paired with free β-hCG and PAPP-A | Most specific single marker for trisomy 21; also Turner |
 
-*Crack the Core gives 9–12 weeks for nuchal translucency; Core Radiology and standard screening use 11–14 weeks.*
+*Crack the Core gives 9–12 weeks for nuchal translucency; Core Radiology uses 11–14 weeks.*
 
 ---
 
@@ -237,7 +237,7 @@ More than half are **idiopathic** with a normal fetus. The rest:
 
 ### Cervical shortening
 A **short cervix is a risk factor for preterm delivery**. Measure it transvaginally whenever there is any doubt.
-- **Core Radiology: cervical length <3 cm is abnormal.** *Crack the Core calls the cervix "short" at <2.5 cm, which is the cutoff most often used clinically.*
+- **Core Radiology: cervical length <3 cm is abnormal.** *Crack the Core calls the cervix "short" at <2.5 cm.*
 - **Pitfall:** a full maternal bladder or a uterine contraction can make the cervix look **falsely long**.
 - **Funneling** (the internal os opening up) is an ancillary sign. Mnemonic **"Trust Your Vaginal Ultrasound"**: the canal goes from a normal **T** shape to **Y**, then **V**, then **U** as funneling progresses.
 - **Treatment:** before viability (24 weeks) a **cerclage**; after 24 weeks usually conservative (bedrest), because any procedure risks rupturing the membranes.
@@ -357,6 +357,7 @@ Shape variants:
 - Risk factors: **maternal hypertension, drug use (cocaine), trauma**, and sudden decompression of an overdistended uterus (e.g., large-volume amniocentesis).
 - **A normal ultrasound does not exclude abruption.** When seen, the hematoma is **subchorionic (most common), retroplacental, or preplacental**.
 - **Acute** hematoma is nearly **isoechoic to placenta** and easy to miss; cine loops help. **Chronic** hematoma is **hypoechoic**. Neither has Doppler flow.
+- CTC counts a subchorionic hemorrhage as a **marginal abruption**; the **retroplacental** type (anechoic or mixed collection under the placenta) is the dangerous one *(CTC p. 457)*.
 
 > [!figure] Figure 34.16
 > ![[CR p345 fig1.jpg|520]]
@@ -408,7 +409,7 @@ Abnormally deep attachment of the placenta into the myometrium, with a high risk
 > **Prior C-section + placenta previa = accreta until proven otherwise.** The Latin prefixes give the depth: **ad = to, in = into, per = through**.
 
 ### Chorioangioma
-The **most common benign tumor of the placenta** (a vascular hamartoma). A **hypoechoic, round placental mass, often near the cord insertion**, with cystic areas and **low-resistance flow pulsing at the fetal heart rate** (it is perfused by the fetus). Most are small and harmless. Large (>4 cm) or multiple ones act as a shunt and are associated with **polyhydramnios, hydrops (high-output failure), fetal anemia, IUGR, anomalies, and fetal death**.
+The **most common benign tumor of the placenta** (a vascular hamartoma). A **hypoechoic, round placental mass, often near the cord insertion**, with cystic areas and **low-resistance flow pulsing at the fetal heart rate** (it is perfused by the fetus). Most are small and harmless. Large (>4 cm) or multiple ones (**chorioangiomatosis**, which can also sequester platelets, CTC p. 458) act as a shunt and are associated with **polyhydramnios, hydrops (high-output failure), fetal anemia, IUGR, anomalies, and fetal death**.
 
 <div class="tbl-cap"><b>Table 34.8</b></div>
 
@@ -583,12 +584,12 @@ The differential includes two lesions with an **excellent prognosis when isolate
 > (Vol 2) Midsagittal drawings of the posterior fossa cyst spectrum, from least to most severe: mega cisterna magna (normal vermis), Blake pouch cyst (normal vermis, cyst behind it), vermian hypoplasia ("variant"), and classic Dandy-Walker (hypoplastic, rotated vermis, big fourth ventricle, high torcula). <span class="fig-src">Crack the Core, p. 156</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Don't diagnose vermian hypoplasia or Dandy-Walker before about 18 weeks**, because the vermis hasn't finished forming. In the first trimester the normal **cystic rhombencephalon** (6–8 weeks) is a classic Dandy-Walker distractor. A **cisterna magna >10 mm** is too big (think Dandy-Walker spectrum); too small suggests Chiari II.
+> **Don't diagnose vermian hypoplasia or Dandy-Walker before about 18 weeks**, because the vermis hasn't finished forming. In the first trimester the normal **cystic rhombencephalon** (6–8 weeks) is a classic Dandy-Walker distractor. A **cisterna magna >11 mm** (CTC normal 2–11 mm) is too big (think Dandy-Walker spectrum); too small suggests Chiari II. *(corrected from >10 mm to match CTC p. 454)*
 
 ### Chiari II and myelomeningocele
 **Chiari II = a small posterior fossa + an open neural tube defect**, by far most often a **lumbar myelomeningocele** (meninges plus neural tissue). CSF leaks out of the spinal defect, the ventricles are under-distended, and the hindbrain sags downward into the foramen magnum.
 - **Banana sign:** the cerebellar hemispheres are wrapped tightly around the brainstem in a small posterior fossa. **Very specific for Chiari II.**
-- **Lemon sign:** the frontal bones are flattened or scalloped. **Not specific** (also seen with Dandy-Walker, encephaloceles, and some normal fetuses).
+- **Lemon sign:** the frontal bones are flattened or scalloped. **Not specific** (also seen with Dandy-Walker, encephaloceles, absent corpus callosum *(CTC p. 462)*, and some normal fetuses).
 - The spinal defect can be hard to see, but **if the brain shows these signs, assume a myelomeningocele is present** and look hard for it.
 
 > [!figure] Figure 34.29
@@ -711,7 +712,7 @@ A dilated **vein of Galen (median prosencephalic vein) in the pineal region**, f
 Incomplete closure of the neural tube. A defect of the posterior neural arch is **spina bifida**. Through it can protrude a **meningocele** (meninges only) or a **myelomeningocele** (meninges and neural tissue, which is more common). Most are **lumbar**, then cervical. Imaging shows a **cystic mass at the midline back, splayed posterior elements, and a skin defect**. The level matters for counseling. Look at the brain for Chiari II (above).
 
 ### Sacrococcygeal teratoma
-A **germ cell tumor arising from the sacrum/coccyx**, usually a large **mixed solid and cystic** mass. It is the **most common tumor of the fetus and newborn** (CTC) and is usually benign (~80%). It is very vascular and can cause **high-output heart failure and hydrops**, as well as dystocia and hemorrhage. Masses can be mostly external, mostly internal (pelvic), or both.
+A **germ cell tumor arising from the sacrum/coccyx**, usually a large **mixed solid and cystic** mass. It is the **most common tumor of the fetus and newborn** (CTC) and is usually benign (~80%). It is very vascular and can cause **high-output heart failure and hydrops**, as well as dystocia and hemorrhage. Masses can be mostly external, mostly internal (pelvic), or both. Mass effect can cause **hip dislocation** and **incontinence** (nerve compression); tumors found in **older infants** are more often malignant *(CTC p. 466)*.
 
 > [!figure] Figure 34.39
 > ![[CR p353 fig1.jpg|520]]
@@ -780,7 +781,7 @@ The fetal lungs are normally **homogeneous and similar in echogenicity to the li
 ### Congenital diaphragmatic hernia (CDH)
 Abdominal contents (most often bowel) herniate into the chest through a diaphragmatic defect. **CDH is the most common fetal chest mass.**
 - **Bochdalek hernia:** **posterior and left** ("**B**ochdalek = **b**ack to the left"), by far the most common. The heart is pushed to the **right**.
-- **Morgagni hernia:** **anterior**, more often on the right, with the **liver** the usual herniated organ. *Core Radiology describes a right-sided CDH as a Morgagni hernia; in standard teaching Morgagni means anterior and medial, and Bochdalek hernias can also be right-sided.*
+- **Morgagni hernia:** **anterior**, more often on the right, with the **liver** the usual herniated organ. *(corrected) Core Radiology calls a right-sided CDH a Morgagni hernia; Morgagni is defined by its anterior (retrosternal) location, and right-sided posterior defects are still Bochdalek.*
 - **Two classic signs:** a **cystic mass in the chest** (stomach or bowel) and **no stomach below the diaphragm**.
 - Most are isolated, but a sizable minority have other anomalies, most often **congenital heart disease**.
 - Complications: **pulmonary hypoplasia** (the main cause of death), bowel obstruction with **polyhydramnios**, and IVC compression causing ascites.
@@ -1132,6 +1133,7 @@ A short femur is a soft marker for Down syndrome and, when severe, suggests a **
 Abnormal **type I collagen** → brittle bones with multiple fractures. Several types; **type 2 is lethal** and can be diagnosed in the **second trimester**. Types 1, 3, and 4 usually aren't seen until the third trimester.
 - **Severe long-bone shortening** (>3 SD below the mean), **"wrinkled" or crumpled long bones and ribs** from many fractures, a small chest.
 - **Decreased mineralization**: the skull is so poorly mineralized that the **whole brain, even the near field, is unusually easy to see**, and the skull may compress under the transducer.
+- Other OI clues: **fibula longer than tibia**, wormian bones, blue sclerae *(CTC p. 246)*.
 
 > [!figure] Figure 34.61
 > ![[CR p364 fig3.jpg|520]]
@@ -1145,6 +1147,7 @@ The **most common lethal skeletal dysplasia**.
 - **Platyspondyly** (flat vertebral bodies)
 - **Cloverleaf skull** (bulging frontal and temporal lobes; in type II)
 - **Normal mineralization**
+- vs **Jeune (asphyxiating thoracic dystrophy):** also often fatal with a bell-shaped short-ribbed thorax (± polydactyly), but the **vertebral bodies are normal** *(CTC p. 245)*.
 
 <div class="tbl-cap"><b>Table 34.21</b></div>
 
@@ -1206,7 +1209,7 @@ Fetal anomalies cluster. A **sentinel finding** (e.g., an omphalocele, which can
 > **Choroid plexus cysts are more common in trisomy 18 than 21.** Clenched hands with overlapping fingers, a strawberry skull, and IUGR with polyhydramnios complete the picture.
 
 ### Trisomy 21 (Down syndrome), head to toe
-- **Thick nuchal fold (≥6 mm at 15–21 weeks):** the **single most sensitive and specific** ultrasound marker. Nuchal translucency (11–14 weeks) is less specific.
+- **Thick nuchal fold (≥6 mm at 16–20 weeks):** the **single most sensitive and specific** ultrasound marker. Nuchal translucency (11–14 weeks) is less specific.
 - **Absent or hypoplastic nasal bone**
 - **Cystic hygroma** (more common in Turner)
 - **Heart disease:** **AVSD (endocardial cushion defect)**, VSD, TOF

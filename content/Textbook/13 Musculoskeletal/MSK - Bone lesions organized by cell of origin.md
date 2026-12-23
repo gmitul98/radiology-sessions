@@ -126,7 +126,8 @@ Histologically the same as an osteoid osteoma but **larger than 2 cm**, and abou
 ## 2. Osteosarcoma
 *Core Rad pp. 940–943 · CTC pp. 81–82*
 
-Osteosarcoma is a group of malignant tumors whose cells make **osteoid**. The hallmarks are **bone destruction, osteoid matrix, aggressive periosteal reaction, and a soft-tissue mass**; very early tumors may show only subtle sclerosis. It can be **primary** or **secondary** (after radiation, or in **Paget disease**, where it is extremely aggressive). There are more than 10 subtypes; four are covered here.
+Osteosarcoma is a group of malignant tumors whose cells make **osteoid**. The hallmarks are **bone destruction, osteoid matrix, aggressive periosteal reaction, and a soft-tissue mass**; very early tumors may show only subtle sclerosis. It can be **primary** or **secondary** (after radiation, or in **Paget disease**, where it is extremely aggressive; CTC also lists bone infarcts).
+- CTC subtype frequencies: conventional ~85%, parosteal ~4%, periosteal ~1%, telangiectatic rare. Conventional sites: **femur ~40%, proximal tibia ~15%**. *(CTC pp. 81–82)* There are more than 10 subtypes; four are covered here.
 
 ### Conventional (intramedullary) osteosarcoma
 About **75–85%** of osteosarcomas. **Adolescents and young adults**, usually about the **knee in the metaphysis of the femur or tibia**. Imaging: intramedullary osteoid matrix (cloud-like), intramedullary and cortical destruction, **aggressive periosteal reaction (sunburst or Codman triangle)**, and a soft-tissue mass.
@@ -150,7 +151,7 @@ Early tumors can be very subtle on the radiograph:
 > **Treatment:** osteosarcoma gets **chemotherapy first** (to treat micrometastases), then wide excision. Tumor necrosis on the resected specimen (~90% or more) predicts a good outcome. Most relapses (~80%) are in the lung, usually within 2 years.
 
 ### Telangiectatic osteosarcoma
-An **osteolytic, destructive** sarcoma made of large blood-filled cystic spaces. It **does not produce bony matrix**, and it **mimics a benign aneurysmal bone cyst**. MRI shows cystic spaces with **fluid–fluid levels**; the **solid, nodular enhancing components** are what separate it from an ABC. With modern treatment, survival is now slightly better than conventional osteosarcoma.
+An **osteolytic, destructive** sarcoma made of large blood-filled cystic spaces. It **does not produce bony matrix**, and it **mimics a benign aneurysmal bone cyst**. MRI shows cystic spaces with **fluid–fluid levels** (often T1 bright from methemoglobin, CTC p. 82); the **solid, nodular enhancing components** are what separate it from an ABC. With modern treatment, survival is now slightly better than conventional osteosarcoma.
 
 > [!figure] Figure 119.6
 > ![[CR p941 fig2.jpg|520]]
@@ -202,8 +203,10 @@ The other juxtacortical subtype, rare, from the **inner layer of the periosteum*
 | Age | Early adult to middle age (older) | 15–25 (younger) |
 | Location | **Metaphyseal, posterior distal femur** | **Diaphyseal** (CTC: medial distal femur) |
 | Look | Bulky cauliflower, **string sign** | Cortical thickening, aggressive periosteal reaction |
-| Marrow extension | ~50% | Usually none |
+| Marrow extension | ~50%* | Usually none |
 | Grade / prognosis | **Low grade, best prognosis** | Intermediate grade |
+
+*The Core Review says parosteal osteosarcoma nearly always involves the marrow.*
 
 ### Metastatic osteosarcoma
 Every subtype likes to metastasize to the **lungs**, where the nodules may or may not calcify.
@@ -244,6 +247,7 @@ A benign lesion of **mature hyaline cartilage rests** in the medullary cavity.
 - **Hands and feet:** usually **no visible matrix**, a geographic lytic lesion, and the **most common lucent lesion of the fingers**. Prone to **pathologic fracture**.
 - **MRI:** circumscribed, **lobulated, T2 hyperintense** mass. This separates it from a medullary **bone infarct**, which has serpentine sclerosis.
 - **No periosteal reaction.**
+- Becomes more common with age, **peaking at 10–30 years**. *(CTC p. 87)*
 
 > [!figure] Figure 119.14
 > ![[CR p945 fig1.jpg|520]]
@@ -277,7 +281,7 @@ A benign lesion of **mature hyaline cartilage rests** in the medullary cavity.
 
 ### Ollier and Maffucci syndromes
 The two familial enchondromatoses, both with **multiple enchondromas** and a higher risk of chondrosarcoma:
-- **Ollier disease:** multiple enchondromas only.
+- **Ollier disease:** multiple enchondromas only (CTC: 3 or more; p. 87).
 - **Maffucci syndrome:** multiple enchondromas **plus venous malformations (soft-tissue hemangiomas) with phleboliths**. Higher malignant risk than Ollier.
 
 > [!figure] Figure 119.19
@@ -365,7 +369,7 @@ A malignant cartilage tumor of **older adults (40–70)**. Like osteosarcoma the
 > **Enchondroma vs low-grade chondrosarcoma**, three tactics: (1) **pain** favors chondrosarcoma; (2) **size**: 1–2 cm favors enchondroma, **>4–5 cm** favors chondrosarcoma; (3) the matrix: a **changing** rings-and-arcs pattern favors chondrosarcoma. Also: **endosteal scalloping of more than 2/3 of the cortex** and cortical destruction.
 
 > [!nextstep] Next step · Crack the Core
-> Chondrosarcoma likes the **proximal skeleton and limb girdles**, where there is more cartilage. If it metastasizes, it goes to the **lung**. Treatment is usually **wide excision alone** (mostly low grade; the main problem is local recurrence).
+> Chondrosarcoma likes the **proximal skeleton and limb girdles**, where there is more cartilage; CTC names the **distal femur** as the single most common site (p. 83), M>F. If it metastasizes, it goes to the **lung**. Treatment is usually **wide excision alone** (mostly low grade; the main problem is local recurrence).
 
 <div class="tbl-cap"><b>Table 119.4</b></div>
 
@@ -448,7 +452,7 @@ In the **skull base**, fibrous dysplasia is typically **expansile** and can look
 
 | | McCune-Albright | Mazabraud |
 | --- | --- | --- |
-| Bone | Polyostotic fibrous dysplasia | Polyostotic fibrous dysplasia |
+| Bone | Polyostotic fibrous dysplasia | Fibrous dysplasia (usually polyostotic) |
 | Extra findings | Café-au-lait spots, **precocious puberty** | **Intramuscular myxomas** |
 | Typical patient | Girl | Middle-aged woman |
 
@@ -793,7 +797,7 @@ A classic **"don't touch" lesion**: a **chronic tug lesion** at the attachment o
 | Position | Epiphysis or equivalent | Metaphysis into epiphysis, **abuts articular surface** | Epiphysis |
 | Margin | **Thin sclerotic rim** | **Non-sclerotic** | Variable |
 | T2 | **Often dark** | Intermediate–dark, fluid levels possible | Bright |
-| Behavior | Benign, ~30% recur | ~5% lung mets | Low-grade malignant |
+| Behavior | Benign, low recurrence risk | ~5% lung mets | Low-grade malignant |
 
 **Classic looks, the CTC way:**
 
@@ -815,6 +819,29 @@ A classic **"don't touch" lesion**: a **chronic tug lesion** at the attachment o
 | Multiple lucent lesions over 40 | Metastases, myeloma, lymphoma |
 | Sclerotic-rimmed cortical lucency <3 cm / >3 cm | Fibrous cortical defect / NOF |
 | Chondral lesion 1–2 cm / >4–5 cm | Enchondroma / worry for low-grade chondrosarcoma |
+
+---
+
+## Core Review points
+
+### Bone-forming lesions
+- Bone islands are usually cold, but a **giant bone island can be hot** on bone scan. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 19|CR Q 19]])
+- Osteoid osteoma is usually **intracortical**; femur is the most common long bone; only the nidus needs removal. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 11|CR Q 11]])
+- Paget sarcoma: ~1% with limited disease (5–10% widespread); **osteosarcoma** is the most common type. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 16|CR Q 16]]) ([[MSK - Bone lesions organized by cell of origin - Questions#Question 32|CR Q 32]])
+- Conventional osteosarcoma: **5–10%** have lung metastases at diagnosis. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 27|CR Q 27]])
+- Periosteal osteosarcoma: spicules **perpendicular to the cortex** (sunburst), densest near the cortex, marrow rarely involved. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 28|CR Q 28]])
+- Parosteal osteosarcoma lacks the **corticomedullary continuity** of an osteochondroma. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 22|CR Q 22]])
+
+### Cartilage lesions
+- Synovial chondromatosis bodies: **T1 low–intermediate, T2 bright**; erosions common (~80%); synovium enhances. Blooming suggests PVNS. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 10|CR Q 10]])
+- Osteochondroma malignant change: growth after maturity, cap >1.5 cm, internal lucent destruction, irregular surface. An overlying bursa is not a sign. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 9|CR Q 9]])
+- Highest malignant transformation: **enchondromas in Ollier/Maffucci**. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 26|CR Q 26]])
+- Symptomatic fractured phalangeal enchondroma → **curettage and bone grafting**. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 13|CR Q 13]])
+- **BPOP (Nora lesion):** exophytic bone–cartilage growth from the hand/foot cortex without corticomedullary continuity. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 6|CR Q 6]])
+
+### Other lesions
+- NOF is a do-not-touch lesion; **pathologic fracture** is the treatment indication, not size. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 4|CR Q 4]])
+- Angiosarcoma of bone: aggressive lesion with **serpentine vascular channels**. ([[MSK - Bone lesions organized by cell of origin - Questions#Question 24|CR Q 24]])
 
 ---
 

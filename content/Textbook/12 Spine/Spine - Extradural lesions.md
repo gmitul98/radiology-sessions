@@ -32,6 +32,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#4. Primary tumors in adolescents and young adults|4. Primary tumors in adolescents and young adults]]
 > - [[#5. Vertebral hemangioma|5. Vertebral hemangioma]]
 > - [[#6. Non-neoplastic extradural lesions|6. Non-neoplastic extradural lesions]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -63,6 +64,8 @@ cssclasses: [textbook, sys-spine]
 - **The most common extradural malignancy in adults.**
 - Mets usually start in the **vertebra** and extend into the epidural space rather than being purely epidural.
 - **Breast, lung, and prostate** are the most common primaries to the spine.
+- Patient over 40 with a lytic lesion: mets belong on the list. **Renal and thyroid** mets are lytic; **prostate, carcinoid, medulloblastoma** mets are blastic *(CTC p. 93)*.
+- Sclerotic focus in a man with prostate cancer, met vs bone island: **bone scan** (met hot, bone island mild or cold) *(CTC p. 93)*.
 
 ### Reading the marrow on T1
 **T1 is the essential sequence for marrow replacement.**
@@ -98,6 +101,9 @@ cssclasses: [textbook, sys-spine]
 - **Solitary plasmacytoma of bone:** a **lytic, expansile** lesion of later adulthood that is a **precursor of multiple myeloma** (myeloma = marrow involvement plus end-organ damage). Soft-tissue versions are called **solitary extramedullary plasmacytomas**.
 - **Multiple lesions = multiple myeloma.**
 - Myeloma, or even an abnormal serum/urine protein electrophoresis, may not show up for **years** after a plasmacytoma is diagnosed.
+- *CTC lists plasmacytoma as usually under 40 (CTC p. 93); Core Radiology places it in later adulthood.*
+- Myeloma: usually 40s–80s. Can present as **diffuse osteopenia** alone. **Skeletal survey beats bone scan**; MRI most sensitive *(CTC p. 93)*.
+- **POEMS** = myeloma with **sclerotic** lesions plus polyneuropathy and organomegaly *(CTC p. 93)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Plasmacytoma in a vertebral body = "mini brain" appearance** (thick curvilinear struts in a lytic expansile lesion, like sulci). Plasmacytomas can precede myeloma by about **3 years**. Myeloma classically destroys the vertebral body and **spares the posterior elements**. **Bone scan is often negative; MRI is the most sensitive.**
@@ -106,15 +112,17 @@ cssclasses: [textbook, sys-spine]
 - A **malignant** tumor of older adults from **notochord remnants**, so it is **always midline**.
 - **Sacrococcygeal region most common, clivus second.** Up to **15%** are in the vertebral bodies, most often **cervical (C2)**.
 - A **destructive, very T2-bright, avidly enhancing** mass.
+- Typical age **30–60**; a bit younger in the clivus, older in the sacrum *(CTC p. 83)*.
 
 > [!pearl] Pearl · Crack the Core
-> **Chordoma = midline + very T2 bright.** Order of location: **sacrum (lower sacrum, S4–S5) > clivus > vertebral body (C2)**. In the mobile spine it is the classic tumor that **involves two or more adjacent vertebral bodies and the intervening disc**, and it's more aggressive there than in the clivus or sacrum. CTC calls it the most common primary malignancy of the sacrum and of the spine.
+> **Chordoma = midline + very T2 bright.** Order of location: **sacrum (lower sacrum, S4–S5) > clivus > vertebral body (C2)**. In the mobile spine it is the classic tumor that **involves two or more adjacent vertebral bodies and the intervening disc**, and it's more aggressive there than in the clivus or sacrum. CTC calls it the most common primary malignancy of the sacrum and of the spine. *The Neuro Core Review ranks it first only after myeloma and lymphoproliferative tumors (CR Q 7).*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Benign notochordal cell tumor** is the lookalike: also midline (clivus, sacrum), but it is **sclerotic on CT** (chordoma is lytic) and usually **doesn't enhance**.
 
 ### Chondrosarcoma
 A low-grade malignancy that is **T2 bright like chordoma**. The clue is **chondroid "rings and arcs" calcification**. Unlike chordoma, it doesn't have to be midline (it often arises from the posterior elements or costovertebral region).
+- At the skull base it is the main chordoma mimic and sits nearly always **off midline**, whereas chordoma is midline *(CTC p. 206)*.
 
 <div class="tbl-cap"><b>Table 110.2</b></div>
 
@@ -139,6 +147,8 @@ A low-grade malignancy that is **T2 bright like chordoma**. The clue is **chondr
 > [!pearl] Pearl · Crack the Core
 > **Lucent lesion in the posterior elements of a young patient: osteoblastoma, ABC, or met.** ABCs are usually in patients under 30 (first two decades), can follow trauma, and can be **secondary** to another lesion.
 
+- Up to **40% of secondary ABCs** arise with a **giant cell tumor**; overall site order tibia > vertebra > femur *(CTC p. 90)*.
+
 ### Chondroblastoma
 A benign but aggressive tumor that **rarely** occurs in the spine (body or posterior elements). A **secondary ABC** may be present.
 
@@ -149,6 +159,8 @@ A benign but aggressive tumor that **rarely** occurs in the spine (body or poste
 
 > [!pearl] Pearl · Crack the Core
 > In the spine, **75% are in the posterior elements** and they are rare after 30. The nidus is T2 bright and enhances, and there's **a lot of edema for the size of the lesion**. A spinal osteoid osteoma classically causes a **painful scoliosis concave toward the lesion** (convexity pointing away). Radiofrequency ablation is an option, but it's avoided within about 1 cm of a nerve.
+
+- Spinal site order: **lumbar > cervical > thoracic**. Bone scan: **double density sign** (hot nidus, milder reactive rim). Stress fracture is linear; the nidus is round *(CTC p. 89)*.
 
 ### Osteoblastoma
 Larger version of osteoid osteoma (over **1.5–2 cm**), very often in the **posterior elements**, especially the **cervical** spine, in patients under 30.
@@ -213,6 +225,21 @@ Common in the **sacrum** but rare elsewhere in the spine, and not seen in young 
 
 ### Other extradural non-neoplastic lesions
 Infection (discitis/osteomyelitis, epidural abscess) and epidural hematoma also live in this compartment; infection is covered in the spine infection note.
+
+---
+
+## Core Review points
+
+### Marrow and malignancy
+- **Myeloma:** most common primary bone malignancy; lytic ([[Spine - Extradural lesions - Questions#Question 3|CR Q 3]]).
+- **Myelofibrosis:** T1 marrow darker than disc, dark on T2/STIR, **no enhancement** (unlike tumor) ([[Spine - Extradural lesions - Questions#Question 4|CR Q 4]]).
+- **Lymphoma** is the third most common spinal malignancy (after mets, myeloma). Can cross the disc like infection; solid paravertebral mass favors lymphoma ([[Spine - Extradural lesions - Questions#Question 10|CR Q 10]]).
+
+### Compression fractures
+- **Benign:** fluid-filled cleft, fracture lines, straight posterior wall. **Pathologic:** marrow replacement, convex posterior border, soft tissue mass. Both enhance ([[Spine - Extradural lesions - Questions#Question 5|CR Q 5]]).
+
+### Hemangioma
+- Intraosseous hemangiomas **enhance**, and the **vertebral body** is their most common site ([[Spine - Extradural lesions - Questions#Question 2|CR Q 2]]).
 
 ---
 

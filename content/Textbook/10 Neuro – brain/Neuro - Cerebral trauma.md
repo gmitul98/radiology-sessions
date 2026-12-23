@@ -93,6 +93,8 @@ Core Radiology notes that MRI dating rules for parenchymal blood **don't apply w
 
 > [!pearl] Pearl · Crack the Core
 > **Subacute subdural is isodense to brain**, shown by loss of sulci along its margin. The CT timeline: hyperacute (<1 hour) can be dark, acute (1 hour–3 days) bright, subacute (4 days–3 weeks) fading to isodense, chronic (>3 weeks) dark.
+>
+> A subacute collection may show **peripheral rim enhancement** after contrast. *(CTC p. 222)*
 
 > [!pearl] Pearl · Crack the Core
 > **Tension pneumocephalus** is the classic complication after **draining a subdural**. Air in the subdural space **compresses and separates the frontal lobes**, the **"Mount Fuji" sign**. It only matters clinically if the patient has a **reduced level of consciousness**.
@@ -195,6 +197,16 @@ The deeper the injury, the higher the grade and the **worse the prognosis**:
 > **Corpus callosum lesion differential** includes **DAI** for trauma, alongside GBM, lymphoma, tumefactive MS, Marchiafava-Bignami, PML, and transient splenial lesions. **Infarct is the classic thing that does NOT happen** there, because the callosum has a rich redundant blood supply.
 
 ---
+
+## Core Review points
+
+### Contusion and fractures
+- **Contusions often grow in size and number over the first 48 hours**; MRI is more sensitive than CT. ([[Neuro - Cerebral trauma - Questions#Question 2|CR Q 2]])
+- **Diastatic (sutural) fracture** (>2–3 mm or asymmetric) in adults raises the risk of **venous sinus thrombosis**; leptomeningeal cysts occur only in children. ([[Neuro - Cerebral trauma - Questions#Question 5|CR Q 5]])
+
+### Extra-axial collections
+- **Subdural hygroma:** CSF-density subdural collection appearing days after trauma, without mass effect. ([[Neuro - Cerebral trauma - Questions#Question 6|CR Q 6]])
+- An **acute** subdural can be isodense with **anemia, DIC, or CSF mixing**. ([[Neuro - Cerebral trauma - Questions#Question 4|CR Q 4]])
 
 ## 5. Practice cases
 

@@ -28,6 +28,7 @@ cssclasses: [textbook, sys-head-neck]
 > [!contents] In this chapter
 > - [[#1. Why the nodes matter|1. Why the nodes matter]]
 > - [[#2. The seven levels|2. The seven levels]]
+> - [[#Core Review points|Core Review points]]
 > - [[#3. Practice cases|3. Practice cases]]
 
 ---
@@ -43,10 +44,13 @@ cssclasses: [textbook, sys-head-neck]
 > **Young adult + new cystic level II node = HPV-related oropharyngeal SCC.** Don't call it a branchial cleft cyst. Look at the tonsils and tongue base for the primary.
 
 > [!pearl] Pearl · Crack the Core
-> **Papillary thyroid cancer nodes:** the buzzword is **microcalcifications in a node**. The nodes are often **hyperechoic** on ultrasound, **hyperenhancing** on CT, and **T1 bright** on MRI (colloid/thyroglobulin), and can be cystic.
+> **Papillary thyroid cancer nodes:** the buzzword is **microcalcifications in a node**. The nodes are often **hyperechoic** on ultrasound, **hyperenhancing** on CT, and **T1 bright** on MRI (colloid/thyroglobulin), and can be cystic. Because the tumor is hypervascular, its brain metastases bleed *(CTC Vol 1 p. 487)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Nasopharyngeal carcinoma goes to the retropharyngeal nodes first** (nodes of Rouvière, lateral retropharyngeal). They are **not part of the I–VII levels**, so name them separately. Nodal metastases are present in about 90% of nasopharyngeal cancers.
+>
+> - A **unilateral mastoid effusion** or a pathologic retropharyngeal (or supraclavicular) node in an adult → look hard at the nasopharynx *(CTC p. 269)*.
+> - Lateral retropharyngeal nodes can suppurate in **children**, but they regress around **age 4**, so adult infection there is uncommon; adult disease is metastatic (SCC, papillary thyroid) or lymphoma, which is **not necrotic until treated** *(CTC p. 267)*.
 
 ---
 
@@ -121,6 +125,16 @@ Below level VI and medial to the carotid sheaths, from the **top of the manubriu
 | Height | Hyoid to cricoid | Cricoid to clavicle | Skull base to clavicle |
 | Relation to SCM | Deep / in front of posterior edge | Deep / in front of posterior edge | **Behind** the posterior edge |
 | Classic drainage | Larynx, hypopharynx | Larynx, thyroid, hypopharynx | Nasopharynx; TB adenitis likes it |
+
+## Core Review points
+
+### Level assignment
+- Node anterolateral to the submandibular gland = IB ([[Head & Neck - Cervical lymph nodes - Questions#Question 1|CR Q 1]]).
+- Behind the SCM at the thyroid cartilage level (above the cricoid) = VA ([[Head & Neck - Cervical lymph nodes - Questions#Question 2|CR Q 2]]).
+
+### Cystic nodes
+- Cystic, calcified, hypervascular node → papillary thyroid cancer; look for a thyroid primary ([[Head & Neck - Cervical lymph nodes - Questions#Question 3|CR Q 3]]).
+- Adult "branchial cleft cyst" → exclude cystic HPV-positive SCC node (endoscopy, FNA) ([[Head & Neck - Cervical lymph nodes - Questions#Question 4|CR Q 4]]).
 
 ---
 

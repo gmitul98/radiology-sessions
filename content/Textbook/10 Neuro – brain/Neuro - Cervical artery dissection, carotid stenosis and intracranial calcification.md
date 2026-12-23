@@ -39,7 +39,8 @@ A dissection is a tear in the inner wall that lets blood into the media. The blo
 
 ### Who gets it
 - **Spontaneous:** often after a minor twist of the neck (sports, coughing, **chiropractic manipulation**). Underlying arteriopathies raise the risk: **fibromuscular dysplasia, Marfan syndrome, vascular Ehlers-Danlos**.
-- **Traumatic:** blunt or penetrating neck injury. *CTC says penetrating trauma favors the carotids and blunt trauma favors the vertebrals. In practice, blunt injury hits both; vertebral injuries track with cervical spine fractures through a transverse foramen, subluxations and upper cervical fractures, while carotid injuries come with hyperextension, Le Fort II–III, skull base and mandible fractures.* Screening criteria for blunt cerebrovascular injury are in [[Head & Neck - Face]].
+- **Traumatic:** blunt or penetrating neck injury. **Penetrating trauma favors the carotids; blunt trauma favors the vertebrals** *(CTC p. 234)*. Screening criteria for blunt cerebrovascular injury are in [[Head & Neck - Face]].
+- Spontaneous carotid dissection is more common in **women** *(CTC p. 140)*.
 
 ### Where and what it causes
 - **Internal carotid artery:** typically **a few centimeters above the bifurcation, sparing the bulb**, extending up to the skull base (where the artery enters the petrous canal). Expect **ipsilateral headache or neck pain, a partial Horner syndrome** (ptosis and miosis without loss of facial sweating, because sudomotor fibers to the face travel with the external carotid), sometimes lower cranial nerve palsies, and then **MCA territory infarcts** from emboli.
@@ -164,6 +165,13 @@ Calcified intra-axial gliomas: **"Old Elephants Age Gracefully": Oligodendroglio
 > **CMV = periventricular; toxo = basal ganglia and scattered, with hydrocephalus.** If a "calcified choroid plexus" sits in the occipital horn, it isn't choroid plexus.
 
 ---
+
+## Core Review points
+
+### Neck vessels
+- **Most common imaging finding of dissection is tapered stenosis**; aneurysmal dissection (often V4) can cause SAH. ([[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification - Questions#Question 1|CR Q 1]])
+- **Takayasu arteritis:** young woman, carotidynia, circumferential soft tissue collar around the carotid; a **panarteritis** (all three wall layers). ([[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification - Questions#Question 2|CR Q 2]])
+- **Subclavian steal:** proximal subclavian occlusion with **reversed flow in the ipsilateral vertebral** feeding the distal subclavian. ([[Neuro - Cervical artery dissection, carotid stenosis and intracranial calcification - Questions#Question 3|CR Q 3]])
 
 ## 4. Practice cases
 

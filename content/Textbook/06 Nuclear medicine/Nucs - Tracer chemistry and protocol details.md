@@ -53,6 +53,8 @@ Gallium-67 is made in a **cyclotron**. Protons are fired at an **enriched zinc t
 | Photopeaks | 93, 184, 300, 393 keV | Medium-energy collimator; scatters into lower windows |
 | Critical organ | Colon (distal colon in CTC's list) | Gallium is excreted into the bowel |
 
+- **Normal Ga-67 distribution:** liver brightest, then marrow ("poor man's bone scan"), spleen, salivary and lacrimal glands, breasts (lactation, pregnancy); kidneys/bladder in the first 24 h, bowel after 24 h; physes and thymus in children. Imaging usually starts at **≥24 h** because early background is high *(CTC p. 511)*. **Renal gallium persisting past 24 h is abnormal** (renal disease or obstruction) *(Core Rad p. 482)*.
+
 ### How it localizes
 In the blood, Ga³⁺ behaves like ferric iron and travels on **transferrin**. At a site of infection or inflammation, leaky capillaries let the transferrin-bound gallium out, and it then moves to proteins that bind iron more tightly: **lactoferrin**, which neutrophils release, and **siderophores** made by bacteria. Gallium also concentrates in rapidly dividing tumor cells through transferrin receptors.
 
@@ -83,7 +85,8 @@ This is why the three labeling methods differ so much (details in [[Nucs - Gastr
 
 - **In vivo:** tin and pertechnetate both injected into the patient. Much of the pertechnetate never meets a tinned red cell, so binding is lowest (about 60–80%) and free pertechnetate shows up in the stomach, thyroid and salivary glands.
 - **Modified in vivo/in vitro:** tin injected, then blood drawn into a syringe with pertechnetate and reinjected. Binding is about 85%.
-- **In vitro (kit):** everything happens in a vial; excess tin is oxidized before the cells are returned. Binding is about 98%, so the image is cleanest.
+- **In vitro (kit):** everything happens in a vial; excess tin is oxidized before the cells are returned. Binding is about 98% (Core Rad: 95%), so the image is cleanest, but it is the **most expensive** method *(CTC p. 531)*.
+- In vivo labeling is too dirty for **cardiac wall-motion (MUGA)** studies but acceptable for GI bleeding *(CTC p. 531)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Heparin**, recent **iodinated contrast** and some drugs interfere with labeling. Poor labeling = **free pertechnetate** = stomach, thyroid and salivary activity that can fake a GI bleed.
@@ -100,9 +103,12 @@ Xenon-133 is an inert gas. Its physical half-life is 5.3 days, but its **biologi
 
 - **Single-head camera:** only **one view**. It is the **posterior** view, because the low-energy (81 keV) photons are attenuated less through the back than through breast tissue in front, and the posterior view shows all lobes reasonably well.
 - **Dual-head camera:** both heads acquire at once, so you get **anterior and posterior** views (or two posterior obliques) during the same breath.
-- **Tc-99m DTPA aerosol** sticks to the airways and clears slowly (roughly an hour), so you can take **multiple projections** that match the perfusion views. It does not show washout.
+- **Tc-99m DTPA aerosol** sticks to the airways and clears slowly (45–60 min; ~20 min in smokers *(Core Rad p. 469)*), so you can take **multiple projections** that match the perfusion views. It does not show washout.
 
 Xenon is done **before** the Tc-99m MAA perfusion images because its 81 keV photons would be swamped by downscatter from the 140 keV technetium photons.
+
+- Xenon is **fat soluble**: RUQ activity on a xenon study = **fatty liver** *(CTC p. 509)*.
+- DTPA aerosol tends to **clump** in the mouth, central airways and stomach (swallowed); perfusion **quantification** is not possible with DTPA aerosol but works with Xe + MAA *(CTC pp. 508–509)*.
 
 <div class="tbl-cap"><b>Table 165.2</b> Ventilation agents and the views they allow</div>
 
@@ -154,6 +160,8 @@ The other preparation rules (fasting, the egg-white meal, which drugs to stop an
 | --- | --- | --- |
 | Luteal phase of the cycle | Progesterone relaxes gastric smooth muscle | Scan on days 1–10 |
 | Opiates, anticholinergics | Slow motility | Hold for 2 days |
+
+- **Prokinetics** (metoclopramide, erythromycin, domperidone) are also held 2 days, since they cause a **false-negative** study; **ondansetron** may be given *(CTC p. 530)*.
 
 ---
 

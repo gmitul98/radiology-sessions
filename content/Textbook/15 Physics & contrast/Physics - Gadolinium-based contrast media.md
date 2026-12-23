@@ -49,9 +49,12 @@ Free gadolinium ions are toxic, so the metal is always wrapped in a **chelate**.
 | | Extracellular (non-specific) | Hepatocyte-specific |
 | --- | --- | --- |
 | Behavior | Stays outside cells, flow-dependent, like CT iodine | Taken up by hepatocytes and excreted into bile |
-| Phases | Late arterial (15–30 s), portal venous (~70 s), delayed | Same early phases, plus a **20-minute hepatobiliary phase** |
+| Phases | Late arterial (15–30 s; CTC 25–30 s), portal venous (~70 s), delayed | Same early phases, plus a **20-minute hepatobiliary phase** |
 | Classic example | **Gd-DTPA (Magnevist)** | **Gd-EOB-DTPA (Eovist)**, ~**55%** biliary excretion |
 | Uses | General enhancement | Proving FNH, finding bile leaks, finding new metastases |
+
+- Hepatocyte agents enter cells via the **OATP** transporter. HCC loses OATP and goes dark at 20 min, **except well-differentiated HCC**, which stays bright *(CTC p. 310)*.
+- **Manganese** is the old biliary agent; it also works by T1 shortening *(CTC p. 311)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Eovist is not purely hepatocyte-specific.** It behaves like an extracellular agent early (just less intense), and about **55% is excreted into bile**, giving a bright liver at 20 minutes. Lesions without normal hepatocytes look like dark holes.
@@ -121,7 +124,7 @@ Different brands have very different NSF rates. Core Rad names the **Group I** a
 - **It is likely safe to continue breastfeeding.** There's no evidence that such a tiny oral dose is harmful.
 
 > [!pearl] Pearl · Crack the Core
-> **Breastfeeding after nuclear medicine:** Tc-99m, resume after **12–24 hours**; I-123, **2–3 days**; **I-131, stop** for this child. After gadolinium or iodinated contrast, **no interruption is needed**.
+> **Breastfeeding after nuclear medicine:** Tc-99m, resume after **12–24 hours**; I-123, **2–3 days**; **I-131, stop** for this child *(CTC pp. 514, 518)*. After gadolinium or iodinated contrast, **no interruption is needed** (Core Radiology).
 
 ---
 
@@ -135,7 +138,7 @@ Different brands have very different NSF rates. Core Rad names the **Group I** a
 | How it creates contrast | Iodine **attenuates X-rays** (high Z) | **Shortens T1** of nearby protons |
 | Allergic-like reactions | More common | **Much rarer** (0.004–0.7%) |
 | Main renal concern | **CIN / PC-AKI**, concern at eGFR <30 | **NSF**, avoid at eGFR <30, dialysis, AKI |
-| Dialysis patients | **Standard dose OK** | **Avoid** (Group II if essential) |
+| Dialysis patients | **Standard dose OK** | **Avoid** (lower-risk Group II agent if essential) |
 | Metformin | Hold 48 h if comorbidities or AKI | **No need to stop** |
 | Extravasation | More toxic; compartment syndrome is the main serious injury | Much less toxic |
 | Pregnancy | **OK if medically necessary** | **Avoid** (lingers in amniotic fluid) |
@@ -148,13 +151,27 @@ Different brands have very different NSF rates. Core Rad names the **Group I** a
 
 ---
 
+## Core Review points
+
+### Mechanism and agents
+- Gd has seven unpaired electrons; it shortens T1 **indirectly** by acting on nearby water protons, not by its own signal. ([[Physics - Gadolinium-based contrast media - Questions#Question 4|CR Q 4]])
+- **Macrocyclic** agents (gadoteridol/ProHance, gadobutrol/Gadavist, gadoterate/Dotarem) hold Gd most tightly → fewest NSF cases; linear nonionic agents (Omniscan, OptiMARK) are least stable. ([[Physics - Gadolinium-based contrast media - Questions#Question 5|CR Q 5]]) ([[Physics - Gadolinium-based contrast media - Questions#Question 8|CR Q 8]])
+
+### NSF
+- Clinical NSF: symmetric thickening and hardening of extremity skin, joint contractures; face usually spared. ([[Physics - Gadolinium-based contrast media - Questions#Question 12|CR Q 12]])
+
+### MR urography
+- Heavily T2-weighted "static-fluid" images show anatomy of dilated systems; post-Gd T1 images show function (nephrogram, excretion). ([[Physics - Gadolinium-based contrast media - Questions#Question 9|CR Q 9]])
+
+---
+
 ## 6. Practice cases
 
 > [!question]- A patient on hemodialysis has thickened, hardened skin of both legs and joint contractures months after an MRA in 2005.
 > **Nephrogenic systemic fibrosis** from a (likely Group I) gadolinium agent given with no renal function.
 
 > [!question]- A patient with eGFR 22 needs a contrast MRI for a suspected brain abscess and CT won't answer the question. What do you do?
-> Avoid gadolinium if possible. If it's truly needed, use the **lowest dose of a Group II (macrocyclic) agent** after a risk-benefit discussion. Never use a Group I agent.
+> Avoid gadolinium if possible. If it's truly needed, use the **lowest dose of a lower-risk Group II agent (e.g., macrocyclic)** after a risk-benefit discussion. Never use a Group I agent.
 
 > [!question]- A patient with eGFR 40 and stable chronic kidney disease needs a contrast MRI. Is NSF a major concern?
 > **No.** NSF is exceedingly rare with eGFR 30–59. Be a little more careful at the low end, since eGFR can change day to day.

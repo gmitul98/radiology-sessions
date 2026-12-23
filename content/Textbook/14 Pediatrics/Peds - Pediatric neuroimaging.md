@@ -105,7 +105,7 @@ Normal sutures have a serrated (saw-tooth) edge. An early-closing suture loses i
 | **Sagittal** (most common) | **Scaphocephaly / dolichocephaly**: long, narrow "upside-down boat" | Usually normal IQ, no hydrocephalus; associated with Marfan |
 | **Coronal**, unilateral | Anterior plagiocephaly; **"harlequin eye"** | Ipsilateral orbit elevated, contralateral frontal bossing |
 | **Coronal**, bilateral | **Brachycephaly** (short, wide) | Rare; think syndromes (Apert, Crouzon) |
-| **Metopic** | **Trigonocephaly** (triangular forehead); "quizzical eye" | Hypotelorism, underdeveloped ethmoids; the single-suture type most linked to cognitive problems |
+| **Metopic** | **Trigonocephaly** (triangular forehead); "quizzical eye" | Hypotelorism, underdeveloped ethmoids, medial orbit slants up; the single-suture type most linked to cognitive problems |
 | **Lambdoid** (least common) | Posterior plagiocephaly (unilateral); **turricephaly** (tall skull) if bilateral | Ipsilateral ear pulled back and down |
 
 > [!figure] Figure 140.4
@@ -228,13 +228,14 @@ The relation to the sutures is the key.
 - **Diastatic fracture:** runs into or along a suture (most often the lambdoid), seen as **widening >1 mm** compared with the other side.
 - **Depressed fracture:** inward displacement of at least the skull thickness. Surgery for depression >5 mm, epidural hematoma, infection, cosmesis, or frontal sinus involvement.
 - **Ping-pong fracture:** a greenstick (buckle) depressed fracture of the soft infant skull, typically from **birth trauma**; benign outcome; hard to see without 3D CT.
-- **Fracture vs suture:** a fracture is darker, straight with angular turns, and widest in the middle; a suture is lighter, squiggly, and of equal width (<2 mm).
+- **Fracture vs suture:** a fracture is darker, straight with angular turns, and widest in the middle (>3 mm); a suture is lighter, squiggly, and of equal width (<2 mm) *(CTC p. 160)*.
+- Depressed fragments >5 mm below the inner table are linked to **dural tears**; frontal sinus involvement may need obliteration to prevent mucocele *(CTC p. 160)*.
 
 ### Leptomeningeal cyst ("growing skull fracture")
 A fracture with a **dural tear** lets the leptomeninges herniate into the fracture. CSF pulsations widen the gap over months, so the fracture grows instead of healing.
 
 ### Sinus pericranii
-A rare low-flow venous malformation connecting a dural sinus (usually the superior sagittal) to scalp veins through an emissary vein in a focal skull defect. Shown on MRI/MRA, or as a CT skull defect with the next step being ultrasound or MRI to show the vascular part.
+A rare low-flow venous malformation connecting a dural sinus (usually the superior sagittal) to scalp veins through an emissary vein in a focal skull defect. Shown on MRI/MRA, or as a CT skull defect with the next step being ultrasound or MRI to show the vascular part. Not classically associated with overlying skin discoloration *(CTC p. 161)*.
 
 ---
 
@@ -419,14 +420,14 @@ The most classic association of callosal dysgenesis. **About half are in the int
 ### Holoprosencephaly
 Holoprosencephaly is **failure of the forebrain to divide into two hemispheres**. It is a continuum, but is described as three types, from worst to mildest:
 
-- **Alobar:** no separation at all; a **single monoventricle** that almost always opens into a **large dorsal cyst**; fused thalami; no falx, interhemispheric fissure, corpus callosum, or septum. Usually not compatible with long survival.
+- **Alobar:** no separation at all; a **single monoventricle** that almost always opens into a **large dorsal cyst**; fused thalami; no falx, interhemispheric fissure, corpus callosum, or septum. Usually not compatible with long survival (stillborn or death before 1 year; lobar and semilobar patients survive into adulthood) *(CTC p. 157)*.
 
 > [!figure|panels] Figure 140.28
 > ![[CR p1188 fig1.jpg|520]] ![[CR p1188 fig2.jpg|520]]
 >
 > Alobar holoprosencephaly: sagittal T1-weighted (top image) and axial T2-weighted MRI (bottom image) demonstrate continuous frontal lobe cortex across midline. A midline monoventricle communicates with a dominant dorsal cyst. <span class="fig-src">Core Radiology, p. 1188</span>
 
-- **Semilobar:** the **posterior hemispheres partly separate** but the frontal lobes stay fused.
+- **Semilobar:** the **posterior hemispheres partly separate** but the frontal lobes stay fused (**>50% frontal fusion**); thalami partly or completely fused; septum absent *(CTC p. 157)*.
 
 > [!figure] Figure 140.29
 > ![[CR p1188 fig3.jpg|520]]
@@ -468,13 +469,14 @@ Holoprosencephaly is **failure of the forebrain to divide into two hemispheres**
 >
 > Septo-optic dysplasia: absent septum pellucidum (box-shaped frontal horns, arrow) and hypoplastic optic chiasm (circle), each next to a normal comparison. <span class="fig-src">Crack the Core, p. 158</span>
 
-> [!pearl|margin] Pearl · Crack the Core
+> [!pearl|margin] Pearl
 > **Azygous ACA** (a single ACA trunk) is the extra finding to expect with septo-optic dysplasia and lobar holoprosencephaly.
 
 ### Cephaloceles and open neural tube defects of the skull
 A **cephalocele** is herniation of intracranial contents through a skull defect, named by location and contents:
 - **Meningocele:** CSF and meninges, no brain.
 - **Meningoencephalocele (often just "encephalocele"):** CSF, meninges, and brain. Most are **midline occipital**; others are parietal, frontoethmoidal, nasal, and transsphenoidal.
+- Other sac names: **cystocele** = CSF, meninges, brain, and ventricle; **myelocele** = spinal cord *(CTC p. 165)*.
 - **Anencephaly** (no calvarium or cerebrum above the orbits; "frog eye" on coronal) and **iniencephaly** (occipital and cervical defect with extreme head retroflexion, "star-gazing fetus") are lethal open defects. Both raise **AFP** and cause **polyhydramnios**.
 
 > [!figure] Figure 140.32
@@ -493,7 +495,7 @@ A **cephalocele** is herniation of intracranial contents through a skull defect,
 ### Chiari I malformation
 **Inferior displacement of the cerebellar tonsils through the foramen magnum.** Symptoms range from nothing, to exertional (cough/sneeze) occipital headache, to myelopathy and brainstem compression. Babies can have sleep apnea and feeding problems. It comes from an underdeveloped, crowded posterior fossa, and is **not** associated with neural tube defects.
 
-- **Criteria:** one tonsil ≥5 mm below the foramen magnum (basion–opisthion line), or both tonsils ≥3 mm (Core Rad). Supporting features: **pointed (peg-like) tonsils, a crowded posterior fossa**, and a complication.
+- **Criteria:** one tonsil ≥5 mm below the foramen magnum (basion–opisthion line), or both tonsils ≥3 mm (Core Rad). *CTC simply uses tonsils more than 5 mm below.* Supporting features: **pointed (peg-like) tonsils, a crowded posterior fossa**, and a complication.
 - **Complications:** **cervical syringomyelia** (most common) and, less often, hydrocephalus. The Chiari I syrinx is a fusiform dilation of the central canal that typically doesn't communicate with the fourth ventricle. Syrinx is more common when there are skull base anomalies.
 - **Isolated low tonsils with no other findings** are common in normal people. Call that **"borderline tonsillar ectopia."**
 
@@ -540,6 +542,8 @@ A hindbrain, spine, and skull-base malformation driven by **CSF leaking out of a
 
 ### Chiari III
 Chiari II features plus a **low occipital or high cervical encephalocele** containing cerebellum and/or brainstem (sometimes occipital lobe and fourth ventricle).
+
+- **Chiari 1.5:** hybrid of type 1 and type 2 features, without a neural tube defect. **Chiari IV** (severe cerebellar hypoplasia, no herniation) is an obsolete term *(CTC p. 165)*.
 
 > [!figure] Figure 140.38
 > ![[CTC2 p166 d2 crop.jpg|520]]
@@ -747,7 +751,7 @@ A hamartoma syndrome hitting many organs. The classic triad of **adenoma sebaceu
 *Core Rad p. 1183 · CTC Vol 1 pp. 164–166*
 
 ### Germinal matrix hemorrhage (GMH)
-The **germinal matrix** is the subependymal home of neuronal precursors. It lines the whole ventricular system early, then regresses after the first trimester until it sits only at the **caudothalamic groove**, and it is nearly gone by **32 weeks**. Its vessels are fragile and premature brains can't autoregulate blood flow, so they bleed. **GMH happens only in premature infants**, mostly born before 32 weeks; the earlier the birth, the more likely the bleed.
+The **germinal matrix** is the subependymal home of neuronal precursors. It lines the whole ventricular system early, then regresses after the first trimester, concentrating at the **caudothalamic groove**; it is nearly involuted by **32 weeks** (Core Rad) and gone by **~36 weeks** (CTC p. 165). Its vessels are fragile and premature brains can't autoregulate blood flow, so they bleed. **GMH happens only in premature infants**, mostly born before 32 weeks; the earlier the birth, the more likely the bleed.
 
 **Grading (Core Radiology's current version):**
 - **Grade I:** blood confined to the germinal matrix
@@ -849,10 +853,12 @@ Abusive head trauma is a leading cause of death and disability from trauma in in
 > **"Look high, look low" for subtle signs of abuse.** High: a thrombosed (hyperdense) cortical vein at the vertex. Low: a **retroclival hematoma** (thin dense sliver in front of the pons). Lower: edema in the cervical soft tissues (ligament injury).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Retroclival hematoma: epidural lies below the tectorial membrane, subdural lies above it.**
+> **Retroclival hematoma: epidural lies below (deep to, against the clivus) the tectorial membrane, subdural lies above (behind) it.**
 
 ### Benign enlarged subarachnoid spaces vs subdural collection
 Enlarged extra-axial fluid (>5 mm) in an infant raises the question of abuse. **BESSI (benign enlargement of the subarachnoid spaces in infancy)** is the **most common cause of macrocephaly**: symmetric widening of the subarachnoid spaces over the **frontal lobes**, normal brain, and normal or mildly enlarged ventricles. It presents around 2–3 months, is more common in boys, and resolves by about age 2 without treatment.
+- Thought to reflect **immature arachnoid villi** (hence outgrown); any ventricular enlargement is a mild **communicating** hydrocephalus (all 4 ventricles) *(CTC p. 163)*.
+- Premature infants on **ECMO** often get enlarged extra-axial spaces from fluid shifts; not the same as BESSI *(CTC p. 163)*.
 
 > [!figure] Figure 140.54
 > ![[CTC1 p163 d1.jpg|520]]
@@ -954,6 +960,35 @@ Skin-covered. Grouped by whether there is a subcutaneous mass.
 
 ### Spondylolysis (CTC)
 A **pars interarticularis stress fracture**, a classic cause of back pain in adolescent athletes (though only ~25% are symptomatic). **L5 in 90%+**, then L4. On oblique radiographs it is the **"collar on the Scottie dog"** (the eye is the pedicle). On frontal views the contralateral pedicle may become sclerotic from stress. If the vertebra slips forward, it is spondylolisthesis, which narrows the neural foramina and widens the canal.
+
+---
+
+## Core Review points
+
+### Malformations
+- Lissencephaly: which lobes are worst (posterior vs anterior gradient) best predicts the underlying gene. ([[Peds - Pediatric neuroimaging - Questions#Question 10|CR Q 10]])
+- Molar tooth sign is not specific to Joubert (also oral-facial-digital VI, COACH, Dekaban-Arima); predicts hypotonia, ataxia, delay. ([[Peds - Pediatric neuroimaging - Questions#Question 9|CR Q 9]])
+- **Aqueductal stenosis** = most common cause of congenital obstructive hydrocephalus: big lateral and third ventricles, normal fourth. ([[Peds - Pediatric neuroimaging - Questions#Question 33|CR Q 33]])
+- Fetal ventriculomegaly: atrial width **≥10 mm**. ([[Peds - Pediatric neuroimaging - Questions#Question 42|CR Q 42]])
+- **Vein of Galen aneurysmal malformation**: infant with high-output heart failure and macrocephaly; most common antenatally diagnosed intracranial vascular malformation. ([[Peds - Pediatric neuroimaging - Questions#Question 37|CR Q 37]])
+
+### Phakomatoses and syndromes
+- SEGA: subependymal nodule near the foramen of Monro that **grows serially or is >1 cm**. ([[Peds - Pediatric neuroimaging - Questions#Question 15|CR Q 15]])
+- In TS, the kidney is the second most affected system (AMLs, cysts, RCC). ([[Peds - Pediatric neuroimaging - Questions#Question 32|CR Q 32]])
+- Sturge-Weber = encephalotrigeminal angiomatosis; gyriform calcification on CT → next step contrast MRI. ([[Peds - Pediatric neuroimaging - Questions#Question 16|CR Q 16]])
+- CHARGE (coloboma, heart, choanal atresia, retardation, genital, ear) is usually autosomal dominant; look for absent olfactory apparatus. ([[Peds - Pediatric neuroimaging - Questions#Question 50|CR Q 50]]) ([[Peds - Pediatric neuroimaging - Questions#Question 51|CR Q 51]])
+
+### Infection
+- Congenital CMV on head US: periventricular calcification, germinal matrix cysts, **echogenic lenticulostriate vessels** (vasculopathy). ([[Peds - Pediatric neuroimaging - Questions#Question 38|CR Q 38]])
+
+### Hydrocephalus and shunts
+- New ventriculomegaly in a shunted child → **plain-film shunt series** (breaks, disconnection, migration). ([[Peds - Pediatric neuroimaging - Questions#Question 52|CR Q 52]])
+- Septated cyst around the peritoneal shunt tip = CSF pseudocyst (septation suggests infection); aspiration can separate it from ascites. ([[Peds - Pediatric neuroimaging - Questions#Question 53|CR Q 53]])
+- Untreated transependymal CSF flow leads to atrophy and gliosis; not specific for shunt failure. ([[Peds - Pediatric neuroimaging - Questions#Question 54|CR Q 54]])
+- Flattening of the posterior globes is a specific sign of raised ICP; temporal horns dilate first in hydrocephalus. ([[Peds - Pediatric neuroimaging - Questions#Question 55|CR Q 55]]) ([[Peds - Pediatric neuroimaging - Questions#Question 56|CR Q 56]])
+
+### Spine
+- Presacral mixed cystic-solid mass involving the coccyx = **sacrococcygeal teratoma**, most common fetal/neonatal tumor. ([[Peds - Pediatric neuroimaging - Questions#Question 45|CR Q 45]])
 
 ---
 

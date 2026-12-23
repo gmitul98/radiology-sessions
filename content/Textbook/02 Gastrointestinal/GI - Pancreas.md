@@ -38,6 +38,7 @@ cssclasses: [textbook, sys-gi]
 > - [[#9. Systemic disease, fatty pancreas, and mimics|9. Systemic disease, fatty pancreas, and mimics]]
 > - [[#10. Surgery and transplant (CTC)|10. Surgery and transplant (CTC)]]
 > - [[#11. Imaging patterns|11. Imaging patterns]]
+> - [[#Core Review points|Core Review points]]
 > - [[#12. Practice cases|12. Practice cases]]
 
 ---
@@ -72,7 +73,7 @@ The imaging sign is the **crossing duct sign**: the CBD crosses over the dominan
 > Normal fused ducts (~85%) vs pancreas divisum (~15%): in divisum the dorsal pancreas drains through Santorini to the minor papilla, separate from the small ventral duct and CBD. <span class="fig-src">Crack the Core, p. 338</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Pancreas divisum is the most common anatomic variant of the pancreas (~15%)**, and the consequence is **pancreatitis**. It is a less common cause of chronic pancreatitis too.
+> **Pancreas divisum is the most common anatomic variant of the pancreas (~15%; *the Core Review says ~10%* ([[GI - Pancreas - Questions#Question 23|CR Q 23]]))**, and the consequence is **pancreatitis**. It is a less common cause of chronic pancreatitis too.
 
 ### Annular pancreas
 A rare anomaly in which pancreatic tissue **encircles the duodenum**, from abnormal rotation of the ventral bud. **In a neonate** it causes duodenal obstruction and is in the differential of the **double bubble**. **In an adult** it causes pancreatitis, peptic ulcer disease, or duodenal obstruction.
@@ -83,7 +84,7 @@ A rare anomaly in which pancreatic tissue **encircles the duodenum**, from abnor
 > Annular pancreas: axial (left image) and sagittal (right image) contrast-enhanced CT show pancreatic tissue (Panc) encircling the duodenum (D), which is filled with oral contrast. <span class="fig-src">Core Radiology, p. 149</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Kids obstruct; adults get pancreatitis.** On imaging, look for an **annular duct** wrapping around the descending duodenum.
+> **Kids obstruct; adults get pancreatitis.** On imaging, look for an **annular duct** wrapping around the descending duodenum. Mechanism: the **ventral bud fails to rotate** with the duodenum; annular pancreas is a rare cause of duodenal obstruction (~10%) and can also give vague post-prandial fullness or ulcer-like symptoms *(CTC p. 336)*.
 
 ### Common channel syndrome (pancreaticobiliary maljunction)
 Normally a thin septum separates the CBD and the duct of Wirsung at the major papilla. Without it, the two systems **reflux into each other**. This predisposes to **choledochal webs and cysts, pancreatitis, and cholangiocarcinoma** (see [[GI - Biliary imaging]]).
@@ -98,7 +99,7 @@ The body and tail are missing.
 The pancreas is squashed against the spine in blunt trauma. **The only thing that really matters is whether the duct is intact**; a duct injury goes to surgery. The most common delayed complication is a **pancreatic fistula** (10–20%), then abscess.
 
 > [!nextstep] Next step · Crack the Core
-> **Low-density fluid cutting across enhancing pancreas = laceration**, not contusion. Suspected duct injury → **next step MRCP or ERCP**. **Traumatic pancreatitis in a child too young to ride a bike = non-accidental trauma.** Peripancreatic fluid alone is nonspecific (it can just be resuscitation: flat IVC or a fluid-overloaded patient).
+> Injury can be subtle, with only **focal enlargement** or adjacent stranding *(CTC p. 336)*. **Low-density fluid cutting across enhancing pancreas = laceration**, not contusion. Suspected duct injury → **next step MRCP or ERCP**. **Traumatic pancreatitis in a child too young to ride a bike = non-accidental trauma.** Peripancreatic fluid alone is nonspecific (it can just be resuscitation: flat IVC or a fluid-overloaded patient).
 
 ---
 
@@ -137,7 +138,7 @@ MRI looks for the cause (CBD stone), edema, necrosis, an underlying tumor, and t
 *Core Rad p. 151 · CTC pp. 337–338*
 
 ### Causes and morphology
-The most common causes are **alcohol and gallstones** (about 80% together). Two morphologic types:
+The most common causes are **alcohol and gallstones** (about 80% together; *the Core Review says ~90%* ([[GI - Pancreas - Questions#Question 3|CR Q 3]])). Two morphologic types:
 1. **Interstitial edematous pancreatitis** (the gland enhances)
 2. **Necrotizing pancreatitis** (parts don't enhance)
 
@@ -186,7 +187,7 @@ Any of these can be **sterile or infected**. **Gas suggests infection, but no ga
 *Core Rad pp. 152–153 · CTC pp. 339, 341*
 
 ### Chronic pancreatitis
-Irreversible damage, most often from **long-term alcohol use** (alcohol and gallstones together cause about 90%); pancreas divisum is a much rarer cause. The classic picture is an **atrophic gland with diffuse calcifications and a dilated, beaded duct**. **Calcifications in the line of the duct are pathognomonic.** Splenic artery calcifications sit in the same area, so check whether the calcium follows a vessel.
+Irreversible damage, most often from **long-term alcohol use**; pancreas divisum is a much rarer cause. The classic picture is an **atrophic gland with diffuse calcifications and a dilated, beaded duct**. **Calcifications in the line of the duct are pathognomonic.** Splenic artery calcifications sit in the same area, so check whether the calcium follows a vessel.
 
 > [!figure] Figure 14.5
 > ![[CR p152 fig1.jpg|520]]
@@ -364,7 +365,7 @@ The cystic tumors:
 > Cystic pancreatic tumors as a family: serous cystadenoma (grandmother; microcystic with a central star-shaped scar), mucinous cystic neoplasm (mother; unilocular with thick septa in the body/tail), and solid pseudopapillary tumor (daughter; solid and cystic with a capsule). <span class="fig-src">Crack the Core, p. 342</span>
 
 ### Solid pseudopapillary tumor (SPT): the daughter
-Formerly called solid and papillary epithelial neoplasm (SPEN). It occurs in **young women and children**. Often found by accident. More often in the **tail**. **Low malignant potential**, usually resected.
+Formerly called solid and papillary epithelial neoplasm (SPEN). It occurs in **young women and children** (CTC: almost exclusively women in their 30s, usually Asian or Black *(CTC p. 340)*). Often found by accident. More often in the **tail**. **Low malignant potential**, usually resected.
 
 On imaging: a **large, heterogeneous solid and cystic mass** with **hemorrhage**, and a **capsule**. **The only other pancreatic tumor with a capsule is MCN.**
 
@@ -385,7 +386,7 @@ On imaging: a **large, heterogeneous solid and cystic mass** with **hemorrhage**
 > Mucinous cystic neoplasm: axial unenhanced CT shows a cystic, peripherally calcified mass in the pancreatic tail (arrow). Pathology at resection showed borderline malignancy. <span class="fig-src">Core Radiology, p. 157</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Mucinous in the mother."** Almost always women in their 50s; **~95% in the body/tail**; usually **unilocular** (when multilocular, spaces are >2 cm); **peripheral calcification in ~25%**; **does not communicate with the duct** (IPMN does). All are considered premalignant and removed.
+> **"Mucinous in the mother."** Almost always women in their 50s; **~95% in the body/tail** (*Core Review: ~90%* ([[GI - Pancreas - Questions#Question 11|CR Q 11]])); usually **unilocular** (when multilocular, spaces are >2 cm); **peripheral calcification in ~25%**; **does not communicate with the duct** (IPMN does). All are considered premalignant and removed.
 
 ### Serous cystadenoma: the grandmother
 A **benign** tumor of **elderly women**. It is made of **many small cysts (>6 cysts, each <2 cm)**, a **"bunch of grapes"** that can look solid on CT because so many thin walls are packed together. **MRI shows the cystic nature.** The classic feature is a **central enhancing scar with stellate calcification**.
@@ -431,7 +432,7 @@ Mucin-producing tumors of the duct lining, most common in **elderly men** (thoug
 > Main duct IPMN (diffusely dilated main duct, left arrow) vs side-branch IPMN (small cyst hanging off the duct, right arrow), the common one with much lower malignant potential. <span class="fig-src">Crack the Core, p. 342</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Side-branch IPMN is "the pulmonary nodule of the pancreas":** common, usually meaningless, often in the **head or uncinate**, and usually benign under 3 cm. **Main duct IPMN is "the bad one"**: it can mimic chronic pancreatitis (atrophy, calcification) and resection is considered. CTC's concerning size for the main duct is **>10 mm**.
+> **Side-branch IPMN is "the pulmonary nodule of the pancreas":** common, usually meaningless, often in the **head or uncinate**, and usually benign under 3 cm. **Main duct IPMN is "the bad one"**: it can mimic chronic pancreatitis (atrophy, calcification) and resection is considered. CTC's concerning size for the main duct is **>10 mm** (some sources say 1.5 cm). Other CTC features concerning for malignancy: **diffuse or multifocal** involvement, **enhancing nodules**, and a **solid hypovascular mass**; every main duct IPMN is treated as malignant and resection considered *(CTC p. 342)*.
 
 ### Fukuoka guidelines (2017) for IPMN and MCN
 Cysts **>5 mm** get CT or MRI. Then:
@@ -458,7 +459,7 @@ Cysts **>5 mm** get CT or MRI. Then:
 Pancreatic neuroendocrine (islet cell) tumors are either **hyperfunctioning** (found early because of hormone symptoms) or **non-functioning** (found **larger**, often with **cystic change, central necrosis, and calcification**, so they belong in the cystic differential too). They are **hypervascular** and best seen in the **late arterial phase**; most are solid unless very large. **A hypervascular liver mass with a pancreatic mass is most likely a neuroendocrine metastasis.**
 
 > [!pearl|margin] Pearl · Crack the Core
-> Neuroendocrine tumors go with **MEN1 and von Hippel-Lindau**. **"Non-functional" → large, with calcification**; CTC calls non-functional the most common type overall, and ~80% are malignant.
+> Neuroendocrine tumors go with **MEN1 and von Hippel-Lindau**. **"Non-functional" → large, with calcification**; CTC calls non-functional the most common type overall, and ~80% are malignant, usually large and **already metastatic at diagnosis** *(CTC p. 344)*.
 
 ### Insulinoma
 The **most common** pancreatic endocrine tumor (Core Rad; CTC: most common functioning type, ~75%). Hypoglycemia brings it to attention early, so it has the **best prognosis**; only **~10% are malignant**. **Whipple triad:** hypoglycemia, symptoms of hypoglycemia, and relief with glucose. Usually **small (<2 cm) and solitary**.
@@ -466,10 +467,12 @@ The **most common** pancreatic endocrine tumor (Core Rad; CTC: most common funct
 ### Gastrinoma
 The **second most common**. **Liver metastases at diagnosis in ~60%** (CTC: 30–60% malignant). Excess gastrin causes **Zollinger-Ellison syndrome**: gastritis, diarrhea, peptic ulcers, reflux. With **MEN1** gastrinomas tend to be **multiple and in the duodenum** rather than the pancreas. High gastrin can also cause **gastric carcinoid tumors**, which may regress after the gastrinoma is removed.
 
-Most gastrinomas sit in the **gastrinoma triangle**, bounded by:
+About **90%** of gastrinomas sit in the **gastrinoma triangle** *(CTC p. 344)*, bounded by:
 1. The **junction of the cystic duct and CBD** (superior)
-2. The **second and third portions of the duodenum** (inferior)
-3. The **pancreatic neck and body** (medial)
+2. The **junction of the second and third portions of the duodenum** (inferior)
+3. The **junction of the pancreatic neck and body** (medial)
+
+*(corrected: the inferior and medial borders are the junctions, i.e., the start of the third duodenal portion and the start of the pancreatic body, per CTC p. 344, not the whole segments.)*
 
 > [!figure] Figure 14.20
 > ![[CR p160 fig1.jpg|520]]
@@ -528,13 +531,13 @@ VHL causes cysts in many organs, including the pancreas. Its pancreatic tumors a
 > Cystic fibrosis: fatty replacement of the pancreas (arrow), the most common imaging finding in adult CF. <span class="fig-src">Crack the Core, p. 335</span>
 
 > [!pearl] Pearl · Crack the Core
-> The pancreas is involved in **85–90% of CF patients**, with **fatty replacement (T1 bright)** more common than fibrosis (T1 and T2 dark). An enlarged, fat-replaced gland is **lipomatous pseudohypertrophy** (a buzzword). **Fibrosing colonopathy** is proximal colon wall thickening from enzyme replacement. Small 1–3 mm cysts are common, and patients with some residual function get recurrent pancreatitis.
+> **Complete fatty replacement** is the most common finding in adult CF, and patients diagnosed as adults tend to have more pancreatic trouble *(CTC p. 335)*. The pancreas is involved in **85–90% of CF patients**, with **fatty replacement (T1 bright)** more common than fibrosis (T1 and T2 dark). An enlarged, fat-replaced gland is **lipomatous pseudohypertrophy** (a buzzword). **Fibrosing colonopathy** is proximal colon wall thickening from enzyme replacement. Small 1–3 mm cysts are common, and patients with some residual function get recurrent pancreatitis.
 
 ### Shwachman-Diamond syndrome
 A rare inherited disorder with **diffuse fatty replacement of the pancreas**, exocrine insufficiency, **neutropenia**, and **bone dysplasia** (metaphyseal). **The second most common cause of childhood pancreatic atrophy**, after CF.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Shwachman-Diamond = a kid with diarrhea, short stature (metaphyseal chondrodysplasia), and eczema**, plus a fatty pancreas.
+> **Shwachman-Diamond = a kid with diarrhea, short stature (metaphyseal chondrodysplasia), and eczema**, plus a fatty pancreas. It can also cause **lipomatous pseudohypertrophy** *(CTC p. 335)*.
 
 ### Obesity and steroids
 Both cause **fatty atrophy** of the pancreas.
@@ -571,10 +574,10 @@ If MRI is equivocal, **Tc-99m sulfur colloid** or **Tc-99m heat-damaged RBC** sc
 A **pancreaticoduodenectomy** removes the **pancreatic head, duodenum, gastric antrum, and usually the gallbladder** (and distal CBD). A jejunal loop is brought up for three anastomoses: **gastrojejunostomy, hepatico- (or choledocho-) jejunostomy, and pancreaticojejunostomy**. The **pylorus-preserving** version keeps the stomach and uses the proximal duodenum instead.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **The most common Whipple complications are delayed gastric emptying and pancreatic fistula** (both clinical diagnoses), then wound infection (5–20%).
+> **The most common Whipple complications are delayed gastric emptying and pancreatic fistula** (both clinical diagnoses), then wound infection (5–20%). Definitions: delayed emptying = prolonged need for an NG tube; fistula = amylase-rich drain output >50 mL for more than 7–10 days *(CTC p. 345)*.
 
 ### Pancreas transplant
-Usually done with a kidney transplant for type 1 diabetes with renal failure. Arterial supply comes from a **Y graft** of the donor **SMA** (head) and **splenic artery** (body and tail); venous drainage is via the donor portal vein. Exocrine drainage is now into bowel (older grafts drained into the bladder).
+Usually done with a kidney transplant for type 1 diabetes with renal failure. Arterial supply comes from a **Y graft** of the donor **SMA** (head) and **splenic artery** (body and tail); venous drainage is via the donor portal vein (and the recipient SMV *(CTC p. 346)*). Exocrine drainage is now into bowel (older grafts drained into the bladder).
 
 > [!figure] Figure 14.26
 > ![[CTC1 p346 d1.jpg|520]]
@@ -582,7 +585,7 @@ Usually done with a kidney transplant for type 1 diabetes with renal failure. Ar
 > Combined pancreas/renal transplant: donor duodenum and pancreas with an arterial Y graft and donor portal vein, anastomosed to the external iliac artery and vein. <span class="fig-src">Crack the Core, p. 346</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Graft failure: #1 acute rejection, #2 donor splenic vein thrombosis** (within ~6 weeks; venous clot is much more common than arterial in this graft). Both can cause reversed diastolic flow. **Resistive indices are useless** because the pancreas has no capsule. **"Shrinking transplant" = chronic rejection.**
+> **Graft failure: #1 acute rejection, #2 donor splenic vein thrombosis** (within ~6 weeks; venous clot is much more common than arterial in this graft). Both can cause reversed diastolic flow. **Resistive indices are useless** because the pancreas has no capsule. **"Shrinking transplant" = chronic rejection.** Venous clot outnumbers arterial because the vessels are small and clot starts in tied-off stumps; the dual Y-graft supply protects against arterial loss. **Graft pancreatitis** is common in the first 4 weeks, usually mild, and was more frequent with bladder drainage *(CTC p. 346)*.
 
 ---
 
@@ -598,6 +601,48 @@ Usually done with a kidney transplant for type 1 diabetes with renal failure. Ar
 | **Diffuse enlargement** | Acute pancreatitis, **IgG4 autoimmune pancreatitis**, immunotherapy-related, lymphoma |
 | **Atrophy** | Age, chronic pancreatitis, immunotherapy-related, metabolic syndrome |
 | **Fatty infiltration** | **Cystic fibrosis**, exogenous steroids, obesity, Shwachman-Diamond |
+
+---
+
+## Core Review points
+
+### Pancreatitis
+- Lipase makes the diagnosis; first imaging is ultrasound for gallstones; CT only if unclear or complicated ([[GI - Pancreas - Questions#Question 3|CR Q 3]])
+- Necrosis is best detected on CT after 72 h; watch for disconnected duct ([[GI - Pancreas - Questions#Question 21|CR Q 21]])
+- Most acute collections resolve without drainage; walled-off necrosis infects more often than pseudocysts; CT can't tell infected from sterile ([[GI - Pancreas - Questions#Question 26|CR Q 26]])
+- Pseudoaneurysm (splenic > GDA) in a pancreatitis collection → angiography and embolization ([[GI - Pancreas - Questions#Question 28|CR Q 28]])
+- Chronic pancreatitis causes include hypercalcemia (hyperparathyroidism) besides alcohol ([[GI - Pancreas - Questions#Question 5|CR Q 5]])
+- MRCP intraductal stones: dark T2 filling defects with abrupt upstream dilation ([[GI - Pancreas - Questions#Question 18|CR Q 18]])
+- Groove pancreatitis: crescent between head and thick duodenum with wall cysts, normal ducts; alcohol-related ([[GI - Pancreas - Questions#Question 8|CR Q 8]])
+- Focal autoimmune pancreatitis mimics cancer; long strictures with little upstream dilation; steroid-responsive ([[GI - Pancreas - Questions#Question 25|CR Q 25]])
+
+### Neoplasms
+- Double duct sign: most often pancreatic adenocarcinoma; also ampullary tumors ([[GI - Pancreas - Questions#Question 1|CR Q 1]])
+- Body/tail adenocarcinoma: hypoenhancing mass with upstream duct dilation and tail atrophy ([[GI - Pancreas - Questions#Question 6|CR Q 6]])
+- SMA/celiac encasement >180° = unresectable; ≤180° = borderline → neoadjuvant therapy ([[GI - Pancreas - Questions#Question 16|CR Q 16]])
+- Pancreatic NET syndromes: MEN1, VHL, NF1, tuberous sclerosis; not MEN2 ([[GI - Pancreas - Questions#Question 2|CR Q 2]])
+- Hypervascular rim suggests cystic NET; splenule follows spleen enhancement ([[GI - Pancreas - Questions#Question 4|CR Q 4]])
+- Most common pancreatic metastasis: RCC, hypervascular, often years after nephrectomy ([[GI - Pancreas - Questions#Question 27|CR Q 27]])
+
+### Cystic lesions
+- Honeycomb serous cystadenoma looks solid on CT, cystic on T2; oligocystic form mimics mucinous tumors ([[GI - Pancreas - Questions#Question 9|CR Q 9]])
+- Periampullary duodenal diverticulum mimics a head cyst; gas or oral contrast identifies it ([[GI - Pancreas - Questions#Question 10|CR Q 10]])
+- MCN: thick septa, nodules; complexity seen better on US/MRI than CT ([[GI - Pancreas - Questions#Question 11|CR Q 11]])
+- IPMN main duct 5–9 mm worrisome, ≥10 mm high risk ([[GI - Pancreas - Questions#Question 12|CR Q 12]])
+- Multiple cysts filling at ERCP = side-branch IPMNs; <3 cm followed ([[GI - Pancreas - Questions#Question 13|CR Q 13]])
+- SPT: hemorrhagic (T1-bright) encapsulated mass in a young woman; compare pre/post T1 to avoid calling blood enhancement ([[GI - Pancreas - Questions#Question 15|CR Q 15]])
+- VHL: pancreatic cysts common, but renal cell carcinoma is the leading cause of death ([[GI - Pancreas - Questions#Question 29|CR Q 29]])
+
+### Congenital, fat, and trauma
+- Complete fatty replacement is the most common abdominal CF finding ([[GI - Pancreas - Questions#Question 14|CR Q 14]])
+- Annular pancreas can mimic a head mass; MRCP shows the encircling duct ([[GI - Pancreas - Questions#Question 17|CR Q 17]])
+- Focal fatty head infiltration: out-of-phase signal loss confirms ([[GI - Pancreas - Questions#Question 19|CR Q 19]])
+- Neck laceration with fluid between splenic vein and pancreas → ERCP; main duct disruption usually needs surgery ([[GI - Pancreas - Questions#Question 7|CR Q 7]])
+
+### Technique and surgery
+- Secretin MRCP distends ducts and tests exocrine function; avoid in acute pancreatitis ([[GI - Pancreas - Questions#Question 24|CR Q 24]])
+- Puestow = longitudinal pancreaticojejunostomy; Frey adds head coring; distal pancreatectomy usually includes splenectomy ([[GI - Pancreas - Questions#Question 20|CR Q 20]])
+- Post-Whipple afferent limb near the porta can mimic recurrence or abscess ([[GI - Pancreas - Questions#Question 22|CR Q 22]])
 
 ---
 

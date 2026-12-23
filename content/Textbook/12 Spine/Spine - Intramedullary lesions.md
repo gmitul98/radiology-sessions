@@ -21,7 +21,7 @@ cssclasses: [textbook, sys-spine]
 > - **Tumors expand the cord; most non-neoplastic lesions don't.** Astrocytoma + ependymoma = 90% of intramedullary tumors.
 > - **Astrocytoma = kids, eccentric, ill-defined, NF1. Ependymoma = adults, central, well-defined, hemorrhage with a hemosiderin cap, NF2.** Hemangioblastoma = small, superficial/dorsal, avidly enhancing nodule, VHL.
 > - **MS in the cord: short (≤2 segments), peripheral, less than half the cross-section, cervical cord, no swelling.** **NMOSD: longitudinally extensive (>3 segments), central, whole cross-section, aquaporin-4.** Anti-MOG looks like NMOSD but favors the conus.
-> - **Owl eyes (anterior horns bright on T2 + restricted diffusion) = anterior spinal artery infarct.** Classic setting: aortic surgery or stent graft covering the artery of Adamkiewicz (left, T9–T12).
+> - **Owl eyes (anterior horns bright on T2 + restricted diffusion) = anterior spinal artery infarct.** Classic setting: aortic surgery or stent graft covering the artery of Adamkiewicz (left; T8–T11 per CTC, T9–T12 per Core Rad).
 > - **Dural AV fistula** = the most common spinal vascular malformation: older man, long-segment cord edema + dorsal serpentine flow voids (Foix-Alajouanine).
 > - **Dorsal column "inverted V" T2 signal = B12 deficiency (subacute combined degeneration)**; same look in HIV vacuolar myelopathy, tabes dorsalis, copper deficiency, nitrous oxide.
 > - **Cord hematoma (blood in the cord) carries the worst prognosis** after trauma. Central cord syndrome is the most common incomplete cord syndrome.
@@ -32,6 +32,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#3. Vascular lesions|3. Vascular lesions]]
 > - [[#4. Toxic and metabolic lesions|4. Toxic and metabolic lesions]]
 > - [[#5. Syrinx, compression, and trauma|5. Syrinx, compression, and trauma]]
+> - [[#Core Review points|Core Review points]]
 > - [[#6. Practice cases|6. Practice cases]]
 
 ---
@@ -66,7 +67,7 @@ Two general rules:
 ### Ependymoma
 - **The most common intramedullary tumor in adults** and the second most common in children.
 - Associated with **NF2** (along with schwannomas and meningiomas). "MISME": multiple inherited schwannomas, meningiomas, and ependymomas.
-- Most are WHO grade II. The **myxopapillary** variant (WHO I) lives at the conus and filum and is usually intradural extramedullary; it is covered in the next note.
+- Most are WHO grade II. The **myxopapillary** variant (now CNS WHO grade 2 under WHO 2021; *corrected, the books list it as grade I*) lives at the conus and filum and is usually intradural extramedullary; it is covered in the next note.
 - **Well-defined margins and intense, heterogeneous enhancement.** Cysts in up to half (more often polar, non-tumoral cysts at the ends than cysts inside the tumor). A syrinx may be present.
 - **Hemorrhage is common**, which gives the **hemosiderin cap sign**: dark rims at the top and bottom poles of the tumor on T2.
 - It is **central** in the cord, because it arises from the ependymal lining of the central canal.
@@ -134,6 +135,7 @@ For non-tumor cord signal, the length of the lesion is the first sorting step. "
 - The **cervical cord** is most commonly involved.
 - Typical lesion: focal T2 hyperintensity seen in two planes, **short (1–2 vertebral segments), peripheral, occupying less than half of the cord cross-section.**
 - An active lesion may enhance and mimic tumor. Clues that it's MS: **no cord expansion**, other lesions in the brain and spine, and **CSF oligoclonal bands**.
+- Acute lesions can enhance or restrict; a heavy lesion burden can leave **cord atrophy** *(CTC pp. 294–295)*.
 
 > [!figure|panels] Figure 108.6
 > ![[CR p864 fig1.jpg|520]] ![[CR p864 fig2.jpg|520]]
@@ -146,6 +148,7 @@ For non-tumor cord signal, the length of the lesion is the first sorting step. "
 ### Acute disseminated encephalomyelitis (ADEM)
 - Monophasic demyelination after a **viral infection or vaccination**, usually in **children**.
 - The cord is involved in a minority: multifocal or large confluent T2 lesions with **cord swelling** and variable enhancement.
+- *CTC's comparison table lists ADEM cord lesions as not swollen or less swollen (CTC p. 295); Core Radiology describes swelling.*
 
 > [!pearl] Pearl · Crack the Core
 > ADEM favors the **dorsal white matter** of the cord. **Cranial nerve enhancement** suggests ADEM. Anti-MOG IgG is positive in about half of cases, and ADEM can involve the **basal ganglia and pons**, which is unusual for MS.
@@ -155,6 +158,7 @@ For non-tumor cord signal, the length of the lesion is the first sorting step. "
 - **Cord:** T2 bright ("**bright spotty lesions**," some areas brighter than CSF), **longitudinally extensive (>3 contiguous segments)** and **transversely extensive (most of the cross-section)**. Swelling and patchy or ring enhancement when acute, atrophy later. Cervicothoracic cord.
 - **Optic nerve:** long lesions (more than half the nerve), **posterior** nerve, often **bilateral, extending to the chiasm**.
 - **Brain** (less common): periependymal areas, such as the area postrema of the dorsal medulla, around the ventricles, and the aqueduct.
+- Course can be **monophasic or relapsing**; brain lesions are more common in **Asian** patients *(CTC p. 294)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Why periventricular?** Aquaporin-4 channels are most concentrated around the ventricles, so that's where the NMO antibody hits. NMO (Devic) favors the **optic nerves and cervical cord**, and is longer and fatter than MS.
@@ -179,6 +183,7 @@ For non-tumor cord signal, the length of the lesion is the first sorting step. "
 ### Transverse myelitis
 - A **clinical syndrome**: acute or subacute motor, sensory, or autonomic dysfunction below the level of an inflammatory cord lesion.
 - Either idiopathic or part of another disease: MS, ADEM, NMOSD, anti-MOG, infection, sarcoidosis, connective tissue disease (lupus).
+- CTC's list adds **post-vaccination (classically rabies)**, Sjögren, paraneoplastic, and AV malformation *(CTC p. 294)*.
 - Imaging: **cord enlargement with edema and patchy enhancement.**
 
 > [!pearl] Pearl · Crack the Core
@@ -259,6 +264,8 @@ Tertiary **neurosyphilis**: demyelination of the **dorsal columns**, seen as lon
 - The result is **venous hypertension → progressive congestive myelopathy.** Typical patient: an **older man** with slowly worsening leg weakness and sensory loss.
 - MRI: **long-segment central cord edema** (± mild swelling) with **dilated perimedullary flow voids**, usually dorsal. CT myelography shows serpentine intradural filling defects.
 - CTA/MRA can miss it. Catheter angiography may be needed on clinical grounds or when there is hemorrhage.
+- *CTC: angiography is the gold standard, though CTA or MRA usually suffices (CTC p. 292). Share of spinal vascular malformations: 85% per CTC, about 70% per the Neuro Core Review ([[Spine - Intramedullary lesions - Questions#Question 10|CR Q 10]]).*
+- Most common level: **thoracic** *(CTC p. 292)*.
 - **Foix-Alajouanine** is the eponym for the congestive myelopathy of a dAVF.
 - Less common high-flow lesions: **intramedullary glomus AVM** (nidus in the cord), **juvenile/metameric AVM** (many feeders, big nidus in the cord and sometimes bone and soft tissue), and **pial (perimedullary) AVF** fed by the anterior or posterior spinal artery.
 
@@ -280,7 +287,7 @@ Tertiary **neurosyphilis**: demyelination of the **dorsal columns**, seen as lon
 | Patient | Older man | Younger | Anyone |
 | Presentation | Slow congestive myelopathy | **Hemorrhage (SAH)** | None |
 | Nidus | None (direct fistula at the root sleeve) | **In the cord** | — |
-| Cord | Long-segment central edema, swollen | Nidus ± hemorrhage | **Normal** |
+| Cord | Long-segment central edema, ± mild swelling | Nidus ± hemorrhage | **Normal** |
 | Surface vessels | Punctate, serpentine dorsal flow voids | Flow voids | **Blob-like dark areas** |
 
 ### Low-flow vascular malformation (cavernous malformation)
@@ -399,6 +406,21 @@ MRI grades severity and predicts outcome:
 | Mechanism | **Hyperextension + stenosis** | **Flexion**, ASA ischemia | **Penetrating**, rotation | Hyperextension (rare) |
 | Deficit | **Arms > legs** | Motor, pain, temp lost; **dorsal columns spared** | Ipsilateral motor, contralateral pain/temp | Proprioception lost |
 | Frequency | **Most common** | — | — | Uncommon |
+
+---
+
+## Core Review points
+
+### Inflammatory
+- **Neurosarcoid** without systemic sarcoid is very rare (<1%); look for hilar nodes (even on the localizer). Cord: expansion with **peripheral nodular enhancement** ([[Spine - Intramedullary lesions - Questions#Question 1|CR Q 1]]) ([[Spine - Intramedullary lesions - Questions#Question 5|CR Q 5]]).
+- Young adult with **bilateral optic neuritis** and limb weakness: image the cervical cord for NMO ([[Spine - Intramedullary lesions - Questions#Question 2|CR Q 2]]).
+- MS dissemination in **space** = lesions in two sites (e.g., periventricular + cord); simultaneous enhancing + non-enhancing lesions (or a new lesion on follow-up) = dissemination in **time** ([[Spine - Intramedullary lesions - Questions#Question 4|CR Q 4]]).
+- **Dorsal columns** carry fine touch, vibration, and proprioception ([[Spine - Intramedullary lesions - Questions#Question 6|CR Q 6]]).
+
+### Tumor, trauma, vascular
+- Acute fracture with focal cord expansion and T2 signal = **contusion**; add GRE for blood ([[Spine - Intramedullary lesions - Questions#Question 3|CR Q 3]]).
+- **Astrocytoma:** infiltrative, enhancing, typically 4–7 segments, thoracic. **Ependymoma:** cervical most common, polar cysts, hemosiderin cap ([[Spine - Intramedullary lesions - Questions#Question 8|CR Q 8]]) ([[Spine - Intramedullary lesions - Questions#Question 9|CR Q 9]]).
+- **Central gray matter infarct** after severe perioperative hypotension. **Posterior spinal artery infarct** is unilateral, loses vibration and proprioception; acute infarcts don't enhance ([[Spine - Intramedullary lesions - Questions#Question 11|CR Q 11]]).
 
 ---
 

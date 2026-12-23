@@ -21,7 +21,7 @@ cssclasses: [textbook, sys-cardiac]
 > - **Takotsubo:** older woman, emotional stress, MI-like presentation, **normal coronaries, apical ballooning, NO delayed enhancement**.
 > - **Arrhythmogenic cardiomyopathy:** fibrofatty replacement, **RV dyskinesia/akinesia plus RV dilation or low EF** are the imaging criteria; **fat is no longer a criterion**.
 > - **Noncompaction:** spongy, hypertrabeculated LV; **noncompacted:compacted ratio >2.3 in diastole**.
-> - **HCM:** most common cardiomyopathy, autosomal dominant; septum **≥15 mm and ≥1.5× the lateral wall**; **≥30 mm → ICD**; SAM; **midwall LGE at the RV insertion points**.
+> - **HCM:** most common genetic cardiomyopathy, autosomal dominant; septum **≥15 mm and ≥1.5× the lateral wall**; **≥30 mm → ICD**; SAM; **midwall LGE at the RV insertion points**.
 > - **Restrictive (myocardial) vs constrictive (pericardial):** same physiology; constrictive has **thick pericardium and septal bounce** and is surgically curable.
 > - **Amyloid is the most common cause of restrictive cardiomyopathy** ("difficult to null myocardium").
 > - **Dilated CM:** ischemic → territorial subendocardial LGE; idiopathic → none or **midwall stripe**.
@@ -84,7 +84,7 @@ Previously called **arrhythmogenic right ventricular dysplasia (ARVD)** because 
 ## 3. Myocardial noncompaction
 *Core Rad p. 526 · CTC p. 142*
 
-A **developmental defect**: part of the LV fails to compact into solid myocardium. The LV looks **as heavily trabeculated as the RV**, with deep intertrabecular recesses and a thin compact wall. A **noncompacted-to-compacted ratio ≥2.3 at end diastole** is the proposed criterion (**highly sensitive but not specific**). Patients have more **arrhythmias, thrombus, stroke, and heart failure**, often young.
+A **developmental defect**: part of the LV fails to compact into solid myocardium. The LV looks **as heavily trabeculated as the RV**, with deep intertrabecular recesses and a thin compact wall. A **noncompacted-to-compacted ratio >2.3 at end diastole** is the proposed criterion (**highly sensitive but not specific**). Patients have more **arrhythmias, thrombus, stroke, and heart failure**, often young.
 
 > [!figure|panels] Figure 61.4
 > ![[CR p526 fig1.jpg|520]] ![[CR p526 fig2.jpg|520]]
@@ -97,14 +97,14 @@ A **developmental defect**: part of the LV fails to compact into solid myocardiu
 > Noncompaction in systole and diastole: spongy LV with prominent trabeculation and no normal myocardial thickening. <span class="fig-src">Crack the Core, p. 142</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword: "prominent ventricular trabeculation."** Ratio **>2.3:1** noncompacted to compacted myocardium at end diastole; heart failure at a young age.
+> **Buzzword: "prominent ventricular trabeculation."** Ratio **>2.3:1** noncompacted to compacted myocardium at end diastole; heart failure at a young age. CTC calls it an uncommon **congenital** cardiomyopathy of loosely packed myocardium *(CTC p. 142)*.
 
 ---
 
 ## 4. Hypertrophic cardiomyopathy
 *Core Rad pp. 526–527 · CTC p. 142*
 
-HCM is **autosomal dominant** and is **the most common cardiomyopathy**. The LV wall thickens (diffusely or focally) **without dilation**, from myofibril disarray, and diastolic filling suffers.
+HCM is **autosomal dominant** and is **the most common genetic (inherited) cardiomyopathy**. *Books differ on "most common overall": Core Rad (p. 526) gives HCM; the Core Review gives DCM.* The LV wall thickens (diffusely or focally) **without dilation**, from myofibril disarray, and diastolic filling suffers.
 
 - **LGE:** patchy **mid-myocardial** enhancement in hypertrophied segments and at the **junctions of the septum with the RV free wall** (the RV insertion points). Cine shows reduced diastolic filling.
 - **Asymmetric septal hypertrophy** (idiopathic hypertrophic subaortic stenosis, IHSS) can **obstruct the LVOT**. Criteria: end-diastolic wall thickness **≥15 mm** and a septal-to-lateral ratio **≥1.5**. **Wall thickness ≥30 mm → ICD.**
@@ -149,7 +149,7 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 | | Restrictive cardiomyopathy | Constrictive pericarditis |
 | --- | --- | --- |
 | Where the problem is | **Myocardium** | **Pericardium** |
-| Pericardium | Normal | **Thickened (≥4 mm), often calcified** |
+| Pericardium | Normal | **Thickened (>4 mm), often calcified** |
 | Septum on cine | Normal motion | **Diastolic septal bounce**, worse on inspiration |
 | Myocardial LGE | Often (amyloid, sarcoid) | **None** |
 | Causes | Amyloid, sarcoid, hemochromatosis, Loeffler | Post-surgery, viral, TB, radiation |
@@ -157,6 +157,9 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Restrictive = myocardial process; constrictive = pericardial process.** Constrictive has a thick pericardium, septal bounce (sigmoidization), and **no abnormal myocardial LGE**.
+
+- CTC: restrictive causes = **endocardial fibroelastosis**, infiltration (**amyloid**, most common), and **iron (hemochromatosis)** *(CTC p. 140)*.
+- **Constriction:** most common cause in the developed world = **idiopathic/presumed viral** (also post-CABG); in developing nations = **TB**. Pericardium **>4 mm**; calcification (largest over the **AV groove**) is diagnostic. The diastolic septal bounce is **most pronounced in inspiration** (ventricular interdependence) *(CTC p. 140)*.
 
 ---
 
@@ -166,7 +169,7 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 **Diffuse chamber enlargement with impaired systolic function**, usually involving both ventricles. It can be ischemic or non-ischemic. It is the **most common non-ischemic cardiomyopathy**, often idiopathic; other causes include **alcohol, myocarditis, and drug toxicity** (CTC adds doxorubicin, cyclosporine, Chagas). MRI or CT helps find the cause:
 
 - **Ischemic:** delayed enhancement in a **vascular distribution**, or coronary disease on CCTA.
-- **Idiopathic:** no enhancement, or **midwall (mesocardial) LGE in up to 41%**, of uncertain significance.
+- **Idiopathic:** no enhancement, or **midwall (mesocardial) LGE in up to 41%**, of uncertain significance. *(The Core Review gives about 30% and treats the stripe as a sudden-death risk marker.)*
 - **Catheter angiography is recommended** to exclude CAD in a new diagnosis of DCM.
 
 > [!figure|panels] Figure 61.8
@@ -197,6 +200,38 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A kid (boy) with a dilated heart and midwall enhancement → muscular dystrophy.**
+
+## Core Review points
+
+### Physiology and function
+- **EF = SV / EDV**; normal ≈ 55% ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 5|CR Q 5]])
+- **Atrial systole** adds 20–30% of filling and raises **preload**, not afterload ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 2|CR Q 2]])
+- **Deep inspiration** raises right-heart preload; tachycardia and stiff ventricles lower it ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 3|CR Q 3]])
+- **Diastolic dysfunction** = HF with **normal EF** and progressive **LA enlargement**; HOCM raises LA pressure ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 6|CR Q 6]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 1|CR Q 1]])
+- **E/A <1** = impaired relaxation; **E/A >2** = restrictive filling ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 23|CR Q 23]])
+- **Subaortic membrane:** thin dark line just below the aortic valve; raises afterload like AS ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 4|CR Q 4]])
+
+### HCM and its mimics
+- HCM phenotypes: asymmetric septal, apical, concentric, midventricular ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 8|CR Q 8]])
+- HCM sudden-death risks: family history, syncope, **wall >30 mm**, NSVT, **LGE** → ICD ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 14|CR Q 14]])
+- **Basal septal bulge** without HCM: elderly, hypertension, **severe AS** ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 13|CR Q 13]])
+- **Danon disease:** young man with HF, myopathy, intellectual disability; hypertrophy with **subendocardial** LGE ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 24|CR Q 24]])
+
+### ARVC and benign RV fat
+- **ARVC Task Force imaging:** regional RV akinesia/dyskinesia plus dilation or low RVEF; **fat and LGE are not criteria** ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 7|CR Q 7]])
+- Fat in a **thick** RV wall with normal size and function (older obese woman) = **benign** ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 21|CR Q 21]])
+- Isolated RV **apicolateral bulge** with normal size = **normal variant** ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 25|CR Q 25]])
+
+### Dilated, restrictive, and other
+- **Idiopathic** = most common DCM cause; DCM = most common cardiomyopathy and transplant indication ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 18|CR Q 18]])
+- **Midwall septal LGE stripe** in non-ischemic DCM marks sudden-death risk ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 16|CR Q 16]])
+- **Peripartum CM:** last month of pregnancy to **5 months postpartum**, EF <45% ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 22|CR Q 22]])
+- **Restrictive CM:** normal-size ventricles, **biatrial enlargement**; infiltrative (secondary) causes are most common ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 15|CR Q 15]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 20|CR Q 20]])
+- **Constrictive pericarditis:** pericardium **>4 mm**, septal bounce, equalized pressures; developed world: idiopathic/viral, post-surgery, post-radiation; TB in developing nations ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 9|CR Q 9]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 20|CR Q 20]])
+- **AL** is the most common cardiac amyloid; amyloid is a **relative transplant contraindication** ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 17|CR Q 17]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 27|CR Q 27]])
+- **T2\* <20 ms** = iron overload, **<10 ms** severe; rising T2\* = chelation response ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 11|CR Q 11]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 26|CR Q 26]])
+- Noncompaction trabeculations are **apical to the papillary muscles**; may be biventricular ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 10|CR Q 10]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 19|CR Q 19]])
+- **Takotsubo variants:** apical (most common), midventricular, basal ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 12|CR Q 12]])
 
 ---
 

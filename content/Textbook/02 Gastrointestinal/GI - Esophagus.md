@@ -52,6 +52,9 @@ cssclasses: [textbook, sys-gi]
 ### The esophagus
 The **cricopharyngeus is the upper esophageal sphincter** and marks the border between the hypopharynx and the cervical esophagus. The esophagus runs from there to the GE junction and passes through the diaphragmatic hiatus at about **T10**. On a normal swallow, the aortic arch and left mainstem bronchus make smooth impressions on the left side of the esophagus.
 
+- Normal mucosa: **thin, parallel, uniform folds** *(CTC p. 262)*.
+- On swallowing the larynx **rises and moves forward** *(CTC p. 262)*.
+
 > [!figure] Figure 16.1
 > ![[CR p173 fig1.jpg|520]]
 >
@@ -253,6 +256,8 @@ The angle a lesion makes with the esophageal wall tells you which layer it comes
 ### Mesenchymal tumors (leiomyoma and friends)
 Benign mesenchymal tumors (leiomyoma, lipoma, hemangioma, and others) are the **most common submucosal esophageal tumors**, and **leiomyoma is the most common** of them. On barium, a smooth, round, submucosal filling defect.
 
+- Leiomyoma is most common in the **distal third**; **diffuse esophageal leiomyomatosis** is linked to **Alport syndrome** *(CTC Vol 2 p. 576)*.
+
 Compared with leiomyoma, **esophageal GIST is rare** and can be benign or malignant. That flips in the stomach, where **GIST is more common than leiomyoma**.
 
 ### Adenoma
@@ -272,6 +277,7 @@ Varices **change size and shape with peristalsis and Valsalva**, which separates
 
 - **Uphill varices** (common) come from **portal hypertension** and involve the **distal** esophagus. Blood flows "uphill": portal vein → **left gastric (coronary) vein** → periesophageal plexus → azygos/hemiazygos → SVC.
 - **Downhill varices** (less common) come from **SVC obstruction** and involve the **proximal** esophagus. Collaterals include the supreme intercostal veins, bronchial veins, and inferior thyroidal veins.
+- Varices on barium: linear, serpentine filling defects that **scallop** the contour; uphill varices stay in the **lower half**, downhill in the **upper half** *(CTC p. 270)*.
 
 > [!figure] Figure 16.8
 > ![[CR p178 fig1.jpg|520]]
@@ -371,7 +377,8 @@ A submucosal mesenchymal tumor, usually **bulkier and more irregular** than the 
 ### Achalasia
 The **lower esophageal sphincter fails to relax** and the smooth-muscle esophagus loses normal peristalsis, because of abnormal ganglion cells in the **myenteric (Auerbach) plexus**. The classic picture is a **massively dilated esophagus tapering to a smooth bird's beak** at the GE junction.
 
-- **Vigorous achalasia** is an earlier, milder form with repetitive non-propulsive contractions.
+- **Vigorous achalasia** is a less severe form with repetitive non-propulsive contractions. More common in **women**, but the secondary cancer is more common in **men** *(CTC p. 269)*.
+- Achalasia involves the smooth-muscle **distal two-thirds**: **absent primary peristalsis** *(CTC p. 269)*.
 - **Chagas disease** (*Trypanosoma cruzi*) causes a secondary achalasia that looks identical.
 - **Complications:** **esophageal cancer** (squamous, after a lag of at least 20 years) and **Candida** from stasis.
 - **Treatment:** pneumatic dilation, **Heller myotomy**, peroral endoscopic myotomy (**POEM**), or botulinum toxin injection.
@@ -408,6 +415,7 @@ A systemic collagen disease. The esophagus is involved in **80%**: smooth muscle
 
 ### Diffuse esophageal spasm
 A clinical syndrome of **chest pain or dysphagia** from repetitive non-propulsive contractions, which give the **corkscrew esophagus** on barium.
+- The study is usually normal; on a test, expect corkscrew **tertiary contractions favoring the distal esophagus** *(CTC p. 268)*.
 
 > [!figure] Figure 16.16
 > ![[CR p181 fig1.jpg|520]]
@@ -557,7 +565,52 @@ Lateral esophagram vascular impressions (CTC):
 > [!pitfall] Pitfall · Crack the Core
 > **Dysphagia lusoria** = trouble swallowing from an aberrant right subclavian artery.
 
+### Boerhaave syndrome (CTC)
+- Full-thickness rupture of the esophagus from **vomiting** → pneumomediastinum and mediastinitis; exam buzzword **Hamman crunch** *(CTC p. 108)*.
+- **Vomiting + chest pain → esophagram with water-soluble contrast** *(CTC p. 108)*.
+
 ---
+
+## Core Review points
+
+### Hiatal hernia, reflux, and Barrett's
+- **Type I (sliding)** hiatal hernia is by far the most common: GE junction above the hiatus ([[GI - Esophagus - Questions#Question 1|CR Q 1]])
+- GERD on double contrast: distal stricture, ulcers, nodularity, **sacculations** ([[GI - Esophagus - Questions#Question 2|CR Q 2]])
+- **Achalasia** is not associated with GERD (tight LES) ([[GI - Esophagus - Questions#Question 3|CR Q 3]])
+- Barrett's signs (high stricture, reticular mucosa) → **endoscopy with biopsy** ([[GI - Esophagus - Questions#Question 4|CR Q 4]])
+- **Sentinel polyp** at the GE junction marks esophagitis → still endoscope ([[GI - Esophagus - Questions#Question 5|CR Q 5]])
+- Schatzki impaction = **"steakhouse syndrome"** ([[GI - Esophagus - Questions#Question 6|CR Q 6]])
+
+### Infection and inflammation
+- **Candida** = most common infectious esophagitis; poorly controlled diabetes is a risk ([[GI - Esophagus - Questions#Question 10|CR Q 10]])
+- CMV ulcer → **confirm endoscopically** (ganciclovir toxic); **EBV** = deep linear ulcers ([[GI - Esophagus - Questions#Question 11|CR Q 11]])
+- **EoE:** fixed rings, upper/mid stricture, or **small-caliber esophagus** ([[GI - Esophagus - Questions#Question 18|CR Q 18]])
+- Upper strictures/webs: **bullous pemphigoid**, epidermolysis bullosa, GVHD, SJS; cervical **inlet patch** ([[GI - Esophagus - Questions#Question 21|CR Q 21]])
+- **Pill esophagitis** sits in the mid-esophagus at the arch/left main bronchus ([[GI - Esophagus - Questions#Question 2|CR Q 2]])
+- Lye stricture raises cancer risk **~1000-fold** after decades ([[GI - Esophagus - Questions#Question 15|CR Q 15]])
+
+### Perforation
+- CT perforation signs: **periesophageal air, fluid, wall thickening**; **water-soluble contrast first**, barium if negative ([[GI - Esophagus - Questions#Question 12|CR Q 12]])
+- **Boerhaave:** **left posterolateral distal** tear; **Mackler triad** (vomiting, chest pain, subcutaneous emphysema); add CT if fluoro negative ([[GI - Esophagus - Questions#Question 13|CR Q 13]])
+- Perforation is mostly **iatrogenic**; aspiration risk → **iso-osmolar** contrast, never Gastrografin ([[GI - Esophagus - Questions#Question 14|CR Q 14]])
+
+### Masses and cancer
+- Esophagus is the only GI site where **leiomyoma > GIST**; **granular cell tumor** mimics it ([[GI - Esophagus - Questions#Question 20|CR Q 20]])
+- Adenocarcinoma risks: **GERD, obesity, smoking**; alcohol no, **H. pylori protective** ([[GI - Esophagus - Questions#Question 19|CR Q 19]])
+- **CT for T4** (aortic contact ≥90°, lost fat triangle); EUS T1–T3/nodes; PET metastases ([[GI - Esophagus - Questions#Question 17|CR Q 17]])
+
+### Motility
+- Achalasia = loss of **Auerbach plexus** neurons; CXR tubular mediastinal mass with air–fluid level ([[GI - Esophagus - Questions#Question 7|CR Q 7]])
+- Achalasia manometry: **absent peristalsis, high LES pressure, incomplete relaxation** ([[GI - Esophagus - Questions#Question 24|CR Q 24]])
+- **Scleroderma:** lost stripping wave below the arch, **patulous GE junction**, free reflux; myasthenia hits the proximal esophagus ([[GI - Esophagus - Questions#Question 8|CR Q 8]])
+- **Epiphrenic diverticulum** ↔ achalasia ([[GI - Esophagus - Questions#Question 9|CR Q 9]])
+- Varices: **recumbent RAO, collapsed esophagus (mucosal relief)** ([[GI - Esophagus - Questions#Question 16|CR Q 16]])
+
+### Pharynx and swallowing
+- **Cricopharyngeal bar:** posterior **C5–6** impression, linked to GERD ([[GI - Esophagus - Questions#Question 22|CR Q 22]])
+- Bilateral transient **lateral pharyngeal pouches** are common; fixed lateral diverticulum in horn players ([[GI - Esophagus - Questions#Question 23|CR Q 23]])
+- **Penetration** = vestibule above the cords; **aspiration** = below; hyoid elevates normally ([[GI - Esophagus - Questions#Question 25|CR Q 25]])
+- Unilateral pharyngeal paresis → barium pushed to the atonic side, **pseudomass** ([[GI - Esophagus - Questions#Question 26|CR Q 26]])
 
 ## 11. Practice cases
 

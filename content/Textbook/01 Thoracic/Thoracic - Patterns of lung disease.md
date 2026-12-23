@@ -168,7 +168,7 @@ Processes that **infiltrate the lymphatics** make the septa lumpy and asymmetric
 > Interlobular septal thickening: smooth and symmetric (edema) vs nodular and asymmetric (lymphangitic spread of tumor). <span class="fig-src">Crack the Core, p. 83</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Smooth and symmetric = edema. Nodular and asymmetric = lymphangitic carcinomatosis.** Unlike fibrosis, lymphangitic tumor thickens the septa **without distorting** the lobule. The most common cause of lymphangitic carcinomatosis is lung cancer itself; extrathoracic culprits are breast, stomach, pancreas, and prostate.
+> **Smooth and symmetric = edema. Nodular and asymmetric = lymphangitic carcinomatosis.** Unlike fibrosis, lymphangitic tumor thickens the septa **without distorting** the lobule. The most common cause of **unilateral** lymphangitic carcinomatosis is lung cancer itself *(CTC p. 72)*; extrathoracic culprits are breast, stomach, pancreas, and prostate.
 
 <div class="tbl-cap"><b>Table 2.2</b></div>
 
@@ -316,6 +316,8 @@ A **miliary** pattern is innumerable tiny random nodules the size of millet seed
 > [!pearl] Pearl · Crack the Core
 > Hematogenous mets favor the **lower lobes** (more blood flow). The **feeding vessel sign** (a vessel running into a nodule) means hematogenous origin: think **mets or septic emboli**. "Cannonball" mets are classically **renal cell** or **choriocarcinoma**.
 
+- Main hematogenous culprits: breast, kidney, thyroid, colon, and head and neck squamous cell (the last classically cavitates). Mets tend to be smoother than the primary *(CTC p. 72)*.
+
 ### Tree-in-bud
 Small nodules on the ends of linear branching lines. The branches are **mucus-, pus-, or fluid-impacted bronchioles** (normally invisible), and the buds are impacted terminal bronchioles. Because centrilobular airways sit 5–10 mm from the pleura, that is where the pattern appears.
 
@@ -371,7 +373,7 @@ A single cavity is most likely **cancer or infection**:
 > Mnemonic **CAVITY**: **C**ancer (squamous), **A**utoimmune (GPA, rheumatoid/Caplan), **V**ascular (septic or bland emboli), **I**nfection (TB), **T**rauma (pneumatocele), **Y**oung (congenital: CPAM, sequestration).
 
 > [!pearl] Pearl · Crack the Core
-> **Septic emboli** are **lower lobe and peripheral**, can be wedge-shaped (infarcts), and often **cavitating**. Look for the feeding vessel sign. Sources: tricuspid endocarditis (IV drug use), infected lines. **Lemierre syndrome** = jugular vein thrombosis with septic emboli after a throat infection, usually **Fusobacterium necrophorum**.
+> **Septic emboli** are **lower lobe and peripheral**, can be wedge-shaped (infarcts), and often **cavitating**. Look for the feeding vessel sign. Sources: tricuspid endocarditis (IV drug use), infected lines. Complications: **empyema and pneumothorax** *(CTC p. 62)*. **Lemierre syndrome** = jugular vein thrombosis with septic emboli after a throat infection, usually **Fusobacterium necrophorum**.
 
 ---
 
@@ -386,12 +388,12 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 > Lymphangioleiomyomatosis: Axial CT shows bilateral thin-walled cysts that are of varying sizes but are predominantly regular in shape. There is a small left pleural effusion (chylous). <span class="fig-src">Core Radiology, p. 19</span>
 
 ### Multiple cysts
-- **Lymphangioleiomyomatosis (LAM):** smooth muscle proliferation around the distal airways. **Round, uniform, thin-walled cysts in a diffuse distribution.** Women of childbearing age (estrogen-dependent) and tuberous sclerosis. Can cause **chylous effusion**.
-- **Pulmonary Langerhans cell histiocytosis (LCH):** young smokers. Starts as **upper-lobe centrilobular nodules** that cavitate into **irregular, bizarre-shaped cysts**. Spares the costophrenic angles.
+- **Lymphangioleiomyomatosis (LAM):** smooth muscle proliferation around the distal airways. **Round, uniform, thin-walled cysts in a diffuse distribution.** Women of childbearing age (estrogen-dependent) and tuberous sclerosis. Can cause **chylous effusion**. Usually progresses despite hormonal therapy *(CTC p. 75)*.
+- **Pulmonary Langerhans cell histiocytosis (LCH):** young smokers. Starts as **upper-lobe centrilobular nodules** that cavitate into **irregular, bizarre-shaped cysts** (bizarre shapes form when two or more cysts merge) *(CTC p. 75)*. Spares the costophrenic angles.
 - **Lymphoid (lymphocytic) interstitial pneumonia (LIP):** rare, usually with **Sjögren syndrome**; lymphocytic infiltrate and multiple cysts.
 - **Amyloidosis:** looks similar to LIP.
 - **Birt-Hogg-Dubé:** autosomal dominant; lung cysts, renal cysts, and renal tumors (**chromophobe RCC and oncocytoma**). The cysts can cause spontaneous pneumothorax.
-- **Pneumocystis pneumonia:** cysts in late disease.
+- **Pneumocystis pneumonia:** cysts in late disease; pneumatoceles in about 30% *(CTC p. 76)*.
 
 > [!figure] Figure 2.25
 > ![[CTC1 p75 d1.jpg|520]]
@@ -404,7 +406,7 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 > Birt-Hogg-Dubé: thin-walled oval cysts in the lower, paramediastinal lungs, with bilateral renal masses. <span class="fig-src">Crack the Core, p. 75</span>
 
 > [!pearl] Pearl · Crack the Core
-> **LCH:** smoker, 20s–30s, upper/mid zones, nodules → bizarre thick-walled cysts, **spares the costophrenic angles**, about half resolve if they stop smoking. **LAM:** women of childbearing age or tuberous sclerosis, round thin cysts everywhere, **chylothorax**. **BHD:** lower-lobe, paramediastinal, oval cysts + **renal tumors**.
+> **LCH:** smoker, 20s–30s, upper/mid zones, nodules → bizarre thick-walled cysts, **spares the costophrenic angles**, about half resolve if they stop smoking (Core Rad p. 67: progression stops, but established cysts persist). **LAM:** women of childbearing age or tuberous sclerosis, round thin cysts everywhere, **chylothorax**. **BHD:** lower-lobe, paramediastinal, oval cysts + **renal tumors**.
 
 > [!figure] Figure 2.27
 > ![[CTC1 p76 d1.jpg|520]]
@@ -434,7 +436,7 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 | Who | Young **smoker** | **Woman** of childbearing age, tuberous sclerosis | Inherited (autosomal dominant) | **Sjögren**, HIV (kids) |
 | Cyst shape | **Bizarre**, irregular, thick and thin; nodules early | **Round**, uniform, thin | Oval, thin | Thin, **perivascular** |
 | Distribution | **Upper/mid**, spares costophrenic angles | **Diffuse**, uniform | **Lower, paramediastinal** | Deep in lung, lower |
-| Extra clue | Resolves with smoking cessation | **Chylothorax**, renal AMLs | **Renal tumors** (chromophobe, oncocytoma) | Ground glass |
+| Extra clue | Smoking cessation halts it; nodules may regress, cysts persist | **Chylothorax**, renal AMLs | **Renal tumors** (chromophobe, oncocytoma) | Ground glass |
 
 ### A single cyst
 - **Bulla:** an emphysematous air space **>1 cm**. A **giant bulla** fills at least 30% of a hemithorax.
@@ -442,7 +444,7 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 - **Pneumatocele:** an air space after trauma or infection.
 
 > [!pearl] Pearl · Crack the Core
-> **Vanishing lung syndrome:** giant bullous emphysema occupying **at least one-third of a hemithorax**, upper lobes, usually in **young men** (smoking, alpha-1 antitrypsin deficiency). Tension pneumothorax is a known complication.
+> **Vanishing lung syndrome:** giant bullous emphysema occupying **at least one-third of a hemithorax**, upper lobes, usually in **young men** (smoking, alpha-1 antitrypsin deficiency). Tension pneumothorax is a known complication. About **20%** have alpha-1 antitrypsin deficiency *(CTC p. 76)*.
 
 ### Cysts vs emphysema
 <div class="tbl-cap"><b>Table 2.5</b></div>
@@ -453,6 +455,8 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 | Wall | None | None | Thin septa | **Definite thin wall** |
 | Inside | **Central dot** (artery) | Simplified, few vessels | — | Empty |
 | Association | **Smoking** | **Alpha-1 antitrypsin**, IV Ritalin | Smoking or idiopathic | See table above |
+
+- Panlobular (alpha-1) presents in the 60s–70s, or the 30s in smokers. Paraseptal lucencies measure up to ~10 mm *(CTC p. 78)*.
 
 > [!figure] Figure 2.30
 > ![[CTC1 p78 d1.jpg|520]]
@@ -475,7 +479,7 @@ A **cyst** is an air-filled space with a **thin wall**. Distinguish it from **em
 The first question for fibrosis is **where it is**: the bases or the upper lobes.
 
 ### Lower lobe (basal) fibrosis
-- **Usual interstitial pneumonia (UIP) pattern.** **Idiopathic pulmonary fibrosis (IPF)** is the clinical syndrome of progressive fibrosis of unknown cause, the **most common cause of basal fibrosis**. It almost always has basal **honeycombing**.
+- **Usual interstitial pneumonia (UIP) pattern.** **Idiopathic pulmonary fibrosis (IPF)** is the clinical syndrome of progressive fibrosis of unknown cause, the **most common cause of basal fibrosis**. Basal **honeycombing** is the hallmark (seen in about **70%** of UIP, *CTC p. 84*).
 - **Other causes of UIP pattern:** rheumatoid arthritis, asbestosis.
 - **Nonspecific interstitial pneumonia (NSIP):** a reaction to injury, often with **collagen vascular disease** or **drug reaction**. Peribronchial reticulation and traction bronchiectasis; ground glass may be present.
 
@@ -560,7 +564,7 @@ IPF is the most common cause of fibrosis overall, but **upper-lobe** fibrosis po
 > **Lymphangioleiomyomatosis (LAM).** Consider tuberous sclerosis; look for renal AMLs.
 
 > [!question]- A 25-year-old smoker has upper-lobe nodules and bizarre-shaped cysts that spare the costophrenic angles.
-> **Pulmonary Langerhans cell histiocytosis.** Smoking cessation can lead to resolution.
+> **Pulmonary Langerhans cell histiocytosis.** Smoking cessation halts progression; established cysts persist.
 
 > [!question]- Basal, subpleural reticulation with honeycombing stacked several rows deep and traction bronchiectasis in an older man.
 > **UIP pattern (IPF if idiopathic).** A definite UIP pattern does not need biopsy. A single row of subpleural lucencies would instead be paraseptal emphysema.

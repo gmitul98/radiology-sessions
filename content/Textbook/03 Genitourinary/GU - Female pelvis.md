@@ -112,7 +112,7 @@ Both **transabdominal** and **transvaginal (endovaginal)** ultrasound are used, 
 *Core Rad p. 300 · CTC pp. 406–407*
 
 ### Technique
-HSG is mostly part of an **infertility workup** (it can also confirm that a tubal ligation or occlusion procedure worked).
+HSG is mostly part of an **infertility workup** (it can also confirm that a tubal ligation or occlusion procedure worked). Uterine **bleeding** is worked up with ultrasound or MRI, not HSG *(CTC p. 406)*.
 - **Pregnancy must be excluded first.**
 - Using a speculum, a catheter (often 5F, with a balloon) is placed in the cervical canal, and **water-soluble contrast** (never barium) is injected under fluoroscopy.
 - **Early filling** shows the **uterine contour**; **late filling** shows the **fallopian tubes**.
@@ -154,7 +154,7 @@ Nodular scarring of the tube that makes many **tiny diverticula** of contrast al
 > **SIN is an Aunt Minnie on HSG**, associated with **infertility and ectopic pregnancy**.
 
 ### Filling defects in the uterine cavity
-- **Irregular, linear filling defects** off a uterine wall → **synechiae (intrauterine adhesions)**, most often from prior **curettage (D&C)**, sometimes infection (or TB, with a travel history). When they cause infertility it's called **Asherman syndrome**. HSG can also show a cavity that won't fill or distend.
+- **Irregular, linear filling defects** off a uterine wall → **synechiae (intrauterine adhesions)**, most often from prior **curettage (D&C)**, sometimes infection (or TB, with a travel history). When they cause infertility it's called **Asherman syndrome**. HSG can also show a cavity that won't fill or distend; multiple irregular linear defects give a **lacunar pattern** *(CTC p. 407)*.
 - **Round or oval filling defects** → **polyps or fibroids**, best seen early in filling. Fibroids can be large and distort the whole cavity.
 - **Air bubbles** also look round, but they **move and disappear**.
 
@@ -194,10 +194,11 @@ Pelvic floor weakness (from aging and childbirth) causes **prolapse** (organs sa
 
 The supports are the **endopelvic fascia** (pubocervical fascia, rectovaginal fascia, cardinal ligaments; main support of the anterior and middle compartments), the **levator ani** (puborectalis, pubococcygeus, iliococcygeus; its constant tone holds the floor up), and the **urogenital diaphragm**, the most caudal layer.
 
-**Dynamic MRI** (sagittal, rapid T2 during strain or defecation) measures:
+**Dynamic MRI** (rapid fat-saturated T2, sagittal only, at rest and during Kegel, Valsalva, and defecation) measures:
 - **PCL (pubococcygeal line):** inferior pubic symphysis to the first–second coccygeal joint, the reference line.
 - **H line (hiatal width):** pubic symphysis to the back of the puborectalis sling. **Normal <6 cm.**
 - **M line (pelvic floor descent):** from the PCL to the back of the puborectalis. **Normal <2 cm.**
+- Wider H / longer M = worse; nonspecific *(CTC p. 408)*
 
 > [!figure] Figure 30.8
 > ![[CTC1 p408 d1 crop.jpg|520]]
@@ -211,10 +212,33 @@ The supports are the **endopelvic fascia** (pubocervical fascia, rectovaginal fa
 | Anterior | **Cystocele** | Bladder descends >1 cm below the PCL |
 | Anterior | **Urethral hypermobility** | Urethra rotates toward horizontal (changes surgery from urethropexy to a sling) |
 | Middle | **Uterine prolapse** | Cervix or posterior fornix descends >1 cm below the PCL |
-| Posterior | **Rectocele** | Anterior bulge of the rectal wall (weak rectovaginal fascia) |
+| Posterior | **Rectocele** | Anterior bulge of the rectal wall (weak rectovaginal fascia); graded by how far it bulges relative to the anal canal |
+
+- Risk factors: **childbirth** (pubocervical fascia tear → cystocele); **hysterectomy** (uterine/vault prolapse); rectocele with vaginal surgery, hysterectomy, chronic constipation, old age *(CTC p. 408)*
+- Measure uterine prolapse with an **empty rectum** (post-defecation), since stool can prop the uterus up; on axial images the prolapsed vagina loses its normal **"H" shape** *(CTC p. 408)*
+- Axial ischioanal fossa image → think **Crohn anal fistula** *(CTC p. 408)*
 
 > [!pearl] Pearl · Crack the Core
 > **The urogenital diaphragm** is the landmark for **classifying male urethral injury**. Pelvic floor cutoffs: **H line <6 cm, M line <2 cm, organ >1 cm below the PCL = prolapse.**
+
+---
+
+## Core Review points
+
+### HSG pitfalls and findings
+- Venous intravasation: trace the vessel back to the cornu so it isn't called a patent tube; insignificant, no antibiotics ([[GU - Female pelvis - Questions#Question 2|CR Q 2]])
+- Irregular fundal defect + bilateral tubal occlusion after pregnancy/D&C → adhesions; fibroids make smooth round defects ([[GU - Female pelvis - Questions#Question 1|CR Q 1]])
+- Displaced normal tubes with indented cavity → extrinsic mass (usually fibroids) → MRI ([[GU - Female pelvis - Questions#Question 3|CR Q 3]])
+- SIN follows PID or endometriosis; raises infertility and ectopic risk ([[GU - Female pelvis - Questions#Question 6|CR Q 6]])
+
+### Tubal anatomy
+- Interstitial → isthmic (longest, thinnest; SIN site) → ampullary (most common ectopic site) → infundibulum ([[GU - Female pelvis - Questions#Question 7|CR Q 7]])
+
+### Tubo-ovarian abscess
+- TOA <8 cm usually responds to IV antibiotics alone; larger or refractory → drainage ([[GU - Female pelvis - Questions#Question 4|CR Q 4]])
+
+### Tubal occlusion microinserts (Essure)
+- HSG at 3 months; malposition = ≥50% inner coil in cavity or ≥30 mm from cornu. Patent → continue contraception, repeat HSG ([[GU - Female pelvis - Questions#Question 5|CR Q 5]])
 
 ---
 

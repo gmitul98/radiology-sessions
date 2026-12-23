@@ -29,6 +29,7 @@ Questions: [[GU - Stone composition and medullary sponge kidney - Questions|Ques
 > - [[#3. Uric acid stones and medical therapy|3. Uric acid stones and medical therapy]]
 > - [[#4. Medullary sponge kidney|4. Medullary sponge kidney]]
 > - [[#5. Disseminated Pneumocystis in the kidney|5. Disseminated Pneumocystis in the kidney]]
+> - [[#Core Review points|Core Review points]]
 > - [[#6. Practice cases|6. Practice cases]]
 
 ---
@@ -46,7 +47,7 @@ Questions: [[GU - Stone composition and medullary sponge kidney - Questions|Ques
 | **Struvite** (magnesium ammonium phosphate) | Less common | **Women; urinary infection** | Forms **staghorn** casts of the collecting system |
 | **Uric acid** | ~5–10% | Obesity, diabetes, gout, cell turnover | Lucent on radiographs, <500 HU on CT, dissolvable |
 | **Cystine** | Rare | **Inherited cystinuria** (a congenital metabolic disorder) | Moderately dense; recurrent stones in young patients |
-| **Indinavir** | Rare | HIV patients on that protease inhibitor | The one stone **not seen even on CT** |
+| **Indinavir** | Rare | HIV patients on that protease inhibitor | **Not seen even on CT** (CTC: the only one; Core Rad p. 250 adds rare matrix stones) |
 
 ### Struvite and the staghorn
 A big branching stone that fills the pelvis and calyces is a **staghorn**, and most (not all) staghorns are struvite. Struvite precipitates only in **alkaline urine**, and the alkali comes from **urease-producing bacteria, classically *Proteus* (also *Klebsiella*)**, which split urea into ammonia. So:
@@ -57,6 +58,9 @@ A big branching stone that fills the pelvis and calyces is a **staghorn**, and m
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Staghorn = struvite = infection.** Think fever, not colic.
+
+### Milk of calcium
+- A suspension of calcium crystals inside a cyst or calyceal diverticulum that can pass for a stone. Classic look: a **layering fluid–debris level on ultrasound that shifts with patient position** *(CTC p. 373)*.
 
 ---
 
@@ -94,6 +98,8 @@ Identifying uric acid on imaging:
 *CTC p. 373*
 
 Medullary sponge kidney is a **congenital, cystic dilation of the collecting ducts in the papillae**. Urine stagnates in the dilated tubules and calcium precipitates there, so it is one of the leading causes of **medullary nephrocalcinosis** (with hyperparathyroidism, distal RTA, and furosemide in infants).
+- Medullary nephrocalcinosis on US: echogenic papillae/pyramids that may or may not shadow. CTC notes sources disagree on the commonest cause (hyperparathyroidism vs medullary sponge kidney) *(CTC p. 373)*; Core Rad names **hyperparathyroidism** *(Core Rad p. 246)*.
+- Other causes of medullary nephrocalcinosis: **sarcoidosis** (hypercalcemia) and **papillary necrosis** *(Core Rad p. 246)*.
 
 - On excretory images, contrast fills the dilated ducts as **brush-like streaks in the papillae** ("paintbrush"), and small calcifications cluster in the pyramids.
 - It is often **asymmetric, segmental, or even unilateral**, unlike the diffuse symmetric pattern of metabolic causes.
@@ -122,9 +128,17 @@ Associations (conditions of ectatic ducts or overgrowth):
 
 In severely immunocompromised patients (classically AIDS, and historically those on inhaled pentamidine prophylaxis, which protects only the lungs), *Pneumocystis jirovecii* can spread outside the chest. In the kidney it leaves **fine, punctate calcifications, mostly in the cortex**. The same infection calcifies the spleen, liver, and lymph nodes ([[GI - Spleen]]).
 
-It **mimics cortical nephrocalcinosis**. The usual causes of cortical calcification are acute cortical necrosis (after shock or obstetric hemorrhage), chronic glomerulonephritis, chronic transplant rejection, and Alport syndrome. If the patient has AIDS and the spleen also has tiny calcifications, think Pneumocystis.
+It **mimics cortical nephrocalcinosis**. The usual causes of cortical calcification are acute cortical necrosis (after shock, obstetric hemorrhage, or burns; first a non-enhancing hypodense cortical rim, which later calcifies thinly *(CTC p. 373)*), chronic glomerulonephritis, chronic transplant rejection, Alport syndrome, hyperoxaluria, and ARPKD *(Core Rad p. 247)*. If the patient has AIDS and the spleen also has tiny calcifications, think Pneumocystis.
 
 **TB** can calcify the kidney in almost any pattern, up to the fully calcified "putty kidney."
+
+## Core Review points
+
+### Medullary sponge kidney and nephrocalcinosis
+- Linear papillary streaks = tubular ectasia (MSK); the normal papillary blush is vague and nonlinear ([[GU - Stone composition and medullary sponge kidney - Questions#Question 1|CR Q 1]]).
+
+### Staghorn calculi
+- Single-energy HU alone cannot type a stone (mineral attenuations overlap) ([[GU - Stone composition and medullary sponge kidney - Questions#Question 2|CR Q 2]]).
 
 ---
 

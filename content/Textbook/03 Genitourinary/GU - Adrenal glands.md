@@ -34,6 +34,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#5. Malignant or potentially malignant masses|5. Malignant or potentially malignant masses]]
 > - [[#6. Diffuse adrenal disorders|6. Diffuse adrenal disorders]]
 > - [[#7. The pediatric adrenal (CTC)|7. The pediatric adrenal (CTC)]]
+> - [[#Core Review points|Core Review points]]
 > - [[#8. Practice cases|8. Practice cases]]
 
 ---
@@ -44,6 +45,7 @@ cssclasses: [textbook, sys-gu]
 The adrenals are inverted-Y glands sitting on top of each kidney in the perirenal space. The right is more triangular and the left more crescent-shaped, and the **left is usually a bit thicker than the right**. They control the stress response (cortisol and catecholamines), blood pressure (aldosterone), and make some sex hormones.
 
 Each gland has **three arteries** (superior from the inferior phrenic, middle from the aorta, inferior from the renal artery) but **one vein**: the right drains straight into the IVC and the left into the left renal vein. That single vein is what gets catheterized in adrenal venous sampling.
+- Prolonged stimulation of the zona glomerulosa causes it to hypertrophy *(CTC p. 472)*.
 
 Two parts with different embryologic origins and different diseases:
 
@@ -79,8 +81,6 @@ Most incidental adrenal masses make no hormones. When a lesion does, the syndrom
 - **Conn syndrome (too much aldosterone).** Hypertension with **hypokalemia**, classically from a **small adenoma** that can be hard to see on CT. **Adrenal venous sampling** shows which side the hormone is coming from.
 - **Adrenal cortical carcinoma** tends to make a messy mix of all cortical hormones and their precursors.
 - **Pheochromocytoma** makes catecholamines: episodic headache, sweating, palpitations, and hard-to-control hypertension.
-
-*Note: older teaching (and both books) makes an adenoma the usual cause of primary aldosteronism. Newer series find bilateral hyperplasia at least as common, which is exactly why venous sampling is done before surgery.*
 
 <div class="tbl-cap"><b>Table 22.2</b></div>
 
@@ -136,6 +136,7 @@ The protocol has three phases: **unenhanced, 60 seconds, and 15 minutes**. If th
 
 ### What if it fails?
 A nodule that doesn't meet either rule is **indeterminate**. In a patient with no known cancer, it is still most likely a lipid-poor adenoma and usually needs nothing more. In a patient with cancer, where the answer changes staging (for example, lung cancer with no other metastases), the next steps depend on size, history, and old imaging: **FDG PET/CT** or **biopsy** can help. A lesion that fails the washout rules in a cancer patient is suspicious for metastasis but not diagnostic.
+- **FDG PET:** mild adrenal uptake is normal; uptake **above liver** is the usual cutoff for calling it malignant. Adenomas can be moderately avid, so correlate with non-contrast CT (<10 HU); lung cancer loves to spread to the adrenal *(CTC p. 549)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Size matters.** Adenomas are usually <3 cm and homogeneous. A mass **>4 cm has about a 70% chance of being cancer, and >6 cm about 85%**. The exceptions: a big mass with **bulk fat** (myelolipoma) or **catecholamines in the history** (pheo). Bilateral small masses are probably adenomas; bilateral large masses are pheos or metastases (think lung cancer).
@@ -258,6 +259,10 @@ Imaging:
 
 **Diagnosis.** Biochemical (urine or plasma **catecholamines and metanephrines**), with imaging for localization and staging. CT is often the first test in refractory hypertension. For **extra-adrenal or metastatic disease**, use **I-123 MIBG**, In-111 pentetreotide (octreotide), **Ga-68 DOTATATE PET/CT**, or MRI.
 
+- **MIBG** is a norepinephrine analog taken up by adrenergic tissue. **I-123** gives better images; **I-131** is cheaper and its long half-life allows delayed imaging. Block the thyroid first (**Lugol's iodine, SSKI, or perchlorate**). Normal uptake: liver, spleen, colon, salivary glands, faint adrenals; **kidneys not seen**. MIBG beats CT/MRI for extra-adrenal pheo *(CTC p. 553)*.
+- Drugs to hold before MIBG: **calcium channel blockers, labetalol** (other beta-blockers are fine), **reserpine, tricyclic antidepressants, sympathomimetics** *(CTC p. 553)*.
+- "Episodic hypertension" → check **urinary metanephrines** *(CTC Vol 2 p. 564)*.
+
 > [!pearl|margin] Pearl · Crack the Core
 > **MIBG beats octreotide** for pheochromocytoma because octreotide is also taken up by the kidneys, right next door.
 
@@ -265,17 +270,21 @@ Imaging:
 - **MEN 2A and 2B**: typically **bilateral** adrenal pheochromocytomas
 - **Von Hippel-Lindau**
 - **Neurofibromatosis type 1**
-- **Carney triad**: gastric stromal tumor (GIST; older texts say leiomyosarcoma), pulmonary chondroma, and extra-adrenal paraganglioma
-- **Hereditary paraganglioma-pheochromocytoma syndrome** (succinate dehydrogenase, SDHx, mutations). *Core Radiology attributes it to SDHD with a 50% malignancy risk; in standard teaching **SDHB** is the subunit tied to malignant (often extra-adrenal) tumors, while SDHD typically gives multiple head and neck paragangliomas.*
+- **Carney triad**: gastric stromal tumor (GIST), pulmonary chondroma, and extra-adrenal paraganglioma
+- **Hereditary paraganglioma-pheochromocytoma syndrome** (succinate dehydrogenase, SDHx, mutations). Core Radiology attributes it to SDHD with a 50% malignancy risk. CTC: **multiple head and neck paragangliomas** (risk ~70%), with pheo risk varying by subtype *(CTC p. 483)*.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Associated syndromes: think VHL first, then MEN 2A and 2B.** In MEN 2, pheos are usually multiple and bilateral, so **MEN 2 + adrenal mass = pheo**. Don't confuse **Carney triad** (paraganglioma, GIST, pulmonary chondroma) with **Carney complex** (cardiac myxoma, skin pigmentation).
+
+- Less likely to be tested pheo associations: **NF1, Sturge-Weber, tuberous sclerosis** *(CTC p. 479)*.
+- MEN penetrance (CTC): MEN 1 parathyroid hyperplasia ~90%, pancreatic tumor most often **gastrinoma**; MEN 2A medullary thyroid cancer ~100%, pheo ~33%; MEN 2B medullary thyroid cancer ~80%, pheo ~50%. *CTC elsewhere quotes pheo in ~50% of MEN 2 overall.* *(CTC pp. 479, 481)*
+- VHL: pheo risk ~10%, and VHL pheos are less likely to secrete catecholamines *(CTC p. 483)*.
 
 > [!pearl] Pearl · Crack the Core
 > **MEN.** MEN 1 = the 3 Ps: pituitary, parathyroid, pancreas. MEN 2A = medullary thyroid cancer, pheo, parathyroid. MEN 2B = medullary thyroid cancer, pheo, mucosal neuromas and a marfanoid habitus (no parathyroid).
 
 > [!pearl] Pearl · Crack the Core
-> **"Rule of 10s":** 10% extra-adrenal, 10% bilateral, 10% in children, 10% hereditary, 10% hormonally silent. *Note: genetic testing now finds a hereditary cause in roughly a third of patients, so the "10% hereditary" part is out of date.*
+> **"Rule of 10s":** 10% extra-adrenal, 10% bilateral, 10% in children, 10% hereditary, 10% hormonally silent.
 
 ### Extra-adrenal paraganglioma
 - The most common extra-adrenal site is the **organ of Zuckerkandl**, along the aorta from about the IMA origin down to the bifurcation.
@@ -375,6 +384,10 @@ In infants the cortex is dark and the medulla is bright, giving a **triple strip
 Both can be an enlarged gland with a mass in it, and both can be partly cystic.
 - **Neuroblastoma** arises from the medulla. For multiple choice, it is an **echogenic** mass.
 - **Neonatal hemorrhage** follows a stressful birth (classically **breech**, also fetal distress or congenital syphilis). For multiple choice, it is an **anechoic**, avascular mass; about 75% are on the right. It eventually may calcify.
+- Adrenal hemorrhage is the **most common cause of an adrenal "mass" in a neonate**; ~70% are right-sided because the gland is squeezed between liver and kidney. *(The adrenal page says ~75%.)* *(CTC p. 232)*
+- **Left-sided** neonatal hemorrhage → think **renal vein thrombosis** (left adrenal vein drains into the left renal vein). Both are more common in **infants of diabetic mothers**; hemorrhage can come with **scrotal hemorrhage** *(CTC p. 232)*.
+- MRI if needed: hemorrhage **low T2**, neuroblastoma **high T2**. Evolution on follow-up: isoechoic avascular mass → liquefies with a hypoechoic center → shrinks → peripheral/curvilinear calcification (as early as 1–2 weeks) → normal-shaped gland with persistent calcification *(CTC p. 232)*.
+- "Adrenal insufficiency" in a newborn with an adrenal abnormality is most often CAH (cerebriform glands), though hemorrhage or neuroblastoma can also destroy the gland *(CTC p. 232)*.
 
 > [!figure] Figure 22.16
 > ![[CTC1 p473 d1.jpg|520]]
@@ -416,6 +429,33 @@ Over 90% are **21-hydroxylase deficiency**. Girls present with **ambiguous genit
 > ![[CTC1 p475 d1.jpg|520]]
 >
 > Infradiaphragmatic extralobar sequestration: a suprarenal mass (arrow) on the left fed by a vessel from the aorta, mimicking an adrenal mass. <span class="fig-src">Crack the Core, p. 475</span>
+
+## Core Review points
+
+### CT characterization
+- Adrenal protocol CT: unenhanced, 1 min, 15 min; shorter delays leave more nodules indeterminate ([[GU - Adrenal glands - Questions#Question 9|CR Q 9]])
+- Washout math applies only to homogeneous masses; absolute ≥60% or relative ≥40% → adenoma ([[GU - Adrenal glands - Questions#Question 4|CR Q 4]])
+- Relative washout >40% in a homogeneous mass <4 cm → adenoma even with cancer, unless RCC/HCC metastasis or pheo is plausible ([[GU - Adrenal glands - Questions#Question 5|CR Q 5]])
+- Homogeneous incidentaloma <4 cm without cancer → biochemical testing, not adrenal protocol CT ([[GU - Adrenal glands - Questions#Question 6|CR Q 6]])
+
+### Chemical shift MRI
+- Homogeneous signal drop (index ≥16.5%) in a nodule <4 cm → lipid-rich adenoma; biochemical testing only ([[GU - Adrenal glands - Questions#Question 13|CR Q 13]])
+- Clear cell RCC and HCC metastases (and ACC ≥4 cm) can drop signal → still sample ([[GU - Adrenal glands - Questions#Question 3|CR Q 3]])
+- Use the spleen as internal reference for signal drop ([[GU - Adrenal glands - Questions#Question 14|CR Q 14]])
+- India ink artifact within an adrenal mass = macroscopic fat → myelolipoma ([[GU - Adrenal glands - Questions#Question 8|CR Q 8]])
+
+### PET and biopsy
+- Adrenal FDG uptake less than liver strongly predicts benignity; well above liver → likely malignant ([[GU - Adrenal glands - Questions#Question 10|CR Q 10]])
+- Adrenal biopsy: ipsilateral side down reduces pneumothorax risk ([[GU - Adrenal glands - Questions#Question 12|CR Q 12]])
+
+### Specific lesions
+- Bilateral bulky myelolipomas with lifelong salt-wasting = CAH → medical management ([[GU - Adrenal glands - Questions#Question 2|CR Q 2]])
+- Suspected adrenocortical carcinoma → open resection; avoid biopsy and laparoscopy (spillage) ([[GU - Adrenal glands - Questions#Question 11|CR Q 11]])
+- T2-bright adrenal mass → labs for pheo before any biopsy ([[GU - Adrenal glands - Questions#Question 16|CR Q 16]])
+- I-131 MIBG endangers the thyroid → potassium iodide; I-123 preferred, same biodistribution ([[GU - Adrenal glands - Questions#Question 17|CR Q 17]])
+- Acute bilateral adrenal hemorrhage in ICU (sepsis, anticoagulation, APLS) → steroids and treat cause, no biopsy ([[GU - Adrenal glands - Questions#Question 7|CR Q 7]])
+- Adrenal calcification without mass → remote hemorrhage, or TB/histoplasmosis ([[GU - Adrenal glands - Questions#Question 19|CR Q 19]])
+- Pancake adrenal = kidney never formed in the fossa (agenesis, ectopia), not nephrectomy ([[GU - Adrenal glands - Questions#Question 15|CR Q 15]])
 
 ---
 

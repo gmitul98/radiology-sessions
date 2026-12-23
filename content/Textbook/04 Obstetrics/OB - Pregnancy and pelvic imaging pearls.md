@@ -20,7 +20,7 @@ cssclasses: [textbook, sys-ob]
 > - **Endometrial cancer MRI is read on axial-oblique images**, cut at right angles to the long axis of the endometrial cavity, so the myometrium is seen in true cross-section.
 > - **Asherman on HSG** can be a cavity that **won't fill or won't distend**, or a **lacunar** web of irregular linear defects, not just one or two bands.
 > - **Molar pregnancy risk rises with maternal age over 40 and with a prior mole.** Complete moles outnumber partial moles roughly 70:30.
-> - **Cisterna magna:** normal about 2–10 mm. Too small → Chiari II. Too big → think Dandy-Walker spectrum.
+> - **Cisterna magna:** normal **2–11 mm** (CTC). Too small → Chiari II. Too big → think Dandy-Walker spectrum.
 > - **The placenta first shows at about 8 weeks** as a thickened rim of the sac, and is a disc by about 12 weeks.
 > - **Fibroids in pregnancy:** estrogen drives early growth; later in pregnancy growth slows, and stretching of the uterus can starve them (infarct, cystic change).
 
@@ -40,6 +40,9 @@ cssclasses: [textbook, sys-ob]
 Staging endometrial cancer comes down to two questions: does tumor reach more or less than halfway through the myometrium, and has it entered the cervical stroma? To judge depth fairly, the slices must cut the uterine wall straight across. So after a sagittal T2, the technologist prescribes an **axial-oblique** stack angled **perpendicular to the long axis of the endometrial cavity**. In that plane the cavity looks like a target: bright endometrium in the middle, a dark junctional-zone ring, then outer myometrium. A true axial slice through a tilted uterus cuts the wall obliquely and can make shallow invasion look deep, or the reverse.
 
 T2 and post-contrast T1 are both shown in sagittal and axial-oblique planes. DWI adds node and vaginal drop-metastasis detection.
+
+- Tumor is **intermediate on T2** (brighter than the dark junctional zone), **restricts** (low ADC), and **enhances less** than the surrounding myometrium *(CTC p. 411)*.
+- **Cervical stromal invasion (stage 2):** judged on post-contrast images at **2–3 min**; normal enhancement of the cervical mucosa excludes it *(CTC p. 413)*.
 
 > [!figure] Figure 160.1
 > ![[CTC1 p412 d1.jpg|520]]
@@ -92,16 +95,14 @@ The ultrasound and karyotype facts are in [[OB - First trimester pregnancy#6. Ge
 
 | Structure | Normal | If abnormal, think |
 | --- | --- | --- |
-| **Cisterna magna** (AP depth behind the vermis) | About **2–10 mm** | **<2 mm (effaced):** Chiari II with an open neural tube defect. **>10 mm:** mega cisterna magna, Blake pouch cyst, Dandy-Walker spectrum |
+| **Cisterna magna** (AP depth behind the vermis) | **2–11 mm** *(CTC p. 454)* | **<2 mm (effaced):** Chiari II with an open neural tube defect. **>11 mm:** mega cisterna magna, Blake pouch cyst, Dandy-Walker spectrum |
 | **Lateral ventricle atrium** | <10 mm, choroid within 3 mm of the medial wall | Ventriculomegaly (see [[OB - Second and third trimesters#Ventriculomegaly|Chapter 34]]) |
-| **Fetal small bowel** | Lumen under about **6–7 mm** | Dilated bowel → distal obstruction |
+| **Fetal small bowel** | Lumen under **6 mm** *(CTC p. 454)* | Dilated bowel → distal obstruction |
 | **Bowel echogenicity** | Can be moderately bright in the 2nd–3rd trimester | **As bright as bone** = echogenic bowel |
 | **Fetal lungs** | Uniformly echogenic, about like liver | Masses, hypoplasia |
 | **Fetal adrenals** | Very large: relative to body size roughly **20×** the adult gland | Don't call a normal fetal adrenal a mass |
 | **Amniotic fluid** | Clear, but **fine floating particles are normal**, especially late in pregnancy (vernix) | Particles alone are not meconium or blood |
 | **Placenta** | First seen at **~8 weeks** as a focal thickening at the edge of the sac; **discoid by ~12 weeks**; granular texture | — |
-
-*Crack the Core gives 2–11 mm for the cisterna magna and 6 mm for bowel. Most references call a cisterna magna over 10 mm enlarged and use about 7 mm as the upper limit for fetal small bowel.*
 
 > [!pearl] Pearl · Crack the Core
 > **The posterior fossa tells you about the spine.** An effaced cisterna magna with a "banana" cerebellum means look for the open neural tube defect. A big cisterna magna means look at the vermis.

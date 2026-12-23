@@ -18,11 +18,11 @@ cssclasses: [textbook, sys-gu]
 [[Core Curriculum Home|Curriculum home]] · DXIT: [[DXIT/DXIT - GU]] · Index: [[Catalog/CR 03 - Genitourinary Imaging#Uterus|Core Rad]] · [[Catalog/CTC1 - Reproductive#1 Congenital (uterus)|CTC]] · Questions: [[GU - Uterus - Questions|Question bank (18)]]
 
 > [!summary] If you remember nothing else
-> - **T2 zonal anatomy:** bright endometrium, **dark junctional zone (normal ≤8 mm; 8–12 mm indeterminate)**, intermediate outer myometrium. **Junctional zone >12 mm = adenomyosis.**
-> - **Postmenopausal bleeding + endometrium ≥5 mm (ACOG: >4 mm) → biopsy.** <5 mm is probably atrophy. On HRT the cutoff is 8 mm. Focal thickening always needs workup.
+> - **T2 zonal anatomy:** bright endometrium, **dark junctional zone (normal ≤8 mm; 8–12 mm indeterminate; CTC quotes normal <5 mm)**, intermediate outer myometrium. **Junctional zone >12 mm = adenomyosis.**
+> - **Postmenopausal bleeding + endometrium ≥5 mm → biopsy** (CTC: "most say 4–5 mm"). <5 mm is probably atrophy. On HRT the cutoff is 8 mm. Focal thickening always needs workup.
 > - **Endometrial cancer enhances LESS than the myometrium.** Stage IA = <50% myometrial invasion, IB = ≥50%, II = cervical stromal invasion.
 > - **Cervical cancer: an intact T2-dark cervical stromal ring = no parametrial invasion.** Parametrial invasion = **stage IIB = chemoradiation, not surgery** ("IIB or not IIB").
-> - **Septate vs bicornuate:** both have two cavities; **septate has a convex (normal) outer fundus**, bicornuate has a **fundal cleft >1 cm**. Septate is the most common anomaly and the worst for pregnancy loss.
+> - **Septate vs bicornuate:** both have two cavities; **septate has a convex (normal) outer fundus**, bicornuate has a **deep fundal cleft** (>1–1.5 cm depending on source; CTC: fundus <5 mm above the tubal-ostia line). Septate is the most common anomaly and the worst for pregnancy loss.
 > - **Fibroids** are T2 dark. **Red degeneration** (pregnancy/OCPs) = **T1-bright rim**. A "funny-looking fibroid" is far more likely a degenerating fibroid than a leiomyosarcoma.
 > - **Tamoxifen** → subendometrial cysts, polyps, thick endometrium, and higher risk of endometrial cancer and leiomyosarcoma.
 
@@ -38,6 +38,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#9. Congenital uterine malformations|9. Congenital uterine malformations]]
 > - [[#10. Uterine AVM, IUDs, and C-section complications|10. Uterine AVM, IUDs, and C-section complications]]
 > - [[#11. Cervix and cervical cancer|11. Cervix and cervical cancer]]
+> - [[#Core Review points|Core Review points]]
 > - [[#12. Practice cases|12. Practice cases]]
 
 ---
@@ -60,7 +61,7 @@ cssclasses: [textbook, sys-gu]
 ### Normal T2 zonal anatomy
 T2-weighted MRI separates the uterus into three layers (T1 can't):
 1. **Endometrial stripe:** **T2 bright** (glandular tissue).
-2. **Junctional zone** (the inner myometrium): **T2 dark**, because its smooth muscle is very compact with little water. **Normal is ≤8 mm**; 8–12 mm is indeterminate, and **>12 mm means adenomyosis**. *Correction: the earlier "<5 mm" figure attributed to CTC was not a standard threshold.*
+2. **Junctional zone** (the inner myometrium): **T2 dark**, because its smooth muscle is very compact with little water. **Normal is ≤8 mm**; 8–12 mm is indeterminate, and **>12 mm means adenomyosis**. *(Core Rad calls ≤12 mm normal on p. 301 but 8–12 mm borderline on p. 307; CTC quotes normal as <5 mm, CTC p. 410.)*
 3. **Outer myometrium:** intermediate T2 signal, darker than the endometrium but brighter than the junctional zone.
 
 > [!figure] Figure 31.1
@@ -123,6 +124,8 @@ T2-weighted MRI separates the uterus into three layers (T1 can't):
 > Proliferative endometrium = normal trilaminar look (thin bright center, dark middle, bright outer layer); secretory endometrium = thick, homogeneous, and hyperechoic (up to about 16 mm is normal). <span class="fig-src">Crack the Core, p. 411</span>
 
 > [!pearl|margin] Pearl · Crack the Core
+> *Cycle values differ by book: CTC gives proliferative ~4–12 mm and secretory up to ~16 mm (CTC p. 411).*
+>
 > **Premenopausal endometrium can normally be very thick, up to ~20 mm**, so thickness alone means little before menopause. The stripe is always measured **without the fluid** in the canal.
 
 ### Postmenopausal endometrial thickness
@@ -132,7 +135,7 @@ Before menopause, thickness varies with the cycle and is a **poor predictor** of
 
 | Situation (uniform thickening) | Cutoff | Action |
 | --- | --- | --- |
-| **Postmenopausal bleeding** | **<5 mm** (ACOG uses ≤4 mm) | Low risk; bleeding is probably **atrophy** |
+| **Postmenopausal bleeding** | **<5 mm** (≤4 mm has >99% NPV for cancer) | Low risk; bleeding is probably **atrophy** |
 | Postmenopausal bleeding | **≥5 mm** | **Workup** (biopsy and/or hysteroscopy) |
 | Bleeding on **HRT** | **≥8 mm** | Workup. If HRT is cyclic, repeat the scan off HRT. |
 | **No bleeding**, no medications | <8 mm | No workup |
@@ -174,6 +177,7 @@ Hyperplasia is overgrowth of endometrial glands and stroma, seen at any age, usu
 
 ### Tamoxifen changes
 Tamoxifen is a SERM: it blocks estrogen in the breast but **acts like estrogen in the uterus**. It causes **subendometrial cysts**, **polyps (~30%)**, and a **thickened endometrium**, and it slightly increases the risk of **endometrial cancer** (and leiomyosarcoma). Asymptomatic women on tamoxifen are **not screened** with ultrasound; biopsy if there's bleeding.
+- Cancer risk rise is about **1% per year**; mean endometrial thickness on tamoxifen is ~12 mm at 5 years, versus the usual postmenopausal ≤4 mm *(CTC p. 413)*.
 
 > [!figure] Figure 31.9
 > ![[CTC1 p413 d2 crop.jpg|520]]
@@ -298,7 +302,7 @@ Adenomyosis is **endometrial tissue inside the myometrium** ("endometriosis inte
 > Normal T2-dark junctional zone (top drawing, <5 mm) compared with adenomyosis (bottom drawing), where the junctional zone is abnormally thick (>12 mm). Bright urine in the bladder is the clue that it's a T2 image. <span class="fig-src">Crack the Core, p. 410</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Junctional zone >12 mm on T2 = adenomyosis**, especially with tiny bright cystic foci. The uterus is enlarged but keeps a **smooth outer contour** (a fibroid makes it lumpy). The cervix is spared. *(CTC quotes normal JZ as <5 mm; Core Rad uses ≤12 mm as the normal upper limit with 8–12 mm borderline.)*
+> **Junctional zone >12 mm on T2 = adenomyosis**, especially with tiny bright cystic foci. The uterus is enlarged but keeps a **smooth outer contour** (a fibroid makes it lumpy). The cervix is spared. *(CTC quotes normal JZ as <5 mm; Core Rad treats 8–12 mm as borderline, >12 mm as adenomyosis.)*
 
 **Focal adenomyosis vs fibroid.** Focal adenomyosis (an adenomyoma) can look like a fibroid because both are T2 dark.
 
@@ -322,7 +326,7 @@ Fibroids are very common **benign smooth-muscle tumors**, the **most common uter
 
 **Locations:**
 - **Intramural:** inside the myometrium. **Most common.**
-- **Submucosal:** just under the endometrium, bulging into the cavity. Causes bleeding and infertility. It can be **removed hysteroscopically if >50% of it is inside the cavity**. An **intracavitary** fibroid sits almost entirely in the cavity.
+- **Submucosal:** the **least common** location *(CTC p. 409)*; just under the endometrium, bulging into the cavity. Causes bleeding and infertility. It can be **removed hysteroscopically if >50% of it is inside the cavity**. An **intracavitary** fibroid sits almost entirely in the cavity.
 - **Subserosal:** under the serosa. A **pedunculated** one can mimic an **adnexal mass**, but Doppler shows its blood supply coming **from the uterus** (bridging vessels).
 - **Cervical:** rare; can mimic cervical cancer.
 
@@ -366,7 +370,7 @@ Uterine leiomyosarcoma is **very rare**. It can arise de novo or, very rarely, f
 - **Tamoxifen** raises the risk of leiomyosarcoma as well as endometrial cancer.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Leiomyosarcoma looks like a giant fibroid that grows fast**, often with necrosis. It's the one exception to "all uterine cancers are adenocarcinoma."
+> **Leiomyosarcoma looks like a giant fibroid that grows fast**, often with necrosis. It's the one exception to "all uterine (corpus) cancers are adenocarcinoma"; cervical cancer, by contrast, is mostly squamous.
 
 ---
 
@@ -399,7 +403,7 @@ Only one Müllerian duct develops, leaving a banana-shaped single horn, with or 
 
 ### Class IV: bicornuate uterus
 **Partial failure of fusion:** two uterine horns that share a lower uterine segment, with one cervix (**bicornis unicollis**) or two (**bicornis bicollis**).
-- **The outer fundal contour is concave**, with a **cleft dipping in >15 mm** (≥1 cm in many sources): the "heart shape."
+- **The outer fundal contour is concave**, with a **cleft dipping in >1–1.5 cm** (Core Rad: >15 mm, p. 310; other sources use 1 cm): the "heart shape."
 - A vaginal septum occurs in about 25% (less than didelphys).
 - If treated, metroplasty must be done **transabdominally**. Pregnancy outcomes are much less affected than with septate uterus.
 
@@ -424,7 +428,7 @@ Only one Müllerian duct develops, leaving a banana-shaped single horn, with or 
 > Septate uterus: Hysterosalpingogram (left image) shows a common lower endometrial cavity that splits into two separate cavities (yellow arrows); on HSG this could be septate or bicornuate. Bilateral intraperitoneal spill confirms tubal patency. Axial T2 MRI (right image) shows the two cavities and a normal convex external fundal contour, diagnostic of septate uterus. <span class="fig-src">Core Radiology, p. 310</span>
 
 ### Class VI: arcuate uterus
-A small, smooth indentation of the **fundal endometrial cavity**, **<10 mm deep with an angle >90°**, with a convex outer contour. It sits on the mild end of the septate spectrum and is usually considered a **normal variant**: incidental, rarely linked to pregnancy loss, and managed conservatively.
+A small, smooth indentation of the **fundal endometrial cavity**, **<10 mm deep with an angle >90°**, with a convex outer contour. It sits on the mild end of the septate spectrum and is usually considered a **normal variant**: incidental, rarely linked to pregnancy loss, and managed conservatively. *(CTC: not associated with infertility or obstetric complications, p. 405.)*
 
 > [!figure] Figure 31.22
 > ![[CTC1 p405 d1.jpg|520]]
@@ -447,7 +451,7 @@ In utero exposure to **diethylstilbestrol** gives a small, hypoplastic uterus wi
 | | Arcuate | Septate | Bicornuate | Didelphys |
 | --- | --- | --- | --- | --- |
 | Embryology | Mild resorption failure | **Failure to resorb septum** | **Partial fusion failure** | **Complete fusion failure** |
-| Outer fundus | Convex | **Convex (normal)** | **Concave cleft >15 mm** | Two separate uteri |
+| Outer fundus | Convex | **Convex (normal)** | **Concave cleft** (>1–1.5 cm) | Two separate uteri |
 | Cervix | One | One (septum may extend) | One or two | **Two** |
 | Vaginal septum | No | Sometimes | ~25% | **75%** |
 | Pregnancy loss | Rare (normal variant) | **Highest** | Lower | Usually asymptomatic |
@@ -570,6 +574,40 @@ A rare, **well-differentiated mucinous adenocarcinoma** of the cervix (minimal d
 | Solid component | **None** | **Yes, enhancing** |
 | Association | Chronic cervicitis, very common | **Peutz–Jeghers** |
 | Action | Ignore | Biopsy/surgery |
+
+## Core Review points
+
+### Postmenopausal bleeding
+- First test is TVUS or biopsy; diagnostic biopsy makes TVUS unnecessary ([[GU - Uterus - Questions#Question 1|CR Q 1]]).
+- No validated stripe threshold in asymptomatic postmenopausal women ([[GU - Uterus - Questions#Question 4|CR Q 4]]).
+- Tamoxifen with bleeding: same ≥5 mm biopsy threshold ([[GU - Uterus - Questions#Question 15|CR Q 15]]).
+- Stripe = maximal double-layer AP thickness on long-axis view, fluid excluded ([[GU - Uterus - Questions#Question 3|CR Q 3]]).
+
+### Adenomyosis
+- JZ >12 mm is highly specific but only ~60% sensitive ([[GU - Uterus - Questions#Question 6|CR Q 6]]).
+- Measure the JZ on one wall only, midsagittal, not summed ([[GU - Uterus - Questions#Question 7|CR Q 7]]).
+- Adenomyosis responds less well to embolization than fibroids, so the diagnosis changes management ([[GU - Uterus - Questions#Question 2|CR Q 2]]).
+- HSG small flask-shaped projections outside the cavity → adenomyosis ([[GU - Uterus - Questions#Question 17|CR Q 17]]).
+
+### Fibroids and sarcoma
+- Fat-containing myometrial mass (India ink on opposed phase) → lipoleiomyoma, not dermoid ([[GU - Uterus - Questions#Question 11|CR Q 11]]).
+- Leiomyosarcoma vs fibroid: no reliable imaging test; usually diagnosed on histology after removal ([[GU - Uterus - Questions#Question 14|CR Q 14]]).
+
+### Endometrial cancer staging
+- MRI's main job is IA vs IB (determines node dissection) ([[GU - Uterus - Questions#Question 10|CR Q 10]]).
+- Best for invasion depth: dynamic 3D fat-sat T1 post-contrast (better than T2) ([[GU - Uterus - Questions#Question 12|CR Q 12]]).
+
+### Cervical cancer
+- Stage ≥IIB or tumor >4 cm → chemoradiation, not surgery ([[GU - Uterus - Questions#Question 5|CR Q 5]]).
+- Tumor causing hydronephrosis = stage IIIB ([[GU - Uterus - Questions#Question 8|CR Q 8]]).
+
+### Congenital anomalies
+- Normal endocervical folds mimic a septum; a true septum starts at the fundus ([[GU - Uterus - Questions#Question 9|CR Q 9]]).
+- Rudimentary horn → usually surgical resection; MRI best noninvasive test ([[GU - Uterus - Questions#Question 13|CR Q 13]]).
+- HSG with a single banana-shaped horn → pull the catheter back and re-inject ([[GU - Uterus - Questions#Question 16|CR Q 16]]).
+
+### IUD
+- IUD → rare tubal actinomycosis: crosses tissue planes, mimics TB or cancer ([[GU - Uterus - Questions#Question 18|CR Q 18]]).
 
 ---
 

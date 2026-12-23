@@ -71,7 +71,7 @@ A urethral diverticulum is an outpouching of the urethra, and it is **far more c
 > **Buzzword: "saddlebag."** Most female urethral diverticula sit at the **mid-urethra, posterolateral wall**, and the classic history is **recurrent UTIs**. Around 60% of patients also have stress incontinence.
 
 > [!pearl] Pearl · Crack the Core
-> **Cancer in a urethral diverticulum is usually adenocarcinoma (~60%)**. Compare the urethra as a whole: prostatic urethra gets transitional cell carcinoma, bulbar and penile urethra get squamous cell carcinoma.
+> **Cancer in a urethral diverticulum is usually adenocarcinoma (~60%)** *(CTC p. 397 also calls it "nearly always" adenocarcinoma)*. Compare the urethra as a whole: prostatic urethra gets transitional cell carcinoma, bulbar and penile urethra get squamous cell carcinoma. In a **man**, a urethral diverticulum almost always follows **long-term Foley** use *(CTC p. 397)*.
 
 > [!figure] Figure 29.4
 > ![[CTC1 p399 d2 crop.jpg|520]]
@@ -192,7 +192,7 @@ A retention cyst from **obstruction of the Bartholin duct** (from prior infectio
 
 ### Vaginal cancer
 A solid vaginal mass may be **secondary** (cervical or uterine cancer growing down into the vagina, or a metastasis) or **primary**.
-- **Squamous cell carcinoma:** **80–85%** of primary vaginal cancers, in **older women**, and linked to **HPV** just like cervical cancer.
+- **Squamous cell carcinoma:** **80–85%** of primary vaginal cancers (CTC: 85%, the most common vaginal cancer), in **older women**, and linked to **HPV** just like cervical cancer.
 - **Adenocarcinoma:** about 15%, in **younger women**, and can arise from **vaginal adenosis**.
 - **Clear cell adenocarcinoma:** rare, and linked to **in utero diethylstilbestrol (DES)** exposure. These patients often also have a **T-shaped uterus** (see the uterine anomalies in the Uterus note).
 - **Primary vaginal melanoma:** rare, usually postmenopausal, and aggressive.
@@ -223,6 +223,24 @@ Spread to the vagina comes from the upper genital tract or the GI tract, and **l
 | Share | 80–85% | ~15% | Rare | Most common in kids |
 | Age | Older women | Younger women | Young women | 2–6 and 14–18 |
 | Association | HPV | Vaginal adenosis | **DES**, T-shaped uterus | — |
+
+---
+
+## Core Review points
+
+### Urethral diverticulum and urethral cancer
+- Diverticula can be horseshoe or circumferential; thin-section T2 MRI maps every neck, since unresected necks cause recurrence ([[GU - Female genitourinary system - Questions#Question 2|CR Q 2]])
+- Large necrotic mass centered on the female urethra (find the Foley), sparing the cervix → urethral cancer ([[GU - Female genitourinary system - Questions#Question 9|CR Q 9]])
+
+### Vaginal cysts
+- Gartner, urethral diverticulum: above the symphysis; Bartholin, Skene: below. Infected Bartholin cyst → antibiotics and drainage ([[GU - Female genitourinary system - Questions#Question 7|CR Q 7]]), ([[GU - Female genitourinary system - Questions#Question 8|CR Q 8]])
+
+### DES
+- In utero DES: T-shaped hypoplastic uterus, hydrosalpinges; risks clear cell adenocarcinoma, infertility, ectopic, preterm delivery ([[GU - Female genitourinary system - Questions#Question 3|CR Q 3]]), ([[GU - Female genitourinary system - Questions#Question 4|CR Q 4]])
+
+### Vaginal cancer and fistula
+- Vaginal cancer: squamous (HPV) overall, adenocarcinoma under age 20; cervical involvement → staged as cervical cancer ([[GU - Female genitourinary system - Questions#Question 6|CR Q 6]])
+- US vesicovaginal fistulas are mostly iatrogenic (hysterectomy, radiation); radiated ones may need a tissue interposition graft ([[GU - Female genitourinary system - Questions#Question 5|CR Q 5]])
 
 ---
 

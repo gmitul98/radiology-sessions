@@ -176,6 +176,8 @@ On the **lateral** film, draw a line from the **carina to the sternodiaphragmati
 | Frontal film | Above hilar–cardiophrenic line, midline | Below the line, left | Right, low | **Highest, leftward** |
 | Clue | Smaller ring than mitral | **Largest ring** | **Pacer lead goes through it** | Often after TOF repair |
 
+- Mechanical aortic valve (e.g., Carpentier-Edwards): its **pointed struts aim downstream**, in the direction of flow *(CTC p. 124)*.
+
 ---
 
 ## 4. Other cardiac devices
@@ -183,6 +185,12 @@ On the **lateral** film, draw a line from the **carina to the sternodiaphragmati
 
 ### Pacemakers
 A **dual-chamber pacemaker** has one lead in the **right atrium** (appendage) and one in the **right ventricle** (apex).
+
+- **RA lead:** runs down into the RA, then hooks **up and anterior** into the appendage on the lateral *(CTC p. 113)*.
+- **RV lead:** tip **left of the spine**, pointing **anteriorly** on the lateral *(CTC p. 113)*.
+- **LV (coronary sinus) lead:** tip left of the spine, pointing **posteriorly** on the lateral *(CTC p. 113)*.
+- Pacemaker = thin wires only; ICD = thick **shock coils**; biventricular device = **cardiac resynchronization therapy (CRT)** *(CTC p. 113)*.
+- Complications: pneumothorax/hemothorax (as with lines); lead fracture, usually at the **clavicle–first rib** crossing; **terminal connector pin displacement** (common); **perforation** if the tip is **>3 mm into the epicardial fat**; **Twiddler syndrome** (generator rotated in its pocket, leads pulled back) *(CTC p. 113)*.
 
 > [!figure] Figure 58.10
 > ![[CR p504 fig2.jpg|520]]
@@ -203,6 +211,10 @@ An **ICD lead** has a thick **shock coil** and usually ends in the **RV apex**. 
 ### Intra-aortic balloon pump and loop recorder
 The **IABP** balloon sits in the descending thoracic aorta, with its **radiopaque tip just below the aortic arch** (distal to the left subclavian origin). An **implantable loop recorder** is a small rectangular device in the left chest wall.
 
+- IABP **function:** diastolic augmentation → **lower LV afterload, better coronary perfusion**; used in cardiogenic shock *(CTC p. 112)*.
+- **Position:** proximal descending aorta just distal to the left subclavian origin, tip at about the level of the **left main bronchus**; balloon ends above the splanchnic arteries *(CTC p. 112)*.
+- **Complications:** dissection on insertion; left subclavian obstruction if too high *(CTC p. 112)*.
+
 > [!figure] Figure 58.12
 > ![[CR p504 fig3.jpg|520]]
 >
@@ -210,6 +222,8 @@ The **IABP** balloon sits in the descending thoracic aorta, with its **radiopaqu
 
 ### Left ventricular assist device (LVAD)
 The **pump** attaches to the **LV apex**, and a **driveline** exits through the abdominal wall.
+
+- Bridge to transplant (or destination therapy) in severe heart failure. Carotid/vertebral Doppler in an LVAD patient: **flat, continuous, tardus-parvus-like** flow with tiny systolic blips from residual LV function *(CTC Vol 2 p. 344)*.
 
 > [!figure] Figure 58.13
 > ![[CR p504 fig4.jpg|520]]
@@ -233,6 +247,9 @@ Arch "sidedness" is defined by the arch's relationship to the **trachea**.
 
 - **Right arch with mirror-image branching** (left subclavian arising from the **front** of the arch) = **congenital heart disease**.
 - **Right arch with aberrant left subclavian** (arising from the **back** of the arch) is a vascular ring with the left ligamentum, usually without heart disease.
+- **Bovine arch** (shared origin of brachiocephalic and left common carotid) = most common branching variant *(CTC p. 127)*.
+- **Left arch with aberrant right subclavian** = most common arch anomaly; passes behind the esophagus (**dysphagia lusoria**); dilated origin = **diverticulum of Kommerell** *(CTC p. 128)*.
+- **Double aortic arch** = most common vascular ring; right arch **larger and higher**; encircles trachea and esophagus; symptoms from birth *(CTC p. 128)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Mirror-image right arch → TOF (about 90%) or truncus (about 6%).** But if a patient has **truncus**, a right arch is present in about **a third** (TOF about 25%). So **TOF is more common overall; truncus is more closely associated.**
@@ -264,6 +281,9 @@ Arch "sidedness" is defined by the arch's relationship to the **trachea**.
 | --- | --- |
 | **Increased** | TAPVR (especially infracardiac), D-transposition, truncus (look for right arch), single ventricle |
 | **Decreased** | Tetralogy of Fallot, Ebstein, tricuspid atresia |
+
+- **Acyanotic** distractors: ASD, VSD, PDA, PAPVR, adult (postductal) coarctation. Cyanosis must be given in the stem to narrow the list *(CTC p. 131)*.
+- Massive heart + cyanosis: **Ebstein** or **pulmonary atresia without VSD** *(CTC p. 131)*.
 
 ---
 
@@ -374,7 +394,7 @@ Runs in the **right AV groove**, mirroring the LCx.
 
 ### Dominance
 **The dominant artery is the one that supplies the PDA, PLA, and AV nodal branch.**
-- **Right dominant ~85%.**
+- **Right dominant ~85%.** *(CTC labels the RCA-supplied PDA as 65–80% on its diagram but gives 85% right dominance; p. 121.)*
 - **Left dominant ~7%** (LCx gives all three).
 - **Codominant ~7%** (RCA gives the PDA, LCx gives the PLA).
 
@@ -550,6 +570,34 @@ A segment **>1.5 times the normal diameter**. **Adults: atherosclerosis** is the
 > **Coronary aneurysm in a child = Kawasaki.** In an adult = atherosclerosis. Huge, tortuous coronaries = think fistula.
 
 ---
+
+## Core Review points
+
+### Cardiac CT technique and dose
+- Beta-blocker contraindicated → slow the rate with **verapamil**; nitroglycerin doesn't slow it ([[Cardiac - Plain film imaging of heart disease - Questions#Question 1|CR Q 1]])
+- Single-source temporal resolution = **rotation time ÷ 2** ([[Cardiac - Plain film imaging of heart disease - Questions#Question 2|CR Q 2]])
+- Fast heart rate on retrospective CTA → **multisegment reconstruction** ([[Cardiac - Plain film imaging of heart disease - Questions#Question 3|CR Q 3]])
+- Dose reduction: **lower kVp by BMI**, shorter z-coverage, prospective triggering ([[Cardiac - Plain film imaging of heart disease - Questions#Question 5|CR Q 5]])
+- **ECG tube current modulation:** low mA in systole, full mA in diastole ([[Cardiac - Plain film imaging of heart disease - Questions#Question 6|CR Q 6]])
+- MRI temporal resolution = **TR × views per segment** ([[Cardiac - Plain film imaging of heart disease - Questions#Question 4|CR Q 4]])
+
+### Devices on the radiograph and MRI safety
+- **TAVR** spans the aortic annulus into the ascending aorta; for high-surgical-risk AS ([[Cardiac - Plain film imaging of heart disease - Questions#Question 7|CR Q 7]])
+- **Implantable loop recorder:** small anterior chest device for syncope; MRI can proceed ([[Cardiac - Plain film imaging of heart disease - Questions#Question 8|CR Q 8]])
+- Pacemaker/**ICD** = strong relative MRI contraindication; most stents, valves, wires are MR conditional ([[Cardiac - Plain film imaging of heart disease - Questions#Question 9|CR Q 9]])
+- **Wearable defibrillator** electrodes on CXR = bridge before ICD eligibility ([[Cardiac - Plain film imaging of heart disease - Questions#Question 14|CR Q 14]])
+
+### LVAD complications
+- **Driveline infection** is the most common LVAD infection ([[Cardiac - Plain film imaging of heart disease - Questions#Question 10|CR Q 10]])
+- **Pump thrombosis:** cannula filling defect; echo ramp study confirms; pump exchange definitive ([[Cardiac - Plain film imaging of heart disease - Questions#Question 11|CR Q 11]])
+- **Bleeding** most often **mediastinal** (acquired von Willebrand) ([[Cardiac - Plain film imaging of heart disease - Questions#Question 12|CR Q 12]])
+
+### Postoperative appearance
+- Bulbous reimplanted coronary after root repair = **button technique**, not aneurysm ([[Cardiac - Plain film imaging of heart disease - Questions#Question 13|CR Q 13]])
+
+### From other banks
+- Total artificial heart: sternotomy, lucent ventricular bellows (can mimic pneumopericardium or abscess) and four mechanical valves in nonanatomic positions ([[Cardiac - Pericardial disease - Questions#Question 25|CR Q 25]])
+- Left mediastinal contour, top down: subclavian, arch, main pulmonary trunk, LA appendage, LV; a bulge just below the arch = big pulmonary trunk ([[Cardiac - Valvular disease - Questions#Question 34|CR Q 34]])
 
 ## 10. Practice cases
 

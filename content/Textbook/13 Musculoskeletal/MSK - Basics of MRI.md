@@ -179,6 +179,17 @@ A **complete discontinuity** of the tendon across its full thickness and width. 
 
 ---
 
+## Core Review points
+
+### Physics
+- Fluid is bright on T2 because it has a **long T2 relaxation time**; short-T1 tissues are bright on T1. ([[MSK - Basics of MRI - Questions#Question 1|CR Q 1]])
+- Metal susceptibility artifact is worst on **long-TE gradient echo** (no 180° refocusing pulse). ([[MSK - Basics of MRI - Questions#Question 2|CR Q 2]])
+
+### From other banks
+- Bright joint fluid on T1 = intra-articular gadolinium (T1 shortening); saline or iodinated contrast is bright only on T2 ([[MSK - Soft tissue tumors - Questions#Question 1|CR Q 1]])
+
+---
+
 ## 5. Practice cases
 
 > [!question]- On an axial PD ankle image the peroneal tendons are gray just below the lateral malleolus but dark on the matching T2 image, with normal size and shape.

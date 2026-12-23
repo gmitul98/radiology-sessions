@@ -116,6 +116,7 @@ CTC uses slightly different cutoffs: hyperacute <24 hours, acute 1–3 days, ear
 **Late subacute (1 week–months).** The cells lyse. The PEDDI effect continues (**still bright on T1**), but the T2-darkening effect fades and the **T2 signal rises toward CSF** as cells break down and protein falls. There may be **peripheral enhancement**.
 
 **Chronic.** Iron is stored as **hemosiderin and ferritin**, trapped permanently once the blood-brain barrier closes. It is **dark on T2 and GRE** (a dark rim or scar). Chronic hemorrhage can also have peripheral enhancement.
+- The dark rim is peripheral on T1 and T2; the **center of a chronic hematoma can stay T2 bright** *(CTC p. 223)*.
 
 > [!figure] Figure 90.3
 > ![[CTC2 p223 d1.jpg|520]]
@@ -215,10 +216,11 @@ Thrombosed cortical veins or dural sinuses raise venous pressure, causing **veno
 > **Venous infarcts bleed more often than arterial infarcts.** A parasagittal or bithalamic hemorrhage that doesn't fit an artery → look at the sinuses.
 
 ### Aneurysmal hemorrhage
-Aneurysms are by far the most common cause of nontraumatic **SAH**. When an aneurysm causes a **parenchymal** hematoma, the hematoma sits **next to the aneurysm dome** (the **ACA**, then the **MCA**, are the most common locations for this). If the patient was found down, blood settles dependently and confuses localization. **CTA is the study of choice** for nontraumatic SAH. (More in [[Neuro - Subarachnoid hemorrhage and aneurysms]].)
+Aneurysms are by far the most common cause of nontraumatic **SAH**. When an aneurysm causes a **parenchymal** hematoma, the hematoma sits **next to the aneurysm dome** (the **ACA**, then the **MCA**, are the most common aneurysm sites to present with parenchymal hemorrhage; Core Rad p. 684). If the patient was found down, blood settles dependently and confuses localization. **CTA is the study of choice** for nontraumatic SAH. (More in [[Neuro - Subarachnoid hemorrhage and aneurysms]].)
 
 ### Vascular malformations
 Hemorrhage from a vascular malformation happens in **younger patients (often under 50)** than hypertensive or amyloid hemorrhage. **AVM is the most common** malformation to cause parenchymal hemorrhage; **cavernoma** and **dural AVF** are less common. (More in [[Neuro - Vascular malformations]].)
+- **Dural AVFs and high-flow AVMs** can also produce **subdural or subarachnoid** blood, not just parenchymal hematoma *(CTC p. 225)*.
 
 ### Vasculitis
 CNS vasculitis is **primary** or **secondary** to systemic disease. It usually presents with **ischemia**; frank hemorrhage is less common.
@@ -273,7 +275,7 @@ Sometimes a tumor first shows up as an acute bleed.
 - Moyamoya patients form **aneurysms**, especially in the **posterior circulation**.
 - **Adults** sometimes present with **intraventricular hemorrhage**, while **children** present with **ischemic stroke**.
 - **Perfusion** imaging shows **reduced flow** in the affected territories.
-- **Treatment** when severe: **ECA-to-MCA bypass**, usually from the **superficial temporal artery**; **direct** bypass is preferred when a suitable donor artery exists.
+- **Treatment** when severe: **direct or indirect ECA-to-MCA bypass**, usually from the **superficial temporal artery**; **direct** bypass is preferred when a suitable donor artery exists.
 
 > [!figure] Figure 90.7
 > ![[CR p699 fig1.jpg|520]]
@@ -305,6 +307,16 @@ Core Radiology's questions for any non-traumatic parenchymal bleed:
 | Known infarct; recent **thrombolysis** | **Hemorrhagic infarct** |
 | Multifocal deep white matter T2 lesions; systemic vasculitis; **beading** on angiography | **CNS vasculitis** |
 | **Occluded ICAs** with many collaterals | **Moyamoya** |
+
+---
+
+## Core Review points
+
+### Amyloid angiopathy
+- **MRI with SWI/GRE** is the test of choice for CAA; CT shows the lobar hematoma but misses old microbleeds. Usually **sporadic**; the autosomal dominant form is rare. ([[Neuro - Intraparenchymal hemorrhage - Questions#Question 2|CR Q 2]])
+
+### Moyamoya
+- **FLAIR sulcal hyperintensity** in moyamoya reflects **pial vascular engorgement** from collaterals (ivy sign), not SAH or meningitis. ([[Neuro - Intraparenchymal hemorrhage - Questions#Question 1|CR Q 1]])
 
 ---
 

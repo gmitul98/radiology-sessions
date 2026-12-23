@@ -38,7 +38,12 @@ cssclasses: [textbook, sys-peds]
 ## 1. Find it and name it
 *CTC p. 197*
 
-Most swallowed objects in children pass on their own. The radiologist has three jobs: **find** the object, say **where** it is (esophagus, stomach, past the pylorus) and say **what** it is. A single frontal film from the mouth to the anus finds most metal objects, and a **lateral view** is needed for anything over the chest or neck.
+Most swallowed objects in children pass on their own.
+
+- An esophageal foreign body can compress the airway, perforate, or form a fistula to the trachea; anything stuck in the esophagus is removed *(CTC p. 197)*.
+- Exam clue for a post-1982 penny: either the stem gives the date (e.g., a 1984 penny collection) or the film shows radiolucent erosion holes *(CTC p. 198)*.
+
+The radiologist has three jobs: **find** the object, say **where** it is (esophagus, stomach, past the pylorus) and say **what** it is. A single frontal film from the mouth to the anus finds most metal objects, and a **lateral view** is needed for anything over the chest or neck.
 
 **Esophagus or trachea?** The esophagus is soft and stretches in any direction, so a flat object sits in it however it likes, usually seen **en face (round) on the frontal view**. The trachea has rigid C-shaped cartilage rings with only a soft membrane at the back, so a flat object that gets in is forced to stand **edge-on in the sagittal plane** (thin on the frontal view, round on the lateral). The airway chapter covers this in detail ([[Peds - Pediatric airway#5. Aspirated foreign body|aspirated foreign body]]).
 
@@ -63,7 +68,7 @@ Most swallowed objects in children pass on their own. The radiologist has three 
 
 | Object | Esophagus | Stomach | Past the pylorus |
 | --- | --- | --- | --- |
-| **Disc (button) battery** | **Emergency removal, ideally within 2 h** | Endoscopy for higher-risk cases (see §4); otherwise repeat film | Usually passes; follow until it does |
+| **Disc (button) battery** | **Emergency removal, ideally within 2 h** | Remove within **4 days** (CTC) | Usually passes; follow until it does |
 | **Cylindrical battery (AA, AAA)** | Remove | Follow with films; remove if it stays in the stomach (CTC: more than about 2 days) | Usually passes |
 | **Two or more magnets, or magnet + metal** | Remove | **Urgent GI / surgical consult**, removal while still reachable | **Surgical consult**; serial films; surgery for symptoms or no progress |
 | **Single magnet** | Remove | Usually passes; follow with films | Follow |
@@ -92,7 +97,8 @@ On the radiograph, several magnets may stick together and look like a single obj
 **Disc (button) batteries** are the dangerous ones. A battery lodged against moist mucosa completes an electrical circuit and generates **hydroxide at the negative pole**, causing a **liquefactive burn that can go through the esophageal wall within hours**. Complications include perforation, tracheoesophageal fistula, mediastinitis, stricture, and fistula into the aorta with fatal bleeding. Leakage of battery contents matters much less than this current.
 
 - **In the esophagus: emergency endoscopic removal, ideally within 2 hours** of ingestion, whether or not the child is fasting. Injury can keep progressing after removal.
-- **In the stomach or beyond:** most pass. *Crack the Core says to remove a gastric disc battery within 4 days. Current pediatric guidance is more risk-based: consider endoscopy if the child is **under 5**, the battery is **20 mm or larger**, there is **more than one battery**, or the child has **symptoms**. An asymptomatic older child with a single small battery can be followed, with a repeat film if it hasn't passed within about 4 days.*
+- **In the stomach:** still a problem; remove within **4 days** *(CTC p. 198)*.
+- Modern disc batteries rarely leak; leakage (caustic chemicals, heavy metals) would be bad *(CTC p. 198)*.
 
 **Cylindrical batteries (AA, AAA)** are less dangerous because their shape keeps them from pressing on one spot. They are followed with films and removed if they stay in the stomach (Crack the Core: for more than about 2 days).
 
@@ -108,7 +114,7 @@ Coins are the most common swallowed object in children. Most reach the stomach a
 
 **US pennies minted after 1982 are different.** Since then the penny has been mostly **zinc with a thin copper coating**. Once the copper is breached, stomach acid reacts with the zinc:
 - The penny becomes corrosive and causes **gastric ulcers** (the more likely problem).
-- Rarely, enough zinc is absorbed to cause **zinc toxicity**, which mainly affects the pancreas.
+- Rarely, enough zinc is absorbed to cause **zinc toxicity**, which mainly affects the pancreas (pancreatic dysfunction, pancreatitis) *(CTC p. 198)*.
 - On the film, an eroded penny shows **small lucent holes or pits** in the disc.
 
 Older copper pennies are relatively safe.
@@ -121,12 +127,14 @@ Older copper pennies are relatively safe.
 ## 6. Lead and sharp objects
 *CTC p. 198*
 
-**Lead objects** (fishing sinkers, curtain weights, toys or chips with lead paint): **stomach acid dissolves lead quickly and it is absorbed**, raising blood lead levels within days. Remove them from the stomach **immediately**, and if one has already left the stomach, confirm with films that it keeps moving and leaves the body. The chronic picture of lead exposure in bone, the dense metaphyseal lead lines, is in [[Peds - Pediatric musculoskeletal#9. Metabolic bone disease|metabolic bone disease]].
+**Lead objects** (fishing sinkers, curtain weights, toys or chips with lead paint; in CTC usually **lead paint dust**): **stomach acid dissolves lead quickly and it is absorbed**, raising blood lead levels within days. Remove them from the stomach **immediately**, and if one has already left the stomach, confirm with films that it keeps moving and leaves the body. The chronic picture of lead exposure in bone, the dense metaphyseal lead lines, is in [[Peds - Pediatric musculoskeletal#9. Metabolic bone disease|metabolic bone disease]].
 
 **Sharp objects** (pins, needles, bones, broken glass, open safety pins) are removed **immediately from the esophagus and stomach**. Once a sharp object is **past the pylorus**, it is usually followed with serial radiographs, because most still pass. Surgery is for symptoms or an object that stops moving. If it does perforate, the **ileocecal valve** is the classic site.
 
-> [!pitfall] Pitfall · Crack the Core
+> [!pitfall] Pitfall
 > Many sharp objects (fish bones, wood, glass, plastic) are **faint or invisible on radiographs**. A normal film does not exclude them, so a symptomatic child may need endoscopy or CT.
+
+- Bony foreign bodies usually lodge in the **cervical esophagus**; a radiopaque esophageal foreign body is best seen on a **lateral radiograph or CT** *(Core Rad p. 179)*.
 
 ---
 

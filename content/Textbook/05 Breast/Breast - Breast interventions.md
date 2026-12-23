@@ -43,6 +43,9 @@ The radiologist must check that the **pathology result makes sense for the imagi
 - **Discordant:** e.g., **fibroadenoma fragments from a spiculated mass**. The needle probably missed. **Repeat biopsy** (core or surgical excision).
 - **High-risk lesions** (atypia, radial scar, papilloma, etc.) are usually sent for excision (see [[Breast - Introduction to breast cancer]]).
 
+- **BI-RADS 4:** a benign concordant result is acceptable. **BI-RADS 5:** you cannot accept a benign result; it is discordant and goes to **surgical excision**. *(CTC pp. 453, 468)*
+- The **MQSA medical audit** requires tracking positive mammograms against biopsy pathology once a year. *(CTC p. 517)*
+
 > [!pitfall] Pitfall · Crack the Core
 > **Benign pathology never "clears" a BI-RADS 5 lesion.** If the result doesn't explain the image, it is discordant, and the answer is re-biopsy or excision.
 
@@ -108,6 +111,8 @@ Same technique, but with a syringe on an **18- or 20-gauge** needle instead of a
 ### Stereotactic (2D) biopsy
 **Most commonly used for calcifications.** Also for a finding seen on only one mammographic view, or a mass or distortion with **no ultrasound correlate**.
 
+- Calcifications not visible on ultrasound go to **stereotactic** biopsy, not ultrasound. Ultrasound is not normally used for pure calcifications unless there is an **associated mass** or a **palpable** finding. *(CTC pp. 452, 477)*
+
 **Equipment:** a **prone table** (no risk from **vasovagal** fainting) or an **upright seated** unit (cheaper, may be more comfortable). The breast stays **in compression** throughout.
 
 **Steps:**
@@ -123,10 +128,12 @@ Same technique, but with a syringe on an **18- or 20-gauge** needle instead of a
 > Stereotactic biopsy of calcifications: paired 15° oblique pre-fire images (top) show the targeted calcifications (arrows) with the biopsy device correctly positioned. Specimen radiograph (bottom) confirms the calcifications are in the cores (arrow). <span class="fig-src">Core Radiology, p. 440</span>
 
 **Contraindications:**
-- **Thin breast:** compressed thickness **under about 3 cm** (petite needles allow down to about 22 mm).
+- **Thin breast:** compressed thickness **under about 3 cm** (petite needles allow down to about 22 mm). *CTC gives the minimum as 2–3 cm, or 28 mm in some texts (CTC p. 516).*
 - **Far posterior or subareolar** location.
 - Can't be positioned on the table.
 - **Uncontrolled coagulopathy.**
+
+- Compression during stereotactic biopsy is **slightly lighter** than for a diagnostic mammogram. *(CTC p. 516)*
 
 > [!nextstep] Next step · Crack the Core
 > **Negative stroke margin:** if the breast compresses too thin, the needle can fire through the far side of the breast into the detector. **Breast compresses to <20 mm → wire localization and surgical excision** instead.

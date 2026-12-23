@@ -38,6 +38,7 @@ cssclasses: [textbook, sys-gi]
 > - [[#9. Celiac disease and other enteritides|9. Celiac disease and other enteritides]]
 > - [[#10. Other small bowel diseases|10. Other small bowel diseases]]
 > - [[#11. Appendix|11. Appendix]]
+> - [[#Core Review points|Core Review points]]
 > - [[#12. Practice cases|12. Practice cases]]
 
 ---
@@ -104,7 +105,7 @@ Obstruction vs ileus (CTC):
 | Classic setting | Prior surgery, hernia | **Postoperative** | Appendicitis (RLQ), pancreatitis (center), diverticulitis (LLQ) |
 
 > [!pearl] Pearl · Crack the Core
-> **Ileus: small and large bowel look the same. Obstruction: asymmetric**, with dilated small bowel and little colon gas. A **gasless abdomen** is nonspecific (fluid-filled bowel from diarrhea or from obstruction); clinical context decides.
+> **Ileus: small and large bowel look the same. Obstruction: asymmetric**, with dilated small bowel and little colon gas. Supine obstruction = orderly **stepladder** loops ("bag of sausages"); upright = many air-fluid levels at different heights in both limbs of a loop ("candy canes"). Ileus = disorderly loops ("bag of popcorn") with fewer, smaller fluid levels *(CTC p. 294)*. A **gasless abdomen** is nonspecific (fluid-filled bowel from diarrhea or from obstruction); clinical context decides.
 
 ### CT
 CT is highly sensitive and specific. **Small bowel ≥3 cm with a focal transition to collapsed bowel** is highly specific for SBO. CT confirms the obstruction, shows the cause, and looks for complications. Read it the same way every time:
@@ -167,6 +168,8 @@ CT features:
 
 ### Adhesions
 The most common cause of SBO. Almost all patients have had prior surgery or intraperitoneal inflammation. **You can't see adhesions**, so this is a diagnosis of exclusion: a transition point with **no mass, hernia, or other cause** at it. Without signs of ischemia it is managed non-operatively with NG decompression and bowel rest.
+
+- After **open** Roux-en-Y, adhesions are the usual cause of SBO; **laparoscopic** bypass makes fewer adhesions but more mobility, so twisting and internal hernias (closed loops) dominate, especially with marked weight loss (less mesenteric fat) *(CTC p. 281)*.
 
 > [!figure] Figure 18.7
 > ![[CR p199 fig3.jpg|520]]
@@ -267,7 +270,7 @@ Bowel herniates through the obturator canal, almost always in **elderly women** 
 ## 5. Internal hernias
 *Core Rad pp. 202–203 · CTC p. 293*
 
-Bowel protrudes through a defect in the **peritoneum or mesentery**. Internal hernias are an uncommon cause of SBO, but they have a **high rate of volvulus**, so look for the whirl sign. The usual picture is a **sac-like cluster of dilated loops with twisted, crowded vessels in an abnormal location**.
+Bowel protrudes through a defect in the **peritoneum or mesentery**. Internal hernias are an uncommon cause of SBO, but they have a **high rate of volvulus**, so look for the whirl sign. Their most common presentation is **closed-loop obstruction, often with strangulation** *(CTC p. 293)*. The usual picture is a **sac-like cluster of dilated loops with twisted, crowded vessels in an abnormal location**.
 
 ### Transmesenteric hernia
 Herniation through a defect in any of the **three true mesenteries** (small bowel mesentery, transverse mesocolon, sigmoid mesentery). The most common kind is the **transmesocolic** hernia through the transverse mesocolon, seen mostly **after Roux-en-Y gastric bypass** (retrocolic Roux limb) or after a biliary-enteric anastomosis in liver transplant. (The bypass-specific sites, including Petersen defect, are in [[GI - Stomach]].)
@@ -278,7 +281,7 @@ Congenital: the mesentery fails to fuse during development, leaving a defect. Th
 *Books differ: Core Radiology says postsurgical transmesocolic hernias now outnumber paraduodenal hernias; Crack the Core still calls paraduodenal hernias the most common internal hernia. Overall, postoperative hernias are the most common today, while paraduodenal is the most common congenital type.*
 
 - **Left paraduodenal hernia (~75%):** through the **fossa of Landzert**, to the left of D4 and **behind the IMV** (and ascending left colic artery). **Key finding: a cluster of small bowel loops between the pancreas and stomach** (in the left anterior pararenal space).
-- **Right paraduodenal hernia (~25%):** through the **fossa of Waldeyer**, **behind the SMA and SMV**, below D3. The hernia sac carries the mesentery with the ileocolic, right colic, and middle colic vessels. Classic setting: **non-rotated small bowel with normally rotated colon**.
+- **Right paraduodenal hernia (~25%):** through the **fossa of Waldeyer**, **behind the SMA and SMV** (the SMA is pushed **anteriorly**), below D3 *(CTC p. 293)*. The hernia sac carries the mesentery with the ileocolic, right colic, and middle colic vessels. Classic setting: **non-rotated small bowel with normally rotated colon**.
 
 > [!figure] Figure 18.16
 > ![[CR p202 fig1.jpg|520]]
@@ -328,7 +331,7 @@ The foramen of Winslow (epiploic foramen) connects the **lesser sac** to the gre
 
 Main small bowel cancers (CTC):
 - **Adenocarcinoma:** most common in the **proximal** small bowel, usually the duodenum. Focal circumferential wall thickening. More common with celiac and Crohn disease. **More likely to obstruct than lymphoma.**
-- **Lymphoma:** usually non-Hodgkin, **favors the ileum**. Higher risk with celiac, Crohn, AIDS, SLE.
+- **Lymphoma:** usually non-Hodgkin, **favors the ileum**. Higher risk with celiac, Crohn, AIDS, SLE. The **Hodgkin** type is the one more likely to cause a desmoplastic reaction *(CTC p. 290)*.
 - **Carcinoid:** the classic mesenteric "starburst" with calcification (covered with mesenteric masses in [[GI - Mesentery, peritoneum, and omentum]]).
 - **Metastases:** usually **melanoma**, which reaches the small bowel in about half of fatal cases. Breast, lung, and Kaposi sarcoma also seed it.
 
@@ -396,6 +399,8 @@ On fluoroscopy, Crack the Core's three-step approach is: (1) look at the **folds
 > Step 1, the folds. Thin (<3 mm) straight folds with dilation: obstruction, ileus, scleroderma, sprue. Thick straight folds, segmental: ischemia, radiation, hemorrhage, adjacent inflammation. Thick straight folds, diffuse: low protein, venous congestion, cirrhosis. Thick nodular folds, segmental: Crohn, infection, lymphoma, metastases. Thick nodular folds, diffuse: Whipple, lymphoid hyperplasia (uniform 2–4 mm nodules), lymphoma, metastases (larger, varied nodules), lymphangiectasia. Step 2a, loop separation: without tethering (ascites, wall thickening, nodes, mesenteric tumor) or with tethering toward a mass (carcinoid). <span class="fig-src">Crack the Core, p. 284</span>
 
 > [!pearl] Pearl · Crack the Core
+> **Step 1 fold patterns** *(CTC p. 284)*: thin (<3 mm) straight folds with dilation = mechanical obstruction, scleroderma; thick straight folds, **segmental** = ischemia, adjacent inflammation; thick straight folds, **diffuse** = low protein, venous congestion, cirrhosis; thick **nodular** folds, segmental = Crohn; thick nodular folds, diffuse = Whipple, **lymphoid hyperplasia** (uniform 2–4 mm nodules), **lymphoma/metastases** (nodules >4 mm, varied sizes), intestinal lymphangiectasia.
+> **Step 2:** loop separation **without tethering** = ascites, wall thickening (Crohn, lymphoma), adenopathy, mesenteric tumor *(CTC p. 284)*.
 > **Extrinsic processes spare the mucosa; intrinsic processes change it.** Loop separation **with tethering** toward a mass is **carcinoid**. Diffuse "sand-like" micronodules in the jejunum = **Whipple** (or pseudo-Whipple, MAI in AIDS).
 
 The trademark features (step 3), each tied to one disease:
@@ -506,6 +511,9 @@ Bacteria, viruses, and fungi can all cause it.
 ### Whipple disease
 Infection with **Tropheryma whipplei**, classically in middle-aged white men. Causes malabsorption, abdominal pain, arthralgias, and skin pigmentation. It **thickens and nodulates duodenal and proximal jejunal folds** and gives **low-density adenopathy** that can look like CMLNS. Unlike celiac, **no hypersecretion**.
 
+### Intestinal lymphangiectasia (CTC)
+Blocked lymph flow from bowel to mesentery dilates intestinal and serosal lymphatics. **Primary** = lymphatic hypoplasia; **secondary** = obstruction anywhere up to the thoracic duct. A cause of diffuse thick nodular folds *(CTC pp. 284, 287)*.
+
 ### Radiation enteritis
 Clues: a history of radiation, and involvement that **matches the radiation field** rather than a vascular territory. Early on there is wall thickening and mucosal hyperenhancement; later, **narrowing**, fibrosis, and adhesions. It can cause SBO.
 
@@ -558,11 +566,13 @@ Crack the Core covers this with bowel trauma. Severe hypotension (trauma, sepsis
 | Mucosa | Normal or decreased enhancement | **Intense enhancement** |
 | Other findings | Free air, leaked contrast, mesenteric hematoma, active bleed | **Flat IVC, bright adrenals, dim liver and spleen, persistent nephrograms** |
 
+- On non-contrast CT, shock bowel loops can look **denser than the psoas**; causes include septic shock, cardiac arrest, endocarditis, and DKA *(CTC p. 289)*.
+
 > [!pitfall] Pitfall · Crack the Core
 > **Direct signs of bowel injury:** spilled oral contrast, active mesenteric bleeding. **Indirect signs:** fat stranding, fluid along the bowel. Oral contrast for suspected injury or leak: **water-soluble**, never barium.
 
 ### Meckel diverticulum
-Not in this Core Radiology section. A **true diverticulum of the distal ileum**, a remnant of the omphalomesenteric duct. **Rule of 2s:** 2% of people, 2 feet from the ileocecal valve, about 2 inches long, 2 types of heterotopic mucosa (gastric and pancreatic), symptoms before age 2. Complications: **bleeding** (from gastric mucosa, seen on a Tc-99m pertechnetate Meckel scan), diverticulitis that mimics appendicitis, intussusception (inverted diverticulum as the lead point), and obstruction.
+Not in this Core Radiology section. A **true diverticulum of the distal ileum**, a remnant of the omphalomesenteric duct. **Rule of 2s:** 2% of people, 2 feet from the ileocecal valve, about 2 inches long, 2 types of heterotopic mucosa (gastric and pancreatic), symptoms before age 2. Complications: **bleeding** (from gastric mucosa, seen on a Tc-99m pertechnetate Meckel scan; bleeding causes ~30% of symptomatic cases, and the ones that bleed usually carry gastric mucosa *(CTC p. 288)*), diverticulitis that mimics appendicitis, intussusception (inverted diverticulum as the lead point), and obstruction.
 
 > [!pearl] Pearl · Crack the Core
 > **Jejunal diverticula sit on the mesenteric border** and cause **bacterial overgrowth and malabsorption**. A **Meckel diverticulum** sits on the antimesenteric border of the ileum and bleeds because of gastric mucosa.
@@ -639,6 +649,61 @@ Uncommon (0.5–1% of appendectomy specimens). About **half present as acute app
 | Wall | Thick, hyperenhancing | Thin; **curvilinear calcification** | Focal mass |
 | Surrounding fat | **Stranding** | Usually clean unless ruptured | Clean unless obstructed |
 | Risk | Perforation, abscess | **Pseudomyxoma peritonei** | Rarely carcinoid syndrome |
+
+---
+
+## Core Review points
+
+### Obstruction and ischemia
+- Adhesions cause most SBO in developed countries; neoplastic SBO is usually metastatic ([[GI - Small bowel - Questions#Question 16|CR Q 16]])
+- Early post-op dilated bowel → CT for transition point and ischemia, not SBFT ([[GI - Small bowel - Questions#Question 17|CR Q 17]])
+- Closed-loop obstruction (U-shaped loop, converging vessels), usually adhesive → surgery ([[GI - Small bowel - Questions#Question 19|CR Q 19]])
+- Pneumatosis + portal venous gas after hypotension = ischemia; portal gas is peripheral, pneumobilia central ([[GI - Small bowel - Questions#Question 20|CR Q 20]])
+- Gallstone ileus implies biliary-enteric fistula; stone usually impacts at ileocecal valve; Bouveret = duodenal impaction ([[GI - Small bowel - Questions#Question 21|CR Q 21]])
+- Afferent limb syndrome: dilated fluid loop at porta after Whipple/Roux-en-Y with biliary obstruction ([[GI - Small bowel - Questions#Question 25|CR Q 25]])
+
+### Hernias
+- Left paraduodenal hernia (more common) displaces the IMV; right passes behind the SMA below D3 ([[GI - Small bowel - Questions#Question 22|CR Q 22]])
+- Femoral hernia: medial to femoral vein, below inguinal ligament; ~40% present incarcerated ([[GI - Small bowel - Questions#Question 24|CR Q 24]])
+- Amyand = appendix in inguinal hernia; De Garengeot = femoral; Littre = Meckel; Richter = antimesenteric wall ([[GI - Small bowel - Questions#Question 32|CR Q 32]])
+
+### Crohn disease and imaging choice
+- SBFT shows pseudosacculations and is best for early Crohn ([[GI - Small bowel - Questions#Question 1|CR Q 1]])
+- Active Crohn on MRE: mural T2 brightness, restricted diffusion, mucosal hyperenhancement, comb sign ([[GI - Small bowel - Questions#Question 2|CR Q 2]])
+- Crohn imaging: fever or fistula → CT; young with repeated studies → MRE; early aphthae → SBFT ([[GI - Small bowel - Questions#Question 4|CR Q 4]])
+
+### Other enteritides
+- Infectious ileocecitis (Yersinia, Campylobacter): mild uniform TI/right colon thickening with nodes ([[GI - Small bowel - Questions#Question 3|CR Q 3]])
+- Celiac: jejunal fold loss, ileal jejunization, transient intussusception; malignancy risk mainly T-cell lymphoma ([[GI - Small bowel - Questions#Question 5|CR Q 5]])
+- Chronic radiation enteritis: fixed, tethered thick loops confined to the pelvis ([[GI - Small bowel - Questions#Question 6|CR Q 6]])
+- Eosinophilic enteritis: atopic patient, proximal fold thickening, peripheral eosinophilia; steroids ([[GI - Small bowel - Questions#Question 7|CR Q 7]])
+- ACE-inhibitor angioedema: marked submucosal edema without obstruction, any time after starting drug ([[GI - Small bowel - Questions#Question 8|CR Q 8]])
+- Ascaris: tubular filling defect, biliary obstruction; Trichuris: rectal prolapse; Anisakis: raw fish ([[GI - Small bowel - Questions#Question 9|CR Q 9]])
+- Stacked-coin folds = intramural hemorrhage (anticoagulation) or edema ([[GI - Small bowel - Questions#Question 18|CR Q 18]])
+- Scleroderma: dilated bowel with tightly packed thin folds (hidebound) ([[GI - Small bowel - Questions#Question 30|CR Q 30]])
+- Uniform 2–3 mm TI nodules in a young adult = normal lymphoid hyperplasia ([[GI - Small bowel - Questions#Question 28|CR Q 28]])
+
+### Tumors
+- Carcinoid: calcified mesenteric mass with radiating strands; small ileal primary hard to see ([[GI - Small bowel - Questions#Question 10|CR Q 10]])
+- Aneurysmal dilatation without obstruction = lymphoma ([[GI - Small bowel - Questions#Question 11|CR Q 11]])
+- Napkin-ring small bowel mass = adenocarcinoma, most in duodenum ([[GI - Small bowel - Questions#Question 12|CR Q 12]])
+- GIST: exophytic necrotic mass, rarely obstructs; liver/peritoneal mets turn cystic on treatment ([[GI - Small bowel - Questions#Question 13|CR Q 13]])
+- Cavitating bowel mass in transplant patient → PTLD (EBV) ([[GI - Small bowel - Questions#Question 14|CR Q 14]])
+- Metastases are the most common small bowel malignancy overall ([[GI - Small bowel - Questions#Question 15|CR Q 15]])
+
+### Congenital, vascular, and trauma
+- Jejunal diverticulosis → bacterial overgrowth (antibiotics); SBFT more sensitive than CT ([[GI - Small bowel - Questions#Question 27|CR Q 27]])
+- Adult malrotation: C-loop doesn't cross midline; symptomatic → Ladd procedure ([[GI - Small bowel - Questions#Question 29|CR Q 29]])
+- Bleeding Meckel: moving RLQ activity on RBC scan; shares origin with vitelline duct remnants ([[GI - Small bowel - Questions#Question 31|CR Q 31]])
+- Gas around the aorta with lost fat plane to bowel → aortoenteric fistula → CTA ([[GI - Small bowel - Questions#Question 26|CR Q 26]])
+- Duodenal wall discontinuity or retroperitoneal gas → surgery; hematoma → conservative ([[GI - Small bowel - Questions#Question 23|CR Q 23]])
+- Hypoperfusion complex: flat IVC, small aorta, bright adrenals, fluid-filled enhancing bowel; free air alone doesn't prove injury ([[GI - Small bowel - Questions#Question 34|CR Q 34]])
+
+### Appendix (questions filed in the Large bowel bank)
+- Appendix >6 mm with fat stranding → appendicitis; perforation raises mortality → surgical consult ([[GI - Large bowel - Questions#Question 2|LB CR Q 2]])
+- Pregnancy: ultrasound first, then non-contrast MRI ([[GI - Large bowel - Questions#Question 18|LB CR Q 18]])
+- Incidental appendicolith without inflammation → no follow-up ([[GI - Large bowel - Questions#Question 20|LB CR Q 20]])
+- Mucinous appendiceal neoplasm → right hemicolectomy to avoid rupture and pseudomyxoma ([[GI - Large bowel - Questions#Question 22|LB CR Q 22]])
 
 ---
 

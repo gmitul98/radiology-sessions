@@ -52,9 +52,9 @@ Normal kidney handling is roughly **80% tubular secretion and 20% glomerular fil
 
 ### Tc-99m MAG3
 - Cleared mainly by **tubular secretion in the proximal tubules**, with minimal filtration. **MAG3 estimates renal plasma flow (ERPF) but cannot measure GFR.**
-- Its **extraction fraction is much higher than DTPA's** (roughly 40–50% per pass, taken up from the blood by the proximal tubular cells), so the kidney concentrates it better and **images are better in renal insufficiency or obstruction**. It is the **most commonly used renogram agent**.
+- Its **extraction fraction is much higher than DTPA's** (roughly 40–50% per pass in most references; Core Radiology gives >50%; taken up from the blood by the proximal tubular cells), so the kidney concentrates it better and **images are better in renal insufficiency or obstruction**. It is the **most commonly used renogram agent**.
 
-*Core Radiology says ">50% is extracted by the glomerulus into the tubules." MAG3 is not meaningfully filtered; the tubules secrete it, and the usual figure is about 40–50% per pass.*
+*Core Radiology words the extraction as "by the glomerulus into the tubules," but MAG3 is not meaningfully filtered: it is almost exclusively secreted by the proximal tubules (CTC p. 539).*
 
 ### Tc-99m DMSA
 - A **cortical agent**: binds to the **renal tubules** (via sulfhydryl groups) and is retained for hours, so it gives an anatomic picture of the **functioning cortex**. The **collecting system is not seen**.
@@ -83,19 +83,19 @@ Less common agent: it **binds the cortex but is also filtered**, so it can show 
 A **renogram** is a **time-activity curve** of each kidney. About **10 mCi of Tc-99m MAG3** (most common) or DTPA is injected, and images are taken **posteriorly** (anteriorly for a **transplant or horseshoe kidney**).
 
 ### The three phases
-1. **Flow (perfusion), first ~1 minute:** a sharp upslope. Normal kidneys appear **within 2–5 seconds after the aorta** and about as bright as the aorta. A slow upslope means decreased perfusion.
+1. **Flow (perfusion), first ~1 minute:** a sharp upslope; flow begins within ~20 s of injection *(CTC p. 540)*. Normal kidneys appear **within 2–5 seconds after the aorta** and about as bright as the aorta. A slow upslope means decreased perfusion.
 2. **Cortical (function), 1–3 minutes:** the kidney concentrates tracer and **peaks at 3–5 minutes** (time to peak). Poor function → delayed cortical uptake.
 3. **Clearance (excretion), after about 3 minutes:** tracer drains into the collecting system and bladder. Normally **half the peak activity is gone by 8–12 minutes** (CTC: 7–10 minutes), the **half-time of excretion**. Lack of pelvicalyceal clearance suggests obstruction.
 
 ### Numbers
-- **Differential (split) function** is measured in the **cortical phase** (around 1–3 min, before tracer reaches the collecting system) by comparing counts in each kidney after background correction. **Normal is 45–55% each.**
+- **Differential (split) function** is measured in the **cortical phase** (around 1–3 min, before tracer reaches the collecting system) by comparing counts in each kidney after background correction (CTC: most places use ~1 min). **Normal is 45–55% each.**
 - **20-minute-to-peak ratio:** the fraction of peak cortical activity still present at 20 minutes. **<0.3 is normal**; higher means delayed cortical transit (renal dysfunction). CTC also gives a **20/3-minute ratio, normal <0.8**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Draw the background region away from the liver and spleen.** They take up some tracer, so using them as background makes the split function wrong.
 
 > [!pearl] Pearl · Crack the Core
-> **ATN, interstitial nephritis, and cyclosporine toxicity all have normal flow.** Symmetric low flow is usually a **poor bolus** (technical). Asymmetric low flow: renal artery or vein thrombosis, chronic high-grade obstruction, acute rejection, acute pyelonephritis.
+> **ATN, interstitial nephritis, and cyclosporine toxicity all have normal flow.** Symmetric low flow is usually a **poor bolus** (technical). Asymmetric low flow: renal artery or vein thrombosis, chronic high-grade obstruction, acute rejection, acute pyelonephritis. **Asymmetric increased flow: renal artery aneurysm** *(CTC p. 540)*.
 
 ---
 
@@ -123,6 +123,8 @@ The **diuretic renogram** distinguishes an **obstructed** dilated collecting sys
 - **Poor renal function** (the kidney can't respond to the diuretic)
 - **Full or neurogenic bladder** (back pressure; fix it with a **Foley catheter**)
 - **Reservoir effect** from a very large, floppy pelvis
+
+CTC adds: a system that clears **without** Lasix is not obstructed; CTC gives Lasix after a **30-minute wait** if activity persists in the collecting system *(CTC p. 541)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **If there is a full or neurogenic bladder, put in a Foley** and repeat. Back pressure can make a normal kidney look obstructed.
@@ -227,7 +229,7 @@ Ultrasound and biopsy are the main tools, but a **MAG3 (or DTPA) renogram** is a
 ### Medical complications
 - **Acute tubular necrosis (ATN):** within the first **3–4 days**, from perioperative ischemia; more common with **deceased-donor** kidneys. **Normal perfusion, poor function**: cortical retention, delayed clearance, little urine. Usually improves.
 - **Hyperacute rejection:** immediate vascular thrombosis → **absent perfusion**, little or no function.
-- **Acute rejection:** weeks to **3 months**. **Decreased perfusion** with marked cortical retention.
+- **Acute rejection:** weeks to **3 months**. **Decreased perfusion** with marked cortical retention. *CTC's ATN-vs-rejection table lists acute rejection as "immediate post op"; Core Radiology dates it to weeks to 3 months.*
 - **Chronic rejection:** months to years. **Progressively worse perfusion and function**, cortical thinning, pelvicalyceal dilation. The kidney eventually barely takes up tracer.
 - **Cyclosporine nephrotoxicity:** **looks like ATN** (normal perfusion, retained tracer) but appears **later**, after ATN should have resolved.
 
@@ -242,7 +244,7 @@ Ultrasound and biopsy are the main tools, but a **MAG3 (or DTPA) renogram** is a
 | **Chronic rejection** | Months to years | Progressively decreased | Progressively decreased, thin cortex |
 
 > [!nextstep] Next step · Crack the Core
-> **ATN vs rejection: ATN has good flow, rejection has bad flow.** Both have delayed excretion. If the "ATN pattern" shows up long after surgery, think **cyclosporine toxicity**.
+> **ATN vs rejection: ATN has good flow, rejection has bad flow.** Both have delayed excretion. If the "ATN pattern" shows up long after surgery, think **cyclosporine toxicity**. CTC: ATN is usually in the **first week**; on MAG3, ATN looks like a normal DMSA scan (tracer in the cortex and nothing else) *(CTC p. 543)*.
 
 ### Leaks and fluid collections
 - **Urine leak:** **progressive accumulation of tracer outside the urinary tract**, often between the kidney and bladder.
@@ -263,6 +265,11 @@ Ultrasound and biopsy are the main tools, but a **MAG3 (or DTPA) renogram** is a
 **Arterial or venous thrombosis** → **no flow and no function**. **Transplant renal artery stenosis** (most often at the **anastomosis**) can be evaluated with a **captopril study**, which looks like native RAS.
 
 ---
+
+## Core Review points
+
+### Reflux grading
+- **VCUG grades:** I ureter only; II pelvicalyceal system without dilation; III mild, IV moderate, V severe dilation. Retrograde upper-tract filling is never normal. ([[Nucs - Kidneys - Questions#Question 1|CR Q 1]])
 
 ## 8. Practice cases
 

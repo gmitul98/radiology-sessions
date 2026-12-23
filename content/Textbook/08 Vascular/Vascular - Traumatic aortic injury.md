@@ -40,7 +40,7 @@ cssclasses: [textbook, sys-vascular]
 Blunt aortic injury comes from **rapid deceleration** (car crashes, falls). The mobile parts of the aorta keep moving while the fixed parts stay put, so the wall tears at the three relatively **fixed points**:
 
 1. **Aortic root**
-2. **Aortic isthmus**, tethered by the **ligamentum arteriosum**: **the most common location**
+2. **Aortic isthmus**, tethered by the **ligamentum arteriosum**: **the most common location**. The isthmus is the segment between the **left subclavian origin and the ligamentum arteriosum** *(CTC p. 302)*.
 3. **Diaphragmatic hiatus**, where the aorta is anchored at the crus
 
 Injury can range from **minimal aortic injury** to **laceration**, **transection**, or **pseudoaneurysm**. Injuries to the origins of the **brachiocephalic, left common carotid, or left subclavian arteries** often come along with it, so check the arch branches.
@@ -95,7 +95,7 @@ Traumatic mediastinal hemorrhage is **often venous**. The fat plane decides:
 > [!figure|panels] Figure 67.2
 > ![[CR p547 fig2.jpg|520]] ![[CR p547 fig3.jpg|520]]
 >
-> Aortic trauma: Two contrast-enhanced axial CT images (top and bottom) show focal disruption of the aorta at the isthmus with an intimal flap and adjacent small periaortic hematoma (arrows), consistent with acute aortic injury. <span class="fig-src">Core Radiology, p. 547</span>
+> Aortic trauma: Contrast-enhanced axial (top image) and coronal (bottom image) CT show focal disruption of the aorta at the isthmus with an adjacent small periaortic hematoma (arrows), consistent with acute aortic injury. <span class="fig-src">Core Radiology, p. 547</span>
 
 Injury can also happen at the hiatus:
 
@@ -105,7 +105,7 @@ Injury can also happen at the hiatus:
 > Aortic transection at the level of the diaphragmatic crus (arrow), a common area of injury due to anchoring of structures at the diaphragmatic level (sagittal contrast-enhanced CT). <span class="fig-src">Core Radiology, p. 548</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **Don't call the ductus bump an injury.** The normal ductus bump at the isthmus is a smooth, gently sloping bulge on the lesser curve. An injury has sharp edges, an intimal flap, or periaortic blood.
+> **Don't call the ductus bump an injury.** The normal ductus bump at the isthmus is a smooth, gently sloping bulge on the lesser curve. An injury has sharp edges, an intimal flap, or periaortic blood. CTC places the bump just **distal** to the isthmus *(CTC p. 302)*.
 
 ---
 
@@ -166,6 +166,13 @@ A **true aneurysm** is a dilation to at least **1.5 times** the normal diameter 
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Classic causes of pseudoaneurysm:** trauma, catheter groin access, infection (mycotic), pancreatitis, and vasculitis.
+
+---
+
+## Core Review points
+
+### Ductus diverticulum vs pseudoaneurysm
+- **Intimal flap** favors traumatic pseudoaneurysm; ductus diverticulum has smooth margins and **obtuse angles**. Location at the isthmus and calcification don't discriminate. ([[Vascular - Traumatic aortic injury - Questions#Question 1|CR Q 1]])
 
 ---
 

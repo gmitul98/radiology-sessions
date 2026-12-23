@@ -49,7 +49,7 @@ Look on thin **coronal** images through the hippocampal head and body and compar
 - **Enlarged temporal horn** on the same side (ex vacuo).
 - **Atrophy of the ipsilateral fornix and mammillary body**, because the hippocampus feeds the fornix, which ends in the mammillary body.
 - Atrophy and blurred gray-white junction of the anterior temporal lobe and collateral white matter.
-- *CTC also lists enlargement of the opposite amygdala. That is not a reliable sign of MTS; amygdala enlargement is better known as a separate, sometimes isolated finding in temporal lobe epilepsy.*
+- **Enlargement of the contralateral amygdala** (listed by CTC as a described, less commonly shown finding). *(CTC p. 167)*
 
 > [!figure] Figure 176.1
 > ![[CTC2 p167 d1.jpg|520]]
@@ -141,7 +141,7 @@ Chiari I, II and III are covered in [[Peds - Pediatric neuroimaging]]. Two more 
 
 ### Congenital hydrocephalus: the big four
 Hydrocephalus present at birth or found on prenatal ultrasound usually comes from one of four causes:
-1. **Aqueductal stenosis** (most common congenital obstructive cause)
+1. **Aqueductal stenosis** (most common congenital obstructive cause): usually a web or diaphragm; big lateral and third ventricles with a **normal fourth**. Clues: **"sunset eyes"**/upward gaze palsy; a boy with **flexed thumbs** = X-linked form (Bickers-Adams-Edwards). Treated by shunt or third ventriculostomy. *(CTC p. 170)*
 2. **Neural tube defect**, usually Chiari II
 3. **Arachnoid cyst** blocking a CSF pathway
 4. **Dandy-Walker malformation**
@@ -150,7 +150,7 @@ Hydrocephalus present at birth or found on prenatal ultrasound usually comes fro
 "Syndrome of hydrocephalus in young and middle-aged adults" is NPH's younger relative: a **communicating hydrocephalus in a middle-aged adult** whose main complaint is **headache**, with cognitive and gait trouble but less incontinence. *Communicating hydrocephalus + elderly + ataxia = NPH; communicating hydrocephalus + middle age + headache = SHYMA.*
 
 ### Idiopathic intracranial hypertension and the sixth nerve
-Raised pressure pushes the brainstem down and stretches the long intracranial course of the **abducens nerve**. In IIH, about **one third of patients have a sixth nerve palsy as their only neurologic deficit**, which is a false localizing sign rather than a lesion along the nerve. The imaging findings of IIH (flattened posterior globes, tortuous optic nerve sheaths, partly empty sella, narrow transverse sinuses, slit ventricles) are in [[Neuro - Neuroimaging fundamentals]].
+IIH associations: **hypothyroidism, Cushing, vitamin A toxicity** *(CTC p. 168)*. Raised pressure pushes the brainstem down and stretches the long intracranial course of the **abducens nerve**. In IIH, about **one third of patients have a sixth nerve palsy as their only neurologic deficit**, which is a false localizing sign rather than a lesion along the nerve. The imaging findings of IIH (flattened posterior globes, tortuous optic nerve sheaths, partly empty sella, narrow transverse sinuses, slit ventricles) are in [[Neuro - Neuroimaging fundamentals]].
 
 ### Late shunt problems
 Early shunt failure (proximal block, distal pseudocyst, overshunting, infection) is in [[Neuro - Neuroimaging fundamentals]]. CTC adds these:
@@ -163,10 +163,19 @@ Early shunt failure (proximal block, distal pseudocyst, overshunting, infection)
 >
 > Top: post-contrast drawing with enhancing ventricular lining, beside a diffusion drawing with bright layering debris in the occipital horns (ventriculitis). Bottom: septated ventricles after infection with one compartment, the fourth ventricle, enlarged and isolated. <span class="fig-src">Crack the Core, p. 171</span>
 
-> [!nextstep] Next step · Crack the Core
+> [!nextstep] Next step
 > A shunted child with a **growing fourth ventricle but small lateral ventricles** has a trapped fourth ventricle. The fix is a separate fourth ventricle catheter or endoscopic fenestration, not a revision of the existing lateral ventricular catheter.
 
 ---
+
+## Core Review points
+
+### Epilepsy substrates
+- **Rasmussen encephalitis:** child (1–15) with refractory seizures and progressive **unilateral hemispheric atrophy**; MRI is normal in the prodromal phase. ([[Neuro - Epilepsy imaging, normal variants and CSF odds and ends - Questions#Question 1|CR Q 1]])
+- **Focal cortical dysplasia:** blurred gray-white junction, cortical thickening; type IIB has a **transmantle** FLAIR funnel toward the ventricle. ([[Neuro - Epilepsy imaging, normal variants and CSF odds and ends - Questions#Question 2|CR Q 2]])
+
+### CSF flow
+- **Phase-contrast CSF flow MRI** shows absent dorsal flow at the foramen magnum in Chiari I. ([[Neuro - Epilepsy imaging, normal variants and CSF odds and ends - Questions#Question 4|CR Q 4]])
 
 ## 6. Practice cases
 

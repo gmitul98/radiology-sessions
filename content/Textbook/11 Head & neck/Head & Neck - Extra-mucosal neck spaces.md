@@ -35,6 +35,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#6. Masticator space|6. Masticator space]]
 > - [[#7. Temporomandibular joint|7. Temporomandibular joint]]
 > - [[#8. Second branchial cleft cyst|8. Second branchial cleft cyst]]
+> - [[#Core Review points|Core Review points]]
 > - [[#9. Practice cases|9. Practice cases]]
 
 ---
@@ -64,7 +65,7 @@ The layers of deep cervical fascia divide the suprahyoid neck into separate spac
 > Retropharyngeal anatomy on an axial drawing, front to back: pharynx, pharyngobasilar fascia, retropharyngeal space, alar fascia, danger space, prevertebral fascia, and prevertebral space (the anterior component of the perivertebral space, containing the longus muscles, red), in front of the vertebral body. <span class="fig-src">Core Radiology, p. 845</span>
 
 > [!pearl] Pearl · Crack the Core
-> The **true retropharyngeal space ends around C6–T1**, but the **danger space continues into the posterior mediastinum**, so pus or tumor there can go straight into the chest. Infection **behind the prevertebral fascia** (in the prevertebral space) is different: it usually comes from the **spine** (discitis/osteomyelitis), not the pharynx.
+> The **true retropharyngeal space ends around C6–C7** (CTC; Core Rad describes it reaching the upper mediastinum), but the **danger space continues into the posterior mediastinum**, so pus or tumor there can go straight into the chest. Infection **behind the prevertebral fascia** (in the prevertebral space) is different: it usually comes from the **spine** (discitis/osteomyelitis), not the pharynx.
 
 ### Benign and inflammatory lesions
 - A **medially deviated (retropharyngeal) internal carotid artery** can look like a mass on endoscopy, and can be injured in spine surgery or a pharyngeal procedure. Mention it.
@@ -95,7 +96,8 @@ The layers of deep cervical fascia divide the suprahyoid neck into separate spac
 - Also called the **post-styloid parapharyngeal space**. It is an incomplete fascial ring around the **carotid artery and jugular vein**, running from the **skull base to the aortic arch**.
 - Contents: **carotid artery, carotid body, internal jugular vein, and cranial nerves**.
 - **The vagus nerve (CN X) is the only cranial nerve that stays in the carotid space all the way into the chest.** CN IX, XI, and XII only pass through it briefly near the skull base.
-- **No lymph nodes live inside the carotid space**, though the jugular chain nodes surround it.
+- **No lymph nodes live inside the carotid space**, though the jugular chain nodes surround it. *(Core Rad. CTC and the Core Review list the internal jugular chain nodes among the carotid space contents.)*
+- Often involved secondarily by aggressive multi-space disease: infection (necrotizing otitis externa) or tumor (nasopharyngeal, SCC) *(CTC p. 264)*.
 - **How the vessels are displaced is the key to the differential.**
 
 > [!figure] Figure 104.2
@@ -134,11 +136,12 @@ Two paragangliomas occur in the carotid space. They look like paragangliomas eve
 
 ### Schwannoma
 - Like glomus vagale, a **vagal schwannoma pushes the carotids anteromedially**.
+- Usually vagal (CN X); a lesion high near the skull base may come from CN IX, XI, or XII *(CTC p. 265)*.
 - But it is **much less vascular** and has **no flow voids**.
-- Typical MRI: oval, heterogeneous (cystic and solid), T2 bright, enhancing strongly. The enhancement is from contrast leaking out of the vessels, not from high vascularity.
+- Typical MRI: oval, heterogeneous (cystic and solid), T2 bright, enhancing strongly. The enhancement is from contrast leaking out of the vessels (and poor venous drainage), not from high vascularity.
 
 ### Neurofibroma
-**Almost always with NF1.** On MRI it can't be reliably told from a schwannoma (Core Rad), though CTC points to the **target sign** on T2.
+**Almost always with NF1** (Core Rad). *CTC instead says only ~10% are NF1-related (those are bilateral and multiple), that neurofibromas are less common than schwannomas, and that they are more homogeneous (CTC p. 265).* On MRI it can't be reliably told from a schwannoma (Core Rad), though CTC points to the **target sign** on T2.
 
 <div class="tbl-cap"><b>Table 104.2</b></div>
 
@@ -319,6 +322,21 @@ The mandibular condyle sits in the **mandibular fossa** of the temporal bone, wi
 | Location | Angle of mandible, behind submandibular gland, in front of SCM | Level II (same spot) | **Directly below the mandible** |
 | Wall | Thin, smooth | **Irregular, mural nodule** | Thick, irregular, rim-enhancing |
 | Clue | Notch sign between ICA and ECA | Tonsil/tongue base primary, thyroid nodule | Bad tooth, stranding |
+
+## Core Review points
+
+### Space localization
+- Destructive mandibular mass in the masticator space can be Ewing sarcoma; pushes parapharyngeal fat medially ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 1|CR Q 1]]).
+- Carotid space masses (nerve sheath tumor, paraganglioma) push PPS fat and carotid anteriorly ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 2|CR Q 2]]).
+- Pre-styloid PPS mass pushes the carotid posteriorly; T2-bright with dark rim → pleomorphic adenoma ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 3|CR Q 3]]).
+- Pre-contrast T1 best shows the fat plane around a lesion ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 4|CR Q 4]]).
+
+### Paragangliomas
+- Glomus jugulare: irregular lytic jugular foramen expansion, salt-and-pepper; fed by ascending pharyngeal artery ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 6|CR Q 6]]).
+- Glomus vagale (nodose ganglion) pushes the carotid anteromedially without ICA/ECA splaying ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 7|CR Q 7]]).
+
+### TMJ
+- Erosive TMJ mass with peripheral blooming (hemosiderin) → PVNS; surgery ([[Head & Neck - Extra-mucosal neck spaces - Questions#Question 5|CR Q 5]]).
 
 ---
 

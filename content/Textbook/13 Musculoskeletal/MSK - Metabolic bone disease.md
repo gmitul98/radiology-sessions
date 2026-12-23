@@ -45,6 +45,8 @@ cssclasses: [textbook, sys-msk]
 **Osteopenia** just means the bones look too lucent. It is most often from osteoporosis, but not always (osteomalacia, hyperparathyroidism, and marrow-replacing tumors look similar on a radiograph).
 
 **Osteoporosis** is low bone mass and the most common metabolic bone disease. Bone density peaks around age 30 and then falls, faster in women after menopause. Radiographs show a thin sharp cortex, prominent vertical trabeculae, and spotty lucencies.
+- CTC also lists **lucent metaphyseal bands** among the radiographic findings. *(CTC p. 68)*
+- Other CTC causes: **anorexia**, **Cushing**, **hyperthyroidism**, **osteogenesis imperfecta**. *(CTC p. 68)*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Osteoporotic fractures, in order: spine, then hip, then wrist.**
@@ -63,10 +65,10 @@ cssclasses: [textbook, sys-msk]
 - **Transient regional osteoporosis of the hip.**
 
 > [!pearl] Pearl · Crack the Core
-> **"Unilateral RA with preserved joint spaces" = reflex sympathetic dystrophy (CRPS).** It follows trauma or infection, most often in the hand or shoulder, and causes severe disuse-type osteopenia. On bone scan it is three-phase hot, with **periarticular uptake** on delays.
+> **"Unilateral RA with preserved joint spaces" = reflex sympathetic dystrophy (CRPS).** It follows trauma or infection, most often in the hand or shoulder, and causes severe disuse-type osteopenia. On bone scan it is three-phase hot, with **periarticular uptake** on delays. CTC stresses **intra-articular** tracer uptake (hyperemic synovium) as the somewhat characteristic test answer.
 
 > [!pearl] Pearl · Crack the Core
-> **Transient osteoporosis of the hip:** classically a **woman in the third trimester with left hip pain** (more common in middle-aged men). Radiograph: a strikingly lucent femoral head. MRI: diffuse marrow edema. Joint space normal. It **resolves on its own in months.** **Regional migratory osteoporosis** is the same process hopping from joint to joint.
+> **Transient osteoporosis of the hip:** classically a **woman in the third trimester with left hip pain** (more common in middle-aged men, in whom it is usually **bilateral**). Bone scan: focal increased uptake. Radiograph: a strikingly lucent femoral head. MRI: diffuse marrow edema. Joint space normal. It **resolves on its own in months.** **Regional migratory osteoporosis** is the same process hopping from joint to joint.
 
 <div class="tbl-cap"><b>Table 122.1</b></div>
 
@@ -143,7 +145,7 @@ Osteomalacia is **faulty mineralization of the bone matrix**, usually from vitam
 > [!pearl|margin] Pearl · Crack the Core
 > **"Looser zones" = osteomalacia or rickets.** Suspect them when the lucent lines are **symmetric** and run at **90 degrees to the cortex**, usually with a little sclerosis around them.
 
-In children, rickets hits the fastest-growing physes (knees and wrists) with **cupping, fraying, and widening** of the metaphyses:
+In children, rickets hits the fastest-growing physes (knees and wrists) with **cupping, fraying, and widening** of the metaphyses. Rickets also raises the risk of **SCFE** and gives a **rachitic rosary** (expanded anterior rib ends) *(CTC Vol 1 p. 253)*:
 
 > [!figure] Figure 122.2
 > ![[CTC1 p253 d1.jpg|520]]
@@ -176,6 +178,7 @@ Findings:
 - **Head:** enlarged frontal sinuses, thick calvarium, big jaw (prognathism).
 - **Hands:** **beak-like osteophytes on the metacarpal heads** and **spade-like tufts** of the distal phalanges.
 - **Feet:** **thick heel pad.**
+- **Pituitary gigantism buzzword:** **widened joint space in an adult hip**; the overgrown cartilage later outgrows its blood supply and collapses, giving **early osteoarthritis**. *(CTC p. 120)*
 
 ### Hyperparathyroidism
 Parathyroid hormone (PTH) keeps serum calcium up by stimulating osteoclasts. Too much of it resorbs bone.
@@ -224,6 +227,8 @@ Renal osteodystrophy is the combination of **osteomalacia** (abnormal vitamin D 
 - **Soft-tissue and vascular calcifications** are common.
 - Unlike pure osteomalacia, **Looser zones are uncommon.**
 - Renal failure patients also get **osteomyelitis**, **AVN** (if on steroids), and **dialysis amyloid**.
+- **Bone scan with hot skull sutures** = renal osteodystrophy. *(CTC p. 569)*
+- Paraspinal soft-tissue calcification can accompany the rugger jersey spine. *(CTC p. 101)*
 
 > [!figure] Figure 122.5
 > ![[CR p984 fig1.jpg|520]]
@@ -259,7 +264,9 @@ Usually from **surgical removal** of the parathyroids. It causes **calcium depos
 ### Paget disease
 A disorder of **osteoclast and osteoblast regulation** in older adults. The cause is unknown (paramyxovirus may play a role). It is common (CTC: about 4% at 40 and 8% at 80, men more than women), usually **polyostotic**, and often asymptomatic.
 
-**Symptoms and complications:** bone pain, enlargement and bowing, **cranial nerve compression** (deafness is the most common complication per CTC), spinal stenosis, **high-output heart failure**, **secondary osteoarthritis**, pathologic fracture, and **malignant degeneration, most commonly osteosarcoma** (about 1%).
+**Symptoms and complications:** bone pain, enlargement and bowing, **cranial nerve compression** (deafness is the most common complication per CTC), spinal stenosis (from cortical thickening; CTC calls it very characteristic), **high-output heart failure**, **secondary osteoarthritis**, pathologic fracture, and **malignant degeneration, most commonly osteosarcoma** (about 1%).
+
+- CTC trivia: **polyostotic in 80–90%**; **secondary hyperparathyroidism** in about 10%; **giant cell tumor** can also arise in Paget; pagetic bone is hypervascular (up to ~5 degrees warmer); **alkaline phosphatase up to 20×** and **hydroxyproline** rise in the reparative phase; the sarcomas are usually high grade and resist treatment. *(CTC pp. 99, 101)*
 
 **Distribution:** skull, spine, and pelvis most commonly, then the ends of the femur, proximal tibia, and proximal humerus. Ribs and scapula are uncommon. (CTC calls the pelvis the single most common bone.)
 
@@ -344,7 +351,9 @@ The lytic phase starts at the **articular end** and advances down the shaft with
 An autosomal recessive disease of infants and young children. **All bones** show cortical and trabecular thickening, osteopenia, and bowing, with severe deformity. It looks like adult Paget except for the age, the diffuse involvement, and possible **sparing of the epiphyses**.
 
 ### Osteopetrosis
-A rare deficiency of **osteoclast carbonic anhydrase**, so osteoclasts can't resorb bone.
+A rare genetic defect of **osteoclast function**, so osteoclasts can't resorb bone. Core Rad names osteoclastic **carbonic anhydrase** deficiency; that (CA II) is one subtype, and CTC describes impaired resorption in general.
+- **Infantile (malignant) form is lethal** because marrow space is obliterated; milder forms show **alternating sclerotic bands parallel to the physis**. *(CTC Vol 1 p. 246)*
+- CTC also lists **picture frame vertebra** as an osteopetrosis buzzword (shared with Paget). *(CTC p. 100; CTC Vol 1 p. 246)*
 - **Marked, diffuse sclerosis of the whole skeleton.**
 - The bones are **brittle** and fracture often.
 - Vertebrae can look like a **sandwich** or **rugger jersey**, but the sclerosis is more marked and sharper than in renal osteodystrophy. **Bone-in-bone** appearance is another classic.
@@ -358,7 +367,7 @@ A rare deficiency of **osteoclast carbonic anhydrase**, so osteoclasts can't res
 > **Osteopetrosis on MRI:** the dense bone and scant marrow make the vertebrae **dark on both T1 and T2**. On radiographs the endplate bands are **sharper and better defined** than the smudgy rugger jersey of renal osteodystrophy. **Pyknodysostosis** = osteopetrosis plus Wormian bones, acro-osteolysis, and a wide-angle mandible, in a short patient.
 
 ### Gaucher disease
-An autosomal recessive defect of **glucocerebrosidase**. Lipid-laden macrophages (**Gaucher cells**) fill the marrow, causing:
+An autosomal recessive defect of **glucocerebrosidase**; the **most common lysosomal storage disease** *(CTC Vol 1 p. 247)*. Lipid-laden macrophages (**Gaucher cells**) fill the marrow, causing:
 - **Bone infarcts** and **AVN** of the femoral heads.
 - **Medullary expansion:** the **Erlenmeyer flask** deformity of the distal femurs (abnormal modeling).
 - **H-shaped vertebrae** from endplate infarction.
@@ -374,7 +383,7 @@ An autosomal recessive defect of **glucocerebrosidase**. Lipid-laden macrophages
 | | Rugger jersey | Picture frame | Sandwich / bone-in-bone | Ivory vertebra | H-shaped |
 | --- | --- | --- | --- | --- | --- |
 | Look | Smudgy sclerotic bands at top and bottom endplates | Thick dense cortex on **all four sides** | Sharp, dense endplate bands, sometimes a small vertebra inside the vertebra | Whole body uniformly dense | Square central endplate depressions |
-| Cause | **Renal osteodystrophy** (secondary hyperPTH) | **Paget** (vertebra often enlarged) | **Osteopetrosis** | Paget (enlarged), blastic metastasis, lymphoma | **Sickle cell**, then Gaucher |
+| Cause | **Renal osteodystrophy** (secondary hyperPTH) | **Paget** (vertebra often enlarged); CTC: also osteopetrosis | **Osteopetrosis** | Paget (enlarged), blastic metastasis, lymphoma | **Sickle cell**, then Gaucher |
 
 ---
 
@@ -386,6 +395,8 @@ An autosomal recessive defect of **glucocerebrosidase**. Lipid-laden macrophages
 - From the **extremities toward the axial skeleton** (hands and feet first).
 - Within a long bone: **epiphyses** first (right after they ossify), then the **diaphysis**, then the distal metaphysis, and last the **proximal metaphysis**.
 - It is complete by the mid 20s. Adults keep red marrow in the axial skeleton and the proximal femoral and humeral metaphyses.
+- Red marrow in the **humeral and femoral heads** can be a normal adult variant. *(CTC p. 121)*
+- Marrow turns **yellow** with aging osteoporosis and with **stress/degenerative change** in the spine (endplates). *(CTC p. 122)*
 
 > [!figure] Figure 122.16
 > ![[CTC2 p121 d1.jpg|520]]
@@ -409,6 +420,11 @@ When the body needs more blood cells (chronic anemia), **reconversion** happens 
 
 > [!pearl] Pearl · Crack the Core
 > **Normal variants:** patchy red marrow in the proximal femoral metaphysis of teenagers, and red marrow in the distal femur of teenagers and menstruating women. In children, leukemia classically shows up as **lucent metaphyseal bands**.
+
+- **Leukemia on MRI:** marrow darker than muscle/disc on T1, often **brighter than muscle on STIR** (more water); T2 is variable. *(CTC p. 123)*
+- Most infiltrative processes are diffuse; exceptions: **myeloma** (focal "speckled" deposits) and **Waldenström macroglobulinemia** (infarcts). *(CTC p. 123)*
+- **Chloroma (granulocytic sarcoma):** a destructive bone mass (e.g., skull) in a leukemia patient. *(CTC p. 123)*
+- **Lucent metaphyseal bands DDx:** leukemia, infection (TORCH), neuroblastoma metastases, endocrine (rickets, scurvy). *(CTC Vol 1 p. 253)*
 
 ### Sickle cell disease
 An autosomal recessive defect in the **beta chain** of hemoglobin. Sickled cells occlude small vessels. The three bone manifestations are **infarcts, osteomyelitis, and marrow hyperplasia.**
@@ -484,6 +500,29 @@ Abnormal proliferation of **mast cells**. The marrow reacts to them with either 
 | **Sickle cell** | H-shaped vertebrae, infarcts, small spleen |
 | **Paget (polyostotic)** | Enlarged bones, coarse trabeculae, asymmetric |
 | **Blastic metastases** | Prostate or breast primary, focal lesions |
+| Others | Pyknodysostosis, fluorosis, normal variant in athletes *(Core Rad p. 990)* |
+
+---
+
+## Core Review points
+
+### Osteoporosis, DEXA, hyperparathyroidism
+- Radiographs miss early bone loss: about **30–40%** of mineral must be lost before osteopenia is visible. ([[MSK - Metabolic bone disease - Questions#Question 1|CR Q 1]])
+- Diagnosis uses the **lowest T-score** of the spine and hip. ([[MSK - Metabolic bone disease - Questions#Question 2|CR Q 2]])
+- The **earliest** radiographic hyperparathyroid sign is radial-side subperiosteal resorption of the 2nd–3rd middle phalanges; **adenoma** causes most (~80%) primary cases. ([[MSK - Metabolic bone disease - Questions#Question 7|CR Q 7]])
+- Acromegaly heel pad is thick when **>2.3 cm in men** (about 2.15 cm in women). ([[MSK - Metabolic bone disease - Questions#Question 8|CR Q 8]])
+- Thyroid acropachy most often involves the **metacarpals**, with lacy, asymmetric periosteal new bone after treated Graves disease. ([[MSK - Metabolic bone disease - Questions#Question 9|CR Q 9]])
+- **Calcaneal insufficiency avulsion fracture** (posterior tuberosity pulled up by the Achilles) is characteristic of **diabetes**. ([[MSK - Metabolic bone disease - Questions#Question 11|CR Q 11]])
+
+### Marrow and hematologic
+- Thalassemia widens the medullary cavity of tubular bones, causing **loss of normal tubulation** (squared bones). ([[MSK - Metabolic bone disease - Questions#Question 10|CR Q 10]])
+- Mass-like **extramedullary hematopoiesis**: multiple well-defined paravertebral (axial) masses containing **macroscopic fat**. ([[MSK - Metabolic bone disease - Questions#Question 12|CR Q 12]])
+- Diffuse marrow **enhancement** favors malignancy (leukemia); red marrow in an athlete's humeral metaphysis after heavy training can be benign **reconversion**. ([[MSK - Metabolic bone disease - Questions#Question 13|CR Q 13]])
+- **Mastocytosis** is the classic cause of diffuse sclerosis, mainly axial skeleton and ends of long bones. ([[MSK - Metabolic bone disease - Questions#Question 15|CR Q 15]])
+- **Radiation marrow:** sharply marginated, uniformly fatty (T1-bright) vertebrae matching the port; later fibrosis is dark on T1 and T2. ([[MSK - Metabolic bone disease - Questions#Question 16|CR Q 16]])
+
+### Lytic mimics
+- **Gorham disease** (vanishing bone): progressive lymphatic-vascular osteolysis crossing joints; associated **splenic cysts** support the diagnosis. ([[MSK - Metabolic bone disease - Questions#Question 6|CR Q 6]])
 
 ---
 

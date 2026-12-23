@@ -271,7 +271,7 @@ On MRI, GBM shows **heterogeneous enhancement** (microvascular proliferation and
 
 | | Metastasis | GBM |
 | --- | --- | --- |
-| Number | Usually multiple (25–50% solitary) | Usually solitary (~25% multifocal) |
+| Number | Usually multiple (25–50% solitary; *CTC p. 193 says ~50%*) | Usually solitary (~25% multifocal) |
 | Where | **Gray-white junction** | **Deep white matter**, can cross the CC |
 | Shape | Round/spherical | Irregular, infiltrative |
 | Edema | More edema than a primary of the same size | Edema contains infiltrating tumor |
@@ -429,7 +429,7 @@ Posterior fossa tumors are **more common in children**. (Extra-axial posterior f
 ### Hemangioblastoma
 - Highly vascular **WHO grade 1** tumor and the **most common primary posterior fossa brain tumor in adults** (young to middle-aged).
 - Location: **cerebellum** > spinal cord > brainstem > retina; rarely supratentorial.
-- **About 25% of patients have von Hippel-Lindau**, and most VHL patients have hemangioblastomas, sometimes multiple.
+- **About 25% of patients have von Hippel-Lindau**, and most VHL patients have hemangioblastomas, sometimes multiple. *(Core Review: about one-third VHL, two-thirds sporadic; multiple tumors almost always mean VHL.)*
 - Classic look: **cyst with an avidly enhancing mural nodule** and **flow voids** from prominent vessels. Less often solid or hemorrhagic.
 
 > [!figure|panels] Figure 92.22
@@ -520,7 +520,7 @@ Posterior fossa tumors are **more common in children**. (Extra-axial posterior f
 > **Subependymoma = adult, well-circumscribed intraventricular mass at the foramen of Monro or 4th ventricle that doesn't enhance.** It can still cause hydrocephalus.
 
 ### Medulloblastoma
-- The prototype and most common **WHO grade 4 embryonal tumor** (small round blue cell tumor) and the **most common brain malignancy of childhood**, usually at **3–10 years**.
+- The prototype and most common **WHO grade 4 embryonal tumor** (small round blue cell tumor) and the **most common brain malignancy of childhood**, usually at **3–10 years**. A small second peak at **20–40** exists *(CTC p. 196)*.
 - Predisposition syndromes: **Gorlin (basal cell nevus) syndrome, Li-Fraumeni, Turcot** (with FAP).
 - Molecular groups set prognosis and location: **groups 3 and 4** (most common in children) are **midline** (vermis/4th ventricle); **SHH-activated** (most common in infants) can be hemispheric or midline; **WNT-activated** (older children) likely arise from the **CP angle**.
 - Imaging: **slightly dense on CT**, **dark on T2**, **low ADC**, all from packed cells. It enhances (except perhaps group 4) and may be heterogeneous from hemorrhage and calcification. **Low ADC is what separates it from ependymoma and pilocytic astrocytoma.**
@@ -685,6 +685,7 @@ The **most common choroid plexus mass in adults**, also called a **degenerative 
 ### Choroid plexus tumors
 - In order of frequency: **choroid plexus papilloma (WHO 1)**, atypical papilloma (2), **choroid plexus carcinoma (3)**. Imaging can't reliably tell them apart; higher grade means bigger with more white matter edema.
 - Mostly **infants and young children**, but adults too. Entirely **intraventricular** (they come from choroid plexus epithelium).
+- **~85% present under age 5**; about **15% of brain tumors in children under 1**. Usually solitary; CSF spread is rare. *(CTC p. 198)*
 - **Children: atrium of the lateral ventricle. Adults: 4th ventricle.** Less often 3rd ventricle or the cerebellomedullary angle/foramen of Luschka.
 - Classic look: a **cauliflower-like, avidly enhancing** intraventricular mass.
 
@@ -813,7 +814,7 @@ CNS spread in a patient with known systemic lymphoma. **More often extra-axial**
 - **Parenchymal mets are more common than meningeal mets**, and **brain mets are more common than primary brain malignancies in adults**.
 
 ### Intra-axial metastasis
-- Mostly **hematogenous**, landing at the **gray-white junction**, where small arterioles change caliber.
+- Mostly **hematogenous**, landing at the **gray-white junction**, where small arterioles change caliber. About **80%** sit at the gray-white junction *(CTC p. 206)*; septic emboli favor the same spot *(CTC p. 193)*.
 - **Enhancement is universal**, because tumor vessels from a non-CNS primary have no blood-brain barrier.
 - Large mets usually have **marked edema**; small ones may be tiny enhancing dots seen only after contrast.
 - Things that make small mets easier to see: **higher contrast dose, higher-relaxivity gadolinium, delayed post-contrast imaging, and higher field strength**.
@@ -900,7 +901,7 @@ The most common pineal region **neoplasms** are **germ cell tumors, pineal paren
 > Germinoma: the mass engulfs the pineal calcification, which stays clumped in the center of the tumor. <span class="fig-src">Crack the Core, p. 209</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Pineal germinoma = almost always a boy** (suprasellar germinomas are usually girls). **hCG** secretion can cause **precocious puberty**. Note: CTC describes germinoma as heterogeneous with fat and calcification, but Core Rad (and the usual teaching) assigns **fat to teratoma**; germinoma is a homogeneous, hypercellular mass with an engulfed central calcification.
+> **Pineal germinoma = almost always a boy** (suprasellar germinomas are usually girls). **hCG** secretion can cause **precocious puberty**. *Books disagree: CTC (p. 209) describes germinoma as heterogeneous with fat and calcification; Core Rad assigns **fat to teratoma** and describes germinoma as a homogeneous, hypercellular mass with an engulfed central calcification.*
 
 **Teratoma** is the second most common pineal tumor, with a worse prognosis than germinoma. It is heterogeneous; **fat suggests teratoma**, and it is prone to hemorrhage and coarse calcification.
 
@@ -991,6 +992,19 @@ The most common pineal region **neoplasms** are **germ cell tumors, pineal paren
 > **Tumors everywhere = NF2.** There are **no neurofibromas in NF2**.
 
 ---
+
+## Core Review points
+
+### Epilepsy and cortical tumors
+- **Ganglioglioma is the most common tumor causing chronic intractable epilepsy**. ([[Neuro - Brain tumors - Questions#Question 17|CR Q 17]])
+
+### Posterior fossa
+- **Pilocytic astrocytoma** is the most common pediatric primary brain tumor; its nodule sits away from the pia, while a hemangioblastoma nodule is pial-based. ([[Neuro - Brain tumors - Questions#Question 10|CR Q 10]])
+- **VHL** also brings **endolymphatic sac tumors** and **pancreatic neuroendocrine tumors**. ([[Neuro - Brain tumors - Questions#Question 3|CR Q 3]])
+
+### Ventricles and pineal
+- Confluent periventricular FLAIR signal with hydrocephalus = **transependymal CSF flow**; small triangular frontal horn caps = **ependymitis granularis** (normal). ([[Neuro - Brain tumors - Questions#Question 18|CR Q 18]])
+- **Parinaud syndrome** = superior colliculus compression: upward gaze palsy, light-near dissociation, convergence-retraction nystagmus. ([[Neuro - Brain tumors - Questions#Question 20|CR Q 20]])
 
 ## 12. Practice cases
 

@@ -55,11 +55,11 @@ When a case shows several sequences, run the lesion through each list and keep o
 | Cortical laminar necrosis | | | T2 shine-through (bright on DWI but not dark on ADC) |
 | Gadolinium | | | |
 
-*Additions not in the book's table: gadolinium (T1 bright) and hemosiderin (dark on both). T2 shine-through is not true restriction: check that the ADC map is dark.*
+*T2 shine-through is not true restriction: check that the ADC map is dark.*
 
 ### Worked logic
 - **Lipoma:** bright on T1 and T2, drops out with fat saturation.
-- **Layering lesions:** fat, water, blood and pus can all form levels. Fat is bright on both and suppresses; water is T1 dark; pus is less T2 bright than water and restricts (for example a subdural empyema); blood depends on its age.
+- **Layering lesions:** fat, water, blood and pus can all form levels. Fat is bright on both and suppresses; water is T1 dark; pus is relatively T2 dark *(CTC p. 530)* and restricts (for example a subdural empyema); blood depends on its age.
 
 Where to review: [[Neuro - Neuroimaging fundamentals]] (sequences and blood ages), [[Neuro - Intraparenchymal hemorrhage]], [[Neuro - Stroke]] (laminar necrosis, DWI), [[MSK - Basics of MRI]], [[Neuro - Brain infection]] (abscess vs necrotic tumor).
 
@@ -74,7 +74,7 @@ Approach: cystic or solid; then location; then the modality chosen (the question
 
 | Diagnosis | Location and look | Modality the question tends to use | Key clue | Review in |
 | --- | --- | --- | --- | --- |
-| Thyroglossal duct cyst | **Midline**, at or below the hyoid, embedded in strap muscles | US (axial); CT/MRI in sagittal | Moves with tongue protrusion | [[Head & Neck - Thyroid and parathyroid]] |
+| Thyroglossal duct cyst | **Midline**, at or below the hyoid, embedded in strap muscles (CTC: behind the tongue, in front of the hyoid) | US (axial); CT/MRI in sagittal | Moves with tongue protrusion | [[Head & Neck - Thyroid and parathyroid]] |
 | Second branchial cleft cyst | **Lateral**, anterior to the SCM, behind the submandibular gland, lateral to the carotid sheath | CT axial | Child or young adult | [[Head & Neck - Extra-mucosal neck spaces]] |
 | Cystic nodal metastasis | Looks like a branchial cyst, level II | CT axial | **Too old for a branchial cyst** (late teens, adult): papillary thyroid or HPV-related oropharyngeal SCC | [[Head & Neck - Cervical lymph nodes]] |
 | Infantile hemangioma | Lobulated, T2 bright, **enhances, flow on Doppler** | MRI or US | Appears after birth, grows, then involutes | [[Peds - Pediatric gastrointestinal]] |
@@ -82,7 +82,7 @@ Approach: cystic or solid; then location; then the modality chosen (the question
 | Jugular phlebectasia | Fusiform dilated IJ that swells with Valsalva | US | No stenosis, no collaterals | [[Peds - Craniofacial, neck vein and head ultrasound extras]] |
 | Septic thrombophlebitis (Lemierre) | IJ thrombus | Doppler US or CT | Pharyngitis or recent ENT procedure; septic lung emboli; *Fusobacterium necrophorum* | [[Head & Neck - Neck infections and inflammation]] |
 
-*Correction: the book says "nasopharyngeal" HPV cancer; HPV-related cystic nodes come from oropharyngeal (tonsil and tongue base) SCC.*
+*(corrected) The book says "nasopharyngeal" HPV cancer; HPV-related cystic nodes come from oropharyngeal (tonsil and tongue base) SCC.*
 
 <div class="tbl-cap"><b>Table 191.3</b> Solid neck masses in children</div>
 
@@ -93,7 +93,7 @@ Approach: cystic or solid; then location; then the modality chosen (the question
 | Rhabdomyosarcoma | Aggressive, heterogeneously enhancing mass, classically orbit, also masticator space | MRI or CT | [[Head & Neck - Extra-mucosal neck spaces]] |
 | Metastatic neuroblastoma | Soft tissue mass with calcification and restricted diffusion; orbit or skull classic | MRI or CT | [[Peds - Pediatric genitourinary]] |
 
-*Correction: the book lists Tc-sestamibi for ectopic thyroid; sestamibi is a parathyroid agent. Thyroid tissue is shown with pertechnetate or I-123.*
+*(corrected) The book lists Tc-sestamibi for ectopic thyroid; sestamibi is a parathyroid agent. Thyroid tissue is shown with pertechnetate or I-123.*
 
 ---
 
@@ -135,6 +135,7 @@ Review in [[Peds - Pediatric cardiac]] and [[Cardiac - Plain film imaging of hea
 | Low | Diffuse granular, **no effusions** | Surfactant deficiency |
 
 Meconium aspiration and non-GBS pneumonia look alike. Without history, a fair question should not offer both as choices; if it does, and nothing separates them, both are probably distractors.
+- General rule: the image is sometimes unnecessary. Use the stem to disqualify choices (e.g., cyanosis) and drop any pair of choices that cannot be told apart *(CTC pp. 533–534)*.
 
 Review in [[Peds - Pediatric chest]].
 
@@ -183,7 +184,7 @@ Congenital lobar overinflation can be shown as a series. On the first day of lif
 > Don't call the first-day opacity pneumonia or a mass if later films show the same lobe overexpanding: it is lobar overinflation that has drained its fetal fluid.
 
 ### School-age chest film
-- **Big heart in a school-age child:** think sickle cell anemia (high-output state). Look for humeral head infarcts and H-shaped vertebrae.
+- **Big heart in a school-age child:** think sickle cell anemia (high-output state). Look for humeral head infarcts (bone infarcts in the shoulders, *CTC p. 536*) and H-shaped vertebrae.
 - **One lucent lung:** inhaled foreign body with air trapping. On decubitus films the affected side stays lucent and expanded when placed down.
 
 <div class="tbl-cap"><b>Table 191.7</b> Cystic fibrosis vs primary ciliary dyskinesia</div>
@@ -202,7 +203,7 @@ Review in [[Peds - Pediatric chest]] and [[Thoracic - Airways]].
 *CTC p. 537*
 
 ### The pediatric mandible
-- **Caffey disease** (infantile cortical hyperostosis): first thought, especially if the image looks old; infant under 6 months with thick periosteal new bone. See [[Peds - Pediatric musculoskeletal]].
+- **Caffey disease** (infantile cortical hyperostosis): first thought, especially if the image looks old (essentially no new cases in decades, *CTC p. 537*); infant under 6 months with thick periosteal new bone. See [[Peds - Pediatric musculoskeletal]].
 - **Osteonecrosis of the jaw:** osteogenesis imperfecta treated with bisphosphonates.
 - **Obtuse (widened) mandibular angle in a short-statured child:** pyknodysostosis.
 - **Floating tooth:** Langerhans cell histiocytosis ([[MSK - Bone lesions organized by cell of origin]]).
@@ -237,7 +238,8 @@ Review in [[Peds - Pediatric gastrointestinal]].
 | Feature | Intralobar | Extralobar |
 | --- | --- | --- |
 | Pleura | Inside the normal visceral pleura | Separate pleural envelope |
-| Frequency | The majority | The minority |
+| Frequency | The majority (~75%) | The minority (~25%) |
+| Venous drainage and site | Pulmonary veins; always above the diaphragm, usually LLL *(Core Rad p. 1101)* | Systemic veins (IVC, azygos); can be subdiaphragmatic, mimicking an adrenal mass *(Core Rad p. 1101)* |
 | Typical age and story | Older child or adult with repeated pneumonias in the same spot | Infant, often with other anomalies (heart, diaphragm) |
 
 <div class="tbl-cap"><b>Table 191.11</b> Heterotaxy</div>
@@ -246,7 +248,7 @@ Review in [[Peds - Pediatric gastrointestinal]].
 | --- | --- |
 | Two fissures in the left lung (both lungs trilobed) | One fissure in the right lung (both lungs bilobed) |
 | No spleen | Many small spleens |
-| More severe heart disease (cyanotic) | Milder heart disease |
+| More severe heart disease (cyanotic, e.g., TAPVR) | Milder heart disease (ASD, VSD); biliary atresia association *(Core Rad p. 1121)* |
 | Aorta and IVC on the same side | Interrupted IVC with azygos continuation |
 
 Review in [[Peds - Pediatric cardiac]].

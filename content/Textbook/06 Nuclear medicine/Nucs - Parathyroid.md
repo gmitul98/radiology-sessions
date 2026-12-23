@@ -40,6 +40,7 @@ cssclasses: [textbook, sys-nucs]
 - **Parathyroid adenoma: ~85–90%** (by far the most common).
 - **Multigland hyperplasia: ~8–12%.**
 - **Parathyroid carcinoma: ~1–3%.** It looks just like an adenoma unless there is nodal spread or invasion.
+- CTC's nuclear section rounds these to **85% / 12% / 3%** *(CTC p. 520)*.
 
 There are normally **4 glands** behind the thyroid. The **superior pair comes from the 4th branchial pouch**, the **inferior pair from the 3rd**; the inferior glands are more often **ectopic** (e.g., down into the mediastinum or thymus).
 

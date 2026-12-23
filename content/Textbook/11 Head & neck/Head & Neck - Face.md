@@ -34,6 +34,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#5. Le Fort fractures|5. Le Fort fractures]]
 > - [[#6. Zygomaticomaxillary complex fractures|6. Zygomaticomaxillary complex fractures]]
 > - [[#7. Mandibular and dentoalveolar fractures|7. Mandibular and dentoalveolar fractures]]
+> - [[#Core Review points|Core Review points]]
 > - [[#8. Practice cases|8. Practice cases]]
 
 ---
@@ -218,7 +219,7 @@ Each level has one **unique** anterior landmark:
 The non-occlusal parts of Le Fort II and III can be repaired as combinations of NOE, ZMC, and orbital fractures, so surgeons don't always plan by Le Fort type. But **Le Fort II and III are among the Denver screening criteria for blunt cerebrovascular injury**, so naming them triggers a **CTA of the neck arteries and circle of Willis**.
 
 > [!pearl] Pearl · Crack the Core
-> **Floating palate = I, pyramidal = II, face separated from the cranium = III.** Unique landmarks: **I = anterolateral nasal fossa, II = inferior orbital rim and floor, III = zygomatic arch and lateral orbital wall.**
+> **Floating palate = I, pyramidal = II, face separated from the cranium = III.** CTC's longer buzzwords: I = palate separated from the maxilla, II = maxilla separated from the face, III = "floating face" *(CTC p. 237)*. Unique landmarks: **I = anterolateral nasal fossa, II = inferior orbital rim and floor, III = zygomatic arch and lateral orbital wall.**
 
 ---
 
@@ -269,7 +270,7 @@ A complete ZMC fracture frees a **"tetrapod" fragment** (the older name is "trip
 - **Body** (third molar to canine)
 - **Parasymphysis and symphysis**
 
-Because the mandible plus the two temporomandibular joints form a **ring**, **fractures are usually at more than one site.** When you find one, look for the second, often on the opposite side (for example a parasymphyseal fracture plus a contralateral condylar or angle fracture).
+Because the mandible plus the two temporomandibular joints form a **ring**, **fractures are often at more than one site** (though ~40–50% are single, per the Core Review). When you find one, look for the second, often on the opposite side (for example a parasymphyseal fracture plus a contralateral condylar or angle fracture).
 
 - A **guardsman fracture** is a **parasymphyseal fracture plus bilateral condylar fractures**, from a fall onto the chin.
 - A fracture that **extends into the periodontal ligament space of an erupted tooth** is an **open (contaminated) fracture** and is managed that way (antibiotics), so call it out specifically.
@@ -293,6 +294,17 @@ Because the mandible plus the two temporomandibular joints form a **ring**, **fr
 | Lateral luxation | Tilted sideways with an alveolar (socket) fracture |
 | Avulsion | Completely out of the socket |
 
+## Core Review points
+
+### Midface patterns
+- Le Fort I: horizontal maxillary fracture through the pterygoid plates; late malocclusion ([[Head & Neck - Face - Questions#Question 1|CR Q 1]]).
+- Orbital blowout: entrapment is confirmed clinically, not on imaging ([[Head & Neck - Face - Questions#Question 2|CR Q 2]]).
+- Telecanthus distinguishes NOE from bilateral medial blowouts; NOE risks cribriform fracture and CSF leak ([[Head & Neck - Face - Questions#Question 3|CR Q 3]]).
+- ZMC: most specific neurologic sign is cheek/upper lip numbness (infraorbital nerve) ([[Head & Neck - Face - Questions#Question 4|CR Q 4]]).
+
+### Mandible
+- Mandible fractures: CT MPR + 3D; ~40–50% are single; angle/body fractures risk inferior alveolar nerve; flail segment threatens airway ([[Head & Neck - Face - Questions#Question 5|CR Q 5]]).
+
 ---
 
 ## 8. Practice cases
@@ -313,7 +325,7 @@ Because the mandible plus the two temporomandibular joints form a **ring**, **fr
 > **Post-traumatic frontal sinus mucocele**, from scarring of the frontal sinus outflow tract. Solid enhancement would suggest tumor instead.
 
 > [!question]- A patient fell on his chin. He has a parasymphyseal mandible fracture. Where else do you look?
-> **Both condyles.** The mandible is a ring, so fractures are usually multiple; parasymphyseal plus bilateral condylar fractures = **guardsman fracture**. Condylar fractures also raise concern for blunt vascular injury (neck CTA).
+> **Both condyles.** The mandible is a ring, so fractures are often multiple; parasymphyseal plus bilateral condylar fractures = **guardsman fracture**. Condylar fractures also raise concern for blunt vascular injury (neck CTA).
 
 > [!question]- After a fight, a patient has comminuted fractures of the nasal bones and medial orbital walls with widening of the distance between the medial canthi. The fragment where the medial canthal tendon attaches is shattered.
 > **Type III naso-orbito-ethmoid fracture** with **telecanthus**. Also watch for nasolacrimal duct and frontal sinus outflow obstruction.

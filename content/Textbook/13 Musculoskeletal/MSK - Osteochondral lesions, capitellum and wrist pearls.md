@@ -57,6 +57,8 @@ The four stages describe how attached the fragment is:
 
 "Probing" refers to the arthroscopist pushing on it.
 
+- Core Rad treats "osteochondral lesion" as a generic term (OCD, osteochondral fracture, subchondral insufficiency fracture, AVN) and says grading is usually unnecessary: report **fluid or cysts deep to the lesion** (unstable) and any **displacement**. *(Core Rad p. 1028)*
+
 ### The MRI question: stable or unstable?
 - **Unstable:** a line of **fluid-bright T2 signal between the fragment and the parent bone**. Cysts under the fragment, a cartilage break with fluid tracking in, and an empty, fluid-filled crater (stage 4) point the same way.
 - **Stable:** no bright line at the interface, which suggests bone is bridging across.
@@ -135,6 +137,13 @@ In many people a **vertical septum** of fibrous tissue divides the first compart
 
 > [!nextstep] Next step · Crack the Core
 > **When you report de Quervain on ultrasound, say whether a septum is present.** It tells the clinician whether one injection is likely to work.
+
+---
+
+## Core Review points
+
+### Osteochondral lesions
+- **MRI** is the study of choice for OCL stability; intra-articular contrast helps separate fluid (unstable) from granulation tissue. ([[MSK - Osteochondral lesions, capitellum and wrist pearls - Questions#Question 1|CR Q 1]])
 
 ---
 

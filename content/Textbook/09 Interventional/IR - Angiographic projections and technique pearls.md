@@ -71,7 +71,7 @@ Each origin or bifurcation hides behind its parent vessel in a straight AP view.
 | Left CFA bifurcation | **LAO** | Ipsilateral oblique |
 | Right CFA bifurcation | **RAO** | Ipsilateral oblique |
 
-*CTC gives about 70° LAO for the arch. In practice the angle is tailored to the arch type, and many labs start around 30–60° LAO.*
+*CTC gives about 70° LAO for the arch.*
 
 > [!pearl] Pearl · Crack the Core
 > **Iliac bifurcation = opposite oblique; femoral bifurcation = same-side oblique.** For the renals, LAO is the safe default.
@@ -137,8 +137,11 @@ A standard infrarenal EVAR needs a healthy neck below the renals to seal against
 
 These aneurysms can still be treated endovascularly, but only with special devices: **fenestrated or branched endografts**, or parallel stents in the visceral branches alongside the main graft (**chimney** or **snorkel** techniques). A short or absent neck rules out a standard EVAR.
 
+- **Absolute contraindications to infrarenal EVAR (CTC):** landing zones that cannot exclude the aneurysm, or a graft that would cover a **critical artery**: the IMA when the SMA and celiac are occluded, accessory renals supplying a **horseshoe kidney**, or dominant lumbars feeding the cord *(CTC p. 369)*.
+- Adamkiewicz has a classic **"hairpin turn"** on angiography *(CTC p. 369)*.
+
 > [!nextstep] Next step · Crack the Core
-> New leg weakness after a long thoracic or thoracoabdominal stent graft: think cord ischemia from loss of the Adamkiewicz supply (usually T9–T12) and **drain CSF**.
+> New leg weakness after a long thoracic or thoracoabdominal stent graft: think cord ischemia from loss of the Adamkiewicz supply (usually T9–T12) and **drain CSF**. Risk is highest with extensive T9–T12 coverage or a **prior AAA repair** *(CTC p. 369)*.
 
 ---
 
@@ -150,6 +153,7 @@ The management of venous air embolism is in [[IR - General considerations for an
 - **Clues:** sudden shortness of breath, or a hissing or sucking sound while a central line or a peel-away sheath is open to air.
 - **Durant maneuver:** put the patient **left side down** (left lateral decubitus) and **head down** (Trendelenburg). Air rises to the non-dependent right atrium and stays away from the right ventricular outflow tract. Also phrased "right side up."
 - **Then 100% oxygen**, which speeds up absorption of the nitrogen bubble.
+- CTC also lists the clue phrases **"whoosh"** or **"sucking" sound** during central catheter insertion *(CTC p. 444)*.
 
 ---
 

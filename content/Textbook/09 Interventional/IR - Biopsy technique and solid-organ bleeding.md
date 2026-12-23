@@ -88,9 +88,7 @@ There are two different jobs: diagnosing **renal failure** (a non-focal, "medica
 - Slight hematuria is expected. Clot colic is rare.
 
 ### Holding aspirin
-Renal biopsy is a **high bleeding-risk** procedure in the SIR scheme (the general categories are in [[IR - Introduction to interventional radiology]]). CTC quotes holding **aspirin for 5 days**. The reason: aspirin disables platelets permanently, platelets live about 8–10 days, and in 5 days normal marrow replaces roughly a third to half of them.
-
-*The 2019 SIR consensus lists a 3–5 day aspirin hold for high-risk procedures, so 5 days is at the conservative end.*
+Renal biopsy is a **high bleeding-risk** procedure in the SIR scheme (the general categories are in [[IR - Introduction to interventional radiology]]). CTC quotes holding **aspirin for 5 days** (renal biopsy = "significant bleeding risk, difficult to detect or control") *(CTC p. 426)*. The reason: aspirin disables platelets permanently, platelets live about 8–10 days, and in 5 days normal marrow replaces roughly a third to half of them.
 
 ---
 
@@ -145,6 +143,8 @@ Renal bleeding is usually iatrogenic (biopsy, nephrostomy, PCNL) and can usually
 > "Remove the PCN and repeat the run" loses the tract; "**remove the PCN over a wire** and repeat the run" is the answer.
 
 Treatment of renal artery aneurysms by location (coils for small segmental branches, a covered stent for the main artery) is in [[IR - Procedural tools]].
+- Main renal artery alternative: a **bare-metal stent across the neck, then detachable coils into the sac** through the stent *(CTC p. 429)*.
+- Worst case, sacrificing one kidney is acceptable: most patients have two, and dialysis is the backstop *(CTC p. 429)*.
 
 ---
 

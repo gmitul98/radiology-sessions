@@ -33,6 +33,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#4. Inflammatory and infectious disease|4. Inflammatory and infectious disease]]
 > - [[#5. Ureteral filling defects|5. Ureteral filling defects]]
 > - [[#6. Structural lesions|6. Structural lesions]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -68,6 +69,12 @@ On a urogram the course of the ureters is a clue to what's in the retroperitoneu
 > [!pearl|margin] Pearl · Crack the Core
 > **Medial deviation is the classic look of retroperitoneal fibrosis.** A right ureter swinging medially behind the IVC is a retrocaval ureter.
 
+### Retroperitoneal fibrosis (CTC)
+- Fibro-inflammatory tissue encasing the aorta, IVC, and iliac vessels that often traps and obstructs the ureters *(CTC p. 385)*.
+- **~75% idiopathic (Ormond disease)**; more common in men. Other causes: radiation, drugs (**methyldopa, ergotamine, methysergide**), inflammation (pancreatitis, pyelonephritis, inflammatory aneurysm), malignancy (desmoplastic reaction, lymphoma) *(CTC p. 385)*.
+- Linked to **IgG4 disease** (autoimmune pancreatitis, Riedel thyroiditis, inflammatory pseudotumor). Malignant cause in ~10%; PET is sometimes used to find a primary *(CTC p. 385)*.
+- Active (early) fibrosis is **FDG- and gallium-avid**; late fibrosis is cold, whatever the cause *(CTC p. 385)*.
+
 ---
 
 ## 2. Malignant ureteral tumors
@@ -96,6 +103,7 @@ Multiple filling defects are seen in about **40%**, because TCC tends to be **mu
 - In the ureter, about **75% are in the distal third**.
 - **Upper tract TCC → about 40% will develop bladder TCC.** Bladder TCC → only about 4% develop upper tract TCC.
 - Ureteral TCC is bilateral in about 5%.
+- Within the ureter: **distal third > middle > proximal** *(CTC p. 398)*.
 
 > [!figure] Figure 24.3
 > ![[CTC1 p398 d1.jpg|520]]
@@ -124,6 +132,7 @@ Multiple filling defects are seen in about **40%**, because TCC tends to be **mu
 
 ### Fibroepithelial polyp
 **The most common benign tumor of the ureter.** It usually involves the **proximal ureter** and has a **long stalk**, so it can be large. It looks like an **elongated, smooth, tubular filling defect**, seen best on coronal excretory-phase CTU images. Treated with endoscopic (transurethral) excision.
+- Because a filling defect is presumed TCC, the polyp is often diagnosed only after nephrectomy; a polyp question is most likely to ask which features favor polyp over TCC *(CTC p. 386)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A renal pelvis or ureteral filling defect is clot, calculus, or cancer.**
@@ -171,10 +180,11 @@ Also from chronic inflammation, but instead of cysts (filling defects) there are
 | Cancer link | None (Core Rad) / possible (CTC) | Yes |
 
 ### Leukoplakia (squamous metaplasia)
-A rare reaction to chronic irritation (stones, infection), named for the **white patch** it makes. It causes a flat mass or focal wall thickening of the renal pelvis or ureter that can look **corrugated (corduroy)**. Core Radiology says it is **not considered premalignant in the upper collecting system**, but **bladder leukoplakia is associated with squamous cell carcinoma**.
+A rare reaction to chronic irritation (stones, infection), named for the **white patch** it makes. It causes a flat mass or focal wall thickening of the renal pelvis or ureter that can look **corrugated (corduroy)**. Core Radiology says it is **not considered premalignant in the upper collecting system**, but **bladder leukoplakia is associated with squamous cell carcinoma**. The bladder is involved more often than the ureter *(CTC p. 384)*.
 
 ### Malakoplakia
 A rare chronic **granulomatous** condition ("soft plaque") linked to chronic UTI, usually **E. coli**, typically in middle-aged women (CTC adds: often immunocompromised). The **bladder** is involved most, then the kidney, upper tract, and urethra. Imaging shows **multiple flat filling defects** in the distal ureter and/or bladder. It is **not premalignant** and usually gets better with antibiotics.
+- The commonest renal finding is **obstruction** from the lower-tract lesion *(CTC p. 384)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Leukoplakia is the premalignant one (squamous cell carcinoma, not TCC); malakoplakia is NOT premalignant.** Malakoplakia: **Michaelis-Gutmann bodies**.
@@ -226,6 +236,8 @@ Can be **primary** or **secondary** (infection, stones, prior surgery). Primary 
 - **Crossing vessels** compressing the UPJ from outside
 
 **Key finding: a dilated renal pelvis with a normal-caliber ureter.**
+- About 80% of congenital cases come from an intrinsic defect of the circular muscle of the renal pelvis *(CTC p. 221)*.
+- Prominent extrarenal pelvis vs UPJ obstruction (historical): **Whitaker test** = antegrade pyelogram with urodynamics *(CTC p. 221)*.
 
 > [!figure|panels] Figure 24.5
 > ![[CR p271 fig1.jpg|520]] ![[CR p271 fig2.jpg|520]]
@@ -242,6 +254,13 @@ An IVC developmental anomaly: the IVC forms in front of the right ureter and pin
 > ![[CTC1 p222 d1.jpg|520]]
 >
 > Retrocaval ureter on IVP: the proximal right ureter swings medially behind the IVC, making a "reverse J" or fishhook shape, with upstream dilation. <span class="fig-src">Crack the Core, p. 222</span>
+
+### Congenital (primary) megaureter (CTC)
+- Catch-all for a ureter that is big because of an intrinsic problem, not a distal obstruction. Causes: **distal adynamic segment** (like achalasia/Hirschsprung), reflux at the UVJ, or idiopathic *(CTC p. 222)*.
+- The obstructing adynamic type can have some hydronephrosis, but a non-dilated collecting system generally argues against true obstruction *(CTC p. 222)*.
+
+### Ectopic ureter (CTC)
+- Inserts **below the external sphincter** (vestibule). More common in females, where it causes incontinence; in males it does not *(CTC p. 222)*.
 
 ### Ureterocele
 A focal dilation of the **last part of the ureter that bulges into the bladder**, producing the **cobra head sign** (contrast surrounded by a thin lucent rim).
@@ -283,6 +302,30 @@ A focal dilation of the **last part of the ureter that bulges into the bladder**
 | Ureter | Single, normal insertion | Upper-pole ureter of a duplex system | Any |
 | Cause | Congenital | Ectopic insertion (Weigert-Meyer) | Tumor, radiation cystitis, or UVJ stone |
 | Lucent rim | Thin, smooth | Thin, smooth | **Thick or irregular** |
+
+## Core Review points
+
+### Imaging technique
+- CTU replaced IVP because it is more accurate for upper tract cancer; contrast dose is similar ([[GU - Ureter - Questions#Question 11|CR Q 11]]).
+- MRU: concentrated gadolinium layering in a dilated pelvis goes dark on T1 (T2 shortening), not a filling defect ([[GU - Ureter - Questions#Question 1|CR Q 1]]).
+
+### Urothelial carcinoma signs
+- Goblet and stipple signs = urothelial tumor; comet tail = phlebolith, not a stone ([[GU - Ureter - Questions#Question 6|CR Q 6]]).
+- Retrograde catheter coiling below an impassable ureteral mass → urothelial carcinoma ([[GU - Ureter - Questions#Question 10|CR Q 10]]).
+- Amputated calyx → urothelial carcinoma or TB ([[GU - Ureter - Questions#Question 2|CR Q 2]]).
+
+### Pseudodiverticulosis
+- Pseudodiverticulosis → survey upper and lower tracts for urothelial cancer (bladder most common) ([[GU - Ureter - Questions#Question 4|CR Q 4]]).
+
+### Filling defects
+- Nonattached filling defect with concave retractile margins in an anticoagulated patient → clot ([[GU - Ureter - Questions#Question 7|CR Q 7]]).
+
+### Duplication and ureteroceles
+- Ectopic upper-pole ureter: most often bladder; also infrasphincteric urethra, vagina (girls), seminal vesicles (boys) ([[GU - Ureter - Questions#Question 3|CR Q 3]]).
+- Thick-walled pseudoureterocele → impacted stone or urothelial tumor ([[GU - Ureter - Questions#Question 9|CR Q 9]]).
+
+### Urinary diversion
+- Ileal loop: reflux into ureters is expected; no reflux suggests anastomotic stricture or mass ([[GU - Ureter - Questions#Question 5|CR Q 5]]).
 
 ---
 

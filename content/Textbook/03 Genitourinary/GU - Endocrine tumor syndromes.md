@@ -21,7 +21,7 @@ cssclasses: [textbook, sys-gu]
 > - **MEN 2A** = medullary thyroid cancer (essentially all) + pheochromocytoma (about half, often bilateral) + hyperparathyroidism. **MEN 2B** = medullary cancer + pheo + **mucosal neuromas, intestinal ganglioneuromas and a marfanoid build**, with **no** parathyroid disease.
 > - **Adrenal mass in a MEN 2 patient = pheochromocytoma.**
 > - **VHL:** hemangioblastomas (most common), bilateral clear cell RCC, pheo, pancreatic cysts and NETs, **papillary cystadenoma of the epididymis**, endolymphatic sac tumor.
-> - **Carcinoid syndrome needs liver metastases** (the liver otherwise clears the serotonin). It damages **right-sided valves**. Lab: **urine 5-HIAA**. Imaging: **somatostatin-receptor** scan (now Ga-68 DOTATATE PET).
+> - **Carcinoid syndrome needs liver metastases** (the liver otherwise clears the serotonin). It damages **right-sided valves**. Lab: **urine 5-HIAA**. Imaging: **somatostatin-receptor** scan (CTC: In-111 octreotide).
 
 > [!contents] In this chapter
 > - [[#1. Multiple endocrine neoplasia|1. Multiple endocrine neoplasia]]
@@ -42,16 +42,17 @@ MEN syndromes are autosomal dominant. Each has three core tumors.
 | --- | --- | --- | --- |
 | Gene | *MEN1* (menin) | *RET* | *RET* |
 | Parathyroid | **Hyperparathyroidism in ~90–100%**: multigland hyperplasia or multiple adenomas; usually the first feature | Hyperparathyroidism in a minority (~20–30%) | **None** |
-| Thyroid | — | **Medullary thyroid cancer, ~100%** | **Medullary thyroid cancer, ~100%**, youngest onset and most aggressive |
-| Adrenal | Adrenal cortical nodules (minor) | **Pheochromocytoma ~50%**, often bilateral and multiple | **Pheochromocytoma ~50%** |
+| Thyroid | — | **Medullary thyroid cancer, ~100%** | **Medullary thyroid cancer** (CTC: ~80%; see note), youngest onset and most aggressive |
+| Adrenal | Adrenal cortical nodules (minor) | **Pheochromocytoma ~33–50%** (see note), often bilateral and multiple | **Pheochromocytoma ~50%** |
 | Other | **Pancreatic/duodenal NETs** (gastrinoma is the most common functional one; insulinoma next). **Pituitary adenoma** (prolactinoma most common). Less often carcinoids of the bronchus, thymus and bowel | — | **Mucosal neuromas** (lips, tongue), **intestinal ganglioneuromatosis**, **marfanoid habitus** |
 
-*Crack the Core lists pheochromocytoma in about 33% of MEN 2A on one page and about 50% on another, and medullary cancer in 80% of MEN 2B. Standard figures are about 50% for pheo in both subtypes and close to 100% penetrance of medullary cancer in both.*
+*Crack the Core is internally inconsistent: pheochromocytoma ~33% of MEN 2 on p. 481 but ~50% of both subtypes on pp. 479 and 483; medullary cancer 100% in MEN 2 but 80% in MEN 2B on p. 481.*
 
 **Familial medullary thyroid cancer (FMTC):** a *RET* family with medullary cancer only. It is now treated as a variant of MEN 2A.
 
 **Clinical clues:**
 - **Gastrinoma** → Zollinger-Ellison syndrome: **thick gastric folds**, multiple ulcers including **jejunal** ulcers, diarrhea.
+- In MEN 1, gastrinomas tend to be **multiple and duodenal** rather than pancreatic *(Core Rad p. 159)*.
 - In MEN 2, medullary cancers are **multicentric** and occur **young**. High **calcitonin** can cause **flushing and diarrhea** that mimic carcinoid syndrome.
 - MEN 2B patients have a typical look: bumpy lips and tongue from mucosal neuromas, long thin limbs. Intestinal ganglioneuromatosis brings constipation, diarrhea and bloating.
 
@@ -66,14 +67,14 @@ MEN syndromes are autosomal dominant. Each has three core tumors.
 ## 2. Other hereditary tumor syndromes
 *CTC pp. 479, 483*
 
-Crack the Core's rule: with a pheo, **think VHL first, then MEN 2A and 2B**; NF1, Sturge-Weber and tuberous sclerosis are less likely.
+Crack the Core's rule: with a pheo, **think VHL first, then MEN 2A and 2B**; NF1, Sturge-Weber and tuberous sclerosis are less likely. In MEN 2, pheos are usually **multiple and bilateral** *(CTC p. 479)*.
 
 <div class="tbl-cap"><b>Table 163.2</b> Hereditary syndromes with endocrine and GU tumors</div>
 
 | Syndrome | Signature lesions | Other findings |
 | --- | --- | --- |
-| **Von Hippel-Lindau** | **Hemangioblastoma**, the most common tumor (retina, cerebellum, spinal cord); **bilateral, multiple clear cell RCC** (lifetime risk up to ~70%) | **Pheochromocytoma** (~10–20%; tends to be quiet, with little catecholamine excess); **pancreatic cysts and serous cystadenomas** (very common, up to ~75%) and pancreatic NETs; **papillary cystadenoma of the epididymis** (common in men; bilateral is almost diagnostic); **endolymphatic sac tumor** (~10%) |
-| **Hereditary paraganglioma–pheochromocytoma (SDHx)** | **Multiple head and neck paragangliomas** | Pheo and extra-adrenal paraganglioma risk depends on the subunit; SDHB tumors are the ones most often malignant |
+| **Von Hippel-Lindau** | **Hemangioblastoma**, the most common tumor (retina, cerebellum, spinal cord); **bilateral, multiple clear cell RCC** (lifetime risk up to ~70%) | **Pheochromocytoma** (~10% per CTC; tends to be quiet, with little catecholamine excess); **pancreatic cysts and serous cystadenomas** (very common, up to ~75%) and pancreatic NETs; **papillary cystadenoma of the epididymis** (~55% per CTC; bilateral is almost diagnostic); **endolymphatic sac tumor** (~10%) |
+| **Hereditary paraganglioma–pheochromocytoma (SDHx)** | **Multiple head and neck paragangliomas** (risk ~70%, CTC p. 483) | Pheo and extra-adrenal paraganglioma risk depends on the subunit; SDHB tumors are the ones most often malignant |
 | **Tuberous sclerosis** | Cortical tubers, subependymal nodules, **subependymal giant cell astrocytoma at the foramen of Monro** (caudothalamic groove) | **Renal AMLs (~80%)**, renal cysts, **cardiac rhabdomyomas**, **lymphangioleiomyomatosis** (thin-walled lung cysts). Clinical triad: facial angiofibromas, seizures, intellectual disability |
 | **MEN 1** | Parathyroid, pancreas/duodenum, pituitary | See Table 163.1 |
 | **MEN 2A / 2B / FMTC** | Medullary thyroid cancer | See Table 163.1 |
@@ -95,7 +96,7 @@ The adrenal rules for pheochromocytoma itself (rule of 10s, >120 HU enhancement,
 Carcinoid (well-differentiated neuroendocrine) tumors make **serotonin** and other vasoactive substances. The **syndrome** is **flushing, diarrhea, abdominal pain, wheezing and right heart failure**.
 
 - **It needs liver metastases.** Hormone released from a gut primary goes through the portal vein, and the liver breaks it down. Once tumor sits in the liver, its products drain straight into the systemic veins. (Primaries that drain directly into systemic veins, such as bronchial or ovarian carcinoids, can cause it without liver disease.)
-- **Only about 10%** of carcinoid patients get the syndrome.
+- **Only about 10%** of carcinoid patients get the syndrome; it is rare in practice, common on tests *(CTC p. 482)*.
 - **Where they arise:** about **70% in the GI tract**. The most common GI site in current series is the **small bowel, especially the distal ileum**; older texts said appendix.
 - **Associated tumors:** patients with GI carcinoids have more **synchronous GI adenocarcinomas**.
 - **The heart:** circulating serotonin thickens and stiffens the **right-sided valves**, classically **tricuspid regurgitation** (pulmonic stenosis also). The lungs inactivate serotonin, so the left side is usually spared.
@@ -110,12 +111,27 @@ Carcinoid (well-differentiated neuroendocrine) tumors make **serotonin** and oth
 | Test | What to know |
 | --- | --- |
 | **Urine 5-HIAA** | The lab test: the breakdown product of serotonin |
-| **Somatostatin-receptor imaging** | Crack the Core's test of choice is **In-111 octreotide (Octreoscan)**. It has largely been replaced by **Ga-68 DOTATATE / DOTATOC PET** (or Cu-64 DOTATATE), which is more sensitive |
+| **Somatostatin-receptor imaging** | Crack the Core's nuclear test of choice is **In-111 octreotide (Octreoscan)** |
 | **MIBG** | Positive in a minority (Crack the Core: ~15%); less sensitive than somatostatin-receptor imaging |
 | **Ga-67 citrate** | Can be positive but is nonspecific; not a carcinoid test |
 | **CT** | Mesenteric mass with **calcification** and a **spiculated, desmoplastic** "sunburst"; hypervascular liver metastases |
 
-*The octreotide-as-test-of-choice statement is outdated; Ga-68 DOTATATE PET is now the standard somatostatin-receptor study.* More on the mesenteric appearance is in [[GI - Mesentery, peritoneum, and omentum]].
+More on the mesenteric appearance is in [[GI - Mesentery, peritoneum, and omentum]].
+
+---
+
+## Core Review points
+
+### Pheochromocytoma imaging
+- Suspected pheo: IV nonionic low-osmolality contrast adds no hypertensive-crisis risk; no alpha-blockade needed ([[GU - Endocrine tumor syndromes - Questions#Question 1|CR Q 1]])
+- MIBG: mild symmetric adrenal, liver, salivary, myocardial uptake is normal; bone uptake is always metastasis. Block thyroid with potassium iodide ([[GU - Endocrine tumor syndromes - Questions#Question 2|CR Q 2]]), ([[GU - Endocrine tumor syndromes - Questions#Question 3|CR Q 3]])
+
+### Syndromes with pheochromocytoma / paraganglioma
+- Pheo syndromes: VHL, MEN 2A/2B, NF1, hereditary paraganglioma; not MEN 1. HLRCC = leiomyomas + type 2 papillary RCC ([[GU - Endocrine tumor syndromes - Questions#Question 4|CR Q 4]])
+- Bladder wall paraganglioma: headache, palpitations, or fainting with micturition ([[GU - Endocrine tumor syndromes - Questions#Question 5|CR Q 5]])
+
+### Scrotal clues
+- Multiple bilateral testicular masses in a teen → congenital adrenal hyperplasia with testicular adrenal rests ([[GU - Endocrine tumor syndromes - Questions#Question 7|CR Q 7]])
 
 ---
 
@@ -136,7 +152,7 @@ Carcinoid (well-differentiated neuroendocrine) tumors make **serotonin** and oth
 > **Liver metastases** (for a gut primary), and **tricuspid regurgitation** from right-sided valve damage.
 
 > [!question]- Best current imaging to stage a well-differentiated small bowel NET?
-> **Ga-68 DOTATATE PET/CT** (somatostatin-receptor imaging). In-111 octreotide is the older answer.
+> **Somatostatin-receptor imaging** (Crack the Core: In-111 octreotide/Octreoscan). MIBG is positive in only ~15%.
 
 *Related chapters:* [[GU - Adrenal glands]] · [[Head & Neck - Thyroid and parathyroid]] · [[GI - Mesentery, peritoneum, and omentum]] · [[Nucs - Parathyroid]] · [[GU - Scrotum and testicle]]
 

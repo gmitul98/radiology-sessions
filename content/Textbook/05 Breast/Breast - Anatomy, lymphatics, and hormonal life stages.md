@@ -62,6 +62,8 @@ The duct system **branches like a tree**, and the territories of neighboring duc
 ### Where the tissue is, and where cancer hides
 Fibroglandular tissue is concentrated in the **upper outer quadrant** and the **axillary tail of Spence**, which is why **most cancers arise in the upper outer quadrant**. The **medial, inferior, and retroglandular** breast normally has little dense tissue, and these "danger zones" are where a small cancer is easiest to overlook (diagram in [[Breast - Mammography]]).
 
+- Breast tissue develops along the embryonic **milk streak** (axilla to groin). **Ectopic (accessory) breast tissue** is most often in the **axilla**, next most often at the **inframammary fold**; supernumerary nipples favor the same sites but can occur anywhere along the streak. *(CTC p. 458)*
+
 **Cooper ligaments** are the thin fibrous sheets that support the breast. They are the fine white lines on mammography and the echogenic lines on ultrasound. When something pulls them straight or tethers them, the result is **architectural distortion**: think surgical scar, radial scar, or invasive carcinoma.
 
 ### Breasts that differ in size
@@ -78,8 +80,6 @@ Two breasts of different size are common and usually normal, as long as nothing 
 | --- | --- | --- |
 | **Arterial supply** | **Internal mammary (internal thoracic) artery**, about 60%, mostly to the medial and central breast | **Lateral thoracic** artery (upper outer breast); **intercostal perforators** |
 | **Lymph drainage** | **Axillary nodes** (CTC: about 97%) | **Internal mammary nodes** (about 3%) |
-
-*Note: the 97%/3% split is CTC's figure, based on tracer studies; anatomy texts often say "more than 75%" goes to the axilla. Either way, the axilla is the dominant route and the one that matters for staging.*
 
 Because the axilla drains nearly everything, **ultrasound of the axilla is part of the workup of any newly found cancer**, and the **sentinel node** is almost always an axillary node.
 
@@ -107,8 +107,6 @@ Surgeons divide the axilla into three levels using **pectoralis minor** as the l
 > [!pearl] Pearl · Crack the Core
 > **Rotter nodes = interpectoral nodes, staged like level II.** Level III and supraclavicular disease belong together and mean more advanced nodal stage.
 
-*Context: in the AJCC system, level I–II axillary nodes define N1–N2, while infraclavicular (level III) and supraclavicular nodes define N3. That matches CTC's grouping.*
-
 Signs that make a node look abnormal (cortex thicker than about 2.3–3 mm, lost fatty hilum, irregular margin) are covered in [[Breast - Breast masses]].
 
 ---
@@ -129,7 +127,7 @@ The internal mammary chain runs alongside the sternum, deep to the intercostal s
 Invasive lobular carcinoma is more often **multifocal and bilateral** than ductal cancer. CTC says **up to about one third** are bilateral, so the opposite breast deserves a careful look (often with MRI) when ILC is found.
 
 ### Tumors that spread to the breast
-Metastasis to the breast from another organ is uncommon. CTC names **lymphoma and melanoma** as the most common sources (secondary lymphoma outnumbers primary breast lymphoma). Renal cell carcinoma is another classic source. A hematogenous metastasis usually looks like a **round, circumscribed mass**, often solitary (see [[Breast - Breast masses]]).
+Metastasis to the breast from another organ is uncommon. CTC names **lymphoma and melanoma** as the most common sources (secondary lymphoma outnumbers primary breast lymphoma). **Renal cell carcinoma** also has a propensity to spread to the breast *(Core Rad p. 419)*. A hematogenous metastasis usually looks like a **round, circumscribed mass**, often solitary (see [[Breast - Breast masses]]).
 
 ---
 
@@ -150,6 +148,16 @@ Glandular breast tissue responds to **estrogen** (which lengthens and branches d
 | **Perimenopause** | Follicular phase shortens, so relatively **more progesterone** | **Peak time for breast pain, cysts, and fibrocystic change** (women in their late 40s and 50s) |
 | **Menopause** | Lobules **involute** and fat replaces them; ducts persist and can **dilate** | Breasts become fattier and easier to read; **fibroadenomas involute and form popcorn calcifications**; **secretory (rod-like) calcifications** appear, typically **10–20 years after** menopause |
 | **Hormone replacement** | Estrogen (especially **combined estrogen–progestin**) restimulates tissue | **Denser breasts**, new cysts; breast **pain is most common in the first year**; **fibroadenomas can grow** |
+
+*CTC gives two windows for secretory calcifications: 15–20 years after menopause (p. 458) and 10–20 years (pp. 459, 474).*
+
+**Additional hormonal points**
+- Tenderness in the luteal phase is maximal around **days 27–30** (just before menses). *(CTC pp. 458–459)*
+- **Tamoxifen** lowers background parenchymal enhancement on MRI, followed later by a **rebound**. *(CTC p. 502)*
+- **Lactation:** the breast is densest in the **third trimester** and while lactating, so **ultrasound is more sensitive than mammography** in these patients. *(CTC p. 459)*
+- **Biopsy during lactation is allowed**; the specific risk is a **milk fistula**, which may force the patient to stop nursing (infection of the fistula is uncommon). *(CTC p. 459)*
+- **Lactating adenoma** behaves like a hormone-stimulated fibroadenoma, is often **multiple**, and shrinks quickly once nursing stops; a reasonable follow-up is **ultrasound 4–6 months after delivery or after lactation ends**. *(CTC p. 459)*
+- **Galactocele** typically appears **when lactation stops**, is usually **subareolar**, and may show a **fat–fluid level**; it is a BI-RADS 2 fat-containing lesion. *(CTC pp. 459, 478)*
 
 > [!pitfall] Pitfall · Crack the Core
 > **Don't call secretory calcifications in a premenopausal woman.** They come from ducts that have involuted, which takes years after menopause. Thick rods in a young woman need a different explanation.

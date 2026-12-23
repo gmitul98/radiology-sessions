@@ -37,6 +37,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#8. Spinal cord injury (CTC)|8. Spinal cord injury (CTC)]]
 > - [[#9. Thoracolumbar trauma|9. Thoracolumbar trauma]]
 > - [[#10. AO Spine classification|10. AO Spine classification]]
+> - [[#Core Review points|Core Review points]]
 > - [[#11. Practice cases|11. Practice cases]]
 
 ---
@@ -44,7 +45,7 @@ cssclasses: [textbook, sys-spine]
 ## 1. Three column concept
 *Core Rad p. 897 · CTC p. 289*
 
-The **Denis three-column model** divides the spine into three vertical columns. **Injury to one column is generally stable; injury to two or more is unstable.**
+The **Denis three-column model** divides the spine into three vertical columns. **Injury to one column is generally stable; injury to two or more is unstable.** It is applied mainly to the thoracolumbar spine, with some validity in the lower cervical spine *(CTC p. 289)*.
 
 <div class="tbl-cap"><b>Table 114.1</b></div>
 
@@ -183,8 +184,10 @@ Usually from **flexion**.
 | --- | --- | --- | --- |
 | Where | Tip of the dens (alar ligament avulsion) | **Base of the dens** | Base of dens extending **into the C2 body** |
 | Frequency (CTC) | Rare | **Most common** | — |
-| Stability | Stable | **Unstable** (high nonunion rate) | Variable; usually called unstable |
+| Stability | Stable | **Unstable** (high nonunion rate) | Variable (Core Rad); CTC lists it as unstable |
 | Treatment | Conservative | **Surgical fusion** | Varies; best healing prognosis |
+
+- Type I is usually stable, but flexion-extension films are still often obtained to exclude **atlanto-occipital instability** *(CTC p. 290)*.
 
 > [!figure] Figure 114.6
 > ![[CR p900 fig4.jpg|520]]
@@ -213,6 +216,7 @@ A type I fracture has to be told from normal-variant ossicles at the dens tip:
 **Traumatic spondylolysis of C2:** bilateral fractures through the **pars or pedicles of C2** from **hyperextension and distraction**.
 - Key radiograph sign: **disruption of the spinolaminar line**.
 - **More than 3 mm of C2-on-C3 displacement is likely unstable.**
+- *CTC describes C2-on-C3 anterior subluxation of more than 2 mm as typical of hangman's (CTC p. 286); the 3 mm instability cutoff is Core Radiology's.*
 
 > [!pearl] Pearl · Crack the Core
 > **Classic story: chin hits the dashboard.** The cord is often spared because the pars break **widens the canal**. Look for an associated anteroinferior C2 corner avulsion. **Traction is contraindicated.**
@@ -236,6 +240,8 @@ Same mechanism (**axial load**) and look as a Jefferson fracture, but at **C2–
 > ![[CR p901 fig2.jpg|520]] ![[CR p901 fig1.jpg|520]] ![[CR p901 fig3.jpg|520]]
 >
 > Flexion teardrop fracture: lateral radiograph (top image) shows an anterior teardrop fragment (arrow) and retropulsion of C5 into the canal. Sagittal STIR MRI (middle image) shows a traumatic disc extrusion migrating caudally (red arrow) with canal stenosis, and disruption of the posterior ligamentous complex with tears of the ligamentum flavum (blue arrow) and interspinous ligament (green arrow); focal fluid signal in the cord at C7 (white arrow) probably represents a syrinx. Post-operative radiograph (bottom image) after C5–C6 anterior decompression and fusion. <span class="fig-src">Core Radiology, p. 901</span>
+
+- Teardrop fractures overall are **more often flexion** than extension *(CTC p. 290)*.
 
 ### Extension teardrop fracture
 A **stable** injury, usually at **C2 or C3**. Hyperextension makes the ALL avulse a fragment from the **anteroinferior endplate**.
@@ -415,6 +421,21 @@ AO Spine has four separate schemes: **upper cervical, subaxial cervical, thoraco
 | **Type F** | — | **Facet** joint injuries | — |
 
 The **anterior tension band** is the anterior longitudinal ligament; the **posterior tension band** is the posterior ligamentous complex.
+
+---
+
+## Core Review points
+
+### Craniocervical junction and C1–C2
+- **Os odontoideum** is fixed to the atlas and moves with C1 on flexion and extension ([[Spine - Spine trauma - Questions#Question 1|CR Q 1]]).
+- Children are prone to **craniocervical dissociation** (large head, small condyles, lax ligaments). BDI >10 mm on CT; the BAI is unreliable on CT ([[Spine - Spine trauma - Questions#Question 4|CR Q 4]]).
+- Jefferson fracture is most unstable when the **transverse ligament** is torn; C1 lateral mass overhang totaling >7 mm suggests this ([[Spine - Spine trauma - Questions#Question 9|CR Q 9]]).
+- **Odontoid fractures** are the most common C2 fracture, common in the elderly after minor falls ([[Spine - Spine trauma - Questions#Question 10|CR Q 10]]).
+- Hangman's fracture through the **transverse foramina** → CTA or MRA of the neck for vertebral artery injury ([[Spine - Spine trauma - Questions#Question 8|CR Q 8]]).
+- **Rheumatoid arthritis** targets C1–C2: enhancing pannus, odontoid erosion, atlantoaxial subluxation ([[Spine - Spine trauma - Questions#Question 11|CR Q 11]]).
+
+### Thoracolumbar
+- **Chance:** bowel/mesenteric injury is common; neurologic deficits are uncommon at presentation ([[Spine - Spine trauma - Questions#Question 5|CR Q 5]]).
 
 ---
 

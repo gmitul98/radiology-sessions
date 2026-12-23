@@ -47,6 +47,7 @@ cssclasses: [textbook, sys-gi]
 The spleen reaches adult size by about age 15. It is made of **red pulp** (full of blood; the spleen can hold up to about a liter) and **white pulp** (lymphoid tissue). The two enhance at different rates, which produces the **heterogeneous, "tiger-striped" (arciform) enhancement of the arterial phase**. By the portal venous phase it is homogeneous.
 
 - **CT:** a little less dense than the liver on non-contrast images.
+- About **20 HU lower than liver**; the splenic artery usually comes off the **celiac trunk** *(CTC p. 347)*
 - **Ultrasound:** slightly more echogenic than the liver, about equal to the left kidney.
 - **MRI:** like a lymph node, **T2 bright and T1 dark relative to the liver, and it restricts diffusion.**
 - The **splenic artery is essentially an end artery** with few collaterals, so occluding it causes infarction.
@@ -76,6 +77,7 @@ A splenule is a separate nodule of normal splenic tissue, left behind when the e
 
 ### Splenosis
 After the spleen is shattered by trauma (or spilled at surgery), bits of it implant and grow their own blood supply. The implants are usually **multiple round nodules in the upper abdominal peritoneum**, but they can be anywhere. If the diaphragm was torn they can sit on the **pleura**. Splenosis is common, reported in 40–60% of splenic trauma. Sulfur colloid or heat-damaged RBC scans prove the nodules are spleen.
+- Practical point: before calling peritoneal nodules metastases (e.g., ovarian), make sure a normal spleen is actually present *(CTC p. 348)*
 
 > [!pearl] Pearl · Crack the Core
 > If the spleen is absent or small and nodular, and there are lots of soft-tissue nodules in the abdomen or chest, think **splenosis**, especially with a history of trauma.
@@ -84,6 +86,8 @@ After the spleen is shattered by trauma (or spilled at surgery), bits of it impl
 **Polysplenia syndrome** is heterotaxy (abnormal arrangement of the organs) plus multiple separate spleens. The spleens may be on the right or left but are **always on the same side as the stomach**. It usually comes with severe congenital heart disease, and most patients die in childhood; a few with mild heart defects are found incidentally as adults. Venous associations are **interrupted IVC with azygos or hemiazygos continuation** and, less often, a **preduodenal portal vein**.
 
 The spleen is a left-sided organ, so **bilateral left-sidedness = polysplenia**, and **bilateral right-sidedness = asplenia**. Chest film: two fissures on both sides (a left minor fissure) means two right sides.
+- Vocabulary: **situs solitus** = normal; **situs inversus totalis** = complete mirror image (associated with **primary ciliary dyskinesia**); **situs ambiguus** = heterotaxy, with left or right **isomerism** *(CTC p. 218)*
+- Left isomerism (polysplenia) is associated with **biliary atresia (~10%)** *(CTC p. 218)*
 
 > [!figure] Figure 15.2
 > ![[CTC1 p218 d3.jpg|520]]
@@ -148,7 +152,7 @@ Core Radiology sorts splenic lesions by appearance.
 Cystic lesions of the spleen are overwhelmingly benign.
 
 ### Congenital true (epithelial) cyst
-A true cyst is defined by an **epithelial lining**. It can contain **septations**, but **mural calcification is uncommon**. An epithelial cyst can **raise CA19-9, CA-125, and CEA**. Crack the Core calls these **epidermoid cysts**: the **second most common** splenic cyst, usually solitary (80%), often large (around 10 cm when found), with peripheral calcification in about a quarter.
+A true cyst is defined by an **epithelial lining**. It can contain **septations**, but **mural calcification is uncommon**. An epithelial cyst can **raise CA19-9, CA-125, and CEA**. Crack the Core calls these **epidermoid cysts**: the **second most common** splenic cyst, usually solitary (80%), often large (around 10 cm when found), with peripheral calcification in about a quarter. *(Core Radiology calls mural calcification uncommon; CTC gives ~25%.)* They grow slowly and cause symptoms only when large *(CTC p. 350)*.
 
 > [!figure] Figure 15.5
 > ![[CR p165 fig1.jpg|520]]
@@ -156,7 +160,7 @@ A true cyst is defined by an **epithelial lining**. It can contain **septations*
 > Splenic epithelial cyst: T2-weighted MRI with fat saturation (left image) and enhanced T1-weighted MRI (right image) shows a large T2 hyperintense, T1 hypointense, non-enhancing structure (arrows) replacing nearly the entire splenic parenchyma. <span class="fig-src">Core Radiology, p. 165</span>
 
 ### Post-traumatic pseudocyst
-The end stage of a resolving splenic hematoma. Its wall is **fibrous tissue, not epithelium**. Septations are uncommon, but **mural calcification may be present**. On imaging it is a well-circumscribed, fluid-density lesion **without peripheral enhancement**.
+The end stage of a resolving splenic hematoma. Its wall is **fibrous tissue, not epithelium**. Septations are uncommon, but **mural calcification may be present**. CTC adds that the wall may be **thick** with prominent peripheral calcification *(CTC p. 350)*. On imaging it is a well-circumscribed, fluid-density lesion **without peripheral enhancement**.
 
 > [!pearl] Pearl · Crack the Core
 > **The post-traumatic pseudocyst is the most common cystic lesion of the spleen** (it can also follow infarction, infection, or a pancreatic pseudocyst). "Pseudo" because it has **no epithelial lining**. Frequency: pseudocyst → epidermoid (true) cyst → hydatid cyst.
@@ -177,7 +181,7 @@ A pancreatic pseudocyst from the pancreatic tail can extend into the spleen. Lik
 A rare benign tumor, usually found **in childhood**, solitary or multiple and often **subcapsular**. The classic look is a **multilocular cyst with thin septa**, which may enhance. Diffuse involvement is called lymphangiomatosis.
 
 ### Echinococcal (hydatid) cyst
-Covered with infections in section 6. Crack the Core lists it as the third most common splenic cyst.
+Covered with infections in section 6. Crack the Core lists it as the third most common splenic cyst; the organism is ***Echinococcus granulosus*** *(CTC p. 350)*.
 
 ---
 
@@ -202,7 +206,7 @@ The **most common benign splenic neoplasm**. Usually small, solitary or multiple
 > Splenic hemangioma enhances and then washes out slowly. **Don't expect the classic peripheral nodular pattern**, especially when the lesion is under 2 cm.
 
 ### Hamartoma
-A rare, benign lesion made of **malformed red pulp**, sometimes associated with **tuberous sclerosis**. It is a well-circumscribed mass, iso- or hypoattenuating on non-contrast CT, that **enhances heterogeneously early and becomes more homogeneous on delayed images**. On MRI it is iso- to slightly T2 bright. Hemosiderin can make it dense on CT.
+A rare, benign lesion made of **malformed red pulp**, sometimes associated with **tuberous sclerosis**. It is a well-circumscribed mass, iso- or hypoattenuating on non-contrast CT, that **enhances heterogeneously early and becomes more homogeneous on delayed images**. On MRI it is iso- to slightly T2 bright. Hemosiderin can make it dense on CT. Usually found incidentally *(CTC p. 350)*.
 
 > [!figure|panels] Figure 15.7
 > ![[CR p166 fig3.jpg|520]] ![[CR p166 fig2.jpg|520]]
@@ -221,7 +225,8 @@ A rare vascular tumor. **Clinical hypersplenism is almost always present.** It s
 *Core Rad pp. 167–168 · CTC pp. 348–349*
 
 ### Sarcoidosis
-Noncaseating granulomas. When sarcoid involves the spleen, the most common finding is **splenomegaly**, often with hepatomegaly and adenopathy. Less often it makes **many 1–3 cm low-density nodules that barely enhance**. The nodules are **dark on all MRI sequences** and stand out best on **T2 and early post-contrast** images against the brightly enhancing spleen. They can look **identical to lymphoma**.
+Noncaseating granulomas. When sarcoid involves the spleen, the most common finding is **splenomegaly**, often with hepatomegaly and adenopathy. Less often it makes **many 1–3 cm low-density nodules that barely enhance** *(CTC gives 1–2 cm)*. The nodules are **dark on all MRI sequences** and stand out best on **T2 and early post-contrast** images against the brightly enhancing spleen. They can look **identical to lymphoma**.
+- Rarely sarcoid causes **massive splenomegaly**, which can rupture *(CTC p. 348)*
 
 > [!pearl|margin] Pearl · Crack the Core
 > The spleen is involved in **50–80%** of sarcoid patients, usually as plain splenomegaly. The **gastric antrum** is the most common site of sarcoid in the GI tract.
@@ -241,7 +246,7 @@ Uncommon, and usually in **immunocompromised** patients. **A single abscess is m
 > Pyogenic splenic abscess: axial (left image) and coronal (right image) contrast-enhanced CT shows a heterogeneous gas-containing fluid collection (arrows) in the medial spleen with irregular wall thickening and perisplenic stranding. This *Staph. aureus* abscess was drained percutaneously. <span class="fig-src">Core Radiology, p. 167</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> In an immunocompetent patient the abscess is usually from an aerobic organism. **Salmonella is the classic bug**, seeding a spleen already damaged by **sickle cell disease or trauma**.
+> In an immunocompetent patient the abscess is usually from an aerobic organism. In immunocompromised patients expect unusual organisms (fungi, TB, MAI, PCP), usually as **multiple microabscesses** *(CTC p. 349)*. **Salmonella is the classic bug**, seeding a spleen already damaged by **sickle cell disease or trauma**.
 
 ### Fungal abscess
 Usually **multiple and tiny (<1 cm)**, and nearly always in immunocompromised patients. Candida, Aspergillus, and Cryptococcus all look the same: many small low-density foci. Fungal lesions can show a bull's-eye on ultrasound.
@@ -279,7 +284,7 @@ Splenic involvement is unusual (1–3% of echinococcal infections) and almost al
 - On ultrasound it can look **cystic**, but **color Doppler shows internal flow**.
 
 > [!pearl] Pearl · Crack the Core
-> **Splenomegaly is the most common finding** (and may be the only one in low-grade disease). Hodgkin and high-grade lymphomas are the ones that make discrete nodules. The nodules are low density on CT, T1 dark, and **PET hot**.
+> **Splenomegaly is the most common finding** (and may be the only one in low-grade disease). Hodgkin and high-grade lymphomas are the ones that make discrete nodules. The nodules are low density on CT, T1 dark, and **PET hot**. Both Hodgkin and non-Hodgkin types can involve the spleen *(CTC p. 350)*.
 
 ### Metastases
 Splenic metastases are **rare (2–9% of cancer patients)**, and most patients already have widespread disease; an isolated splenic metastasis is seen in only about 5%. Proposed reasons: the lymphoid tissue fights tumor, and the spleen has **no afferent lymphatics**. They can be single or multiple, solid or cystic.
@@ -293,10 +298,10 @@ Splenic metastases are **rare (2–9% of cancer patients)**, and most patients a
 > Splenic metastasis from lung cancer: contrast-enhanced axial CT shows a hypoattenuating, irregular mass in the inferior anterior spleen (arrows) with wispy, heterogeneous enhancement. <span class="fig-src">Core Radiology, p. 168</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Melanoma** is the classic primary to metastasize to the spleen. (Core Radiology lists breast, lung, ovary, and melanoma together.)
+> **Melanoma** is the classic primary to metastasize to the spleen. (Core Radiology lists breast, lung, ovary, and melanoma together.) *The Core Review refines this: melanoma has the greatest **predilection** for splenic spread, but lung cancer is the most common primary among splenic metastases* ([[GI - Spleen - Questions#Question 8|CR Q 8]]).
 
 ### Angiosarcoma
-A rare, **extremely aggressive** tumor with about **20% survival at 6 months**. It usually presents as a **large, heterogeneous mass** that can replace the whole spleen, with variable, heterogeneous enhancement. Core Radiology says the links to Thorotrast, vinyl chloride, and arsenic seen with liver angiosarcoma are **not well established** in the spleen; Crack the Core says Thorotrast exposure can cause it.
+A rare, **extremely aggressive** tumor with about **20% survival at 6 months**. It usually presents as a **large, heterogeneous mass** that can replace the whole spleen, with variable, heterogeneous enhancement. CTC: poorly defined low-density area in an enlarged spleen, **usually poorly enhancing** *(CTC p. 350)*. Core Radiology says the links to Thorotrast, vinyl chloride, and arsenic seen with liver angiosarcoma are **not well established** in the spleen; Crack the Core says Thorotrast exposure can cause it.
 
 > [!pearl] Pearl · Crack the Core
 > **Angiosarcoma is the most common primary non-lymphoid malignancy of the spleen.** It can be necrotic and **ruptures spontaneously in about 30%**, so think of it with a big heterogeneous spleen and hemoperitoneum.
@@ -397,7 +402,7 @@ The 2018 revision grades by CT, surgery, or pathology (whichever is highest) and
 | --- | --- | --- | --- |
 | **I** | Subcapsular <10% of surface | Capsular tear or laceration <1 cm deep | — |
 | **II** | Subcapsular 10–50%; intraparenchymal <5 cm | 1–3 cm deep | — |
-| **III** | Subcapsular >50%; **ruptured** subcapsular or intraparenchymal hematoma | >3 cm deep | — |
+| **III** | Subcapsular >50%; **ruptured** subcapsular or parenchymal hematoma; intraparenchymal **≥5 cm** | >3 cm deep | — |
 | **IV** | — | Involves hilar/central vessels with >25% devascularization | **Any pseudoaneurysm, AV fistula, or bleeding contained in the spleen** |
 | **V** | — | **Shattered spleen** | **Active bleeding into the peritoneum** |
 
@@ -428,7 +433,7 @@ With multiple injuries, advance one grade, up to grade III.
 | **Hypovascular or hypoechoic** | Laceration, abscess, lymphoma, sarcoid, metastasis, infarct (peripheral), extramedullary hematopoiesis |
 
 ### Splenomegaly
-Core Radiology defines splenomegaly as **>14 cm in the sagittal plane**.
+Core Radiology defines splenomegaly as **>14 cm in the sagittal plane**. *(The Core Review uses a single maximal dimension of ≥13 cm* ([[GI - Spleen - Questions#Question 11|CR Q 11]])*.)*
 - **Mild to moderate:** portal hypertension (the most common cause), infection, AIDS.
 - **Moderate to marked:** leukemia or lymphoma, infectious mononucleosis.
 - **Massive:** **myelofibrosis**.
@@ -446,6 +451,51 @@ Core Radiology defines splenomegaly as **>14 cm in the sagittal plane**.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Felty syndrome** is a triad: **splenomegaly + rheumatoid arthritis + neutropenia**.
+
+---
+
+## Core Review points
+
+### Normal enhancement and incidental lesions
+- Arterial-phase moiré/arciform spleen is normal if homogeneous by venous phase ([[GI - Spleen - Questions#Question 6|CR Q 6]])
+- Incidental splenic hemangioma without cancer or infection → no further workup ([[GI - Spleen - Questions#Question 1|CR Q 1]])
+- Hamartoma: near-isointense on T1/T2 and delayed images, contour bulge; multiple in tuberous sclerosis ([[GI - Spleen - Questions#Question 10|CR Q 10]])
+
+### Infection
+- Multiple tiny hepatosplenic hypodensities in immunocompromised patient → fungal microabscesses (Candida); MRI more sensitive ([[GI - Spleen - Questions#Question 3|CR Q 3]])
+
+### Splenule and splenosis
+- Intrapancreatic splenule matches spleen on every phase; confirm with sulfur colloid or octreotide scan ([[GI - Spleen - Questions#Question 5|CR Q 5]])
+- Splenosis: heat-damaged RBC scan is most sensitive and specific; avoids biopsy ([[GI - Spleen - Questions#Question 4|CR Q 4]])
+
+### Heterotaxy
+- Polysplenia: bilateral bilobed lungs; asplenia: bilateral trilobed lungs, worse cardiac anomalies ([[GI - Spleen - Questions#Question 13|CR Q 13]])
+
+### Infarct, sickle cell, Gamna-Gandy
+- Splenic infarct ≥40 years → emboli; <40 → hematologic cause; capsular rim sign ([[GI - Spleen - Questions#Question 2|CR Q 2]])
+- Gamna-Gandy bodies bloom more on in-phase (longer TE) images; usually invisible on CT ([[GI - Spleen - Questions#Question 9|CR Q 9]])
+
+### Calcification and cysts
+- Tiny calcified spleen = sickle cell autosplenectomy; multiple punctate calcifications = healed histoplasmosis/TB ([[GI - Spleen - Questions#Question 14|CR Q 14]])
+
+### Lymphoma and metastases
+- Spleen is nodal in Hodgkin, extranodal in NHL; T2 hypointensity favors lymphoma over metastasis ([[GI - Spleen - Questions#Question 6|CR Q 6]])
+- Melanoma splenic mets are common and can be T1 bright; ovarian cancer reaches the spleen via peritoneum ([[GI - Spleen - Questions#Question 8|CR Q 8]])
+
+### Angiosarcoma
+- Necrotic, nodular, FDG-avid splenic mass with early mets = angiosarcoma; linked to Thorotrast ([[GI - Spleen - Questions#Question 15|CR Q 15]])
+
+### Splenomegaly
+- Splenomegaly risks rupture (even with coughing), infarct, thrombocytopenia ([[GI - Spleen - Questions#Question 11|CR Q 11]])
+
+### Trauma management
+- Unstable → splenectomy; stable with blush → embolization; never drain hemoperitoneum percutaneously ([[GI - Spleen - Questions#Question 7|CR Q 7]])
+
+### Syndromes
+- Klippel-Trenaunay: splenic hemangiomas/lymphangiomas risk internal hemorrhage ([[GI - Spleen - Questions#Question 12|CR Q 12]])
+
+### Sarcoidosis (multisystem)
+- Splenic sarcoid nodules: hypoenhancing, dark on T1 and T2; asymptomatic involvement needs no treatment ([[GI - Spleen - Questions#Question 16|CR Q 16]])
 
 ---
 

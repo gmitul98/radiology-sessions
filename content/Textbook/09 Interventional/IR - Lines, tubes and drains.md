@@ -98,15 +98,23 @@ A short **synthetic (PTFE) tube** bridging an artery and a vein.
 > [!pearl|margin] Pearl · Crack the Core
 > **When to fistulogram for "slow flows":** **<600 mL/min in a graft, <500 mL/min in a fistula.** First step: **physical exam**.
 
+- Some texts say a fistula can stay open at flows as low as **~80 mL/min** and a graft at **~450 mL/min** *(CTC p. 385)*.
+- Natural history: **neointimal hyperplasia → progressive stenosis → thrombosis** if untreated *(CTC p. 385)*.
+- **Fistula exam (CTC):** normal = a **continuous thrill at the anastomosis**, only slightly pulsatile, low-pitched outflow bruit. Thrill **only in systole**, or a thrill felt elsewhere along the outflow vein = **stenosis**. A **very pulsatile fistula = more central stenosis** *(CTC p. 387)*.
+- **Steal** is usually from a **stenosis in the native artery distal to the fistula** *(CTC p. 387)*.
+
 ### Treating stenosis
 - **Venous outflow stenoses get angioplasty**, often needing **high-pressure or cutting balloons** for fibrotic lesions.
 - **Success = a palpable thrill and pulse return**, or a **venous-to-brachial artery pressure ratio <0.4**. (CTC: improved symptoms or **<30% residual stenosis**.)
 
 > [!pearl] Pearl · Crack the Core
-> **Only absolute contraindication: an infected access** (endocarditis risk). **Access <30 days old with a stenosis → send it back to the surgeon** (technical problem). Stenoses **>7 cm** respond poorly. Contrast allergy → **CO2**. Puncture **toward the venous anastomosis** (antegrade) for the usual venous problems; to see the **arterial anastomosis, occlude the outflow** so contrast refluxes into the artery.
+> **Only absolute contraindication: an infected access** (endocarditis risk). **Access <30 days old with a stenosis → send it back to the surgeon** (technical problem; a fresh anastomosis also risks rupture). Stenoses **>7 cm** respond poorly (some call this a relative contraindication → surgery) *(CTC p. 388)*. Contrast allergy → **CO2**. Puncture **toward the venous anastomosis** (antegrade) for the usual venous problems; to see the **arterial anastomosis, occlude the outflow** so contrast refluxes into the artery.
 
 > [!nextstep] Next step · Crack the Core
-> **Angioplasty:** heparin 3000–5000 units, 5–6 F sheath, **6–8 mm balloon** with prolonged inflations, and keep the wire across the lesion. **Stent** for **elastic recoil** or **restenosis within 3 months**. **Nitroglycerin** separates spasm (improves) from stenosis (doesn't). Treated stenoses **recur ~75% within 6 months**.
+> **Angioplasty:** heparin 3000–5000 units, 5–6 F sheath over a 0.035" wire, **6–8 mm balloon** with prolonged inflations, and keep the wire across the lesion (never pull the balloon off the wire during runs, in case of a tear). **Stent** for **elastic recoil** or **restenosis within 3 months**. **Nitroglycerin** separates spasm (improves) from stenosis (doesn't). Treated stenoses **recur ~75% within 6 months**.
+
+- "Antegrade" and "retrograde" refer to the **direction of blood flow**: antegrade (toward the venous anastomosis) for venous problems, retrograde for arterial inflow problems *(CTC p. 388)*.
+- **Access aneurysms:** small ones are watched for growth; classic teaching is **surgical** management *(CTC p. 388)*.
 
 ### Thrombosed access
 Fistulas and grafts both thrombose. **Grafts are easier to declot** because the clot usually stays in the graft. Thrombosis is usually caused by an **underlying venous stenosis, which must also be treated**. Clot can be removed **pharmacologically (thrombolysis) or mechanically (thrombectomy)**.
@@ -184,6 +192,7 @@ Collections may be **sterile serous fluid or abscesses**. Conventional teaching 
 
 **Two techniques:**
 - **Seldinger:** needle → wire → dilate → catheter over the wire.
+- **Trocar (CTC version):** a spinal needle goes in first, then the catheter is placed **in tandem** alongside it *(CTC p. 414)*.
 - **Direct trocar:** for **large, superficial** collections. The catheter goes straight in on its inner stylet; the stylet is removed, the catheter aspirated to confirm position and get a sample, then coiled and locked.
 
 **Safety points:**
@@ -199,6 +208,10 @@ Collections may be **sterile serous fluid or abscesses**. Conventional teaching 
 
 > [!pitfall] Pitfall · Crack the Core
 > **Turn on color Doppler before sticking** (don't core a pseudoaneurysm). **Aspirate all the pus** before leaving the drain. **Never withhold antibiotics** in a septic patient to "protect cultures."
+
+- **Decompress the bladder** before draining a pelvic abscess *(CTC p. 414)*.
+- Can't get into a **thick-walled, fibrous** cavity → try a **hydrophilic wire** *(CTC p. 414)*.
+- Clogged drain with a **mature tract (>1 week)**: a hydrophilic wire through the tract allows an easy exchange *(CTC p. 415)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Flushing vs irrigation:** flushing keeps the tube open; irrigating washes the cavity. **Keep irrigation volume smaller than the cavity.** "Fevers that wax and wane with the flush schedule" = bacteremia from over-irrigation. **20 mL in, 5 mL back → stop**: seeding a new undrained pocket.
@@ -229,12 +242,22 @@ Pick the **shortest** route that avoids bowel, solid organs, vessels (**inferior
 | Transvaginal | Short, US-guided, no radiation | **Catheter ≤12 F**, poor stability; not under age 14 |
 | Transrectal | Least painful, reaches presacral space | Catheter falls out in days; cleansing enema first |
 
+- **Transgluteal downsides:** real risk of artery/nerve injury, **catheter kinking**, and CT radiation *(CTC p. 416)*.
+- **Endoluminal routes (vaginal, rectal):** main weakness is **stability** (catheters often expelled in 3–4 days), offset by most collections resolving in ~3 days. Transvaginal is done in **lithotomy**, US-guided, the classic route for **PID-related** collections *(CTC p. 417)*.
+- **Presacral collection, transgluteal vs transrectal:** decide by whether it will drain before the catheter falls out (size) and whether the gluteal path is safe *(CTC p. 417)*.
+
 ### Organ-specific pearls (CTC)
 > [!pitfall] Pitfall · Crack the Core
-> **Liver abscess:** **don't cross the pleura** (empyema). **Aspirating an echinococcal cyst can cause anaphylaxis.** **Renal abscess:** <3–5 cm usually resolves on IV antibiotics; drain larger ones that don't respond. **Transplant perirenal collection:** aspirate and compare **fluid creatinine with serum**: equal = **lymphocele** (drain, maybe sclerose); higher = **urinoma**.
+> **Liver abscess:** think of an **appendiceal or diverticular** source; **don't cross the pleura** (empyema). An associated **biliary fistula usually closes with prolonged drainage** (biliary drainage or surgery rarely needed); discuss suspected echinococcal cysts with surgery first *(CTC p. 418)*. **Aspirating an echinococcal cyst can cause anaphylaxis.** **Renal abscess:** <3–5 cm usually resolves on IV antibiotics; drain larger ones that don't respond. **Transplant perirenal collection:** aspirate and compare **fluid creatinine with serum**: equal = **lymphocele** (drain, maybe sclerose); higher = **urinoma**.
+
+- **Renal abscess** that ruptures into the retroperitoneum = **perinephric abscess**. Drain under US with a pigtail; **upsize** if not drained after a few days; a **urine leak → PCN** *(CTC p. 418)*.
+- **Lymphocele:** small ones are watched; repeated aspiration tends to recur and risks infection. Sclerosants: **alcohol, doxycycline, povidone-iodine**. **Persistent urinomas of any size are drained** *(CTC p. 419)*.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Pancreatic collections:** don't drain a sterile necrotic collection (you may infect it); **aspirate for culture** if unsure. Drain infected or obstructing collections. **75% reduction in 10 days** = drain is enough; otherwise the tract is used for **video-assisted retroperitoneal debridement**. Pseudocyst communicating with the duct → **transgastric** drainage.
+
+- **Clear fluid from a pancreatic drain lasting >30 days = persistent pancreatic fistula**; **octreotide** may reduce output, but long drainage is usually needed *(CTC p. 419)*.
+- Pseudocyst that communicates with the duct: expect **6–8 weeks** of drainage. Most pseudocysts: **CT-guided transperitoneal**, avoiding organs and not crossing the stomach twice; go **transgastric** when the stomach can't be avoided or duct communication is known *(CTC p. 419)*.
 
 ---
 
@@ -254,6 +277,9 @@ Pick the **shortest** route that avoids bowel, solid organs, vessels (**inferior
 
 > [!pearl] Pearl · Crack the Core
 > **Chest tube:** **continuous bubbling in the Pleur-evac = air leak**, think **bronchopleural fistula**. INR should be **<1.5**. Recurrent **malignant effusion as an outpatient → indwelling tunneled pleural catheter** (PleurX).
+
+- **Drain size by setting (CTC):** parapneumonic effusion/empyema **12–14 Fr inpatient, 10 Fr outpatient**; malignant effusion **14 Fr inpatient, 15.5 Fr indwelling (PleurX) outpatient** *(CTC p. 430)*.
+- A symptomatic trapped lung needs **surgical pleurectomy/decortication** *(CTC p. 430)*.
 
 ### Paracentesis
 - Usually in a **lower quadrant**. **Mark or watch the inferior epigastric vessels** with ultrasound.

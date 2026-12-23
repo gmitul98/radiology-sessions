@@ -30,6 +30,7 @@ cssclasses: [textbook, sys-head-neck]
 > - [[#2. Pharyngeal and deep space abscesses|2. Pharyngeal and deep space abscesses]]
 > - [[#3. Lemierre syndrome|3. Lemierre syndrome]]
 > - [[#4. Infectious lymphadenitis|4. Infectious lymphadenitis]]
+> - [[#Core Review points|Core Review points]]
 > - [[#5. Practice cases|5. Practice cases]]
 
 ---
@@ -62,6 +63,10 @@ cssclasses: [textbook, sys-head-neck]
 - **Can compromise the airway.**
 - **Children:** usually spread from an **upper respiratory infection** (pharyngitis). The **retropharyngeal nodes** that drain the pharynx **suppurate and rupture** into the space.
 - **Adults:** usually **penetrating injury**, like a **swallowed fish bone** or instrumentation.
+- Peak age in kids: roughly **6–12 months**. *(CTC Vol 1 p. 177)*
+- **Anatomy:** the retropharyngeal space is a midline space deep to the naso- and oropharynx, with an anterior **true space** (ends around C6–C7 per CTC; Core Rad p. 845 says the upper mediastinum) and a posterior **danger space** that runs into the mediastinum. *(CTC p. 267)*
+- Infection **behind the deep cervical fascia (prevertebral space)** is different: it comes from the **spine/disc** (osteomyelitis), not the neck. *(CTC p. 267)*
+- **Nodes of Rouvière** (lateral retropharyngeal): suppurate in young kids but **regress around age 4**, so adults rarely get infection there; in adults think **metastasis** (SCC, papillary thyroid) or lymphoma (**not necrotic until treated**). *(CTC p. 267)*
 - **Imaging:** a widened prevertebral soft tissue shadow on the lateral radiograph; on CT a **rim-enhancing fluid collection in the retropharyngeal space**, which may efface the oropharynx.
 
 > [!figure|panels] Figure 106.2
@@ -92,7 +97,7 @@ cssclasses: [textbook, sys-head-neck]
 > **Grisel syndrome:** torticollis from **atlantoaxial subluxation/inflammation** after head and neck surgery or a **retropharyngeal infection**.
 
 ### Peritonsillar abscess
-- A complication of **suppurative tonsillitis / peritonsillar nodal suppuration**: pus between the tonsil and its capsule.
+- A complication of **suppurative tonsillitis / peritonsillar nodal suppuration**: pus between the tonsillar capsule and the pharyngeal constrictor muscle.
 - Classic clinical sign: the muffled **"hot potato" voice**.
 - It can spread into the parapharyngeal space, and it is a classic starting point for Lemierre syndrome.
 
@@ -113,6 +118,7 @@ cssclasses: [textbook, sys-head-neck]
 - Typically in **healthy adolescents and young adults** after pharyngitis, tonsillitis, a peritonsillar abscess, or recent ENT surgery.
 - Most common bug: **Fusobacterium necrophorum**, an anaerobe from normal mouth flora.
 - **Imaging:** the affected veins are **enlarged, thrombosed, with enhancing walls**. Look in the lungs for **septic emboli** (peripheral nodules, often cavitating).
+- **Septic emboli:** lower-lobe predominant, peripheral nodules and wedge-shaped opacities (infarcts), usually cavitated on CT, **feeding vessel sign**; complications include **empyema and pneumothorax**. *(CTC Vol 1 p. 62)*
 
 > [!nextstep] Next step · Crack the Core
 > **Lemierre = jugular thrombophlebitis + septic lung emboli after a sore throat.** **Next step after finding the jugular clot: look at the lungs for septic emboli.** Septic emboli + recent pharyngitis → ultrasound or CT of the neck veins. Bug: ***Fusobacterium necrophorum***.
@@ -140,6 +146,19 @@ cssclasses: [textbook, sys-head-neck]
 | Location | **Bilateral, level V** | Ipsilateral to primary, levels II–IV | Regional to the scratch (often axillary or cervical) | Drains the infection |
 | Look | **Necrotic, multiloculated, ring-enhancing**; little fat stranding for the size | Necrotic, may invade | Enlarged, may suppurate | Enlarged, may suppurate with stranding |
 | Later | **Calcifies after treatment**, skin sinus tracts | Grows | Resolves | Resolves |
+
+---
+
+## Core Review points
+
+### Retropharyngeal abscess
+- The **danger space** reaches the **diaphragm**; the true retropharyngeal space ends higher (CTC C6–C7, Core Review T1–T6). ([[Head & Neck - Neck infections and inflammation - Questions#Question 1|CR Q 1]])
+
+### Calcific tendinitis of the longus colli
+- Upper prevertebral **calcification on CT** with effusion = hydroxyapatite tendinitis; treat with **NSAIDs**, not antibiotics or drainage. ([[Head & Neck - Neck infections and inflammation - Questions#Question 2|CR Q 2]])
+
+### Lemierre syndrome
+- New chest pain → **CT chest** for septic emboli; treat with prolonged **IV antibiotics**; drain only a true neck abscess. ([[Head & Neck - Neck infections and inflammation - Questions#Question 3|CR Q 3]])
 
 ---
 

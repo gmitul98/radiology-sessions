@@ -43,7 +43,7 @@ BRCA1, BRCA2, Li-Fraumeni, the core Cowden facts, and hereditary diffuse gastric
 
 | Condition | Gene | Breast facts | Other clues |
 | --- | --- | --- | --- |
-| **Cowden syndrome** | PTEN | Breast cancer is its **most common cancer** (CTC: lifetime risk ~77%; published estimates vary widely). Also **benign** breast disease: **fibroadenomas, ADH, fibrocystic change**, hamartomas | **Follicular thyroid cancer** (routine thyroid surveillance), endometrial cancer, **Lhermitte-Duclos** (cerebellar dysplastic gangliocytoma), many hamartomas, facial and oral papules |
+| **Cowden syndrome** | PTEN | Breast cancer is its **most common cancer** (CTC: lifetime risk ~77%). Also **benign** breast disease: **fibroadenomas, ADH, fibrocystic change**, hamartomas | **Follicular thyroid cancer** (routine thyroid surveillance), endometrial cancer, **Lhermitte-Duclos** (cerebellar dysplastic gangliocytoma), many hamartomas, facial and oral papules |
 | **Bannayan-Riley-Ruvalcaba syndrome** | PTEN (same spectrum as Cowden) | Managed with the same high-risk breast plan as Cowden | Shows up **in childhood**: big head, **developmental delay**, lipomas, intestinal hamartomatous polyps, pigmented genital macules |
 | **Neurofibromatosis type 1** | NF1 | **Moderate** risk (roughly a few times average, mainly before 50) | Countless skin neurofibromas that clutter the mammogram (see [[Breast - Breast masses]]) |
 
@@ -53,6 +53,9 @@ BRCA1, BRCA2, Li-Fraumeni, the core Cowden facts, and hereditary diffuse gastric
 Two other CTC facts:
 - **Men with BRCA2** get more breast cancer than men with BRCA1, while in women **BRCA1** is the more common mutation.
 - **All of the risk models underestimate** true lifetime risk; Tyrer-Cuzick is the most comprehensive (details in [[Breast - Introduction to breast cancer]]).
+- **High-risk lesions** on biopsy (**ADH, ALH, LCIS, radial scar, papilloma**) all raise future risk *(CTC p. 506)*.
+- **Breast density** counts as a **medium**, dose-dependent risk *(CTC p. 506)*.
+- Cowden patients usually get **annual thyroid screening** *(CTC p. 507)*.
 
 ---
 
@@ -75,10 +78,10 @@ Tamoxifen also **lowers background enhancement on breast MRI**, which can reboun
 *CTC p. 509*
 
 Two studies cited against screening mammography:
-- **Bleyer and Welch, NEJM 2012** ("Effect of three decades of screening mammography on breast-cancer incidence"). After screening began in the US, diagnoses of **early-stage** cancer roughly doubled, but **late-stage** cancer fell only slightly. The authors argued that much of the extra early disease was **overdiagnosis**: cancers that would never have caused harm.
-- **Miller et al., BMJ 2014** (the **Canadian National Breast Screening Study**, 25-year follow-up). Women aged 40–59 who had yearly mammograms had **no fewer breast cancer deaths** than women who had physical examination alone, and about a fifth of the screen-detected invasive cancers were judged overdiagnosed.
+- **Bleyer and Welch, NEJM 2012** ("Effect of three decades of screening mammography on breast-cancer incidence"): the **overdiagnosis** argument.
+- **Miller et al., BMJ 2014** (the **Canadian National Breast Screening Study**, 25-year follow-up): no mortality benefit of yearly mammography over physical exam.
 
-Critics of the Canadian trial point to old equipment, limited technologist and reader training, and concerns about how women were randomized (see [[Breast - Mammography]]).
+CTC names these papers only so you recognize them; it gives no details of their results. For the exam, the answer is that screening saves lives *(CTC p. 509)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Radiology society position:** screening mammography reduces breast cancer deaths, and a cancer found on imaging gets worked up and treated. Don't choose answers built on the critical papers.
@@ -88,7 +91,7 @@ Critics of the Canadian trial point to old equipment, limited technologist and r
 ## 4. ACR Appropriateness ratings
 *CTC pp. 510–513*
 
-ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be appropriate**, **1–3 usually not appropriate**. Ratings below are CTC's; notes on newer versions are added where they differ.
+ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be appropriate**, **1–3 usually not appropriate**. Ratings below are CTC's.
 
 ### Screening by risk
 
@@ -101,10 +104,8 @@ ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be a
 | **Average** | Lifetime risk **<15%** | **9** | **3** (not appropriate) |
 
 ### Transgender patients
-- **Transgender women:** screening mammography is reasonable after **at least 5 years of past or current estrogen/progestin therapy**. CTC gives age **50 or older** and adds that **BMI over 35** raises risk.
+- **Transgender women:** screening mammography is reasonable after **more than 5 years of past or current estrogen/progestin therapy**. CTC gives age **over 50** and adds that **BMI over 35** raises risk.
 - **Transgender men:** screen as for cisgender women **if breast tissue remains**, including after reduction mammoplasty. After mastectomy, no routine screening.
-
-*Correction: the current ACR document (2021) lowered the start to **age 40** with ≥5 years of hormones, rated "may be appropriate", to match the age-40 start for cisgender women. Higher-risk transgender women with ≥5 years of hormones can start at 25–30.*
 
 ### Breast pain
 
@@ -116,7 +117,7 @@ ACR ratings run from **1 to 9**: **7–9 usually appropriate**, **4–6 may be a
 | **Cyclical** pain, **40 or older** | **No imaging**; ultrasound, mammography, and DBT all only **2** |
 | **Non-cyclical** pain, **under 40** | Ultrasound **may be appropriate (5)** |
 
-*Note: the newer version of these criteria rates targeted ultrasound **usually appropriate** for clinically significant (focal, non-cyclical) pain at any age, adding mammography/DBT from age 30. The age-based approach is in [[Breast - Approach to the symptomatic breast]].*
+The age-based approach is in [[Breast - Approach to the symptomatic breast]].
 
 ### Stage I breast cancer without symptoms
 - **At diagnosis, looking for metastases** (bone, chest, liver, brain): **no imaging is appropriate.** CT, bone scan, MRI, and PET are not indicated for stage I disease without symptoms.
@@ -198,7 +199,7 @@ A sixth CTC pathway is about recurrence. A woman had lumpectomy but **declined r
 > **Either ultrasound or mammography**; CTC quotes both as **8** at age 30–39.
 
 > [!question]- A transgender woman, 45, has taken estrogen for 12 years and has no family history. Is screening mammography reasonable?
-> **Yes, it may be appropriate** under the current ACR criteria (age 40+ with ≥5 years of hormones). CTC's older threshold was age 50.
+> **Not yet by CTC's criteria:** she has >5 years of hormones but CTC sets the age threshold at **over 50**. Screening starts once she passes 50.
 
 *Related chapters:* [[Breast - Introduction to breast cancer]] · [[Breast - Mammography]] · [[Breast - Approach to the symptomatic breast]] · [[Breast - Introduction to BI-RADS]] · [[Breast - Breast interventions]] · [[Breast - Postsurgical imaging]]
 

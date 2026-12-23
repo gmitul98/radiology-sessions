@@ -61,8 +61,6 @@ cssclasses: [textbook, sys-nucs]
 - **High background**, because only **1–5%** of the dose goes to the thyroid. **The salivary glands are well seen**, unlike with I-123.
 - **Preferred when:** the patient had **recent IV iodinated contrast** (stable iodine blocks iodine uptake), **IV administration** is needed, or a **quick study** is needed.
 
-*Correction: a recent iodine load (IV contrast) also reduces pertechnetate trapping, because both use the sodium-iodide symporter. Pertechnetate is not immune to contrast; ideally wait about 4–6 weeks for either agent, or interpret low uptake with caution.*
-
 > [!figure|panels] Figure 49.1
 > ![[CR p457 fig1.jpg|520]] ![[CR p457 fig2.jpg|520]]
 >
@@ -114,11 +112,11 @@ cssclasses: [textbook, sys-nucs]
 | Graves disease | Primary or secondary hypothyroidism |
 | Toxic multinodular goiter, toxic adenoma | **Subacute, silent, postpartum thyroiditis** |
 | Early (hashitoxic) Hashimoto | Renal failure (expanded iodine pool) |
-| Rebound after stopping antithyroid drugs | **Iodine load**: IV contrast, amiodarone, thyroid hormone, antithyroid drugs |
+| Rebound after stopping antithyroid drugs | **Iodine load**: IV contrast, amiodarone, thyroid hormone, antithyroid drugs; also **nitrates** (CTC) |
 | Dietary iodine deficiency | Dietary iodine excess |
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Things that lower uptake:** **IV contrast**, **amiodarone**, thyroid hormone, antithyroid drugs, **renal failure**, and iodine-rich diet.
+> **Things that lower uptake:** **IV contrast**, **amiodarone** (the classic blocker), thyroid hormone, antithyroid drugs, **nitrates**, **renal failure**, and iodine-rich diet.
 
 ---
 
@@ -139,7 +137,7 @@ cssclasses: [textbook, sys-nucs]
 - **Discordant nodule:** **hot on Tc-99m, cold on I-123**. It can still trap but can't organify, which some cancers do. **Biopsy.**
 
 > [!pearl] Pearl · Crack the Core
-> **Cold nodules in a multinodular goiter are less likely to be cancer than a solitary cold nodule.** But a cold nodule is much more likely to be cancer than a functioning nodule. CTC quotes the cancer risk of a solitary cold nodule as ~15–20%.
+> **Cold nodules in a multinodular goiter are less likely to be cancer than a solitary cold nodule.** But a cold nodule is much more likely to be cancer than a functioning nodule. CTC gives cold-nodule cancer risk as ~15% (p. 484) and, for a solitary cold nodule, 20–40% (p. 516 sidebar). *(corrected: previously attributed ~15–20% to CTC)*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **A nodule hot on Tc isn't benign until it's also hot on I-123.** Discordant (Tc hot, I-123 cold) = possible cancer.
@@ -151,7 +149,7 @@ cssclasses: [textbook, sys-nucs]
 | Tc-99m | Hot | Cold | **Hot** |
 | I-123 | Hot | Cold | **Cold** |
 | Usual cause | Autonomous (toxic) adenoma | Colloid nodule or cyst (most); cancer ~20% | Traps but can't organify |
-| Cancer risk | Very low | ~15–20% | Possible cancer |
+| Cancer risk | Very low | ~15–20% (CTC solitary: up to 20–40%) | Possible cancer |
 | Next step | Treat if toxic (I-131 20–25 mCi) | Ultrasound and FNA | **Biopsy** |
 
 ---
@@ -252,18 +250,23 @@ cssclasses: [textbook, sys-nucs]
 > [!nextstep] Next step · Crack the Core
 > **Liver uptake on an iodine scan = post-treatment scan, always** (the liver metabolizes radiolabeled thyroid hormone made by remnant tissue).
 
+- **Medullary cancer:** cold on thyroid scan and ignores I-131; neuroendocrine, so ~10% show MIBG or octreotide uptake (octreotide preferred). FDG PET is sensitive when calcitonin >1000, poor below 500 *(CTC p. 517)*.
+- **Salivary damage** from I-131 is dose related (worse with cancer doses) and more likely in **Sjögren** patients *(CTC p. 518)*.
+
 ### Follow-up after ablation
 - Patients are followed with **thyroglobulin**. If it rises, an **I-123 scan** looks for recurrence or metastases; if positive, give more I-131.
 - **Anti-thyroglobulin antibodies** make thyroglobulin unreliable for monitoring.
 - **Rising thyroglobulin with a negative iodine scan → FDG PET-CT** (dedifferentiated tumor).
 
 > [!pearl] Pearl · Crack the Core
-> Any detectable thyroglobulin after thyroidectomy is technically abnormal; **the trend matters most**. **Lung metastases can be miliary and invisible on CT but seen on whole-body iodine scans**; treating diffuse lung mets with I-131 risks **pulmonary fibrosis**.
+> Any detectable thyroglobulin after thyroidectomy is technically abnormal; **the trend matters most**. **Lung metastases can be miliary and invisible on CT but seen on whole-body iodine scans**; treating diffuse lung mets with I-131 risks **pulmonary fibrosis**. *CTC p. 518 adds that the fibrosis risk is really with macronodular (not micronodular) disease and is not a contraindication.*
 
 ### Graves disease
 - **Single oral dose.** **Contraindications: pregnancy, lactation, inability to follow radiation safety rules.**
 - Dosing varies: a **calculated dose** (thyroid weight × 24-h uptake) or one of three **fixed doses (up to 15 mCi)**, which work equally well.
 - **Over 90%** of Graves patients are cured with adequate dosing.
+- Graves eye disease may worsen after I-131 (controversial); have ophthalmology assess bad eyes first *(CTC p. 519)*.
+- Methimazole is the standard cooling drug; switch to **PTU** for methimazole allergy, **neutropenia** (methimazole side effect), or pregnancy *(CTC p. 519)*.
 
 ### Toxic multinodular goiter and toxic nodule
 - I-131 can shrink a goiter in patients who decline surgery. **Toxic MNG is more resistant than Graves**, so it needs **higher doses (20–30 mCi)** and often repeat treatment.
@@ -273,7 +276,10 @@ cssclasses: [textbook, sys-nucs]
 > **CTC dosing: ~15 mCi for Graves, ~30 mCi for MNG.** Symptoms should resolve **by 3–4 months**. Don't treat **severe uncontrolled thyrotoxicosis** with I-131 (thyroid storm risk); cool the patient down with methimazole (PTU in pregnancy) and beta blockers first. **There is no emergent I-131 treatment.**
 
 > [!pearl] Pearl · Crack the Core
-> **Release and safety numbers:** the patient can go home if residual activity is **≤33 mCi** or the exposure rate is **≤7 mR/h at 1 m** (NRC). Precautions for ~3 days: sleep alone, keep distance, drink fluids (urine is the main route of excretion; also sweat, saliva, tears, breast milk), **suck hard candy** to protect the salivary glands, flush twice. **Absolute contraindications: pregnancy and severe uncontrolled thyrotoxicosis.**
+> **Release and safety numbers:** the patient can go home if residual activity is **≤33 mCi** or the exposure rate is **≤7 mR/h at 1 m** (NRC; some agreement states use 30 mCi / 5 mR/h). Precautions for ~3 days: sleep alone, keep distance, drink fluids (urine is the main route of excretion; also sweat, saliva, tears, breast milk), **suck hard candy** to protect the salivary glands, flush twice. **Absolute contraindications: pregnancy and severe uncontrolled thyrotoxicosis.**
+
+> [!pearl|margin] Pearl · Crack the Core
+> **Other trivia *(CTC p. 519)*:** staff who took part in a therapy get a thyroid check at 24 h; after an inpatient therapy the **RSO** must survey the room before cleaning or the next patient. A **nondiagnostic thyroid FNA** is repeated only after **3 months** (CTC2 p. 578).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Dialysis patient needing I-131:** give it **right after dialysis**, and **reduce the dose**, because there is essentially no excretion until the next session.

@@ -44,6 +44,7 @@ Gynecomastia is **benign growth of glandular (ductal and stromal) tissue in a ma
 - **Cirrhosis** (alcoholic liver disease).
 - **Hormonal:** pituitary dysfunction, hormone-producing tumors (e.g., **testicular** tumors).
 - Idiopathic.
+- CTC frames it as physiologic in **adolescents** and men **over about 65**; in between, look for a cause (drugs, cirrhosis, testicular tumor). *(CTC p. 492)*
 
 **Imaging:**
 - **Mammography** (usually diagnostic): a **flame-shaped or triangular subareolar density with interspersed fat**, **centered behind the nipple**, fanning posteriorly into the fat.
@@ -81,6 +82,7 @@ Enlargement of the male breast from **fat alone** (obesity). There is **no discr
 - **<1% of all breast cancers**; usually men **over 60** (CTC: average about 70). Often advanced at diagnosis.
 - Presents as a **palpable mass**, less often with **nipple discharge**.
 - The male breast has **no lobules**, so the tumor is almost always **invasive ductal carcinoma**. Isolated DCIS is rare.
+- CTC's classic description: **eccentric to the nipple but close to it**. Mammography and ultrasound look like a BI-RADS 5 cancer in a woman. *(CTC p. 493)*
 - **Risk factors:** age, **high estrogen** (**Klinefelter syndrome**, liver disease, alcohol, obesity), **BRCA2** (about 1 in 4 male breast cancers carries a BRCA mutation, BRCA2 more often), family history, radiation.
 
 **Imaging:**
@@ -102,6 +104,8 @@ Enlargement of the male breast from **fat alone** (obesity). There is **no discr
 
 > [!pearl] Pearl · Crack the Core
 > **Screening men:** only **Klinefelter** patients approach screening-level risk. Men on estrogen for gender transition are **not** high enough risk for screening, but a palpable finding gets a normal diagnostic workup.
+
+*CTC is internally inconsistent here: p. 493 says men on hormones for gender transition are not high enough risk to screen, while its ACR summary (p. 511) advises **annual screening mammography for transgender women older than 50 who have taken estrogen/progestin for more than 5 years** (BMI >35 adds risk). Transgender men who still have breast tissue, even after reduction, also get annual screening (CTC p. 511).*
 
 <div class="tbl-cap"><b>Table 44.1</b></div>
 
@@ -138,6 +142,9 @@ The ACR Appropriateness Criteria for a symptomatic male breast:
 - **Indeterminate palpable mass, under 25:** **ultrasound** first (mammography may be appropriate if ultrasound is unclear).
 - **Indeterminate palpable mass, 25 or older:** **mammography** first; ultrasound if the mammogram is indeterminate or suspicious.
 - **Exam highly suspicious for cancer** (fixed mass, nodes, nipple retraction, ulceration): **mammography and ultrasound**, staging the breast and axilla.
+
+- **ACR ratings** *(CTC p. 512)*: under 25, indeterminate lump → **ultrasound 8**, mammography 5. 25 or older → **mammography 8**, ultrasound 5. Indeterminate or suspicious mammogram → **ultrasound 9**. Highly suspicious exam → **mammography 9**, **ultrasound 8**.
+- **CTC exam strategy** *(CTC pp. 520–521)*: if the stem explicitly cites **ACR criteria** for a young man (<25) with a palpable lump and nothing suggesting gynecomastia → **ultrasound**. If the stem offers gynecomastia risk factors (anabolic steroids, marijuana) → physical exam/no imaging, or **mammography**. A 24-year-old man with a lump in a plain "next step" question → **mammogram** (never ultrasound a man before mammography).
 
 > [!pitfall] Pitfall · Crack the Core
 > **A cancer workup in a man is never complete without a mammogram.** Gynecomastia can look like a BI-RADS 5 mass on ultrasound but is obviously benign on mammography. An outside ultrasound "shows cancer," your mammogram shows **flame-shaped subareolar density** → **BI-RADS 2 gynecomastia**.

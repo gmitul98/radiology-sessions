@@ -55,7 +55,7 @@ cssclasses: [textbook, sys-vascular]
 | Hyperdynamic state in a healthy young patient | **Near-total occlusion** (trickle flow) |
 
 ### Waveform changes around a stenosis
-- **Before (upstream of) the stenosis:** the waveform can be normal, or it can show **lower PSV and loss of diastolic flow** (a high-resistance look), in proportion to how severe the stenosis is.
+- **Before (upstream of) the stenosis:** the waveform can be normal, or it can show **lower PSV and loss of diastolic flow** (a high-resistance look), in proportion to how severe the stenosis is (CTC). *Core Radiology instead says PSV is raised just proximal to and at the stenosis; both agree diastolic flow drops (high resistance).*
 - **At the stenosis:** a **high-velocity jet**, with spectral broadening and **aliasing**. Fast flow = low pressure (Bernoulli).
 - **After (downstream of) the stenosis:** **tardus parvus**, a slow systolic upstroke and a small, rounded peak.
 
@@ -113,7 +113,7 @@ Normal PSV in large arteries is about **60–100 cm/s**. The **Society of Radiol
 | | Stenosis **downstream** of the probe (outflow lesion) | Stenosis **upstream** of the probe (inflow lesion) |
 | --- | --- | --- |
 | Resistance | **High** | **Low** |
-| Velocity | High | Low |
+| Velocity | **High** (PSV is raised just proximal to and at the lesion) | Low |
 | Diastolic flow | **Decreased** | Relatively increased |
 | Systolic upstroke | Normal and rapid | **Slow (tardus parvus)** |
 | Other | Spectral broadening, aliasing | — |
@@ -291,6 +291,9 @@ Echogenicity is **not** a reliable way to date a clot, because artifactual echoe
 | Clot | Fills the lumen | Poorly seen, thin, irregular |
 | Vein wall | Thin, smooth | **Thick, irregular, echogenic** |
 | Collaterals | Few | **Prominent** |
+
+- **Phlegmasia alba dolens** (painful white leg) = massive DVT with collateral veins preserved, no ischemia. **Phlegmasia cerulea dolens** (painful blue leg) = massive DVT that also occludes the collaterals → ischemia, venous gangrene. Both are extreme sequelae of May-Thurner or any heavy clot burden *(CTC p. 380)*.
+- **Post-thrombotic syndrome** (pain, venous ulcers; diagnosed 6 months–2 years after DVT): risk rises with age >65, proximal or recurrent DVT, and obesity. Catheter-directed lysis is aimed at **iliofemoral** DVT to prevent it; femoropopliteal DVT recanalizes better *(CTC p. 380)*.
 
 > [!pearl] Pearl · Crack the Core
 > **DVT complications:** acute **PE** and chronic **post-thrombotic syndrome**. A DVT with severe symptoms that doesn't respond to anticoagulation → **catheter-directed thrombolysis**. Catheter-based varicose vein ablation is contraindicated when there is a DVT (the superficial veins are needed).

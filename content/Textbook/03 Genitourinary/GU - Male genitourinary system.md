@@ -32,6 +32,7 @@ cssclasses: [textbook, sys-gu]
 > - [[#4. Urethral trauma|4. Urethral trauma]]
 > - [[#5. Other urethral disease (CTC)|5. Other urethral disease (CTC)]]
 > - [[#6. Penis|6. Penis]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 ---
@@ -92,7 +93,7 @@ The two can be combined ("dynamic urethrography"). A RUG can fill the posterior 
 
 Location by cause:
 - **Infection (STD), most often chronic gonococcal urethritis:** the **bulbous urethra**. Chronic infection can lead to a **periurethral abscess** and a **urethroperineal fistula**.
-- **Straddle injury:** also the **bulbous urethra**, where it gets crushed against the bottom of the pubic symphysis.
+- **Straddle injury:** also the **bulbous urethra**, where it gets crushed against the bottom of the pubic symphysis. The most common external cause of traumatic stricture; gonococcal strictures favor the **distal** bulbous urethra *(CTC p. 396)*.
 - **Iatrogenic (Foley catheter):** the **penile urethra at the penoscrotal junction**.
 
 > [!figure] Figure 26.2
@@ -139,6 +140,8 @@ There are **five types** (Goldman classification). **Type III is the most common
 | IV | Bladder base injury extending into the prostatic urethra | Posterior | Extravasation at the bladder neck |
 | V | Isolated anterior (bulbous) urethral tear | Anterior | Contrast in the perineum; straddle injury |
 
+- Types II and III show extraperitoneal contrast; types II–IV are associated with later incontinence *(CTC p. 395)*.
+
 > [!figure|panels] Figure 26.4
 > ![[CR p277 fig2.jpg|520]] ![[CR p277 fig1.jpg|520]]
 >
@@ -154,7 +157,7 @@ There are **five types** (Goldman classification). **Type III is the most common
 
 - **Condyloma acuminatum:** **multiple small filling defects** on a RUG. Instrumentation (including RUG) is actually discouraged because it can seed the virus up the urethra.
 - **Urethrorectal fistula:** after prostate radiation, classically **brachytherapy** (~1%).
-- **Pancreas transplant drained into the bladder** (older technique): pancreatic enzymes can injure the urethra.
+- **Pancreas transplant drained into the bladder** (older technique): pancreatic enzymes can injure the urethra (extravasation in ~5%, CTC p. 397).
 - **Male urethral diverticulum:** almost always from a **long-term Foley**.
 
 ### Urethral cancer
@@ -172,7 +175,7 @@ Rare in men. The histology depends on the segment and its lining:
 > **Cancer in a urethral diverticulum = adenocarcinoma.** This holds in men and women.
 
 ### For comparison, the female urethral diverticulum
-Much more common than in men, from **repeated infection of the periurethral glands** ("recurrent UTIs"). Classic triad: dribbling, dysuria, dyspareunia; it often coexists with stress incontinence (~60%). Most are in the **mid-urethra, posterolateral wall**, and wrap around the urethra in a **"saddlebag"** shape. Best shown on **sagittal or axial T2 MRI**. Stones and cancer (mostly adenocarcinoma) can form inside.
+Much more common than in men, from **repeated infection of the periurethral glands** ("recurrent UTIs"). Classic triad: dribbling, dysuria, dyspareunia; it often coexists with stress incontinence (~60%). Most are in the **mid-urethra, posterolateral wall**, and wrap around the urethra in a **"saddlebag"** shape. Best shown on **sagittal or axial T2 MRI**. Stones and cancer (mostly adenocarcinoma, ~60%, CTC p. 397) can form inside.
 
 > [!figure] Figure 26.6
 > ![[CTC1 p397 d1 crop.jpg|520]]
@@ -195,7 +198,7 @@ In cross section the penis has three erectile bodies: two dorsal **corpora caver
 ### Peyronie disease
 An acquired **plaque in the tunica albuginea** (and corpus cavernosum) that bends and shortens the penis and can cause sexual dysfunction. The cause is unclear: possibly an abnormal response to repeated microtrauma, collagen vascular disease, or age.
 
-- **Acute phase** (12–18 months): painful, sometimes painful erections.
+- **Acute phase** (12–18 months): pain, sometimes with flaccidity during intercourse.
 - **Chronic phase:** a fixed deformity, most often **dorsal curvature (77%)**, then lateral (20%), usually in the **distal third**.
 - **Surgery** is for severe bending or shortening and is put off until the chronic phase so the fibrosis doesn't come back.
 
@@ -239,6 +242,24 @@ Rare. **Squamous cell carcinoma is >95%** of primary penile cancers, usually on 
 - **Buck's fascia** is the barrier against invasion of the corpora and blood-borne spread.
 - Staging is by **TNM** (most often) or the **Jackson** system. The key questions are **invasion of the shaft or corpora** and **lymph node metastases**.
 - Low-stage (I/II) disease is usually curable with local excision, with or without partial penectomy. High-stage disease is often palliated.
+
+## Core Review points
+
+### Anatomy on RUG
+- Glands of Littré fill on the dorsal anterior urethra (always abnormal); Cowper duct filling ventrally at the bulbomembranous junction is normal ([[GU - Male genitourinary system - Questions#Question 1|CR Q 1]]).
+- A "cone" well below the inferior obturator line signals a stricture mimicking the bulbar cone ([[GU - Male genitourinary system - Questions#Question 4|CR Q 4]]) ([[GU - Male genitourinary system - Questions#Question 5|CR Q 5]]).
+- Normal posterior urethra is narrower; poor filling from sphincter spasm yields to slow steady injection. Prior Chlamydia → multiple bulbar strictures ([[GU - Male genitourinary system - Questions#Question 6|CR Q 6]]).
+
+### Trauma
+- Type II: prostatic urethra avulsed from membranous segment with UG diaphragm intact ([[GU - Male genitourinary system - Questions#Question 2|CR Q 2]]).
+- Complete blunt anterior disruption → suprapubic tube, delayed repair; penetrating → often primary repair ([[GU - Male genitourinary system - Questions#Question 3|CR Q 3]]).
+
+### Penis and perineum
+- Buschke-Löwenstein: giant HPV condylomata, locally aggressive, linked to squamous cell carcinoma ([[GU - Male genitourinary system - Questions#Question 7|CR Q 7]]).
+- Penile calcification: Peyronie plaque most likely; DDx dorsal artery calcification (diabetes), urethral stone ([[GU - Male genitourinary system - Questions#Question 8|CR Q 8]]).
+
+### From other banks
+- Watering-can perineum: multiple urethroperineal fistulas from a chronic infectious stricture, classically gonorrhea or TB ([[GU - Female genitourinary system - Questions#Question 1|CR Q 1]])
 
 ---
 

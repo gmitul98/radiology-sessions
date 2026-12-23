@@ -51,7 +51,7 @@ cssclasses: [textbook, sys-peds]
 ### Why children's bones are different
 Pediatric bone is more elastic than adult bone, so it tends to **bend rather than break**: buckle (torus) fractures, greenstick fractures, and plastic bowing deformities. Children also heal fast and often remodel completely, with no trace of the old fracture.
 
-**Dating a fracture.** Periosteal reaction appears in **under a week (about 7–10 days)** and healing is usually complete by about **12 weeks**. The exceptions are **metaphyseal, skull, and costochondral junction fractures**, which often heal without periosteal reaction. If the first film is equivocal, a **repeat radiograph in 7–10 days** will show the periosteal reaction.
+**Dating a fracture.** Periosteal reaction appears early (Core Radiology: **under 1 week**; usually visible by **7–10 days**) and healing is usually complete by about **12 weeks**. The exceptions are **metaphyseal, skull, and costochondral junction fractures**, which often heal without periosteal reaction. If the first film is equivocal, a **repeat radiograph in 7–10 days** will show the periosteal reaction.
 
 ### The physis
 The physis (growth plate) has four histologic zones of cartilage. The zone next to the metaphysis is the **zone of provisional calcification (ZPC)**: its chondrocytes prepare matrix for calcification and then die, and new bone is laid down on that scaffold. This is where longitudinal growth happens, and it is the zone that fails in rickets.
@@ -138,7 +138,7 @@ A **bony bridge across the physis** is the late result of physeal injury and cau
 > Growth arrest shows as a **physeal bar**. "Bony bridge across the physis" is the buzzword for an old **Salter-Harris V** crush.
 
 ### Buckle (torus) fracture
-A buckle fracture is unique to children: the cortex **buckles** without a true break. It is often subtle. **Any focal cortical bump or angle in a child should be treated as a buckle fracture**. The distal radius is the classic site.
+A buckle fracture is unique to children: the cortex **buckles** without a true break. It is often subtle. **Any focal cortical bump or angle in a child should raise concern for a buckle fracture**. The distal radius is the classic site.
 
 > [!figure] Figure 139.9
 > ![[CR p1163 fig1.jpg|520]]
@@ -147,6 +147,8 @@ A buckle fracture is unique to children: the cortex **buckles** without a true b
 
 ### Toddler's fracture
 A **nondisplaced oblique or spiral fracture of the distal tibial shaft/metadiaphysis** from a twisting force, in a child who is just learning to walk (typically **9 months to 3 years**). It is often clinically hard to pin down, and **oblique views significantly increase sensitivity**. Variants are subtle fractures of the **cuboid and calcaneus**, which appear as faint sclerotic bands.
+
+*CTC describes the toddler's fracture as an oblique midshaft tibial fracture and says a spiral one should prompt a query for NAT (CTC p. 238); Core Radiology accepts oblique or spiral.*
 
 > [!figure] Figure 139.10
 > ![[CR p1163 fig2.jpg|520]]
@@ -531,7 +533,7 @@ Hindfoot valgus. Congenital flat feet are **flexible** (more common; improves on
 An abnormal fibrous, cartilaginous, or osseous connection between two tarsal bones. It presents as foot pain (and peroneal spastic flat foot) as the coalition ossifies in late childhood/adolescence. The two main types make up ~90%, are about equally common, and are bilateral about half the time. Fibrous/cartilaginous coalitions are more common than osseous.
 
 - **Talocalcaneal**, at the **middle facet** (sustentaculum tali): **continuous C sign** on the lateral view, absent middle facet, and a **talar beak** (dorsal spur on the talar head, about 25%). Best on coronal CT.
-- **Calcaneonavicular:** **anteater sign**, an elongated anterior process of the calcaneus reaching the navicular. Best on the **oblique** view.
+- **Calcaneonavicular** (at the anterior facet, *CTC p. 249*): **anteater sign**, an elongated anterior process of the calcaneus reaching the navicular. Best on the **oblique** view.
 
 > [!figure] Figure 139.34
 > ![[CTC1 p249 d1 crop.jpg|520]]
@@ -576,7 +578,7 @@ Literally a "congenital, plantar-flexed, inward-turned foot." More common in **b
 *Core Rad pp. 1170–1172 · CTC pp. 241, 243 (Vol 1), 77, 120 (Vol 2)*
 
 ### Osteomyelitis
-Childhood osteomyelitis is usually **hematogenous** (adults: usually direct spread from an ulcer). It seeds the **metaphysis**, the fastest-growing and best-perfused part of the bone, most often in the femur and tibia. **S. aureus** is the main organism; **Salmonella** is the classic answer in **sickle cell disease**. About 30% of cases are under 2 years old.
+Childhood osteomyelitis is usually **hematogenous** (adults: usually direct spread from an ulcer). It seeds the **metaphysis**, the fastest-growing and best-perfused part of the bone, most often in the femur and tibia. About **75%** involve long-bone metaphyses, the **femur** most often *(CTC p. 243)*. **S. aureus** is the main organism; **Salmonella** is the classic answer in **sickle cell disease**. About 30% of cases are under 2 years old.
 
 **Where it can spread depends on age:**
 - **Infants (under ~18 months):** transphyseal vessels cross from the metaphysis into the epiphysis, so infection reaches the **epiphysis and joint** (septic arthritis).
@@ -763,6 +765,7 @@ Short stature with normal intelligence.
 A spectrum of **type I collagen** defects. Type I is mildest; **type II is lethal** in the perinatal period; the rest range from moderate to severe.
 - Clinical: **blue sclera** (a faint blue tinge can be normal in infants), hearing loss (otosclerosis), dentinogenesis imperfecta.
 - Imaging: **osteopenia**, **multiple fractures** (ribs, which can look like an accordion; vertebrae; long bones), often with exuberant callus, **bowed long bones**, **wormian bones**, flattened or beaked vertebrae.
+- Classic trick: a **fibula longer than the tibia** *(CTC p. 246)*.
 - **OI is the only one of OI / rickets / abuse that causes antenatal fractures** (see the NAT table in section 4).
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -1114,6 +1117,46 @@ Absent or hypoplastic radius (usually with an absent thumb). DDx: **VACTERL, Hol
 ### Caudal regression and scoliosis
 - **Caudal regression:** sacral and/or coccygeal agenesis; associated with **maternal diabetes**, VACTERL, and Currarino triad.
 - **Scoliosis:** usually **idiopathic in adolescent girls**; also from vertebral segmentation anomalies and NF1.
+
+## Core Review points
+
+### Trauma and NAT
+- Transverse growth (recovery) lines: thin sclerotic bands farther into the metaphysis, from prior illness; not lead. ([[Peds - Pediatric musculoskeletal - Questions#Question 1|CR Q 1]])
+- Lateral condyle fracture: ages 5–10, usually Salter-Harris IV. ([[Peds - Pediatric musculoskeletal - Questions#Question 12|CR Q 12]])
+- Capitellar OCD: throwers aged 12–17; more common with chronic radial head subluxation. ([[Peds - Pediatric musculoskeletal - Questions#Question 23|CR Q 23]])
+- Unstable OCD on MRI: fluid line, cyst or articular defect ≥5 mm. ([[Peds - Pediatric musculoskeletal - Questions#Question 24|CR Q 24]])
+- CML mechanism is shearing from to-and-fro shaking. ([[Peds - Pediatric musculoskeletal - Questions#Question 28|CR Q 28]])
+
+### Hip, foot, and limb
+- DDH: ultrasound up to ~4 months, delayed to 4–6 weeks of age to avoid physiologic laxity. ([[Peds - Pediatric musculoskeletal - Questions#Question 36|CR Q 36]])
+- DDH risk factors also include torticollis and foot deformity. ([[Peds - Pediatric musculoskeletal - Questions#Question 38|CR Q 38]])
+- PFFD associations: coxa vara, absent cruciate ligaments, acetabular dysplasia. ([[Peds - Pediatric musculoskeletal - Questions#Question 44|CR Q 44]])
+- Idiopathic chondrolysis: progressive cartilage loss and stiffness in a teen's hip, no systemic or lab signs. ([[Peds - Pediatric musculoskeletal - Questions#Question 15|CR Q 15]])
+- Blount: metaphyseal–diaphyseal angle >11°; MRI may show medial meniscal hypertrophy. ([[Peds - Pediatric musculoskeletal - Questions#Question 14|CR Q 14]])
+- Radial dysplasia: thumb hypoplastic or absent; bilateral in ~50%. ([[Peds - Pediatric musculoskeletal - Questions#Question 31|CR Q 31]])
+- Macrodystrophia lipomatosa: fibrofatty nerve enlargement with soft-tissue and bony overgrowth (macrodactyly). ([[Peds - Pediatric musculoskeletal - Questions#Question 19|CR Q 19]])
+
+### Infection and inflammation
+- Kingella kingae: under age 4, epiphyseal cartilage involvement, milder marrow and soft-tissue reaction. ([[Peds - Pediatric musculoskeletal - Questions#Question 9|CR Q 9]])
+- CRMO associations: psoriasis, pyoderma gangrenosum, inflammatory bowel disease, vasculitides. ([[Peds - Pediatric musculoskeletal - Questions#Question 18|CR Q 18]])
+- JIA: MRI finds about twice as many erosions as radiographs or ultrasound. ([[Peds - Pediatric musculoskeletal - Questions#Question 64|CR Q 64]])
+
+### Dysplasias and spine
+- OI type III: most severe type surviving childhood. ([[Peds - Pediatric musculoskeletal - Questions#Question 2|CR Q 2]])
+- Bisphosphonate-treated OI: dense metaphyseal lines and bone-in-bone. ([[Peds - Pediatric musculoskeletal - Questions#Question 49|CR Q 49]])
+- Thanatophoric dysplasia: megalencephaly besides cloverleaf skull. ([[Peds - Pediatric musculoskeletal - Questions#Question 21|CR Q 21]])
+- Klippel-Feil: female predilection; triad of short neck, low hairline, limited motion. ([[Peds - Pediatric musculoskeletal - Questions#Question 59|CR Q 59]])
+- Ehlers-Danlos: joint hypermobility with recurrent dislocations. ([[Peds - Pediatric musculoskeletal - Questions#Question 63|CR Q 63]])
+- Scoliosis is idiopathic in ~85%. ([[Peds - Pediatric musculoskeletal - Questions#Question 3|CR Q 3]])
+- Structural scoliosis: vertebral wedging and rotation, not corrected on side bending. ([[Peds - Pediatric musculoskeletal - Questions#Question 40|CR Q 40]])
+- Adolescent idiopathic scoliosis: observe <20°, brace 20–45°, surgery >45°. ([[Peds - Pediatric musculoskeletal - Questions#Question 41|CR Q 41]])
+
+### Tumors
+- Osteosarcoma: image the whole bone, joint to joint, for skip metastases. ([[Peds - Pediatric musculoskeletal - Questions#Question 34|CR Q 34]])
+- Osteosarcoma relapse is mostly pulmonary (~90%), usually within 2–3 years. ([[Peds - Pediatric musculoskeletal - Questions#Question 35|CR Q 35]])
+- Chondroblastoma: well-defined lytic epiphyseal lesion with thin sclerotic rim; curettage and grafting. ([[Peds - Pediatric musculoskeletal - Questions#Question 51|CR Q 51]])
+- Osteoblastoma: expansile lytic/sclerotic lesion of the posterior elements; painful scoliosis. ([[Peds - Pediatric musculoskeletal - Questions#Question 61|CR Q 61]])
+- LCH: diabetes insipidus is the most common CNS manifestation; vertebra plana isn't pathognomonic. ([[Peds - Pediatric musculoskeletal - Questions#Question 65|CR Q 65]])
 
 ---
 

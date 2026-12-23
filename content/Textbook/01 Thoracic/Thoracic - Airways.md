@@ -59,6 +59,7 @@ A multisystem disease of **recurrent cartilage inflammation**: nose, ears, joint
 - CT: **smooth thickening of the tracheal and bronchial walls that spares the posterior membrane**.
 - The wall is often **denser than normal**, from subtle increased attenuation to frank calcification.
 - **Tracheomalacia** (expiratory collapse) is common.
+- *Books differ: CTC lists relapsing polychondritis as **non-calcified** diffuse anterior/lateral thickening (CTC p. 93); Core Radiology allows increased density or calcification.*
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Recurrent pneumonia is the most common cause of death** in relapsing polychondritis. Look for ear or nose cartilage inflammation (cauliflower ear, saddle nose).
@@ -81,6 +82,7 @@ Airway TB occurs in a sizable minority of patients with pulmonary TB, usually in
 
 ### Amyloidosis
 **Submucosal amyloid deposits** cause **irregular narrowing** that may be **calcified**, and can be mass-like or segmental. Tracheal amyloid is very rare. **The posterior membrane is not spared.**
+- Usually limited to the **trachea and main bronchi**; irregular focal or short-segment thickening *(CTC pp. 93–94)*.
 
 > [!figure] Figure 9.3
 > ![[CR p84 fig2.jpg|520]]
@@ -88,7 +90,7 @@ Airway TB occurs in a sizable minority of patients with pulmonary TB, usually in
 > Tracheal amyloid: axial CT images show nodular and irregular thickening of the trachea (arrows), including the posterior wall. The pattern is not specific; the differential includes sarcoidosis, multifocal adenoid cystic carcinoma, and tracheal metastases. <span class="fig-src">Core Radiology, p. 84</span>
 
 ### Granulomatosis with polyangiitis (GPA, Wegener)
-Large airway disease occurs in about **20%** of GPA patients, most often as **subglottic stenosis with circumferential mucosal thickening**. **Posterior membrane not spared; no calcification.** CTC: c-ANCA positive.
+Large airway disease occurs in about **20%** of GPA patients, most often as **subglottic stenosis with circumferential mucosal thickening**. **Posterior membrane not spared; no calcification.** CTC: c-ANCA positive; thickening may be focal or long-segment, and the subglottis is the most common site *(CTC pp. 93–94)*.
 
 ### Sarcoidosis
 Tracheal sarcoid is rare and usually seen in advanced disease. Appearance ranges from smooth stenosis to nodular or mass-like thickening. **Posterior membrane not spared.** Look for the nodes and perilymphatic nodules that give it away.
@@ -97,9 +99,9 @@ Tracheal sarcoid is rare and usually seen in advanced disease. Appearance ranges
 
 | | Posterior membrane | Calcification | Where / clue |
 | --- | --- | --- | --- |
-| **Relapsing polychondritis** | **Spared** | Dense wall, may calcify | Larynx/subglottis; ear and nose cartilage; malacia |
+| **Relapsing polychondritis** | **Spared** | Dense wall, may calcify (CTC: none) | Larynx/subglottis; ear and nose cartilage; malacia |
 | **TPO (TBO)** | **Spared** | **Calcified nodules** | Older men; nodular |
-| **Amyloidosis** | Involved | **Common** | Irregular, focal or segmental |
+| **Amyloidosis** | Involved | **May calcify** | Irregular, focal or segmental |
 | **GPA** | Involved | **None** | **Subglottic**, circumferential; c-ANCA |
 | **Tuberculosis** | Involved | — | Distal trachea/proximal bronchi, long smooth segment |
 | **Sarcoidosis** | Involved | — | Nodes, perilymphatic nodules |
@@ -156,9 +158,9 @@ Tracheal sarcoid is rare and usually seen in advanced disease. Appearance ranges
 > Bronchiectasis from cystic fibrosis with superimposed pneumonia: radiograph (left image) shows upper-lobe bronchiectasis with a focal left upper lobe opacity (yellow arrow). CT (right image) confirms bronchiectasis (red arrows) and left upper lobe consolidation (yellow arrow), representing pneumonia. <span class="fig-src">Core Radiology, p. 86</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Cystic fibrosis = upper-lobe bronchiectasis** (cylindrical progressing to varicose), hyperinflation, mucus plugging (finger-in-glove), and eventually pulmonary hypertension. Recurrent infection does the real damage.
+> **Cystic fibrosis = upper-lobe bronchiectasis** (cylindrical progressing to varicose; lower lobes relatively spared), hyperinflation, mucus plugging (finger-in-glove), and eventually pulmonary hypertension. Recurrent infection does the real damage.
 
-**Primary ciliary dyskinesia.** Cilia don't beat, so secretions aren't cleared: **lower-lobe bronchiectasis**, chronic sinusitis from early childhood, mastoid effusions with conductive hearing loss, and infertility.
+**Primary ciliary dyskinesia.** Cilia don't beat, so secretions aren't cleared: **lower-lobe bronchiectasis**, chronic sinusitis from early childhood, mastoid effusions with conductive hearing loss, and infertility (immotile sperm in men; ectopic pregnancy risk in women *(CTC p. 96)*).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Only about 50% of primary ciliary dyskinesia patients have Kartagener syndrome** (situs inversus + sinusitis + bronchiectasis).
@@ -227,6 +229,7 @@ Primary tumors of the trachea and central bronchi are rare. **In adults the larg
 A relatively **low-grade** malignancy, usually in patients in their **40s** (a decade or two younger than SCC patients), and **not linked to smoking**.
 - Spreads **submucosally and perineurally**, sometimes over a long tracheal segment, which makes resection hard.
 - CT: a **submucosal mass infiltrating the tracheal wall and mediastinal fat**, or **circumferential thickening** causing stenosis. The overlying mucosa is often intact.
+- CTC: prefers the **upper trachea, posterolateral wall**; about **20×** more likely than carcinoid to arise in the trachea; also found in **main or lobar bronchi**; appearance varies (thickening, mass, or nodule) *(CTC p. 95)*.
 
 > [!figure] Figure 9.10
 > ![[CR p88 fig1.jpg|520]]
@@ -238,6 +241,10 @@ A relatively **low-grade** malignancy, usually in patients in their **40s** (a d
 
 ### Carcinoid
 **Almost always distal to the carina.** CT shows an **endoluminal bronchial mass** that may calcify and often **enhances avidly**, and the extraluminal component is often bigger than the endobronchial part ("iceberg"). The differential for an enhancing endobronchial mass includes **mucoepidermoid carcinoma** and rare lesions like hemangioma and glomus tumor. (Carcinoid is covered in depth in the lung cancer note.)
+- **Tracheal carcinoid is very rare (<1%)**; usually central endobronchial. Slow-growing, locally invasive; nodal mets only ~10% *(CTC p. 95)*.
+- **Typical vs atypical:** typical = <3 cm, central, intraluminal, calcified in ~30%, patients ~50s; atypical = >3 cm, peripheral beyond segmental bronchi, ~60s, smoking-associated. Both enhance *(CTC p. 94)*.
+- **Octreotide scan** localizes carcinoid. Carcinoid syndrome from bronchial carcinoid damages **left-sided valves** (mitral, aortic), unlike GI carcinoid (right-sided) *(CTC p. 95)*.
+- Trivia: bronchial carcinoid metastasizes to the **uveal tract**; GI carcinoid to the **extraocular muscles** *(CTC p. 94)*.
 
 > [!figure] Figure 9.11
 > ![[CR p88 fig2.jpg|520]]
@@ -273,7 +280,7 @@ The most common primaries to metastasize to the central airways are **breast, re
 
 | | SCC | Adenoid cystic | Carcinoid | Mucoepidermoid |
 | --- | --- | --- | --- | --- |
-| Age | Older (60s) | **40s** | Younger to middle age | **Youngest** |
+| Age | Older (60s) | **40s** | Middle age (typical ~50s) | **Youngest** |
 | Smoking | **Yes** | No | No | No |
 | Location | Trachea (lower), proximal bronchi | Trachea (upper), main bronchi | **Beyond the carina** | Bronchi |
 | Look | Polypoid intraluminal mass | **Submucosal**, circumferential, long segment | Enhancing endobronchial mass, ± calcium, iceberg | Round endobronchial mass, like carcinoid |
@@ -303,7 +310,8 @@ Until disease is severe the radiograph shows only indirect signs, and bad COPD c
 > Enlarged retrosternal air space (double arrow) on the lateral radiograph in emphysema. <span class="fig-src">Crack the Core, p. 77</span>
 
 ### Saber-sheath trachea
-**Coronal tracheal diameter less than two-thirds of the sagittal diameter**, narrowing the intrathoracic trachea side to side while sparing the extrathoracic part. Main bronchi and wall thickness are normal.
+**Coronal tracheal diameter less than two-thirds of the sagittal diameter** (considered pathognomonic for COPD), narrowing the intrathoracic trachea side to side while sparing the extrathoracic part. Main bronchi and wall thickness are normal.
+- COPD is a spirometric diagnosis; not every COPD patient has much emphysema. **Lung volume reduction surgery** is an option in severe emphysema *(CTC p. 77)*.
 
 > [!figure] Figure 9.15
 > ![[CTC1 p77 d3.jpg|520]]
@@ -314,7 +322,7 @@ Until disease is severe the radiograph shows only indirect signs, and bad COPD c
 > **"Saber-sheath trachea" → COPD.** Another COPD pearl: a **main PA larger than the aorta (PA:A > 1)** predicts worse outcomes from pulmonary hypertension.
 
 ### Centrilobular emphysema
-**Smoking-related, upper-lobe predominant**, centered in the **middle of the secondary pulmonary lobule** (like RB-ILD, another smoking disease). Lucencies often have a **central dot** (the centrilobular artery). All the smoking-related lung diseases (RB, RB-ILD, DIP, PLCH, emphysema) may lie on one spectrum of macrophage-driven inflammation.
+**Smoking-related, upper-lobe predominant**, centered in the **middle of the secondary pulmonary lobule** (like RB-ILD, another smoking disease). Lucencies often have a **central dot** (the centrilobular artery). CTC: **by far the most common type**, frequent in asymptomatic elderly; "central dot sign" is the buzzword *(CTC p. 78)*. All the smoking-related lung diseases (RB, RB-ILD, DIP, PLCH, emphysema) may lie on one spectrum of macrophage-driven inflammation.
 
 > [!figure] Figure 9.16
 > ![[CR p90 fig1.jpg|520]]
@@ -322,10 +330,10 @@ Until disease is severe the radiograph shows only indirect signs, and bad COPD c
 > Centrilobular and paraseptal emphysema: coronal (left image) and axial (right image) CT show upper-lobe predominant centrilobular emphysema (yellow arrows) and anteromedial subpleural paraseptal emphysema (blue arrows). <span class="fig-src">Core Radiology, p. 90</span>
 
 ### Paraseptal emphysema
-Usually seen **with other types** and usually smoking related. It is **subpleural**, along the septa, and **can cause pneumothorax**.
+Usually seen **with other types** and usually smoking related. It is **subpleural**, along the septa, and **can cause pneumothorax**. CTC: lucencies up to **10 mm**, fewer than 3 layers thick (thicker stacks = honeycombing) *(CTC p. 78)*.
 
 ### Panacinar (panlobular) emphysema
-Destroys the **whole acinus diffusely**, **worst at the lung bases**. **Alpha-1 antitrypsin deficiency is the main cause.**
+Destroys the **whole acinus diffusely**, **worst at the lung bases**. **Alpha-1 antitrypsin deficiency is the main cause.** CTC: presents in the 60s–70s, or the 30s in smokers; **IV Ritalin** abuse gives the same lower-lobe pattern, usually shown on a coronal CT *(CTC p. 78)*.
 
 > [!figure] Figure 9.17
 > ![[CR p91 fig1.jpg|520]]
@@ -344,13 +352,15 @@ The full centrilobular / panlobular / paraseptal / cyst comparison table is in t
 
 Core Radiology covers small-airway patterns (tree-in-bud, mosaic attenuation) in Patterns of lung disease; CTC groups them with the airways. The essentials:
 - **Bronchiolitis** is small-airway inflammation: infectious (viral, kids) or inflammatory (RB-ILD in smokers, asthma).
-- **Air trapping** (lobules that stay lucent on expiration) can only be called on an **expiratory** scan. Think **bronchiolitis obliterans after lung transplant** or **asthma/bronchiolitis**.
+- **Air trapping** (lobules that stay lucent on expiration) can only be called on an **expiratory** scan (hypoperfusion from pulmonary hypertension can mimic it on inspiration). Think **bronchiolitis obliterans after lung transplant** or **asthma/bronchiolitis**.
 - **Tree-in-bud** = dilated, impacted centrilobular airways **5–10 mm from the pleura**; usually infection.
 - **Follicular bronchiolitis:** lymphoid hyperplasia in **RA and Sjögren**; centrilobular ground glass nodules with some bronchial dilation, lower lobes.
+- **RB-ILD** (smokers) and **subacute hypersensitivity pneumonitis** also give centrilobular ground-glass nodules; RB-ILD is upper-lobe predominant *(CTC p. 97)*.
 - **Constrictive bronchiolitis:** granulation tissue plugs the bronchioles after viral illness, transplant, drugs, or inhalation injury; also seen with **DIPNECH**. **Air trapping** on expiration. It underlies **Swyer-James** hyperlucent lung.
 
 > [!pearl] Pearl · Crack the Core
 > **Aspiration location depends on position:** supine → **posterior segments of the upper lobes and superior segments of the lower lobes**; upright → **basal lower lobes**, favoring the right. Gastric acid (Mendelson) can look like edema; water or neutralized contents gives a fleeting opacity that clears in hours.
+> - Aspirated **mouth flora** → true pneumonia; infection is the most common complication (parapneumonic effusion, empyema, bronchopleural fistula). Aspirated **mineral oil** → **lipoid pneumonia** with low (fat) attenuation *(CTC p. 97)*.
 
 <div class="tbl-cap"><b>Table 9.4</b></div>
 

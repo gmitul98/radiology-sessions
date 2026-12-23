@@ -62,6 +62,8 @@ This map shows where each named injury happens.
 ### The carpal bones and Gilula's arcs
 Proximal row: **scaphoid, lunate, triquetrum, pisiform**. Distal row: **trapezium, trapezoid, capitate, hamate** (with its hook). The radius has a scaphoid fossa and a lunate fossa.
 
+- **True lateral check:** the volar cortex of the pisiform projects midway between the volar cortices of the scaphoid and the capitate. A true lateral is needed before judging carpal alignment or radial tilt. *(CTC p. 13)*
+
 **The three arcs of Gilula** trace the proximal surface of the proximal row, the distal surface of the proximal row, and the proximal surface of the capitate and hamate. **They should be smooth and continuous; a step-off means a ligament injury or fracture.**
 
 > [!figure] Figure 132.2
@@ -117,6 +119,9 @@ Use the **lateral view** and follow the radius, lunate, and capitate.
 > [!pearl] Pearl · Crack the Core
 > **Carpal instability is a spectrum of increasing severity:** scapholunate dissociation → perilunate dislocation → midcarpal dislocation (both lunate and capitate out of line with the radius) → **lunate dislocation (most severe)**. Perilunate dislocations come with a **scaphoid fracture about 60%** of the time.
 
+- **Midcarpal dislocation:** goes with **lunotriquetral (triquetrolunate) ligament disruption** and a **triquetral fracture**. *(CTC p. 17)*
+- **Lunate dislocation:** the lunate moves while the rest stay in place; involves injury to the **dorsal radiolunate ligament**. *(CTC p. 17)*
+
 > [!figure] Figure 132.6
 > ![[CTC2 p17 d1.jpg|520]]
 >
@@ -141,6 +146,7 @@ The scapholunate ligament is injured by a **fall on an outstretched hand**. It i
 
 - **Terry Thomas sign:** a **widened scapholunate gap** (more than ~3 mm).
 - With the ligament gone, the lunate is pulled into **DISI**.
+- Mirror image: in the **lunotriquetral** ligament the **volar** band is the strongest part (SL = dorsal band). *(CTC p. 14)*
 - A **clenched-fist view** can widen the gap and bring it out.
 
 > [!figure] Figure 132.8
@@ -204,6 +210,9 @@ The scaphoid is mostly covered in cartilage, so its blood enters **distally and 
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Preiser disease** is atraumatic AVN of the scaphoid.
+
+- About **80%** of the scaphoid surface is articular cartilage, which is why vessels can only enter distally (dorsal carpal branch of the radial artery). *(CTC p. 14)*
+- **Humpback deformity** can progress to collapse and nonunion and is associated with **DISI**. *(CTC p. 14)*
 
 ---
 
@@ -278,6 +287,9 @@ There are **six dorsal extensor compartments**, numbered radial to ulnar:
 
 ### De Quervain tenosynovitis
 Tenosynovitis of the **first compartment (APL and EPB)** from repetitive use. The classic patient is a **new mother lifting a baby**. Finkelstein test: pain on ulnar deviation. Imaging shows fluid and edema around the first compartment.
+- Nicknames: **"washer woman's sprain," "mommy thumb."** Finkelstein pain is on **passive** ulnar deviation. *(CTC p. 24)*
+- Ultrasound: fluid in the first compartment sheath; MRI: high T2 signal in the sheath. *(CTC p. 24)*
+- **Prognosis trivia:** an intratendinous septum may separate EPB from APL; when the septum is **absent**, conservative treatment almost always works. *(CTC p. 24)*
 
 > [!figure] Figure 132.19
 > ![[CR p1075 fig2.jpg|520]]
@@ -295,6 +307,8 @@ Tenosynovitis of the **first compartment (APL and EPB)** from repetitive use. Th
 
 ### Tenosynovitis patterns (CTC)
 - **Diffuse:** rheumatoid arthritis; TB or nontuberculous mycobacteria (exuberant, with **rice bodies**, in immunocompromised patients; *M. marinum* in fishermen).
+  - Mycobacterial tenosynovitis favors the hand and wrist and **spares the muscles**; rice bodies = discrete filling defects in the fluid-filled sheath. *M. marinum* = direct inoculation in a **fisherman or sushi chef**. *(CTC p. 24)*
+  - RA: multiple flexor tendons involved; tenosynovitis can precede bone findings. *(CTC p. 24)*
 - **Focal:** overuse, or penetrating infection. **Infectious flexor tenosynovitis is a surgical emergency**, because it spreads fast and the pressure can kill the tendon.
 - **Isolated ECU tenosynovitis** can be an early sign of RA, before erosions.
 
@@ -304,7 +318,7 @@ Tenosynovitis of the **first compartment (APL and EPB)** from repetitive use. Th
 *CTC pp. 22–23*
 
 ### What's in the carpal tunnel
-The tunnel is bounded by the pisiform, scaphoid tubercle, hook of hamate, and trapezium, roofed by the transverse carpal ligament. **It contains 10 structures: 4 FDS tendons, 4 FDP tendons, FPL, and the median nerve.**
+The tunnel is bounded by the pisiform, scaphoid tubercle, hook of hamate, and trapezium, roofed by the transverse carpal ligament. It lies deep to the palmaris longus *(CTC p. 22)*. **It contains 10 structures: 4 FDS tendons, 4 FDP tendons, FPL, and the median nerve.**
 
 **Not in the tunnel:** flexor carpi radialis (in its own split in the ligament), flexor carpi ulnaris, palmaris longus, flexor pollicis brevis.
 
@@ -351,6 +365,7 @@ The **TFCC** stabilizes and cushions the **distal radioulnar joint**. It is seve
 - **Ulnar side:** attaches to the **ulnar styloid** and the **fovea** (the dip at the base of the styloid).
 - Dorsal and volar edges: the **dorsal and volar radioulnar ligaments**.
 - **Ligamentum subcruentum:** normally bright tissue at the ulnar attachment. **Don't call it a tear.**
+- **The TFC proper (disc) is dark on every sequence**; intermediate signal at the ulnar attachment = loose connective tissue, at the radial attachment = hyaline cartilage. Both normal. *(CTC p. 19)*
 - **Meniscus homolog:** loose fibrovascular tissue; nothing to do with the knee meniscus and not usually assessed.
 
 > [!figure|panels] Figure 132.23
@@ -528,7 +543,28 @@ An **avulsion from the volar base of the middle phalanx** at the PIP, from **hyp
 > [!pearl|margin] Pearl · Crack the Core
 > **Trigger finger** is stenosing tenosynovitis of a flexor tendon sheath from overuse; it is usually shown on **ultrasound** as a thickened sheath.
 
+- Other classic site of stenosing tenosynovitis: the **FHL tendon at the ankle** in **os trigonum syndrome**. *(CTC p. 25)*
+- Distal radius fractures (Colles, Smith, Barton, chauffeur) and radial tilt: see [[MSK - Elbow and forearm]]. *(CTC p. 21)*
+
 ---
+
+## Core Review points
+
+### Anatomy and variants
+- **Most common carpal coalition: lunotriquetral.** ([[MSK - Wrist and hand - Questions#Question 1|CR Q 1]])
+- **Madelung deformity:** short distal radius with excess ulnar tilt of its articular surface; idiopathic, post-traumatic, Turner syndrome, HME. ([[MSK - Wrist and hand - Questions#Question 2|CR Q 2]])
+- **Lister's tubercle separates extensor compartments II and III.** ([[MSK - Wrist and hand - Questions#Question 3|CR Q 3]])
+
+### Carpal injuries
+- **Perilunate is the most common carpal dislocation; trans-scaphoid perilunate is the most common perilunate injury.** Lunate looks triangular on the PA in both. ([[MSK - Wrist and hand - Questions#Question 11|CR Q 11]])
+- **Lesser arc order:** scapholunate → lunocapitate (perilunate) → lunotriquetral (midcarpal) → lunate dislocation. ([[MSK - Wrist and hand - Questions#Question 13|CR Q 13]])
+
+### Hand
+- **Finger CMC dislocations are rare, usually ring/little finger, and almost always have a fracture; CT if suspected.** ([[MSK - Wrist and hand - Questions#Question 5|CR Q 5]])
+- **Small-finger mallet:** dorsal fragment retracted by extensor digiti minimi; DIP flexion from unopposed FDP. ([[MSK - Wrist and hand - Questions#Question 10|CR Q 10]])
+
+### From other banks
+- Subtle scaphoid cortical fracture: thin-section CT has the best spatial resolution ([[MSK - Atraumatic fractures - Questions#Question 1|CR Q 1]])
 
 ## 14. Practice cases
 > [!question]- After a FOOSH, the lateral wrist film shows the lunate sitting on the radius but the capitate displaced dorsally; there is also a scaphoid waist fracture.

@@ -30,6 +30,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#2. Discitis-osteomyelitis|2. Discitis-osteomyelitis]]
 > - [[#3. Epidural infection|3. Epidural infection]]
 > - [[#4. Tuberculosis and other mimics (CTC)|4. Tuberculosis and other mimics (CTC)]]
+> - [[#Core Review points|Core Review points]]
 > - [[#5. Practice cases|5. Practice cases]]
 
 ---
@@ -86,6 +87,7 @@ Four **compartments**, each of which can be the starting point and can spread to
   - **Edema across the disc space** in both vertebral bodies (nonspecific on its own)
   - Advanced cases: frank bone destruction
 - Radiographs are insensitive early: disc space narrowing and endplate irregularity come later.
+- Healing on MRI is judged by **return of normal fatty marrow** *(CTC p. 75)*.
 
 > [!figure] Figure 112.4
 > ![[CR p891 fig2.jpg|520]]
@@ -150,6 +152,7 @@ Less than 5% of TB patients have musculoskeletal involvement.
 - **Multilevel thoracic "skip" lesions.**
 - **Large paraspinal abscess**, buzzword **calcified psoas abscess**.
 - **Gibbus deformity:** a destructive focal kyphosis.
+- The disc is spared because *M. tuberculosis* lacks the proteolytic enzymes that break down disc; only about **10%** of Pott patients have active pulmonary TB *(Core Rad p. 893)*.
 
 > [!pitfall] Pitfall · Crack the Core
 > **TB = disc spared, multiple thoracic levels, big (calcified) paraspinal or psoas abscess, gibbus.** **Brucellosis** (unpasteurized milk) is the mimic that can also preserve the disc space.
@@ -169,6 +172,21 @@ Less than 5% of TB patients have musculoskeletal involvement.
 | Soft tissue | Phlegmon | **Large calcified abscess** | Debris, fluid | Soft tissue mass |
 | Posterior elements | Usually spared | Usually spared | **Involved** (facets) | **Pedicles involved** |
 | Patient | IV drug use, diabetes | Endemic area, immunosuppressed | **Paraplegic** (no sensation) | Known cancer |
+
+---
+
+## Core Review points
+
+### Mimics and variants
+- **Vacuum disc with intact, sclerotic endplates** = degeneration, not discitis ([[Spine - Spine infection - Questions#Question 1|CR Q 1]]).
+- **Intraosseous gas** away from the endplates, with abscesses = emphysematous osteomyelitis (anaerobes, gram-negatives) ([[Spine - Spine infection - Questions#Question 4|CR Q 4]]).
+- Lucency at a screw tip plus psoas thickening after fusion: **hardware infection**. Mild early postoperative disc/endplate enhancement can be normal ([[Spine - Spine infection - Questions#Question 3|CR Q 3]]).
+- **Septic facet:** usually hematogenous, **Staph aureus** ([[Spine - Spine infection - Questions#Question 6|CR Q 6]]).
+
+### Psoas, TB, emergencies
+- Psoas abscess → search for spine infection. Most common iliopsoas lesion overall is **hematoma** ([[Spine - Spine infection - Questions#Question 5|CR Q 5]]).
+- **TB** spreads under the anterior longitudinal ligament along anterior cortices; get spine MRI ([[Spine - Spine infection - Questions#Question 7|CR Q 7]]).
+- Epidural **abscess or hematoma** compressing the cord: **urgent neurosurgery** ([[Spine - Spine infection - Questions#Question 2|CR Q 2]]) ([[Spine - Spine infection - Questions#Question 8|CR Q 8]]).
 
 ---
 

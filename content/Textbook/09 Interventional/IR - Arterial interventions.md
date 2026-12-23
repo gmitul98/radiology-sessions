@@ -140,6 +140,7 @@ Crack the Core's splenic rules:
 - **Most cases come from the bronchial arteries** (~90%), which are systemic and at high pressure, rather than the low-pressure pulmonary arteries (most of the rest). Occasionally other systemic arteries feed it: **if bleeding continues after the bronchial and pulmonary arteries are checked, look at the subclavian, internal mammary, inferior phrenic, and celiac arteries.**
 - **Causes:** chronic inflammation enlarges the bronchial arteries. **In the US, cystic fibrosis and lung cancer are the most common causes; worldwide, TB and fungal infection.** Smoking and vasculitis are risk factors.
 - **Position the patient with the bleeding lung down**, which protects the good lung and improves oxygenation.
+- CTC uses **>300 mL** as massive and calls bronchial artery embolization **first-line** (pulmonologists favor bronchoscopy first) *(CTC p. 435)*.
 - **Bronchoscopy or CTA before the procedure** helps localize the bleeding side.
 
 ### Bronchial artery embolization
@@ -147,6 +148,8 @@ Crack the Core's splenic rules:
 - Unlike other bleeding, **active extravasation is often not seen**; the angiogram shows **enlarged, tortuous bronchial arteries**.
 - **Embolize with particles to near-stasis.** Before injecting particles, look for a rare **bronchial-to-pulmonary (left-to-right) shunt**, which could send particles to the brain.
 - **Coils are rarely used** because hemoptysis often rebleeds and coils block re-access.
+- Most bronchial arteries (~90%) project over the **left main bronchus lucency** at T5–T6; right intercostobronchial trunk + two left bronchials is the commonest pattern (~40%) *(CTC p. 435)*.
+- Adamkiewicz arises on the **left in ~70%**, usually T9–T12; it can rarely (~5%) come off on the right *(CTC pp. 303, 435)*.
 - **The feared complication is spinal cord infarction** from nontarget embolization of the **anterior spinal artery** or small branches from bronchial and intercostal arteries. **Document a full neurological exam before the procedure.**
 
 > [!figure] Figure 77.8
@@ -183,6 +186,8 @@ A **Rasmussen aneurysm** is a **pulmonary artery pseudoaneurysm** in a cavity fr
 
 ### Before pulmonary angiography
 - **Check the ECG for left bundle branch block.** A catheter in the right ventricle can cause a temporary **right** bundle branch block; on top of an LBBB that means **complete heart block**, which can be fatal. **Place a temporary pacer first if there is an LBBB.**
+- Classic catheter: the preshaped 7F **Grollman** pigtail, placed from the femoral vein, turned 180° in the RV and advanced into the outflow tract. **Never inject contrast through a Swan-Ganz catheter** (it ruptures at the hub) *(CTC p. 433)*.
+- **PE:** most get anticoagulation; **IVC filter** if anticoagulation is contraindicated; catheter-directed lysis, aspiration, fragmentation, or stenting is for **massive PE (with hypotension)** *(CTC p. 433)*.
 - Measure pressures before injecting. **Severe pulmonary hypertension (RV systolic >70 or end-diastolic >20 mmHg)** is a relative contraindication; if you must proceed, inject small amounts of low-osmolar contrast into the right or left PA, not the main PA.
 - **Normal right-sided pressures:** right atrium 0–8 mmHg; right ventricle 15–30 systolic / 0–8 diastolic; pulmonary artery 15–30 systolic / 3–12 diastolic.
 
@@ -191,9 +196,11 @@ A **Rasmussen aneurysm** is a **pulmonary artery pseudoaneurysm** in a cavity fr
 
 ### Pulmonary arteriovenous malformation (AVM)
 - An abnormal connection between a **pulmonary artery and a pulmonary vein**, creating a **right-to-left shunt.** Most are in the **lower lobes**.
-- **Hereditary hemorrhagic telangiectasia (HHT, Osler-Weber-Rendu)** patients can have multiple AVMs (HHT in 30–50% of patients with pulmonary AVMs). HHT presents with **brain abscess, stroke** (paradoxical emboli), or **recurrent nosebleeds** from nasal telangiectasias.
+- **Hereditary hemorrhagic telangiectasia (HHT, Osler-Weber-Rendu)** patients can have multiple AVMs (most patients with a pulmonary AVM have HHT). HHT presents with **brain abscess, stroke** (paradoxical emboli), or **recurrent nosebleeds** from nasal telangiectasias.
 - **Indications to treat:** an asymptomatic AVM with a **feeding artery >3 mm**, or any **symptomatic** AVM (prior stroke or brain abscess).
 - **Treatment: coils, never particles** (particles would cross the shunt and cause strokes). Most have a **single feeding artery**, and **coiling the feeder close to the sac** from the pulmonary artery side is usually enough. Self-limited pleurisy afterward is common.
+- Pulmonary AVMs are also linked to **cirrhosis (hepatopulmonary syndrome)** *(CTC p. 434)*.
+- Pulmonary artery (pseudo)aneurysm differential: **Swan-Ganz injury** (most common; "ICU patient"), **Behçet** (Turkish descent, oral and genital ulcers), **Hughes-Stovin**, chronic PE, Rasmussen (TB), and RVOT patch aneurysm after tetralogy repair *(CTC p. 325)*.
 - Contrast this with a **peripheral (e.g., limb) AVM**, which usually has many feeders and needs the **whole nidus** destroyed.
 
 > [!figure] Figure 77.12
@@ -249,6 +256,8 @@ Crack the Core:
 - **~85% of upper GI bleeds come from the left gastric artery**, which is often embolized prophylactically if no source is seen. **Duodenal ulcer → embolize the GDA.**
 - After embolizing the GDA, **inject the SMA** to look for back-filling through the **inferior pancreaticoduodenal artery**, which may also need embolizing.
 - **Dieulafoy lesion:** a large submucosal artery in the stomach (usually the **lesser curvature**) that erodes through a tiny mucosal tear and bleeds briskly; treated endoscopically or by embolization.
+- About **10%** of upper GI bleeds present with **bright red blood per rectum** *(CTC p. 410)*.
+- CTC algorithm: endoscopy → if negative, **three-phase CTA** → angiography (targeted if possible, empiric if needed) *(CTC p. 411)*.
 - **"Pseudo-vein" sign:** contrast pooling in gastric rugae or bowel folds that looks like a vein but **persists beyond the venous phase**, a sign of active bleeding.
 
 > [!figure] Figure 77.14
@@ -271,6 +280,10 @@ Crack the Core:
 | **Catheter angiography** | **0.5–1.0 mL/min** | 1.0 mL/min |
 
 *Crack the Core quotes the ACR: in a stable patient with lower GI bleeding, **colonoscopy is first line**; unstable → angiography.*
+
+- **Obscure GI bleeding** (bleeding that persists or recurs despite negative upper endoscopy and colonoscopy) usually comes from the **small bowel (AVM)**; ACR ranks **CTA and capsule endoscopy** highest; a Tc-99m RBC scan is a reasonable alternative **only if bleeding is active** *(CTC p. 411)*.
+- Run the **SMA first** (highest yield); the old habit of starting with the IMA (before bladder contrast obscures it) is unnecessary with DSA. Provocative agents: **nitroglycerin 100–200 µg** or **tPA ~4 mg** into the suspect artery *(CTC p. 412)*.
+- Particles smaller than **300 µm** risk bowel infarct. Microcoils are visible and precise but must be placed right at the bleed; PVA is flow-directed and needs less peripheral access but gives less control *(CTC p. 412)*.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Angiography technique:** select **each** mesenteric vessel (SMA, celiac, IMA); an aortic flush run is never enough. If nothing bleeds, "provocative angiography" with a vasodilator or thrombolytic may unmask it. Treat with **microcoils (placed right next to the bleed) or 300–500 µm particles**; **never alcohol** (bowel necrosis). **Non-selective microcoil embolization of bowel = bowel infarct.** The most common reason for failure is **not being able to get the microcatheter far enough out.**
@@ -309,7 +322,7 @@ Crack the Core:
 | --- | --- | --- | --- |
 | Share of lower GI bleeds (CTC) | **30–50%** | 20–30% | Young patients |
 | Side | Usually **left** (CTC) | **Right** (cecum, ascending colon) | Distal ileum |
-| Angiographic clue | Contrast fills the diverticulum first | **Early draining vein**, vascular tuft, slow-emptying vein | Vitelline artery extends beyond the mesenteric border, no side branches, **corkscrew** tip |
+| Angiographic clue | Contrast fills the diverticulum first (bleeding is more often venous, CTC) | **Early draining vein**, vascular tuft, slow-emptying vein | Vitelline artery extends beyond the mesenteric border, no side branches, **corkscrew** tip |
 | Best test / treatment | Superselective coils | Often needs surgery (embolization rarely prevents rebleeding) | **Tc-99m pertechnetate scan** |
 
 ### Hemorrhoidal bleeding
@@ -325,7 +338,11 @@ Crack the Core:
 ## 5. Mesenteric ischemia
 *Core Rad pp. 612–613 · CTC pp. 303, 326, 413*
 
-Mesenteric ischemia is inadequate blood supply to the bowel, most common in the elderly. Causes include **arterial embolus, chronic arterial stenosis, venous occlusion, and low-flow states**. For intervention, think **acute vs chronic**.
+Mesenteric ischemia is inadequate blood supply to the bowel, most common in the elderly.
+
+- CTC's acute categories: **arterial ~70%** (emboli lodge distally at branch points; thrombus sits near the ostium; SMA most often), **venous ~15%**, **NOMI ~20%**, and **strangulation** (closed-loop obstruction) *(CTC p. 326)*.
+- Arterial occlusion: bowel wall **thin and not dilated**; after reperfusion it thickens with a target look. Venous occlusion: wall thickening (**8–9 mm**, normal <5 mm), dilation, **stranding and ascites** *(CTC p. 326)*.
+- **Splenic flexure (Griffiths point)** is the classic SMA–IMA watershed *(CTC p. 326)*. The **inferior pancreaticoduodenal** is the first SMA branch; the **arc of Riolan** joins the left colic (IMA) to the middle colic (SMA) *(CTC p. 303)*. Causes include **arterial embolus, chronic arterial stenosis, venous occlusion, and low-flow states**. For intervention, think **acute vs chronic**.
 
 ### Acute mesenteric ischemia
 - Presents with **catastrophic abdominal pain** ("pain out of proportion to the exam"), often with **lactic acidosis**.
@@ -342,6 +359,7 @@ Mesenteric ischemia is inadequate blood supply to the bowel, most common in the 
 - **Highly lethal (70–100% mortality).** Also called "intestinal necrosis with a patent arterial tree."
 - **Diffuse spasm and narrowing of multiple mesenteric branches** with no clot.
 - **Treatment: direct intra-arterial infusion of the vasodilator papaverine** (60 mg bolus, then 30–60 mg/h).
+- **Delayed portal vein filling** is a clue: the portal vein normally fills by **~70 s** *(CTC p. 326)*.
 
 > [!nextstep] Next step · Crack the Core
 > **NOMI clues:** a patient in **shock**, on **pressors** in the ICU, after major blood loss, MI, or surgery, or after **cocaine/amphetamine** (or digitalis) use; narrowed SMA branches; delayed portal vein filling; thickened bowel in **watershed** areas (splenic flexure, rectosigmoid). **Treatment = papaverine infusion.**
@@ -351,6 +369,7 @@ Mesenteric ischemia is inadequate blood supply to the bowel, most common in the 
 - **Angiography:** **ostial narrowing** of the mesenteric arteries, often with post-stenotic dilation. **The lateral aortogram is the best view** for the celiac and SMA origins.
 - **At least 2 of the 3 mesenteric arteries (celiac, SMA, IMA) must be diseased** to cause symptoms, because collaterals are so good.
 - **Treatment: endovascular angioplasty and stenting.**
+- Collaterals decide symptoms: severe multivessel disease can be silent with good collaterals, and single-vessel disease can be symptomatic with poor ones *(CTC p. 326)*. Mesenteric ischemia is also associated with **SMA aneurysm** *(CTC p. 326)*.
 
 <div class="tbl-cap"><b>Table 77.4</b></div>
 
@@ -428,7 +447,7 @@ Visceral aneurysms can occur in any branch; **splenic and hepatic are the most c
 
 #### Splenic artery aneurysm
 - **The most common visceral aneurysm** (third most common abdominal aneurysm after aortic and iliac). Usually in the **distal** splenic artery.
-- **Risk factors:** **multiparity** and **portal hypertension** (also liver transplant, connective tissue disease). **Higher rupture risk during pregnancy.**
+- **Risk factors:** **multiparity** and **portal hypertension** (also liver transplant, connective tissue disease, and **alpha-1 antitrypsin deficiency** per CTC p. 325). **Higher rupture risk during pregnancy.**
 - A splenic artery **pseudoaneurysm** follows **trauma or pancreatitis**.
 - **Treat if:** **symptomatic** (e.g., left upper quadrant pain), **>2.5 cm** (CTC: >2 cm), **any pseudoaneurysm** (CTC), or **before an expected pregnancy.**
 - **Endovascular coil embolization is preferred.** **Coil distal to the aneurysm neck first** (to block retrograde collateral filling), **then proximal.**
@@ -440,7 +459,7 @@ Visceral aneurysms can occur in any branch; **splenic and hepatic are the most c
 > Splenic artery aneurysm: selective splenic DSA (top image) shows an outpouching of contrast (arrow) in the proximal splenic artery. After proximal coil embolization (bottom image) the aneurysm no longer fills. <span class="fig-src">Core Radiology, p. 615</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **A hypervascular "pancreatic mass" next to the splenic artery may be an aneurysm; don't biopsy it.** Splenic aneurysms rupture more often **in pregnancy**, so a woman planning pregnancy gets treated regardless of size.
+> **A hypervascular "pancreatic mass" next to the splenic artery may be an aneurysm; don't biopsy it.** CTC's classic mimic is a hypervascular **islet cell tumor**. Splenic aneurysms rupture more often **in pregnancy**, so a woman planning pregnancy gets treated regardless of size.
 
 #### Hepatic artery aneurysm
 - **The second most common visceral aneurysm.**
@@ -462,7 +481,8 @@ Visceral aneurysms can occur in any branch; **splenic and hepatic are the most c
 > Median arcuate ligament compression: sagittal CT shows the "hooked" narrowing of the proximal celiac artery (arrow), worse on expiration. <span class="fig-src">Crack the Core, p. 325</span>
 
 > [!pearl] Pearl · Crack the Core
-> **"Bleeding pancreaticoduodenal arcade aneurysm" → think celiac artery stenosis** (median arcuate ligament). Classic angiogram: an SMA run with retrograde filling of the hepatic artery through dilated collaterals.
+> **"Bleeding pancreaticoduodenal arcade aneurysm" → think celiac artery stenosis** (median arcuate ligament).
+> - **Median arcuate ligament (Dunbar) syndrome:** compression is common, but it is a syndrome only with symptoms (pain, weight loss); age **20–40**; **"hooked"** celiac that **worsens on expiration**; treated **surgically** *(CTC p. 325)*. Classic angiogram: an SMA run with retrograde filling of the hepatic artery through dilated collaterals.
 
 ---
 
@@ -489,6 +509,10 @@ Crack the Core:
 
 > [!pearl] Pearl · Crack the Core
 > **Ostial atherosclerotic RAS → medical therapy (CORAL); FMD → balloon angioplasty without a stent** when the distal-renal/aortic pressure ratio is <0.90. Use the **LAO** view to see the renal origins. Renal angioplasty risks: thrombosis and spasm (heparin, calcium channel blockers), dissection or rupture (stent).
+
+- Always start with a **non-selective aortogram** (number and origin of renal arteries, ostial disease), then select each vessel. **Branch renal artery stenosis** is a cause of hypertension in **children** *(CTC p. 427)*.
+- FMD angioplasty: start with a balloon sized to the normal distal renal artery and upsize by **0.5 mm** until the gradient is gone. Surgery only for complex bifurcation lesions or aneurysms *(CTC p. 428)*.
+- Medical therapy: **aspirin 75–100 mg**; **ACE inhibitor or ARB** first line for hypertension. Aspirin is usually given from the day before angioplasty and continued **6 months** to limit restenosis *(CTC p. 428)*.
 
 ---
 
@@ -581,7 +605,7 @@ Crack the Core:
 > Normal three-vessel lower extremity runoff. A (top image): CFA (yellow arrow), profunda femoris (blue), SFA (green). B (second image): SFA (green) and descending geniculate artery (blue). C (third image): tibioperoneal trunk (green), anterior tibial (blue), posterior tibial (yellow), and peroneal (red) arteries; note a small calf AVM fed by a posterior tibial branch and the superior medial geniculate artery. D (bottom image): dorsalis pedis (blue), posterior tibial (yellow), and deep plantar arch (green). <span class="fig-src">Core Radiology, p. 618</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Antegrade = toward the toes; retrograde = toward the heart** (named for the direction of arterial flow). For an SFA lesion the usual access is the **ipsilateral CFA, antegrade**; for an iliac or CFA lesion, the **contralateral CFA** (up and over). An **obese** patient favors contralateral access.
+> **Antegrade = toward the toes; retrograde = toward the heart** (named for the direction of arterial flow). For an SFA lesion (or fem-pop graft) the usual access is the **ipsilateral CFA, antegrade**; for a **CFA** lesion, the **contralateral CFA** (up and over); for an **iliac** lesion, CTC's first choice is the **ipsilateral CFA** (contralateral if that is occluded). A **fem-fem crossover graft** is best reached by **direct stick** (then the inflow CFA). Contralateral access is used when the ipsilateral CFA is occluded or the patient is **obese**; otherwise pick the shortest, most direct route *(corrected; CTC p. 379)*.
 
 ---
 
@@ -617,6 +641,8 @@ The **TransAtlantic Inter-Society Consensus (TASC II)** classifies femoropoplite
 - **Segmental pressures:** a drop of **>20–30 mmHg** between thigh, calf, and ankle cuffs localizes the level of disease.
 - **Waveforms:** normal is **triphasic** (the reverse component reflects a compliant vessel); disease progresses to **biphasic, then monophasic.**
 - **Critical limb ischemia** = rest pain for 2 weeks, ulceration, or gangrene.
+- **Rutherford** and **Fontaine** are the clinical classification systems for PAD symptoms *(CTC p. 378)*.
+- **Restenosis 3–12 months after angioplasty = intimal hyperplasia**; resists balloon dilation, grows through bare stents and at covered-stent edges *(CTC p. 334)*.
 
 > [!figure] Figure 77.31
 > ![[CTC2 p378 d1.jpg|520]]
@@ -663,7 +689,7 @@ Options are **surgical embolectomy, surgical bypass, or endovascular thrombolysi
 > **Clot <14 days old → thrombolysis; >14 days → surgery.** A wire that **won't cross** the clot means it's organized and won't lyse; a Bentson wire that passes easily predicts a clot that will.
 
 > [!pitfall] Pitfall · Crack the Core
-> **Bypass patency vocabulary:** **primary patency** = never occluded and no procedure on the graft itself; **assisted primary patency** = never occluded but kept open by prophylactic interventions (e.g., angioplasty of a stricture); **secondary patency** = occluded, then reopened (thrombectomy, lysis).
+> **Bypass patency vocabulary:** **primary patency** = never occluded and no procedure on the graft itself (work on distal vessels or at the anastomoses does not count against it); **assisted primary patency** = never occluded but kept open by prophylactic interventions (e.g., angioplasty of a stricture); **secondary patency** = occluded, then reopened (thrombectomy, lysis).
 
 ---
 

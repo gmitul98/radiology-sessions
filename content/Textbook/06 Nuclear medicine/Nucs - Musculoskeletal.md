@@ -158,7 +158,7 @@ These are better seen on **F-18 FDG PET-CT**.
 > **Bone scan vs skeletal survey:** the bone scan is better for **blastic** metastases; the **skeletal survey is better for lytic disease and is the preferred test for myeloma**. If a bone scan lesion is equivocal, the next step is a **radiograph**; a normal radiograph makes it *more* suspicious, and then **MRI**.
 
 > [!pearl] Pearl · Crack the Core
-> **PSA <10 ng/mL nearly excludes prostate bone metastases; PSA >100 is highly predictive.** Lung cancer metastases favor the **appendicular** skeleton. **Neuroblastoma** goes to the metaphyses, and **MIBG** finds its bone metastases better than MDP. **Any bone uptake on MIBG, I-131, or octreotide is abnormal.**
+> **PSA <10 ng/mL nearly excludes prostate bone metastases; PSA >100 is highly predictive.** Lung cancer metastases favor the **appendicular** skeleton. Prostate cancer loves bone (**~85% of dying patients** have bone metastases). Breast cancer metastases are most common in the **spine**, but a solitary sternal lesion is more specific *(CTC p. 501)*. **Neuroblastoma** goes to the metaphyses, and **MIBG** finds its bone metastases better than MDP. **Any bone uptake on MIBG, I-131, or octreotide is abnormal.**
 
 <div class="tbl-cap"><b>Table 53.3</b></div>
 
@@ -182,6 +182,7 @@ MDP lands wherever calcium deposits or tissue is injured.
 - **Brain, heart, or spleen:** recent **infarction**. (A small hot spleen in sickle cell = **autoinfarcted spleen**, often with scattered bone infarcts.)
 - **Malignant pleural effusion or ascites.**
 - **Calcifying soft-tissue metastases:** **osteosarcoma** (the classic hot lung metastasis), neuroblastoma, mucinous GI and ovarian tumors.
+- **Lung uptake** is nonspecific: besides metastases, fibrothorax, primary lung tumors, radiation change, sarcoid, berylliosis, alveolar microlithiasis, granulomatosis with polyangiitis *(CTC p. 498)*.
 - **Dystrophic calcification:** trauma, **myositis ossificans**, **dermatomyositis**, **rhabdomyolysis** (classically hot thighs and calves in a marathon runner or military recruit).
 - **Breasts:** faint uptake is normal; **focal intense uptake suggests carcinoma** (or a recent biopsy).
 - **Diffuse renal parenchymal uptake:** urinary **obstruction**, **hyperparathyroidism**, **chemotherapy**, thalassemia.
@@ -359,6 +360,7 @@ A painful hip or knee arthroplasty (**loosening vs infection**) is a common bone
 ### When the bone is already abnormal (WBC + marrow scan)
 If there is a **fracture, prosthesis, or neuropathic joint**, the bone scan will be hot regardless. Use **labeled WBCs (In-111 or Tc-99m HMPAO)** with a **Tc-99m sulfur colloid marrow scan**:
 - Both normally go to **bone marrow** in the same pattern (spatially congruent).
+- Sulfur colloid alone can also **map marrow in sickle cell** (marrow expansion, bone infarcts) *(CTC p. 506)*.
 - Infection **displaces marrow** (cold on sulfur colloid) while **WBCs pile in** (hot).
 - **Positive for infection = WBC activity with no matching sulfur colloid activity ("discordant").**
 
@@ -442,6 +444,12 @@ Persistent pain, tenderness, and swelling, often after **minor trauma** (CTC add
 > About **one-third of adults** with CRPS have no increased perfusion or uptake, and **children can show decreased uptake**.
 
 ---
+
+## Core Review points
+
+### Infection and metastases
+- **Vertebral osteomyelitis** with MRI contraindicated: **Ga-67 citrate**, with **SPECT** to boost sensitivity. ([[Nucs - Musculoskeletal - Questions#Question 1|CR Q 1]])
+- **Expansile lytic, hypervascular** metastasis with pathologic fracture in an older adult: think **renal cell carcinoma**; prostate metastases are blastic. ([[Nucs - Musculoskeletal - Questions#Question 4|CR Q 4]])
 
 ## 9. Practice cases
 

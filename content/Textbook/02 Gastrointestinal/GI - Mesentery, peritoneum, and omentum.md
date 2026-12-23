@@ -33,6 +33,7 @@ cssclasses: [textbook, sys-gi]
 > - [[#4. Mesenteric masses|4. Mesenteric masses]]
 > - [[#5. Omental disease|5. Omental disease]]
 > - [[#6. Diffuse peritoneal disease|6. Diffuse peritoneal disease]]
+> - [[#Core Review points|Core Review points]]
 > - [[#7. Practice cases|7. Practice cases]]
 
 (Cronkhite-Canada syndrome, which opens this Core Radiology section, is covered with the other polyposis syndromes in [[GI - Large bowel]].)
@@ -101,7 +102,7 @@ These are exactly where **peritoneal and serosal metastases** land. The **falcif
 > Dependent recesses where pus and ascites collect in a supine patient: right posterior subphrenic space (RPSA), anterior subhepatic space (ASH), Morison pouch (M), and the pelvis. <span class="fig-src">Crack the Core, p. 302</span>
 
 > [!pearl] Pearl · Crack the Core
-> **The retrovesical (or retrouterine) space is the most common site of peritoneal implants**, because it is the most dependent spot. Abscesses in sick, supine patients collect in the **right posterior subphrenic space, Morison pouch, and pelvis**.
+> **The retrovesical (or retrouterine) space is the most common site of peritoneal implants**, because it is the most dependent spot. Abscesses in sick, supine patients collect in the **right posterior subphrenic space, the anterior subhepatic space, Morison pouch, and pelvis**; pus and ascites tend to flow away from the liver into these dependent spaces *(CTC p. 302)*.
 
 ---
 
@@ -140,7 +141,7 @@ Primary mesenteric tumors are rare, but the mesentery is a common place for **me
 - **Sclerosing mesenteritis**
 
 ### Carcinoid
-Uncommon among GI cancers but the **most common small bowel tumor**, typically in the **distal ileum**. It starts as a small intraluminal mass and spreads to the mesentery by direct extension or lymphatics; **up to 80% reach the mesentery**. Classic look: an **enhancing soft-tissue mass with radiating linear bands** into the fat, and **calcification is common**. The bands are not tumor: they are an intense **desmoplastic reaction** to **serotonin**.
+Uncommon among GI cancers but the **most common small bowel tumor**, typically in the **distal ileum**. *(The Core Review instead calls metastases the most common malignancy involving the small bowel and lymphoma the most common primary one; by GI site, carcinoids are most common in the rectum, then small bowel* ([[GI - Small bowel - Questions#Question 10|SB CR Q 10]]), ([[GI - Small bowel - Questions#Question 15|SB CR Q 15]])*.)* It starts as a small intraluminal mass and spreads to the mesentery by direct extension or lymphatics; **up to 80% reach the mesentery**. Classic look: an **enhancing soft-tissue mass with radiating linear bands** into the fat, and **calcification is common**. The bands are not tumor: they are an intense **desmoplastic reaction** to **serotonin**.
 
 > [!figure] Figure 20.3
 > ![[CR p224 fig1.jpg|520]]
@@ -153,7 +154,7 @@ Uncommon among GI cancers but the **most common small bowel tumor**, typically i
 > Carcinoid: mesenteric mass (arrow) with a "sunburst" of spiculated desmoplastic strands. <span class="fig-src">Crack the Core, p. 290</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Carcinoid is an Aunt Minnie: mesenteric mass + calcification + starburst desmoplasia.** The primary is often too small to see. **Carcinoid syndrome only appears after liver metastases** (liver mets are hypervascular). Serotonin damages **right-sided heart valves** (tricuspid regurgitation). Octreotide or MIBG imaging helps staging.
+> **Carcinoid is an Aunt Minnie: mesenteric mass + calcification + starburst desmoplasia.** The primary is often too small to see. **Carcinoid syndrome only appears after liver metastases** (liver mets are hypervascular). Older literature put the most common primary in the appendix, which has the **best prognosis** of any GI site *(CTC p. 290)*. Serotonin damages **right-sided heart valves** (tricuspid regurgitation). Octreotide or MIBG imaging helps staging.
 
 ### Desmoid tumor
 **Benign but locally aggressive** fibrous tumor. It can be sporadic or occur **after surgery or pregnancy**, but **mesenteric desmoids are much more common in Gardner syndrome** (FAP variant). On CT most are **isodense to muscle**; big ones may have central necrosis. Like carcinoid and sclerosing mesenteritis, it can send **strands into the surrounding fat**.
@@ -182,7 +183,7 @@ An idiopathic spectrum of inflammation and fibrosis, usually of the **small bowe
 - **Mesenteric lymphoma** (usually non-Hodgkin; involves the mesentery in about half) gives the **sandwich sign**: bulky confluent nodes (the bread) on both sides of the mesenteric fat and vessels (the filling).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Sandwich sign = mesenteric lymphoma.** A lobulated, confluent soft-tissue mass encasing the mesenteric vessels without narrowing them.
+> **Sandwich sign = mesenteric lymphoma.** A lobulated, confluent soft-tissue mass encasing the mesenteric vessels without narrowing them. Of the lymphomas, **Hodgkin** is the one more likely to provoke a desmoplastic reaction *(CTC p. 290)*.
 
 <div class="tbl-cap"><b>Table 20.3</b></div>
 
@@ -267,7 +268,7 @@ Metastases spread over the peritoneal surfaces, often with **omental caking** an
 A **low-grade malignancy**: the peritoneal cavity fills with **mucin**.
 - Most often from a mucin-producing **adenoma or adenocarcinoma of the appendix**. Other mucinous tumors (ovary, colon, gallbladder, pancreas) can also cause it.
 - Up to **30% of women** with it have an **ovarian mass**, but these are usually **metastatic deposits**, not the primary.
-- It was once blamed on a benign ruptured appendiceal mucocele; that is now thought to be much less common.
+- It was once blamed on a benign ruptured appendiceal mucocele; that is now thought to be much less common. *(CTC p. 303 still lists a ruptured, usually appendiceal, mucocele as one of the two routes; the Core Review describes it as rupture of a benign or low-grade appendiceal neoplasm* ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 6|CR Q 6]])*.)*
 - Deposits spread through the whole cavity with the fluid currents.
 - Clinically: **recurrent mucinous ascites**, and often recurrent bowel obstruction.
 - **CT: lobulated intraperitoneal material slightly denser than simple ascites (5–20 HU)** that **scallops** the liver, spleen, and bowel. Sometimes mucin is seen near the appendix.
@@ -293,7 +294,7 @@ A **low-grade malignancy**: the peritoneal cavity fills with **mucin**.
 
 ### Peritoneal mesothelioma (CTC)
 - **Malignant peritoneal mesothelioma:** about **25%** of mesotheliomas are peritoneal (75% pleural). Occurs **30–40 years after asbestos exposure**.
-- **Cystic (benign) peritoneal mesothelioma:** **not** related to asbestos; usually **women of reproductive age (30s)**.
+- **Cystic (benign) peritoneal mesothelioma:** **not** related to asbestos; usually **women of reproductive age (30s)**. *The Core Review uses "benign cystic mesothelioma" as another name for a **peritoneal inclusion cyst*** ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 14|CR Q 14]]).
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Asbestos-related peritoneal mesothelioma shows up decades (30–40 years) after exposure.** The **cystic** benign form has nothing to do with asbestos and occurs in young women.
@@ -304,6 +305,36 @@ A **low-grade malignancy**: the peritoneal cavity fills with **mucin**.
 
 > [!pitfall] Pitfall · Crack the Core
 > **Any chance of a leak → water-soluble contrast, never barium.** Barium peritonitis leaves granulomas and adhesions; barium intravasation kills by embolism about half the time.
+
+---
+
+## Core Review points
+
+### Peritoneal and retroperitoneal anatomy
+- Hepatoduodenal ligament (portal vein, hepatic artery, CBD) forms the anterior wall of the foramen of Winslow; falciform separates right and left subphrenic spaces ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 1|CR Q 1]])
+- Anterior pararenal space holds pancreas, duodenum, ascending/descending colon; posterior pararenal space contains only fat ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 7|CR Q 7]])
+
+### Free air, fluid, and blood
+- Supine film with centrally gathered bowel and diffuse haziness = large-volume ascites ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 3|CR Q 3]])
+- Left lateral decubitus film after 15–20 min on side shows free air over the liver; CT most sensitive ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 8|CR Q 8]])
+- Postoperative free air is expected ~10 days on radiographs, ~2 weeks on CT; increasing gas suggests leak ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 9|CR Q 9]])
+- Chilaiditi: colon with haustra between liver and diaphragm mimics free air ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 4|CR Q 4]])
+- Sentinel clot: densest blood marks the bleeding organ ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 11|CR Q 11]])
+- Abdominal compartment syndrome: pressure ≥20 mm Hg + organ failure, flat IVC, kidneys most vulnerable → urgent decompression ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 15|CR Q 15]])
+
+### Carcinomatosis and mucinous disease
+- Nodular calcified peritoneal implants in a woman = serous ovarian carcinoma; benign calcification (dialysis, old peritonitis) is smooth and sheet-like ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 10|CR Q 10]])
+- Pseudomyxoma peritonei: low-density fluid scalloping liver and spleen; indolent but repeatedly obstructs ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 6|CR Q 6]])
+
+### Mesentery and omentum
+- Retractile mesenteritis (calcified spiculated mesenteric mass) can be IgG4-related; carcinoid is the key DDx; long stability favors mesenteritis ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 2|CR Q 2]])
+- Mesenteric panniculitis: fat halo around vessels, small nodes, pseudocapsule; large nodes suggest malignancy ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 13|CR Q 13]])
+- Primary omental infarct: right lower quadrant fat mass in young men → analgesics; postoperative fat necrosis calcifies over time ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 5|CR Q 5]])
+
+### Cysts and wall masses
+- Peritoneal inclusion cyst: septated fluid conforming to pelvis and entrapping the ovary after surgery/PID; conservative care, recurs after drainage ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 14|CR Q 14]])
+- Psoas abscess can come from perforated cecal cancer, appendicitis, diverticulitis, or Crohn ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 12|CR Q 12]])
+- Abdominal wall mass: rectus sheath hematoma (anticoagulation), scar endometriosis (cyclic pain), desmoid (FAP after colectomy) ([[GI - Mesentery, peritoneum, and omentum - Questions#Question 16|CR Q 16]])
 
 ---
 

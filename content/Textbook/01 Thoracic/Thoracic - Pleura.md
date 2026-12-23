@@ -41,6 +41,7 @@ cssclasses: [textbook, sys-thoracic]
 
 ### Metastatic disease
 **Metastases are the most common pleural malignancy.** Primaries that seed the pleura include **lung and breast cancer, GI and GU adenocarcinomas, and invasive thymoma** (drop metastases).
+- CTC labels mesothelioma the most common *primary* cancer of the pleura; metastases outnumber it overall. *(CTC p. 100)*
 
 > [!figure] Figure 10.1
 > ![[CR p92 fig1.jpg|520]]
@@ -121,6 +122,7 @@ A **focal pleural mass not related to asbestos or mesothelioma**, and **not meso
 
 ### Pleural lipoma (CTC)
 **The most common benign soft-tissue tumor of the pleura.** Pure fat, **no rib erosion**, and it essentially never becomes a sarcoma. The main mimic is **extrapleural fat**, which is usually **bilateral and symmetric**.
+- Trivia: patients may describe an **urge to cough**. *(CTC p. 100)*
 
 <div class="tbl-cap"><b>Table 10.2</b></div>
 
@@ -167,6 +169,9 @@ An effusion of **intestinal lymph (chyle)**. **Most often iatrogenic** thoracic 
 
 ### Empyema
 An infected effusion: asymmetric, **lentiform**, with **enhancing split pleura**, septations, or gas. Treated with a chest tube. (Details and the abscess comparison are in the infection note.)
+- Seen with simple pneumonia but **more often in AIDS**. *(CTC p. 101)*
+- **Empyema vs abscess:** empyema is lentiform with a split pleura sign and gets a chest tube; abscess is round with a claw sign (acute angle) and is **not** tubed (bronchopleural fistula risk). *(CTC p. 101)*
+- **Empyema necessitans:** empyema eroding through the chest wall into soft tissue; **TB** is the classic cause (~70%), **actinomyces** second. *(CTC p. 101)*
 
 ---
 

@@ -165,6 +165,7 @@ Crack the Core's abbreviated table for **solid** nodules:
 - **Part-solid:** <6 mm, nothing; ≥6 mm, **3–6 month** follow-up, then widening intervals out to 5 years.
 - **Measure** on thin (≤1.5 mm) slices, as the **average of long and short axis** in the same plane. Thin slices find a small solid part hiding in a ground glass nodule.
 - **More than ~5 nodules makes cancer statistically less likely** (think old infection or metastases).
+- Follow-up is triggered by an estimated cancer risk **>1%** *(CTC p. 66)*.
 
 > [!nextstep] Next step · Crack the Core
 > Fleischner cut points: **<6, 6–8, >8 mm**.
@@ -309,6 +310,7 @@ Usually a **large (>4 cm), peripheral solid mass** with irregular margins and so
 - **Typical carcinoid** is low grade. Without nodal or distant metastases the 5-year survival is about **92%**.
 - **Atypical carcinoid** is more aggressive, tends to be **peripheral**, and has a worse prognosis.
 - Carcinoids are **highly vascular**, so they **enhance** and can cause **hemoptysis**.
+- Slow-growing and locally invasive; nodal metastases in only ~10%. Tracheal carcinoid is very rare (<1%) *(CTC p. 95)*.
 
 <div class="tbl-cap"><b>Table 5.7</b></div>
 
@@ -401,7 +403,7 @@ Lung involvement by systemic Hodgkin or non-Hodgkin lymphoma. **Much more common
 ### Segmental or lobar atelectasis
 Collapse from **bronchial obstruction** is a common presentation. The amount of volume loss varies, because the obstructed lobe fills with cells, mucus, and fluid. **Obstructive pneumonia** (consolidation from inflammatory cells and lipid-laden macrophages behind the blockage) is also common.
 
-> [!pearl|margin] Pearl · Crack the Core
+> [!pearl|margin] Pearl
 > **Two separate areas of collapse that can't be explained by one endobronchial lesion make a benign cause much more likely.** One lobe collapsing in an adult smoker needs a look for a central tumor.
 
 ### Consolidation
@@ -484,7 +486,7 @@ For a **subsolid** nodule, measure **only the solid component** for T staging. F
 ### N (nodes)
 - **N0:** no nodal metastases.
 - **N1:** **ipsilateral hilar or intrapulmonary** nodes (stations 10–14).
-- **N2:** **ipsilateral mediastinal** nodes, including **subcarinal** (stations 2–9).
+- **N2:** **ipsilateral mediastinal** nodes, including **subcarinal** (stations 2–9). Often unresectable; only microscopic N2 (negative mediastinoscopy) benefits from resection *(CTC p. 70)*.
 - **N3:** **contralateral** mediastinal or hilar nodes, or **supraclavicular/scalene** nodes on **either side** (station 1).
 
 Station numbers to know: 1 supraclavicular (low cervical), 2 upper paratracheal, 3 prevascular/retrotracheal, 4 lower paratracheal, **5 subaortic (AP window)**, 6 para-aortic, **7 subcarinal**, 8 paraesophageal, 9 pulmonary ligament, 10 hilar, 11 interlobar, 12 lobar, 13 segmental, 14 subsegmental. The right/left boundary for stations 2 and 4 is the **left lateral wall of the trachea**, because of how lymph drains.
@@ -514,7 +516,7 @@ Station numbers to know: 1 supraclavicular (low cervical), 2 upper paratracheal,
 - **Stage IV** is generally not operated on, except sometimes for a **solitary adrenal or brain metastasis**.
 
 > [!pearl] Pearl · Crack the Core
-> Findings that make a tumor unresectable: **N3 nodes** (or bulky N2), **malignant effusion**, **multilobar disease**, and for lobectomy specifically, **growth across a fissure**, invasion of the main bronchus or central pulmonary vessels, or involvement of both upper and lower lobe bronchi.
+> Findings that make a tumor unresectable: **N3 nodes** (or N2 when the tumor is >5 cm, *CTC p. 70*), **malignant effusion**, **multilobar disease**, and for lobectomy specifically, **growth across a fissure**, invasion of the main bronchus or central pulmonary vessels, or involvement of both upper and lower lobe bronchi.
 
 ### Staging examples
 
@@ -577,6 +579,13 @@ After a pneumonectomy the empty space **slowly fills with fluid**, so the air-fl
 - **Radiation pneumonitis (early, ~1–3 months):** ground glass or patchy consolidation in the treatment field. **Radiation fibrosis (late):** dense consolidation with **traction bronchiectasis and volume loss**, with sharp straight edges matching the port. Ribs in the field can weaken and fracture.
 - **After RFA or microwave ablation**, bubbles inside the lesion right after treatment are normal.
 - **Recurrence** is most common in the first 2 years. Watch the edges of the radiation bed, the regional nodes, and the bronchial stump. Radiation scar is usually not round: **a round, growing opacity in the field is suspicious**. Other red flags: **enlarging enhancing tissue at the resection line**, new nodes >1 cm short axis, and a new persistent effusion.
+
+---
+
+## Core Review points
+
+### Nodule vs vascular lesion
+- Apparent vessel connection on MIP: review thin source images; calling an AVM requires both a feeding artery and a draining vein. ([[Thoracic - Lung cancer - Questions#Question 1|CR Q 1]])
 
 ---
 

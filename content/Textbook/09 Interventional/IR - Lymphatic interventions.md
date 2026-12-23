@@ -48,10 +48,10 @@ The lymphatic system is a large network of vessels, nodes, and lymphoid organs. 
 > Diagram of the lymphatic system: lymph from the legs and abdomen collects in the cisterna chyli (the oval structure in the upper abdomen), rises as the thoracic duct, and drains into the left jugular and subclavian venous junction. The right lymphatic trunk drains the right upper body. The spleen and parotid are shown as lymphoid organs. <span class="fig-src">Core Radiology, p. 627</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Mediastinal compartments:** the **upper thoracic duct** lies in the superior mediastinum and the **lower thoracic duct** in the posterior mediastinum, alongside the esophagus and descending aorta. **Esophagectomy** is the classic surgery that injures it.
+> **Mediastinal compartments:** the **upper thoracic duct** lies in the superior mediastinum and the **lower thoracic duct** in the posterior mediastinum, alongside the esophagus and descending aorta. **Esophagectomy** is the classic surgery that injures it (Core Radiology's point; CTC gives only the compartments).
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Intestinal lymphangiectasia** can be secondary to obstruction of the thoracic duct (or anywhere downstream of the bowel). The lymph backs up and dilates the intestinal and serosal lymphatics.
+> **Intestinal lymphangiectasia** can be secondary to obstruction of the thoracic duct (or anywhere downstream of the bowel). The lymph backs up and dilates the intestinal and serosal lymphatics. The **primary** form comes from **lymphatic hypoplasia** *(CTC Vol 1 p. 287)*.
 
 ---
 
@@ -66,6 +66,8 @@ A chylous leak (chylothorax or chylous ascites) happens when the thoracic duct o
 > [!pitfall] Pitfall · Crack the Core
 > **Lymphangioleiomyomatosis (LAM)** is the lung cyst disease linked to **chylothorax**. Unlike LCH, its cysts are diffuse and don't spare the costophrenic angles.
 
+- **Yellow nail syndrome:** yellow nails + **edema + chylous pleural effusions** *(CTC Vol 2 p. 567)*.
+
 > [!figure] Figure 79.2
 > ![[CTC1 p75 d1.jpg|520]]
 >
@@ -78,7 +80,7 @@ A chylous leak (chylothorax or chylous ascites) happens when the thoracic duct o
 
 **Consent.** Besides the usual risks, consent the patient for **pancreatitis** and **non-target embolization**.
 
-**Lymphangiogram.** About **5 mL of lipiodol is injected for each leg, followed by a 20 mL saline push.** (In current practice this is usually done by needle directly into an inguinal lymph node under ultrasound; the older pedal technique is described below.) Once the oily contrast reaches the abdomen, the **cisterna chyli shows up at L1–L3**.
+**Lymphangiogram.** About **5 mL of lipiodol is injected for each leg, followed by a 20 mL saline push.** (The older pedal technique is described below.) Once the oily contrast reaches the abdomen, the **cisterna chyli shows up at L1–L3**.
 
 **Access.** The cisterna chyli is **punctured directly through the abdomen with a long spinal (trocar) needle**. A wire is advanced up the thoracic duct into the chest.
 

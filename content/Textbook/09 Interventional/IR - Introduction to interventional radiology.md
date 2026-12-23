@@ -65,6 +65,7 @@ Crack the Core's lidocaine numbers:
 - **1% lidocaine = 10 mg/mL**, so the 5 mg/kg maximum works out to about **0.5 mL/kg** of 1% lidocaine.
 - **Tinnitus and dizziness are the earliest signs of toxicity.** Direct intra-arterial injection can cause immediate seizures; ~150 mg in the thecal sac can cause a total spinal block needing a ventilator.
 - True lidocaine allergy is rare. Most "allergies" are vasovagal reactions or effects of the epinephrine mixed in. If the allergy is real, diphenhydramine can act as a dermal local anesthetic.
+- Formal testing can separate a true lidocaine allergy from a reaction to the preservative **methylparaben** *(CTC p. 446)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Max lidocaine: 4–5 mg/kg plain, 7 mg/kg "with epi."** 1% = 10 mg/mL. Earliest toxicity signs: **tinnitus and dizziness**.
@@ -98,7 +99,8 @@ The evidence varies; the framework is by how "dirty" the procedure is:
 > Per the ACR, **diagnostic angiography, routine angioplasty, and thrombolysis are "clean" procedures → no antibiotic prophylaxis.**
 
 ### Contraindications to angiography (CTC)
-Per Crack the Core's indications table, angiography has only **one absolute contraindication: an unstable patient with multisystem dysfunction** (unless the angiogram itself is lifesaving). Everything else is relative: inability to lie flat, an uncooperative patient, connective tissue disease, prior contrast reaction, severely compromised cardiopulmonary status.
+Per Crack the Core's indications table, angiography has only **one absolute contraindication: an unstable patient with multisystem dysfunction** (unless the angiogram itself is lifesaving). Everything else is relative: inability to lie flat, an uncooperative patient, connective tissue disease. In the same table, **contrast reaction, pregnancy, and severely compromised cardiopulmonary status** are listed against **venography** (ascending, descending, and other venography). *(corrected: these three were attributed to angiography; CTC p. 447 places them under venography.)*
+- Venography uses (CTC): ascending for **DVT**, venous malformation, or tumor encasement; descending for **post-thrombotic valve incompetence**; other venography for thoracic outlet syndrome, access, pacer placement, fistula evaluation *(CTC p. 447)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Angiography's only absolute contraindication is an unstable patient with multisystem dysfunction**, and even that is waived when the angiogram is lifesaving (e.g., the bleeding trauma patient).
@@ -136,6 +138,8 @@ The consent conversation should cover the risks of the general procedure and tho
 > [!nextstep] Next step · Crack the Core
 > **Neurologic change during thrombolysis = intracranial hemorrhage until proven otherwise.** Next step: stop the infusion and get a non-contrast head CT.
 
+- **Tachycardia and hypotension during tPA = bleeding.** Go look at the access site first; if it isn't the source, **CT abdomen/pelvis** and likely stop the tPA *(CTC p. 380)*.
+
 ---
 
 ## 3. Bleeding risk and anticoagulation
@@ -148,7 +152,7 @@ The Society of Interventional Radiology (2019) sorts procedures into two groups,
 
 | | **Low bleeding risk** | **High bleeding risk** |
 | --- | --- | --- |
-| Examples | Catheter exchanges; arterial and venous interventions with a **<6 Fr sheath**; dialysis access interventions; IVC filter placement and simple removal; lumbar puncture; venous access and ports; thoracentesis and paracentesis; superficial abscess drainage or biopsy | Transjugular liver biopsy; ablations; arterial interventions with a **>7 Fr sheath**; **catheter-directed thrombolysis**; any **new tract through a solid organ** (deep drainage or biopsy, cholecystostomy, gastrostomy, nephrostomy); complex IVC filter removal; **TIPS** |
+| Examples | Catheter exchanges; arterial and venous interventions with a **<6 Fr sheath**; dialysis access interventions; IVC filter placement and simple removal; lumbar puncture; venous access and ports; thoracentesis and paracentesis; superficial abscess drainage or biopsy; **transjugular liver biopsy** | Ablations; arterial interventions with a **>7 Fr sheath**; **catheter-directed thrombolysis**; any **new tract through a solid organ** (deep drainage or biopsy, cholecystostomy, gastrostomy, nephrostomy); complex IVC filter removal; **TIPS** |
 | Pre-procedure labs | PT/INR, platelets, hemoglobin **not routinely recommended** | PT/INR, platelets, hemoglobin **routinely recommended** |
 | Correct if | INR **above 2.0–3.0**; platelets **below 20 × 10⁹/L** | INR **above 1.5–1.8**; platelets **below 50 × 10⁹/L** |
 
@@ -167,11 +171,13 @@ For high-bleeding-risk procedures, anticoagulants or antiplatelet drugs may need
 | Drug | How it works (CTC) | Reversal |
 | --- | --- | --- |
 | **Heparin / enoxaparin** | Binds antithrombin III; heparin is monitored by PTT; half-life ~1.5 hours | **Protamine sulfate** |
-| **Warfarin (Coumadin)** | Blocks vitamin K-dependent factors (II, VII, IX, X); monitored by INR | **IV vitamin K** (takes at least 6–12 hours) **plus FFP or prothrombin complex concentrate** (e.g., Kcentra) |
+| **Warfarin (Coumadin)** | Blocks vitamin K-dependent factors (II, VII, IX, X); monitored by INR; onset delayed 8–12 hours | **IV vitamin K** (takes at least 6–12 hours) **plus FFP or prothrombin complex concentrate** (e.g., Kcentra). *CTC instead gives vitamin K 25–50 mg IM about 4 hours before, with factors (cryoprecipitate) for immediate reversal (p. 445).* |
 | **Apixaban, rivaroxaban** (factor Xa inhibitors) | Direct factor Xa inhibition | **Andexanet alfa** (AndexXa) |
 | **Aspirin** | Irreversible thromboxane A2 inhibition for the life of the platelet (8–12 days) | Platelet transfusion |
 | **Clopidogrel (Plavix)** | Blocks the ADP receptor | Hold ~5 days; platelet transfusion |
-| **tPA** | Converts plasminogen to plasmin | Very short half-life (minutes) |
+| **tPA** | Converts plasminogen to plasmin | Very short half-life (**2–10 minutes**, CTC p. 445) |
+
+- **IV desmopressin** raises factor VIII and may help in hemophilia *(CTC p. 445)*.
 
 Patients at high risk of clotting sometimes need **bridging** with a shorter-acting drug: **heparin for anticoagulants**, and **cangrelor** (IV, short-acting) for antiplatelet agents.
 
@@ -179,7 +185,7 @@ Patients at high risk of clotting sometimes need **bridging** with a shorter-act
 > **Protamine can cause sudden hypotension, bradycardia, and flushing.** A patient with **heparin-induced thrombocytopenia (HIT) is at risk of clotting, not bleeding**; anticoagulate with a direct thrombin inhibitor ("-rudin," "-gatran"), never heparin.
 
 > [!pearl] Pearl · Crack the Core
-> Pre-arterial-stick: **stop heparin 2 hours before**, stop warfarin 5–7 days before, and (per SIR, as quoted by CTC) stop aspirin and clopidogrel 5 days before. CTC's separate moderate-risk list lets aspirin continue. Cryoprecipitate replaces **fibrinogen**; platelets replace platelets.
+> Pre-arterial-stick: **stop heparin 2 hours before** (PTT ≤1.2× control; normal 25–35 s), platelets >50K (some texts say 75K) *(CTC p. 361)*, stop warfarin 5–7 days before, and (per SIR, as quoted by CTC) stop aspirin and clopidogrel 5 days before. CTC's separate moderate-risk list lets aspirin continue. Cryoprecipitate replaces **fibrinogen**; platelets replace platelets.
 
 ---
 
@@ -191,6 +197,9 @@ Patients at high risk of clotting sometimes need **bridging** with a shorter-act
 - **Press over the arteriotomy, not the skin nick.** The hole in the artery is usually **at least 1 cm above** the skin entry site for a retrograde femoral stick.
 - **Release slowly** after 15 minutes so the platelet plug isn't dislodged. If there is still oozing, re-apply pressure for another full hold rather than peeking every few minutes.
 - **Venous puncture: 5–10 minutes** is usually enough, depending on the size of the venotomy and the patient's clotting status.
+- CTC's femoral geometry: needle at about **45°**, so the **skin entry is ~1–2 cm below** the arterial puncture (middle of the medial third of the femoral head) *(CTC p. 359)*.
+- **Hypotension after arterial access → think high stick/retroperitoneal bleed.** A temporizing option is an **angioplasty balloon inflated across the bleeding site or its inflow** *(CTC p. 363)*.
+- Post-procedure orders include **groin checks and distal pulse checks** *(CTC p. 361)*.
 
 > [!figure] Figure 74.1
 > ![[CTC2 p359 d2 crop.jpg|520]]

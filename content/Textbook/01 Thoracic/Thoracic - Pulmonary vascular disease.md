@@ -21,7 +21,7 @@ cssclasses: [textbook, sys-thoracic]
 > - **Acute PE = central filling defect** (often at a bifurcation, "polo mint" in cross-section). **Chronic PE = eccentric, wall-adherent thrombus, webs, abrupt narrowing/pruning, mosaic attenuation**, sometimes calcified.
 > - **Right heart strain:** RV:LV ratio ≥1 and leftward bowing of the septum. **Massive PE = hypotension (SBP <90).** **Submassive = normal BP + RV dysfunction.**
 > - **Radiograph signs:** **Westermark** (oligemia), **Hampton hump** (peripheral wedge infarct), **Fleischner** (enlarged PA).
-> - **Pulmonary hypertension:** **mean** PA pressure >20 mm Hg at rest (2022 ESC/ERS; older threshold ≥25). On CT, **main PA ≥2.9 cm or larger than the aorta**; artery bigger than its bronchus.
+> - **Pulmonary hypertension:** **mean** PA pressure ≥25 mm Hg at rest. On CT, **main PA ≥2.9 cm or larger than the aorta**; artery bigger than its bronchus.
 > - **WHO groups:** 1 PAH (idiopathic, shunts, PVOD/PCH) · 2 left heart · 3 lung disease/hypoxia · 4 **CTEPH** · 5 miscellaneous (sarcoid, **fibrosing mediastinitis**).
 > - **PVOD = pulmonary hypertension + septal thickening + normal wedge pressure.** Vasodilators can cause pulmonary edema.
 > - **Hilum convergence sign = big PA; hilum overlay sign = mass** (not middle mediastinum).
@@ -145,6 +145,8 @@ Chronic PE presents like pulmonary hypertension: shortness of breath worse with 
 | Lung | Infarcts, effusion | **Mosaic attenuation**, scars |
 | Heart | Acute RV strain | RV hypertrophy, pulmonary hypertension |
 | Best test | **CTPA** | V/Q scan (more sensitive than CT for CTEPH) + CTPA |
+| Vessels (CTC) | Dilated, with surrounding edema | **Shrunken**, with **collaterals**; calcification in thrombus and wall |
+| Danger (CTC) | Sudden death (arrhythmia, acute right heart failure) | Pulmonary hypertension from raised vascular resistance |
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Acute = central clot; chronic = peripheral, web-like, possibly calcified, with mosaic lungs.** For finding chronic PE, the **V/Q scan is probably better than CT**.
@@ -197,7 +199,7 @@ Core Radiology summarizes the vessel changes of chronic PE and pulmonary hyperte
 
 ### Definitions
 - **Pulmonary hypertension** includes both arterial and venous causes. **Pulmonary arterial hypertension (PAH)** is reserved for WHO group 1.
-- Definition: **mean pulmonary artery pressure >20 mm Hg at rest** on right heart catheterization (2022 ESC/ERS; the older cutoff was ≥25 mm Hg). *Correction: the book states this as systolic pressure; the definition uses mean pressure, and the exercise criterion was dropped.*
+- Definition: **mean pulmonary artery pressure ≥25 mm Hg at rest** on right heart catheterization (CTC: pressures over 25 make the diagnosis). *(CTC p. 107)* *(corrected: the 2022 ESC/ERS definition lowered the threshold to mean PA pressure >20 mm Hg; the books use ≥25; Core Rad words it as systolic PA pressure ≥25 at rest or ≥30 with exercise, but the standard definition uses mean pressure.)*
 - **Pulmonary venous hypertension:** pulmonary capillary wedge pressure (a stand-in for pulmonary venous pressure) **≥18 mm Hg**.
 
 ### WHO groups (2018 World Symposium)
@@ -337,6 +339,8 @@ Other named ones:
 >
 > Left-sided PAPVR: an extra vessel lateral to the aortic arch on the axial image (arrow) can mimic a left SVC; on the coronal reformat it is a vertical vein (stars) carrying the left superior pulmonary vein up into the brachiocephalic vein. <span class="fig-src">Crack the Core, p. 104</span>
 
+- PAPVR is often of little or no physiologic consequence; a large shunt can cause pulmonary hypertension and right heart failure. *(CTC p. 104)*
+- **TAPVR:** all pulmonary veins drain to the right side; a **cyanotic** congenital lesion (see cardiac chapter). *(CTC p. 105)*
 - **Scimitar syndrome:** an anomalous **right inferior pulmonary vein draining into the IVC** (the curved "scimitar" vein) plus a **hypoplastic right lung**.
 
 > [!figure] Figure 6.12
@@ -365,6 +369,22 @@ Congenital absence of the proximal right or left PA, with the distal arteries st
 
 > [!pearl] Pearl · Crack the Core
 > **The interrupted PA is on the side opposite the aortic arch** (absent right PA with a left arch, absent left PA with a right arch). It is associated with PDA; an interrupted **left** PA goes with tetralogy and truncus. Patients get recurrent infections. Imaging: a small hemithorax; CT shows only one PA.
+
+---
+
+## Core Review points
+
+### Pulmonary hypertension
+- Young adult, big PA + shunt vascularity → **left-to-right shunt** (ASD/VSD). ([[Thoracic - Pulmonary vascular disease - Questions#Question 1|CR Q 1]])
+- A massively dilated PA can **compress the left main coronary artery**; treat with stenting. ([[Thoracic - Pulmonary vascular disease - Questions#Question 1|CR Q 1]])
+
+### Pulmonary AVM and veins
+- Pulmonary AVM: **simple** = one segmental feeding artery; **complex** = multiple feeders. ([[Thoracic - Pulmonary vascular disease - Questions#Question 2|CR Q 2]])
+- After pulmonary vein **ablation** for AF: **pulmonary vein stenosis**, ± venous infarct. ([[Thoracic - Pulmonary vascular disease - Questions#Question 3|CR Q 3]])
+
+### From other banks
+- Pulmonary AVM is a right-to-left shunt (paradoxical emboli); over half of patients with pulmonary AVMs have HHT ([[Cardiac - Valvular disease - Questions#Question 38|CR Q 38]]) ([[Peds - Pediatric cardiac - Questions#Question 68|CR Q 68]])
+- Embolization threshold was traditionally a ≥3 mm feeding artery; smaller feeders are now treated, since they still embolize ([[Vascular - Upper extremity vessels - Questions#Question 1|CR Q 1]])
 
 ---
 

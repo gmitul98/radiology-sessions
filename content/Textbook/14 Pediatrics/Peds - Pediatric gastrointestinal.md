@@ -117,6 +117,8 @@ On the radiograph the clue is an enteric tube that **coils or stops high** in th
 | Type 4 | Proximal TEF with distal EA | <1% | |
 | Type 5 | Double TEF | <1% | |
 
+*Crack the Core gives slightly different frequencies: distal-fistula (N/C) type 85%, isolated EA 10%, H-type 1%. CTC: no stomach gas = pure EA; excess stomach gas = H-type (or N-type) (CTC p. 196).*
+
 > [!figure] Figure 137.4
 > ![[CR p1129 fig2.jpg|520]]
 >
@@ -228,7 +230,7 @@ Clues to malrotation:
 > Malrotation on cross-section: the SMV sits to the left of the SMA (here at about 2 o'clock relative to the SMA) instead of its normal position on the right. <span class="fig-src">Crack the Core, p. 219</span>
 
 > [!pitfall] Pitfall · Crack the Core
-> **False-positive malrotation on upper GI = distal bowel obstruction** pushing the lax duodenum around. Also, the DJJ is mobile and can be displaced by your own compression, and even experienced pediatric radiologists sometimes disagree.
+> **False-positive malrotation on upper GI = distal bowel obstruction** pushing the lax duodenum around. Also (Core Radiology), the DJJ is mobile and can be displaced by your own compression, and even experienced pediatric radiologists sometimes disagree.
 
 ### Ladd bands and the Ladd procedure
 A **Ladd band** is a fibrous peritoneal stalk that tethers the malpositioned cecum to the abdominal wall and can cross and **kink the duodenum**, causing intermittent duodenal obstruction even without volvulus.
@@ -324,6 +326,7 @@ The **most common diagnosis in a newborn who fails to pass meconium.** The gangl
 ### Hirschsprung disease
 **Aganglionosis of the distal bowel.** Vagal neural crest cells migrate from top to bottom; when they stop early, the bowel below never relaxes. That means the **anus is always involved** and the affected segment is **continuous** from the anus upward.
 
+- **4:1 male** *(CTC p. 207)*.
 - Newborn **boys** who haven't passed stool by **48–72 hours**, with **explosive passage of meconium after a rectal exam**.
 - Range: **ultrashort** (internal sphincter only) to **total colonic** (1–3%, usually genetic).
 - **Up to one-third get Hirschsprung enterocolitis**, an NEC-like colitis; toxic megacolon is the fulminant form. Think of it in a neonate with obstruction plus colitis.
@@ -589,7 +592,7 @@ A remnant of the **omphalomesenteric (vitelline) duct**, which joins the fetal i
 
 - **Young children:** **painless GI bleeding** from ectopic gastric mucosa. Less often, a lead point for **intussusception** or **diverticulitis** that mimics appendicitis.
 - **Adults:** **small bowel obstruction** is the most common complication, then diverticulitis.
-- **Rule of 2s:** 2 inches long, 2 feet from the ileocecal valve, 2% of people, symptomatic before age 2, 2 kinds of ectopic tissue (gastric and pancreatic).
+- **Rule of 2s:** 2 inches long (about 2 cm wide), 2 feet from the ileocecal valve, 2% of people, symptomatic before age 2, 2 kinds of ectopic tissue (gastric and pancreatic).
 - **Tc-99m pertechnetate (Meckel) scan:** positive only if there is **ectopic gastric mucosa** (about 25%); the spot lights up at the same time and rate as the stomach.
 
 > [!figure|panels] Figure 137.32
@@ -608,7 +611,7 @@ Can cause obstruction; **up to 30% of new Crohn diagnoses are made in children.*
 
 **Duodenal hematoma.** The classic **bicycle handlebar** injury, but also **child abuse** and post-endoscopy. Usually **D3**: an ovoid mass in the wall or lumen. Retroperitoneal gas suggests perforation.
 
-**Enteric duplication cyst.** A developmental cyst, most often near the **ileum** (40%), that may or may not communicate with the lumen. On ultrasound, a cyst **with "gut signature"** (alternating echogenic and hypoechoic wall layers) is a duplication cyst; without it, think **omental cyst**. Associated with vertebral anomalies in about 30%. Can be a lead point.
+**Enteric duplication cyst.** A developmental cyst, most often near the **ileum** (40%), that may or may not communicate with the lumen. On ultrasound, a cyst **with "gut signature"** (alternating echogenic and hypoechoic wall layers) is a duplication cyst; without it, think **omental cyst**. Associated with vertebral anomalies in about 30%. Can be a lead point, and can cause in-utero obstruction or perforation *(CTC p. 211)*.
 
 **Gastroschisis vs omphalocele.**
 
@@ -623,6 +626,8 @@ Can cause obstruction; **up to 30% of new Crohn diagnoses are made in children.*
 | Outcome | Usually good (reflux after repair) | Worse, because of the associations |
 
 > [!pearl|margin] Pearl · Crack the Core
+> **Trisomy 18 is the most common chromosomal anomaly with omphalocele**; umbilical cord (allantoic) cysts also associate *(CTC p. 210)*. With gastroschisis the umbilicus is normal, just left of the defect *(CTC p. 210)*.
+>
 > **Omphalocele goes with malrotation and syndromes; gastroschisis goes with bowel atresia.** "Membrane = omphalocele; right side, no membrane = gastroschisis."
 
 ---
@@ -653,7 +658,7 @@ HIDA shows **poor hepatic extraction**, delayed clearance (beyond 12 hours), and
 > Neonatal hepatitis on HIDA. Top image: the 60-minute image (left panel) shows liver uptake with a large amount of blood pool activity, and activity in the bladder and diaper but none in bowel; the 24-hour image (right panel) still shows no bowel activity and abnormal persistent liver activity, suggesting hepatitis. Bottom image: a follow-up scan weeks later shows normal liver uptake and small bowel excretion, confirming resolution. <span class="fig-src">Core Radiology, p. 1139</span>
 
 ### Biliary atresia
-Obliteration of the **extrahepatic** bile ducts (the intrahepatic ducts actually proliferate). Without surgery it progresses to cirrhosis.
+Obliteration of the **extrahepatic** bile ducts (the intrahepatic ducts actually proliferate). Suspect it (or neonatal hepatitis) when newborn jaundice lasts **>2 weeks** *(CTC p. 215)*. Without surgery it progresses to cirrhosis.
 
 - **Ultrasound** can't always separate it from hepatitis, but clues are:
   - **Triangular cord sign:** an echogenic triangle of fibrous tissue at the porta hepatis (the obliterated duct) near the portal vein bifurcation.
@@ -714,12 +719,12 @@ Pediatric vascular anomalies are either **neoplasms** (new cell growth) or **mal
 ### Infantile hemangioma (hemangioendothelioma)
 Related vascular neoplasms and **the most common vascular liver tumor of infancy**, usually **under 1 year**. Core Radiology uses "infantile hemangioma" for both; hemangioendothelioma is usually benign but can metastasize.
 
-- **High-output congestive heart failure in up to 25%** (an AV shunt in the liver).
+- **High-output congestive heart failure in up to 25%** (an AV shunt in the liver). *Core Review quotes CHF in 50–60%; figures vary by source.*
 - **AFP normal; endothelial growth factor elevated.** About half have skin hemangiomas.
 - **Kasabach-Merritt syndrome:** vascular tumor + hemolytic anemia + consumptive coagulopathy (platelet trapping).
 - Focal, multifocal, or diffuse. **Very vascular, T2 bright, peripheral enhancement with delayed fill-in**; may have calcification, central necrosis, hemorrhage.
 - **Angiography:** a **big celiac artery and a small aorta below the celiac**, because so much flow goes to the liver.
-- **Natural history:** most **involute in the first year** (especially GLUT-1 positive lesions), often calcifying as they do. **Propranolol** speeds involution; embolization or surgery for CHF.
+- **Natural history:** most **involute spontaneously over months to years** (especially GLUT-1 positive lesions), progressively calcifying as they do. *Core Radiology says most involute in the first year of life (p. 1142); CTC says over months to years (p. 213).* **Propranolol** speeds involution; embolization or surgery for CHF.
 
 > [!figure|panels] Figure 137.34
 > ![[CR p1142 fig2.jpg|520]] ![[CR p1142 fig1.jpg|520]]
@@ -779,7 +784,7 @@ A malignant embryonal tumor and **the most common primary liver tumor of early c
 > Hepatoblastoma: **(1) Wilms / Beckwith-Wiedemann association, (2) high AFP, (3) precocious puberty from β-hCG.**
 
 ### Hepatocellular carcinoma
-Usually **over age 5**; the **second most common pediatric liver malignancy**. Like adults, it usually arises in **cirrhosis**: alpha-1-antitrypsin deficiency, **glycogen storage disease**, **tyrosinemia**, **biliary atresia**, Wilson disease, chronic viral hepatitis. **AFP is elevated.** It looks like adult HCC (arterial enhancement, washout) and often invades veins.
+Usually **over age 5**; the **second most common pediatric liver malignancy**. Like adults, it usually arises in **cirrhosis**: alpha-1-antitrypsin deficiency, **glycogen storage disease**, **tyrosinemia**, Fanconi syndrome *(CTC p. 214)*, **biliary atresia**, Wilson disease, chronic viral hepatitis. **AFP is elevated.** It looks like adult HCC (arterial enhancement, washout) and often invades veins.
 
 **Fibrolamellar HCC:** patients **10–35** with **no cirrhosis and normal AFP**. Buzzword **central scar**.
 
@@ -829,6 +834,7 @@ The pancreas is affected in about 90% of CF patients. Thick secretions block the
 ### Sickle cell spleen
 Too big or too small:
 - **Too big: acute splenic sequestration** is the **second most common cause of death in sickle cell patients under 10**. The clue is a **large spleen** with pain, tachycardia, and hypotension, since most sickle cell spleens are small. Enlarged spleens can also get abscesses and large wedge-shaped infarcts.
+- Infarcted splenic tissue: hypoechoic on US with linear bright bands *(CTC p. 216)*.
 - **Too small: autosplenectomy.** Repeated micro-infarcts shrink the spleen to a tiny, often **calcified** nubbin by about **age 8**.
 
 > [!pearl|margin] Pearl · Crack the Core
@@ -867,9 +873,9 @@ The right lung has **two fissures**; the left has one. Two fissures on both side
 | --- | --- | --- |
 | Lungs | Two fissures on both sides (bilateral minor fissure) | One fissure on both sides |
 | Spleen | **Absent** | **Multiple** |
-| Heart | **More severe** congenital heart disease | Less severe |
+| Heart | **More severe** congenital heart disease (e.g., TAPVR) *(Core Rad p. 1121)* | Less severe (ASD, VSD) *(Core Rad p. 1121)* |
 | Aorta/IVC | **Same side** (reversed or juxtaposed) | **Interrupted IVC, azygos continuation** |
-| Other | Infection risk (no spleen) | **Biliary atresia**, dorsal pancreatic agenesis |
+| Other | Infection risk (no spleen) | **Biliary atresia** (~10%, *CTC p. 218*), dorsal pancreatic agenesis |
 | Both | **Malrotation** | **Malrotation** |
 
 > [!figure] Figure 137.45
@@ -884,6 +890,47 @@ The right lung has **two fissures**; the left has one. Two fissures on both side
 
 > [!pearl] Pearl · Crack the Core
 > The IVC belongs on the right. If you are "bilateral left," you have no proper right-sided IVC, so you get **azygos continuation (polysplenia)**. The other pattern (reversed aorta/IVC) goes with **asplenia**.
+
+## Core Review points
+
+### Obstruction and malrotation
+- Malrotation: cecum abnormally placed in ~80% (enema can show it); SMA/SMV relationship reversed in ~60%. ([[Peds - Pediatric gastrointestinal - Questions#Question 3|CR Q 3]])
+- Normal-caliber colon on enema with high ileal atresia (proximal to mid ileum); low ileal atresia gives a microcolon. ([[Peds - Pediatric gastrointestinal - Questions#Question 8|CR Q 8]])
+- Meconium peritonitis: associated with polyhydramnios (not oligohydramnios); prognosis generally good. ([[Peds - Pediatric gastrointestinal - Questions#Question 13|CR Q 13]])
+- Antenatal cerebral ventriculomegaly fits trisomy 21, the setting of a double bubble. ([[Peds - Pediatric gastrointestinal - Questions#Question 50|CR Q 50]])
+
+### Stomach and duodenum
+- Suspected pyloric stenosis is not an emergency: nonemergent ultrasound. ([[Peds - Pediatric gastrointestinal - Questions#Question 4|CR Q 4]])
+- Pyloric stenosis US: double-track sign and mucosal heaping; watch an extra 3–5 minutes to exclude pylorospasm. ([[Peds - Pediatric gastrointestinal - Questions#Question 5|CR Q 5]])
+- Duodenal obstruction after blunt trauma: next step is cross-sectional imaging for intramural hematoma. ([[Peds - Pediatric gastrointestinal - Questions#Question 22|CR Q 22]])
+- Duodenal hematoma causes include anticoagulation and endoscopic biopsy, besides accidental and non-accidental trauma. ([[Peds - Pediatric gastrointestinal - Questions#Question 23|CR Q 23]])
+- Tc-99m sulfur colloid milk scan shows reflux and measures liquid gastric emptying. ([[Peds - Pediatric gastrointestinal - Questions#Question 38|CR Q 38]])
+
+### Biliary and liver
+- HIDA with no bowel activity at 6 h: obtain 24-hour delayed images. ([[Peds - Pediatric gastrointestinal - Questions#Question 15|CR Q 15]])
+- Kasai works best before 60 days; severe neonatal hepatitis can mimic atresia, so biopsy is sometimes needed. ([[Peds - Pediatric gastrointestinal - Questions#Question 16|CR Q 16]])
+- Phenobarbital pretreatment raises HIDA specificity for biliary atresia. ([[Peds - Pediatric gastrointestinal - Questions#Question 17|CR Q 17]])
+- Hepatoblastoma: AFP elevated in ≥90%; also trisomy 18, Gardner syndrome, glycogen storage disease 1a. ([[Peds - Pediatric gastrointestinal - Questions#Question 21|CR Q 21]])
+- Gallbladder hydrops with fever, rash, strawberry tongue = Kawasaki; risk of coronary artery aneurysms. ([[Peds - Pediatric gastrointestinal - Questions#Question 26|CR Q 26]])
+- Infantile hemangioendothelioma radiograph: hepatosplenomegaly, displaced bowel, cardiomegaly from AV shunting. ([[Peds - Pediatric gastrointestinal - Questions#Question 44|CR Q 44]])
+- Congenital extrahepatic portosystemic (Abernethy) shunt: splenic/SMV drain directly to IVC. Type 1 = absent intrahepatic portal vein; type 2 = present. ([[Peds - Pediatric gastrointestinal - Questions#Question 48|CR Q 48]])
+- Type 1 shunt: female predilection; polysplenia, congenital heart disease, malrotation. ([[Peds - Pediatric gastrointestinal - Questions#Question 49|CR Q 49]])
+
+### Bowel, pancreas, other
+- Pancreatic pseudocyst: most common complication of pediatric pancreatitis (late, ~4 weeks). ([[Peds - Pediatric gastrointestinal - Questions#Question 12|CR Q 12]])
+- Enteric duplication cyst can contain gastric mucosa: Meckel scan may help. ([[Peds - Pediatric gastrointestinal - Questions#Question 18|CR Q 18]])
+- Echogenic fetal bowel suggests cystic fibrosis. ([[Peds - Pediatric gastrointestinal - Questions#Question 25|CR Q 25]])
+- Omphalocele: umbilical cord inserts into the defect. ([[Peds - Pediatric gastrointestinal - Questions#Question 29|CR Q 29]])
+- NEC with pneumatosis but no free air: bowel rest, antibiotics, serial radiographs. ([[Peds - Pediatric gastrointestinal - Questions#Question 31|CR Q 31]])
+- Pneumatosis alone is not a surgical indication; free air is. ([[Peds - Pediatric gastrointestinal - Questions#Question 32|CR Q 32]])
+- Meckel diverticulum is a true diverticulum (all wall layers). ([[Peds - Pediatric gastrointestinal - Questions#Question 33|CR Q 33]])
+- H2 blocker (cimetidine) pretreatment improves Meckel scan sensitivity. ([[Peds - Pediatric gastrointestinal - Questions#Question 34|CR Q 34]])
+- MRI and CT have similar sensitivity for pediatric appendicitis; CT beats ultrasound. ([[Peds - Pediatric gastrointestinal - Questions#Question 37|CR Q 37]])
+- Colonic thumbprinting = submucosal edema of colitis (ischemic, ulcerative, infectious). ([[Peds - Pediatric gastrointestinal - Questions#Question 40|CR Q 40]])
+- Abdominal pain in a child can be lower-lobe pneumonia: check the lung bases. ([[Peds - Pediatric gastrointestinal - Questions#Question 41|CR Q 41]])
+- Crohn on MR enterography: terminal ileal enhancement with restricted diffusion. ([[Peds - Pediatric gastrointestinal - Questions#Question 42|CR Q 42]])
+- Fluoroscopy dose falls when magnification is reduced (larger field of view). ([[Peds - Pediatric gastrointestinal - Questions#Question 46|CR Q 46]])
+- PTLD after transplant is mostly EBV-driven; extranodal disease more common than nodal. ([[Peds - Pediatric gastrointestinal - Questions#Question 52|CR Q 52]])
 
 ---
 

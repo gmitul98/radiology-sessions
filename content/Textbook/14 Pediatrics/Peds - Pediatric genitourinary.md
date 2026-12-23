@@ -58,7 +58,7 @@ For the adult versions of these organs see [[GU - Kidneys]], [[GU - Ureter]], [[
 | **Urethra / bladder outlet** | Posterior urethral valves, neurogenic bladder |
 
 ### UPJ obstruction
-UPJ obstruction is the **most common congenital anomaly of the GU tract in neonates** and the **most common cause of unilateral hydronephrosis in children**. About 20% are bilateral. Causes include abnormal development of the upper ureter (intrinsic muscle defect at the UPJ, the most common), an **aberrant crossing renal artery**, an aperistaltic ureteral segment, or nothing identifiable.
+UPJ obstruction is the **most common congenital anomaly of the GU tract in neonates** and the **most common cause of unilateral hydronephrosis in children**. About 20% are bilateral. Causes include abnormal development of the upper ureter (intrinsic muscle defect at the UPJ, the most common, ~80% per *CTC p. 221*), an **aberrant crossing renal artery**, an aperistaltic ureteral segment, or nothing identifiable.
 
 Imaging shows **hydronephrosis with a dilated renal pelvis and a normal-caliber ureter** below it. Treatment is pyeloplasty.
 
@@ -106,6 +106,7 @@ Really an IVC developmental anomaly: the IVC forms in front of the right ureter 
 
 ### Who gets imaged, and with what
 - The work-up of a child with a **febrile UTI** is controversial; it usually involves **renal ultrasound** and often a **VCUG**.
+- VUR is found in about **50% of children with a UTI** *(CTC p. 224)*.
 - **Ultrasound is not sensitive for reflux**, although **urothelial thickening** suggests it. About **5% of children with a UTI and a normal ultrasound still have VUR**.
 - **Siblings** of children with reflux are screened, because **25–50%** of siblings have asymptomatic VUR.
 - **Fluoroscopic VCUG** is usually the first test: it grades reflux, shows the upper-tract anatomy, and lets you look at the urethra. In boys, partial **posterior urethral valves** can be the cause of UTI.
@@ -267,7 +268,7 @@ A congenital muscle disorder of the **abdominal wall** and of the **smooth muscl
 - **Associated reproductive anomalies:** unicornuate uterus or a rudimentary horn in girls (Core Rad groups these under **Mayer-Rokitansky-Küster-Hauser**), and in boys an **absent epididymis and vas deferens with a seminal vesicle cyst** on the same side.
 
 > [!pearl] Pearl · Crack the Core
-> **Unilateral renal agenesis → look at the reproductive organs.** About 70% of women have a genital anomaly (usually unicornuate uterus); about 20% of men lack the ipsilateral epididymis and vas and have a **seminal vesicle cyst**. Prenatally, look for an **absent renal artery** off the aorta.
+> **Unilateral renal agenesis → look at the reproductive organs.** About 70% of women have a genital anomaly (usually unicornuate uterus; *Core Review quotes 90%*); about 20% of men lack the ipsilateral epididymis and vas and have a **seminal vesicle cyst**. Prenatally, look for an **absent renal artery** off the aorta.
 
 ### Horseshoe kidney
 The **most common fusion anomaly**: the lower poles fuse across the midline, and ascent stops at the **inferior mesenteric artery**.
@@ -277,7 +278,7 @@ The **most common fusion anomaly**: the lower poles fuse across the midline, and
 - **Classic association: Turner syndrome.**
 
 ### Crossed fused renal ectopia
-One kidney (more often the **left**) crosses the midline and fuses to the **lower pole** of the other kidney, but **each ureter still enters the bladder on its own side**. Complications: stones, infection, hydronephrosis.
+One kidney (more often the **left**) crosses the midline and fuses to the **lower pole** of the other kidney, but **each ureter still enters the bladder on its own side**. Complications: stones, infection, hydronephrosis (~50%, *CTC p. 220*).
 
 > [!figure] Figure 138.9
 > ![[CTC1 p220 d1.jpg|520]]
@@ -429,7 +430,7 @@ Tiny cysts from **diffuse dilation of the collecting tubules**, too small to res
 RCC is far more common in adults, but it occurs in **older children and teens (usually 10–12 years in CR; most common renal malignancy at 15–19 per CTC)**. Under 1% of all RCCs are in children, often with **von Hippel-Lindau**. **Renal medullary carcinoma** is a very aggressive RCC in patients with **sickle cell trait**.
 
 > [!pearl] Pearl · Crack the Core
-> **The most common pediatric RCC is the translocation subtype**, classically after **prior cytotoxic chemotherapy**; it is often denser than cortex on non-contrast CT. Clear cell RCC in a child means **screen for VHL**. Compared with Wilms, RCC is **smaller, older, and more likely to calcify**.
+> **The most common pediatric RCC is the translocation subtype**, classically after **prior cytotoxic chemotherapy**; it is often denser than cortex on non-contrast CT. Clear cell RCC in a child means **screen for VHL** (VHL RCCs are usually bilateral, *CTC p. 226*). Compared with Wilms, RCC is **smaller, older, and more likely to calcify**.
 
 ### Rhabdoid tumor
 A rare, very aggressive tumor of the kidney or brain (the two can occur together). It appears in the **first year of life** and has the **worst prognosis of all pediatric renal tumors**. The classic finding is a **subcapsular fluid crescent** (hemorrhage) around an ill-defined mass.
@@ -468,6 +469,7 @@ The **most common solid renal tumor of the neonate** ("solid renal tumor of infa
 - **It is a precursor to Wilms**, so these children get screening ultrasound. Worrisome changes are **rapid growth, heterogeneity, a more spherical shape, and enhancement**.
 - It may be peripheral or central (the rarer central type progresses to Wilms more often).
 - It is found in **30% of Wilms nephrectomies** and in **essentially all bilateral Wilms**.
+- Rests are found in about **1% of infants** and usually regress on their own *(CTC p. 227)*.
 
 > [!figure|panels] Figure 138.17
 > ![[CR p1153 fig3.jpg|520]] ![[CR p1153 fig2.jpg|520]]
@@ -511,9 +513,10 @@ The **metanephric blastema** forms the renal parenchyma; the **ureteric bud** fo
 ### Neuroblastoma
 A malignancy of primitive **neural crest cells** of the sympathetic chain. It is the **most common extracranial solid malignancy of childhood**, usually at **1–5 years (mean 2)**, and can be present at birth. Sites: **adrenal** (most common, ~35%), then extra-adrenal retroperitoneum (~30%), posterior mediastinum (~20%), and neck.
 
+- **95% before age 10**; **crossing the midline or contralateral positive nodes = stage 3** *(CTC p. 231)*.
 - **Associations:** NF-1, Hirschsprung, DiGeorge, Beckwith-Wiedemann (most are sporadic).
 - **Opsoclonus-myoclonus** ("dancing eyes, dancing feet") is a paraneoplastic syndrome, more often with **thoracic** primaries.
-- **CT:** a suprarenal mass that **calcifies** and **encases** vessels without narrowing them. Wilms, by contrast, displaces and invades vessels.
+- **CT:** a suprarenal mass that **calcifies** and **encases** vessels without invading them. Wilms, by contrast, displaces and invades vessels.
 - **MRI:** extends into the **neural foramina and spinal canal**; **restricted diffusion** (very cellular).
 - **I-123 MIBG positive** (catecholamine-secreting). Other catecholamine tumors (pheochromocytoma, carcinoid, medullary thyroid cancer) are rare in kids.
 - **Metastases in ~75%**, usually to **bone marrow** (permeative, lytic). A classic picture is a **subdural / skull mass arising from the calvarial marrow**, or "raccoon eyes" from orbital metastases.
@@ -607,7 +610,7 @@ A group of enzyme defects in cortisol synthesis, most often **21-hydroxylase def
 > **Neonatal adrenal insufficiency doesn't tell you mass vs hemorrhage.** Most cases are CAH (cerebriform glands), but hemorrhage and neuroblastoma can both destroy the gland. "Genital ambiguity" → **21-hydroxylase deficiency**.
 
 ### Adrenocortical carcinoma
-Extremely rare (1–2 per million per year). **Bimodal: under 5 years and in the 40s–50s.** In children it is associated with **Beckwith-Wiedemann and Li-Fraumeni**. It is a large heterogeneous mass that can invade the liver and calcify.
+Extremely rare (1–2 per million per year). **Bimodal: under 5 years and in adults in the fourth–fifth decades.** In children it is associated with **Beckwith-Wiedemann and Li-Fraumeni**. It is a large heterogeneous mass that can invade the liver and calcify.
 
 > [!figure] Figure 138.22
 > ![[CR p1157 fig1.jpg|520]]
@@ -647,7 +650,7 @@ Outflow obstruction plus hormonal stimulation distends the vagina and/or uterus,
 - **Hematometrocolpos:** vagina and uterus full of blood, at menarche, most often from an **imperforate hymen**. Other causes are vaginal stenosis or atresia and cervical stenosis.
 
 > [!pearl] Pearl · Crack the Core
-> Hydrometrocolpos: a **midline pelvic mass behind the bladder** that can cause **hydronephrosis** from mass effect. It presents as an infant mass or a **teenager with primary amenorrhea and cyclic pain**. Associated with **uterus didelphys** (often with a transverse vaginal septum).
+> Hydrometrocolpos: a **midline pelvic mass behind the bladder** that can cause **hydronephrosis** from mass effect. It presents as an infant mass or a **teenager with primary amenorrhea and cyclic pain**. Associated with **uterus didelphys** (~75% with a transverse vaginal septum, *CTC p. 233*).
 
 - **Ovarian dermoid** (mature cystic teratoma); see Section 10.
 
@@ -681,7 +684,7 @@ Outflow obstruction plus hormonal stimulation distends the vagina and/or uterus,
 > [!pearl] Pearl · Crack the Core
 > **Image the bladder full.** A collapsed, thick bladder wall can hide a mass. Rhabdomyosarcoma has a **bimodal peak (2–4 and 15–17 years)**; the most common overall site is head and neck (orbit, nasopharynx), ~20% in bladder or prostate, ~20% metastatic at diagnosis.
 
-**Sacrococcygeal teratoma** is the **most common tumor of the fetus and newborn**, usually seen prenatally. After birth it is a **skin-covered mass at the midline buttocks**. Imaging shows a mix of **cystic, solid, and fatty** parts. Most (~80%) are benign; those found in older infants are more often malignant.
+**Sacrococcygeal teratoma** is the **most common tumor of the fetus and newborn**, usually seen prenatally. After birth it is a **skin-covered mass at the midline buttocks**. Imaging shows a mix of **cystic, solid, and fatty** parts. Most (~80%) are benign; those found in older infants are more often malignant. Size alone causes trouble: GI mass effect, hip dislocation, nerve compression with incontinence *(CTC p. 236)*.
 
 > [!figure] Figure 138.26
 > ![[CTC1 p236 d1.jpg|520]]
@@ -701,7 +704,7 @@ This section is from Crack the Core only; adult details are in [[GU - Scrotum an
 ### Ovary
 - **Torsion in a child can happen with a normal ovary** (a hypermobile ovary), unlike adults where a mass is usually the lead point. Ovarian volume in kids varies too much for a fixed cutoff, so **compare with the other side**: suspect torsion if the ovary is **≥3 times** the size of the normal one. Peripheral follicles with **fluid-debris levels** are another adolescent finding.
 - If there is a mass, it is usually a **mature cystic teratoma** or a large follicular cyst, almost never cancer.
-- **Ovarian neoplasms:** about two-thirds are benign dermoids; the rest are malignant, mostly **germ cell** tumors. Mural nodules, thick septa, ascites, implants, and adenopathy suggest malignancy.
+- **Ovarian neoplasms:** about two-thirds are benign dermoids; the rest are malignant, mostly (~75%) **germ cell** tumors. Mural nodules, thick septa, ascites, implants, and adenopathy suggest malignancy.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Pediatric ovarian torsion = an ovary ≥3× the size of the other one**, with or without flow. No mass is needed.
@@ -710,24 +713,61 @@ This section is from Crack the Core only; adult details are in [[GU - Scrotum an
 **Acute scrotal pain** in a child: torsion of the testicular appendage, testicular torsion, or epididymo-orchitis.
 - **Torsion of the testicular appendage** is the **most common cause of acute scrotal pain at ages 7–14**. Blue dot sign; an appendage **>5 mm** is the best indicator.
 - **Testicular torsion:** the **bell clapper deformity** (often bilateral, so the other side is pexied). Doppler shows absent or reduced flow, an enlarged, slightly hypoechoic testis.
-- **Epididymitis:** peaks under 2 and over 6 years; enlarged hyperemic epididymal head. **Isolated orchitis is rare; if isolated, think mumps.**
+- **Epididymitis:** peaks under 2 and over 6 years; enlarged hyperemic epididymal head (the most commonly involved part). **Isolated orchitis is rare; if isolated, think mumps.**
 
 **Painless swelling:**
 - **Hydrocele** is the most common cause of painless scrotal swelling; congenital ones come from a **patent processus vaginalis**. A septated hydrocele is a hematocele or pyocele.
-- **Varicocele:** usually left and idiopathic in teens. An **isolated right varicocele → CT of the abdomen** to look for a mass or thrombus.
+- **Varicocele:** usually left and idiopathic in teens. An **isolated right varicocele → CT of the abdomen** to look for a mass or thrombus (causes include nutcracker, RCC, retroperitoneal fibrosis, portal hypertension with splenorenal shunt; *CTC p. 234*).
 - **HSP** is the most common cause of idiopathic scrotal edema.
 
 **Masses:**
 - An **extratesticular solid mass** in a boy is **paratesticular (embryonal) rhabdomyosarcoma** until proven otherwise.
 - The two germ cell tumors of the first decade are **yolk sac tumor** (heterogeneous mass in a child under 2, **AFP** elevated) and **teratoma** (pure teratoma in kids under 2; unlike ovarian teratoma, can behave aggressively).
 - **Sertoli cell tumor** subtype with bilateral calcified masses → **Peutz-Jeghers**.
-- **Testicular microlithiasis:** multiple tiny echogenic foci; the cancer link is controversial.
+- **Testicular microlithiasis:** multiple tiny echogenic foci; the cancer link is controversial (CTC suggests follow-up at 6 months, then yearly; *CTC p. 235*).
 
 > [!pearl] Pearl · Crack the Core
 > **Paratesticular rhabdomyosarcoma** is by far the most common extratesticular mass in boys: painless, afebrile scrotal swelling in a young child with a **heterogeneous, vascular mass outside the testis**.
 
 > [!nextstep] Next step · Crack the Core
 > **Isolated right-sided varicocele → next step CT abdomen**, looking for a mass, renal vein thrombus, or other cause of obstruction.
+
+## Core Review points
+
+### Kidney and collecting system
+- Obstructed upper-pole moiety of a duplex can look like a single large upper-pole "cyst" with little cortex. ([[Peds - Pediatric genitourinary - Questions#Question 4|CR Q 4]])
+- Diuretic renogram: prompt downsloping washout after furosemide = dilated but non-obstructed; flat or rising curve = obstruction (pyeloplasty). ([[Peds - Pediatric genitourinary - Questions#Question 9|CR Q 9]])
+- ADPKD in a teen with hypertension: berry aneurysms in ~10%. ([[Peds - Pediatric genitourinary - Questions#Question 11|CR Q 11]])
+- Weigert-Meyer: the lower-pole moiety is prone to reflux and also to UPJ obstruction. ([[Peds - Pediatric genitourinary - Questions#Question 25|CR Q 25]])
+- Unilateral renal agenesis is more common in males; the solitary kidney is hypertrophied. ([[Peds - Pediatric genitourinary - Questions#Question 33|CR Q 33]])
+- DMSA is the most sensitive test for acute pyelonephritis (photopenic cortical defects). ([[Peds - Pediatric genitourinary - Questions#Question 44|CR Q 44]])
+- Medullary nephrocalcinosis: echogenic pyramids, rarely shadowing; most causes involve hypercalciuria (distal RTA, immobilization). ([[Peds - Pediatric genitourinary - Questions#Question 49|CR Q 49]])
+- In children the two kidneys should measure within 1 cm of each other. ([[Peds - Pediatric genitourinary - Questions#Question 50|CR Q 50]])
+- Fibromuscular dysplasia in a teen: renal artery beading and small aneurysms; hypertension is the usual presentation. ([[Peds - Pediatric genitourinary - Questions#Question 55|CR Q 55]])
+
+### Tumors
+- Pediatric abdominal mass: ultrasound first, then MRI to define origin and extent. ([[Peds - Pediatric genitourinary - Questions#Question 13|CR Q 13]])
+- Wilms staging work-up: chest CT for lung metastases, plus contralateral kidney and renal vein/IVC. ([[Peds - Pediatric genitourinary - Questions#Question 15|CR Q 15]])
+- Wilms overall survival is >90%; favorable and unfavorable histologies exist. ([[Peds - Pediatric genitourinary - Questions#Question 16|CR Q 16]])
+- Neuroblastoma: N-myc amplification means a poor prognosis. ([[Peds - Pediatric genitourinary - Questions#Question 27|CR Q 27]])
+- Before MIBG, stop drugs that block uptake (tricyclics such as imipramine, reserpine, amphetamine-like drugs). ([[Peds - Pediatric genitourinary - Questions#Question 28|CR Q 28]])
+- Multilocular cystic renal tumor spans cystic nephroma to cystic partially differentiated nephroblastoma; indistinguishable, so resect. ([[Peds - Pediatric genitourinary - Questions#Question 38|CR Q 38]])
+- Perilobar rests go with Beckwith-Wiedemann and hemihypertrophy; intralobar rests with Drash, aniridia, WAGR. ([[Peds - Pediatric genitourinary - Questions#Question 43|CR Q 43]])
+- WT1-related Wilms syndromes include Denys-Drash and WAGR. ([[Peds - Pediatric genitourinary - Questions#Question 59|CR Q 59]])
+
+### Bladder, urethra, pelvis
+- PUV "pop-off" (urinoma/urinary ascites, unilateral reflux, large diverticulum) protects renal function. ([[Peds - Pediatric genitourinary - Questions#Question 22|CR Q 22]])
+- Hematometrocolpos: the vagina distends more than the uterus. ([[Peds - Pediatric genitourinary - Questions#Question 37|CR Q 37]])
+- Spinning-top urethra in a girl = dysfunctional voiding. ([[Peds - Pediatric genitourinary - Questions#Question 39|CR Q 39]])
+- Infant girl with vaginal discharge and a mass behind the bladder: botryoid rhabdomyosarcoma; MRI to characterize. ([[Peds - Pediatric genitourinary - Questions#Question 41|CR Q 41]])
+
+### Scrotum and ovary
+- Torsed appendix testis: avascular nodule between testis and epididymis; supportive care only. ([[Peds - Pediatric genitourinary - Questions#Question 18|CR Q 18]])
+- Ovarian dermoid: Rokitansky nodule is typical; MRI preferred to characterize; torsion in ~16%. ([[Peds - Pediatric genitourinary - Questions#Question 20|CR Q 20]])
+- Testicular microlithiasis is not urgent: routine follow-up or self-examination. ([[Peds - Pediatric genitourinary - Questions#Question 23|CR Q 23]])
+- Equivocal ultrasound for adolescent ovarian torsion: emergent MRI; a non-enhancing ovary is nonviable. ([[Peds - Pediatric genitourinary - Questions#Question 47|CR Q 47]])
+- Torsion compromises lymphatics, then veins, then arteries, so arterial flow can persist. ([[Peds - Pediatric genitourinary - Questions#Question 48|CR Q 48]])
+- Early testicular torsion: echotexture can be normal; absent flow alone warrants stat urology. ([[Peds - Pediatric genitourinary - Questions#Question 51|CR Q 51]])
 
 ---
 

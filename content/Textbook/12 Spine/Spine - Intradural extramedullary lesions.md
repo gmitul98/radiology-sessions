@@ -33,6 +33,7 @@ cssclasses: [textbook, sys-spine]
 > - [[#3. Spinal dysraphism|3. Spinal dysraphism]]
 > - [[#4. Cysts, webs, and cord herniation|4. Cysts, webs, and cord herniation]]
 > - [[#5. Inflammatory lesions of the roots and meninges|5. Inflammatory lesions of the roots and meninges]]
+> - [[#Core Review points|Core Review points]]
 > - [[#6. Practice cases|6. Practice cases]]
 
 ---
@@ -69,6 +70,7 @@ Contents:
 - **Older women.** Prior radiation is a risk factor.
 - **NF2** association, especially in children or when multiple.
 - **Intensely enhancing mass with a dural tail**, most often in the **thoracic** spine. Calcification is uncommon.
+- *Calcification: Core Radiology calls it uncommon; CTC says meningiomas can calcify (CTC p. 298) and the Neuro Core Review calls it common ([[Spine - Intradural extramedullary lesions - Questions#Question 4|CR Q 4]]).*
 
 > [!pitfall] Pitfall · Crack the Core
 > Meningiomas **adhere to the dura but don't originate from it**. About **70% are in women**. Favorite spots: the **posterolateral thoracic** spine and the **anterior cervical** spine. They are T1 iso to dark, slightly T2 bright, and enhance brightly and homogeneously; they can calcify.
@@ -103,7 +105,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 > **Medulloblastoma is the most common primary brain tumor to drop.** **Breast cancer is the most common systemic tumor** to seed the leptomeninges, followed by lung and melanoma.
 
 ### Myxopapillary ependymoma
-- **The most common tumor of the cauda equina region**, arising from ependymal glia in the **conus and filum terminale**. A benign (WHO I) variant of ependymoma.
+- **The most common tumor of the cauda equina region**, arising from ependymal glia in the **conus and filum terminale**. A low-grade variant of ependymoma (now CNS WHO grade 2 under WHO 2021; *corrected, the books list it as grade I*).
 - **Slow growing**, so it's often large and **sausage-shaped** when found, **scalloping the vertebral bodies** and widening the canal.
 - **Frequent hemorrhage:** peripheral hemosiderin is dark on T2 and blooms on GRE.
 
@@ -137,10 +139,13 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 - **Open** = not covered by skin (old term **spina bifida aperta/cystica**). **Closed** = skin-covered (old term **spina bifida occulta**). **Closed dysraphisms are more common.**
 - Strictly, "spina bifida" just means unfused posterior elements, but people use it for dysraphism in general.
 - **Most common open dysraphism: myelomeningocele.**
+- Open dysraphism: exposed placode, **always tethered**, linked to **diastematomyelia and Chiari II**; treated with early surgery *(CTC p. 258)*.
 - **Closed spectrum:** split cord malformation, caudal regression, persistent ventriculus terminalis, dorsal dermal sinus, neurenteric cyst, spinal lipomas (including lipomyelomeningocele), **meningocele** (herniated CSF-filled dural sac), and **myelocystocele** (a syrinx herniating outside the canal).
 
 > [!pearl] Pearl · Crack the Core
-> CTC sorts closed dysraphisms into **with a subcutaneous mass** (meningocele, lipomyelocele/lipomyelomeningocele, terminal myelocystocele) and **without one** (intradural lipoma, fatty filum, tight filum, dermal sinus, diastematomyelia, caudal regression). A **meningocele contains no neural tissue**; it can also be anterior (presacral).
+> CTC sorts closed dysraphisms into **with a subcutaneous mass** (meningocele, lipomyelocele/lipomyelomeningocele, terminal myelocystocele) and **without one** (intradural lipoma, fatty filum, tight filum, dermal sinus, diastematomyelia, caudal regression). A **meningocele contains no neural tissue**; it can also be anterior (presacral). Usually lumbar or sacral, occasionally cervical *(CTC p. 258)*.
+>
+> **Lipomyelocele vs lipomyelomeningocele:** both skin-covered lipomas through a dural defect; the placode-lipoma interface is **inside the canal in lipomyelocele** and outside it in lipomyelomeningocele *(CTC p. 258)*.
 
 ### Myelomeningocele
 - Neural placode and meninges protrude through a posterior element defect **above the skin surface**.
@@ -178,6 +183,8 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 - A **clinical** syndrome (back and leg pain, spasticity, decreased leg sensation, bladder dysfunction) from traction on the caudal cord.
 - Causes: **spinal lipomas, a tight filum (>2 mm thick)**, and **repaired myelomeningocele**.
 - **The conus should end above the inferior endplate of L2.** Lower than that suggests tethering.
+- Tethering can be **primary** (isolated, more often shown on ultrasound as a level-counting exercise) or **secondary** (myelomeningocele, filar lipoma, trauma; more often shown on MRI) *(CTC p. 256)*.
+- Low-lying cords travel with spina bifida stigmata such as **hair tufts** *(CTC p. 256)*.
 
 > [!figure] Figure 109.4
 > ![[CTC1 p256 d1 crop.jpg|520]]
@@ -199,7 +206,7 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 > Fatty filum: Sagittal T1-weighted MRI shows a hyperintense lesion in the filum (arrow), representing fat in the filum terminale. <span class="fig-src">Core Radiology, p. 875</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Fatty filum vs tight filum:** a fatty filum is a thin T1-bright line with a **normal conus**, an incidental finding. A **tight filum is thick (>2 mm) with a low conus** (below L2), and causes tethered cord syndrome. Intradural lipomas are most common in the **dorsal thoracic** spine.
+> **Fatty filum vs tight filum:** a fatty filum is a thin T1-bright line with a **normal conus**, an incidental finding. A **tight filum is thick (>2 mm) with a low conus** (below L2), and causes tethered cord syndrome. Intradural lipomas are most common in the **dorsal thoracic** spine and may or may not have a posterior element defect *(CTC p. 259)*.
 
 ### Persistent ventriculus terminalis
 - The "fifth ventricle": a dilated central canal at the conus that normally regresses in infancy. Persisting into childhood or adulthood, it can cause symptoms.
@@ -344,6 +351,19 @@ Leptomeningeal spread coats the cord and roots with a fine layer of enhancement 
 | Time course | **Acute** (weeks), improves | **Chronic** (months), relapsing | After surgery, infection, intrathecal drug | Known cancer |
 | Roots | **Smooth enhancement**, anterior > posterior | **Markedly thickened** ("onion bulb") | **Clumped or peripheral (empty sac)** | Nodular or sugar-coating enhancement |
 | Clue | Campylobacter, ascending weakness | Plexus and peripheral nerves too | Prior lumbar surgery | Medulloblastoma, breast, lung, melanoma |
+
+---
+
+## Core Review points
+
+### Roots and dura
+- Diffuse fusiform **nonenhancing** root enlargement with distal weakness and family history: **Charcot-Marie-Tooth** ([[Spine - Intradural extramedullary lesions - Questions#Question 3|CR Q 3]]).
+- **Dural ectasia** (NF1, Marfan, Ehlers-Danlos): smooth posterior vertebral scalloping, widened foramina, ± lateral meningocele, no bone destruction ([[Spine - Intradural extramedullary lesions - Questions#Question 9|CR Q 9]]).
+
+### Dysraphism and variants
+- **Caudal regression type 1:** high blunt conus, more severe sacral agenesis. **Type 2:** low tethered conus, milder agenesis ([[Spine - Intradural extramedullary lesions - Questions#Question 11|CR Q 11]]).
+- Smooth central canal dilation at the conus, no enhancement or septations = **terminal ventricle**; no workup ([[Spine - Intradural extramedullary lesions - Questions#Question 13|CR Q 13]]).
+- Split cord malformation: thoracolumbar; often with segmentation anomalies, scoliosis, and a **hairy patch** ([[Spine - Intradural extramedullary lesions - Questions#Question 14|CR Q 14]]).
 
 ---
 

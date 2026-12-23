@@ -40,6 +40,7 @@ cssclasses: [textbook, sys-msk]
 > - [[#11. SLAP, GLAD, and paralabral cysts|11. SLAP, GLAD, and paralabral cysts]]
 > - [[#12. Entrapment neuropathies|12. Entrapment neuropathies]]
 > - [[#13. Shoulder arthroplasty and fractures (CTC)|13. Shoulder arthroplasty and fractures (CTC)]]
+> - [[#Core Review points|Core Review points]]
 > - [[#14. Practice cases|14. Practice cases]]
 
 ---
@@ -53,6 +54,7 @@ On the scapula, the **coracoid process** points anteriorly and the **acromion** 
 ### Acromioclavicular (AC) joint separation
 - Typically in **young athletes**, most often from a **downward blow to the lateral shoulder**.
 - Normal **AC joint space <5 mm**; normal **coracoclavicular (CC) distance <11–13 mm**, with a wide normal range. **More than 50% side-to-side asymmetry is abnormal.** Weight-bearing (holding a weight) views can unmask an injury.
+- The CC ligament complex has two parts, the **conoid** and the **trapezoid**; complete CC disruption is what moves an injury from grade II to grade III. Grades I–II are usually managed without surgery. *(Core Review uses >4 mm as AC widening in grade II.)* ([[MSK - Shoulder - Questions#Question 8|CR Q 8]])
 - AC alignment tells you about the **AC ligaments**; the CC interspace tells you about the **CC ligaments**.
 
 <div class="tbl-cap"><b>Table 130.1</b></div>
@@ -71,7 +73,7 @@ On the scapula, the **coracoid process** points anteriorly and the **acromion** 
 >
 > Grade III acromioclavicular injury: frontal radiograph of the right shoulder shows superior elevation of the clavicle at the AC joint, indicating tears of the acromioclavicular and coracoclavicular ligaments. <span class="fig-src">Core Radiology, p. 1045</span>
 
-> [!pearl|margin] Pearl · Crack the Core
+> [!pearl|margin] Pearl
 > **Grades I–II = CC ligaments intact; grade III and up = CC ligaments torn.** **IV = posterior** and **VI = inferior**.
 
 ---
@@ -81,6 +83,7 @@ On the scapula, the **coracoid process** points anteriorly and the **acromion** 
 
 - The **subacromial and subdeltoid bursae** normally communicate with each other, forming one **subacromial-subdeltoid (SASD) bursa**. It does **not** normally communicate with the glenohumeral joint.
 - **If fluid injected into the glenohumeral joint reaches the SASD bursa, there is a full-thickness rotator cuff tear.** A gap in the cuff is almost always visible.
+- GH joint and SASD bursa are a classic "should not communicate" pair on exams; communication = full-thickness cuff tear *(CTC p. 18)*.
 - The **subcoracoid bursa** lies between the **subscapularis and the coracoid**. The **subscapular bursa (recess)** lies between the **anterior scapula and the subscapularis**, and it does communicate with the joint.
 - The **axillary pouch** is the U-shaped inferior joint recess, bounded by the **inferior glenohumeral ligament**.
 
@@ -103,8 +106,10 @@ The arch is formed by the **acromion**, the **coracoid**, and the **coracoacromi
 **Impingement is a clinical diagnosis.** It was originally described as chronic compression of the structures under the coracoacromial arch. Cuff tears often go with it, but it is debated whether impingement causes the tears or degenerated cuffs cause impingement.
 
 **Extrinsic (external) impingement** comes from structures outside the joint:
-- **Primary external** (common): the arch itself is abnormal: **subacromial enthesophyte**, **hooked acromion**, **AC joint osteophytes**, **os acromiale**, or a **thickened coracoacromial ligament**. Seen in young throwing and overhead athletes. Over time the **supraspinatus** and the proximal **long head of the biceps** degenerate and tear, and the bursa becomes inflamed (**SASD bursitis**).
+- External impingement hits the **bursal (superficial) surface** of the cuff, next to the arch; internal impingement hits the **articular (deep) surface** against the labrum and humeral head *(CTC p. 32)*.
+- **Primary external** (common): the arch itself is abnormal: **subacromial enthesophyte**, **hooked acromion**, **AC joint osteophytes**, **os acromiale**, or a **thickened coracoacromial ligament**. Over time the **supraspinatus** and the proximal **long head of the biceps** degenerate and tear, and the bursa becomes inflamed (**SASD bursitis**).
 - **Subcoracoid** (less common): the **coracohumeral distance narrows**, pinching the **subscapularis** between the coracoid and the lesser tuberosity.
+  - Look for the reduced coracohumeral distance on **axial** images; cause is either congenital shape or post-traumatic deformity after a **coracoid or lesser tuberosity fracture** *(CTC p. 32)*.
 
 **Intrinsic (internal) impingement** comes from **glenohumeral instability** and cuff/capsule abnormalities, with a normal arch.
 
@@ -166,8 +171,9 @@ Order on the greater tuberosity, front to back: **S-I-T**, then the **S**ubscapu
 
 ### Overview of tears
 - Tears are **partial** or **complete (full-thickness)**. Only full-thickness tears let the joint communicate with the SASD bursa.
-- The **footprint** is the tendon attachment on the greater tuberosity. The **critical zone** is a relatively **undervascularized** part of the distal supraspinatus about **1 cm proximal to the footprint**, where tears tend to start.
+- The **footprint** is the tendon attachment on the greater tuberosity. The **critical zone** is a relatively **undervascularized** part of the distal supraspinatus about **1 cm proximal to the footprint** (CTC: 1–2 cm), where tears tend to start.
 - **Supraspinatus** is torn most, then **infraspinatus**. **Teres minor** is torn least.
+- Underlying mechanism of cuff tears is usually **degenerative**, with trauma as a contributor *(CTC p. 34)*.
 
 > [!pearl] Pearl · Crack the Core
 > **The critical zone (1–2 cm from the footprint) is where tears occur and also the most common site of calcific tendinitis** (calcium hydroxyapatite deposition). Teres minor is the least commonly torn cuff tendon.
@@ -202,7 +208,7 @@ Order on the greater tuberosity, front to back: **S-I-T**, then the **S**ubscapu
 > [!figure|panels] Figure 130.7
 > ![[CR p1050 fig1.jpg|520]] ![[CR p1050 fig2.jpg|520]]
 >
-> Full-thickness rotator cuff tear: coronal proton-density MRI (top image) shows complete discontinuity of the supraspinatus tendon with the tendon retracted medially (yellow arrow); susceptibility artifact in the humeral head is from prior cuff repair. Sagittal fat-saturated proton-density MRI (bottom image) shows a large effusion filling the subacromial-subdeltoid bursa (red arrows), proving communication with the joint. Courtesy Kirstin M. Small, MD. <span class="fig-src">Core Radiology, p. 1050</span>
+> Full-thickness rotator cuff tear: coronal proton-density MRI (top image) shows complete discontinuity of the supraspinatus tendon with the tendon retracted proximally (yellow arrow); susceptibility artifact in the humeral head is from prior cuff repair. Sagittal fat-saturated proton-density MRI (bottom image) shows a large effusion filling the subacromial-subdeltoid bursa (red arrows), proving communication with the joint. Courtesy Kirstin M. Small, MD. <span class="fig-src">Core Radiology, p. 1050</span>
 
 > [!figure] Figure 130.8
 > ![[CTC2 p34 d2 crop.jpg|520]]
@@ -230,6 +236,8 @@ Order on the greater tuberosity, front to back: **S-I-T**, then the **S**ubscapu
 
 ### Calcific tendinitis on ultrasound
 **Hydroxyapatite deposition** is very common, most often in the **supraspinatus near its insertion**. On ultrasound it is an echogenic focus that **shadows like a gallstone**.
+- Hydroxyapatite deposition (HADD) favors the **shoulder** over any other site, typically the supraspinatus insertion at the **greater tuberosity** *(CTC p. 97)*.
+- **Milwaukee shoulder:** severe, near-neuropathic-looking destruction of the GH joint from hydroxyapatite, with advanced articular change and many **intra-articular loose bodies** *(CTC p. 117)*.
 
 > [!figure] Figure 130.9
 > ![[CTC2 p125 d3 crop.jpg|520]]
@@ -292,6 +300,7 @@ The **long head of the biceps** starts at the **superior labrum** (biceps anchor
 ### Biceps tendon tear
 - About **33% of supraspinatus tears** come with biceps injury (tear or degeneration). The biceps runs partly under the supraspinatus in the arch, so it is also at risk from impingement.
 - An acute complete tear lets the muscle **retract distally**. **An empty groove means a complete tear with retraction, or a dislocation.**
+- Complete proximal tears usually happen at the shoulder, either where the tendon avulses from the **labrum** or at the **bicipital groove** *(CTC p. 29)*.
 
 ### Biceps tendon dislocation
 - Subluxation and dislocation go with injury to the **transverse ligament** and often the **biceps pulley**.
@@ -347,7 +356,7 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 - **Sublabral foramen** (~10%): the anterosuperior labrum (**1 to 3 o'clock**) is present but **unattached** to the glenoid.
 - **Buford complex** (up to 6.5% per Core Radiology; ~1% per CTC): **absent anterosuperior labrum** plus a **thick, cord-like MGHL**.
 
-*Core Radiology's text blends the sublabral recess and foramen together; the standard teaching above separates them by location.*
+*Core Radiology's text blends the sublabral recess and foramen together; CTC (pp. 36–37) separates them by location, as above.*
 
 > [!figure] Figure 130.17
 > ![[CTC2 p36 d1 crop.jpg|520]]
@@ -382,9 +391,9 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 *Core Rad pp. 1056–1058 · CTC p. 30*
 
 ### Anterior dislocation
-- **By far the most common** shoulder dislocation, usually from force on an abducted, externally rotated arm. The head goes **anteroinferiorly** (subcoracoid).
+- **By far the most common** shoulder dislocation (*CTC: ~90%, anteroinferior/subcoracoid*, CTC p. 30), usually from force on an abducted, externally rotated arm. The head goes **anteroinferiorly** (subcoracoid).
 - On recoil, the **posterolateral humeral head** slams into the **anteroinferior glenoid**, fracturing one or both.
-- **Hill-Sachs lesion:** impaction fracture of the **posterolateral humeral head**. Best on an **AP radiograph in internal rotation**. On axial images it should be **at or above the level of the coracoid**; below that, the head has a **normal flat spot** that can be mistaken for a chronic Hill-Sachs.
+- **Hill-Sachs lesion:** impaction fracture of the **posterolateral humeral head**. Best on an **AP radiograph in internal rotation**. On axial images Core Rad places it **above the level of the coracoid**, because a **normal concavity** at about the coracoid level can be mistaken for a chronic Hill-Sachs. CTC shows it at the coracoid level, with the normal flat spot ("pseudo-Hill-Sachs") below.
 - **Bankart lesion:** injury of the **anteroinferior glenoid rim**, either labrum only (**soft-tissue Bankart**) or bone (**bony Bankart**).
 
 > [!figure] Figure 130.20
@@ -431,7 +440,7 @@ All the variants are in the **anterosuperior quadrant**, above the 3 o'clock equ
 > **Posterior dislocation signs: rim sign** (loss of the normal overlap pattern, a widened space between the head and the anterior glenoid rim), **trough sign** (reverse Hill-Sachs), and **lightbulb sign** (arm locked in internal rotation on every view).
 
 ### Inferior dislocation (luxatio erecta)
-- Rare (~**1%**), from force on a **fully abducted** arm. The arm is stuck **pointing overhead**, so the humeral shaft points up on the film.
+- Rare (~**1%**; *Core Review quotes ~0.5%*), from force on a **fully abducted** arm. The arm is stuck **pointing overhead**, so the humeral shaft points up on the film.
 - Associated with **rotator cuff tears** and **greater tuberosity fractures**, and can injure the **axillary nerve or artery**.
 
 > [!figure] Figure 130.26
@@ -470,9 +479,11 @@ Scroll the axial images from the top: with 5 mm slices, **the head should be rou
 
 ### ALPSA (anterior labroligamentous periosteal sleeve avulsion)
 A Bankart variant with an **intact periosteum**. The labrum is balled up but, because it stays attached to the periosteal sleeve, it is displaced **inferomedially** along the scapular neck (not superiorly like the GLOM sign). It can **scar down** in that position.
+- Key finding: the labrum is **missing from the glenoid rim** where it should be, with the labroligamentous complex sitting medially *(CTC p. 38)*.
 
 ### Perthes lesion
 The anteroinferior labrum is avulsed but **stays attached to the periosteum**, which is lifted but intact, so the labrum can sit **almost in its normal position**. Very hard to see; **MR arthrography in ABER** (abduction-external rotation) positioning pulls it open.
+- Location **3–6 o'clock**; the periosteum is stripped **medially** but not torn *(CTC p. 38)*.
 
 ### HAGL and BHAGL
 - **HAGL** (humeral avulsion of the glenohumeral ligament): the **IGHL tears off the humerus**, the opposite end from Bankart/ALPSA/Perthes. Associated with **subscapularis tears**.
@@ -510,6 +521,8 @@ The anteroinferior labrum is avulsed but **stays attached to the periosteum**, w
 - **Infraspinatus and teres minor tears** go with posterior instability, because they insert on the **posterior** greater tuberosity.
 - A **hypoplastic posterior glenoid** (glenoid dysplasia) can cause it congenitally.
 - **Bennett lesion (thrower's exostosis):** **extra-articular ossification at the posteroinferior glenoid**, with a posterior labral injury, in **baseball pitchers**. It is probably from traction on the **posterior band of the IGHL**. Confirm it on an **axillary radiograph**.
+- **POLPSA:** posterior labrum and intact posterior scapular periosteum peel off the glenoid together, leaving a **recess that communicates with the joint** *(CTC p. 39)*.
+- **Reverse osseous Bankart:** fracture of the posterior glenoid rim *(CTC p. 39)*.
 
 > [!pearl] Pearl · Crack the Core
 > **POLPSA is the posterior ALPSA. A Kim lesion is a concealed, incomplete posteroinferior labral avulsion** in which the glenoid cartilage–labrum relationship is preserved. **Bennett lesion = curvilinear calcification behind the posterior glenoid in a pitcher.**
@@ -536,6 +549,7 @@ An **anteroposteriorly oriented tear of the superior labrum centered at the bice
 
 ### GLAD (glenolabral articular disruption)
 A **superficial tear of the anteroinferior labrum with injury to the adjacent glenoid cartilage**. Same location as Bankart/ALPSA/Perthes, but **usually not caused by or associated with instability**. It can lead to post-traumatic arthritis and loose bodies.
+- The mildest lesion of the anterior "alphabet soup"; common in **sports**, and **not typical in patients with underlying laxity** *(CTC p. 38)*.
 
 ### Paralabral cysts
 **Paralabral cysts form next to labral tears**. They usually sit in the soft tissue near the labrum but can extend into bone. **A paralabral cyst is specific for a labral tear even if the labral signal looks normal.** It can compress a nerve (next section).
@@ -639,8 +653,35 @@ Four main types: humeral head resurfacing, hemiarthroplasty, total shoulder, and
 > [!pearl] Pearl · Crack the Core
 > **Total shoulder:** the most common complication is **loosening of the glenoid component**; **"anterior escape"** is anterior migration of the head after the **subscapularis fails**. **Reverse shoulder** doesn't need a cuff but **needs an intact deltoid**, and its signature complication is a **posterior acromion (scapular spine) fracture** from deltoid pull.
 
+### Shoulder arthrogram (fluoro)
+- Externally rotate the shoulder (**supinate the hand**); 20–22 gauge spinal needle straight down onto the junction of the **middle and inferior thirds of the humeral head**, just inside the medial cortex. After bone contact, back off ~1 mm and turn the bevel toward the head; a test injection should flow away from the tip *(CTC p. 126)*.
+- Mix is about **12 cc**: ~4 cc lidocaine, ~8 cc iodinated contrast, ~0.1 cc gadolinium. Avoid injecting air (susceptibility artifact on MR) *(CTC p. 126)*.
+- Gad allergy → **CT arthrogram**. Iodinated contrast allergy + steroid injection only → confirm with **air**. Iodinated contrast allergy + needs MR arthrogram → premedicate or inject without fluoro confirmation *(CTC p. 127)*.
+
 > [!nextstep] Next step · Crack the Core
 > **Biopsy route:** at the shoulder, avoid the **posterior two-thirds of the deltoid**. The axillary nerve runs posterior to anterior, so a posterior resection would denervate the remaining anterior deltoid.
+
+## Core Review points
+
+### Radiographs and normal variants
+- Humeral head lucency on the **internal rotation** view is a pseudolesion → **more radiographs** (external rotation) before cross-sectional imaging. ([[MSK - Shoulder - Questions#Question 1|CR Q 1]])
+- Os acromiale has **sclerotic margins** perpendicular to the acromion axis (fuses by ~25 years); an acute fracture is oblique, non-sclerotic. ([[MSK - Shoulder - Questions#Question 11|CR Q 11]])
+- Distal clavicular osteolysis: **unilateral** = post-traumatic (weight lifter); **bilateral** = systemic (hyperparathyroidism, RA, scleroderma). ([[MSK - Shoulder - Questions#Question 4|CR Q 4]])
+
+### Dislocation
+- Most common pattern: **anterior subcoracoid** dislocation. ([[MSK - Shoulder - Questions#Question 5|CR Q 5]])
+- Posterior dislocation: arm locked in internal rotation; the rim sign can show a widened **or decreased** head–glenoid distance. ([[MSK - Shoulder - Questions#Question 3|CR Q 3]]) ([[MSK - Shoulder - Questions#Question 9|CR Q 9]])
+- Luxatio erecta: humeral shaft points **cephalad**, arm held overhead; check the axillary vessels and brachial plexus. ([[MSK - Shoulder - Questions#Question 6|CR Q 6]])
+
+### Instability imaging
+- Hill-Sachs or posterolateral head contusion → scrutinize the **anteroinferior labroligamentous complex**; **ABER** opens subtle anteroinferior tears. ([[MSK - Shoulder - Questions#Question 13|CR Q 13]]) ([[MSK - Shoulder - Questions#Question 7|CR Q 7]])
+- Glenoid bone loss **>25%** on 3D CT → bony surgical repair or grafting. ([[MSK - Shoulder - Questions#Question 15|CR Q 15]])
+
+### Cuff, interval, biceps, nerves
+- Cuff tear frequency: **supraspinatus > infraspinatus > subscapularis > teres minor**. ([[MSK - Shoulder - Questions#Question 10|CR Q 10]])
+- Rotator interval roof = **CHL and SGHL** (biceps sling); MGHL and IGHL are not interval structures. ([[MSK - Shoulder - Questions#Question 16|CR Q 16]])
+- LHBT ruptures are mostly **proximal, intra-articular**; distal tears are under 5%. ([[MSK - Shoulder - Questions#Question 12|CR Q 12]])
+- Suprascapular notch is roofed by the **superior transverse scapular ligament**; a spinoglenoid ligament is present in up to ~80%. ([[MSK - Shoulder - Questions#Question 2|CR Q 2]])
 
 ---
 

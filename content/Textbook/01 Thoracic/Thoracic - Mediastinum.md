@@ -208,7 +208,8 @@ Arise from primitive germ cell rests in the prevascular mediastinum.
 - **Teratoma** is the **most common mediastinal GCT** (CTC: about 75%; also the most common extragonadal germ cell tumor). It is usually encapsulated and **mostly cystic, often with fat and calcification**. A **fat–fluid level is specific** but uncommon. **Teeth are diagnostic.** Rarely malignant, especially with a large soft-tissue component.
 - **Seminoma** is the **most common malignant** mediastinal GCT, almost only in **men 10–39**. Bulky, solid, lobulated, and it tends to **straddle the midline**. Pleural effusion is rare; **lung mets are fairly common**.
 - **Nonseminomatous GCT:** big, ugly, with hemorrhage and necrosis; can invade the lung.
-- **Malignant GCTs occur almost exclusively in males**, with a higher incidence in **Klinefelter syndrome**.
+- **Malignant GCTs occur almost exclusively in males**, with a higher incidence in **Klinefelter syndrome** (about 300× the risk) *(CTC p. 192)*.
+- Teratoma peaks in **infants (<1 year)** and **adults in their 20s–30s**; about 90% look cystic *(CTC p. 102)*.
 
 > [!figure|panels] Figure 8.9
 > ![[CR p75 fig1.jpg|520]] ![[CR p75 fig2.jpg|520]]
@@ -228,6 +229,8 @@ Both **Hodgkin and non-Hodgkin lymphoma** are key considerations for an anterior
 - Often an **aggressive, invasive mass** with mediastinal adenopathy in the prevascular and/or visceral compartments.
 - **Internal mammary adenopathy** is very strongly associated with mediastinal lymphoma.
 - **Calcification is rare before treatment** and common after it.
+- In children, lymphoma is the **most common abnormal mediastinal mass**; leukemia (ALL) can look identical. Complications: SVC, pulmonary vein, and airway compression, pericardial effusion *(CTC p. 192)*.
+- Features that make a child's thymus suspicious: too big for age, heterogeneous, calcified, or compressing the airway or vessels *(CTC p. 192)*.
 
 > [!pearl] Pearl · Crack the Core
 > **Calcification in an untreated anterior mass is not lymphoma; think teratoma.** In children, a big anterior "mass" under age 10 is usually normal thymus, and over 10 think lymphoma (Hodgkin involves the thymus about 90% of the time); look for cervical nodes.
@@ -325,9 +328,9 @@ A focal esophageal mass is concerning for **adenocarcinoma or squamous cell carc
 
 ### Foregut duplication cysts
 This family includes **bronchogenic cysts, esophageal duplication cysts, and neurenteric cysts**. They are usually low attenuation, but can be denser or heterogeneous from hemorrhage, protein, or infection.
-- **Bronchogenic cyst:** can occur in any compartment but **most often near the carina** in the visceral compartment (right paratracheal, **subcarinal**, or hilar). Thin walls may enhance or calcify.
+- **Bronchogenic cyst:** can occur in any compartment but **most often near the carina** in the visceral compartment (right paratracheal, **subcarinal**, or hilar). Thin walls may enhance or calcify. About 70% are middle mediastinal, the rest hilar *(CTC p. 193)*.
 - **Esophageal duplication cyst:** **abuts the esophagus**, usually on the right and distally; it can communicate with the lumen and show an air–fluid level.
-- **Neurenteric cyst:** posterior, associated with vertebral anomalies (CTC: cystic posterior mass + scoliosis in a child).
+- **Neurenteric cyst:** posterior, associated with vertebral anomalies (CTC: cystic posterior mass + scoliosis in a child). Water density, does **not** communicate with CSF, favors the lower cervical and thoracic spine *(CTC p. 194)*.
 
 > [!figure] Figure 8.14
 > ![[CR p80 fig1.jpg|520]]

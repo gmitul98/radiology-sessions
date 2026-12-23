@@ -50,6 +50,8 @@ There is no single agreed naming system for ICA segments. Core Radiology uses th
 
 ### Cervical segment
 From the carotid bifurcation to the skull base. **It has no branches.**
+- **Flow reversal in the carotid bulb** is common and normal *(CTC p. 140)*.
+- **Dissection** can be spontaneous (women) or with **Marfan/Ehlers-Danlos**; a **pharyngeal infection** can cause a pseudoaneurysm here *(CTC p. 140)*.
 
 > [!pearl] Pearl · Crack the Core
 > **A "cervical ICA" with branches is really the external carotid.** On ultrasound the ICA has no branches, sits posterior, and has a **low-resistance waveform with continuous diastolic flow**; the ECA has branches, sits anterior, is high-resistance, and its waveform jiggles with a **temporal tap**.
@@ -64,6 +66,7 @@ From the carotid bifurcation to the skull base. **It has no branches.**
 
 ### Petrous segment
 Runs through the carotid canal to just past the foramen lacerum. Branches: **caroticotympanic and Vidian** arteries.
+- Petrous aneurysms can get **surprisingly large**; the lacerum segment (C3) matters mainly as a surgical route to **Meckel's cave** *(CTC p. 140)*.
 
 ### Cavernous segment
 Starts the back-and-forth curves historically called the **carotid siphon**. Branches:
@@ -85,7 +88,7 @@ The **ICA terminus** then divides into the **ACA and MCA**.
 > ICA segments C1–C7 on a lateral drawing: C1 cervical, C2 petrous (carotid canal), C3 lacerum (ending at the petrolingual ligament), C4 cavernous, C5 clinoid, C6 ophthalmic (starting at the dural ring), C7 communicating (P-comm and anterior choroidal). <span class="fig-src">Crack the Core, p. 141</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Pathology by segment:** C1 = atherosclerosis at the origin and **dissection** (partial Horner, then MCA stroke; can be retropharyngeal); C4 cavernous = **carotid-cavernous fistula** and hypertension-related aneurysms; C5 clinoid aneurysm can compress the **optic nerve**; C6 at the dural ring is a **common aneurysm site**; C7 aneurysm compresses **CN III**.
+> **Pathology by segment:** C1 = atherosclerosis at the origin and **dissection** (partial Horner, then MCA stroke); the C1 segment can take a **retropharyngeal course** and be injured during ENT drainage; C4 cavernous = **carotid-cavernous fistula** and hypertension-related aneurysms; C5 clinoid aneurysm can compress the **optic nerve**; C6 at the dural ring is a **common aneurysm site**; C7 aneurysm compresses **CN III**.
 
 <div class="tbl-cap"><b>Table 85.1</b></div>
 
@@ -158,8 +161,8 @@ Most often arises from **A1**, proximal to the A-comm, and supplies the **caudat
 **A complete, symmetric circle of Willis is seen only about 25% of the time.** Common variants:
 - **Hypoplastic P-comm** (~34%) or absent (rare)
 - **Fetal PCA** (~20%): the PCA is supplied by the ICA through a large P-comm, with a small **P1**
-- **Hypoplastic A-comm** (~10%), **absent A-comm** (~5%), or a **duplicated or fenestrated** A-comm
-- **Absent A1** (rare)
+- **Hypoplastic A1** (~10%) or **absent A1** (rare)
+- **Absent A-comm** (~5%), or a **duplicated or fenestrated** A-comm
 - **Azygos ACA** (~3%)
 
 ### Fenestration vs duplication
@@ -184,7 +187,7 @@ Most often arises from **A1**, proximal to the A-comm, and supplies the **caudat
 > Fetal P-comm stroke pattern: a single carotid embolus infarcts both the MCA and PCA territories of the same hemisphere, because the occipital lobe is fed by the ICA. <span class="fig-src">Crack the Core, p. 227</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Fetal PCA is probably the most common variant** (up to ~30%). Two consequences: an **ICA occlusion can infarct anterior and posterior territories on the same side**, and with a fetal PCA the P-comm runs **superolateral** to CN III instead of superomedial.
+> **Fetal PCA is probably the most common variant** (up to ~30%). *(Core Radiology's frequency list puts hypoplastic P-comm, ~34%, slightly higher.)* Two consequences: an **ICA occlusion can infarct anterior and posterior territories on the same side**, and with a fetal PCA the P-comm runs **superolateral** to CN III instead of superomedial.
 
 <div class="tbl-cap"><b>Table 85.3</b></div>
 
@@ -192,7 +195,7 @@ Most often arises from **A1**, proximal to the A-comm, and supplies the **caudat
 | --- | --- | --- |
 | Hypoplastic P-comm | ~34% | Less collateral flow |
 | Fetal PCA | ~20–30% | ICA disease can infarct the occipital lobe |
-| Hypoplastic / absent A-comm | ~10% / ~5% | Less cross-filling |
+| Hypoplastic A1 / absent A-comm | ~10% / ~5% | Less cross-filling |
 | Azygos ACA | ~3% | **Holoprosencephaly**, aneurysms; occlusion = bilateral ACA infarcts |
 | Fenestration | Vertebrobasilar most common | **Aneurysms** |
 
@@ -230,6 +233,8 @@ Most often arises from **A1**, proximal to the A-comm, and supplies the **caudat
 > [!pearl] Pearl · Crack the Core
 > **AP vs lateral angiogram:** on the AP view of a single ICA injection, half the head is blank, the **MCA is lateral and the ACA medial**. ICA injections use about 6–7 mL/s; vertebral injections about 3–5 mL/s.
 
+- Totals: about **10 mL** for an ICA run, **8 mL** for a vertebral run, filmed at 2–4 frames/s. Positioning: petrous ridges at the **mid to lower orbits** for ICA runs, at or **below the orbits** for vertebral runs *(CTC p. 141)*.
+
 <div class="tbl-cap"><b>Table 85.4</b></div>
 
 | | ACA | MCA |
@@ -256,7 +261,9 @@ Core Radiology covers the posterior circulation mostly in the circle of Willis a
 > PICA on a lateral vertebral run, with its two named landmarks: the caudal loop (caudal point) and the choroidal point. <span class="fig-src">Crack the Core, p. 142</span>
 
 > [!pearl] Pearl · Crack the Core
-> **PICA's origin is variable**; most often (about 70%) it comes off the vertebral artery. PICA supplies the inferior cerebellum; occlusion is the cause of the **lateral medullary (Wallenberg)** pattern.
+> **PICA's origin is variable**; most often (about 70%) it comes off the vertebral artery.
+
+PICA supplies the inferior cerebellum and lateral medulla; occlusion (or vertebral occlusion) gives the **lateral medullary (Wallenberg)** pattern.
 
 ---
 
@@ -358,6 +365,13 @@ Knowing the territories lets you say "this is a stroke" (it fits a territory) in
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Cerebellar territories go top to bottom: SCA (top), AICA (lateral, middle), PICA (bottom).** The SCA owns the superior cerebellum at every level where it appears.
+
+---
+
+## Core Review points
+
+### Spinal cord supply
+- **Artery of Adamkiewicz:** largest anterior radiculomedullary artery, **hairpin turn** into the anterior spinal artery; usually **left-sided, T9–T12**; not expendable. ([[Neuro - Neurovascular anatomy - Questions#Question 1|CR Q 1]])
 
 ---
 

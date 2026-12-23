@@ -136,6 +136,14 @@ Conventional CT isn't routinely used for MI, but the findings show up incidental
 - **Old infarct:** dense, irregular **myocardial calcification** or **thin, fat-replaced myocardium**, again in a coronary territory.
 - Newer techniques allow **stress/rest CT perfusion and delayed-enhancement CT**, similar to MRI.
 
+### Coronary CTA basics (CTC)
+*CTC p. 123*
+- **Who gets it:** intermediate risk (**Framingham 10–20%**) or atypical chest pain, suspected anomalous coronaries, **stents >3 mm or CABG patency**, and **pre-TAVR** planning *(CTC p. 123)*.
+- **Agatston score >160** = higher risk of a major adverse cardiac event; calcium scoring misses noncalcified plaque *(CTC p. 123)*.
+- Target heart rate **<60 bpm** with β-blockers. **Contraindications to β-blockers:** severe asthma, **2nd/3rd-degree heart block** (1st-degree is fine), acute chest pain, recent cocaine. If no β-blocker, scan with **retrospective** gating *(CTC p. 123)*.
+- **Prospective ("step and shoot"):** R-wave triggered, **axial**, lower dose, no function, sensitive to fast or irregular rhythm. **Retrospective:** **helical**, low pitch, higher dose, allows **function** and is **required for mitral/tricuspid valve evaluation** *(CTC p. 123)*.
+- **Nitroglycerin contraindications:** SBP <100, severe aortic stenosis, **HOCM**, PDE inhibitor use *(CTC p. 123)*.
+
 > [!figure] Figure 60.5
 > ![[CR p522 fig4.jpg|520]]
 >
@@ -203,6 +211,37 @@ A **subacute, immune-mediated pericarditis** about **2–6 weeks after MI** (CTC
 
 > [!pearl|margin] Pearl · Crack the Core
 > A **recently normal heart that is suddenly huge** after an MI = pericardial effusion from **Dressler syndrome**.
+
+## Core Review points
+
+### Coronary CTA technique
+- **Prospective triggering** images late diastole only, to **cut radiation dose** ([[Cardiac - Ischemic heart disease - Questions#Question 1|CR Q 1]])
+- Best coronary phase ≈ **60–80% R–R**; **tall T waves** mis-trigger → raise threshold or change leads ([[Cardiac - Ischemic heart disease - Questions#Question 27|CR Q 27]])
+- **Metoprolol** = cardioselective β1 blocker; shifts the Frank–Starling curve **down and right** ([[Cardiac - Ischemic heart disease - Questions#Question 3|CR Q 3]]) ([[Cardiac - Ischemic heart disease - Questions#Question 4|CR Q 4]])
+- **Nitroglycerin** dilates coronaries; **contraindicated with PDE inhibitors (sildenafil)** ([[Cardiac - Ischemic heart disease - Questions#Question 7|CR Q 7]]) ([[Cardiac - Ischemic heart disease - Questions#Question 10|CR Q 10]])
+- Best candidates: **low-to-intermediate** pretest probability; high-risk angina → catheterization; AF degrades images ([[Cardiac - Ischemic heart disease - Questions#Question 29|CR Q 29]])
+- Appropriate for persistent pain after normal stress test or low-intermediate risk ER pain; normal CTA → **safe discharge** ([[Cardiac - Ischemic heart disease - Questions#Question 17|CR Q 17]]) ([[Cardiac - Ischemic heart disease - Questions#Question 19|CR Q 19]])
+- Normal CTA "warranty" ≈ **2 years**; recurrent pain within it → look for **non-cardiac causes** ([[Cardiac - Ischemic heart disease - Questions#Question 18|CR Q 18]])
+
+### Reading the CTA
+- **Flow-limiting: >70%**, or **≥50% in the left main**/ostium ([[Cardiac - Ischemic heart disease - Questions#Question 6|CR Q 6]]) ([[Cardiac - Ischemic heart disease - Questions#Question 9|CR Q 9]]) ([[Cardiac - Ischemic heart disease - Questions#Question 15|CR Q 15]])
+- **Left main ≥50%** threatens LAD and LCx territories → **CABG** ([[Cardiac - Ischemic heart disease - Questions#Question 5|CR Q 5]]) ([[Cardiac - Ischemic heart disease - Questions#Question 15|CR Q 15]])
+- Severe RCA stenosis (right-dominant) → **inferior wall** ischemia ([[Cardiac - Ischemic heart disease - Questions#Question 9|CR Q 9]])
+- **Calcium score** reflects plaque burden, **not stenosis severity** ([[Cardiac - Ischemic heart disease - Questions#Question 13|CR Q 13]])
+- **High-risk plaque:** low attenuation, **positive remodeling**, spotty calcification ([[Cardiac - Ischemic heart disease - Questions#Question 21|CR Q 21]])
+- Stents **≤3 mm** poorly evaluable; low attenuation inside = **in-stent thrombosis** ([[Cardiac - Ischemic heart disease - Questions#Question 22|CR Q 22]]) ([[Cardiac - Ischemic heart disease - Questions#Question 24|CR Q 24]])
+- Stent thrombosis follows stopping **dual antiplatelet therapy** ([[Cardiac - Ischemic heart disease - Questions#Question 23|CR Q 23]])
+- Aortic stump = **occluded vein graft**; LIMA patency beats SVG at 10 years ([[Cardiac - Ischemic heart disease - Questions#Question 11|CR Q 11]]) ([[Cardiac - Ischemic heart disease - Questions#Question 12|CR Q 12]])
+- **Myocardial bridge** (mid LAD): first-line **β-blockers**, unroofing if refractory ([[Cardiac - Nuclear cardiology - Questions#Question 1|Nuclear bank CR Q 1]])
+- **PCI in stable CAD** improves **angina only**, not survival or MI ([[Cardiac - Ischemic heart disease - Questions#Question 28|CR Q 28]])
+
+### Infarct imaging
+- Anterior wall plus **inferior apex** infarct = **wraparound LAD** ([[Cardiac - Ischemic heart disease - Questions#Question 8|CR Q 8]])
+- Anteroseptal LGE with MVO after troponin rise = acute **LAD** infarct ([[Cardiac - Ischemic heart disease - Questions#Question 16|CR Q 16]]) ([[Cardiac - Ischemic heart disease - Questions#Question 30|CR Q 30]])
+- **EF <35%** = severely reduced → ICD candidate ([[Cardiac - Ischemic heart disease - Questions#Question 2|CR Q 2]])
+- Papillary muscle **dysfunction** (mild MR) is more common than rupture ([[Cardiac - Ischemic heart disease - Questions#Question 20|CR Q 20]])
+- Post-MI dilated LV with poor coaptation → **functional MR** ([[Cardiac - Ischemic heart disease - Questions#Question 25|CR Q 25]])
+- Most DCM is idiopathic, not ischemic ([[Cardiac - Ischemic heart disease - Questions#Question 26|CR Q 26]])
 
 ---
 

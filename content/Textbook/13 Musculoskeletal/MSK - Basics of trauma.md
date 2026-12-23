@@ -108,7 +108,7 @@ Healing passes through inflammatory, reparative, and remodeling phases. Around *
 - **Phalanges: about 3 weeks** (fastest).
 - **Tibia and femoral neck or shaft: about 10 weeks to 3 months** (slowest).
 
-Healing needs **stability, a good blood supply, and good nutrition**.
+Healing needs **stability, a good blood supply, and good nutrition**. Vitamin D deficiency (most common US vitamin deficiency) → delayed union/nonunion *(CTC p. 11)*.
 
 > [!pearl|margin] Pearl · Crack the Core
 > **Healing times:** phalanges heal fast (~3 weeks), the tibia heals slowly (~10 weeks), and everything else takes 6–8 weeks.
@@ -127,6 +127,13 @@ Healing needs **stability, a good blood supply, and good nutrition**.
 
 > [!pearl] Pearl · Crack the Core
 > **Risk factors for delayed union and nonunion:** **vitamin D deficiency**, **gastric bypass** (poor calcium absorption with secondary hyperparathyroidism), **smoking or chewing tobacco**, **NSAIDs**, and **steroids**.
+
+---
+
+## Core Review points
+
+### Open fractures
+- Open fracture with heavy contamination or extensive soft-tissue injury (high Gustilo grade) → **initial external fixation**, not nailing. ([[MSK - Basics of trauma - Questions#Question 2|CR Q 2]])
 
 ---
 

@@ -82,7 +82,7 @@ cssclasses: [textbook, sys-neuro]
 > Superficial and deep systems together: Trolard (top) and Labbé (lower) on the surface; basal vein of Rosenthal curving around the midbrain into the vein of Galen in the deep system. <span class="fig-src">Crack the Core, p. 146</span>
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Trolard = Top, Labbé = Lower.** The two share a territory, so they have an **inverse relationship**: when one is large, the other is small. Labbé is usually the bigger one.
+> **Trolard = Top, Labbé = Lower.** The two share a territory, so they have an **inverse relationship**: when one is large, the other is small.
 
 <div class="tbl-cap"><b>Table 89.1</b></div>
 
@@ -183,6 +183,12 @@ Venous thrombosis raises venous pressure. The result is edema, then **infarction
 | Key clue | Dense artery, occluded artery on CTA | **Dense sinus, cord sign, empty delta** |
 
 ---
+
+## Core Review points
+
+### Presentation and mimics
+- **Sinus thrombosis can present as convexity subarachnoid and small parenchymal hemorrhage** on the first noncontrast scan; get venography. ([[Neuro - Cerebral venous disease - Questions#Question 1|CR Q 1]])
+- **Bithalamic infarct:** Percheron = paramedian thalami ± midbrain; top of basilar adds cerebellum and PCA territories; deep venous = straight sinus/Galen clot. ([[Neuro - Cerebral venous disease - Questions#Question 2|CR Q 2]])
 
 ## 4. Practice cases
 

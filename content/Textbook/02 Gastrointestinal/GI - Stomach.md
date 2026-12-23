@@ -133,7 +133,7 @@ Antireflux surgery for reflux that fails medical therapy and for symptomatic hia
 > Slipped fundoplication: the narrowed segment through the wrap measures more than 2 cm, with the GE junction telescoped up through the wrap. <span class="fig-src">Crack the Core, p. 265</span>
 
 > [!nextstep] Next step · Crack the Core
-> **Early complication** (peaks around **week 2**): obstruction from edema or a too-tight wrap. **Most common cause of recurrent reflux = slipped Nissen**; most common cause of a slipped Nissen = a **short esophagus** (a fixed, non-reducible hiatal hernia >5 cm), treated with **Collis gastroplasty**. A wrapped segment **>2 cm long suggests slippage.** Patients **can't vomit** after a fundoplication.
+> **Early complication** (peaks around **week 2**): obstruction from edema or a too-tight wrap. **Most common cause of recurrent reflux = slipped Nissen**; most common cause of a slipped Nissen = a **short esophagus** (a fixed, non-reducible hiatal hernia >5 cm), treated with **Collis gastroplasty**. A wrapped segment **>2 cm long suggests slippage.** Patients **can't vomit** after a fundoplication. Failure = recurrence of either indication (reflux or hernia); a GE junction back above the diaphragm is a recurrent hernia *(CTC p. 265)*.
 
 ---
 
@@ -292,7 +292,7 @@ Less common now with PPIs and H. pylori treatment. Signs:
 > A gastric ulcer has about a **5% chance of being cancer**; on multiple choice a **duodenal ulcer is never cancer**. Duodenal ulcers are **2–3× more common** than gastric ones and come from too much acid; gastric ulcers come from weakened mucosal resistance.
 
 > [!pearl|margin] Pearl · Crack the Core
-> **Buzzword: "multiple gastric ulcers" = chronic aspirin (NSAID) use.** Aspirin does **not** cause duodenal ulcers.
+> **Buzzword: "multiple gastric ulcers" = chronic aspirin (NSAID) use** (reported in up to ~80% of chronic users). Aspirin does **not** cause duodenal ulcers. *(CTC p. 274)*
 
 ---
 
@@ -316,7 +316,7 @@ The **most common submucosal gastric tumor**, benign or malignant. It can occur 
 > GIST (left) is smoothly marginated and exophytic; gastric adenocarcinoma (right) is an ulcerated, heterogeneous, asymmetric nodular wall thickening. <span class="fig-src">Crack the Core, p. 273</span>
 
 > [!pearl] Pearl · Crack the Core
-> About 70% of GISTs occur in the stomach, rare before 40. **Lymph nodes are not a feature**, so a big gastric mass **without adenopathy favors GIST** over adenocarcinoma or lymphoma. If it metastasizes, it goes to the **liver**. Associations: **NF1** and **Carney triad** (gastric GIST, pulmonary chondroma, extra-adrenal paraganglioma).
+> About 70% of GISTs occur in the stomach, rare before 40. **Lymph nodes are not a feature**, so a big gastric mass **without adenopathy favors GIST** over adenocarcinoma or lymphoma. If it metastasizes, it goes to the **liver**. The **duodenum** is the second most common site and the **colon the least**; absent perigastric nodes favor a benign GIST over malignant GIST or adenocarcinoma; malignancy is rare overall *(CTC p. 272)*. Associations: **NF1** and **Carney triad** (gastric GIST, pulmonary chondroma, extra-adrenal paraganglioma).
 
 **Differential of a submucosal gastric mass:**
 - Mesenchymal tumors (GIST, fibroma, lipoma, neurofibroma)
@@ -365,7 +365,7 @@ Lymphatic spread runs along the **lesser curvature to the gastrohepatic ligament
 > **H. pylori is the most tested risk factor.** Others: pernicious anemia, Ménétrier disease, and an old **Billroth gastrectomy (stump cancer, 2–6× risk)**. Usually a disease of older people (median ~70, rare before 40). A big left supraclavicular node is **Virchow node**.
 
 ### Malignant GIST
-Bigger than benign ones, often **>10 cm, with central necrosis**. Very large exophytic tumors can make it hard to tell where they started, and they can ulcerate through the mucosa.
+Bigger than benign ones, often **>10 cm, with central necrosis**. *(CTC uses >5 cm with ulceration and possible perforation, p. 272.)* Very large exophytic tumors can make it hard to tell where they started, and they can ulcerate through the mucosa.
 
 ### Gastric lymphoma
 Many appearances. A single lymphoma can mimic carcinoma or a large malignant GIST. **Adenopathy helps:** nodes at or below the **renal hila** are uncommon with gastric cancer but occur in about **one-third of lymphoma**. The stomach is a **common extranodal site of non-Hodgkin lymphoma**.
@@ -381,7 +381,7 @@ Many appearances. A single lymphoma can mimic carcinoma or a large malignant GIS
 > Gastric lymphoma crossing the pylorus: diffuse, marked circumferential wall thickening of the antrum without gastric outlet obstruction. <span class="fig-src">Crack the Core, p. 273</span>
 
 > [!pearl] Pearl · Crack the Core
-> Lymphoma is either **MALT (primary, H. pylori-linked)** or secondary. Classic look: **diffuse wall thickening >1 cm without gastric outlet obstruction**. "Crossing the pylorus" is the classic description, though adenocarcinoma, being far more common, does it more often. Lymphoma can **perforate with chemotherapy**.
+> Lymphoma is either **MALT (primary, H. pylori-linked)** or secondary. Classic look: **diffuse wall thickening >1 cm without gastric outlet obstruction**. Benign gastritis instead gives more diffuse, **stratified** wall thickening *(CTC p. 273)*. "Crossing the pylorus" is the classic description, though adenocarcinoma, being far more common, does it more often. Lymphoma can **perforate with chemotherapy**. Like adenocarcinoma, it is linked to **H. pylori**; adenocarcinoma is ~10× more common. Looks vary: big, small, ulcerated, polypoid, **target lesions**, or linitis plastica *(CTC p. 273)*.
 
 <div class="tbl-cap"><b>Table 17.6</b></div>
 
@@ -403,7 +403,7 @@ Rare. The most common primaries are **breast, lung, and melanoma**.
 > Two looks of gastric metastases: multiple button-like submucosal nodules (top, classic for melanoma) and diffuse infiltration with a stiff, contracted linitis plastica stomach (bottom, classic for breast cancer). <span class="fig-src">Crack the Core, p. 274</span>
 
 > [!pearl] Pearl · Crack the Core
-> **Melanoma** is the most common culprit, as **multiple button-like soft-tissue nodules**. **Breast (lobular) and lung** cause **linitis plastica** (a stiff "leather bottle" stomach), a look shared with scirrhous gastric cancer and lymphoma.
+> **Melanoma** is the most common culprit, as **multiple button-like soft-tissue nodules**. **Breast (lobular; breast is the most classic) and lung** cause **linitis plastica** (a stiff "leather bottle" stomach), a look shared with scirrhous gastric cancer and lymphoma.
 
 ---
 
@@ -414,7 +414,7 @@ Rare. The most common primaries are **breast, lung, and melanoma**.
 The **most common bariatric operation**: the **greater curvature is resected**, leaving a narrow tubular stomach.
 
 ### Adjustable gastric band
-An inflatable silicone band around the upper stomach makes a small pouch; it is adjusted through a **subcutaneous port**. On a frontal radiograph the **phi angle** (between the long axis of the band and the vertical axis of the spine) is normally **4–58°**. A flatter, more horizontal band means it has **slipped**.
+An inflatable silicone band around the upper stomach makes a small pouch; it is adjusted through a **subcutaneous port**. On a frontal radiograph the **phi angle** (between the long axis of the band and the vertical axis of the spine) is normally **4–58°** (CTC's memory aid: roughly 5–50) *(CTC p. 276)*. A flatter, more horizontal band means it has **slipped**.
 
 > [!figure|panels] Figure 17.25
 > ![[CR p193 fig2.jpg|520]] ![[CR p193 fig3.jpg|520]]
@@ -431,7 +431,7 @@ An inflatable silicone band around the upper stomach makes a small pouch; it is 
 
 ### Billroth I and Billroth II
 Older operations for ulcers or distal gastric cancer.
-- **Billroth I:** the pylorus/antrum is removed and the stomach is joined **directly to the duodenum** (gastroduodenostomy). Less postoperative gastritis, more early complications.
+- **Billroth I:** the pylorus/antrum is removed and the stomach is joined **directly to the duodenum** (gastroduodenostomy). Less postoperative gastritis, more early complications (both relative to Billroth II). Indications: gastric cancer, pyloric dysfunction, ulcers *(CTC p. 276)*.
 - **Billroth II:** partial gastrectomy with the stomach joined to the **jejunum** (gastrojejunostomy). The duodenum becomes a blind **afferent (biliopancreatic) limb**, and the **efferent limb** carries food away.
 
 > [!figure] Figure 17.27
@@ -444,7 +444,7 @@ Older operations for ulcers or distal gastric cancer.
 - **Dumping syndrome:** diarrhea, nausea, and light-headedness after meals from **rapid gastric emptying**; classically after Billroth II and early after Roux-en-Y. A Tc-99m gastric emptying study can diagnose it; treatment is conversion to Roux-en-Y.
 - **Bile reflux gastritis:** fold thickening and filling defects in the remnant after Billroth I or II.
 - **Jejunogastric intussusception:** rare; the (usually efferent) jejunum telescopes back into the stomach and obstructs it. The acute form has high mortality.
-- **Stump cancer:** 3–6× risk of adenocarcinoma in the remnant, around 15 years later.
+- **Stump cancer:** 3–6× risk of adenocarcinoma in the remnant, around 15 years later. *(CTC gives 2–6× on p. 273 and 3–6× on p. 277; it also quotes 10–20 years after Billroth II, p. 276.)*
 
 ### Roux-en-Y gastric bypass (RYGB)
 - A **small gastric pouch (15–30 mL)** is made, and the rest of the stomach is **excluded** (it stays attached to the duodenum).
@@ -493,7 +493,7 @@ Older operations for ulcers or distal gastric cancer.
 Usually diagnosed **within 10 days** of surgery. Most come from the **gastric pouch/gastrojejunostomy** or the **blind end of the Roux limb**; leaks from the jejunojejunostomy are rare. **An upper GI with water-soluble contrast is the study of choice.**
 
 > [!nextstep] Next step · Crack the Core
-> Get a **scout image first**, then water-soluble contrast with the patient supine or **LPO** (about 75% of leaks drain to the left). Any contrast outside bowel, or in a drain, is a leak. **Extraluminal collections have no folds**; stomach and bowel do. A **heart rate >120** is the single most reliable clinical sign of a leak.
+> Typically done **1–2 days post-op**. Get a **scout image first**, then water-soluble contrast with the patient supine or **LPO** (about 75% of leaks drain to the left). Any contrast outside bowel, or in a drain, is a leak. **Extraluminal collections have no folds**; stomach and bowel do. A **heart rate >120** is the single most reliable clinical sign of a leak. Barium is generally acceptable **after a negative water-soluble study** (more sensitive for subtle leaks; risk is barium peritonitis) *(CTC p. 278)*.
 
 ### Gastrogastric fistula
 A communication between the pouch and the **excluded stomach**, early or late. On CT or upper GI you see **gas, fluid, or oral contrast in the excluded stomach**. It causes **poor weight loss or weight regain**.
@@ -509,6 +509,7 @@ A communication between the pouch and the **excluded stomach**, early or late. O
 ### Small bowel obstruction
 - **Early (just after surgery):** usually **edema or hematoma** at the gastrojejunostomy or jejunojejunostomy, or at the mesocolic defect of a retrocolic limb. Usually resolves with conservative care.
 - **Late:** **internal hernia** (more common after **laparoscopic** surgery) or **adhesions** (more common after **open** surgery).
+- Closed-loop obstructions (two or more transition points) carry higher ischemia risk and are usually treated surgically; coronal images show a **C- or U-shaped fluid-filled loop** *(CTC p. 280)*
 
 Crack the Core sorts SBO after RYGB by which limb is blocked:
 
@@ -558,7 +559,7 @@ CT signs: **swirling of the mesentery**, a **mushroom-shaped** mesentery, and **
 | **J-J mesenteric defect** | Antecolic or retrocolic | Near the jejunojejunostomy |
 
 > [!pitfall] Pitfall · Crack the Core
-> **Petersen** hernia; **mesenteric swirl** is the sign.
+> **Petersen** hernia; **mesenteric swirl** is the sign. CTC's warning: be suspicious of any hernia with a French- or Latin-sounding name; Petersen hernias occur with **antecolic or retrocolic** limbs *(CTC p. 282)*.
 
 ### Stomal stenosis
 Narrowing of the **gastrojejunostomy** in up to **10%**, dilating the pouch and distal esophagus. Treated with **endoscopic dilation**. Narrowing of the jejunojejunostomy is less common and usually needs surgery.
@@ -585,6 +586,51 @@ The jejunum next to the gastrojejunostomy isn't built for acid, so ulcers form i
 | **Gastrogastric fistula** | Early or late | UGI or CT | Contrast in excluded stomach; weight regain |
 | **Stomal stenosis** | Weeks–months | UGI | Dilated pouch, narrow G-J |
 | **Marginal ulcer** | Any | UGI / endoscopy | Ulcer just past the G-J |
+
+---
+
+## Core Review points
+
+### Hiatal hernia and volvulus
+- Paraesophageal hernia: focal phrenoesophageal membrane defect, fundus herniates first ([[GI - Stomach - Questions#Question 1|CR Q 1]])
+- Borchardt triad (pain, unproductive retching, can't pass NG tube) = complete volvulus → surgery ([[GI - Stomach - Questions#Question 15|CR Q 15]])
+- Paraesophageal hernia with acute vomiting and antrum above GEJ → urgent surgical consult ([[GI - Stomach - Questions#Question 17|CR Q 17]])
+- Incarcerated paraesophageal hernia can progress to pneumatosis and portal venous gas; repair now more selective ([[GI - Stomach - Questions#Question 18|CR Q 18]])
+
+### Diverticulum, rest, bezoar
+- Fundal diverticulum: congenital true diverticulum, usually asymptomatic; antral ones are acquired pseudodiverticula ([[GI - Stomach - Questions#Question 19|CR Q 19]])
+- Ectopic pancreatic rest: antrum within 6 cm of pylorus; umbilication in only ~half ([[GI - Stomach - Questions#Question 20|CR Q 20]])
+- Bezoar: mottled intragastric mass outlined by contrast → endoscopy; Rapunzel = trichobezoar tail into bowel ([[GI - Stomach - Questions#Question 21|CR Q 21]])
+
+### Gastritis and fold thickening
+- H. pylori: commonest cause of fold thickening; urea breath test diagnoses ([[GI - Stomach - Questions#Question 9|CR Q 9]])
+- Erosions: antral barium dots with halo on double contrast, usually NSAIDs ([[GI - Stomach - Questions#Question 8|CR Q 8]])
+- Gastrinomas: often multiple, extrapancreatic, in the gastrinoma triangle; somatostatin receptor imaging best ([[GI - Stomach - Questions#Question 10|CR Q 10]])
+- Peripheral eosinophilia + atopy with gastric fold thickening → eosinophilic gastroenteritis; Crohn usually also distal ([[GI - Stomach - Questions#Question 16|CR Q 16]])
+
+### Polyps
+- Fundic gland polyps (PPI-related) are now most common; >20 in a patient <40 → colonoscopy for FAP ([[GI - Stomach - Questions#Question 4|CR Q 4]])
+- Solitary adenoma >2 cm carries ~50% cancer → remove; Mexican hat sign = stalk ([[GI - Stomach - Questions#Question 5|CR Q 5]])
+
+### Ulcers
+- Location doesn't separate benign from malignant ulcer; endoscopy for dyspepsia if >55 or alarm features ([[GI - Stomach - Questions#Question 7|CR Q 7]])
+
+### GIST and lymphoma
+- GIST: CD117-positive, spreads to liver and peritoneum, rarely nodes; liver mets turn cystic on TKI ([[GI - Stomach - Questions#Question 6|CR Q 6]])
+- Low-grade gastric MALT lymphoma regresses with H. pylori eradication ([[GI - Stomach - Questions#Question 3|CR Q 3]])
+- Linitis that stays distensible favors lymphoma; rigid = scirrhous cancer or breast mets; biopsy can be falsely negative ([[GI - Stomach - Questions#Question 2|CR Q 2]])
+
+### Gastric outlet obstruction (adult)
+- Adult outlet obstruction: peptic ulcer most common; peripancreatic malignancy most common malignant cause ([[GI - Stomach - Questions#Question 11|CR Q 11]])
+
+### Bariatric surgery
+- Band ~2 cm below GEJ; O-ring on frontal view = slipped band; stoma ≤4 mm ([[GI - Stomach - Questions#Question 12|CR Q 12]])
+- Sleeve leak usually at proximal staple line near the GEJ ([[GI - Stomach - Questions#Question 13|CR Q 13]])
+- Prompt excluded-stomach filling after bypass = gastrogastric fistula; late retrograde filling is normal ([[GI - Stomach - Questions#Question 14|CR Q 14]])
+- Dilated fluid-filled biliopancreatic limb with normal Roux limb = closed-loop SBO → prompt surgery ([[GI - Stomach - Questions#Question 22|CR Q 22]])
+
+### From other banks
+- Gastric wall gas after a failed ERCP in an improving patient = benign iatrogenic emphysema; emphysematous gastritis (caustics, alcohol) is infectious and often fatal ([[GI - Biliary imaging - Questions#Question 1|CR Q 1]])
 
 ---
 
