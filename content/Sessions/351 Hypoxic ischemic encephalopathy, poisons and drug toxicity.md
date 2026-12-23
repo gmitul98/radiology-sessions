@@ -27,9 +27,9 @@ Session 351 of 398 · Fri Apr 28, 2028 · ~10 min · Notes: [[Neuro - Toxic and 
 
 ![[CR p741 fig2.jpg|520]]
 
-Abnormal structure? DWI? Cause? Putamen-targeting poison?
+Symmetric bright globi pallidi
 
-> [!success]- Answer
+> [!success]- Abnormal structure? DWI? Cause? Putamen-targeting poison?
 > **Carbon monoxide poisoning**
 > - Symmetric bright globi pallidi
 > - DWI restricts (below); CT low density; SWI may be dark
@@ -44,9 +44,9 @@ Abnormal structure? DWI? Cause? Putamen-targeting poison?
 
 ![[CR p742 fig3.jpg|520]]
 
-Bright structures? Other sites? Drug, reversibility?
+Bilateral dentate nuclei bright (arrows)
 
-> [!success]- Answer
+> [!success]- Bright structures? Other sites? Drug, reversibility?
 > **Metronidazole toxicity**
 > - Bilateral dentate nuclei (arrows)
 > - Also splenium (below), midbrain tegmentum, dorsal pons, dorsal medulla
@@ -61,8 +61,7 @@ Bright structures? Other sites? Drug, reversibility?
 ## Hypoxic ischemic encephalopathy
 
 - Adults: cardiac arrest, respiratory failure
-- Severe → gray matter: cortex, hippocampi, basal ganglia, thalami (same as severe hypoglycemia)
-- Basal ganglia involvement → worse outcome
+- **Severe → gray matter**: cortex, hippocampi, basal ganglia, thalami (same as severe hypoglycemia)
 - MRI: FLAIR/DWI bright gray matter; DWI first
 - CT: lost gray-white differentiation, low density, sulcal effacement
 - **White cerebellum sign**: spared cerebellum/brainstem bright vs dark hemispheres; ominous
@@ -146,7 +145,6 @@ Bright structures? Other sites? Drug, reversibility?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p741 fig2.jpg\|240]] | **CO** | Symmetric GP |
-| — | **Methanol** | Putamina, hemorrhagic; blindness, acidosis |
 | ![[CR p740 fig1.jpg\|240]] | **HIE** | Deep gray + cortex/hippocampi; cardiac arrest |
 | — | **Hypoglycemia** | Parieto-occipital/temporal cortex, hippocampi; thalami, cerebellum spared |
 
@@ -156,7 +154,6 @@ Bright structures? Other sites? Drug, reversibility?
 | --- | --- | --- |
 | ![[CR p742 fig3.jpg\|240]] | **Metronidazole** | Dentates involved; splenium |
 | ![[CTC2 p177 d2.jpg\|240]] | **Chasing the dragon** | Dentates spared; PLIC, butterfly |
-| — | **Wernicke** | Medial thalami, mammillary bodies, PAG |
 | ![[CR p743 fig2.jpg\|240]] | **Methotrexate** | ADC dark WM focus; crosses territories |
 
 *CR 2e pp740–743; CTC2 p177*

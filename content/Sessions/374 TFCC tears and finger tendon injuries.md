@@ -27,7 +27,7 @@ Session 374 of 398 · Thu Jun 1, 2028 · ~9 min · Notes: [[MSK - Wrist and hand
 
 ![[CR p1076 fig2.jpg|520]]
 
-Structure at arrow? Traumatic or degenerative? Palmer type? Arthrogram finding?
+Slit-like central disc perforation
 
 > [!success]- Answer
 > **Traumatic central TFC tear, Palmer IA**
@@ -41,7 +41,7 @@ Structure at arrow? Traumatic or degenerative? Palmer type? Arthrogram finding?
 
 ![[CR p1077 fig5.jpg|520]]
 
-Fragment side? Tendon? Injury? Opposite-side fragment?
+Dorsal flake, distal phalanx base
 
 > [!success]- Answer
 > **Mallet finger**
@@ -124,7 +124,6 @@ Fragment side? Tendon? Injury? Opposite-side fragment?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Mallet** | Dorsal distal phalanx flake |
 | ![[CR p1077 fig4.jpg\|240]] | **Jersey** | Volar fragment retracted to middle phalanx head (arrow) |
 | ![[CR p1077 fig6.jpg\|240]] | **Boutonnière (RA)** | PIP flexed (yellow), DIP hyperextended (red) |
 

@@ -27,9 +27,9 @@ Session 4 of 398 · Thu Dec 10, 2026 · ~11 min · Notes: [[Peds - Pediatric air
 
 ![[CR p1085 fig2.jpg|520]]
 
-Front or back? Arrows? Dx? Syndrome?
+Soft tissue filling both posterior choanae; thickened vomer
 
-> [!success]- Answer
+> [!success]- Front or back? Arrows? Dx? Syndrome?
 > **Bilateral choanal atresia** (mixed membranous + bony)
 > - Soft tissue fills both posterior choanae
 > - Arrows: thick, medially bowed lateral nasal walls; medialized pterygoid plates; thick vomer
@@ -99,7 +99,7 @@ Front or back? Arrows? Dx? Syndrome?
 > [!tip] Crack the Core
 > PAS + mega-incisor → image brain (midline defect; holoprosencephaly, HPA axis)
 
-- Choanal atresia (CR): ~70% mixed, ~30% bony, < 1% membranous; CTC: 90% bony / 10% membranous → bone ~always involved
+- Choanal atresia: usually **unilateral** (~2/3), bilateral = emergency; CR ~70% mixed, ~30% bony, < 1% membranous; CTC: 90% bony / 10% membranous → bone ~always involved
 - **Rhabdomyosarcoma**: commonest pediatric soft-tissue sarcoma; H&N most often **orbit**; school-age child, painless proptosis, no infection
 
 ---

@@ -27,7 +27,7 @@ Session 75 of 398 · Thu Mar 25, 2027 · ~9 min · Notes: [[GU - Kidneys#3. Calc
 
 ![[CR p246 fig2.jpg|520]]
 
-Bright part? Dx? Commonest cause + newborn cause? Function?
+US: diffusely echogenic renal pyramids (arrows); CT MIP: symmetric bilateral medullary calcification
 
 > [!success]- Answer
 > **Medullary nephrocalcinosis**
@@ -41,7 +41,7 @@ Bright part? Dx? Commonest cause + newborn cause? Function?
 
 ![[CR p249 fig1.jpg|520]]
 
-Left crescent + grade? Right injury + grade? Extra images?
+Left unenhanced CT: dense crescent around the right kidney; right contrast CT (other patient): deep laceration with subcapsular and perirenal blood
 
 > [!success]- Answer
 > **AAST grade I (L), grade III (R)**
@@ -103,24 +103,11 @@ Left crescent + grade? Right injury + grade? Extra images?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Medullary nephrocalcinosis** | Bright pyramids, cortex spared |
 | ![[CR p247 fig1.jpg\|240]] | **Cortical nephrocalcinosis** | Child; dense calcified rim outlining both kidneys; shadowing cortex on US |
 | ![[CR p247 fig2.jpg\|240]] | **Acute cortical necrosis** | Unenhanced outer cortex, enhancing medulla (reverse rim) |
 | ![[CR p248 fig1.jpg\|240]] | **Papillary necrosis** | Excretory CT: blunted, rounded calyces bilaterally |
 
 *CR 2e pp247–248*
-
-## Lookalikes: trauma grades
-
-| Image | Injury | Grade |
-| --- | --- | --- |
-| — | Contusion/subcapsular hematoma | **I** |
-| — | ≤1 cm tear or confined perirenal blood, no leak | **II** |
-| — | >1 cm tear, no leak; or contained vascular injury | **III** |
-| — | Collecting system tear, segmental vessel, bleeding beyond Gerota | **IV** |
-| — | Shattered, hilar avulsion, devascularized | **V** |
-
----
 
 ## Check yourself
 

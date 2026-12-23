@@ -27,7 +27,7 @@ Session 312 of 398 · Mon Mar 6, 2028 · ~8 min · Notes: [[Spine - Spine trauma
 
 ![[CR p898 fig1 crop.jpg|520]]
 
-Interval marked? Dx? Normal limits (adult, child)? CT cutoff?
+Lateral C-spine: atlanto-dental interval (arrows) widened >1 cm → C1 slipped forward on C2
 
 > [!success]- Answer
 > **Atlantoaxial subluxation**
@@ -57,13 +57,11 @@ Interval marked? Dx? Normal limits (adult, child)? CT cutoff?
 
 ![[CR p897 fig1.jpg|520]]
 
-*CR 2e p897*
+- Three columns: anterior (ALL, front of body/disc), middle (PLL, back of body/disc), posterior (elements + ligament complex) · *CR 2e p897*
 
 ![[CTC2 p289 d2 crop.jpg|520]]
 
-- A, M, P bars; all three or two contiguous broken → unstable
-
-*CTC2 p289*
+- A, M, P bars; all three or two contiguous broken → unstable · *CTC2 p289*
 
 - Practice: replaced by SLICS/TLICS and AO Spine
 

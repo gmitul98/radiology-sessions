@@ -27,7 +27,7 @@ Session 127 of 398 · Tue Jun 8, 2027 · ~11 min · Notes: [[GI - Pancreas#3. Ac
 
 ![[CR p151 fig1.jpg|520]]
 
-Gland size/outline? Uniform enhancement? Which type? Role of US?
+CT: diffusely enlarged pancreas with peripancreatic fluid/edema, uniformly enhancing; US: enlarged heterogeneous gland (arrows)
 
 > [!success]- Answer
 > **Acute interstitial edematous pancreatitis**
@@ -42,7 +42,7 @@ Gland size/outline? Uniform enhancement? Which type? Role of US?
 
 ![[CR p152 fig1.jpg|520]]
 
-Densities and location? Dx? Lookalike calcification? Duct appearance?
+Radiograph + CT: many coarse calcifications in the upper abdomen, localized to the pancreas on CT (arrows)
 
 > [!success]- Answer
 > **Chronic pancreatitis**
@@ -57,7 +57,7 @@ Densities and location? Dx? Lookalike calcification? Duct appearance?
 
 ## Acute pancreatitis
 
-- Causes: alcohol + gallstones ≈ **80%** (adults); **children → trauma**
+- Causes: alcohol + gallstones ≈ **80%** (Core Review ~90%) (adults); **children → trauma**
 - Types: interstitial edematous (enhances) vs **necrotizing** (non-enhancing parenchyma)
 - Outcome tracks **necrosis**
 - CT in **pancreatic phase (~40 s)** → necrosis conspicuous
@@ -108,15 +108,6 @@ Densities and location? Dx? Lookalike calcification? Duct appearance?
 | Duct stones | Yes | Usually no |
 
 ---
-
-## Lookalikes: acute collections
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Acute peripancreatic fluid collection** | <4 wk, no necrosis, fluid, no wall |
-| — | **Pseudocyst** | >4 wk, no necrosis, fibrous wall (no epithelium; 4–6 wk to mature); most common cystic pancreatic lesion |
-| — | **Acute necrotic collection** | <4 wk, necrosis, heterogeneous, no wall |
-| — | **Walled-off necrosis** | >4 wk, necrosis, thick wall, non-liquefied debris |
 
 ## Lookalikes: chronic forms and mimic
 

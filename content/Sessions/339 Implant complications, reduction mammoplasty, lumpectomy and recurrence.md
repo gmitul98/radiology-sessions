@@ -27,7 +27,7 @@ Session 339 of 398 · Wed Apr 12, 2028 · ~12 min · Notes: [[Breast - Postsurgi
 
 ![[CR p435 fig1.jpg|520]]
 
-Arrows? Dx? US or MRI needed?
+*MLO: folded, collapsed shell at the back of the breast (arrows)*
 
 > [!success]- Answer
 > **Saline implant rupture**
@@ -41,7 +41,7 @@ Arrows? Dx? US or MRI needed?
 
 ![[CR p435 fig2.jpg|520]]
 
-Red arrows? Yellow arrows? Procedure?
+*Bilateral CC/MLO: lower medial skin thickening (yellow), symmetric lower-breast distortion (red), high nipples*
 
 > [!success]- Answer
 > **Reduction mammoplasty (expected, benign)**
@@ -144,9 +144,6 @@ Red arrows? Yellow arrows? Procedure?
 | --- | --- | --- |
 | ![[CR p435 fig1.jpg\|240]] | **Saline rupture** | Collapsed shell |
 | ![[CR p434 fig1.jpg\|240]] | **Extracapsular silicone rupture** | Dense silicone outside implant |
-| — | **Capsular contracture** | Round, firm, progressive |
-| — | **Gel bleed** | Silicone node, intact shell |
-| — | **BIA-ALCL** | New fluid over 12 mo, textured |
 
 ## Lookalikes: postsurgical change vs biopsy
 
@@ -155,9 +152,6 @@ Red arrows? Yellow arrows? Procedure?
 | ![[CTC2 p497 d1.jpg\|240]] | **Reduction** | Keyhole scar, lower-breast swirl on MLO |
 | — | **Mastopexy** | Milder; skin only |
 | — | **Suspicious distortion** | Unilateral, not at incision, or growing |
-| — | **Fat necrosis / dystrophic Ca** | Coarse, ~2 y; fat-sat drop |
-| — | **Recurrent DCIS** | Fine pleomorphic/linear Ca, ~4 y |
-| — | **Angiosarcoma** | ~6 y post-RT, red skin plaques |
 
 *CR 2e pp434–435; CTC2 p497*
 

@@ -27,11 +27,10 @@ Session 25 of 398 · Tue Jan 12, 2027 · ~11 min · Notes: [[MSK - Arthritis#5. 
 
 ![[CR p919 fig2.jpg|520]]
 
-SI joints? Spine outline? Dx? Fall from standing + back pain: next step?
+Symmetric SI joint fusion (yellow), thin syndesmophytes (red), fused spinous processes (blue)
 
 > [!success]- Answer
 > **Ankylosing spondylitis, late**
-> - Symmetric SI ankylosis (yellow)
 > - Thin syndesmophytes → **bamboo spine** (red); fused spinous processes = **dagger sign** (blue)
 > - Fused spine brittle → **CT whole spine** after minor trauma
 >
@@ -41,11 +40,10 @@ SI joints? Spine outline? Dx? Fall from standing + back pain: next step?
 
 ![[CR p922 fig1.jpg|520]]
 
-Central distal tuft? Dense soft-tissue spots? Dx?
+Resorption of the distal tuft (yellow) and dense soft-tissue calcifications (red)
 
 > [!success]- Answer
 > **Scleroderma**
-> - **Acro-osteolysis** of tuft (yellow)
 > - Soft-tissue calcifications (red)
 > - Tuft resorption + soft-tissue calcium = scleroderma
 >
@@ -119,7 +117,6 @@ Central distal tuft? Dense soft-tissue spots? Dx?
 | ![[CR p919 fig1.jpg\|240]] | **Early AS** | Romanus erosion (yellow); shiny corner above (red) |
 | ![[CR p920 fig1.jpg\|240]] | **Psoriatic (mutilans)** | Sausage digit (yellow), pencil-in-cup (red), telescoping; density preserved |
 | — | **Reactive** | Feet/calcaneus erosions, fluffy periostitis; rare in hands; asymmetric SI |
-| — | **IBD** | Axial = AS-like symmetric; peripheral tracks bowel |
 
 ## Lookalikes: non-erosive hands
 
@@ -154,3 +151,6 @@ Central distal tuft? Dense soft-tissue spots? Dx?
 
 > [!question]- Four non-scleroderma causes of acro-osteolysis?
 > Any 4: thermal injury, hyperparathyroidism, PVC, psoriasis, neuropathy, Hajdu-Cheney, pyknodysostosis
+
+> [!question]- AS patient, minor fall, back pain. Next?
+> CT whole spine (brittle fused spine)

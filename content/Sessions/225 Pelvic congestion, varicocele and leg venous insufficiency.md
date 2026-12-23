@@ -27,13 +27,12 @@ Session 225 of 398 · Wed Oct 27, 2027 · ~8 min · Notes: [[IR - Venous interve
 
 ![[CR p625 fig1.jpg|520]]
 
-Finding? Dx? Why left side? Treatment?
+Left gonadal venogram: reflux from left renal vein down a dilated gonadal vein into pelvic veins (arrow)
 
 > [!success]- Answer
 > **Pelvic venous congestion syndrome**
-> - Reflux from left renal vein down gonadal vein into dilated pelvic veins (arrow)
 > - Incompetent ovarian vein valves (or nutcracker)
-> - Left gonadal vein joins left renal vein at acute angle → reflux
+> - Left gonadal vein joins left renal vein at acute angle (CTC: right angle) → reflux
 > - Rx: **embolization**: coils low near inguinal canal, liquid embolic/foam above, repeat venogram; coils alone recur
 >
 > *CR 2e p625* · [Radiopaedia](https://radiopaedia.org/cases/pelvic-congestion-syndrome-13)
@@ -98,14 +97,6 @@ Finding? Dx? Why left side? Treatment?
 
 *CR 2e pp625–626*
 
-## Lookalikes: leg vein treatments
-
-| Image | Rx | Discriminator |
-| --- | --- | --- |
-| — | **Thermal ablation** | Laser/RF; tumescent required |
-| — | **Non-thermal ablation** | Sclerosant, no heat |
-| — | **Sclerotherapy** | Small/superficial veins mainly |
-
 ---
 
 ## Check yourself
@@ -127,3 +118,6 @@ Finding? Dx? Why left side? Treatment?
 
 > [!question]- Common mechanism of thermal, chemical ablation, sclerotherapy?
 > Endothelial damage → fibrosis → permanent closure
+
+> [!question]- Pelvic congestion embolization technique?
+> Coils low near inguinal canal + sclerosant above; coils alone recur

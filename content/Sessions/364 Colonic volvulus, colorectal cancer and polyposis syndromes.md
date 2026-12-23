@@ -27,7 +27,7 @@ Session 364 of 398 · Wed May 17, 2028 · ~12 min · Notes: [[GI - Large bowel#7
 
 ![[CR p220 fig1.jpg|520]]
 
-Finding (arrow)? Dx? Typical presentation for this side? Staging?
+Axial + coronal CT: asymmetric mass-like cecal wall thickening at the ileocecal valve (arrows)
 
 > [!success]- Answer
 > **Cecal adenocarcinoma** (biopsy-proven)
@@ -42,7 +42,7 @@ Finding (arrow)? Dx? Typical presentation for this side? Staging?
 
 ![[CR p221 fig1.jpg|520]]
 
-Colon contents (arrows)? Syndrome? Cancer risk, treatment? Extra-colonic findings that rename it?
+Coronal CT: fluid-filled colon lined by innumerable enhancing nodules from ascending colon to rectum (arrows)
 
 > [!success]- Answer
 > **Familial adenomatous polyposis (FAP)**
@@ -62,7 +62,7 @@ Colon contents (arrows)? Syndrome? Cancer risk, treatment? Extra-colonic finding
 | Patient | Elderly, constipated, institutionalized | 20–40; long mesentery, prior surgery, mass, late pregnancy | Very ill, post-op, nursing home |
 | Points to | RUQ | LUQ | No single loop |
 | Haustra | Lost | Kept | Present |
-| Transition | Sigmoid twist | Cecal twist | None |
+| Transition | Sigmoid twist | Cecal twist | None (CR Q: often apparent at splenic flexure) |
 | Small bowel | Usually normal | Dilated | Variable |
 
 - Sigmoid: commonest adult volvulus; coffee bean; **Frimann-Dahl** (3 lines converge); ~50% recur after decompression
@@ -133,7 +133,7 @@ Colon contents (arrows)? Syndrome? Cancer risk, treatment? Extra-colonic finding
 | **Cronkhite-Canada** | **Not inherited** | Hamartomatous | Whole GI | Alopecia, nail dystrophy, pigmentation |
 
 - Mnemonics: **DOPE Gardner**; **TURbans go over your head** (Turcot = CNS)
-- FAP gastric polyps: not premalignant (CR: hyperplastic)
+- FAP gastric polyps: very low risk (CR: hyperplastic; Core Review: fundic gland)
 
 ---
 
@@ -142,11 +142,6 @@ Colon contents (arrows)? Syndrome? Cancer risk, treatment? Extra-colonic finding
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p221 fig1.jpg\|240]] | **FAP** | Innumerable colonic adenomas |
-| — | **Gardner** | FAP + DOPE; mesenteric desmoid |
-| — | **Lynch** | Few adenomas; endometrial cancer |
-| — | **Peutz-Jeghers** | SB hamartomas, intussusception, lip/gum spots |
-| — | **Cronkhite-Canada** | Acquired; alopecia, nail dystrophy |
-| — | **Cowden** | Skin/mucosal hamartomas; follicular thyroid, breast |
 
 *CR 2e p221*
 

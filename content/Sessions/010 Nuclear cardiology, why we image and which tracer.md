@@ -67,7 +67,7 @@ Session 10 of 398 · Fri Dec 18, 2026 · ~10 min · Notes: [[Cardiac - Nuclear c
 | | Rb-82 | N-13 ammonia |
 | --- | --- | --- |
 | Source | Sr-82 **generator** | **On-site cyclotron** |
-| Half-life | ~76 s | 10 min |
+| Half-life | ~75 s | 10 min |
 | Stress | Pharmacologic only | Usually pharmacologic |
 | Images | Somewhat noisier | Best (short positron range) |
 
@@ -93,8 +93,6 @@ Session 10 of 398 · Fri Dec 18, 2026 · ~10 min · Notes: [[Cardiac - Nuclear c
 | --- | --- | --- |
 | — | **Tl-201** | Cyclotron; 73 h; 69–81 keV Hg x-rays → more attenuation; low dose/counts, long scans; now viability if no PET |
 | — | **Tc-99m sestamibi/tetrofosmin** | Generator; 6 h; 140 keV; larger dose, lower patient dose, better images; routine SPECT |
-| — | **Rb-82** | PET; Sr-82 generator; ~76 s → pharmacologic only; K⁺ analog |
-| — | **N-13 ammonia** | PET; 10 min; on-site cyclotron; sharpest images |
 | — | **F-18 FDG** | PET; 110 min; viability, not perfusion |
 
 ---
@@ -114,7 +112,7 @@ Session 10 of 398 · Fri Dec 18, 2026 · ~10 min · Notes: [[Cardiac - Nuclear c
 > Tl-201
 
 > [!question]- Why no treadmill with Rb-82?
-> t½ ~76 s → pharmacologic stress
+> t½ ~75 s → pharmacologic stress
 
 > [!question]- Why Tc-99m images better than Tl?
 > 140 keV (less attenuation) + 6 h t½ → larger dose, more counts

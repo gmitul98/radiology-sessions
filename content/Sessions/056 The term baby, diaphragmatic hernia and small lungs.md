@@ -27,7 +27,7 @@ Session 56 of 398 · Fri Feb 26, 2027 · ~9 min · Notes: [[Peds - Pediatric che
 
 ![[CR p1096 fig1.jpg|520]]
 
-Pattern and volumes? Effusions? Dx? Tomorrow's film?
+Term C-section baby: streaky perihilar lines, small effusions (top); clear 20 h later (bottom) → speed of clearing makes the diagnosis
 
 > [!success]- Answer
 > **Transient tachypnea of the newborn (TTN)**
@@ -42,7 +42,7 @@ Pattern and volumes? Effusions? Dx? Tomorrow's film?
 
 ![[CR p1098 fig1.jpg|520]]
 
-Left chest contents? Heart shift? Dx and defect? What decides survival?
+Newborn CXR: air-filled bowel loops in left chest, heart pushed right; survival depends on lung hypoplasia
 
 > [!success]- Answer
 > **Congenital diaphragmatic hernia, left**
@@ -75,7 +75,6 @@ Left chest contents? Heart shift? Dx and defect? What decides survival?
 - Staining ~**15%** of births; aspiration syndrome ~**5%** of those
 - Cells + bile pigment + pancreatic enzymes → **chemical pneumonitis**
 - Plugs = **ball valves** → high volumes; **PTX 20–40%** (worse outcome); severe → **ECMO**
-
 > [!tip] Crack the Core
 > Stem mentions **green fluid / meconium staining** → take the hint
 

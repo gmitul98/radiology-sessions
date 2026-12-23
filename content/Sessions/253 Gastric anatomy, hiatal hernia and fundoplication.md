@@ -27,7 +27,7 @@ Session 253 of 398 · Wed Dec 8, 2027 · ~9 min · Notes: [[GI - Stomach#1. Anat
 
 ![[CR p186 fig6.jpg|520]]
 
-What is above the diaphragm? GE junction? Type? Surgery?
+UGI: gastric fundus above the diaphragm (yellow); locate the GE junction (red) relative to the hiatus
 
 > [!success]- Answer
 > **Recurrent paraesophageal (type II) hiatal hernia**

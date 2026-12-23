@@ -27,7 +27,7 @@ Session 257 of 398 · Tue Dec 14, 2027 · ~8 min · Notes: [[GU - Female genitou
 
 ![[CR p293 fig2.jpg|520]]
 
-Bright structure and shape? Red arrow? Dx? Two complications inside it?
+Axial + coronal T2: U-shaped bright fluid structure (yellow) partly surrounding the collapsed urethra (red)
 
 > [!success]- Answer
 > **Female urethral diverticulum**

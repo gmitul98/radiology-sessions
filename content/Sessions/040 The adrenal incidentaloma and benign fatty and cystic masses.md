@@ -27,7 +27,7 @@ Session 40 of 398 · Wed Feb 3, 2027 · ~10 min · Notes: [[GU - Adrenal glands#
 
 ![[CR p237 fig1.jpg|520]]
 
-Organ of origin? Contents? Dx and size-related complication?
+Axial + coronal CT: mostly fat-density left suprarenal mass with a few soft-tissue foci (arrows), separate from the kidney
 
 > [!success]- Answer
 > **Left adrenal myelolipoma**
@@ -52,6 +52,8 @@ Organ of origin? Contents? Dx and size-related complication?
 - Out-of-phase drop mimics (rare): clear cell RCC met, HCC met, well-differentiated ACC
 
 ![[CR p235 fig1.jpg|420]]
+
+Unenhanced and 60 s images: nodule 16 HU → 112 HU
 
 ![[CR p235 fig2.jpg|420]]
 
@@ -104,9 +106,6 @@ Organ of origin? Contents? Dx and size-related complication?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p480 d1.jpg\|240]] | **Myelolipoma (US)** | Echogenic; diaphragm looks broken (**speed displacement**) |
-| — | **Renal AML** | Renal cortex origin (claw); vessels + smooth muscle; Ca rare |
-| — | **RP liposarcoma** | Huge; **displaces** adrenal; thick septa/nodules |
-| — | **Pseudocyst** | Post-hemorrhage; no lining; Ca rim |
 | — | **Endothelial cyst** | Most common cyst; simple fluid |
 
 *CR 2e pp235–236, 239; CTC1 p480*

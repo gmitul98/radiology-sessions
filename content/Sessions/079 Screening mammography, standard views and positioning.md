@@ -27,7 +27,7 @@ Session 79 of 398 · Wed Mar 31, 2027 · ~9 min · Notes: [[Breast - Mammography
 
 ![[CTC2 p463 d1 crop.jpg|520]]
 
-Abnormality at arrows? Cause? Why it matters? Category?
+*Close-ups: Cooper ligaments thick and fuzzy (arrows) while the skin is normal thickness*
 
 > [!success]- Answer
 > **Blur (motion)**
@@ -48,11 +48,10 @@ Abnormality at arrows? Cause? Why it matters? Category?
 - RCTs: mortality ↓ **≥20%, age 40–74**; modeling: biggest benefit from starting at **40**
 - Mortality ↓ ~2.2%/yr since 1990 (screening + adjuvant therapy)
 - Harms: tiny radiation risk; overdiagnosis (false positives, anxiety, unneeded biopsies)
-- **Offline (batch)** = most screening; **online** → more callbacks/false positives, no added cancers
-- Diagnostic = always online
+- **Offline (batch)** = most screening; **online** → more callbacks, no added cancers; diagnostic = always online
 
 > [!tip] Crack the Core
-> Risk-based: average (<15% lifetime) → mammo/tomo, MRI not appropriate; high (≥20%, BRCA, chest RT) → mammo + MRI; trans women: from 40 after ≥5 yr hormones; trans men with residual tissue (even post-reduction) → screen
+> Risk-based: average (<15% lifetime) → mammo/tomo, MRI not appropriate; high (≥20%, BRCA, chest RT) → mammo + MRI; trans women: annual if >50 with >5 yr estrogen/progestin; trans men with residual tissue (even post-reduction) → screen
 
 > [!tip] Crack the Core
 > Danger zones: medial, inferior, retroglandular; search deliberately
@@ -61,8 +60,7 @@ Abnormality at arrows? Cause? Why it matters? Category?
 | --- | --- | --- | --- |
 | **ACR / SBI** | 40 | Annual | While healthy |
 | **ACS 2015** | 45 (option 40) | Annual 45–54; biennial ≥55 | Life expectancy ≥10 yr |
-| **USPSTF 2009 (book)** | 50 (individual 40–49) | Biennial | 74 |
-| **USPSTF 2024 (beyond book)** | 40 | Biennial | 74 |
+| **USPSTF 2009** | 50 (individual 40–49) | Biennial | 74 |
 
 - All agree screening from 40 ↓ mortality; later starts = harm/benefit weighting
 

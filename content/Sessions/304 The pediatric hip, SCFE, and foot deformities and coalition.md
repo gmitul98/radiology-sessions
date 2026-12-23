@@ -27,7 +27,7 @@ Session 304 of 398 · Wed Feb 23, 2028 · ~12 min · Notes: [[Peds - Pediatric m
 
 ![[CTC1 p249 d1 crop.jpg|520]]
 
-Black-arrow line? White-arrow bump? Dx and facet? Best test?
+Lateral hindfoot drawing: continuous C-shaped line where middle facet should be (black arrows) and dorsal talar beak (white arrow); coronal CT confirms
 
 > [!success]- Answer
 > **Talocalcaneal coalition**

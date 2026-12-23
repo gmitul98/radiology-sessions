@@ -27,7 +27,7 @@ Session 108 of 398 · Tue May 11, 2027 · ~11 min · Notes: [[GI - Biliary imagi
 
 ![[CR p143 fig2.jpg|520]]
 
-Ducts? Dx? Cancer risk? Mimic with ampullary narrowing?
+*ERCP + MRCP: beaded, irregular intrahepatic ducts*
 
 > [!success]- Answer
 > **Primary sclerosing cholangitis**
@@ -42,7 +42,7 @@ Ducts? Dx? Cancer risk? Mimic with ampullary narrowing?
 
 ![[CR p146 fig1.jpg|520]]
 
-Location? Upstream ducts? Dx and name? Two risk factors?
+*CT, T2 MRI, MRCP: enhancing mass at the hepatic duct bifurcation (arrows) with upstream dilation*
 
 > [!success]- Answer
 > **Hilar cholangiocarcinoma (Klatskin)**
@@ -115,7 +115,6 @@ Location? Upstream ducts? Dx and name? Two risk factors?
 | ![[CTC1 p325 d1.jpg\|240]] | **PSC** | Beaded, withered tree |
 | ![[CTC1 p325 d4.jpg\|240]] | **AIDS cholangiopathy** | PSC-like + papillary stenosis (arrow) |
 | ![[CTC1 p325 d3.jpg\|240]] | **Recurrent pyogenic cholangitis** | Stone-packed ducts, left lobe |
-| — | **PBC** | Normal ducts early; extrahepatic spared |
 
 *CR 2e p143 · CTC1 p325*
 
@@ -127,7 +126,6 @@ Location? Upstream ducts? Dx and name? Two risk factors?
 | ![[CR p147 fig1.jpg\|240]] | **GB carcinoma** | Intraluminal mass (yellow) + porta hepatis node (red) |
 | ![[CR p145 fig1.jpg\|240]] | **Biliary cystadenoma** | Multiseptated T2-bright cyst, segment IV; no duct link |
 | ![[CR p135 fig2.jpg\|240]] | **Adenomyomatosis** | Comet tails; focal fundal thickening |
-| — | **GB metastasis** | Melanoma |
 
 *CR 2e pp135, 145–147*
 

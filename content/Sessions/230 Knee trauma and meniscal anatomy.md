@@ -27,7 +27,7 @@ Session 230 of 398 · Wed Nov 3, 2027 · ~10 min · Notes: [[MSK - Knee#1. Knee 
 
 ![[CR p1013 fig1.jpg|520]]
 
-Joint? Dx? Do intact pulses reassure? Next step?
+Markedly widened joint space, tibia slightly lateral, ossific fragment (red arrow)
 
 > [!success]- Answer
 > **Posterior knee dislocation with popliteal artery injury**
@@ -38,13 +38,15 @@ Joint? Dx? Do intact pulses reassure? Next step?
 >
 > ![[CR p1013 fig2.jpg|420]]
 >
+> - DSA: popliteal artery occluded just above knee → why CTA after every dislocation
+>
 > *CR 2e p1013*
 
 **Case 2.** Sagittal fluid-sensitive MRI through the meniscus.
 
 ![[CR p1015 fig1.jpg|520]]
 
-Signal location? Reaches surface? Tear?
+Globular signal in peripheral meniscus (arrow)
 
 > [!success]- Answer
 > **Myxoid (intrasubstance) degeneration**
@@ -108,12 +110,10 @@ Signal location? Reaches surface? Tear?
 | --- | --- | --- |
 | ![[CR p1013 fig3.jpg\|240]] | **Transverse patellar fx** | Split across, fragments distracted (arrow) |
 | ![[CTC2 p56 d2.jpg\|240]] | **Bipartite; alta/baja** | Top: superolateral ossicle; bottom: alta (patellar tendon tear), baja (quadriceps tear) |
-| — | **Dorsal defect** | Round lucency, superior articular surface; variant |
 | ![[CR p1014 fig1 crop.jpg\|240]] | **Normal meniscus** | Vessels in outer rim only; sagittal bow tie |
 | ![[CTC2 p52 d1.jpg\|240]] | **Axial anatomy** | Medial C, wider posteriorly; lateral round, even; transverse ligament joins anterior horns |
 | ![[CTC2 p55 d2 crop.jpg\|240]] | **Meniscofemoral ligaments** | Humphry anterior (white), Wrisberg posterior (black) to PCL |
 | ![[CTC2 p50 d1.jpg\|240]] | **Magic angle** | Patellar tendon signal on GRE/T1, gone on T2 FS |
-| — | **True tear** | Linear signal to articular surface, abnormal shape |
 
 *CR 2e pp1013–1014 · CTC2 pp50–56*
 

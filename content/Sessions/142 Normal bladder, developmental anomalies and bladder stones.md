@@ -27,7 +27,7 @@ Session 142 of 398 · Wed Jun 30, 2027 · ~7 min · Notes: [[GU - Bladder#1. Nor
 
 ![[CTC1 p387 d1.jpg|520]]
 
-Abdominal shape? Syndrome? Other two parts of triad?
+Babygram: wide bulging flanks (double arrow) with bowel pushed out laterally
 
 > [!success]- Answer
 > **Prune belly (Eagle-Barrett) syndrome**
@@ -79,17 +79,13 @@ Abdominal shape? Syndrome? Other two parts of triad?
 | --- | --- | --- |
 | — | **Acquired diverticulum** | Adult man, big prostate; lateral wall near ureteral orifice |
 | — | **Hutch diverticulum** | At/above UVJ, ipsilateral reflux; not PUV/neurogenic |
-| — | **Urachal diverticulum** | Anterior/superior bladder |
-| — | **Bladder ears** | Infant, transient inguinal bulge; smooth, wide neck |
 | — | **Congenital diverticulum** | Boys, Ehlers-Danlos |
 
 ## Lookalikes: off-midline stone
 
 | Image | Cause | Discriminator |
 | --- | --- | --- |
-| — | **Bladder mass** | Soft tissue pushing stone |
 | — | **Enlarged prostate** | Older man; also source of stasis |
-| — | **In diverticulum** | Outside expected bladder outline |
 | — | **In ureterocele** | At ureteral orifice |
 
 ---

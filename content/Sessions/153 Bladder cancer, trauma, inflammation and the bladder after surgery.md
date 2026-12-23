@@ -27,7 +27,7 @@ Session 153 of 398 · Fri Jul 16, 2027 · ~13 min · Notes: [[GU - Bladder#3. Bl
 
 ![[CR p273 fig1.jpg|520]]
 
-Where is contrast? Arrow? Dx? Next step if CT normal?
+Sagittal excretory CT: contrast layers only in the dependent bladder; soft-tissue lesion on the superior wall in the unopacified part (arrow)
 
 > [!success]- Answer
 > **Bladder TCC (urothelial carcinoma)**
@@ -42,7 +42,7 @@ Where is contrast? Arrow? Dx? Next step if CT normal?
 
 ![[CR p274 fig2.jpg|520]]
 
-Where did contrast go? Sign? Tx?
+Top: perivesical/retroperitoneal fluid and stranding, none between bowel loops (yellow); bottom CT cystogram: contrast spread in front of and beside the bladder
 
 > [!success]- Answer
 > **Extraperitoneal bladder rupture**
@@ -56,7 +56,7 @@ Where did contrast go? Sign? Tx?
 
 ![[CTC1 p391 d2 crop.jpg|520]]
 
-Shape? Operation? Indication?
+Delayed IVP: bladder with an upward tented projection toward one psoas (arrows)
 
 > [!success]- Answer
 > **Psoas hitch**
@@ -74,7 +74,7 @@ Shape? Operation? Indication?
 - **SCC** ~8%: trigone/lateral walls; **schistosomiasis** (calcified wall), chronic suprapubic catheter, stones
 - **Adenocarcinoma** ~2%: **midline dome** → urachus toward umbilicus; ~70% calcify
 - Depth sets Tx: non-muscle-invasive (~70%) → **TURBT**; muscle-invasive (~25%) → radical cystectomy + node dissection
-- MRI: tumor breaking dark muscularis propria on T2 = muscle invasion
+- MRI: tumor breaking dark muscularis propria on T2 = muscle invasion (T stage usually set by cystoscopic biopsy)
 - Distend bladder; collapsed wall uninterpretable
 
 > [!tip] Crack the Core
@@ -147,7 +147,6 @@ Shape? Operation? Indication?
 | --- | --- | --- |
 | ![[CR p273 fig2.jpg\|240]] | **TCC, muscle-invasive** | Polypoid R posterolateral mass, enhances, restricts; FS T2 signal breaks dark muscle (red arrows) = T2 |
 | ![[CR p274 fig1.jpg\|240]] | **Urachal adenocarcinoma** | Sagittal: irregular T2-bright enhancing mass directly above bladder, midline |
-| — | **SCC** | Calcified wall (schisto), catheter, stones; trigone/lateral walls |
 | — | **Rhabdomyosarcoma** | Child <10; botryoid = bunch of grapes |
 | — | **Leiomyoma** | Most common benign; smooth, homogeneous, trigone; hesitancy/dribbling |
 
@@ -162,9 +161,6 @@ Shape? Operation? Indication?
 | ![[CR p275 fig1.jpg\|240]] | **Intraperitoneal rupture** | Dome wall defect (arrow), fluid around bowel |
 | ![[CR p275 fig3.jpg\|240]] | **Intraperitoneal rupture, cystogram** | Contrast between many bowel loops = diagnostic |
 | — | **Urethral injury** | Blood at meatus → **RUG before Foley** |
-| — | **Emphysematous cystitis** | Gas in wall, diabetic |
-| — | **TB** | Small thick thimble bladder |
-| — | **Schistosomiasis** | Whole-wall calcification |
 | — | **Neurogenic bladder** | Pine cone, trabeculated |
 | — | **Pear-shaped bladder** | Pelvic lipomatosis/hematoma |
 | ![[CTC1 p390 d2 crop.jpg\|240]] | **Bladder flap hematoma** | Post C-section, draped over posterior bladder |

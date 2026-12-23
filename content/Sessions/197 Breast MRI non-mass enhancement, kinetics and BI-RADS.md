@@ -27,7 +27,7 @@ Session 197 of 398 · Fri Sep 17, 2027 · ~12 min · Notes: [[Breast - Breast MR
 
 ![[CR p409 fig3.jpg|520]]
 
-Focus, mass or NME? Distribution, internal pattern? Dx? BI-RADS?
+*Subtraction MRI: regional non-mass enhancement in one breast with ring-like (arrow) and clumped pattern; other breast normal*
 
 > [!success]- Answer
 > **High-grade DCIS: regional NME, clustered ring**
@@ -42,7 +42,7 @@ Focus, mass or NME? Distribution, internal pattern? Dx? BI-RADS?
 
 ![[CR p411 fig1.jpg|520]]
 
-Image type, colors? Finding? Dx? BI-RADS?
+*Color-coded kinetic map: large regional area of enhancement coded red/yellow*
 
 > [!success]- Answer
 > **High-grade DCIS: extensive regional NME**
@@ -130,7 +130,6 @@ Image type, colors? Finding? Dx? BI-RADS?
 4. T2: bright within enhancing part → benign (myxoid FA, young)
 5. Kinetics last
 
-- T2 bright mostly benign: cyst, node, FA, fat necrosis; not proof alone
 
 > [!tip] Crack the Core
 > T2 bright = benign EXCEPT mucinous (colloid) carcinoma
@@ -156,8 +155,6 @@ Image type, colors? Finding? Dx? BI-RADS?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p409 fig1.jpg\|240]] | **Segmental clumped NME** (sagittal) | One duct system, lower breast |
-| — | **Linear NME** | Ductal line; up to 26% malignant |
-| — | **BPE** | Bilateral symmetric, cyclic |
 | — | **Intramammary node** | Reniform, lateral, by vessel, washout |
 | — | **Spiculated + type I** | Suspicious; biopsy |
 

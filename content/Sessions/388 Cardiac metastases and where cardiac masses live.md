@@ -69,7 +69,6 @@ Session 388 of 398 · Thu Jun 22, 2028 · ~8 min · Notes: [[Cardiac - Adult car
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Metastasis** | Pericardial effusion, nodularity, thickening |
 | ![[CR p535 fig2.jpg\|240]] | **Thrombus** | Septum-attached RA mass, no enhancement |
 | ![[CR p535 fig4.jpg\|240]] | **Myxoma** | LA mass on septum (arrow) |
 | ![[CR p536 fig3.jpg\|240]] | **Fibroelastoma** | Pedunculated lesion on noncoronary cusp |
@@ -77,13 +76,6 @@ Session 388 of 398 · Thu Jun 22, 2028 · ~8 min · Notes: [[Cardiac - Adult car
 | ![[CR p536 fig2.jpg\|240]] | **LHIS** | Septal fat along right heart border |
 
 *CR 2e pp535–536, 538*
-
-## Lookalikes: fat in the septum
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **LHIS** | Dumbbell over 2 cm, spares fossa ovalis, no capsule, PET hot |
-| — | **Lipoma** | Round, encapsulated, RA; does not spare fossa ovalis |
 
 ---
 

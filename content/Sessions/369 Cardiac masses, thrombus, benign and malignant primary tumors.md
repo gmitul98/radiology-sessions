@@ -27,7 +27,7 @@ Session 369 of 398 · Wed May 24, 2028 · ~10 min · Notes: [[Cardiac - Adult ca
 
 ![[CR p535 fig4.jpg|520]]
 
-Chamber, attachment? Dx? MRI discriminator from thrombus? Young patient → syndrome?
+*CTA + MRI: left atrial mass attached to the septum (arrow), T2 bright, heterogeneous delayed enhancement*
 
 > [!success]- Answer
 > **Left atrial myxoma**
@@ -46,7 +46,7 @@ Chamber, attachment? Dx? MRI discriminator from thrombus? Young patient → synd
 
 ![[CR p538 fig1.jpg|520]]
 
-Chamber? Malignant features? Dx? PET?
+*MRI: lobulated enhancing right atrial wall mass reaching the tricuspid valve and epicardial fat; PET below*
 
 > [!success]- Answer
 > **Cardiac angiosarcoma**
@@ -94,7 +94,7 @@ Chamber? Malignant features? Dx? PET?
 
 | | LHIS | Lipoma |
 | --- | --- | --- |
-| Frequency | Common | Uncommon |
+| Frequency | Common | Less common (still common benign) |
 | Shape | Dumbbell, septal fat over 2 cm | Round, encapsulated (usually RA) |
 | Fossa ovalis | Spared | Not spared |
 | PET | Often hot (brown fat) | Usually not |

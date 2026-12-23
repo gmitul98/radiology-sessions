@@ -27,7 +27,7 @@ Session 300 of 398 · Wed Feb 16, 2028 · ~9 min · Notes: [[MSK - Shoulder#1. B
 
 ![[CR p1045 fig1.jpg|520]]
 
-AC joint finding? Ligaments torn? Grading measurement? View for grade IV?
+Clavicle elevated at AC joint
 
 > [!success]- Answer
 > **Grade III AC separation**
@@ -78,7 +78,7 @@ AC joint finding? Ligaments torn? Grading measurement? View for grade IV?
 ## Coracoacromial arch and impingement
 
 - Arch: **acromion + coracoid + CA ligament**; beneath: supraspinatus, biceps tendon, subacromial bursa
-- Impingement = **clinical Dx**; causal link with cuff tears debated
+- Impingement = **clinical Dx**
 - **Primary external** (common): spur, hooked acromion, AC osteophytes, os acromiale, thick CA ligament → supraspinatus + proximal LHB tears, SASD bursitis
 - **Subcoracoid**: narrow coracohumeral distance → **subscapularis**
 - **Internal**: glenohumeral instability, cuff/capsule; normal arch
@@ -103,22 +103,6 @@ AC joint finding? Ligaments torn? Grading measurement? View for grade IV?
 
 > [!tip] Crack the Core
 > **Type III (hooked)** acromion → external impingement, cuff tears
-
----
-
-## Lookalikes
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Primary external** | Abnormal arch; bursal-side supraspinatus |
-| — | **Subcoracoid** | Narrow coracohumeral gap; subscapularis |
-| — | **Posterosuperior internal** | ABER athlete; articular-side infraspinatus; labral tear, GT cysts |
-| — | **Anterosuperior internal** | Adduction + IR; subscapularis, pulley |
-| — | **Secondary external** | MDI, bilateral, big joint volume |
-| — | **SASD bursa** | Contrast here = full-thickness tear |
-| — | **Subcoracoid bursa** | No normal communication |
-| — | **Subscapular recess** | Fills normally |
-| — | **Axillary pouch** | Inferior U; IGHL |
 
 ---
 

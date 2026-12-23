@@ -27,7 +27,7 @@ Session 92 of 398 · Mon Apr 19, 2027 · ~9 min · Notes: [[GI - Biliary imaging
 
 ![[CR p135 fig2.jpg|520]]
 
-Artifact at arrows? Dx? Usual site? Word to avoid?
+*US: echogenic wall foci with comet-tail artifact (yellow); CT: focal fundal wall thickening (red)*
 
 > [!success]- Answer
 > **Adenomyomatosis**
@@ -42,7 +42,7 @@ Artifact at arrows? Dx? Usual site? Word to avoid?
 
 ![[CR p137 fig2.jpg|520]]
 
-Wall spaces? Doppler? Cause?
+*Sagittal US: cyst-like spaces in the gallbladder wall (arrows); color Doppler at right*
 
 > [!success]- Answer
 > **Gallbladder wall varices**
@@ -105,8 +105,6 @@ Wall spaces? Doppler? Cause?
 | --- | --- | --- |
 | ![[CR p131 fig1.jpg\|240]] | **Gallstones** | Shadowing; roll dependently |
 | ![[CR p136 fig1.jpg\|240]] | **Polyp** | Wall-attached, no shadow, fixed on repositioning |
-| — | **Adherent sludge** | Fixed, no flow |
-| — | **Cholesterolosis** | Normal wall; many tiny non-shadowing polyps |
 
 ## Lookalikes: abnormal wall
 

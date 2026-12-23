@@ -27,9 +27,9 @@ Session 183 of 398 · Fri Aug 27, 2027 · ~13 min · Notes: [[OB - Second and th
 
 ![[CR p346 fig1.jpg|520]]
 
-Dark spaces (yellow)? Myometrium (red)? Dx, worst degree? Delivery?
+Yellow: irregular vascular lacunae; red: thinned myometrium next to the bladder
 
-> [!success]- Answer
+> [!success]- Dark spaces (yellow)? Myometrium (red)? Dx, worst degree? Delivery?
 > **Placenta accreta spectrum (percreta)**
 > - Yellow: irregular vascular **lacunae**; next to bladder = highly specific
 > - Red: **thin myometrium** at placenta–bladder interface (CTC <1 mm)
@@ -43,12 +43,12 @@ Dark spaces (yellow)? Myometrium (red)? Dx, worst degree? Delivery?
 
 ![[CR p341 fig3.jpg|520]]
 
-Calipers and wedge (yellow)? Shadowing focus (red)? What falsely lengthens a cervix?
+Calipers: 2.2 cm cervix with U-shaped funnel at the internal os
 
-> [!success]- Answer
+> [!success]- Calipers and wedge (yellow)? Shadowing focus (red)? What falsely lengthens a cervix?
 > **Short cervix with funneling**
 > - 2.2 cm, U-shaped funnel
-> - CR: <3 cm abnormal; CTC/clinical: <2.5 cm
+> - CR: <3 cm abnormal; CTC: <2.5 cm
 > - Red: **cerclage** with shadowing
 > - False lengthening: **full bladder**, **contraction** (seen later same scan)
 >
@@ -59,7 +59,7 @@ Calipers and wedge (yellow)? Shadowing focus (red)? What falsely lengthens a cer
 ## The cervix
 
 - Short cervix → preterm risk; measure TV
-- CR <3 cm; CTC <2.5 cm (common clinical cutoff)
+- CR <3 cm; CTC <2.5 cm
 - Pitfall: full bladder, contraction → falsely long
 - Funneling: T → Y → V → U ("Trust Your Vaginal Ultrasound")
 - Rx: <24 wk cerclage; >24 wk conservative (rupture risk)

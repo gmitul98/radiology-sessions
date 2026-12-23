@@ -27,7 +27,7 @@ Session 360 of 398 · Thu May 11, 2028 · ~9 min · Notes: [[MSK - Wrist and han
 
 ![[CR p1074 fig1 crop2.jpg|520]]
 
-Abnormal bone (yellow)? Ulna vs radius (red)? Dx? T1 MRI?
+Small, irregular lunate; severe radiolunate narrowing
 
 > [!success]- Answer
 > **Kienböck disease (lunate AVN)**
@@ -42,7 +42,7 @@ Abnormal bone (yellow)? Ulna vs radius (red)? Dx? T1 MRI?
 
 ![[CR p1074 fig1 crop.jpg|520]]
 
-Frontal abnormal? Arrow on lateral? Fracture?
+Frontal view normal; lateral: small bone flake dorsal to the proximal carpal row (arrow)
 
 > [!success]- Answer
 > **Dorsal triquetral avulsion fracture**

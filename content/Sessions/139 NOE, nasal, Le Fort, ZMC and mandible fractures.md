@@ -87,7 +87,7 @@ Session 139 of 398 · Fri Jun 25, 2027 · ~12 min · Notes: [[Head & Neck - Face
 - Ring with TMJs → look for second break (often contralateral)
 
 > [!tip] Crack the Core
-> Ring = two fractures. Line into **tooth socket** = **open fracture**
+> Ring → hunt a second break (yet ~40–50% are single). Line into **tooth socket** = **open fracture**
 
 | Luxation | Tooth |
 | --- | --- |
@@ -104,9 +104,6 @@ Session 139 of 398 · Fri Jun 25, 2027 · ~12 min · Notes: [[Head & Neck - Face
 
 | Image | Fracture | Discriminator |
 | --- | --- | --- |
-| — | **NOE I** | One large intact central fragment |
-| — | **NOE II** | Comminuted, tendon attached |
-| — | **NOE III** | Comminuted, tendon disrupted |
 | — | **Isolated nasal** | Nasal bones, frontal processes, septum; medial orbits spared |
 | ![[CR p787 fig1.jpg\|240]] | **ZMC** | All 4 zygoma attachments; unilateral; plates intact |
 | ![[CR p786 fig1.jpg\|240]] | **Le Fort I** | Horizontal above teeth, lateral pyriform aperture |

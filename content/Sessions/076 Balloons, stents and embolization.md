@@ -73,7 +73,7 @@ Session 76 of 398 · Fri Mar 26, 2027 · ~12 min · Notes: [[IR - Procedural too
 - Oversize ~**10% arteries**, ~**20% veins**
 
 > [!tip] Crack the Core
-> Balloon **10–20%** over normal; stent **1–2 cm longer, 1–2 mm wider**
+> Balloon **10–20%** over normal; stent **1–2 cm longer than lesion, 1–2 mm wider than normal lumen**
 
 ---
 

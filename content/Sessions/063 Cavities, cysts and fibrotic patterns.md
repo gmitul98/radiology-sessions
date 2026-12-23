@@ -27,7 +27,7 @@ Session 63 of 398 · Tue Mar 9, 2027 · ~13 min · Notes: [[Thoracic - Patterns 
 
 ![[CR p18 fig2.jpg|520]]
 
-Number, location, contents? Dx? Source and linking sign?
+*Look at: many bilateral peripheral nodules and wedges, several cavitating; vessels running into them.*
 
 > [!success]- Answer
 > **Septic pulmonary emboli**
@@ -41,7 +41,7 @@ Number, location, contents? Dx? Source and linking sign?
 
 ![[CR p19 fig1.jpg|520]]
 
-Cysts or emphysema? Shape and distribution? Dx and effusion type?
+*Look at: diffuse round thin-walled cysts of varying size, plus a left effusion.*
 
 > [!success]- Answer
 > **Lymphangioleiomyomatosis (LAM)**
@@ -55,7 +55,7 @@ Cysts or emphysema? Shape and distribution? Dx and effusion type?
 
 ![[CR p20 fig1.jpg|520]]
 
-Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
+*Look at: basal subpleural stacked cysts; upper lobes relatively spared.*
 
 > [!success]- Answer
 > **UIP pattern, IPF**
@@ -94,10 +94,10 @@ Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
 | Who | Young **smoker** | **Woman**, childbearing age; TS | AD inherited | **Sjögren**; HIV (kids) |
 | Shape | **Bizarre**; nodules early | **Round**, uniform | Oval | **Perivascular** |
 | Where | **Upper/mid**, spares CP angles | **Diffuse** | **Lower, paramediastinal** | Deep, lower |
-| Clue | Improves off smoking | **Chylothorax**, AMLs | **Renal tumors** | Ground glass |
+| Clue | Halts off smoking; cysts persist | **Chylothorax**, AMLs | **Renal tumors** | Ground glass |
 
 > [!tip] Crack the Core
-> **LCH**: 20s–30s smoker, upper/mid, nodules → bizarre cysts, spares CP angles, regresses off smoking; **LAM**: women/TS, round diffuse, chylothorax; **BHD**: lower paramediastinal oval + renal tumors
+> **LCH**: 20s–30s smoker, upper/mid, nodules → bizarre cysts, spares CP angles, halts off smoking (cysts persist); **LAM**: women/TS, round diffuse, chylothorax; **BHD**: lower paramediastinal oval + renal tumors
 
 **Single air space**
 - **Bulla**: >1 cm; giant ≥1/3 hemithorax
@@ -130,11 +130,11 @@ Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
 
 ![[CTC1 p83 d2.jpg|520]]
 
-- Honeycombing: subpleural cysts **2–3 rows** deep
+*Honeycombing: stacked subpleural cysts, **2–3 rows** deep.*
 
 ![[CTC1 p83 d3.jpg|520]]
 
-- Paraseptal emphysema: **single row**
+*Paraseptal emphysema: a **single row** of subpleural lucencies.*
 
 *CTC1 p83*
 
@@ -148,11 +148,6 @@ Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p18 fig1.jpg\|240]] | **Squamous cell carcinoma** | Single spiculated thick-walled LUL cavity |
-| — | **TB** | Upper-lobe cavitary consolidation |
-| — | **GPA** | Multiple cavitating nodules, vasculitis |
-| — | **Cavitating mets** | Multiple; classically squamous |
-| — | **Small cell** | Trap: essentially never cavitates |
-| — | **LCH** | Young smoker; upper nodules + bizarre cysts; bases spared |
 | ![[CTC1 p75 d2.jpg\|240]] | **BHD** | Oval lower paramediastinal cysts + bilateral renal masses (chromophobe, oncocytoma) |
 | ![[CTC1 p76 d2.jpg\|240]] | **LIP** | Cysts with vessels along edges; Sjögren; HIV child |
 | ![[CTC1 p76 d3.jpg\|240]] | **PCP, cystic** | Apical thin cysts; post aerosolized pentamidine; PTX risk |
@@ -163,9 +158,7 @@ Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
 | Image | Pattern | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p84 d1.jpg\|240]] | **UIP** | Subpleural honeycombing, traction bronchiectasis, basal gradient |
-| — | **NSIP** | Lower GGO + reticulation, little honeycombing, subpleural sparing |
 | ![[CR p20 fig2.jpg\|240]] | **Upper-lobe fibrosis** | Top-predominant; sarcoid, chronic HP, silicosis |
-| — | **Chronic HP** | Mid-upper fibrosis + air trapping ≥3 lobes |
 
 *CR 2e pp18, 20; CTC1 pp75–76, 78, 84*
 
@@ -183,7 +176,7 @@ Upper or lower? Basal lucencies? Pattern and Dx? Biopsy?
 > Squamous; small cell
 
 > [!question]- 25 y smoker, upper nodules + bizarre cysts, CP angles clear?
-> Pulmonary LCH (may regress off smoking)
+> Pulmonary LCH (stop smoking halts it)
 
 > [!question]- Sjögren, thin cysts with vessels on margins?
 > LIP

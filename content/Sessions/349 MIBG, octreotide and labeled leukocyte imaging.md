@@ -27,9 +27,9 @@ Session 349 of 398 · Wed Apr 26, 2028 · ~9 min · Notes: [[Nucs - Whole-body i
 
 ![[CTC1 p553 d1 crop.jpg|520]]
 
-Difference in B? Why? Prevention?
+B: intensely hot thyroid; A: thyroid not seen
 
-> [!success]- Answer
+> [!success]- Difference in B? Why? Prevention?
 > **Unblocked thyroid on MIBG**
 > - B: intensely hot thyroid; A: thyroid not seen
 > - Free radioiodine trapped by thyroid
@@ -60,7 +60,7 @@ Difference in B? Why? Prevention?
 > I-123 (159 keV, results within 24 h) vs I-131 (cheaper, delayed imaging, therapy planning); faint adrenals ~75% I-123 vs 15% I-131
 
 **In-111 pentetreotide**
-- In-111: cyclotron, electron capture, 171/245 keV, T½ 67 h; binds transferrin
+- In-111: cyclotron, electron capture, 171/245 keV (CR/CTC print 173/247), T½ 67 h; binds transferrin
 - Octreotide (somatostatin analog) + DTPA
 - Carcinoid, gastrinoma; poor for insulinoma; also paraganglioma, Merkel, SCLC, MTC, lymphoma, meningioma
 - Paraganglioma: better than MIBG
@@ -76,7 +76,7 @@ Difference in B? Why? Prevention?
 | Tumor | First-line |
 | --- | --- |
 | Adrenal pheo | I-123 MIBG |
-| Paraganglioma | MIBG or pentetreotide (more sensitive); FDG avid |
+| Paraganglioma | MIBG or pentetreotide (more sensitive, CTC ~95%); FDG avid |
 | Neuroblastoma | MIBG |
 | Carcinoid | Pentetreotide (now Ga-68 DOTATATE) |
 | Gastrinoma | Pentetreotide (~85%) |
@@ -123,17 +123,6 @@ More: [[Nucs - PET-CT#5. Other PET tracers]]
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p481 fig1.jpg\|240]] | **Normal I-123 MIBG** | Liver, salivary, bladder; no kidneys; thyroid blocked |
-| — | **Normal octreotide** | Hot spleen + kidneys; no bones |
-| — | **MIBG + bone mets** | Skeleton visible |
-
-## Lookalikes: infection agent
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **In-111 WBC** | No bowel/urinary; abdomen; dual-isotope with SC/MDP |
-| — | **Tc-HMPAO WBC** | Kids, extremities; bowel after 1–2 h |
-| — | **Ga-67** | Liver > spleen; colon; spine |
-
 *CR 2e p481*
 
 ---

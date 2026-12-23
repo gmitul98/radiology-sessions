@@ -76,13 +76,6 @@ Session 358 of 398 · Tue May 9, 2028 · ~8 min · Notes: [[IR - Genitourinary i
 | — | **Obturator** | Easy to miss |
 | — | **Internal iliac directly** | Own trunk origin |
 
-## Lookalikes: adrenal veins
-
-| Image | Vein | Discriminator |
-| --- | --- | --- |
-| — | **Right** | Short, small, into IVC; harder |
-| — | **Left** | With inferior phrenic into left renal vein; easier |
-
 ---
 
 ## Check yourself

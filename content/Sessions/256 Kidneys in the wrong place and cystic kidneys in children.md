@@ -27,7 +27,7 @@ Session 256 of 398 · Mon Dec 13, 2027 · ~12 min · Notes: [[Peds - Pediatric g
 
 ![[CTC1 p220 d1.jpg|520]]
 
-Left renal fossa? Bladder? Dx? Which kidney is ectopic?
+CT: empty left renal fossa (top arrow); two ureters enter the bladder on opposite sides (bottom); drawing: inferior kidney crossed and fused
 
 > [!success]- Answer
 > **Crossed fused renal ectopia**
@@ -43,7 +43,7 @@ Left renal fossa? Bladder? Dx? Which kidney is ectopic?
 
 ![[CR p1149 fig1.jpg|520]]
 
-Normal parenchyma or pelvis? Do spaces connect? Dx and main alternative? What else to check?
+Renal US: separate non-communicating cysts of varying size, no cortex, no central pelvis (hydronephrosis would connect)
 
 > [!success]- Answer
 > **Multicystic dysplastic kidney (MCDK)**
@@ -61,10 +61,8 @@ Normal parenchyma or pelvis? Do spaces connect? Dx and main alternative? What el
 **Renal agenesis**
 - **Bilateral:** lethal; **Potter sequence** (no urine, oligohydramnios, pulmonary hypoplasia)
 - **Unilateral:** hypertrophied solitary kidney; **pancake (lying-down) adrenal** = never formed (vs removed); prenatal: absent renal artery
-- Ipsilateral reproductive anomalies: girls unicornuate uterus/rudimentary horn (CR: under MRKH); boys absent epididymis + vas, **seminal vesicle cyst**
-
 > [!tip] Crack the Core
-> Unilateral agenesis → check reproductive organs: women ~70% genital anomaly (unicornuate uterus); men ~20% absent epididymis/vas + seminal vesicle cyst
+> Unilateral agenesis → check reproductive organs: women ~70% genital anomaly (unicornuate uterus; Core Review 90%); men ~20% absent epididymis/vas + seminal vesicle cyst
 
 **Horseshoe kidney**
 - Most common fusion anomaly; **lower poles** fused; ascent stopped by **IMA**
@@ -95,7 +93,6 @@ Normal parenchyma or pelvis? Do spaces connect? Dx and main alternative? What el
 - Failed ureteric bud induction of metanephric blastema, or pelvic/proximal ureteral atresia in utero
 - Usually unilateral; contralateral abnormality common (CR 20–30%, CTC ~50%), mostly **UPJ obstruction**
 - **Involutes** to nubbin; Wilms link weakly supported
-
 > [!tip] Crack the Core
 > Macroscopic cysts **don't communicate**, no functioning tissue; always check the other kidney
 
@@ -128,7 +125,6 @@ Normal parenchyma or pelvis? Do spaces connect? Dx and main alternative? What el
 - **ARPKD:** collecting tubule dilation; cysts too small to resolve → **big, diffusely echogenic kidneys**, lost CMD
   - Earlier = worse; fetal: oligohydramnios, pulmonary hypoplasia, empty bladder
   - **Congenital hepatic fibrosis always**; inverse severity to kidneys; late presenters → portal HTN
-
 > [!tip] Crack the Core
 > ARPKD = big bright kidneys + hepatic fibrosis; liver and kidney severity inverse
 

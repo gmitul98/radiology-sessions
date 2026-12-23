@@ -27,7 +27,7 @@ Session 64 of 398 · Wed Mar 10, 2027 · ~9 min · Notes: [[Spine - Intradural e
 
 ![[CR p871 fig1.jpg|520]]
 
-Compartment? Two sagittal signs? Dx and main alternative?
+Sagittal T2/axial T1+C: enhancing thoracic mass separate from cord, pushing it back and compressing it (arrows) → intradural extramedullary
 
 > [!success]- Answer
 > **Intradural extramedullary meningioma**

@@ -27,7 +27,7 @@ Session 135 of 398 · Mon Jun 21, 2027 · ~11 min · Notes: [[MSK - Musculoskele
 
 ![[CR p978 fig1.jpg|520]]
 
-XR findings? Red and yellow arrows? Dx? Why XR unhelpful?
+XR: thick heel pad (arrows), no bone change
 
 > [!success]- Answer
 > **Calcaneal osteomyelitis from foreign body + heel-pad abscess**
@@ -42,7 +42,7 @@ XR findings? Red and yellow arrows? Dx? Why XR unhelpful?
 
 ![[CR p980 fig1.jpg|520]]
 
-Arrow? Dx? Next step? No gas → excluded?
+Tiny gas locules, medial subcutaneous tissue
 
 > [!success]- Answer
 > **Necrotizing fasciitis**
@@ -71,7 +71,7 @@ Arrow? Dx? Next step? No gas → excluded?
 
 ![[CR p979 fig1.jpg|520]]
 
-- T1 patterns: **confluent intramedullary** = osteomyelitis; hazy reticular = no; subcortical = no (*CR 2e p979*)
+- T1 patterns: **confluent intramedullary** = osteomyelitis; hazy reticular and subcortical = not diagnostic (*CR 2e p979*)
 - Gadolinium: abscess, non-enhancing sequestrum; not required for Dx
 
 > [!tip] Crack the Core
@@ -90,14 +90,14 @@ Arrow? Dx? Next step? No gas → excluded?
 ![[CTC1 p506 d2.jpg|520]]
 
 - WBC: ↑ same site → discordant → infection (*CTC1 p506*)
-- In-111 WBC: higher dose, 24 h, noisy; Tc-HMPAO WBC: label dissociates → GU activity
+- In-111 WBC: higher dose, 24 h study, noisy; Tc-HMPAO WBC: label dissociates → GU activity
 
 > [!tip] Crack the Core
 > Normal flow phase → infection very unlikely. Spine: gallium (+ bone scan) or MRI, **not WBC** (false cold)
 
 | | XR | 3-phase bone | WBC + SC | MRI |
 | --- | --- | --- | --- | --- |
-| Positive | 10–14 d | 24–48 h | Days (SC defect ~1 wk) | 3–5 d |
+| Positive | 10–14 d | 24–48 h | In-111 study takes 24 h | 3–5 d |
 | Strength | First; other Dx | Very sensitive | Specific; hardware, Charcot | Sensitive + specific; negative excludes |
 | Weakness | Insensitive early | Nonspecific | Poor in spine | Edema alone nonspecific |
 
@@ -123,7 +123,7 @@ Arrow? Dx? Next step? No gas → excluded?
 | Image | Pattern | Discriminator |
 | --- | --- | --- |
 | ![[CR p979 fig3.jpg\|240]] | **Confluent intramedullary → osteomyelitis** | Solid geographic dark marrow (red arrows) |
-| ![[CR p979 fig2.jpg\|240]] | **Hazy reticular (L), subcortical (R) → not osteomyelitis** | Patchy dark with fat (arrow); thin subcortical band (double arrows) |
+| ![[CR p979 fig2.jpg\|240]] | **Hazy reticular (L), subcortical (R) → not diagnostic** | Patchy dark with fat (arrow); thin subcortical band (double arrows) |
 | ![[CTC2 p76 d1.jpg\|240]] | **STIR vs T1, same bone** | STIR bright (sensitive); T1 dark (specific) |
 
 ## Lookalikes: which soft-tissue layer?
@@ -148,9 +148,6 @@ Arrow? Dx? Next step? No gas → excluded?
 
 > [!question]- Nucs study to avoid for vertebral osteomyelitis?
 > Labeled WBC (insensitive, false cold)
-
-> [!question]- Ulcer under 1st MT head; geographic low T1 in MT head touching ulcer?
-> Osteomyelitis
 
 > [!question]- Suspected necrotizing fasciitis, CT without gas. Reassuring?
 > No; clinical Dx, don't delay surgery

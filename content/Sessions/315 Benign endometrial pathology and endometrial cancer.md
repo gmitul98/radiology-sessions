@@ -27,7 +27,7 @@ Session 315 of 398 · Thu Mar 9, 2028 · ~10 min · Notes: [[GU - Uterus#3. Beni
 
 ![[CTC1 p413 d3 crop.jpg|520]]
 
-Finding? Dx? Doppler sign? Next test and timing?
+Focal echogenic nodule in the endometrial stripe with a single feeding vessel; confirm with sonohysterography days 4–6
 
 > [!success]- Answer
 > **Endometrial polyp**
@@ -41,7 +41,7 @@ Finding? Dx? Doppler sign? Next test and timing?
 
 ![[CR p304 fig1.jpg|520]]
 
-Arrows? Canal fluid? Next step? Local staging and its two questions?
+Irregular vascular endometrial mass with canal fluid from cervical stenosis; biopsy, then MRI for invasion depth and cervix
 
 > [!success]- Answer
 > **Endometrial carcinoma**
@@ -93,7 +93,6 @@ Arrows? Canal fluid? Next step? Local staging and its two questions?
 - **Most common gynecologic malignancy**; over 90% adenocarcinoma
 - Prolonged estrogen: nulliparity, HRT, tamoxifen, obesity, Lynch
 - **Over 95%** present with postmenopausal bleeding; older → more aggressive
-- MRI after biopsy diagnosis (FIGO)
 - **T2:** intermediate, brighter than dark JZ
 - **Post-contrast T1** (most conspicuous): tumor enhances **less** than myometrium
 - **DWI:** restricts; nodes, vaginal drop mets
@@ -121,9 +120,7 @@ Arrows? Canal fluid? Next step? Local staging and its two questions?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Polyp** | Focal bright nodule, one vessel |
 | ![[CTC1 p413 d2 crop.jpg\|240]] | **Tamoxifen** | Thick heterogeneous lining, small subendometrial cysts |
-| — | **Hyperplasia** | Smooth diffuse; unopposed estrogen; biopsy |
 | — | **Cancer** | Irregular mass, flow, postmenopausal bleeding |
 
 ## Lookalikes: IA, IB or II

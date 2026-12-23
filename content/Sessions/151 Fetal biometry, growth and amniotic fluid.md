@@ -27,9 +27,9 @@ Session 151 of 398 · Wed Jul 14, 2027 · ~11 min · Notes: [[OB - Second and th
 
 ![[CR p341 fig1.jpg|520]]
 
-What do calipers measure? Cutoff and valid window? Aneuploidy? Very thick septated?
+Calipers outer skull → outer skin, axial through posterior fossa; >6 mm
 
-> [!success]- Answer
+> [!success]- What do calipers measure? Cutoff and valid window? Aneuploidy? Very thick septated?
 > **Thickened nuchal fold**
 > - Outer skull → outer skin, axial through posterior fossa; here >6 mm
 > - **≥6 mm** major marker (5–5.9 borderline); **16–20 wk** only

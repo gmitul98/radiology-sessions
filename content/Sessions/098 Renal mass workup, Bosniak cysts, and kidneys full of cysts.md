@@ -27,7 +27,7 @@ Session 98 of 398 · Tue Apr 27, 2027 · ~10 min · Notes: [[GU - Kidneys#7. How
 
 ![[CR p258 fig5.jpg|520]]
 
-Cyst or solid; arrowheads? Bosniak? Malignancy risk? Management?
+Contrast CT: cystic renal lesion with an enhancing soft-tissue nodule (arrowheads)
 
 > [!success]- Answer
 > **Bosniak IV → cystic RCC until proven otherwise**
@@ -42,7 +42,7 @@ Cyst or solid; arrowheads? Bosniak? Malignancy risk? Management?
 
 ![[CR p261 fig1.jpg|520]]
 
-Dots/speckles? Kidney size? Dx, cause of thirst?
+US: many tiny echogenic foci in the parenchyma; coronal T2: innumerable tiny cysts in both normal-size kidneys
 
 > [!success]- Answer
 > **Lithium nephropathy**
@@ -56,7 +56,7 @@ Dots/speckles? Kidney size? Dx, cause of thirst?
 
 ## How to work up a renal mass
 
-- **Enhancement (CT)**: <10 HU no; 10–19 equivocal; **≥20 yes**; MRI ≥20% signal rise = yes
+- **Enhancement (CT)**: <10 HU no; 10–19 equivocal; **≥20 yes**; MRI <15% no, 15–19% equivocal, ≥20% yes (CTC: >15 HU)
 - Pseudoenhancement: small cysts ↑ up to ~10 HU (beam hardening)
 - Hyperdense cyst: call on non-contrast (homogeneous ≥70 HU) or DECT
 - Too small to characterize: < 2× slice thickness
@@ -82,7 +82,7 @@ Dots/speckles? Kidney size? Dx, cause of thirst?
 | II | 1–3 thin septa; homogeneous ≥70 HU ≤3 cm | <1% | None |
 | IIF | Breaks II, not III (e.g., 3 mm wall) | 0–38% | Follow-up |
 | III | Thick (≥4 mm)/irregular enhancing wall or septa | ~50% | Surgery or surveillance |
-| IV | Enhancing nodule | ~90% | Surgery |
+| IV | Enhancing nodule (acute margins, or obtuse ≥4 mm) | ~90% | Surgery |
 
 - **Simple cyst**: ~½ of people >50; no action even if large
 - **Hemorrhagic/proteinaceous**: >70 HU unenhanced; low-level echoes
@@ -123,10 +123,6 @@ Dots/speckles? Kidney size? Dx, cause of thirst?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p260 fig1.jpg\|240]] | **ADPKD** | Enlarged kidneys, mixed-density cysts, liver cysts |
-| — | **ARPKD** | Infant; big uniformly echogenic kidneys |
-| — | **Acquired cystic** | Small kidneys, dialysis |
-| — | **Lithium** | Normal size, innumerable tiny cysts |
-| — | **Localized cystic** | Cluster in part of one kidney |
 
 *CR 2e pp258–260*
 

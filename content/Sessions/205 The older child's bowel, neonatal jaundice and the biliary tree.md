@@ -27,7 +27,7 @@ Session 205 of 398 · Wed Sep 29, 2027 · ~11 min · Notes: [[Peds - Pediatric g
 
 ![[CR p1136 fig1.jpg|520]]
 
-Gas pattern? Arrows? Dx, confirming test?
+Radiograph: many dilated small-bowel loops plus opacity in left hemiscrotum (arrows); scrotal US shows bowel beside a normal testis
 
 > [!success]- Answer
 > **Inguinal hernia → SBO**
@@ -43,7 +43,7 @@ Gas pattern? Arrows? Dx, confirming test?
 
 ![[CR p1139 fig1.jpg|520]]
 
-Bowel activity by 24 h? Liver uptake vs background? Atresia or hepatitis?
+HIDA 60 min (L) and 24 h (R): weak liver extraction, heavy blood pool, no bowel activity, persistent liver activity → favors hepatocyte disease
 
 > [!success]- Answer
 > **Neonatal hepatitis** (favored over biliary atresia)

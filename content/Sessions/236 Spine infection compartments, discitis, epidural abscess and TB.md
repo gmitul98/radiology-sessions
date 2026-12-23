@@ -27,7 +27,7 @@ Session 236 of 398 · Thu Nov 11, 2027 · ~10 min · Notes: [[Spine - Spine infe
 
 ![[CR p892 fig2.jpg|520]]
 
-Focus at blue arrow (green = root)? vs phlegmon? Technique for early epidural infection? Confirming sequence?
+Axial T1+C without fat sat: small non-enhancing epidural collection (blue) beside left S1 root (green) → abscess, not phlegmon
 
 > [!success]- Answer
 > **Epidural abscess complicating discitis-osteomyelitis**

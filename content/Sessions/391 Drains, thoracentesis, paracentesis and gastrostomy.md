@@ -116,13 +116,6 @@ Session 391 of 398 · Tue Jun 27, 2028 · ~11 min · Notes: [[IR - Lines, tubes 
 
 ---
 
-## Lookalikes: fluid around transplant kidney
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Lymphocele** | Fluid Cr = serum |
-| — | **Urinoma** | Fluid Cr above serum |
-
 ## Lookalikes: gastrostomy routes
 
 | Image | Method | Discriminator |

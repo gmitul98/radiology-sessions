@@ -27,7 +27,7 @@ Session 266 of 398 · Tue Dec 28, 2027 · ~14 min · Notes: [[Peds - Pediatric g
 
 ![[CR p1151 fig2.jpg|520]]
 
-Renal or not? Veins? Dx? Lung nodule: stage, biopsy?
+Contrast CT: left kidney replaced by necrotic mass (yellow) growing into left renal vein (red) and IVC (blue) → invades, not encases
 
 > [!success]- Answer
 > **Wilms tumor, stage IV**
@@ -42,7 +42,7 @@ Renal or not? Veins? Dx? Lung nodule: stage, biopsy?
 
 ![[CTC1 p236 d1.jpg|520]]
 
-Bone of origin? Contents? Dx? What must be resected?
+Sagittal T2: mixed cystic/solid/fat mass arising from the coccyx (arrow), extending below and in front; coccyx must come out with it
 
 > [!success]- Answer
 > **Sacrococcygeal teratoma**
@@ -70,9 +70,8 @@ Bone of origin? Contents? Dx? What must be resected?
 
 > [!tip] Crack the Core
 > Never biopsy; **never before 2 months**; invades (doesn't encase); lung = most common met site
-
 > [!tip] Crack the Core
-> Wilms at 1 y → hemihypertrophy, hypospadias, cryptorchidism; Beckwith-Wiedemann → Wilms, omphalocele, hepatoblastoma
+> Wilms at 1 y → hemihypertrophy, hypospadias, cryptorchidism
 
 **Others**
 - **Mesoblastic nephroma:** most common solid neonatal renal tumor (~80% in 1st month); Wilms look-alike, ≤1 y; renal sinus; polyhydramnios; benign but **resected**
@@ -90,7 +89,7 @@ Bone of origin? Contents? Dx? What must be resected?
 - Most common extracranial solid childhood malignancy; mean ~2 y; can be congenital
 - Adrenal > retroperitoneum > posterior mediastinum > neck
 - NF-1, Hirschsprung, DiGeorge, Beckwith-Wiedemann; **opsoclonus-myoclonus** (thoracic)
-- CT: **calcifies** (CR ~50%, CTC ~90%), **encases** vessels without narrowing
+- CT: **calcifies** (CR ~50%, CTC ~90%), **encases** vessels without invading
 - MRI: into neural foramina/canal; restricts; **MIBG avid**
 - Mets ~75%, mostly **marrow**; skull/subdural mass; **raccoon eyes**
 - Stage 4S/MS: small primary, mets **only skin, liver, marrow**, infant; good outlook
@@ -113,7 +112,7 @@ Bone of origin? Contents? Dx? What must be resected?
 **Neonatal adrenal**
 - **Hemorrhage:** most common neonatal adrenal "mass"; difficult delivery, maternal diabetes, breech, sepsis; ~70% **right**; avascular, anechoic/hypoechoic; liquefies, **shrinks**, peripheral calcification
 - **CAH** (21-hydroxylase): ambiguous genitalia (girls), salt wasting (boys); **enlarged cerebriform** glands
-- **Adrenocortical carcinoma:** under 5 and 40s–50s; Beckwith-Wiedemann, Li-Fraumeni; large, invades liver, calcifies
+- **Adrenocortical carcinoma:** under 5 and 4th–5th decades; Beckwith-Wiedemann, Li-Fraumeni; large, invades liver, calcifies
 
 > [!tip] Crack the Core
 > Neonatal adrenal mass → **follow-up US** (not MIBG, CT, biopsy). Left-sided → check **left renal vein** thrombosis; associated scrotal hemorrhage

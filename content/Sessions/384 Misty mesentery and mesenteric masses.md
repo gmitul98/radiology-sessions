@@ -27,7 +27,7 @@ Session 384 of 398 · Thu Jun 15, 2028 · ~9 min · Notes: [[GI - Mesentery, per
 
 ![[CR p224 fig1.jpg|520]]
 
-Mass and surrounding fat? Dx? Primary site? When does carcinoid syndrome appear?
+Coronal + axial CT: hyperenhancing mesenteric mass with tiny peripheral calcifications and many radiating linear strands (arrows)
 
 > [!success]- Answer
 > **Carcinoid metastatic to the mesentery**
@@ -63,7 +63,7 @@ Mass and surrounding fat? Dx? Primary site? When does carcinoid syndrome appear?
 ## Mesenteric masses
 
 - DDx: carcinoid, lymphoma, desmoid, metastasis, sclerosing mesenteritis
-- **Carcinoid**: commonest SB tumor, distal ileum; up to 80% reach mesentery; enhancing mass, radiating bands, Ca common
+- **Carcinoid**: commonest SB tumor (Core Review: mets/lymphoma more common malignancies), distal ileum; up to 80% reach mesentery; enhancing mass, radiating bands, Ca common
 - **Desmoid**: benign, locally aggressive; sporadic, post-surgery, pregnancy; **Gardner**; muscle density ± necrosis; strands
 - **Mets** to mesenteric nodes: gastric, ovarian, breast, lung, pancreatic, biliary, colon, melanoma
 - **Lymphoma** (NHL; mesentery ~half): **sandwich sign**, vessels encased not narrowed
@@ -111,7 +111,6 @@ Mass and surrounding fat? Dx? Primary site? When does carcinoid syndrome appear?
 | ![[CTC1 p290 d2.jpg\|240]] | **Carcinoid** | Sunburst spiculated strands (arrow) |
 | ![[CR p225 fig2.jpg\|240]] | **Desmoid (Gardner)** | Infiltrative, central cystic part; no colon |
 | ![[CR p226 fig1.jpg\|240]] | **Panniculitis** | Misty mesentery, fat halo around vessels/nodes (arrows) |
-| — | **Lymphoma** | Bulky confluent nodes, vessels not narrowed |
 
 *CTC1 p290 · CR 2e pp225–226*
 

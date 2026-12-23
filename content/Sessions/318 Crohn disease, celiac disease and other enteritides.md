@@ -27,7 +27,7 @@ Session 318 of 398 · Tue Mar 14, 2028 · ~10 min · Notes: [[GI - Small bowel#8
 
 ![[CR p206 fig4.jpg|520]]
 
-Yellow arrows? Red arrows, which side? Dx and sign? Phenotype?
+SBFT: long thin distal ileal narrowing (yellow) with small outpouchings on one wall (red); CT: thick bowel wall, surrounding fat proliferation
 
 > [!success]- Answer
 > **Crohn disease: string sign**
@@ -41,7 +41,7 @@ Yellow arrows? Red arrows, which side? Dx and sign? Phenotype?
 
 ![[CR p208 fig1.jpg|520]]
 
-Deep pelvic loops? Dx? Distribution clue vs ischemia? Later course?
+Axial CT: thick, mucosally hyperenhancing distal ileal loops limited to the deep pelvis, engorged mesenteric vessels
 
 > [!success]- Answer
 > **Radiation enteritis**
@@ -115,16 +115,6 @@ Deep pelvic loops? Dx? Distribution clue vs ischemia? Later course?
 > Proximal: Giardia, Strongyloides; terminal ileum: TB, Yersinia; pseudo-Whipple = MAI in AIDS (CD4 under 100), acid-fast stain separates
 
 ---
-
-## Lookalikes: which enteritis
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Crohn** | TI, skip lesions, comb sign, creeping fat, fistulas |
-| — | **Celiac** | Fold reversal, flocculation, small spleen, no thickening |
-| — | **Whipple** | Thick nodular proximal folds, low-density nodes |
-| — | **Yersinia/TB** | TI; Crohn mimic |
-| — | **Radiation** | Matches radiation field |
 
 ## Low-density mesenteric nodes
 

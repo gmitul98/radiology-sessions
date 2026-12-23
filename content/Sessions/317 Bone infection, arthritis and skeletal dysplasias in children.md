@@ -27,7 +27,7 @@ Session 317 of 398 · Mon Mar 13, 2028 · ~13 min · Notes: [[Peds - Pediatric m
 
 ![[CR p1172 fig1.jpg|520]]
 
-Yellow arrow? Red arrows? Dx and sign? Similar-sounding sign elsewhere?
+Leg film: medial proximal tibial metaphyseal erosion (yellow, Wimberger sign) and diaphyseal periosteal reaction (red)
 
 > [!success]- Answer
 > **Congenital syphilis**
@@ -42,7 +42,7 @@ Yellow arrow? Red arrows? Dx and sign? Similar-sounding sign elsewhere?
 
 ![[CR p1173 fig1.jpg|520]]
 
-Interpedicular distance (yellow)? Iliac wings (red), acetabula (blue)? Dx? Complication?
+Abdominal film: interpedicular distance narrows caudally (yellow), tombstone iliac wings (red), flat acetabula (blue) → watch for spinal stenosis
 
 > [!success]- Answer
 > **Achondroplasia**
@@ -71,7 +71,6 @@ Interpedicular distance (yellow)? Iliac wings (red), acetabula (blue)? Dx? Compl
 - Infant: vessels cross physis → metaphyseal pus (star) reaches epiphysis/joint
 
 *CTC1 p243*
-
 > [!tip] Crack the Core
 > Hematogenous, metaphysis, ~10 days to film change; rapid cartilage destruction once in joint
 
@@ -96,7 +95,6 @@ Interpedicular distance (yellow)? Iliac wings (red), acetabula (blue)? Dx? Compl
 
 - **Syphilis:** ~95%, at 6–8 wk; lucent bands, symmetric periosteal reaction, Wimberger sign
 - **Rubella:** ~50%, first weeks; **celery stalk** metaphyses
-
 > [!tip] Crack the Core
 > Rubella early, syphilis late; celery stalk = rubella; medial proximal tibial gouge = syphilis (sign); scurvy = Wimberger ring
 

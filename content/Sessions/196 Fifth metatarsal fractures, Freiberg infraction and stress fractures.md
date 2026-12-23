@@ -27,11 +27,10 @@ Session 196 of 398 · Thu Sep 16, 2027 · ~9 min · Notes: [[MSK - Foot and ankl
 
 ![[CR p995 fig3.jpg|520]]
 
-Bone and level? Name? Why level matters? Rx?
+Proximal 5th MT: fracture at the metaphyseal–diaphyseal junction, ~1.5 cm beyond the tuberosity
 
 > [!success]- Answer
 > **Jones fracture (zone 2), proximal 5th MT**
-> - Minimally displaced, metaphyseal-diaphyseal junction (~1.5 cm beyond tuberosity)
 > - **Watershed** → slow healing, nonunion risk
 > - Rx: non-weight-bearing cast ± internal fixation
 >
@@ -41,11 +40,10 @@ Bone and level? Name? Why level matters? Rx?
 
 ![[CR p996 fig1.jpg|520]]
 
-Bone, shape? Dx? Process? Late sequela?
+2nd MT head: flattening, sclerosis, subchondral irregularity
 
 > [!success]- Answer
 > **Freiberg infraction**
-> - **2nd MT head**: subchondral irregularity, sclerosis, collapse
 > - AVN of 2nd (sometimes 3rd) MT head; repetitive stress, high heels
 > - Adolescent girls, young women
 > - Late: secondary OA

@@ -27,7 +27,7 @@ Session 116 of 398 · Fri May 21, 2027 · ~10 min · Notes: [[Vascular - Thoraci
 
 ![[CR p552 fig2.jpg|520]]
 
-Blue arrows? Infantile or adult? Valve? MRI technique for significance?
+*Look at: focal narrowing just past the isthmus and the enlarged chest wall vessels (blue arrows).*
 
 > [!success]- Answer
 > **Coarctation, adult (juxta/postductal) type**
@@ -42,14 +42,14 @@ Blue arrows? Infantile or adult? Valve? MRI technique for significance?
 
 ![[CR p554 fig1.jpg|520]]
 
-Round structure left of arch? Where to follow? Right-side partner? When it matters?
+*Look at: round vessel with contrast mixing just left of the arch; follow it down.*
 
 > [!success]- Answer
 > **Persistent left SVC (duplicated SVC)**
 > - Vein left of arch with contrast mixing; round thing here = node or left SVC
-> - Drains to **coronary sinus** (red arrow), often dilated
->
 > ![[CR p554 fig2.jpg|420]]
+>
+> *Coronal oblique: it drains to the **coronary sinus** (red arrow), often dilated.*
 >
 > - Usually with normal right SVC; left SVC alone ~10%
 > - CHD link (ASD, unroofed coronary sinus); rarely → LA = right-to-left shunt
@@ -121,8 +121,6 @@ Round structure left of arch? Where to follow? Right-side partner? When it matte
 | --- | --- | --- |
 | ![[CTC2 p324 d1 crop.jpg\|240]] | **Coarctation (XR)** | Inferior rib notching; figure 3 |
 | ![[CR p552 fig1.jpg\|240]] | **Coarctation (MRA)** | Large internal thoracics (arrows), diffuse collaterals |
-| — | **Infantile coarctation** | Preductal, hypoplastic arch, CHF week 1 |
-| — | **Pseudocoarctation** | Kink; no gradient/collaterals/notching |
 
 *CTC2 p324 · CR 2e p552*
 

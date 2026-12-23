@@ -27,7 +27,7 @@ Session 337 of 398 · Mon Apr 10, 2028 · ~11 min · Notes: [[Thoracic - Airways
 
 ![[CR p84 fig1.jpg|520]]
 
-Tracheal wall? Posterior membrane? Coronal finding? Dx?
+*Look at: circumferential tracheal wall thickening including the posterior membrane; coronal shows multifocal stenoses + left mainstem narrowing.*
 
 > [!success]- Answer
 > **Tracheal tuberculosis**
@@ -42,7 +42,7 @@ Tracheal wall? Posterior membrane? Coronal finding? Dx?
 
 ![[CR p86 fig4.jpg|520]]
 
-Lung finding? Tracheal width? Dx? Opposite COPD sign?
+*Look at: tracheal width (calipers, ~3 cm) and severe diffuse cystic bronchiectasis.*
 
 > [!success]- Answer
 > **Mounier-Kuhn (tracheobronchomegaly)**
@@ -66,9 +66,9 @@ Lung finding? Tracheal width? Dx? Opposite COPD sign?
 
 | | Posterior membrane | Ca | Clue |
 | --- | --- | --- | --- |
-| **Relapsing polychondritis** | Spared | Dense wall ± Ca | Larynx/subglottis; ear/nose cartilage; malacia |
+| **Relapsing polychondritis** | Spared | Dense wall ± Ca (CTC: none) | Larynx/subglottis; ear/nose cartilage; malacia |
 | **TBO** | Spared | Calcified nodules | Men over 50 |
-| **Amyloid** | Involved | Common | Irregular, focal/segmental |
+| **Amyloid** | Involved | May calcify | Irregular, focal/segmental |
 | **GPA** | Involved | None | Subglottic, circumferential; c-ANCA |
 | **TB** | Involved | — | Distal trachea/proximal bronchi; long smooth segment over 3 cm |
 | **Sarcoid** | Involved | — | Nodes, perilymphatic nodules |
@@ -124,8 +124,6 @@ Lung finding? Tracheal width? Dx? Opposite COPD sign?
 | ![[CTC1 p93 d1.jpg\|240]] | **TBO** | Calcified nodules anterior/lateral; posterior wall spared |
 | ![[CR p84 fig2.jpg\|240]] | **Amyloid** | Nodular/irregular incl. posterior wall; DDx sarcoid, adenoid cystic, mets |
 | ![[CR p84 fig1.jpg\|240]] | **TB** | Circumferential; multifocal stenoses |
-| — | **Relapsing polychondritis** | Smooth, posterior spared, dense; malacia |
-| — | **GPA** | Subglottic, no Ca; c-ANCA |
 
 ## Lookalikes: bronchiectasis by zone
 
@@ -135,7 +133,6 @@ Lung finding? Tracheal width? Dx? Opposite COPD sign?
 | ![[CR p86 fig2.jpg\|240]] | **MAC** | RML + lingula |
 | ![[CR p86 fig1.jpg\|240]] | **Chronic aspiration** | Both lower lobes, dependent |
 | ![[CR p86 fig4.jpg\|240]] | **Mounier-Kuhn** | Trachea ~3 cm, central cystic |
-| — | **Williams-Campbell** | Mid-order (4th–6th) bronchi |
 
 *CTC1 p93; CR 2e pp84, 86*
 

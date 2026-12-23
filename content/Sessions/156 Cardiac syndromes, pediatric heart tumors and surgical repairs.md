@@ -27,7 +27,7 @@ Session 156 of 398 · Wed Jul 21, 2027 · ~13 min · Notes: [[Peds - Pediatric c
 
 ![[CR p1122 fig1.jpg|520]]
 
-Location and enhancement? Bright focus? Dx? Watch or resect?
+CTA: large well-defined LV wall mass, hypoenhancing vs myocardium, with coarse central calcification; calcium argues against rhabdomyoma
 
 > [!success]- Answer
 > **Cardiac fibroma**
@@ -43,7 +43,7 @@ Location and enhancement? Bright focus? Dx? Watch or resect?
 
 ![[CR p1120 fig1.jpg|520]]
 
-PA position vs aorta? Operation? Original lesion? Systemic ventricle?
+Axial CTA: both branch PAs drape over the front of the ascending aorta (LeCompte) after the great arteries were switched
 
 > [!success]- Answer
 > **Arterial switch (Jatene) + LeCompte**
@@ -69,7 +69,7 @@ PA position vs aorta? Operation? Original lesion? Systemic ventricle?
 
 ![[CR p1112 fig1.jpg|520]]
 
-- AV canal (Down)
+- Fetal 4-chamber US: no atrial septum + high VSD → AV canal (Down)
 
 *CR 2e p1112*
 
@@ -92,7 +92,6 @@ PA position vs aorta? Operation? Original lesion? Systemic ventricle?
 
 > [!tip] Crack the Core
 > Adult with AV septal defect → ~**10%** risk of CHD in offspring. Holt-Oram's commonest cardiac lesion = **ASD**
-
 > [!tip] Crack the Core
 > Noonan = valvular PS; Williams = supravalvular aortic + pulmonic; Alagille = peripheral PS
 
@@ -116,7 +115,6 @@ PA position vs aorta? Operation? Original lesion? Systemic ventricle?
 
 > [!tip] Crack the Core
 > Rhabdomyoma T2 bright, fibroma T2 dark. Rhabdomyoma prefers LV; non-TS rhabdomyomas **less** likely to regress
-
 > [!tip] Crack the Core
 > Rhabdomyoma regresses → watch; fibroma doesn't → resect. Calcified septal mass ≠ rhabdomyoma
 
@@ -127,7 +125,7 @@ PA position vs aorta? Operation? Original lesion? Systemic ventricle?
 **HLHS staged palliation** (RV = sole pump; lungs fill passively; staged because newborn PVR high)
 1. **Norwood** (days): neoaorta from main PA; atrial septectomy; lungs via **BT shunt** or **Sano** (RV → PA)
 2. **Bidirectional Glenn** (3–6 mo): remove shunt; **SVC → RPA** end-to-side
-3. **Fontan** (~1½–5 y): **IVC → PA** conduit; ± fenestration to RA
+3. **Fontan** (~17 mo–4 y; CTC 1½–5 y): **IVC → PA** conduit; ± fenestration to RA
 
 > [!tip] Crack the Core
 > **Glenn = vein → artery; BT = artery → artery.** PA banding = overcirculated single ventricle

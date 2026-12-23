@@ -34,7 +34,7 @@ Session 140 of 398 · Mon Jun 28, 2027 · ~8 min · Notes: [[MSK - Metabolic bon
 > Osteoporotic fractures: spine > hip > wrist
 
 > [!tip] Crack the Core
-> Unilateral RA with preserved joint spaces = **CRPS**; 3-phase hot, periarticular delayed uptake
+> Unilateral RA with preserved joint spaces = **CRPS**; 3-phase hot, periarticular delayed uptake (CTC: intra-articular)
 
 | | Transient osteoporosis | AVN | SIF |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Session 140 of 398 · Mon Jun 28, 2027 · ~8 min · Notes: [[MSK - Metabolic bon
 | Premenopausal, men <50 | Z | > −2.0 | ≤ −2.0 = below expected range for age |
 
 > [!tip] Crack the Core
-> Most errors falsely ↑ density: osteophytes, calcification, metal, compression fracture → false negatives. Laminectomy → falsely ↓
+> Most errors falsely ↑ density: osteophytes, calcification, metal, compression fracture, too much femoral shaft in hip box → false negatives. Laminectomy → falsely ↓
 
 **FRAX**
 - 10-yr fracture probability ± femoral neck BMD
@@ -76,23 +76,10 @@ Session 140 of 398 · Mon Jun 28, 2027 · ~8 min · Notes: [[MSK - Metabolic bon
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Osteoporosis** | Normally mineralized, thin crisp cortex/trabeculae; spine, hip, wrist fractures |
 | ![[CR p982 fig1.jpg\|240]] | **Osteomalacia** | Looser zone, medial femoral neck cortex (arrow); smudgy trabeculae |
 | ![[CR p983 fig2.jpg\|240]] | **Hyperparathyroidism** | Subperiosteal resorption, radial 2nd/3rd phalanges (arrows) |
-| — | **CRPS** | One hand/shoulder, post-trauma/infection, joint spaces preserved |
-| — | **Transient osteoporosis of hip** | Lucent head, normal joint, diffuse edema; resolves in months |
 
 *CR 2e pp982–983*
-
-## Lookalikes: DEXA errors
-
-| Image | Problem | Effect |
-| --- | --- | --- |
-| — | Osteophytes, sclerosis | Falsely high |
-| — | Compression fracture in box | Falsely high |
-| — | Vascular/skin calcification, metal | Falsely high |
-| — | Too much femoral shaft in hip box | Falsely high |
-| — | Laminectomy | Falsely low |
 
 ---
 

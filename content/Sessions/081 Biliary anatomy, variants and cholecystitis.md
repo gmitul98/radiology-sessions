@@ -77,7 +77,6 @@ Session 81 of 398 · Fri Apr 2, 2027 · ~9 min · Notes: [[GI - Biliary imaging#
 | ![[CTC1 p323 d1.jpg\|240]] | **Normal junction** | CBD + PD meet at duodenal wall |
 | ![[CTC1 p323 d2.jpg\|240]] | **Long common channel** | Early fusion in pancreatic head; >15 mm shared segment |
 | ![[CTC1 p326 d2.jpg\|240]] | **Spiral valves of Heister** | Folds at GB neck/cystic duct; normal |
-| — | **Low cystic insertion** | Low, parallel to CHD; clipped CBD, Mirizzi |
 
 ## Lookalikes: thick wall or sick gallbladder
 

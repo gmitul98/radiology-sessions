@@ -27,9 +27,9 @@ Session 91 of 398 · Fri Apr 16, 2027 · ~9 min · Notes: [[Nucs - Cerebrovascul
 
 ![[CR p453 fig3.jpg|520]]
 
-Low cortex? Spared? Dx, earliest region?
+↓ parietal + temporal metabolism (arrows), L > R; sensorimotor and occipital spared
 
-> [!success]- Answer
+> [!success]- Low cortex? Spared? Dx, earliest region?
 > **Alzheimer disease**
 > - ↓ parietal + temporal metabolism (arrows), L > R
 > - Spared: sensorimotor, occipital, deep nuclei
@@ -41,9 +41,9 @@ Low cortex? Spared? Dx, earliest region?
 
 ![[CR p454 fig3.jpg|520]]
 
-Cerebral finding? Second abnormality, side? Second lesion?
+Old L hemisphere injury with near-absent metabolism; ↓ activity in the opposite (R) cerebellum
 
-> [!success]- Answer
+> [!success]- Cerebral finding? Second abnormality, side? Second lesion?
 > **Crossed cerebellar diaschisis**
 > - L hemisphere nearly absent metabolism (encephalomalacia)
 > - Contralateral (R) cerebellar hemisphere ↓
@@ -59,11 +59,11 @@ Cerebral finding? Second abnormality, side? Second lesion?
 
 | | Alzheimer | Lewy body | FTD (Pick) | Multi-infarct |
 | --- | --- | --- | --- | --- |
-| Low | Post temporoparietal, post cingulate | Same + **occipital** | Frontal + anterior temporal | Scattered, asymmetric |
+| Low | Post temporoparietal, post cingulate | Same + **(lateral) occipital** | Frontal + anterior temporal | Scattered, asymmetric |
 | Occipital | Spared | Involved | Spared | Variable |
 | Post cingulate | Low (first) | Preserved (cingulate island) | Spared | Variable |
 
-- Lewy body = Parkinson disease dementia pattern
+- CTC: Parkinson disease dementia looks like **Alzheimer**
 - **Huntington**: ↓ caudate
 - **Parkinson**: ↓ striatal DAT (DaTscan, F-18 DOPA); putamen lost first → comma → period
 
@@ -116,9 +116,6 @@ Cerebral finding? Second abnormality, side? Second lesion?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p453 fig3.jpg\|240]] | **Alzheimer** | ↓ post temporoparietal + post cingulate; occipital, sensorimotor spared |
-| — | **Lewy body** | + occipital ↓; cingulate island |
-| — | **FTD** | Frontal + anterior temporal ↓ |
-| — | **Multi-infarct** | Patchy asymmetric defects |
 | ![[CR p454 fig1.jpg\|240]] | **Parkinsonism, DaTscan** | L pair normal commas; R pair faint, asymmetric, tails lost |
 
 ## Lookalikes: hot or cold
@@ -127,10 +124,6 @@ Cerebral finding? Second abnormality, side? Second lesion?
 | --- | --- | --- |
 | ![[CTC1 p524 d1.jpg\|240]] | **Temporal seizure focus** | Bright ictal, dim interictal |
 | ![[CR p454 fig3.jpg\|240]] | **CCD** | Supratentorial defect + opposite cerebellum ↓ |
-| — | **Infarct** | Cold (subacute HMPAO: luxury perfusion) |
-| — | **Radiation necrosis** | Cold |
-| — | **High-grade tumor** | Hot; ↑ grade → ↑ SUV |
-
 *CR 2e pp453–454; CTC1 p524*
 
 ---

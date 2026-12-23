@@ -27,9 +27,9 @@ Session 282 of 398 · Fri Jan 21, 2028 · ~10 min · Notes: [[OB - Second and th
 
 ![[CR p354 fig3.jpg|520]]
 
-Heart position (yellow)? Structure at red arrow? Dx and type? What decides survival?
+Heart pushed right (yellow arrows); structure in the left chest (red arrow)
 
-> [!success]- Answer
+> [!success]- Heart position (yellow)? Structure at red arrow? Dx and type? What decides survival?
 > **Congenital diaphragmatic hernia, Bochdalek**
 > - Heart pushed **right** (yellow arrows)
 > - **Stomach in left hemithorax** (red arrow); classic: chest cyst + **no stomach below diaphragm**
@@ -77,7 +77,7 @@ Heart position (yellow)? Structure at red arrow? Dx and type? What decides survi
 - Most common fetal chest mass; bowel most often herniates
 - **Bochdalek**: posterior, left; heart → right
 - **Morgagni**: anterior, more often right, liver
-- CR calls right CDH Morgagni; standard: Morgagni = anterior/medial, Bochdalek can be right
+- CR calls right CDH Morgagni; Morgagni is defined by anterior (retrosternal) site, right posterior = still Bochdalek
 - Complications: **pulmonary hypoplasia** (main killer), obstruction → polyhydramnios, IVC compression → ascites
 
 > [!tip] Crack the Core

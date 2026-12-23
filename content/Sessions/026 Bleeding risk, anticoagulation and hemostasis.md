@@ -29,8 +29,8 @@ Session 26 of 398 · Wed Jan 13, 2027 · ~9 min · Notes: [[IR - Introduction to
 | Correct INR above | 2.0–3.0 | 1.5–1.8 |
 | Correct platelets below | 20 × 10⁹/L | 50 × 10⁹/L |
 
-- High risk: new tract through solid organ, sheath > 7 Fr, catheter-directed lysis, ablation, TIPS, transjugular liver biopsy, complex filter removal
-- Low risk: sheath < 6 Fr, dialysis access, ports, IVC filter placement/simple removal, LP, thoracentesis/paracentesis, superficial biopsy/drain
+- High risk: new tract through solid organ, sheath > 7 Fr, catheter-directed lysis, ablation, TIPS, complex filter removal
+- Low risk: sheath < 6 Fr, dialysis access, ports, IVC filter placement/simple removal, LP, thoracentesis/paracentesis, superficial biopsy/drain, transjugular liver biopsy
 
 > [!tip] Crack the Core
 > Single answer: INR 1.5, platelets 50K; moderate-risk procedures → continue aspirin, hold clopidogrel 5 d
@@ -76,16 +76,6 @@ Session 26 of 398 · Wed Jan 13, 2027 · ~9 min · Notes: [[IR - Introduction to
 > 15 min compression; pull sheath at ACT < 150–180 s; restart heparin ~2 h if uncomplicated
 
 ---
-
-## Lookalikes: risk group
-
-| Image | Procedure | Group |
-| --- | --- | --- |
-| — | Paracentesis, thoracentesis, port, dialysis access, sheath < 6 Fr | Low |
-| — | IVC filter placement/simple removal, LP, superficial biopsy | Low |
-| — | Nephrostomy, gastrostomy, cholecystostomy, deep biopsy/drain | High |
-| — | Sheath > 7 Fr, catheter-directed lysis | High |
-| — | TIPS, transjugular liver biopsy, ablation, complex filter retrieval | High |
 
 ## Lookalikes: closure
 

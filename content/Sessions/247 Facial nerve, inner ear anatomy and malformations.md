@@ -27,7 +27,7 @@ Session 247 of 398 · Tue Nov 30, 2027 · ~11 min · Notes: [[Head & Neck - Temp
 
 ![[CR p820 fig1.jpg|520]]
 
-Enhancing structures (yellow, red)? Why is yellow abnormal? Dx?
+Enhancing right CN VII in the IAC and faint cochlear enhancement; canalicular segment enhancement is always abnormal
 
 > [!success]- Answer
 > **Ramsay Hunt syndrome (herpes zoster oticus)**
@@ -41,7 +41,7 @@ Enhancing structures (yellow, red)? Why is yellow abnormal? Dx?
 
 ![[CR p823 fig2.jpg|520]]
 
-Yellow vs red structure? Dx? Associated cochlear anomaly?
+Vestibular aqueduct (yellow) wider than the posterior SCC (red); commonest CT cause of childhood SNHL
 
 > [!success]- Answer
 > **Enlarged vestibular aqueduct**

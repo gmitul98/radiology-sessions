@@ -27,11 +27,10 @@ Session 333 of 398 · Tue Apr 4, 2028 · ~10 min · Notes: [[MSK - Elbow and for
 
 ![[CR p1066 fig1.jpg|520]]
 
-Arrows? More specific sign? Presumed injury? No fracture seen → next?
+Lateral elbow: anterior fat pad lifted (yellow), posterior fat pad visible (red); no fracture seen
 
 > [!success]- Answer
 > **Effusion with elevated fat pads → radial head fracture**
-> - Yellow: anterior fat pad lifted (**sail sign**); red: posterior fat pad displaced
 > - Posterior fat pad more specific (normally hidden in olecranon fossa); thin anterior pad can be normal
 > - Radial head = commonest adult elbow fx; frontal showed nondisplaced fx
 > - Next: radial head views or CT
@@ -92,12 +91,11 @@ Arrows? More specific sign? Presumed injury? No fracture seen → next?
 | | Colles | Smith | Barton | Chauffeur |
 | --- | --- | --- | --- | --- |
 | Displacement | Dorsal | Volar | Dorsal (classic) or volar (reverse) rim | Radial styloid |
-| Intra-articular | Variable | I no; II yes (reverse Barton) | Yes + radiocarpal subluxation | Yes |
+| Intra-articular | Classically no (CTC); CR often yes | I no; II yes (reverse Barton) | Yes + radiocarpal subluxation | Yes |
 | Remember | Dinner fork, DEXA | Carpal tunnel | Surgical (redislocates) | Scapholunate injury |
 
 - Colles: commonest distal forearm injury; FOOSH; ulnar styloid fx ~50%
-- CR: Colles usually intra-articular; CTC/standard: classic Colles extra-articular
-- Smith type I (extra-articular transverse) most common
+- Smith: ~85% extra-articular (type I); younger pts than Colles
 - Barton: CTC → volar (reverse) type more common
 - Volar tilt ~11° on true lateral; past neutral usually unacceptable
 - True lateral: pisiform palmar cortex midway between scaphoid and capitate palmar cortices

@@ -27,11 +27,10 @@ Session 275 of 398 · Tue Jan 11, 2028 · ~9 min · Notes: [[IR - Hepatobiliary 
 
 ![[CR p631 fig1.jpg|520]]
 
-Level of obstruction? Dx? Number of drains? Planning test?
+Cholangiogram: right and left ducts markedly dilated and abruptly shouldered at the hilum (arrows)
 
 > [!success]- Answer
 > **Hilar cholangiocarcinoma (Klatskin)**
-> - Right and left hepatic ducts markedly dilated, **shouldered** at hilum (arrows); wire in right ducts
 > - Most common cause of hilar obstruction
 > - Usually **two drains** (right + left); variant (right → left duct) may allow one
 > - **MRCP** pre-procedure
@@ -42,11 +41,10 @@ Level of obstruction? Dx? Number of drains? Planning test?
 
 ![[CR p632 fig1.jpg|520]]
 
-Finding? Dx? HIDA? IR option and route?
+CECT: diffuse gallbladder wall thickening (arrows); no radiopaque stones
 
 > [!success]- Answer
 > **Acute calculous cholecystitis**
-> - Diffuse **GB wall thickening** (arrows); no radiopaque stones on CT
 > - US shows the stones:
 >
 > ![[CR p632 fig4.jpg|420]]
@@ -62,8 +60,6 @@ Finding? Dx? HIDA? IR option and route?
 ## Biliary disease treated by IR
 
 - **Bile duct injury:** iatrogenic (lap chole) > liver transplant → **biliary diversion** into bag
-- **Unilateral malignant obstruction:** met or primary duct cancer → drain affected side only
-- **Hilar (Klatskin):** usually 2 drains; MRCP to map variants
 
 > [!tip] Crack the Core
 > Bile leak → biliary ascites, chemical peritonitis → tube in ducts to divert bile
@@ -111,12 +107,10 @@ Finding? Dx? HIDA? IR option and route?
 
 ---
 
-## Lookalikes: biliary problems
+## Lookalikes: biliary strictures
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Bile duct injury** | Post lap chole; diversion |
-| — | **Unilateral malignant obstruction** | One side; one drain |
 | ![[CR p631 fig1.jpg\|240]] | **Klatskin** | Both ducts cut off at confluence |
 | — | **PSC** | Multifocal strictures; UC |
 
@@ -152,3 +146,9 @@ Finding? Dx? HIDA? IR option and route?
 
 > [!question]- Cholangiogram requirement before removal?
 > Patent cystic duct and CBD
+
+> [!question]- Hilar cholangiocarcinoma: how many drains, planning test?
+> Usually two (right + left); MRCP
+
+> [!question]- Nonsurgical acute cholecystitis: IR option and default route?
+> Percutaneous cholecystostomy, transhepatic

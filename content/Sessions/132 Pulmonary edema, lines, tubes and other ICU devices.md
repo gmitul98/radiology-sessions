@@ -27,7 +27,7 @@ Session 132 of 398 · Tue Jun 15, 2027 · ~13 min · Notes: [[Thoracic - Pulmona
 
 ![[CR p33 fig1.jpg|520]]
 
-ETT tip? Red arrow? Risk to other lung? Fix?
+*Look at: ETT tip (yellow) relative to the carina (red), and the left lung.*
 
 > [!success]- Answer
 > **Right mainstem intubation**
@@ -102,8 +102,6 @@ ETT tip? Red arrow? Risk to other lung? Fix?
 | ![[CR p32 fig1.jpg\|240]] | **Cardiogenic interstitial edema** | Big heart, peripheral Kerley B (arrows) |
 | ![[CR p32 fig2.jpg\|240]] | **Edema on CT** | Smooth septal thickening (arrows) |
 | — | **ARDS** | Normal heart/pedicle, fewer septal lines/effusions, patchy/peripheral, normal wedge |
-| — | **RUL edema** | Post-MI papillary muscle rupture (acute MR) |
-| — | **Re-expansion edema** | One lung, hours after rapid re-expansion of lung collapsed >~3 days |
 
 *CR 2e p32*
 
@@ -111,9 +109,7 @@ ETT tip? Red arrow? Risk to other lung? Fix?
 
 | Image | Device / Dx | Discriminator |
 | --- | --- | --- |
-| — | **Right mainstem intubation** | Tip past carina; left lung opacifies, loses volume |
-| ![[CR p33 fig2.jpg\|240]] | **Azygos PICC** | Abrupt medial/posterior turn at azygos arch; lateral: forward then backward → reposition |
-| — | **Arterial / left SVC** | Catheter down left mediastinum/heart |
+| ![[CR p33 fig2.jpg\|240]] | **Azygos PICC** | Turns medially at brachiocephalic–SVC confluence; lateral: forward, then down and back → reposition |
 | ![[CTC1 p111 d1.jpg\|240]] | **SVC occlusion from line** | Hot quadrate lobe on CT + central line on CXR |
 | ![[CTC1 p111 d2.jpg\|240]] | **Swan-Ganz** | Good: tip at mediastinal edge; bad (arrow): out in lung |
 | ![[CTC1 p112 d1.jpg\|240]] | **IABP** | Tip in proximal descending aorta at left main bronchus |

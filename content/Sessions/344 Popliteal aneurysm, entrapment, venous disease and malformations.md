@@ -27,13 +27,15 @@ Session 344 of 398 · Wed Apr 19, 2028 · ~10 min · Notes: [[Vascular - Lower e
 
 ![[CR p583 fig2.jpg|520]]
 
-Arrow? Dx, cause? Other leg? Treatment?
+*Look at: right popliteal artery cutoff in the popliteal fossa (arrow) during plantar flexion.*
 
 > [!success]- Answer
 > **Popliteal artery entrapment syndrome**
-> - Right popliteal artery cutoff at popliteal fossa with plantar flexion; normal at rest:
+> - Cutoff only with plantar flexion
 >
 > ![[CR p583 fig1.jpg|520]]
+>
+> *Rest MRA: popliteal artery normal.*
 >
 > - Muscle/fibrous band, usually aberrant/hypertrophied medial gastrocnemius head; type I (medial deviation), type II (no deviation)
 > - Often bilateral → check other leg
@@ -45,7 +47,7 @@ Arrow? Dx, cause? Other leg? Treatment?
 
 ![[CTC2 p332 d1 crop.jpg|520]]
 
-Abnormal leg? Compressed vein, by what? Syndrome? Treatment?
+*Look at: markedly swollen left thigh; trace the left common iliac vein where the right iliac artery crosses it.*
 
 > [!success]- Answer
 > **May-Thurner syndrome**
@@ -134,18 +136,12 @@ Abnormal leg? Compressed vein, by what? Syndrome? Treatment?
 | ![[CR p583 fig2.jpg\|240]] | **Popliteal entrapment** | Young; occlusion with plantar flexion |
 | ![[CTC2 p332 d2 crop.jpg\|240]] | **Cystic adventitial (CTA)** | Smooth extrinsic narrowing (scimitar) |
 | ![[CTC2 p332 d3 crop.jpg\|240]] | **Cystic adventitial (MRI)** | Bright cysts around artery |
-| — | **Popliteal aneurysm** | Older; 8 mm+, thrombus, AAA |
-| — | **Buerger** | Male smoker; small/medium arteries, corkscrews |
 
 ## Lookalikes: swollen leg
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p332 d1 crop.jpg\|240]] | **May-Thurner** | Left leg, crossing right CIA |
-| — | **Phlegmasia alba** | White, collaterals open |
-| — | **Phlegmasia cerulea** | Blue, collaterals clotted |
-| — | **Post-thrombotic** | 6 mo–2 y after DVT |
-| — | **KTS vs Parkes Weber** | Low flow (vein of Servelle) vs high flow (AVFs) |
 
 *CR 2e p583; CTC2 p332*
 

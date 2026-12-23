@@ -27,17 +27,17 @@ Session 249 of 398 · Thu Dec 2, 2027 · ~10 min · Notes: [[Nucs - Musculoskele
 
 ![[CR p472 fig1.jpg|520]]
 
-What's missing? Pattern? Metastatic or metabolic? What to check?
+Diffusely increased skeletal uptake, axial + proximal femurs; kidneys not seen
 
-> [!success]- Answer
+> [!success]- What's missing? Pattern? Metastatic or metabolic? What to check?
 > **Metastatic superscan (prostate cancer)**
 > - No renal uptake
 > - Diffusely increased skeletal uptake = superscan
 > - Axial skeleton + proximal femurs, scattered calvarial foci → metastatic (metabolic = uniform to distal limbs, hot skull)
 > - Exclude horseshoe/pelvic kidney on prior CT
-> - CT: diffuse sclerosis
->
 > ![[CR p472 fig2.jpg|420]]
+>
+> CT: diffuse sclerotic metastases
 >
 > *CR 2e p472*
 
@@ -130,10 +130,8 @@ What's missing? Pattern? Metastatic or metabolic? What to check?
 | --- | --- | --- |
 | ![[CR p471 fig1.jpg\|240]] | **Normal** | Symmetric; kidneys + bladder seen |
 | ![[CTC1 p497 d1.jpg\|240]] | **Free pertechnetate** | Gastric uptake; incidental sternal met (arrow) |
-| — | **Bisphosphonates** | Diffusely faint skeleton |
 | ![[CR p472 fig1.jpg\|240]] | **Metastatic superscan** | Axial + proximal, no kidneys |
 | ![[CTC1 p502 d1.jpg\|240]] | **Metabolic superscan** | Uniform to distal limbs, hot skull, no kidneys |
-| — | **Flare** | Hotter/more lesions early in chemo |
 | ![[CR p476 fig1 crop.jpg\|240]] | **Paget** | Whole expanded bone (R humerus, L hemipelvis) |
 
 *CR 2e pp471–476 · CTC1 pp497, 502*

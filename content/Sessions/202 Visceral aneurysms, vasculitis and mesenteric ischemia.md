@@ -27,7 +27,7 @@ Session 202 of 398 · Fri Sep 24, 2027 · ~11 min · Notes: [[Vascular - Mesente
 
 ![[CR p565 fig1.jpg|520]]
 
-Arrows? Where in the tree? Dx? Treatment?
+*Look at: numerous tiny outpouchings at small-branch points (arrows) throughout the SMA tree.*
 
 > [!success]- Answer
 > **Polyarteritis nodosa**
@@ -42,7 +42,7 @@ Arrows? Where in the tree? Dx? Treatment?
 
 ![[CR p566 fig1.jpg|520]]
 
-SMA? Gas locations? Dx? CT phases?
+*Look at: proximal SMA occlusion (yellow); gas in bowel wall (red), mesenteric veins (blue) and portal veins (green).*
 
 > [!success]- Answer
 > **Acute mesenteric ischemia with bowel infarction**
@@ -112,8 +112,6 @@ SMA? Gas locations? Dx? CT phases?
 | ![[CR p565 fig1.jpg\|240]] | **PAN, mesentery** | Many tiny aneurysms at branch points |
 | ![[CTC2 p337 d1 crop.jpg\|240]] | **PAN, kidney** | Branch-point microaneurysms + wedge infarcts |
 | ![[CR p565 fig2.jpg\|240]] | **Splenic artery aneurysm** | Single sac on splenic artery; most common visceral |
-| — | **Hepatic artery aneurysm** | Second most common; any size treated in FMD/PAN |
-| — | **SMA aneurysm** | ~5%; always treat |
 
 ## Lookalikes: ischemic bowel
 

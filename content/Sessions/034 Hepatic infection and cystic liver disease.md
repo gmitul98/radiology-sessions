@@ -27,7 +27,7 @@ Session 34 of 398 · Tue Jan 26, 2027 · ~10 min · Notes: [[GI - Liver#7. Hepat
 
 ![[CR p117 fig1.jpg|520]]
 
-Liver/spleen finding? Dx? Healed appearance? US buzzword?
+Noncontrast CT: innumerable tiny hypodense lesions throughout liver and spleen
 
 > [!success]- Answer
 > **Hepatosplenic candidiasis**
@@ -106,7 +106,6 @@ Liver/spleen finding? Dx? Healed appearance? US buzzword?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p116 fig2.jpg\|240]] | **Pyogenic abscess** | Hypoechoic on US; hypodense + **gas** on CT; T2 bright |
-| — | **Amebic abscess** | Same look; pain 99%; right dome |
 | ![[CR p118 fig1.jpg\|240]] | **Hydatid cyst** | Undulating membrane (red arrows) in fluid cyst |
 | ![[CR p116 fig1.jpg\|240]] | **Viral hepatitis** | Starry sky + thick GB wall |
 
@@ -116,7 +115,6 @@ Liver/spleen finding? Dx? Healed appearance? US buzzword?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Simple cysts** | Round, smooth, pure fluid |
 | — | **Biliary hamartomas** | <1.5 cm, irregular, evenly scattered; tiny ones echogenic; no duct link |
 | — | **Caroli** | Duct communication; central dot |
 | — | **ADPLD** | ~40% of ADPKD; liver failure rare (ARPKD → hepatic fibrosis) |

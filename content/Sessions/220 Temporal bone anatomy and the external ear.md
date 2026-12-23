@@ -27,7 +27,7 @@ Session 220 of 398 · Wed Oct 20, 2027 · ~9 min · Notes: [[Head & Neck - Tempo
 
 ![[CR p810 fig2.jpg|520]]
 
-What narrows the EAC? Dx? Solitary unilateral mimic?
+Broad-based bony overgrowths narrowing both EACs; note sessile vs stalked and both sides
 
 > [!success]- Answer
 > **EAC exostoses ("surfer's ear")**

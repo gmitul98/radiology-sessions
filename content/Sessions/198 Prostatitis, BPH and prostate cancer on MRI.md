@@ -27,7 +27,7 @@ Session 198 of 398 · Mon Sep 20, 2027 · ~10 min · Notes: [[GU - MRI of the pr
 
 ![[CTC1 p434 d1.jpg|520]]
 
-What bulges into bladder? Zone and margin of nodule? Dx? Why TZ cancer is hard?
+Enlarged central gland bulging into the bladder base, with round encapsulated TZ nodules; these nodules can restrict and enhance like cancer
 
 > [!success]- Answer
 > **BPH**
@@ -42,7 +42,7 @@ What bulges into bladder? Zone and margin of nodule? Dx? Why TZ cancer is hard?
 
 ![[CR p281 fig1.jpg|520]]
 
-Bright signal (yellow)? Dark area (red)? Sign? Rule before calling T2-dark cancer post-biopsy?
+Post-biopsy T1: bright blood in normal PZ (yellow) spares a dark focus (red); tumor has little citrate, so it resists bleeding
 
 > [!success]- Answer
 > **Hemorrhage exclusion sign**
@@ -56,11 +56,10 @@ Bright signal (yellow)? Dark area (red)? Sign? Rule before calling T2-dark cance
 
 ## Prostatitis
 
-- ~10% of men; PSA fluctuates or ↓ with antibiotics
+- **PZ band/wedge T2 dark, mild restriction**; ~10% of men; PSA ↓ on antibiotics
 - Acute: young, fever, urinary symptoms; reflux or instrumentation
 - Chronic: older, recurrent/undertreated or obstruction; local symptoms
 - Granulomatous: idiopathic, self-limited
-- MRI: PZ; T2 dark, mild–moderate restriction, early enhancement; band/wedge
 
 | | PZ cancer | Prostatitis |
 | --- | --- | --- |
@@ -89,21 +88,19 @@ Bright signal (yellow)? Dark area (red)? Sign? Rule before calling T2-dark cance
 
 ## Prostate cancer on MRI
 
-- Most in PZ
 - Gleason pattern 1–5; score = most common + second
 - MRI goal: organ-confined (T2 → prostatectomy) vs outside (ADT + RT)
 - Cancer: **DWI bright / ADC dark**, **T2 dark**, **early enhancement**; DWI read visually
 - MRS: high choline, low citrate (rarely done)
 
+> [!tip] Crack the Core
+> T2 dark, ADC dark, early enhancement with washout (type 3)
+
 ![[CTC1 p432 d1.jpg|520]]
 
 - T2 dark (left), restricted diffusion (middle; high-b DWI, bright), early enhancement (right)
-- CTC labels middle "dark on ADC" but panel is bright (DWI)
 
 *CTC1 p432*
-
-> [!tip] Crack the Core
-> T2 dark, ADC dark, early enhancement with washout (type 3)
 
 > [!tip] Crack the Core
 > Grade (1 pattern) ≠ score (sum) ≠ group; 3+4 = group 2, 4+3 = group 3

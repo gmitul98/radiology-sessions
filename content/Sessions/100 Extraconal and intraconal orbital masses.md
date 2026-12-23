@@ -27,7 +27,7 @@ Session 100 of 398 · Thu Apr 29, 2027 · ~9 min · Notes: [[Head & Neck - Orbit
 
 ![[CR p777 fig1.jpg|520]]
 
-Compartment, margins? Enhancement? Dx, delayed appearance?
+Ovoid encapsulated intraconal mass with patchy early enhancement that fills in on delays; note the delayed fill-in
 
 > [!success]- Answer
 > **Cavernous venous malformation (old: cavernous hemangioma)**
@@ -104,9 +104,6 @@ Compartment, margins? Enhancement? Dx, delayed appearance?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p274 d2.jpg\|240]] | **Dermoid** | Low-density cyst, superolateral rim |
-| — | **Rhabdomyosarcoma** | Solitary enhancing superior mass, child |
-| — | **Infantile hemangioma** | Not at birth; flow voids; involutes |
-| — | **Schwannoma / NF** | Ovoid, T2 bright, target sign, V1 |
 | ![[CR p775 fig2.jpg\|240]] | **Lacrimal lymphoma** | Superolateral soft tissue molding to globe |
 
 ## Lookalikes: inside the cone

@@ -27,7 +27,7 @@ Session 46 of 398 · Thu Feb 11, 2027 · ~10 min · Notes: [[Head & Neck - Paran
 
 ![[CR p762 fig1.jpg|520]]
 
-Center and enhancement? Dotted blue line? Dx and pre-op step?
+Avid mass from the posterior nasal cavity through a widened PPF into the sphenoid in a teen boy; note bone remodeling vs destruction
 
 > [!success]- Answer
 > **Juvenile nasopharyngeal angiofibroma**
@@ -41,7 +41,7 @@ Center and enhancement? Dotted blue line? Dx and pre-op step?
 
 ![[CR p763 fig1.jpg|520]]
 
-Location/density? Dx? Signs of intracranial connection?
+Small round midline fat-density lesion of the nasal dorsum; check foramen cecum and crista galli for intracranial extension
 
 > [!success]- Answer
 > **Nasal dermoid**
@@ -67,7 +67,7 @@ Location/density? Dx? Signs of intracranial connection?
 - Papilloma types: inverted (most common) + oncocytic → lateral wall, malignant potential; **exophytic** → septum, none
 
 > [!tip] Crack the Core
-> **Teenage boy + nosebleeds = JNA**; remodels (not destroys) bone; sphenopalatine foramen; embolize pre-op (internal maxillary, ascending pharyngeal); **don't biopsy**
+> **Teenage boy + nosebleeds = JNA**; remodels (not destroys) bone (Core Review: may erode medial pterygoid plate); sphenopalatine foramen; embolize pre-op (internal maxillary, ascending pharyngeal); **don't biopsy**
 
 > [!tip] Crack the Core
 > Inverted papilloma: lateral wall near middle turbinate; **hyperostosis** at origin, **~10% SCC**, **cerebriform** MRI
@@ -95,8 +95,8 @@ Location/density? Dx? Signs of intracranial connection?
 
 **Other neonatal obstruction**
 
-- **Pyriform aperture stenosis** (front): <~11 mm term newborn (CTC: <8 mm); + **central mega-incisor** (75%) → holoprosencephaly, pituitary dysfunction → **image brain**
-- **Choanal atresia** (back): usually unilateral; thick vomer; CTC bony 90%/membranous 10%; newer series mostly mixed; **CHARGE**
+- **Pyriform aperture stenosis** (front): <~11 mm term newborn (CTC <8; Core Review <4); + **central mega-incisor** (75%) → holoprosencephaly, pituitary dysfunction → **image brain**
+- **Choanal atresia** (back): usually unilateral; thick vomer; CTC bony 90%/membranous 10%; Core Review: always some bone, usually mixed; **CHARGE**
 
 > [!tip] Crack the Core
 > Bilateral choanal atresia: **cyanosis relieved by crying**; unilateral: **NG tube won't pass**

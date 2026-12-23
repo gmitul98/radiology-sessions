@@ -27,7 +27,7 @@ Session 238 of 398 · Mon Nov 15, 2027 · ~11 min · Notes: [[Neuro - Brain tumo
 
 ![[CR p705 fig2.jpg|520]]
 
-Intra- or extra-axial (2 signs)? Commonest tumor there? Supporting post-contrast findings?
+Peripheral cystic mass: CSF cleft (yellow) and buckled cortex (blue) at its margin
 
 > [!success]- Answer
 > **Extra-axial: cystic meningioma**
@@ -41,7 +41,7 @@ Intra- or extra-axial (2 signs)? Commonest tumor there? Supporting post-contrast
 
 ![[CR p708 fig2.jpg|520]]
 
-Enhancement? Dark center? Dx + main alternative? Perfusion?
+Heterogeneous enhancement, left parietal; central **necrosis**
 
 > [!success]- Answer
 > **Glioblastoma (IDH-wildtype, grade 4)**

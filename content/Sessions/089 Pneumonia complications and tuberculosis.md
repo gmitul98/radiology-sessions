@@ -27,7 +27,7 @@ Session 89 of 398 · Wed Apr 14, 2027 · ~10 min · Notes: [[Thoracic - Pulmonar
 
 ![[CR p22 fig1.jpg|520]]
 
-Lung or pleura? Sign at arrows? Dx, Rx?
+*Look at: lentiform right basal collection; enhancing pleural layers separated by fluid (arrows).*
 
 > [!success]- Answer
 > **Empyema**
@@ -41,7 +41,7 @@ Lung or pleura? Sign at arrows? Dx, Rx?
 
 ![[CR p24 fig2.jpg|520]]
 
-Finding, location? Dx? Surrounding branching nodules? Main alternative?
+*Look at: LUL cavity (arrows) with surrounding small branching nodules; no big nodes.*
 
 > [!success]- Answer
 > **Reactivation (post-primary) TB**
@@ -118,9 +118,6 @@ Finding, location? Dx? Surrounding branching nodules? Main alternative?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p22 fig1.jpg\|240]] | **Empyema** | Lentiform, obtuse angle, split pleura, unequal air-fluid level |
-| — | **Lung abscess** | Round, claw sign, equal air-fluid level |
-| — | **Parapneumonic effusion** | Sterile; most pneumonia effusions |
-| — | **Empyema necessitans** | Through chest wall; TB, Actinomyces |
 
 ## Lookalikes: faces of TB
 

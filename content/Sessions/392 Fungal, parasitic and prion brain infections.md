@@ -27,7 +27,7 @@ Session 392 of 398 · Wed Jun 28, 2028 · ~12 min · Notes: [[Neuro - Brain infe
 
 ![[CR p748 fig1 crop.jpg|520]]
 
-Abnormal structure? Organism? Its most likely exam appearance?
+Choroid plexus enhancement (yellow); restricting cystic parts (red)
 
 > [!success]- Answer
 > **Cryptococcosis, choroid plexus cryptococcomas** (LP-confirmed meningitis)
@@ -41,7 +41,7 @@ Abnormal structure? Organism? Its most likely exam appearance?
 
 ![[CR p750 fig1.jpg|520]]
 
-Findings? Unifying Dx? Stage of ring lesion? Pathognomonic sign?
+MRI: left frontal ring-enhancing lesion (arrow); CT: scattered punctate calcifications
 
 > [!success]- Answer
 > **Neurocysticercosis** (*Taenia solium*)
@@ -56,7 +56,7 @@ Findings? Unifying Dx? Stage of ring lesion? Pathognomonic sign?
 
 ![[CR p752 fig1.jpg|520]]
 
-Bright structures; spared cortex? Thalamic sign? Dx, supporting tests?
+Cortical ribboning, caudate, putamen, dorsomedial thalami; motor cortex spared (red)
 
 > [!success]- Answer
 > **Creutzfeldt-Jakob disease**
@@ -121,13 +121,13 @@ Bright structures; spared cortex? Thalamic sign? Dx, supporting tests?
 | | Toxo | Lymphoma |
 | --- | --- | --- |
 | Number | Often multiple | Often single |
-| DWI | No restriction | Restricts |
+| DWI | No restriction (CTC; CR Q: either may) | Restricts |
 | FDG, thallium | Cold | Hot |
 | rCBV | Low (CTC) | High |
 | Hemorrhage | More after Rx | Less |
 | Anti-toxo trial | Improves 2–3 wk | No |
 
-- CR wording on rCBV differs; CTC: toxo low
+- Core Rad wording on rCBV differs; CTC + CR Q: toxo low; CR Q CD4 cutoff <200
 
 > [!tip] Crack the Core
 > Toxo thallium cold, lymphoma hot; toxo ring + edema, no restriction

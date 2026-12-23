@@ -78,7 +78,7 @@ Session 23 of 398 · Fri Jan 8, 2027 · ~13 min · Notes: [[Physics - Acute reac
 | **IV steroid < ~4 h before** | No proven benefit |
 | **Prior severe allergic-like** | Avoid IV contrast |
 
-- ACR accelerated: methylprednisolone 40 mg IV or hydrocortisone 200 mg IV now, then q4h until scan, + diphenhydramine 50 mg IV at 1 h; CR 5 h/1 h schedule fits within
+- Core Review accelerated: methylprednisolone 40 mg IV or hydrocortisone 200 mg IV now, then q4h until scan, + diphenhydramine 50 mg IV at 1 h; CR 5 h/1 h schedule fits within
 
 > [!tip] Crack the Core
 > "Iodine-allergic" joint steroid injection → confirm needle with air; MR arthrogram → air blooms → premedicate or no fluoro confirmation
@@ -87,7 +87,7 @@ Session 23 of 398 · Fri Jan 8, 2027 · ~13 min · Notes: [[Physics - Acute reac
 
 ## Treatment
 
-- **Epinephrine IM** (thigh): 1 mg/mL (1:1,000), 0.3 mL = 0.3 mg; repeat q5–15 min, max 1 mg
+- **Epinephrine IM** (thigh): 1 mg/mL (1:1,000), 0.3 mL = 0.3 mg; max 1 mg
 - **Epinephrine IV** (slow): 0.1 mg/mL (1:10,000), 1 mL = 0.1 mg; max 1 mg
 - Never 1 mg/mL IV
 - **Pulmonary edema**: sit up, O₂, furosemide 20–40 mg IV
@@ -114,7 +114,7 @@ Session 23 of 398 · Fri Jan 8, 2027 · ~13 min · Notes: [[Physics - Acute reac
 | --- | --- | --- |
 | HR | Slow | Fast |
 | Support | Legs up, IV fluids | Legs up, rapid bolus |
-| Drug | Atropine (CR 0.5 mg; ACR 0.6–1 mg; max 3 mg) | Epinephrine |
+| Drug | Atropine (CR 0.5 mg; Core Review 0.6–1 mg; max 3 mg) | Epinephrine |
 
 ---
 

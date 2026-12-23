@@ -27,11 +27,10 @@ Session 306 of 398 · Fri Feb 25, 2028 · ~10 min · Notes: [[IR - Oncologic int
 
 ![[CR p639 fig3.jpg|520]]
 
-Treated zone? Rim at arrow = tumor? What would mean recurrence? Follow-up?
+Post-treatment T1 (left), subtraction (right): non-enhancing zone with thin smooth rim (arrow); look for nodular enhancement
 
 > [!success]- Answer
 > **Expected post-ablation appearance; benign peri-ablational enhancement**
-> - Non-enhancing zone of ablation covering whole tumor
 > - Arrow: thin, smooth, concentric rim = expected early; subtraction confirms no internal enhancement
 > - Tumor: nodular, eccentric, crescentic or central enhancement; zone growing after baseline; new T2-bright area (kidney)
 > - First study = residual; later study = recurrence
@@ -63,7 +62,7 @@ Treated zone? Rim at arrow = tumor? What would mean recurrence? Follow-up?
   2. Left renal vein → gastrorenal shunt
   3. Balloon in shunt outflow; venogram
   4. Sclerosant upstream into varices
-  5. Balloon up **4–24 h** until sclerosant static (newer: coils/plug)
+  5. Balloon up **4–24 h** until sclerosant static (CTC: aspirate, deflate at 30–50 min)
 - Complications: **gross hematuria**, worse esophageal varices, ascites, pleural effusion, SBP, PV thrombosis
 
 > [!tip] Crack the Core
@@ -72,7 +71,7 @@ Treated zone? Rim at arrow = tumor? What would mean recurrence? Follow-up?
 > [!tip] Crack the Core
 > Splenorenal shunt = "good" collateral (no GI bleed) but large one → encephalopathy; CT: big left renal vein, IVC bulge at renal level
 
-- CTC: splenic vein thrombosis = classic BRTO case; standard teaching: left-sided portal HTN → splenic-side treatment; BRTO = cirrhotic GV with gastrorenal shunt
+- CTC: splenic vein thrombosis = classic BRTO case; CR frames BRTO for cirrhotic GV with gastrorenal shunt
 
 | | TIPS | BRTO |
 | --- | --- | --- |

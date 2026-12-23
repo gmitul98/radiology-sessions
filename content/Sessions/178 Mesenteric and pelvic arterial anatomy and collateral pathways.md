@@ -28,9 +28,7 @@ Session 178 of 398 · Fri Aug 20, 2027 · ~10 min · Notes: [[Vascular - Mesente
 
 ![[CR p561 fig1.jpg|520]]
 
-- Coronal MRA: celiac/splenic, renals, distal SMA, external/internal iliacs vs spine
-
-*CR 2e p561*
+*Coronal MRA: celiac/splenic, renals, distal SMA and iliacs; read their levels off the spine. CR 2e p561*
 
 **Celiac and hepatic**
 - Trifurcation (left gastric, common hepatic, splenic) ~75% (CTC ~60%)
@@ -46,9 +44,7 @@ Session 178 of 398 · Fri Aug 20, 2027 · ~10 min · Notes: [[Vascular - Mesente
 
 ![[CTC2 p303 d2.jpg|520]]
 
-- SMA branches left, IMA right; Riolan central (dashed); marginal artery along colon
-
-*CTC2 p303*
+*SMA (left) and IMA (right) territories: arc of Riolan central (dashed), marginal artery along the colon. CTC2 p303*
 
 > [!tip] Crack the Core
 > Inferior PD = 1st SMA branch; arc of Riolan = middle colic (SMA) ↔ left colic (IMA)

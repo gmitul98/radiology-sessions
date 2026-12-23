@@ -27,7 +27,7 @@ Session 218 of 398 · Mon Oct 18, 2027 · ~9 min · Notes: [[Breast - Breast mas
 
 ![[CR p413 fig1.jpg|520]]
 
-Contents? Arrows? Dx, nickname? BI-RADS, caveat?
+*Mammogram: oval mass of mixed fat and glandular density with a thin surrounding capsule (arrows)*
 
 > [!success]- Answer
 > **Hamartoma (fibroadenolipoma)**
@@ -42,7 +42,7 @@ Contents? Arrows? Dx, nickname? BI-RADS, caveat?
 
 ![[CR p416 fig2.jpg|520]]
 
-Cystic/solid? Key feature? BI-RADS, next? Causes?
+*US: oval circumscribed mass with an irregular solid component (arrows)*
 
 > [!success]- Answer
 > **Complex cystic and solid mass**
@@ -64,7 +64,7 @@ Cystic/solid? Key feature? BI-RADS, next? Causes?
 - Clearly benign fatty lesion at palpable site on mammo → no US needed
 
 > [!tip] Crack the Core
-> Five fat-containing lesions, all benign: oil cyst/fat necrosis, hamartoma, galactocele, node, lipoma. **Enlarging lipoma → biopsy**
+> All five fat-containing lesions benign; **enlarging lipoma → biopsy**
 
 | | Lipoma | Oil cyst | Hamartoma | Galactocele | Node |
 | --- | --- | --- | --- | --- | --- |

@@ -39,7 +39,7 @@ Session 301 of 398 · Thu Feb 17, 2028 · ~9 min · Notes: [[GU - Uterus#1. Uter
 | Layer | T2 | Note |
 | --- | --- | --- |
 | Endometrium | **Bright** | Glandular |
-| Junctional zone (inner myometrium) | **Dark** | Compact muscle; **≤8 mm normal**, 8–12 indeterminate, **over 12 mm = adenomyosis** |
+| Junctional zone (inner myometrium) | **Dark** | Compact muscle; **≤8 mm normal** (CTC under 5), 8–12 indeterminate, **over 12 mm = adenomyosis** |
 | Outer myometrium | Intermediate | Between the two |
 
 ![[CR p301 fig1.jpg|520]]
@@ -90,11 +90,11 @@ Session 301 of 398 · Thu Feb 17, 2028 · ~9 min · Notes: [[GU - Uterus#1. Uter
 | 10–14 | Late proliferative | 6–10 mm | **Trilaminar** (estrogen) |
 | 15–28 | Secretory | **7–14 mm** | Thick, **uniformly echogenic** (progesterone) |
 
-- Premenopausal thickness = poor predictor; symptoms drive workup
+- Premenopausal: thickness predicts poorly; symptoms drive workup
 
 | Postmenopausal (uniform) | Cutoff | Action |
 | --- | --- | --- |
-| Bleeding | **Under 5 mm** (ACOG ≤4) | Low risk, atrophy |
+| Bleeding | **Under 5 mm** (≤4 mm: NPV over 99%) | Low risk, atrophy |
 | Bleeding | **≥5 mm** | Biopsy/hysteroscopy |
 | Bleeding on HRT | **≥8 mm** | Workup; cyclic HRT → rescan off |
 | No bleeding, no drugs | Under 8 mm | None |

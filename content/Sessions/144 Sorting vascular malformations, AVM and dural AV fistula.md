@@ -27,9 +27,9 @@ Session 144 of 398 · Fri Jul 2, 2027 · ~11 min · Notes: [[Neuro - Vascular ma
 
 ![[CR p686 fig1.jpg|520]]
 
-Finding? Underlying lesion in young normotensive adult? Next test? Rebleed risk features?
+Lobar intraparenchymal hematoma, right occipital, in a young normotensive adult
 
-> [!success]- Answer
+> [!success]- Finding? Underlying lesion in young normotensive adult? Next test? Rebleed risk features?
 > **Right occipital hemorrhage from ruptured AVM**
 > - Lobar intraparenchymal hematoma, right occipital
 > - Young, no HTN, lobar bleed → vascular malformation
@@ -66,7 +66,7 @@ Finding? Underlying lesion in young normotensive adult? Next test? Rebleed risk 
 - Congenital, arteries → veins, **no capillary bed**; intra-axial; **85% supratentorial**
 - Seizure or hemorrhage (usually parenchymal); feeder/intranidal aneurysms common
 - Nidus of **flow voids**; surrounding gliosis, calcification, old blood (T2* blooming)
-- **Replaces** brain → little mass effect
+- **Replaces** brain → little mass effect (unless bled)
 - Fresh bleed can compress AVM → angio-occult → repeat after hematoma resolves
 
 ![[CR p686 fig2.jpg|520]]
@@ -115,7 +115,7 @@ Finding? Underlying lesion in young normotensive adult? Next test? Rebleed risk 
 > [!tip] Crack the Core
 > Bleeding risk = direct cortical venous drainage. Spinal dural AVF = most common AVF; older man, gradual leg weakness
 
-- **CCF**: often traumatic; cavernous ICA → cavernous sinus → **enlarged SOV**, bulging sinus, proptosis, CN palsies
+- **CCF**: cavernous sinus shunt → **enlarged SOV**, bulging sinus, proptosis, chemosis, CN palsies
 
 > [!tip] Crack the Core
 > Direct CCF: traumatic, ICA → sinus. Indirect: spontaneous, postmenopausal woman, ECA meningeal branches. Pulsatile exophthalmos + big SOV
@@ -134,12 +134,7 @@ Finding? Underlying lesion in young normotensive adult? Next test? Rebleed risk 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p686 fig3.jpg\|240]] | **AVM** | Intraparenchymal nidus, early vein, pial feeders; seizure/bleed |
-| — | **Dural AVF** | No nidus; meningeal (ECA) feeders to sinus wall; post-thrombosis; pulsatile tinnitus; MRI may be normal |
-| — | **Direct CCF** | Post-trauma; proptosis, chemosis, big SOV |
-| — | **Indirect CCF** | Spontaneous, older woman, ECA dural branches |
 | — | **Vein of Galen** | Neonate, high-output HF, huge midline vein behind 3rd ventricle |
-| — | **Spinal dural AVF** | Older man, progressive leg weakness |
-
 *CR 2e p686*
 
 | | AVM | Dural AVF |

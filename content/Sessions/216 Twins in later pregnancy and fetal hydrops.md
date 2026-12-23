@@ -27,9 +27,9 @@ Session 216 of 398 · Thu Oct 14, 2027 · ~9 min · Notes: [[OB - Second and thi
 
 ![[CR p347 fig1.jpg|520]]
 
-Soft tissue (arrows)? Enough for a diagnosis? Next Doppler?
+Diffuse scalp skin thickening (arrows)
 
-> [!success]- Answer
+> [!success]- Soft tissue (arrows)? Enough for a diagnosis? Next Doppler?
 > **Fetal hydrops**
 > - Diffuse scalp skin thickening (arrows)
 > - Skin thickening + polyhydramnios = 2 criteria → hydrops

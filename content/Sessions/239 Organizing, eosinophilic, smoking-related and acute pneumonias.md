@@ -27,7 +27,7 @@ Session 239 of 398 · Tue Nov 16, 2027 · ~10 min · Notes: [[Thoracic - Diffuse
 
 ![[CR p61 fig2.jpg|520]]
 
-Distribution? Descriptive phrase? Dx? Steroid response?
+*Look at: peripheral, upper-zone consolidation with the central lung clear.*
 
 > [!success]- Answer
 > **Chronic eosinophilic pneumonia**
@@ -42,7 +42,7 @@ Distribution? Descriptive phrase? Dx? Steroid response?
 
 ![[CR p57 fig2.jpg|520]]
 
-Nodules? Distribution and how you know? Dx? Severe end of spectrum?
+*Look at: innumerable faint subcentimeter ground-glass nodules (arrows); do any reach the pleura?*
 
 > [!success]- Answer
 > **RB-ILD**
@@ -61,7 +61,7 @@ Nodules? Distribution and how you know? Dx? Severe end of spectrum?
   - Peripheral + peribronchovascular, migratory, perilobular; fibrosis usually absent
   - **Reverse halo (atoll)**: GG center, consolidative rim
   - Steroid-responsive, recurs
-- **Halo** (solid nodule + GG rim) = invasive aspergillosis; don't confuse
+- **Halo** (solid nodule + GG rim) = invasive aspergillosis, not OP
 - **Löffler**: transient migratory consolidation + blood eosinophilia; parasites, drugs mimic
 - **CEP**: peripheral upper-lobe consolidation (reverse batwing); crosses fissures; eosinophilia; rarer than COP
 
@@ -86,7 +86,6 @@ Nodules? Distribution and how you know? Dx? Severe end of spectrum?
 - **RB → RB-ILD → DIP** = one spectrum
 - RB-ILD: **upper** centrilobular GG nodules
 - DIP: macrophages fill alveoli (misnomer); **lower**, peripheral GG ± small cysts
-- Other smoking diseases: emphysema, LCH, lung cancer; can coexist
 - **AIP** = idiopathic DAD (= ARDS pathology); only acute IIP; **worst prognosis**
   - Exudative: hyaline membranes, edema → geographic GG (nonspecific)
   - Organizing (~1 wk on): coalescence, architectural distortion, bronchial dilation; may resolve or fibrose

@@ -27,7 +27,7 @@ Session 148 of 398 · Fri Jul 9, 2027 · ~11 min · Notes: [[MSK - Metabolic bon
 
 ![[CR p982 fig1.jpg|520]]
 
-Line at arrow? Name? Disease? Where else to look?
+Thin lucent line across part of medial femoral cortex, ~90° to cortex (arrow)
 
 > [!success]- Answer
 > **Osteomalacia, Looser zone**
@@ -42,7 +42,7 @@ Line at arrow? Name? Disease? Where else to look?
 
 ![[CR p983 fig2.jpg|520]]
 
-Abnormal margin? Process? Dx? Two other places to look?
+Radial margins of 2nd/3rd proximal and middle phalanges: lacy, scalloped (arrows)
 
 > [!success]- Answer
 > **Primary hyperparathyroidism**
@@ -110,24 +110,14 @@ Abnormal margin? Process? Dx? Two other places to look?
 
 ---
 
-## Lookalikes: vitamin problems
+## Lookalikes
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Osteomalacia** | Adult, smudgy osteopenia, bowing, Looser zones |
 | ![[CTC1 p253 d1.jpg\|240]] | **Rickets** | Cupped frayed distal radius/ulna metaphyses, wide physes (arrows) |
-| — | **Scurvy** | >6 mo; Wimberger, Frankel, Trümmerfeld, Pelkan; bleeding |
-| — | **Hypophosphatasia** | Newborn "rickets", low ALP |
-
-## Lookalikes: endocrine
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
 | ![[CR p983 fig1.jpg\|240]] | **Salt-and-pepper skull** | Granular trabecular resorption; HPT |
 | ![[CR p984 fig1.jpg\|240]] | **Rugger jersey spine** | Endplate sclerotic bands all levels; renal osteodystrophy |
 | ![[CR p984 fig2.jpg\|240]] | **PHP** | Very short 4th MC (arrow) |
-| — | **Acromegaly** | Beak osteophytes, spade tufts, thick heel pad |
-| — | **Thyroid acropachy** | Diaphyseal periosteal reaction after treated hyperthyroidism |
 
 *CTC1 p253; CR 2e pp983–984*
 

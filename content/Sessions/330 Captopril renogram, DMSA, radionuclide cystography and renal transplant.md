@@ -99,7 +99,7 @@ MAG3 criteria vs baseline:
 | **ATN** | First 3–4 days | Normal | Delayed, cortical retention |
 | **Cyclosporine toxicity** | Later | Normal | Delayed |
 | **Hyperacute rejection** | Immediate | Absent | Absent |
-| **Acute rejection** | Weeks–3 mo | Decreased | Delayed |
+| **Acute rejection** | Weeks–3 mo (CTC: immediate post-op) | Decreased | Delayed |
 | **Chronic rejection** | Months–years | Progressive decrease | Progressive decrease, thin cortex |
 
 - ATN: perioperative ischemia; more with deceased donor; usually improves
@@ -131,16 +131,6 @@ MAG3 criteria vs baseline:
 | ![[CTC1 p542 d1.jpg\|240]] | **DTPA, RAS** | Curve lower than baseline, faint kidney |
 
 *CTC1 p542*
-
-## Lookalikes: failing graft
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **ATN** | Days 3–4, normal flow, cortical retention |
-| — | **Cyclosporine toxicity** | ATN pattern, late |
-| — | **Hyperacute rejection** | Immediate, no flow |
-| — | **Acute rejection** | Weeks–3 mo, reduced flow |
-| — | **Thrombosis** | No flow, no function |
 
 ---
 

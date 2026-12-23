@@ -27,7 +27,7 @@ Session 157 of 398 · Thu Jul 22, 2027 · ~9 min · Notes: [[GI - Pancreas#9. Sy
 
 ![[CR p161 fig1.jpg|520]]
 
-Pancreas (arrows)? Underlying disease? Other pancreatic pattern of this disease? Next cause in a child?
+Unenhanced CT: only fat where the pancreas should be (arrows)
 
 > [!success]- Answer
 > **Cystic fibrosis, complete fatty replacement of pancreas**
@@ -106,10 +106,6 @@ Pancreas (arrows)? Underlying disease? Other pancreatic pattern of this disease?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p161 fig7.jpg\|240]] | **Intrapancreatic accessory spleen** | 1–3 cm tail nodule (arrow) = spleen on every sequence, incl. striped arterial phase |
-| — | **NET** | Hypervascular, does not track spleen on all sequences |
-| — | **Lymphoma** | Diffuse homogeneous enlargement, no duct dilation, vessels not narrowed, bulky nodes |
-| — | **Shwachman-Diamond** | Child: fatty pancreas, neutropenia, metaphyseal dysplasia |
-| — | **Obesity / steroids** | Adult fatty atrophy, no other clue |
 
 *CR 2e p161*
 

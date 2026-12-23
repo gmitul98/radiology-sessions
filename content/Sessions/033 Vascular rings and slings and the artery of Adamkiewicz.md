@@ -53,7 +53,7 @@ Session 33 of 398 · Mon Jan 25, 2027 · ~8 min · Notes: [[Vascular - Aortic an
 
 ![[CTC2 p303 d1 crop.jpg|520]]
 
-- Feeder rises along root to cord, bends sharply down (arrows) into anterior spinal artery = hairpin
+*Artery of Adamkiewicz: feeder climbs along the root, then turns sharply down (arrows) into the anterior spinal artery = hairpin turn.*
 
 *CTC2 p303*
 

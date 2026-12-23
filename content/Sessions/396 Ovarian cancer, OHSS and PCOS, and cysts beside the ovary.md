@@ -27,7 +27,7 @@ Session 396 of 398 · Wed Jul 5, 2028 · ~12 min · Notes: [[GU - Ovaries and ad
 
 ![[CR p321 fig1.jpg|520]]
 
-Yellow arrows and surroundings? Dx? Where to look for spread?
+Bilateral solid-cystic enhancing adnexal masses with ascites and retrouterine implants; check the peritoneal spaces for spread
 
 > [!success]- Answer
 > **Bilateral serous ovarian carcinoma, peritoneal spread** (papillary serous)
@@ -43,7 +43,7 @@ Yellow arrows and surroundings? Dx? Where to look for spread?
 
 ![[CR p322 fig3.jpg|520]]
 
-Ovaries? Dx? Mimic and US discriminator?
+Both ovaries enlarged with many small follicles lined up at the periphery; look at stromal volume
 
 > [!success]- Answer
 > **PCOS**
@@ -57,7 +57,7 @@ Ovaries? Dx? Mimic and US discriminator?
 
 ![[CR p323 fig1.jpg|520]]
 
-Structure (arrow)? Internal echoes meaning? Commonest cause?
+Tubular T2-bright non-enhancing adnexal structure separate from the ovary; note any internal echoes
 
 > [!success]- Answer
 > **Right hydrosalpinx**
@@ -77,7 +77,6 @@ Structure (arrow)? Internal echoes meaning? Commonest cause?
 - Mets (~10%, CTC): stomach, colon, pancreas, breast, melanoma, lung, endometrium; bilateral, solid; **Krukenberg** = mucinous GI (gastric)
 - US malignant features: solid/mural nodules, papillary projections, walls/septa over 3 mm, high flow, ascites
 - MRI characterizes (not stages): over 10 cm, enhancing solid parts, necrosis, ascites, peritoneal nodules
-- FIGO staging
 
 | | Serous | Mucinous |
 | --- | --- | --- |
@@ -182,11 +181,8 @@ Structure (arrow)? Internal echoes meaning? Commonest cause?
 | ![[CR p322 fig3.jpg\|240]] | **PCOS** | Peripheral small follicles |
 | ![[CR p322 fig1.jpg\|240]] | **OHSS** | Ovary over 8 cm, large follicles |
 | ![[CTC1 p418 d2.jpg\|240]] | **Theca lutein** | Large thin-walled cysts, spoke-wheel |
-| — | **OCP ovaries** | No hypervascular stroma |
 | ![[CR p323 fig2.jpg\|240]] | **Hydrosalpinx** | Sagittal tubular T2-bright (arrow) |
 | ![[CTC1 p428 d2 crop.jpg\|240]] | **Inclusion cyst** | Fluid entrapping ovary |
-| — | **Paraovarian** | Separate, moves away |
-| — | **Cystadenoma** | Own wall, thick septa, mass effect |
 
 *CR 2e pp322–323 · CTC1 pp418, 428*
 

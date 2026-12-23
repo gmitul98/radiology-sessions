@@ -27,9 +27,9 @@ Session 110 of 398 · Thu May 13, 2027 · ~9 min · Notes: [[Nucs - Cerebrovascu
 
 ![[CR p456 fig1.jpg|520]]
 
-Tracer location? Ventricles? Normal or NPH? Needed at 24 h?
+Tracer from spinal canal into basal, Sylvian and anterior interhemispheric cisterns (trident); none in ventricles
 
-> [!success]- Answer
+> [!success]- Tracer location? Ventricles? Normal or NPH? Needed at 24 h?
 > **Normal cisternogram**
 > - Spinal canal → basal cisterns → sylvian + anterior interhemispheric cisterns = **trident**
 > - **No ventricular activity**

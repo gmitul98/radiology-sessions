@@ -27,11 +27,10 @@ Session 106 of 398 · Fri May 7, 2027 · ~12 min · Notes: [[IR - General consid
 
 ![[CR p603 fig2.jpg|520]]
 
-Vessel at arrow and normal origin? Variant name? Why it matters?
+External iliac injection: vessel arising from it and crossing the superior pubic ramus (arrow)
 
 > [!success]- Answer
 > **Corona mortis**
-> - Obturator artery arising from **external iliac**, over superior pubic ramus
 > - Normally: anterior division of internal iliac
 > - Corona mortis = any vessel over the superior pubic rim linking obturator and external iliac systems
 > - Torn in anterior ring fractures; bleeds heavily; hard to ligate
@@ -55,7 +54,7 @@ Vessel at arrow and normal origin? Variant name? Why it matters?
 | **Renal** | **5 for 15** |
 | Distal artery | 3 for 12 |
 
-- CTC ranges: bronchial/intercostal **1–2 mL/s**; carotid/subclavian/renal/femoral 4–8; celiac/SMA/IMA 5–7 (30–40 mL total); aorta/IVC/PA 20–30
+- CTC ranges: bronchial/intercostal **1–2 mL/s**; carotid/subclavian/renal/femoral/IMA 4–8; celiac/SMA 5–7 (30–40 mL total); aorta/IVC/PA 20–30
 - Goal: displace ~1/3 of flow per second
 
 > [!tip] Crack the Core
@@ -139,7 +138,6 @@ Vessel at arrow and normal origin? Variant name? Why it matters?
 | ![[CTC2 p304 d2 crop.jpg\|240]] | **Replaced/accessory LHA** | In fissure for ligamentum venosum; from left gastric |
 | ![[CR p601 fig2.jpg\|240]] | **Arc of Riolan** | SMA injection fills IMA retrograde (IMA origin occluded) |
 | ![[CR p603 fig1.jpg\|240]] | **Internal iliac divisions** | Posterior: superior gluteal. Anterior: inferior gluteal, obturator, uterine |
-| — | **Replaced RHA** | From SMA, behind portal vein |
 
 *CR 2e pp599–603 · CTC2 p304*
 

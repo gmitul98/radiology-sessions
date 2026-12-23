@@ -27,16 +27,16 @@ Session 203 of 398 · Mon Sep 27, 2027 · ~10 min · Notes: [[MSK - Foot and ank
 
 ![[CR p997 fig1.jpg|520]]
 
-Which sesamoid? Two possibilities? Discriminators? Next step?
+Lateral hallux sesamoid in two pieces with slight gap (arrows)
 
 > [!success]- Answer
 > **Fibular (lateral) hallux sesamoid fracture**
-> - Lateral sesamoid in two pieces, slight gap (arrows)
 > - Radiograph alone: bipartite variant vs fracture with distraction
 > - Bipartite: rounded, corticated, sum larger than partner; fracture: jagged, uncorticated, normal total size
-> - Next: **MRI**: uncorticated distracted fragments (yellow), inferior capsule tear (red), edema
+> - Next: **MRI**
 >
 > ![[CR p997 fig2.jpg|420]]
+> - Sagittal PD FS: uncorticated distracted fragments (yellow), capsule tear (red), edema → acute fracture
 >
 > *CR 2e p997* · [Radiopaedia](https://radiopaedia.org/cases/hallux-sesamoid-fracture?lang=gb)
 
@@ -44,11 +44,10 @@ Which sesamoid? Two possibilities? Discriminators? Next step?
 
 ![[CR p998 fig1 crop.jpg|520]]
 
-Joint? Direction/pattern? Fracture site? Treatment?
+Tarsometatarsal joint disrupted: all metatarsals shifted laterally; small 2nd MT base fracture (arrow)
 
 > [!success]- Answer
 > **Homolateral Lisfranc fracture-dislocation**
-> - Tarsometatarsal joint disrupted
 > - All 5 MTs lateral = **homolateral** (1st medial, 2nd–5th lateral = divergent)
 > - Arrow: **2nd MT base** fracture (commonest site)
 > - Rx: **surgery**; missed → OA, arch collapse
@@ -117,9 +116,7 @@ Joint? Direction/pattern? Fracture site? Treatment?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Bipartite sesamoid** | Rounded, corticated; sum larger; no MRI edema |
 | ![[CR p997 fig2.jpg\|240]] | **Acute sesamoid fracture** | Jagged uncorticated distracted fragments, capsular tear, edema |
-| — | **Turf toe** | Hyperextension; sprain, plantar plate tear or sesamoid fracture |
 | — | **Sesamoid stress fracture** | Repetitive loading; high-risk, slow healing |
 
 ## Lookalikes: midfoot lines
@@ -154,3 +151,6 @@ Joint? Direction/pattern? Fracture site? Treatment?
 
 > [!question]- Missing ligament explaining where Lisfranc fails?
 > None between 1st and 2nd MT bases; Lisfranc ligament runs medial cuneiform → 2nd base
+
+> [!question]- Lisfranc: commonest fracture site, treatment?
+> 2nd MT base; surgery

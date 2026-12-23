@@ -27,7 +27,7 @@ Session 326 of 398 · Fri Mar 24, 2028 · ~9 min · Notes: [[Head & Neck - Extra
 
 ![[CR p846 fig2.jpg|520]]
 
-Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
+Axial CT: avid carotid-space mass splaying ICA and ECA at the bifurcation; splaying is the classic clue
 
 > [!success]- Answer
 > **Carotid body tumor (paraganglioma)**
@@ -53,7 +53,7 @@ Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
 ## Retropharyngeal space
 
 - Front → back: pharynx → pharyngobasilar fascia → **RPS** → alar fascia → **danger space** → prevertebral fascia → prevertebral space → vertebral body
-- RPS: skull base → ~C6–T1; carotid + parapharyngeal spaces lateral
+- RPS: skull base → ~C6–C7 (CTC; CR: upper mediastinum); carotid + parapharyngeal spaces lateral
 - Danger space → posterior mediastinum → diaphragm
 
 ![[CR p845 fig1 crop.jpg|520]]
@@ -63,7 +63,7 @@ Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
 *CR 2e p845*
 
 > [!tip] Crack the Core
-> RPS ends ~C6–T1, danger space continues to mediastinum; infection behind prevertebral fascia = spine origin (discitis/osteomyelitis)
+> RPS ends ~C6–C7, danger space continues to mediastinum; infection behind prevertebral fascia = spine origin (discitis/osteomyelitis)
 
 - Benign: medially deviated ICA (mention it), lipoma, fibromyxoma, venous malformation, abscess
 - Malignant: **nodal mets** commonest (nasopharyngeal SCC; papillary thyroid, melanoma); direct nasopharyngeal spread
@@ -83,7 +83,7 @@ Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
 
 - = post-styloid parapharyngeal space; skull base → aortic arch
 - Contents: carotid, carotid body, IJV, CN IX–XII; **vagus only CN all the way to chest**
-- **No lymph nodes inside**
+- **No lymph nodes inside** (CR; CTC/Core Review list IJ chain nodes)
 - Vessel displacement = key
 
 > [!tip] Crack the Core
@@ -94,7 +94,7 @@ Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
 | Vascularity | Hypervascular, blush | Enhances, not vascular on angio | Mild |
 | T2 | Light-bulb, salt-and-pepper | Heterogeneous bright | Target sign |
 | Carotids | Carotid body: splays; vagale: anteromedial | Anteromedial (vagal) | Variable |
-| Association | Familial; octreotide | NF2 | NF1 |
+| Association | Familial; octreotide | NF2 | NF1 (CR; CTC ~10%) |
 
 ![[CTC2 p264 d2 crop.jpg|520]]
 
@@ -131,15 +131,6 @@ Space? Effect on red and blue arrows? Dx and MRI sign? Pre-op needs?
 - Fat plane from deep lobe → true PPS; continuous via stylomandibular tunnel → deep parotid
 
 ---
-
-## Lookalikes: behind the pharynx
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **RP abscess** | Midline, space-filling, bow-tie |
-| — | **Suppurative Rouvière node** | Lateral, round, rim-enhancing, child |
-| — | **Adult necrotic Rouvière node** | Metastasis |
-| — | **Medial ICA** | Tubular vessel behind pharynx |
 
 ## Lookalikes: around the carotid
 

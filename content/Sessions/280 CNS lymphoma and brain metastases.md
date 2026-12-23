@@ -27,7 +27,7 @@ Session 280 of 398 · Wed Jan 19, 2028 · ~10 min · Notes: [[Neuro - Brain tumo
 
 ![[CR p724 fig3.jpg|520]]
 
-Enhancement and location? Dx? ADC and CT? Finding against it?
+Left basal ganglia, periventricular; intense, fairly homogeneous enhancement; no necrosis
 
 > [!success]- Answer
 > **Primary CNS lymphoma**
@@ -42,7 +42,7 @@ Enhancement and location? Dx? ADC and CT? Finding against it?
 
 ![[CR p726 fig1.jpg|520]]
 
-Intra- or extra-axial? Ddx? Most common primary to dura?
+Dural-based right frontal mass (yellow) + adjacent dural enhancement (red)
 
 > [!success]- Answer
 > **Dural metastasis (breast cancer)**

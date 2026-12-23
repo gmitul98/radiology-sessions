@@ -23,7 +23,7 @@ Session 227 of 398 · Fri Oct 29, 2027 · ~10 min · Notes: [[Thoracic - Diffuse
 
 ## Approach to ILD
 
-- Idiopathic only after drugs, CVD, exposures excluded
+- **Idiopathic** only after drugs, CVD, exposures excluded
 - Lung has few injury responses → each histologic pattern has **several causes**
 - Symptoms nonspecific → CT pattern + age, sex, exposures, time course
 - Two questions: **acute vs chronic?** **Dominant finding** + location?
@@ -44,7 +44,6 @@ Session 227 of 398 · Fri Oct 29, 2027 · ~10 min · Notes: [[Thoracic - Diffuse
 - Both **basal fibrosing**
 - **UIP** = honeycombing, subpleural, apical→basal gradient
 - **NSIP** = GG + fine reticulation, peribronchovascular, **immediate subpleural sparing** (very specific; UIP never spares)
-- GG in NSIP ≈ honeycombing in UIP
 
 | | UIP | NSIP |
 | --- | --- | --- |
@@ -56,9 +55,7 @@ Session 227 of 398 · Fri Oct 29, 2027 · ~10 min · Notes: [[Thoracic - Diffuse
 
 ![[CTC1 p85 d1.jpg|520]]
 
-- NSIP: lower lobe GG + fine reticulation; thin spared subpleural rim (arrow)
-
-*CTC1 p85*
+*NSIP: lower-lobe GG + fine reticulation with a thin spared subpleural rim (arrow) = the NSIP tell. CTC1 p85*
 
 > [!tip] Crack the Core
 > Definite UIP on CT (skip biopsy): subpleural basal honeycombing ± traction bronchiectasis, **no** upper lobe predominance, GG not exceeding reticulation, air trapping in fewer than 3 lobes. Path "heterogeneous" = UIP
@@ -103,6 +100,3 @@ Session 227 of 398 · Fri Oct 29, 2027 · ~10 min · Notes: [[Thoracic - Diffuse
 
 > [!question]- Upper lobe-predominant fibrosis, air trapping in 4 lobes. UIP?
 > No → favor chronic HP
-
-> [!question]- Basal reticulation with thin spared subpleural rim: pattern and disease to seek?
-> NSIP; CVD, esp. scleroderma

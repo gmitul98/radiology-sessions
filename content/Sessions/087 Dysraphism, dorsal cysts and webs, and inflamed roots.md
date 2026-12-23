@@ -27,7 +27,7 @@ Session 87 of 398 · Mon Apr 12, 2027 · ~14 min · Notes: [[Spine - Intradural 
 
 ![[CR p874 fig1.jpg|520]]
 
-Two round structures? Dx? One sac or two? Usual level?
+Coronal/axial T2: two hemicords (arrows) in one CSF space, with scoliosis
 
 > [!success]- Answer
 > **Split cord malformation (diastematomyelia)**
@@ -41,7 +41,7 @@ Two round structures? Dx? One sac or two? Usual level?
 
 ![[CR p877 fig2.jpg|520]]
 
-Cord shape at arrow? Dorsal or ventral indent? Dx? Best test?
+Sagittal T2: focal dorsal cord indentation (scalpel sign, yellow); axial shows deformed cord, dorsal flow signal, no discrete cyst
 
 > [!success]- Answer
 > **Dorsal arachnoid web**

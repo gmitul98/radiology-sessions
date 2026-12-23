@@ -27,7 +27,7 @@ Session 114 of 398 · Wed May 19, 2027 · ~13 min · Notes: [[Head & Neck - Orbi
 
 ![[CR p780 fig1.jpg|520]]
 
-Finding at arrow? Globe size? Dx? Where else to look?
+CT: coarse calcification in the posterior left globe of a child, normal globe size; calcified mass in a normal-size eye = cancer until proven otherwise
 
 > [!success]- Answer
 > **Retinoblastoma**
@@ -41,7 +41,7 @@ Finding at arrow? Globe size? Dx? Where else to look?
 
 ![[CR p781 fig2.jpg|520]]
 
-Globe sizes? Vitreous? Arrow? Dx and sign?
+Small right globe, T1-bright vitreous and a retrolental stalk to the disc; failed regression of embryonic vitreous vessels
 
 > [!success]- Answer
 > **Persistent hyperplastic primary vitreous**
@@ -56,7 +56,7 @@ Globe sizes? Vitreous? Arrow? Dx and sign?
 
 ![[CR p784 fig1.jpg|520]]
 
-Structure at arrow? Cavernous sinus? Dx and type?
+Enlarged left superior ophthalmic vein and cavernous sinus filling in arterial phase; early venous filling = abnormal
 
 > [!success]- Answer
 > **Direct carotid-cavernous fistula**
@@ -72,7 +72,7 @@ Structure at arrow? Cavernous sinus? Dx and type?
 ## Ocular masses
 
 - Sorted by age, globe size, calcium
-- **Retinoblastoma**: most common primary intraocular malignancy in children; leukocoria; usually < 3 yr; calcifies; normal-size globe
+- **Retinoblastoma**: most common primary intraocular malignancy in children; leukocoria; usually < 3 yr; calcifies; normal-size (or large) globe
   - Unilateral → usually sporadic (somatic)
   - Bilateral → germline RB (often no family history)
   - Heritable + radiation → second cancers (osteosarcoma, leiomyosarcoma)
@@ -93,7 +93,7 @@ Structure at arrow? Cavernous sinus? Dx and type?
 
 | | Retinoblastoma | Coats | PHPV | ROP | Toxocariasis |
 | --- | --- | --- | --- | --- | --- |
-| Globe | **Normal** | Normal (CR) / small (CTC) | **Small, unilateral** | **Small, bilateral** | Normal |
+| Globe | **Normal** (or big) | Normal (CR) / small (CTC) | **Small, unilateral** | **Small, bilateral** | Normal |
 | Calcium | **Yes** | **No** | No | Late | Rare |
 | Clue | Enhancing mass, toddler | Non-enhancing subretinal exudate, boy | Martini glass, term | Preterm | Granuloma, older child |
 
@@ -138,14 +138,9 @@ Structure at arrow? Cavernous sinus? Dx and type?
 | ![[CR p780 fig1.jpg\|240]] | **Retinoblastoma** | Normal globe, retinal calcium, toddler |
 | ![[CR p781 fig1.jpg\|240]] | **ROP** | Both globes small; calcs (red); old vitreous blood (yellow) |
 | ![[CR p782 fig1.jpg\|240]] | **Coloboma** | Outpouching at optic disc |
-| — | **Coats** | Boy; dense non-enhancing exudate; no calcium |
-| — | **Uveal melanoma** | Adult; collar button; T1 bright |
-| — | **Choroidal metastasis** | Known carcinoma; broad choroidal base |
 | ![[CTC2 p278 d2.jpg\|240]] | **Optic disc drusen** (left panel) | Calcium exactly at disc, bilateral; no mass |
 
 *CR 2e pp780–782 · CTC2 p278*
-
-- CR: Coats globe normal; CTC: small. Safe discriminator: no calcium, no enhancing mass.
 
 ## Lookalikes: fluid, blood, lens
 

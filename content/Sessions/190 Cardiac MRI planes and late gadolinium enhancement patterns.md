@@ -27,7 +27,7 @@ Session 190 of 398 · Wed Sep 8, 2027 · ~11 min · Notes: [[Cardiac - Cardiac M
 
 ![[CR p519 fig1.jpg|520]]
 
-Layer? Ischemic or not? Dx?
+*Short-axis delayed enhancement: bright band on the outer (epicardial) inferior wall (arrows); subendocardium spared*
 
 > [!success]- Answer
 > **Myocarditis**
@@ -76,7 +76,7 @@ Layer? Ischemic or not? Dx?
 - Chronic infarct still enhances
 - **Transmural** = nonviable scar; cine hypokinesis same region
 - **Circumferential subendocardial** (all segments): chronic **cocaine** (microvascular ischemia)
-- CR caption: "inferior wall" labeled LAD; fits only wraparound LAD; isolated inferior = RCA
+- Anterior + inferior apex LGE = **wraparound LAD**; isolated inferior wall = RCA
 
 > [!tip] Crack the Core
 > Ischemic: subendocardial → outward, territorial. Non-ischemic: usually midwall, patchy, non-territorial

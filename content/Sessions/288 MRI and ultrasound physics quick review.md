@@ -36,9 +36,8 @@ Session 288 of 398 · Mon Jan 31, 2028 · ~10 min · Notes: [[Physics - Physics 
 - Pregnancy: MRI **any trimester**; **avoid gadolinium** throughout
 - CR significant-risk thresholds: static over 4 T; core temp ↑ 1 °C; noise over 140 dB; painful nerve stimulation
 - Current FDA: over 8 T adults/children over 1 mo; over 4 T neonates
-
 > [!tip] Crack the Core
-> Prosthetic aortic valve, mitral annuloplasty ring on scout → MR safe (nearly all MR conditional at 1.5/3 T); not a reason to cancel
+> Prosthetic aortic valve, mitral annuloplasty ring on scout → MR safe; not a reason to cancel
 
 ---
 

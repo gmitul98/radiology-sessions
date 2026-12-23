@@ -79,29 +79,7 @@ Session 375 of 398 · Fri Jun 2, 2028 · ~8 min · Notes: [[GI - Mesentery, peri
 *CTC1 p302*
 
 > [!tip] Crack the Core
-> Retrovesical/retrouterine space = commonest implant site. Supine sick patient: abscess in right posterior subphrenic space, Morison pouch, pelvis
-
----
-
-## Lookalikes: mesentery vs omentum
-
-| Image | Structure | Discriminator |
-| --- | --- | --- |
-| — | **SB mesentery** | Treitz → ileocecal junction |
-| — | **Transverse mesocolon** | Supra- vs inframesocolic divider |
-| — | **Sigmoid mesentery** | Third true mesentery |
-| — | **Greater omentum** | Apron from stomach; no posterior attachment |
-| — | **Lesser omentum** | Gastrohepatic + hepatoduodenal |
-
-## Lookalikes: pooling sites
-
-| Image | Site | Discriminator |
-| --- | --- | --- |
-| — | **Pouch of Douglas / retrovesical** | Most dependent; #1 implant site |
-| — | **Sigmoid mesocolon** | Upper surface, left lower abdomen |
-| — | **Ileocolic** | Lower SB mesentery root |
-| — | **Right paracolic gutter** | Main upward route |
-| — | **Morison pouch** | Hepatorenal recess |
+> Retrovesical/retrouterine space = commonest implant site. Supine sick patient: abscess in right posterior subphrenic, anterior subhepatic, Morison pouch, pelvis
 
 ---
 
@@ -122,5 +100,5 @@ Session 375 of 398 · Fri Jun 2, 2028 · ~8 min · Notes: [[GI - Mesentery, peri
 > [!question]- Why does left gutter fluid not reach LUQ?
 > Phrenicocolic ligament
 
-> [!question]- Supine septic patient: 3 abscess sites?
-> Right posterior subphrenic, Morison pouch, pelvis
+> [!question]- Supine septic patient: abscess sites?
+> Right posterior subphrenic, anterior subhepatic, Morison pouch, pelvis

@@ -27,7 +27,7 @@ Session 95 of 398 · Thu Apr 22, 2027 · ~10 min · Notes: [[Peds - Pediatric ch
 
 ![[CR p1106 fig1.jpg|520]]
 
-Catheter going straight up, tip OK? Catheter dipping down first, ideal tip? ETT?
+Umbilical lines: UVC straight up on right to cavoatrial junction (yellow); UAC dips down then up, tip T6–T10 (red); ETT in right mainstem (blue)
 
 > [!success]- Answer
 > **Normal UVC and UAC; ETT too deep**
@@ -49,7 +49,7 @@ Catheter going straight up, tip OK? Catheter dipping down first, ideal tip? ETT?
 - **GCT**: teratoma (cystic, fat, calcium); seminoma (bulky, lobulated, straddles midline); NSGCT (hemorrhage, necrosis)
 - **Middle**: bronchogenic (paratracheal/bronchial; ~70% middle), esophageal duplication (abuts esophagus, R distal, ± air-fluid), nodes
 - **Posterior**: ~90% neurogenic; **neuroblastoma <2 yo** (rib splaying/erosion; thoracic better than abdominal); ganglioneuroma (teens, smoother, less calcified)
-- Neurenteric cyst: fluid + vertebral anomalies
+- Neurenteric cyst: fluid + vertebral anomalies; lower cervical/thoracic
 - EMH: smooth bilateral paraspinal masses below T6; chronic anemia; coarse trabeculae
 
 > [!tip] Crack the Core

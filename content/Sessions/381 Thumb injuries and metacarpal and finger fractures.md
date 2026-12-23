@@ -27,7 +27,7 @@ Session 381 of 398 · Mon Jun 12, 2028 · ~8 min · Notes: [[MSK - Wrist and han
 
 ![[CR p1078 fig1.jpg|520]]
 
-Finding (arrow)? Ligament, mechanism? Next test; test to avoid? Surgical indication?
+Nondisplaced avulsion, ulnar base of thumb proximal phalanx
 
 > [!success]- Answer
 > **Gamekeeper's (skier's) thumb**
@@ -42,7 +42,7 @@ Finding (arrow)? Ligament, mechanism? Next test; test to avoid? Surgical indicat
 
 ![[CR p1079 fig2.jpg|520]]
 
-Bone, site? Name, mechanism?
+Fracture of the 5th metacarpal neck (arrow), head angled volarly
 
 > [!success]- Answer
 > **Boxer's fracture**
@@ -109,11 +109,8 @@ Bone, site? Name, mechanism?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Gamekeeper's** | Ulnar base of thumb proximal phalanx |
 | ![[CR p1078 fig2.jpg\|240]] | **Stener lesion** | UCL balled above aponeurosis |
-| — | **Bennett** | Thumb metacarpal base, 2 pieces |
 | ![[CR p1079 fig1.jpg\|240]] | **Rolando** | Comminuted thumb metacarpal base (arrows) |
-| — | **Boxer's** | 5th metacarpal neck |
 | ![[CR p1079 fig3.jpg\|240]] | **Volar plate** | Volar middle phalanx base fleck |
 | — | **Mallet vs jersey** | Distal phalanx base: dorsal = mallet; volar = jersey |
 

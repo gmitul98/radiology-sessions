@@ -27,7 +27,7 @@ Session 268 of 398 · Thu Dec 30, 2027 · ~9 min · Notes: [[Thoracic - Diffuse 
 
 ![[CR p62 fig2.jpg|520]]
 
-Lesions? Blood test? Dx? Main differential?
+*Look at: bilateral thick-walled cavitating nodules (arrows).*
 
 > [!success]- Answer
 > **GPA (formerly Wegener)**
@@ -42,7 +42,7 @@ Lesions? Blood test? Dx? Main differential?
 
 ![[CR p63 fig1.jpg|520]]
 
-Opacity? Edges? Dx? Appearance in a year?
+*Look at: geographic LUL ground glass (arrows) with straight, non-anatomic superior and lateral edges.*
 
 > [!success]- Answer
 > **Acute radiation pneumonitis**
@@ -66,7 +66,7 @@ Opacity? Edges? Dx? Appearance in a year?
 | Elsewhere | Kidneys (RPGN) | Sinus/nose, **subglottic** trachea, kidneys | Kidneys; young men |
 
 - **MPA:** most common cause of pulmonary hemorrhage + RPGN; only 20–30% hemorrhage
-- **GPA:** septal perforation, eustachian obstruction; nodules ± halo, ~½ cavitate; effusion ~15%
+- **GPA:** septal perforation, eustachian obstruction; ~½ nodules cavitate; effusion ~15%
 - **Goodpasture:** repeated bleeds → fibrosis, hemosiderosis
 
 > [!tip] Crack the Core
@@ -117,7 +117,6 @@ Opacity? Edges? Dx? Appearance in a year?
 | ![[CR p62 fig1.jpg\|240]] | **MPA** | Central GG, septal thickening; renal failure; P-ANCA |
 | ![[CR p62 fig3.jpg\|240]] | **GPA** | Cavitating nodules; C-ANCA |
 | ![[CTC1 p99 d2.jpg\|240]] | **GPA (sinus)** | Nasal septal perforation |
-| — | **Goodpasture** | Anti-GBM; young men; clears ~2 wk |
 
 ## Lookalikes: radiation and mimics
 
@@ -126,7 +125,6 @@ Opacity? Edges? Dx? Appearance in a year?
 | ![[CR p63 fig1.jpg\|240]] | **Radiation pneumonitis** | GG, straight non-anatomic borders |
 | ![[CR p63 fig2.jpg\|240]] | **Radiation fibrosis** | Paramediastinal scar in port; persistent node (arrow) |
 | ![[CR p57 fig1.jpg\|240]] | **Organizing pneumonia** | Peribronchovascular; reverse halo (arrow) |
-| — | **Recurrence** | Round, enlarging opacity in bed |
 
 *CR 2e pp57, 62–63; CTC1 p99*
 

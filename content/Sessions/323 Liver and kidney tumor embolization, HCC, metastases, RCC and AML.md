@@ -27,11 +27,10 @@ Session 323 of 398 · Tue Mar 21, 2028 · ~11 min · Notes: [[IR - Oncologic int
 
 ![[CR p640 fig1.jpg|520]]
 
-Round spots? Dx? Why arterial treatment spares liver? TACE contraindications?
+Superselective middle hepatic DSA: multiple round hypervascular blushes (red arrows)
 
 > [!success]- Answer
 > **Multifocal recurrent HCC**
-> - Multiple hypervascular tumor blushes (red arrows)
 > - Treated with DEB-TACE (doxorubicin beads)
 > - HCC fed by **hepatic artery**; normal liver mainly **portal vein**
 > - TACE no: PV thrombosis, tumor over 50% of liver, extrahepatic mets, decompensated cirrhosis (Child-Pugh C), bilirubin over 3
@@ -42,11 +41,10 @@ Round spots? Dx? Why arterial treatment spares liver? TACE contraindications?
 
 ![[CR p642 fig1.jpg|520]]
 
-Contents? Dx? Angiogram? Treatment threshold and method?
+Lower-pole renal mass: T1 signal like fat, drops out on fat-sat (yellow); enhancing inferior part (red)
 
 > [!success]- Answer
 > **Renal angiomyolipoma**
-> - Lower-pole mass isointense to fat on T1; saturates on fat-sat (yellow) = **macroscopic fat**; enhancing inferior part (red)
 > - Hamartoma: vessels, smooth muscle, fat
 > - Angio: tortuous feeders, **sunburst**, small aneurysms, **no AV shunting**
 > - Treat **over 4 cm** (bleeding): superselective embolization or ablation

@@ -27,7 +27,7 @@ Session 308 of 398 · Tue Feb 29, 2028 · ~9 min · Notes: [[Cardiac - Valvular 
 
 ![[CR p530 fig1.jpg|520]]
 
-Location of dense material? Dx? Causes stenosis? Clinical significance?
+*Contrast CT, bone window: dense calcification along the mitral annulus (arrows)*
 
 > [!success]- Answer
 > **Mitral annular calcification (MAC)**
@@ -106,11 +106,6 @@ Location of dense material? Dx? Causes stenosis? Clinical significance?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **AS** | Normal heart, dilated ascending aorta |
-| — | **AR** | Big heart, dilated ascending aorta |
-| — | **MS** | Normal heart, big LA, venous HTN |
-| — | **Acute MR** | Normal heart, acute (RUL) edema |
-| — | **Chronic MR** | Big heart, big LA |
 | — | **Supravalvular AS** | Narrowing above valve; Williams |
 | — | **Subvalvular AS** | Membrane, ring, HCM |
 

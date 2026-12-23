@@ -27,7 +27,7 @@ Session 3 of 398 · Wed Dec 9, 2026 · ~11 min · Notes: [[GU - Retroperitoneum#
 
 ![[CR p231 fig1.jpg|520]]
 
-Composition (yellow arrows)? Renal origin? Line at red arrows? Dx?
+Large fat-containing RP mass with soft-tissue strands, posterior to Zuckerkandl fascia, no renal cortical defect; no claw sign = not exophytic AML
 
 > [!success]- Answer
 > **Well-differentiated retroperitoneal liposarcoma**
@@ -44,7 +44,6 @@ Composition (yellow arrows)? Renal origin? Line at red arrows? Dx?
 
 - RP = between posterior parietal peritoneum and transversalis fascia
 - Divided by Gerota (anterior renal fascia), Zuckerkandl (posterior), lateroconal fascia
-- Space → source of collection/mass
 - ~3/4 of primary RP tumors malignant
 
 ![[CTC1 p354 d1 crop.jpg|520]]

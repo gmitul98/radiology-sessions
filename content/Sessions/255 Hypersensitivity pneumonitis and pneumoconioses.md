@@ -27,7 +27,7 @@ Session 255 of 398 · Fri Dec 10, 2027 · ~11 min · Notes: [[Thoracic - Diffuse
 
 ![[CR p59 fig1.jpg|520]]
 
-Density pattern? Small finding (arrow)? Dx and stage? Confirming scan?
+*Look at: diffuse ground glass with mosaic (patchy dark) lobules and faint small nodules (arrow).*
 
 > [!success]- Answer
 > **Acute/subacute hypersensitivity pneumonitis**
@@ -42,7 +42,7 @@ Density pattern? Small finding (arrow)? Dx and stage? Confirming scan?
 
 ![[CR p60 fig2.jpg|520]]
 
-Nodule distribution? Nodes? Dx? Cavitating upper-lobe mass → exclude?
+*Look at: nodules along fissures and pleura (yellow) and rim-calcified mediastinal nodes (blue).*
 
 > [!success]- Answer
 > **Silicosis**

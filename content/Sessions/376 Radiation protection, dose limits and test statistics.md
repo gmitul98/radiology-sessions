@@ -34,7 +34,6 @@ Session 376 of 398 · Mon Jun 5, 2028 · ~8 min · Notes: [[Physics - Physics qu
 
 - Public limit (1 mSv) lower than worker's fetus (5 mSv)
 - Lead apron → ~20× lower measured dose; maternal tissue ~halves fetal dose again
-
 > [!tip] Crack the Core
 > NRC in rem: 5 total body, 50 skin/extremity/organ, 0.5 fetus, 100 mrem public, 2 mrem/h unrestricted
 
@@ -99,16 +98,6 @@ Session 376 of 398 · Mon Jun 5, 2028 · ~8 min · Notes: [[Physics - Physics qu
 | — | **Specificity** | No-disease column; TN / (TN + FP) |
 | — | **PPV** | Positive row; TP / (TP + FP) |
 | — | **NPV** | Negative row; TN / (TN + FN) |
-
-## Lookalikes: dose ladder
-
-| Image | Who | Limit |
-| --- | --- | --- |
-| — | **Public** | 1 mSv |
-| — | **Fetus (worker)** | 5 mSv |
-| — | **Worker whole body** | 50 mSv |
-| — | **Lens** | 150 mSv |
-| — | **Extremity/skin/organ** | 500 mSv |
 
 ---
 

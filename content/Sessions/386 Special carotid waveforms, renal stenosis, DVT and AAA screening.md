@@ -27,7 +27,7 @@ Session 386 of 398 · Tue Jun 20, 2028 · ~11 min · Notes: [[Vascular - Vascula
 
 ![[CR p587 fig1.jpg|520]]
 
-Measurement, Dx? Material at arrows? Repair threshold? Rest of exam?
+*Look at: the outer-wall diameter of the infrarenal aorta (5.6 cm) and the echogenic material lining it (arrows).*
 
 > [!success]- Answer
 > **Infrarenal AAA with mural thrombus**
@@ -56,9 +56,7 @@ Measurement, Dx? Material at arrows? Repair threshold? Rest of exam?
 
 ![[CTC2 p341 d2.jpg|520]]
 
-- Normal → systolic deceleration (early) → to-and-fro (incomplete) → retrograde (complete)
-
-*CTC2 p341*
+*Vertebral waveforms as steal worsens: normal → systolic notch (early) → to-and-fro (incomplete) → fully reversed (complete). CTC2 p341*
 
 > [!tip] Crack the Core
 > Early steal: mid-systolic notch, still antegrade ("bunny")
@@ -143,7 +141,6 @@ Measurement, Dx? Material at arrows? Repair threshold? Rest of exam?
 | ![[CTC2 p343 d1.jpg\|240]] | **IABP** | Taller assisted diastolic peak |
 | ![[CTC2 p344 d2 crop.jpg\|240]] | **LVAD** | Flat continuous flow, small bumps |
 | ![[CTC2 p344 d3.jpg\|240]] | **Normal ICA** | Sharp peaks, continuous diastole |
-| — | **Brain death** | No diastolic flow |
 
 *CTC2 pp341, 343–344*
 

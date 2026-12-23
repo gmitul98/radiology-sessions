@@ -27,7 +27,7 @@ Session 286 of 398 · Thu Jan 27, 2028 · ~10 min · Notes: [[Breast - Benign br
 
 ![[CR p428 fig1.jpg|520]]
 
-Describe. Dx and organism? Treatment? If not lactating?
+*Lactating breast, targeted US: heterogeneous collection with layering debris, inflamed surroundings, thick skin*
 
 > [!success]- Answer
 > **Breast abscess**
@@ -42,7 +42,7 @@ Describe. Dx and organism? Treatment? If not lactating?
 
 ![[CR p430 fig1.jpg|520]]
 
-Structure? What is missing? Dx and vein? Treatment?
+*Color Doppler: superficial tubular hypoechoic structure with no internal flow*
 
 > [!success]- Answer
 > **Mondor disease**
@@ -115,12 +115,8 @@ Structure? What is missing? Dx and vein? Treatment?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Mastitis** | Lactating/diabetic, painful, ill; image only if antibiotics fail |
 | — | **Abscess** | Subareolar complex collection, hypervascular rim |
-| — | **Inflammatory cancer** | Non-lactating, painless, peau d'orange, never resolves |
-| — | **Granulomatous mastitis** | Prior lactation; tubular masses parallel to skin |
 | ![[CR p429 fig1.jpg\|240]] | **Diabetic mastopathy** | Type 1 DM; bilateral hypoechoic shadowing subareolar masses |
-| — | **Periductal mastitis** | Postmenopausal; rod-like calcs; BI-RADS 2 |
 | — | **Mondor** | Single cord; beaded tube, no flow |
 
 *CR 2e p429*

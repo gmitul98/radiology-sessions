@@ -27,7 +27,7 @@ Session 237 of 398 · Fri Nov 12, 2027 · ~11 min · Notes: [[MSK - Knee#3. Meni
 
 ![[CR p1017 fig1.jpg|520]]
 
-Band in notch (yellow) and above it (red)? Sign/tear? Meniscus? ACL?
+Displaced fragment (yellow) in notch under/anterior to true PCL (red)
 
 > [!success]- Answer
 > **Medial meniscus bucket-handle tear, double PCL sign**
@@ -42,7 +42,7 @@ Band in notch (yellow) and above it (red)? Sign/tear? Meniscus? ACL?
 
 ![[CR p1019 fig2.jpg|520]]
 
-Abnormality at arrow? Dx? Sagittal count? Clinical relevance?
+Lateral meniscus extends toward center of joint (arrow)
 
 > [!success]- Answer
 > **Discoid lateral meniscus**
@@ -89,7 +89,7 @@ Abnormality at arrow? Dx? Sagittal count? Clinical relevance?
 - **Baker cyst**: between semimembranosus and medial gastrocnemius head, not at meniscal margin
 - **Discoid**: congenital, usually **lateral**; tears, cystic degeneration; child/teen pain, clicking, locking
   - Sagittal: bow tie on ≥3 contiguous 4 mm slices
-  - Coronal: extends into notch; width over ~15 mm at midline (CTC)
+  - Coronal: extends into notch; width over ~15 mm at midline (CTC; CR >1.4 cm)
 
 > [!tip] Crack the Core
 > Always report parameniscal cyst: may be missed at scope; symptoms persist after trimming
@@ -140,4 +140,4 @@ Abnormality at arrow? Dx? Sagittal count? Clinical relevance?
 > Horizontal cleavage
 
 > [!question]- Midline coronal width suggesting discoid?
-> Over ~15 mm, into notch
+> Over ~15 mm, into notch (CR: >1.4 cm)

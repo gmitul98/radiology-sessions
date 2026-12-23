@@ -27,9 +27,9 @@ Session 51 of 398 · Fri Feb 19, 2027 · ~10 min · Notes: [[OB - First trimeste
 
 ![[CR p327 fig1.jpg|520]]
 
-Sac shape/position? Diagnostic or suspicious? Signs of abortion in progress?
+Flattened sac in the low uterine segment containing yolk sac + embryo
 
-> [!success]- Answer
+> [!success]- Sac shape/position? Diagnostic or suspicious? Signs of abortion in progress?
 > **Failed early pregnancy**
 > - Flattened sac, low uterine segment, yolk sac + embryo
 > - **CRL ≥7 mm, no heartbeat = diagnostic** (<7 mm → suspicious, rescan)
@@ -130,7 +130,6 @@ Sac shape/position? Diagnostic or suspicious? Signs of abortion in progress?
 | ![[CR p330 fig2.jpg\|240]] | **Tubal ectopic** | Adnexal ring separate from ovary; empty uterus |
 | ![[CR p329 fig1.jpg\|240]] | **Cornual ectopic (heterotopic)** | Eccentric sac at horn beside normal IUP |
 | ![[CR p331 fig1.jpg\|240]] | **Scar implantation** | Sac + yolk sac in low anterior scar |
-| — | **Corpus luteum** | In ovary, moves with it |
 | ![[CTC1 p447 d1 crop.jpg\|240]] | **Pseudogestational sac** | Central canal fluid (top), no double decidual ring, no yolk sac → points to ectopic |
 
 *CR 2e pp329–331; CTC1 p447*

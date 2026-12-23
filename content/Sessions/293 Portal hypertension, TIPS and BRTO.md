@@ -27,11 +27,10 @@ Session 293 of 398 · Mon Feb 7, 2028 · ~10 min · Notes: [[IR - Hepatobiliary 
 
 ![[CR p635 fig3.jpg|520]]
 
-Device and veins joined? Pressure target? Three absolute contraindications? Doppler signs of malfunction and next step?
+Fluoro (left): stent bridging a hepatic vein and the right portal vein; venogram (right): flow through it
 
 > [!success]- Answer
 > **TIPS**
-> - Covered stent-graft: **right portal vein → right hepatic vein**; completion venogram flows through stent
 > - Target **portosystemic gradient under 12 mm Hg**
 > - Absolute CI: **right heart failure**, **severe liver failure**, **severe hepatic encephalopathy**
 > - Malfunction: in-stent velocity over 200 cm/s, portal velocity under 30 cm/s, change over 50 cm/s from baseline, portal branch flow away from stent, new ascites
@@ -67,7 +66,7 @@ Device and veins joined? Pressure target? Three absolute contraindications? Dopp
 *CR 2e p633*
 
 > [!tip] Crack the Core
-> Isolated gastric varices from **splenic vein occlusion** (sinistral portal HTN) → **not** a TIPS indication
+> Isolated gastric varices from **splenic vein occlusion** (sinistral portal HTN) → **not** a TIPS indication; classic BRTO scenario (CTC)
 
 ---
 
@@ -85,7 +84,7 @@ Device and veins joined? Pressure target? Three absolute contraindications? Dopp
 | --- | --- |
 | **Right heart failure** (absolute) | ↑ venous return |
 | **Severe liver failure** (absolute) | Blood bypasses sinusoids |
-| **Severe encephalopathy** (absolute) | Ammonia bypasses liver |
+| **Severe encephalopathy** (absolute; CTC: often relative) | Ammonia bypasses liver |
 | Cavernous transformation, uncontrolled infection | Relative |
 
 > [!tip] Crack the Core

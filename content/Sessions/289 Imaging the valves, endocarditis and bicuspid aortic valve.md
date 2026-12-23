@@ -27,7 +27,7 @@ Session 289 of 398 · Tue Feb 1, 2028 · ~9 min · Notes: [[Cardiac - Valvular d
 
 ![[CR p529 fig2.jpg|520]]
 
-Number of cusps? Arrow? Dx and Sievers type? Associations?
+*Aortic valve en face: two functional cusps with a ridge (arrow) between right and left*
 
 > [!success]- Answer
 > **Bicuspid aortic valve, Sievers type 1**
@@ -97,15 +97,9 @@ Number of cusps? Arrow? Dx and Sievers type? Associations?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **En face cine** | Morphology |
-| — | **Long-axis cine** | Dark jet |
-| — | **Phase contrast** | Quantifies flow |
-| — | **VENC too low** | Aliasing |
 | ![[CTC1 p125 d1.jpg\|240]] | **Normal vs BAV (drawings)** | Tri-leaflet "Y"; two equal cusps; fused cusps + raphe (type 1) |
 | ![[CR p529 fig1.jpg\|240]] | **BAV type 0** | Two symmetric cusps, no raphe |
 | ![[CR p529 fig3.jpg\|240]] | **BAV type 1, R–NC** | Heavy calcification, one raphe (arrow); CR mislabels as type 2 |
-| — | **Vegetation** | Free edge |
-| — | **Papillary fibroelastoma** | Aortic side of cusp, away from edge |
 
 *CTC1 p125; CR 2e p529*
 

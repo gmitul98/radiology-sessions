@@ -27,16 +27,16 @@ Session 30 of 398 · Wed Jan 20, 2027 · ~10 min · Notes: [[Nucs - PET-CT#3. On
 
 ![[CR p447 fig2.jpg|520]]
 
-Finding? Role of PET here? Hot subcarinal node alone → deny surgery?
+Intensely FDG-avid RUL mass on fused PET-CT
 
-> [!success]- Answer
+> [!success]- Finding? Role of PET here? Hot subcarinal node alone → deny surgery?
 > **Primary lung cancer, initial staging**
 > - Intensely FDG-avid RUL mass
 > - PET role: nodes + distant mets; finds mets in ~10% with negative CT workup; local invasion → CT/MRI
 > - Hot mediastinal/hilar node: PET sensitive, **not specific** → **mediastinoscopy** before denying curative surgery
-> - Coronal MIP: no hot nodes/distant disease; normal brain, kidney, bladder activity
->
 > ![[CR p447 fig1.jpg|420]]
+>
+> Coronal MIP: no hot nodes or distant disease; normal brain, kidney, bladder activity
 >
 > *CR 2e p447*
 

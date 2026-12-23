@@ -27,9 +27,9 @@ Session 321 of 398 · Fri Mar 17, 2028 · ~14 min · Notes: [[Neuro - White matt
 
 ![[CR p734 fig1.jpg|520]]
 
-Distribution? Dx and mechanism? Expected DWI? Course?
+Bilateral subcortical WM signal: posterior frontal, parietal, temporal, cerebellar hemispheres
 
-> [!success]- Answer
+> [!success]- Distribution? Dx and mechanism? Expected DWI? Course?
 > **PRES**
 > - Bilateral subcortical WM signal: posterior frontal, parietal, temporal, cerebellar hemispheres
 > - Failed autoregulation → hyperperfusion → **vasogenic edema**; posterior circulation (less sympathetic) first
@@ -42,9 +42,9 @@ Distribution? Dx and mechanism? Expected DWI? Course?
 
 ![[CR p735 fig2.jpg|520]]
 
-Pattern? T1 and contrast? Dx and confirmation? AIDS differential?
+Asymmetric multifocal WM lesions; right frontal reaching the U-fibers (arrows); left temporal
 
-> [!success]- Answer
+> [!success]- Pattern? T1 and contrast? Dx and confirmation? AIDS differential?
 > **PML**
 > - Asymmetric multifocal WM lesions; right frontal reaching **U-fibers** (arrows); left temporal
 > - T1 dark; no enhancement, no mass effect; DWI-bright advancing rim
@@ -93,7 +93,7 @@ Pattern? T1 and contrast? Dx and confirmation? AIDS differential?
 
 ## Microangiopathy
 
-- Up to 80% of elderly; **never corpus callosum** (callosum → MS, tumor)
+- Up to 80% of elderly; **callosum spared** (CR: never; CTC: rare) → callosal lesion suggests MS, tumor
 - **Binswanger:** dementia + severe microangiopathy
 
 > [!tip] Crack the Core
@@ -153,8 +153,8 @@ Pattern? T1 and contrast? Dx and confirmation? AIDS differential?
 > [!tip] Crack the Core
 > T2-bright WM + atrophy matching portal after ~2-month latency; spares U-fibers and callosum
 
-- **Radiation necrosis:** 80% within 3 yr; rim-enhancing, necrotic center (mimics tumor); steroids; lipid/lactate, low rCBV
-- **Mineralizing microangiopathy:** BG, dentate calcification after 6 mo; children
+- **Radiation necrosis:** usually 9–15 mo, 80% within 3 yr; rim-enhancing, necrotic center (mimics tumor); steroids; lipid/lactate, low rCBV
+- **Mineralizing microangiopathy:** BG, dentate calcification after 6 mo (CTC: ~2 yr); children
 - **Vasculopathy:** large vessel narrowing; distal ICA → moyamoya pattern
 - **Vascular malformations:** telangiectasias, cavernomas (child post-ALL radiation, SWI blooming dots)
 
@@ -188,10 +188,7 @@ Pattern? T1 and contrast? Dx and confirmation? AIDS differential?
 | --- | --- | --- |
 | ![[CR p734 fig1.jpg\|240]] | **PRES** | Posterior subcortical; reversible |
 | ![[CTC2 p180 d2.jpg\|240]] | **CADASIL** | Anterior temporal; young migraineur |
-| — | **Vasculitis** | MS-like + microbleeds |
-| — | **Microangiopathy** | Elderly; callosum never |
 | ![[CR p735 fig2.jpg\|240]] | **PML** | Asymmetric, U-fibers, T1 dark |
-| — | **HIV encephalitis** | Symmetric, U-fibers spared, atrophy |
 | ![[CR p736 fig1.jpg\|240]] | **Radiation leukoencephalopathy** | Confluent in portal; spares U-fibers, callosum |
 
 ---

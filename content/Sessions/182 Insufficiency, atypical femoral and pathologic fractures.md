@@ -27,11 +27,10 @@ Session 182 of 398 · Thu Aug 26, 2027 · ~9 min · Notes: [[MSK - Atraumatic fr
 
 ![[CTC2 p42 d1.jpg|520]]
 
-Arrow, which cortex? Dx, drug? Inset?
+Femur: focal lateral cortical thickening/beak (arrow); inset: later complete transverse subtrochanteric fracture
 
 > [!success]- Answer
 > **Atypical (bisphosphonate) femoral fracture**
-> - Focal **lateral cortical** thickening (beak), proximal–mid shaft
 > - Long-term **bisphosphonates** suppress remodeling
 > - Inset: complete transverse subtrochanteric fracture
 >
@@ -124,10 +123,8 @@ Arrow, which cortex? Dx, drug? Inset?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Atypical femoral** | Lateral cortex, bisphosphonate |
 | — | **Femoral stress** | Medial cortex |
 | — | **Lesser trochanter, adult** | Pathologic; met |
-| — | **SBC fracture** | Fallen fragment |
 
 ---
 
@@ -150,3 +147,6 @@ Arrow, which cortex? Dx, drug? Inset?
 
 > [!question]- Three benign lesions causing pathologic fx?
 > SBC, ABC, enchondroma, NOF (any 3)
+
+> [!question]- Lateral femoral cortical beak on bisphosphonates. Image what else?
+> Contralateral femur (often bilateral)

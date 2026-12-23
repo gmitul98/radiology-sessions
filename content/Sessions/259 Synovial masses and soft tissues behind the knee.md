@@ -27,7 +27,7 @@ Session 259 of 398 · Thu Dec 16, 2027 · ~10 min · Notes: [[MSK - Knee#9. Syno
 
 ![[CR p1029 fig2.jpg|520]]
 
-Signal at arrows? Cause? Dx? Radiograph findings?
+Arrows: very dark masses with **blooming** on GRE
 
 > [!success]- Answer
 > **PVNS (tenosynovial giant cell tumor)**
@@ -109,18 +109,8 @@ Signal at arrows? Cause? Dx? Radiograph findings?
 | ![[CR p1029 fig1.jpg\|240]] | **PVNS (film + PD MRI)** | Dense effusion (red), posterior mass (yellow); low-signal masses on PD |
 | ![[CR p1030 fig1.jpg\|240]] | **Lipoma arborescens (no fat sat)** | Fronds bright like fat in effusion |
 | ![[CR p1030 fig2.jpg\|240]] | **Lipoma arborescens (fat sat)** | Fronds dark against bright fluid |
-| — | **Synovial chondromatosis** | Uniform nodules, often calcified; no hemarthrosis |
 
 *CR 2e pp1029–1030*
-
-## Lookalikes: mass behind the knee
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Baker cyst** | Mg–Sm; simple; no flow |
-| — | **Popliteal artery aneurysm** | Along artery; arterial flow |
-| — | **Synovial sarcoma** | Near joint; complex; flow in solid parts |
-| — | **Ruptured Baker cyst** | Fluid down calf; mimics DVT |
 
 ---
 

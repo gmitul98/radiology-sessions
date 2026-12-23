@@ -27,9 +27,9 @@ Session 191 of 398 · Thu Sep 9, 2027 · ~9 min · Notes: [[Nucs - Gastrointesti
 
 ![[CR p463 fig1.jpg|520]]
 
-LUQ? Scattered foci? More specific tracer?
+Post-splenectomy: no LUQ spleen; scattered small colloid-avid foci
 
-> [!success]- Answer
+> [!success]- LUQ? Scattered foci? More specific tracer?
 > **Splenosis**
 > - No spleen in LUQ
 > - Scattered RE-containing implants; matched CT nodules on SPECT/CT
@@ -69,7 +69,7 @@ LUQ? Scattered foci? More specific tracer?
 | Cyst | Photopenic | — |
 
 > [!tip] Crack the Core
-> Hemangioma on RBC scan: cold/normal early, hot on delayed blood pool (30 min–3 h); false neg <1.5 cm; angiosarcoma also hot on flow
+> Hemangioma on RBC scan: cold/normal early, hot on delayed blood pool (30 min–3 h); false neg <1.5 cm or fibrosed; angiosarcoma also hot on flow
 
 **Colloid shift**: spleen ≥ liver, marrow ↑ → liver dysfunction (cirrhosis)
 
@@ -92,7 +92,6 @@ LUQ? Scattered foci? More specific tracer?
 
 - SC or DTPA in food/liquid; stays in lumen
 - **Esophageal transit**: supine, 10 mL water; normal 5–11 s, >90% cleared by 15 s; abnormal in scleroderma, achalasia
-- CR "reduced" transit = reduced clearance (prolonged time)
 - **Reflux scintigraphy**: neonates, SC in milk/formula; delayed lung images for aspiration; older → orange juice
 - **Salivagram**: SC drop under/at tongue base; bronchi/lung activity = aspiration; more sensitive in children
 - **Gastric emptying**: ≤1 mCi SC in egg whites + toast, jam, water in 10 min; hourly to 4 h; **normal <10% at 4 h**
@@ -112,11 +111,6 @@ LUQ? Scattered foci? More specific tracer?
 | --- | --- | --- |
 | ![[CR p462 fig1.jpg\|240]] | **Normal** | Spleen slightly < liver, faint marrow |
 | ![[CR p463 fig1.jpg\|240]] | **Splenosis** | No spleen; scattered foci |
-| — | **Colloid shift** | Spleen ≥ liver, marrow visible |
-| — | **FNH** | Iso/hot, HIDA + |
-| — | **Adenoma** | Cold |
-| — | **Budd-Chiari** | Hot caudate |
-
 *CR 2e pp462–463*
 
 ## Lookalikes: motility studies
@@ -125,10 +119,6 @@ LUQ? Scattered foci? More specific tracer?
 | --- | --- | --- |
 | ![[CR p464 fig1.jpg\|240]] | **Normal solid emptying** | 1% retained at 4 h |
 | ![[CTC1 p530 d1 crop.jpg\|240]] | **Solid vs liquid curves** | Solid lag (left); liquid immediate (right) |
-| — | **Reflux study** | Neonates; delayed lung images |
-| — | **Salivagram** | Tongue drop; lung activity |
-| — | **Liquid phase** | DTPA, short |
-
 *CR 2e p464; CTC1 p530*
 
 ---

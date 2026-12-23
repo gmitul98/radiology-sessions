@@ -27,9 +27,9 @@ Session 32 of 398 · Fri Jan 22, 2027 · ~10 min · Notes: [[Peds - Pediatric ai
 
 ![[CTC1 p197 d1 crop.jpg|520]]
 
-Appearance on each view? Trachea or esophagus? Why? What to check on any metal disc?
+Frontal: thin vertical sliver (edge-on); lateral: full circle
 
-> [!success]- Answer
+> [!success]- Appearance on each view? Trachea or esophagus? Why? What to check on any metal disc?
 > **Coin in the trachea**
 > - Frontal: thin vertical sliver (edge-on); lateral: full circle
 > - Rigid rings, open only posteriorly → coin forced **sagittal**
@@ -42,9 +42,9 @@ Appearance on each view? Trachea or esophagus? Why? What to check on any metal d
 
 ![[CR p1090 fig1.jpg|520]]
 
-Arrow? Which rings? First test, then?
+Arch knob right of the trachea; no left knob
 
-> [!success]- Answer
+> [!success]- Arrow? Which rings? First test, then?
 > **Right aortic arch → clue to vascular ring**
 > - Arch knob right of trachea; no left knob
 > - Raises **double arch** (most common symptomatic ring) and **right arch + aberrant left subclavian** (2nd most common ring); identical on fluoro/plain film

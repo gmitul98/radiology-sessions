@@ -27,7 +27,7 @@ Session 327 of 398 · Mon Mar 27, 2028 · ~9 min · Notes: [[MSK - Shoulder#12. 
 
 ![[CR p1063 fig1.jpg|520]]
 
-Yellow arrow? Red and blue arrows? Which nerve, and why is supraspinatus (green) spared?
+Yellow: cyst in spinoglenoid notch; red: infraspinatus edema; blue: fatty muscle; green: supraspinatus normal
 
 > [!success]- Answer
 > **Spinoglenoid notch paralabral cyst → isolated infraspinatus denervation**
@@ -53,7 +53,9 @@ Yellow arrow? Red and blue arrows? Which nerve, and why is supraspinatus (green)
 
 ![[CTC2 p41 d2 crop.jpg|520]]
 
-*CTC2 p41*: nerve (dashed) → suprascapular notch → supraspinatus branches → spinoglenoid notch → infraspinatus
+- Suprascapular nerve: suprascapular notch → supraspinatus, then spinoglenoid notch → infraspinatus
+
+*CTC2 p41*
 
 > [!tip] Crack the Core
 > Suprascapular notch = SS + IS; spinoglenoid notch = IS only. More distal → fewer muscles
@@ -66,7 +68,9 @@ Yellow arrow? Red and blue arrows? Which nerve, and why is supraspinatus (green)
 
 ![[CTC2 p41 d4.jpg|520]]
 
-*CTC2 p41*: QLS borders
+- Quadrilateral space: teres minor above, teres major below, triceps long head medial, humerus lateral
+
+*CTC2 p41*
 
 > [!tip] Crack the Core
 > Expect isolated teres minor atrophy; know the four borders
@@ -96,6 +100,8 @@ Yellow arrow? Red and blue arrows? Which nerve, and why is supraspinatus (green)
 
 ![[CTC2 p31 d2.jpg|520]]
 
+- Implant choice by cuff and glenoid status: torn cuff → reverse (deltoid does the work)
+
 | | Glenoid intact | Glenoid deficient |
 | --- | --- | --- |
 | Cuff intact | Resurfacing or hemi | Total shoulder |
@@ -118,21 +124,11 @@ Yellow arrow? Red and blue arrows? Which nerve, and why is supraspinatus (green)
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Suprascapular notch** | SS + IS atrophy; cyst near superior labrum |
 | ![[CR p1063 fig2.jpg\|240]] | **Spinoglenoid notch cyst** | Coronal: multiloculated cyst behind glenoid neck; IS edema only |
 | ![[CTC2 p41 d1 crop.jpg\|240]] | **Spinoglenoid cyst, late** | Fatty, shrunken IS |
 | ![[CTC2 p41 d3 crop.jpg\|240]] | **QLS syndrome** | Teres minor alone fatty |
-| — | **Parsonage-Turner** | 2+ territories, no mass |
 
 *CR 2e p1063; CTC2 p41*
-
-## Lookalikes: arthroplasty failure
-
-| Image | Implant | Discriminator |
-| --- | --- | --- |
-| — | **Total shoulder** | Glenoid loosening; anterior escape |
-| — | **Reverse shoulder** | Ball on glenoid; scapular spine/acromion fx |
-| — | **Hemiarthroplasty** | Used when glenoid intact |
 
 ---
 

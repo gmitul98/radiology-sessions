@@ -27,14 +27,14 @@ Session 96 of 398 · Fri Apr 23, 2027 · ~10 min · Notes: [[Vascular - Thoracic
 
 ![[CR p549 fig1.jpg|520]]
 
-Abnormal at arrows? Structure? CT measurement? Repair threshold?
+*Look at: the right mediastinal border bulging outward (arrows).*
 
 > [!success]- Answer
 > **Ascending TAA**
 > - R mediastinal (aortic) border bulges
-> - Gated CTA: ascending 4.7 cm (>4 cm = aneurysm)
->
 > ![[CR p549 fig2.jpg|420]]
+>
+> *Gated CTA: ascending aorta 4.7 cm (>4 cm = aneurysm).*
 >
 > - Measure on **double-oblique short axis**; axial overestimates tortuous aorta
 > - Repair: ascending >5.5 cm, descending >6 cm, growth >1 cm/yr; 4.5 cm for CTD or bicuspid aortopathy needing valve replacement
@@ -45,14 +45,16 @@ Abnormal at arrows? Structure? CT measurement? Repair threshold?
 
 ![[CR p551 fig1.jpg|520]]
 
-Narrowed vessels? Dx? Key discriminator vs lookalike? When to balloon?
+*Look at: the left common carotid (yellow) and left subclavian (red) origins; compare their caliber with the other arch branches.*
 
 > [!success]- Answer
 > **Takayasu arteritis**
 > - L common carotid (yellow), L subclavian (red) narrowed; common BCT–LCCA origin = incidental
-> - Large-vessel vasculitis, pulseless phase; abdominal MRA: long smooth aortic stenosis
+> - Large-vessel vasculitis, pulseless phase
 >
 > ![[CR p551 fig2.jpg|420]]
+>
+> *Abdominal MRA: long smooth aortic stenosis.*
 >
 > - vs GCA: **age** (GCA rare <50)
 > - Endovascular only after inflammation quiet (normal ESR); steroids first
@@ -68,7 +70,7 @@ Narrowed vessels? Dx? Key discriminator vs lookalike? When to balloon?
 - **Annuloaortic ectasia**: sinuses + ascending dilated, sinotubular junction effaced = **tulip bulb**; Marfan, EDS, homocystinuria, OI
 - **Marfan**: fibrillin; root → AR, dissection (triple-barreled), PA root dilation
 - **Sinus of Valsalva aneurysm**: Asian men, R sinus; VSD; rupture → tamponade/fistula; Bentall
-- Repair: ascending >5.5, descending >6, growth >1 cm/yr (>5 mm/6 mo); 4.5 cm for CTD/bicuspid
+- Repair: ascending >5.5, descending >6, growth >1 cm/yr (>5 mm/6 mo); CTD/bicuspid lower (CR 4.5, CTC 5.5 cm)
 - Repair complication: paraplegia (artery of Adamkiewicz)
 
 | | Marfan | Loeys-Dietz | Vascular EDS |
@@ -126,9 +128,6 @@ Narrowed vessels? Dx? Key discriminator vs lookalike? When to balloon?
 | --- | --- | --- |
 | ![[CTC2 p321 d1.jpg\|240]] | **Marfan annuloaortic ectasia** | Tulip-bulb root, no sinotubular waist |
 | ![[CTC2 p319 d1 crop.jpg\|240]] | **Sinus of Valsalva aneurysm** | Saccular bulge of one sinus; VSD; tamponade |
-| — | **Loeys-Dietz** | Ruptures small; very tortuous arteries |
-| — | **Vascular EDS** | Root aneurysm + visceral aneurysms |
-| — | **Atherosclerotic TAA** | Older, descending, normal root; check AAA |
 
 ## Lookalikes: thick-walled aorta
 
@@ -137,8 +136,6 @@ Narrowed vessels? Dx? Key discriminator vs lookalike? When to balloon?
 | ![[CTC2 p335 d1.jpg\|240]] | **Takayasu** | Circumferential aortic wall thickening, young woman |
 | ![[CTC2 p336 d1 crop.jpg\|240]] | **GCA, arm vessels** | Subclavian/axillary wall thickening ("armpit") |
 | ![[CR p550 fig2.jpg\|240]] | **GCA, aorta** | Infrarenal aortic wall thickening, older pt |
-| — | **Mycotic aneurysm** | Saccular, fast growth, periaortic soft tissue |
-| — | **Syphilitic aortitis** | Ascending/arch saccular, tree-bark calcium, ostial narrowing |
 
 *CTC2 pp319–336; CR 2e p550*
 
@@ -147,7 +144,7 @@ Narrowed vessels? Dx? Key discriminator vs lookalike? When to balloon?
 ## Check yourself
 
 > [!question]- Tall young man, ectopic lens, dilated root, no sinotubular junction: pattern, threshold?
-> Marfan annuloaortic ectasia (tulip bulb); ~4.5 cm
+> Marfan annuloaortic ectasia (tulip bulb); lower, ~4.5–5.5 cm by source
 
 > [!question]- Descending TAA 5.2 cm, grew 1.2 cm in 1 yr: repair?
 > Yes (growth >1 cm/yr)

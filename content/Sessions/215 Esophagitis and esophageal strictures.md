@@ -27,7 +27,7 @@ Session 215 of 398 · Wed Oct 13, 2027 · ~9 min · Notes: [[GI - Esophagus#3. E
 
 ![[CR p175 fig2.jpg|520]]
 
-Mucosa? Dx? Mild form? Benign mimic of mild form?
+*Double-contrast spot image: entire visible esophagus has a shaggy mucosal surface*
 
 > [!success]- Answer
 > **Severe Candida esophagitis**
@@ -42,7 +42,7 @@ Mucosa? Dx? Mild form? Benign mimic of mild form?
 
 ![[CR p176 fig2.jpg|520]]
 
-Site, onset? Benign or malignant? Next test?
+*Barium (top) + sagittal CT: abrupt distal narrowing with subtle mucosal irregularity (arrows)*
 
 > [!success]- Answer
 > **Malignant stricture, distal esophagus**
@@ -112,21 +112,13 @@ Site, onset? Benign or malignant? Next test?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p175 fig1.jpg\|240]] | **Reflux esophagitis** | Thick distal folds |
-| — | **Candida, severe** | Diffusely shaggy |
-| — | **Herpes** | Small haloed ulcers |
-| — | **CMV/HIV** | Large flat ovoid ulcer, AIDS |
 | — | **EoE** | Fixed concentric rings; young atopic man |
-| — | **Glycogenic acanthosis** | Tiny nodules, asymptomatic elderly |
 
 ## Lookalikes: strictures
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p179 fig2.jpg\|240]] | **Advanced carcinoma** | Irregular shouldered narrowing (yellow), ulcers (red), dilation above |
-| — | **Peptic** | Just above GEJ; smooth; hernia |
-| — | **Barrett's** | Mid; hernia; reticular mucosa |
-| — | **Caustic/NG** | Long, smooth, narrow; 1–3 mo |
-| — | **Radiation** | Long, smooth, in field; over 50 Gy; 4–8 mo |
 
 *CR 2e pp175–179*
 

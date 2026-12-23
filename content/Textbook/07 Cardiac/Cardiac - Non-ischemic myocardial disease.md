@@ -149,7 +149,7 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 | | Restrictive cardiomyopathy | Constrictive pericarditis |
 | --- | --- | --- |
 | Where the problem is | **Myocardium** | **Pericardium** |
-| Pericardium | Normal | **Thickened (>4 mm), often calcified** |
+| Pericardium | Normal | **Thickened (≥4 mm), often calcified** |
 | Septum on cine | Normal motion | **Diastolic septal bounce**, worse on inspiration |
 | Myocardial LGE | Often (amyloid, sarcoid) | **None** |
 | Causes | Amyloid, sarcoid, hemochromatosis, Loeffler | Post-surgery, viral, TB, radiation |
@@ -159,7 +159,7 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 > **Restrictive = myocardial process; constrictive = pericardial process.** Constrictive has a thick pericardium, septal bounce (sigmoidization), and **no abnormal myocardial LGE**.
 
 - CTC: restrictive causes = **endocardial fibroelastosis**, infiltration (**amyloid**, most common), and **iron (hemochromatosis)** *(CTC p. 140)*.
-- **Constriction:** most common cause in the developed world = **idiopathic/presumed viral** (also post-CABG); in developing nations = **TB**. Pericardium **>4 mm**; calcification (largest over the **AV groove**) is diagnostic. The diastolic septal bounce is **most pronounced in inspiration** (ventricular interdependence) *(CTC p. 140)*.
+- **Constriction:** most common cause in the developed world = **idiopathic/presumed viral** (also post-CABG); in developing nations = **TB**. Pericardium **≥4 mm**; calcification (largest over the **AV groove**) is diagnostic. The diastolic septal bounce is **most pronounced in inspiration** (ventricular interdependence) *(CTC p. 140)*.
 
 ---
 
@@ -227,7 +227,7 @@ Small, **stiff, thickened ventricles** that can't fill in diastole. The atria di
 - **Midwall septal LGE stripe** in non-ischemic DCM marks sudden-death risk ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 16|CR Q 16]])
 - **Peripartum CM:** last month of pregnancy to **5 months postpartum**, EF <45% ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 22|CR Q 22]])
 - **Restrictive CM:** normal-size ventricles, **biatrial enlargement**; infiltrative (secondary) causes are most common ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 15|CR Q 15]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 20|CR Q 20]])
-- **Constrictive pericarditis:** pericardium **>4 mm**, septal bounce, equalized pressures; developed world: idiopathic/viral, post-surgery, post-radiation; TB in developing nations ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 9|CR Q 9]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 20|CR Q 20]])
+- **Constrictive pericarditis:** pericardium **≥4 mm**, septal bounce, equalized pressures; developed world: idiopathic/viral, post-surgery, post-radiation; TB in developing nations ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 9|CR Q 9]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 20|CR Q 20]])
 - **AL** is the most common cardiac amyloid; amyloid is a **relative transplant contraindication** ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 17|CR Q 17]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 27|CR Q 27]])
 - **T2\* <20 ms** = iron overload, **<10 ms** severe; rising T2\* = chelation response ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 11|CR Q 11]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 26|CR Q 26]])
 - Noncompaction trabeculations are **apical to the papillary muscles**; may be biventricular ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 10|CR Q 10]]) ([[Cardiac - Non-ischemic myocardial disease - Questions#Question 19|CR Q 19]])

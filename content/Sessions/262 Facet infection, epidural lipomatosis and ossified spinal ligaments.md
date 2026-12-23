@@ -27,7 +27,7 @@ Session 262 of 398 · Tue Dec 21, 2027 · ~9 min · Notes: [[Spine - Miscellaneo
 
 ![[CR p893 fig1.jpg|520]]
 
-Where is the abnormal signal? Versus the arthritis? Concern? Why STIR?
+Axial T2/sagittal STIR: edema around right facet (yellow), far clearer on STIR, little effusion (red) → septic facet until proven otherwise
 
 > [!success]- Answer
 > **Septic facet arthritis**
@@ -42,7 +42,7 @@ Where is the abnormal signal? Versus the arthritis? Concern? Why STIR?
 
 ![[CR p894 fig1.jpg|520]]
 
-Location? Ligament? Cord surface at risk? Associations?
+Sagittal CT: long ossified band behind upper–mid cervical bodies (arrows) narrowing the canal; ventral cord at risk
 
 > [!success]- Answer
 > **OPLL**

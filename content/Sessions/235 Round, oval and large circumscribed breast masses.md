@@ -27,7 +27,7 @@ Session 235 of 398 · Wed Nov 10, 2027 · ~10 min · Notes: [[Breast - Breast ma
 
 ![[CR p417 fig1.jpg|520]]
 
-Calcifications? Dx? Biopsy?
+*Older woman, palpable lump: coarse calcifications within a mass on mammo; echogenic foci on US*
 
 > [!success]- Answer
 > **Hyalinized fibroadenoma**
@@ -41,7 +41,7 @@ Calcifications? Dx? Biopsy?
 
 ![[CR p420 fig1.jpg|520]]
 
-Background and mass? Dx? After benign biopsy?
+*Lactating patient: dense breasts with an oval circumscribed isodense medial mass under the BB*
 
 > [!success]- Answer
 > **Lactating adenoma**
@@ -111,15 +111,11 @@ Background and mass? Dx? After benign biopsy?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p417 fig2.jpg\|240]] | **Fibroadenoma** | Young; oval, parallel, hypoechoic, mild posterior enhancement |
-| — | **Giant/juvenile FA** | Over 8 cm / teen, rapid growth |
 | — | **Phyllodes** | 40–50, rapid, heterogeneous |
 | ![[CR p420 fig2.jpg\|240]] | **Lactating adenoma** | Pregnancy/postpartum; large oval parallel hypoechoic (arrow) |
 | ![[CR p418 fig1.jpg\|240]] | **Epidermal inclusion cyst** | Partly dermal, claw sign (arrows) |
 | ![[CR p418 fig4.jpg\|240]] | **Papilloma** | Oval hypoechoic, internal flow |
 | ![[CR p419 fig1.jpg\|240]] | **Metastasis (melanoma)** | Dense round mammo mass; complex, angular on US |
-| — | **PASH** | Large oval, 18–50, benign |
-| — | **Hematoma/seroma** | History; avascular; shrinks |
-| — | **Triple-negative** | Large, can look circumscribed |
 
 *CR 2e pp417–420*
 

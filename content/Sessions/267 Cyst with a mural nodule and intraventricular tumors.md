@@ -27,7 +27,7 @@ Session 267 of 398 · Wed Dec 29, 2027 · ~10 min · Notes: [[Neuro - Brain tumo
 
 ![[CR p721 fig1.jpg|520]]
 
-Attachment site? Dx? T2 look and CT finding?
+Body of lateral ventricle near foramen of Monro, on **septum pellucidum** (arrow); ventricles dilated
 
 > [!success]- Answer
 > **Central neurocytoma**

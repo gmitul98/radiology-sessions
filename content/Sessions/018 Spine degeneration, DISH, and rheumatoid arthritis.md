@@ -27,11 +27,10 @@ Session 18 of 398 · Thu Dec 31, 2026 · ~11 min · Notes: [[MSK - Arthritis#3. 
 
 ![[CR p913 fig2.jpg|520]]
 
-Gas location? Meaning? Name?
+Sagittal CT: gas within a collapsed vertebral body (red arrow), not in the disc
 
 > [!success]- Answer
 > **Kümmell disease**
-> - Gas **in collapsed vertebral body** (red arrow), not disc
 > - = osteonecrosis of compression fracture
 > - Disc gas = vacuum phenomenon = degeneration only
 >
@@ -41,11 +40,10 @@ Gas location? Meaning? Name?
 
 ![[CR p915 fig1.jpg|520]]
 
-Joints narrowed, bone density? Finger deviation? Dx? Other films?
+Uniform MCP narrowing (yellow), periarticular osteopenia, 5th CMC erosion (red), ulnar deviation; no new bone
 
 > [!success]- Answer
 > **Rheumatoid arthritis**
-> - Uniform MCP narrowing (yellow), periarticular osteopenia; 5th CMC erosion (red)
 > - **Ulnar deviation** 2nd–5th at MCPs
 > - Proximal, symmetric, erosive, no bone production
 > - Add **foot films** (early involvement); **flexion lateral C-spine** if neck symptoms/surgery
@@ -106,7 +104,6 @@ Joints narrowed, bone density? Finger deviation? Dx? Other films?
 | — | **AS** | Thin vertical marginal syndesmophytes, bamboo spine; symmetric sacroiliitis |
 | — | **DISH** | Thick flowing anterior ossification ≥ 4 levels, candle wax; discs + SI normal |
 | — | **Psoriatic / reactive** | Bulky asymmetric lateral bridging |
-| — | **Discovertebral degeneration** | Disc narrowing, endplate sclerosis/osteophytes, ± vacuum |
 
 ## Lookalikes: RA by joint
 
@@ -141,3 +138,6 @@ Joints narrowed, bone density? Finger deviation? Dx? Other films?
 
 > [!question]- Long-standing RA + splenomegaly + neutropenia?
 > Felty (RA + pneumoconiosis = Caplan)
+
+> [!question]- New RA hands: which other films?
+> Feet (early erosions); flexion lateral C-spine if neck symptoms/surgery

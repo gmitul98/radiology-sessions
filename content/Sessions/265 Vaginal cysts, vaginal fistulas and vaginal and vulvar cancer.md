@@ -27,7 +27,7 @@ Session 265 of 398 · Mon Dec 27, 2027 · ~9 min · Notes: [[GU - Female genitou
 
 ![[CR p295 fig1.jpg|520]]
 
-Location? Above or below symphysis? Dx and treatment if symptomatic?
+Axial T2 at the inferior symphysis: cyst at the left posterolateral lower vagina (arrow)
 
 > [!success]- Answer
 > **Left Bartholin gland cyst**
@@ -41,7 +41,7 @@ Location? Above or below symphysis? Dx and treatment if symptomatic?
 
 ![[CR p296 fig1.jpg|520]]
 
-Where did bladder contrast go? Dx? Best plane?
+Sagittal + axial CT cystogram: bladder contrast tracks into the upper vagina (yellow) and fills the vaginal lumen (red); infiltrative rectal mass
 
 > [!success]- Answer
 > **Vesicovaginal fistula**
@@ -129,10 +129,6 @@ Where did bladder contrast go? Dx? Best plane?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p296 fig2.jpg\|240]] | **Vesicovaginal fistula (axial + fluoro)** | Tract (yellow), rectal mass (blue), fornices fill (red) |
-| — | **SCC** | Older, HPV |
-| — | **Adenocarcinoma** | Younger, adenosis |
-| — | **Clear cell adenoCA** | DES |
-| — | **Rhabdomyosarcoma** | Child, solid enhancing upper vaginal mass |
 
 *CR 2e pp293–296*
 

@@ -27,9 +27,9 @@ Session 16 of 398 · Tue Dec 29, 2026 · ~10 min · Notes: [[OB - First trimeste
 
 ![[CR p325 fig1.jpg|520]]
 
-Ring and caliper structure? IUP? Gestational age? Next measurement and mode?
+Ring = yolk sac; calipers = embryo (3.7 mm) beside it
 
-> [!success]- Answer
+> [!success]- Ring and caliper structure? IUP? Gestational age? Next measurement and mode?
 > **Normal early IUP, ~6 weeks**
 > - Ring = **yolk sac**; calipers = **embryo** (3.7 mm) beside it
 > - Yolk sac/embryo in uterine sac = IUP
@@ -42,7 +42,7 @@ Ring and caliper structure? IUP? Gestational age? Next measurement and mode?
 
 ## Gestational sac
 
-- TVUS: seen ~**5 wk**; usually once β-hCG > **2000 mIU/mL** (discriminatory level; caution, e.g., multiples)
+- TVUS: seen ~**5 wk**; usually once β-hCG > **2000 mIU/mL** (discriminatory level; CTC 1500–2000; caution, e.g., multiples)
 - Positive test + normal adnexa + round/oval intrauterine fluid → early IUP (overwhelmingly)
 - MSD = (L + W + H) / 3
 

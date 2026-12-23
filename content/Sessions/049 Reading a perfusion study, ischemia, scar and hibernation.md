@@ -27,7 +27,7 @@ Session 49 of 398 · Wed Feb 17, 2027 · ~10 min · Notes: [[Cardiac - Nuclear c
 
 ![[CR p491 fig1.jpg|520]]
 
-Sinogram problem (arrows)? Effect on slices? Fix, and why possible?
+*Stress SPECT projection + sinogram: horizontal breaks in the sinogram (arrows); prone repeat below*
 
 > [!success]- Answer
 > **Patient motion artifact**
@@ -117,10 +117,6 @@ Sinogram problem (arrows)? Effect on slices? Fix, and why possible?
 | ![[CR p496 fig1.jpg\|240]] | **Breast attenuation** | Fixed anterior defect, normal motion; Rb-82 PET normal |
 | ![[CR p495 fig2.jpg\|240]] | **Diaphragm attenuation** | Fixed inferior; normal motion/thickening |
 | ![[CR p495 fig3.jpg\|240]] | **Reversible ischemia** | Large anterior + lateral stress defect improving at rest (LAD + LCx) |
-| — | **LBBB artifact** | Septal, apex spared, non-territorial; exercise only |
-| — | **Scar** | Fixed, no FDG, akinetic |
-| — | **Hibernating** | Fixed, akinetic, FDG uptake |
-| — | **Stunned** | Normal perfusion, poor contraction |
 
 *CR 2e pp492, 495–496*
 

@@ -27,7 +27,7 @@ Session 208 of 398 · Mon Oct 4, 2027 · ~9 min · Notes: [[Cardiac - Ischemic h
 
 ![[CR p521 fig1.jpg|520]]
 
-Location, layer? Artery? Rest images if ischemia? Viability test?
+*Rest (top) vs regadenoson stress (bottom) first-pass MRI: dark apical inferior/inferoseptal segment on stress (red arrows)*
 
 > [!success]- Answer
 > **Inducible ischemia, RCA territory**
@@ -97,8 +97,6 @@ Location, layer? Artery? Rest images if ischemia? Viability test?
 
 | Image | Finding | Discriminator |
 | --- | --- | --- |
-| — | **Normal film** | Usual first film; doesn't exclude MI |
-| — | **Venous hypertension/edema** | Commonest abnormality; poor prognosis |
 | ![[CR p523 fig1.jpg\|240]] | **Papillary muscle rupture** | RUL-predominant edema (arrow); acute MR |
 | ![[CR p523 fig3.jpg\|240]] | **Calcified true LV aneurysm** | Thin curvilinear calcium along LV border (arrow); prior MI |
 | — | **Dressler** | Recently normal heart suddenly huge; pericardial + pleural effusions, weeks post-MI |

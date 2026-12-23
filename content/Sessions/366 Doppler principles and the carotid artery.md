@@ -27,7 +27,7 @@ Session 366 of 398 · Fri May 19, 2028 · ~9 min · Notes: [[Vascular - Vascular
 
 ![[CR p586 fig1.jpg|520]]
 
-PSV at plaque? SRU grade? Distal waveform? Supporting criteria?
+*Look at: the PSV at the hypoechoic plaque (~634 cm/s) with spectral broadening, then the waveform shape beyond it.*
 
 > [!success]- Answer
 > **Severe ICA stenosis (≥70%)**
@@ -48,15 +48,13 @@ PSV at plaque? SRU grade? Distal waveform? Supporting criteria?
 
 | Site | Waveform |
 | --- | --- |
-| Upstream | Normal, or ↓PSV + lost diastolic flow (high resistance) ∝ severity |
+| Upstream | Normal, or ↓PSV + lost diastolic flow (CTC); CR: PSV ↑ just proximal |
 | At stenosis | High-velocity jet, broadening, aliasing (Bernoulli) |
 | Downstream | Tardus parvus: slow upstroke, small rounded peak |
 
 ![[CTC2 p340 d1 crop.jpg|520]]
 
-- Monophasic damped before → jet within → tardus parvus beyond
-
-*CTC2 p340*
+*Across a stenosis: damped high-resistance before → high-velocity jet within → tardus parvus beyond. CTC2 p340*
 
 > [!tip] Crack the Core
 > Tardus parvus: found downstream of, and caused by an upstream, stenosis; read wording carefully
@@ -123,8 +121,6 @@ PSV at plaque? SRU grade? Distal waveform? Supporting criteria?
 | --- | --- | --- |
 | ![[CR p585 fig1.jpg\|240]] | **Normal CCA** | 60° angle, PSV 124 cm/s, no plaque (CR caption says ICA; label/waveform = CCA) |
 | ![[CTC2 p342 d2.jpg\|240]] | **ECA** | Diastolic ripples with temporal tap ("TT") |
-| — | **ICA** | Low resistance, diastole well above zero, no branches |
-| — | **CCA with ICA occlusion** | ECA-like high resistance |
 
 *CR 2e p585 · CTC2 p342*
 

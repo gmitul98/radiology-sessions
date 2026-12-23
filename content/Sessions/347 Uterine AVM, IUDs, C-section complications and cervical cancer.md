@@ -27,7 +27,7 @@ Session 347 of 398 · Mon Apr 24, 2028 · ~10 min · Notes: [[GU - Uterus#10. Ut
 
 ![[CR p311 fig3.jpg|520]]
 
-Normal position? What's wrong? Why 3D?
+3D US coronal: T-shaped IUD with one arm buried in the myometrium; coronal 3D best shows arm position
 
 > [!success]- Answer
 > **IUD with embedded arm**
@@ -41,7 +41,7 @@ Normal position? What's wrong? Why 3D?
 
 ![[CR p313 fig2.jpg|520]]
 
-Tumor, replaced structure? Red arrow? Stage, surgery?
+Axial T2: cervical mass replacing the dark stroma and breaking the stromal ring into the left parametrium; broken ring = no surgery
 
 > [!success]- Answer
 > **Cervical carcinoma, stage IIB**
@@ -67,14 +67,13 @@ Tumor, replaced structure? Red arrow? Stage, surgery?
 **IUD**
 - Levonorgestrel (plastic): shadowing
 - Copper: very echogenic, reverberation
-- 3D US coronal best
 - Complications (uncommon): malposition (low, rotated, embedded), infection (long use; actinomyces), ectopic if pregnant, perforation (extremely rare)
 
 ---
 
 ## C-section hematomas
 
-- Low transverse C-section; rare; different repair approaches
+- Rare; after low transverse C-section; **location vs bladder** names the type
 
 | | Bladder-flap | Subfascial |
 | --- | --- | --- |

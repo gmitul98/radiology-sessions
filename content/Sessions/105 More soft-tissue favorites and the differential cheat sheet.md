@@ -27,7 +27,7 @@ Session 105 of 398 · Thu May 6, 2027 · ~10 min · Notes: [[MSK - Soft tissue t
 
 ![[CR p967 fig3.jpg|520]]
 
-Unusual signal? T2-dark differential? Best fit? Syndrome?
+Masses **dark** (arrows) on fluid-sensitive images (collagen); most soft-tissue tumors are bright
 
 > [!success]- Answer
 > **Desmoid fibromatosis**

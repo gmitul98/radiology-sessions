@@ -27,13 +27,13 @@ Session 245 of 398 · Wed Nov 24, 2027 · ~11 min · Notes: [[MSK - Knee#5. Cruc
 
 ![[CR p1021 fig3.jpg|520]]
 
-Finding at arrow? Name? Ligament? Recommendation?
+Small avulsion, lateral tibial plateau (arrow)
 
 > [!success]- Answer
 > **Segond fracture**
 > - Small avulsion, lateral tibial plateau (arrow)
 > - Lateral capsular/anterolateral ligament (± ITB); internal rotation + varus
-> - **ACL tear** ~75%
+> - **ACL tear** ~75% (CR: >90%)
 > - Recommend **MRI**
 >
 > *CR 2e p1021* · [Radiopaedia](https://radiopaedia.org/cases/segond-fracture-34)
@@ -42,7 +42,7 @@ Finding at arrow? Name? Ligament? Recommendation?
 
 ![[CR p1023 fig3.jpg|520]]
 
-Location? Name? Old injury?
+Linear mineralization beside medial femoral condyle (MCL origin)
 
 > [!success]- Answer
 > **Pellegrini-Stieda lesion**
@@ -60,7 +60,6 @@ Location? Name? Old injury?
 - **Mucoid degeneration**: thick, intermediate T2, intact taut fibers ("celery stalk," T1 "drumstick"); no secondary signs; ACL ganglia
 - **ACL tear**: stop/pivot; discontinuity or course flatter than Blumensaat
 - Secondary signs: kissing contusions (LFC terminal sulcus + posterolateral tibia), deep lateral notch, buckled PCL, anterior tibial translation, uncovered lateral meniscus posterior horn
-- CR text says "posterior collateral" for the buckled structure; means PCL
 - **Reconstruction**: BPTB or hamstring; graft parallel to roof, just behind Blumensaat
   - Too steep/anterior → roof impingement; too flat → lax; flat on follow-up → tear
   - **Cyclops**: nodular scar in Hoffa's fat anterior to graft → limits extension (~16 wk)
@@ -79,7 +78,7 @@ Location? Name? Old injury?
 | --- | --- | --- | --- |
 | Bone | Lateral tibial plateau | Medial tibial plateau | Fibular head |
 | Mechanism | IR + varus | ER + valgus | Varus, hyperextension |
-| Injury | ACL (~75%) | PCL, medial meniscus | Cruciate (~90%, PCL), PLC |
+| Injury | ACL (~75%; CR >90%) | PCL, medial meniscus | Cruciate (~90%, PCL), PLC |
 
 > [!tip] Crack the Core
 > Segond = lateral = ACL; medial distractor = reverse Segond (PCL); fibular head → PLC + cruciate
@@ -118,7 +117,6 @@ Location? Name? Old injury?
 | ![[CR p1022 fig1.jpg\|240]] | **Cyclops** | Nodule anterior to graft |
 | ![[CR p1023 fig1.jpg\|240]] | **MCL grade 3, femoral** | Proximal disruption (arrow) |
 | ![[CR p1023 fig2.jpg\|240]] | **MCL grade 3, tibial** | Distal tear; wavy retracted ligament |
-| — | **ITB syndrome** | Fluid both sides of ITB, runner |
 
 *CR 2e pp1020–1023 · CTC2 p50*
 

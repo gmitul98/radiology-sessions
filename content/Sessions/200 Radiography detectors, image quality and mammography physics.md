@@ -38,7 +38,7 @@ Session 200 of 398 · Wed Sep 22, 2027 · ~10 min · Notes: [[Physics - Physics 
 **Beam quality**
 - Hard beam = low-energy photons filtered (skin dose without image benefit)
 - HVL (mm Al) halves intensity; ↑ with energy
-- Mammo ~0.3; radiography ~3 (CR: >2.5 at 80 kVp; FDA new ~2.9); CT ~8–9
+- Mammo ~0.3; radiography ~3 (CR: >2.5 at 80 kVp); CT ~8–9
 
 **Film**
 - OD = log₁₀(incident/transmitted); OD 1 = 10%, 2 = 1%, 3 = 0.1%
@@ -80,7 +80,6 @@ Session 200 of 398 · Wed Sep 22, 2027 · ~10 min · Notes: [[Physics - Physics 
 > Phantom 4.2 cm, 50% glandular, <3 mGy/image with grid; no patient limit; ~2 mGy/view, ~8 mGy 4-view; average breast ~6 cm, 15–20% glandular
 
 - CR: 3 mGy "per view per breast"; CTC: phantom only; dense breast may exceed
-- Other federal dose rule: fluoroscopy limit
 
 > [!tip] Crack the Core
 > MQSA: 3 mo training, 60 h education, 240 exams in last 2 yr (6-mo window); lay letter within 30 d; interpreting physician responsible for QC; FDA enforces

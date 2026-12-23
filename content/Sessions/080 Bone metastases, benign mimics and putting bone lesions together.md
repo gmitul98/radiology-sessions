@@ -27,11 +27,10 @@ Session 80 of 398 · Thu Apr 1, 2027 · ~13 min · Notes: [[MSK - Bone lesions o
 
 ![[CR p959 fig1.jpg|520]]
 
-Densest at rim or center? Dx? Malignant alternative? Next step?
+Arm soft tissues next to humerus: mineralization densest at the rim, lucent center (arrows)
 
 > [!success]- Answer
 > **Myositis ossificans**
-> - Peripheral ossification, less dense center, abutting anterior humerus (arrows)
 > - Mature rim → ≥~5 wk old
 > - DDx: **parosteal osteosarcoma** (central mineralization)
 > - Next: short-interval follow-up films, **no biopsy** (histology mimics sarcoma); follow-up confirmed

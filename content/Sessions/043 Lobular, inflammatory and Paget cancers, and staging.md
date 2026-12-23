@@ -27,7 +27,7 @@ Session 43 of 398 · Mon Feb 8, 2027 · ~12 min · Notes: [[Breast - Introductio
 
 ![[CTC2 p483 d1.jpg|520]]
 
-Four-item DDx? Notorious cancer, and why no mass?
+*CTC drawing: straight lines radiating to a point with no central mass (arrows)*
 
 > [!success]- Answer
 > **Architectural distortion ("dark star") → worry for ILC**
@@ -41,7 +41,7 @@ Four-item DDx? Notorious cancer, and why no mass?
 
 ![[CR p372 fig1.jpg|520]]
 
-Shape/margin? Benign or malignant features? What prompts biopsy?
+*Tomosynthesis + US of a rapidly growing lump: large oval circumscribed, heterogeneous mass*
 
 > [!success]- Answer
 > **Triple-negative IDC**
@@ -86,7 +86,7 @@ Shape/margin? Benign or malignant features? What prompts biopsy?
 > Mastitis = **breastfeeding**. Non-lactating hot swollen breast = **IBC until proven otherwise**; may improve on antibiotics but won't resolve → incomplete response at 1–2 wk → **biopsy**
 
 > [!tip] Crack the Core
-> ~30% metastatic at presentation; **T4d** → ≥ stage III; usually IDC; Dx = **skin punch biopsy + clinical picture**; Rx = neoadjuvant chemo → mastectomy. CTC: "stage 4"; standard: IIIB+ unless distant mets
+> ~30% metastatic at presentation; **T4d** → ≥ stage III; usually IDC; Dx = **skin punch biopsy + clinical picture**; Rx = neoadjuvant chemo → mastectomy. (CTC's "stage 4" is wrong: T4 = stage III without distant mets)
 
 ---
 
@@ -126,7 +126,6 @@ Shape/margin? Benign or malignant features? What prompts biopsy?
 | ![[CTC2 p482 d1.jpg\|240]] | **ILC (US)** | Posterior shadowing, no measurable mass |
 | ![[CTC2 p482 d2.jpg\|240]] | **ILC, shrinking breast** | Right breast smaller/denser on CC + MLO; just doesn't compress |
 | ![[CR p371 fig1.jpg\|240]] | **IDC** | True spiculated mass (L); separate DCIS calcs (R) |
-| — | **Radial scar** | In dark star DDx |
 | — | **IBC** | Rapid (<3 mo), mid-50s, lymphatic tumor emboli, ~30% mets |
 | — | **Locally advanced cancer** | Slow, mid-60s, big mass directly invading skin, ~10% mets |
 | — | **Mastitis** | Lactating |

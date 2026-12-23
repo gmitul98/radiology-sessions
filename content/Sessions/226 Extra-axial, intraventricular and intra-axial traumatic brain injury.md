@@ -27,7 +27,7 @@ Session 226 of 398 · Thu Oct 28, 2027 · ~12 min · Notes: [[Neuro - Cerebral t
 
 ![[CR p701 fig3.jpg|520]]
 
-Compartment, by shape? Mixed density? Classic vessel? Next step?
+**Lentiform**, mass effect on frontal lobe (arrow); stops at sutures
 
 > [!success]- Answer
 > **Left frontal epidural hematoma, actively bleeding**
@@ -42,7 +42,7 @@ Compartment, by shape? Mixed density? Classic vessel? Next step?
 
 ![[CR p701 fig2.jpg|520]]
 
-Blood location? Route into ventricle? Complication to watch?
+Left hematoma; blood fills left lateral ventricle
 
 > [!success]- Answer
 > **Left intraparenchymal hematoma with intraventricular extension**
@@ -56,7 +56,7 @@ Blood location? Route into ventricle? Complication to watch?
 
 ![[CR p703 fig1.jpg|520]]
 
-Dark dots? Dx, mechanism? Grading sites? Best sequence for non-hemorrhagic?
+Punctate susceptibility foci, left high convexity (arrows)
 
 > [!success]- Answer
 > **Hemorrhagic diffuse axonal injury**

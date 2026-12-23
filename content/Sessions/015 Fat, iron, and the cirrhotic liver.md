@@ -27,13 +27,13 @@ Session 15 of 398 · Mon Dec 28, 2026 · ~12 min · Notes: [[GI - Liver#3. Diffu
 
 ![[CR p101 fig1.jpg|520]]
 
-Liver vs muscle? Other dark organ; spared organ? Dx? Which echo loses signal?
+Axial T2: liver darker than muscle; compare pancreas and spleen signal
 
 > [!success]- Answer
 > **Primary (hereditary) hemochromatosis**
 > - Liver **darker than muscle** on T2 → iron
 > - **Pancreas** dark; **spleen** normal
-> - ↑ GI absorption → hepatocytes, pancreas, heart, skin, joints; RES (spleen, marrow) spared
+> - AR; ↑ GI absorption → hepatocytes, pancreas, heart, skin, joints; RES (spleen, marrow) spared
 > - Signal loss on **in-phase** (longer TE)
 > - Treatment: **phlebotomy**
 >
@@ -43,7 +43,7 @@ Liver vs muscle? Other dark organ; spared organ? Dx? Which echo loses signal?
 
 ![[CR p104 fig3.jpg|520]]
 
-Contour, lobe sizes? Sign at red arrow? Dx, expected nodule size?
+Axial T2: nodular contour, small right lobe, large left lobe; notch in the right posterior surface (red), fat around the porta (yellow)
 
 > [!success]- Answer
 > **Cirrhosis (hepatitis C)**
@@ -59,7 +59,6 @@ Contour, lobe sizes? Sign at red arrow? Dx, expected nodule size?
 
 - **Fat** → loss on **out-of-phase** (~2.2 ms, 1.5 T)
 - **Iron** → loss on **in-phase** (~4.4 ms, 1.5 T)
-- Iron location: **primary = pancreas**, **secondary = spleen**
 
 > [!tip] Crack the Core
 > Fat drop-out maximal at 50% fat; less above that

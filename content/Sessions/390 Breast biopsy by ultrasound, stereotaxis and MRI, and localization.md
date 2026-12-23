@@ -27,7 +27,7 @@ Session 390 of 398 · Mon Jun 26, 2028 · ~12 min · Notes: [[Breast - Breast in
 
 ![[CR p439 fig1.jpg|520]]
 
-Mass? Right image, angle? Pathology = fibroadenoma: next?
+*US: shadowing, spiculated, taller-than-wide mass (left); needle path through it after firing (right)*
 
 > [!success]- Answer
 > **US-guided core biopsy of a suspicious mass**
@@ -143,10 +143,7 @@ Mass? Right image, angle? Pathology = fibroadenoma: next?
 
 | Image | Method | Discriminator |
 | --- | --- | --- |
-| — | **US core** | US-visible masses, nodes |
 | ![[CR p440 fig1 crop.jpg\|240]] | **Stereotactic** | Calcs (arrows); specimen film confirms |
-| — | **Tomo-guided** | Asymmetry, distortion |
-| — | **MRI-guided** | MRI-only, negative second-look |
 | — | **Wire + excision** | Compressed under ~2 cm |
 
 *CR 2e p440*

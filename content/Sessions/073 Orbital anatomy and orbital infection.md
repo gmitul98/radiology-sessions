@@ -27,7 +27,7 @@ Session 73 of 398 · Tue Mar 23, 2027 · ~9 min · Notes: [[Head & Neck - Orbits
 
 ![[CTC2 p277 d4 crop.jpg|520]]
 
-Collection location and shape? Dx? Usual source? Pre- or postseptal?
+Lentiform rim-enhancing collection along the superomedial orbital wall beside ethmoid sinusitis; postseptal, may need drainage
 
 > [!success]- Answer
 > **Orbital subperiosteal abscess**
@@ -102,7 +102,6 @@ Collection location and shape? Dx? Usual source? Pre- or postseptal?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Preseptal cellulitis** | Lid/face swelling, clean fat; common, mild |
 | ![[CR p770 fig2.jpg\|240]] | **Postseptal cellulitis** | Left proptosis, pre- and postseptal change, no collection; ethmoid/sphenoid opacified |
 | — | **Subperiosteal abscess** | Lentiform rim-enhancing collection on bone, medial wall |
 | — | **Orbital abscess** | Rim-enhancing collection within orbital soft tissue |

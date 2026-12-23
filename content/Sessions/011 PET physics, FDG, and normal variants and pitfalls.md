@@ -27,9 +27,9 @@ Session 11 of 398 · Mon Dec 21, 2026 · ~11 min · Notes: [[Nucs - PET-CT#1. PE
 
 ![[CR p447 fig1.jpg|520]]
 
-Normal uptake? Abnormal focus? Symmetric neck base + thoracic paraspinal uptake in cold, anxious patient?
+Normal brain, urinary tract, liver uptake; RUL focus (blue arrow); symmetric neck base/paraspinal uptake
 
-> [!success]- Answer
+> [!success]- Normal uptake? Abnormal focus? Symmetric neck base + thoracic paraspinal uptake in cold, anxious patient?
 > **FDG-avid RUL lung cancer**, otherwise normal biodistribution
 > - Normal: brain (intense), kidneys/ureters/bladder (urinary excretion; bladder = critical organ), moderate liver
 > - Abnormal: RUL mass (blue arrow); no avid nodes or distant mets

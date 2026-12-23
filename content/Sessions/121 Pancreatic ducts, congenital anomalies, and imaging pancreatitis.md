@@ -27,7 +27,7 @@ Session 121 of 398 · Fri May 28, 2027 · ~8 min · Notes: [[GI - Pancreas#1. Du
 
 ![[CR p149 fig1.jpg|520]]
 
-CBD course at arrow? Dominant duct and drainage? Dx and sign? Treatment?
+Coronal MRCP: follow the CBD at the arrow and see which pancreatic duct it joins; trace where the main duct drains
 
 > [!success]- Answer
 > **Pancreas divisum**
@@ -51,7 +51,7 @@ CBD course at arrow? Dominant duct and drainage? Dx and sign? Treatment?
 
 | Anomaly | Key features | Consequence |
 | --- | --- | --- |
-| **Divisum** (~15%) | No fusion; dorsal duct → minor papilla; crossing duct sign | Pancreatitis; Santorinicele |
+| **Divisum** (~15%; Core Review ~10%) | No fusion; dorsal duct → minor papilla; crossing duct sign | Pancreatitis; Santorinicele |
 | **Annular** | Ventral bud malrotation; tissue rings duodenum | Neonate: double bubble; adult: pancreatitis, ulcer, obstruction |
 | **Common channel** | No CBD–Wirsung septum; reflux | Choledochal cysts, pancreatitis, cholangiocarcinoma |
 | **Dorsal agenesis** | Body + tail absent | Diabetes, polysplenia |
@@ -101,22 +101,8 @@ CBD course at arrow? Dominant duct and drainage? Dx and sign? Treatment?
 | --- | --- | --- |
 | ![[CTC1 p338 d2.jpg\|240]] | **Divisum** (right) vs normal (left) | Unfused; dorsal drains alone via minor papilla |
 | ![[CR p149 fig2.jpg\|240]] | **Annular pancreas** | Pancreas (Panc) encircles duodenum (D) |
-| — | **Common channel** | Long shared channel; choledochal cyst |
-| — | **Dorsal agenesis** | No body/tail; no duct |
 
 *CTC1 p338 · CR 2e p149*
-
-## Lookalikes: which test for which job
-
-| Image | Test | Use |
-| --- | --- | --- |
-| — | **US** | Stones, ductal dilation; poor for necrosis |
-| — | **CT ~40 s** | Necrosis, severity, complications |
-| — | **Unenhanced T1** | Loss of normal brightness |
-| — | **T2 / MRCP** | Edema, collections / ducts |
-| — | **Subtraction MRI** | Necrosis |
-
----
 
 ## Check yourself
 

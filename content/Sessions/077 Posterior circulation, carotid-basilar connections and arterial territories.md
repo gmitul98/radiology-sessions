@@ -27,9 +27,9 @@ Session 77 of 398 · Mon Mar 29, 2027 · ~9 min · Notes: [[Neuro - Neurovascula
 
 ![[CR p671 fig1.jpg|520]]
 
-Structure at arrow? Dx? Angio sign? Risk?
+Axial FLAIR: flow void crossing the clivus from the right cavernous ICA toward the basilar
 
-> [!success]- Answer
+> [!success]- Structure at arrow? Dx? Angio sign? Risk?
 > **Persistent trigeminal artery**
 > - Flow void across clivus: R cavernous ICA → basilar
 > - Most common persistent carotid-basilar connection; courses with CN V
@@ -43,8 +43,6 @@ Structure at arrow? Dx? Angio sign? Risk?
 
 ## Posterior circulation on angiography
 
-- Vertebral → basilar → PICA, AICA, SCA → terminal PCAs
-
 ![[CTC2 p142 d4.jpg|520]]
 
 - Lateral vertebral injection: vertebral, basilar, PICA/AICA/SCA, PCAs
@@ -52,13 +50,13 @@ Structure at arrow? Dx? Angio sign? Risk?
 *CTC2 p142*
 
 > [!tip] Crack the Core
-> PICA origin variable, ~70% from vertebral; PICA occlusion → lateral medullary (Wallenberg)
+> PICA origin variable, ~70% from vertebral; PICA **or vertebral** occlusion → lateral medullary (Wallenberg)
 
 ---
 
 ## Persistent carotid-basilar connections
 
-- Fetal connections, normally regress; named for adjacent structure
+- Fetal connections that fail to regress; named for adjacent structure
 - **Trigeminal**: most common; aneurysm association
 
 | Connection | Frequency | Course |
@@ -142,6 +140,3 @@ Structure at arrow? Dx? Angio sign? Risk?
 
 > [!question]- Chain of deep WM infarcts after cardiac arrest: pattern?
 > Watershed (border zone), global hypoperfusion
-
-> [!question]- Inferior cerebellum + lateral medulla infarct: territory?
-> PICA

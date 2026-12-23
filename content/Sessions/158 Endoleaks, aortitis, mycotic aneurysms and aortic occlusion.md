@@ -27,7 +27,7 @@ Session 158 of 398 · Fri Jul 23, 2027 · ~13 min · Notes: [[Vascular - Abdomin
 
 ![[CR p559 fig3.jpg|520]]
 
-Shape? Surroundings? Dx and organisms? Behavior vs AAA?
+*Look at: outpouching shape of the aneurysm (yellow) and the tissue around it (red).*
 
 > [!success]- Answer
 > **Mycotic aneurysm** (*Staph aureus*)
@@ -42,14 +42,16 @@ Shape? Surroundings? Dx and organisms? Behavior vs AAA?
 
 ![[CR p560 fig1.jpg|520]]
 
-Aorta at arrow? Level? Syndrome? How do legs get blood?
+*Look at: where the contrast column stops in the infrarenal aorta (yellow arrow).*
 
 > [!success]- Answer
 > **Leriche syndrome** (atherosclerotic distal aortic occlusion)
 > - Occlusive thrombus; contrast column stops (yellow arrow)
-> - Infrarenal, usually to bifurcation; axial: SMA fills (red), aorta doesn't (yellow):
+> - Infrarenal, usually to bifurcation
 >
 > ![[CR p560 fig2.jpg|520]]
+>
+> *Axial: SMA fills (red), occluded aorta does not (yellow).*
 >
 > - Clinical: **impotence, buttock claudication, absent femoral pulses**, cold legs
 > - Collaterals → external iliacs:
@@ -80,9 +82,7 @@ Aorta at arrow? Level? Syndrome? How do legs get blood?
 
 ![[CTC2 p370 d1.jpg|520]]
 
-- 1A proximal / 1B distal seal; 2 branch back-fill (~80%); 3 gap between components; 4 fabric
-
-*CTC2 p370*
+*Endoleak types: 1A/1B seal failure, 2 branch back-fill (~80%), 3 gap between components, 4 through fabric. CTC2 p370*
 
 > [!tip] Crack the Core
 > Growing type II → **translumbar** embolization: **prone**, usually **left** (avoid IVC), through psoas; psoas hematoma + mild backache nearly universal
@@ -148,8 +148,6 @@ Aorta at arrow? Level? Syndrome? How do legs get blood?
 | --- | --- | --- |
 | ![[CR p559 fig1.jpg\|240]] | **Active aortitis** | Circumferential enhancing wall thickening (arrows), FS post-contrast MRI |
 | ![[CR p559 fig2.jpg\|240]] | **Mycotic aneurysm** | Saccular (yellow), periaortic inflammation (red) |
-| — | **Inflammatory AAA** | Fusiform, rind sparing posterior wall, high ESR, hydronephrosis |
-| — | **IMH** | Crescent, hyperdense precontrast, no enhancement |
 
 *CR 2e p559*
 
@@ -160,7 +158,6 @@ Aorta at arrow? Level? Syndrome? How do legs get blood?
 | ![[CTC2 p323 d1.jpg\|240]] | **Leriche** | Older smoker; complete infrarenal occlusion |
 | ![[CTC2 p323 d2.jpg\|240]] | **Mid-aortic syndrome** | Young; long smooth narrowing (bracket) |
 | ![[CTC2 p322 d1.jpg\|240]] | **Primary aortoenteric fistula** | Aneurysm abutting D3, no fat plane, no prior surgery |
-| — | **Perigraft infection** | Gas/fluid >4 wk; no contrast into bowel |
 
 *CTC2 pp322–323*
 

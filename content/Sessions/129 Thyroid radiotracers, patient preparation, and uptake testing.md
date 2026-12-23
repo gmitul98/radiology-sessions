@@ -37,8 +37,6 @@ Session 129 of 398 · Thu Jun 10, 2027 · ~9 min · Notes: [[Nucs - Thyroid#1. R
 | Main use | **Imaging + uptake** | **Therapy** | Quick imaging |
 
 - Pertechnetate preferred: quick study, IV route needed, recent IV contrast (CR)
-- Note's correction: contrast iodine also blunts pertechnetate trapping (same symporter) → wait ~4–6 wk for either, or read low uptake cautiously
-
 > [!tip] Crack the Core
 > I-131: cheap, poor images, long half-life → therapy, not imaging. Contraindicated in pregnancy
 
@@ -51,7 +49,7 @@ Session 129 of 398 · Thu Jun 10, 2027 · ~9 min · Notes: [[Nucs - Thyroid#1. R
 
 - TSH must not be suppressed: **stop hormone 4 wk** or **rTSH (Thyrogen) IM × 2**
 - After **IV contrast → wait 1 month**
-- Also lower uptake: amiodarone, hormone, antithyroid drugs, iodine-rich diet, renal failure
+- Also lower uptake: amiodarone, hormone, antithyroid drugs, nitrates (CTC), iodine-rich diet, renal failure
 
 > [!tip] Crack the Core
 > Sneaky cause of low uptake = **IV contrast**; also amiodarone, renal failure
@@ -87,8 +85,6 @@ Session 129 of 398 · Thu Jun 10, 2027 · ~9 min · Notes: [[Nucs - Thyroid#1. R
 | --- | --- | --- |
 | ![[CR p457 fig1.jpg\|240]] | **Tc-99m pertechnetate** | Salivary glands seen, gray background; only 1–5% of dose to thyroid |
 | ![[CR p457 fig2.jpg\|240]] | **I-123** | Clean background, no salivary glands; preferred imaging agent |
-| — | **I-131** | Poor images (high energy), beta + gamma, 8 d; therapy/post-therapy scans |
-
 *CR 2e p457*
 
 ## Lookalikes: high vs low uptake

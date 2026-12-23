@@ -110,16 +110,6 @@ Session 372 of 398 · Tue May 30, 2028 · ~10 min · Notes: [[Breast - Approach 
 | — | **Intraductal papilloma** | Bloody/serous single duct; single filling defect near nipple |
 | — | **DCIS** | Same story; multiple filling defects |
 | — | **Duct ectasia** | Postmenopausal; dilated subareolar ducts tapering back |
-| — | **Physiologic** | Bilateral, multiple ducts, expressed only; milky/green/yellow |
-| — | **Galactorrhea** | Milky → prolactinoma, thyroid, drugs |
-
-## Lookalikes: swollen breast
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Systemic edema** | Bilateral, not red, dependent |
-| — | **Mastitis/abscess** | Lactating, painful, sick; collection |
-| — | **Inflammatory cancer** | Non-lactating, painless, peau d'orange; no antibiotic response |
 
 ---
 

@@ -27,11 +27,10 @@ Session 210 of 398 · Wed Oct 6, 2027 · ~9 min · Notes: [[MSK - Foot and ankle
 
 ![[CR p999 fig3 crop.jpg|520]]
 
-Abnormal bone? Dx? Surgery?
+Child: navicular small, flattened and sclerotic (arrow)
 
 > [!success]- Answer
 > **Kohler disease**
-> - Navicular (arrow): irregular sclerosis, small, flattened
 > - Navicular osteonecrosis in a child; boys ~4–6
 > - Self-limited → conservative, no surgery
 >
@@ -41,15 +40,15 @@ Abnormal bone? Dx? Surgery?
 
 ![[CR p1002 fig1.jpg|520]]
 
-Bone, site? Main complication? Classification? Reassuring follow-up sign?
+Lateral ankle: minimally displaced fracture through the talar neck (arrows)
 
 > [!success]- Answer
 > **Talar neck fracture**, minimally displaced (arrows)
 > - Risk: **talar body osteonecrosis** (blood supply retrograde through neck)
 > - **Hawkins** classification; higher grade → more subluxation, more AVN risk
-> - **Hawkins sign** at 6–8 wk: subchondral lucent band in dome on frontal → blood supply intact
 >
 > ![[CR p1002 fig2.jpg|420]]
+> - Hawkins sign (6–8 wk): subchondral lucent band in talar dome (arrows) = hyperemic resorption → blood supply intact
 >
 > *CR 2e p1002* · [Radiopaedia](https://radiopaedia.org/cases/talar-neck-fracture-5)
 
@@ -89,7 +88,7 @@ Bone, site? Main complication? Classification? Reassuring follow-up sign?
 > Bilateral calcaneal fractures → image spine (**T12–L2**) for compression/burst; also aortic injury, renal pedicle avulsion
 
 - **Essex-Lopresti:** spares subtalar (~25%) vs enters it (~75%)
-- **Sanders:** posterior subtalar facet fragments on coronal CT (CR text says talonavicular; actually posterior facet)
+- **Sanders:** posterior subtalar facet fragments on coronal CT (not talonavicular, as CR text says)
 - Lateral wall fracture → peroneal tendon entrapment
 
 | | Traumatic | Stress |
@@ -102,7 +101,6 @@ Bone, site? Main complication? Classification? Reassuring follow-up sign?
 **Talus**
 - Fractures: lateral process, posterior process, head, body, **neck**
 - Neck → Hawkins grade; body AVN risk
-- Hawkins sign = hyperemic resorption → alive
 
 > [!tip] Crack the Core
 > Hawkins sign present = good. Dome stays dense while foot osteopenic → AVN concern. Talus = high-risk stress fracture site
@@ -113,7 +111,6 @@ Bone, site? Main complication? Classification? Reassuring follow-up sign?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Kohler** | Young boy; flat dense navicular |
 | — | **Müller-Weiss** | Adult woman; same bone, severe |
 | ![[CR p996 fig1.jpg\|240]] | **Freiberg** | 2nd MT head flattened, sclerotic (arrow) |
 | — | **Sever** | Calcaneal apophysis; "growing pain" |
@@ -152,3 +149,6 @@ Bone, site? Main complication? Classification? Reassuring follow-up sign?
 
 > [!question]- Two joints of Chopart?
 > Talonavicular + calcaneocuboid; CT for extent
+
+> [!question]- Talar neck fracture: main complication, classification?
+> Talar body AVN; Hawkins

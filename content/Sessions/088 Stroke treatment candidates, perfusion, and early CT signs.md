@@ -27,9 +27,9 @@ Session 88 of 398 · Tue Apr 13, 2027 · ~10 min · Notes: [[Neuro - Stroke#1. W
 
 ![[CR p674 fig3.jpg|520]]
 
-Arrow vs box on CBF? Expected CBV? Core vs penumbra? Thrombectomy at 8 h?
+CTP CBF map: arrow = markedly ↓ CBF; box (ACA–MCA region) = mildly ↓ CBF
 
-> [!success]- Answer
+> [!success]- Arrow vs box on CBF? Expected CBV? Core vs penumbra? Thrombectomy at 8 h?
 > **Acute L frontal infarct: small core, large penumbra**
 > - Arrow: markedly ↓ CBF; box (ACA-MCA): mildly ↓ CBF
 > - CBV: arrow ↓ (matched = **core**); box normal/↑ (mismatch = **penumbra**)
@@ -64,7 +64,7 @@ Arrow vs box on CBF? Expected CBV? Core vs penumbra? Thrombectomy at 8 h?
 - **DWI = gold standard for core**
 - **CBF = CBV / MTT**
 - Penumbra: arterioles dilate → CBV held/↑; core: no autoregulation → CBV ↓ with CBF
-- Thresholds vendor-dependent; anterior circulation only
+- Validated for anterior circulation only; thresholds vendor-specific
 
 | | Core | Penumbra |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ Arrow vs box on CBF? Expected CBV? Core vs penumbra? Thrombectomy at 8 h?
 
 ## Noncontrast CT signs
 
-- Main job: exclude hemorrhage; insensitive to hyperacute infarct
+- **Main job: exclude hemorrhage**; insensitive to hyperacute infarct
 - Earliest: insula, basal ganglia (end arteries); **stroke window W40/L40**
 - **Insular ribbon**: insular gray-white loss
 - **Obscured lentiform**: lentiform/PLIC border fades
@@ -113,8 +113,6 @@ Arrow vs box on CBF? Expected CBV? Core vs penumbra? Thrombectomy at 8 h?
 | ![[CR p675 fig2.jpg\|240]] | **Hyperdense MCA** | Bright R proximal MCA = clot; specific, ~1/3 sensitive |
 | ![[CR p675 fig1.jpg\|240]] | **Insular ribbon** | R insula blends with WM; cytotoxic edema (MRI: restricted diffusion) |
 | — | **Chronic infarct** | >~2 wk: encephalomalacia, volume loss, no mass effect; ADC bright |
-| — | **Tumor** | Enhancement + mass effect together |
-
 *CTC2 p229; CR 2e pp674–675*
 
 ---

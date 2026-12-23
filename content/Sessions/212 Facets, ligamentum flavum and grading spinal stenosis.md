@@ -27,7 +27,7 @@ Session 212 of 398 · Fri Oct 8, 2027 · ~9 min · Notes: [[Spine - Degenerative
 
 ![[CR p888 fig1.jpg|520]]
 
-Which space narrowed? By what? How to grade? Root at risk?
+Axial T2: right subarticular/foraminal protrusion fills the lateral recess and compresses the traversing root (yellow)
 
 > [!success]- Answer
 > **Right lateral recess stenosis, traversing root compressed**

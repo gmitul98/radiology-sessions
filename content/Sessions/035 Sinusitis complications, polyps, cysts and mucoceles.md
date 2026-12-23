@@ -27,7 +27,7 @@ Session 35 of 398 · Wed Jan 27, 2027 · ~9 min · Notes: [[Head & Neck - Parana
 
 ![[CR p759 fig2.jpg|520]]
 
-Sinus/anterior wall (green)? Collection (red)? Eponym, and what else to check?
+Opacified frontal sinuses with an anterior wall defect and a gas-fluid scalp collection; check intracranially too
 
 > [!success]- Answer
 > **Pott's puffy tumor**
@@ -41,7 +41,7 @@ Sinus/anterior wall (green)? Collection (red)? Eponym, and what else to check?
 
 ![[CR p760 fig1.jpg|520]]
 
-Sinus and walls? Air? Dx and cause?
+Expanded airless right frontal sinus with thinned walls after NOE fracture; blocked outflow tract
 
 > [!success]- Answer
 > **Frontal sinus mucocele**

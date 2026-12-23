@@ -27,7 +27,7 @@ Session 21 of 398 · Wed Jan 6, 2027 · ~11 min · Notes: [[Neuro - Neuroimaging
 
 ![[CR p656 fig1.jpg|520]]
 
-Collection? Shift direction and herniation? Artery at risk; ventricular complication? Cistern to check lower?
+Hyperdense left crescentic collection (*); midline shifted right (yellow)
 
 > [!success]- Answer
 > **Left acute SDH with subfalcine herniation**

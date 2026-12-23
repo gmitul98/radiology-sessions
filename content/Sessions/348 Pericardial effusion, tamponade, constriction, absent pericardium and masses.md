@@ -27,7 +27,7 @@ Session 348 of 398 · Tue Apr 25, 2028 · ~13 min · Notes: [[Cardiac - Pericard
 
 ![[CR p531 fig1 crop.jpg|520]]
 
-MRI finding? Lateral film lines? Sign? Clinical worry, what decides it?
+*MRI: band of fluid signal around the heart; lateral CXR: lucent stripes either side of a dense band (yellow)*
 
 > [!success]- Answer
 > **Large pericardial effusion**
@@ -43,7 +43,7 @@ MRI finding? Lateral film lines? Sign? Clinical worry, what decides it?
 
 ![[CR p533 fig2.jpg|520]]
 
-Arrows? RV and atria shape? Dx? Clinching cine sign, treatment?
+*4-chamber SSFP: tubular RV, dilated atria, thick pericardium (yellow); axial T2: dilated IVC (red)*
 
 > [!success]- Answer
 > **Constrictive pericarditis**
@@ -61,7 +61,7 @@ Arrows? RV and atria shape? Dx? Clinching cine sign, treatment?
 
 ![[CR p533 fig3.jpg|520]]
 
-Heart position? Dx? Other sign? Structure at risk?
+*Axial coronary CT: abnormal cardiac axis, heart swung left and posterior*
 
 > [!success]- Answer
 > **Congenital absence of left pericardium**
@@ -116,7 +116,7 @@ Heart position? Dx? Other sign? Structure at risk?
 | Thickness | 4 mm+ ± Ca | Normal |
 | Septum | Bounce | Normal |
 | LGE | Pericardial | Myocardial (amyloid, sarcoid) |
-| Treatment | Pericardiectomy | None effective |
+| Treatment | Pericardiectomy | Treat the cause |
 
 > [!tip] Crack the Core
 > Constrictive: thick pericardium, bounce, no abnormal myocardial LGE; restrictive = myocardial
@@ -155,18 +155,13 @@ Heart position? Dx? Other sign? Structure at risk?
 | ![[CR p532 fig1.jpg\|240]] | **Acute pericarditis** | Thick T2-bright layers, stranding |
 | ![[CR p532 fig4.jpg\|240]] | **Pericardial Ca** | Calcium along pericardium |
 | — | **Myocardial Ca** | In muscle, one coronary territory |
-| — | **Constriction** | 4 mm+, bounce, normal myocardium |
-| — | **Restrictive CM** | Normal pericardium, myocardial LGE |
 
 ## Lookalikes: odd shapes
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Absent left pericardium** | Left/posterior heart; lung between aorta and PA |
 | — | **Cyst** | Water density, right CP angle, no communication |
 | — | **Diverticulum** | Communicates, changes size |
-| — | **Metastasis** | Lung/breast; effusion, nodules |
-| — | **Mesothelioma** | Commonest primary |
 
 *CTC1 p145; CR 2e pp531–532*
 

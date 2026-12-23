@@ -27,7 +27,7 @@ Session 397 of 398 · Thu Jul 6, 2028 · ~9 min · Notes: [[GI - Mesentery, peri
 
 ![[CR p226 fig2.jpg|520]]
 
-Abnormality under anterior wall (arrows)? Name? Usual primaries? Where else to look?
+Axial CT: sheet of soft tissue replacing the fat just beneath the anterior abdominal wall (arrows), bowel pushed back
 
 > [!success]- Answer
 > **Omental carcinomatosis (caking)** — biopsy: ovarian cancer
@@ -41,7 +41,7 @@ Abnormality under anterior wall (arrows)? Name? Usual primaries? Where else to l
 
 ![[CR p227 fig3.jpg|520]]
 
-Liver surface (arrows)? Material vs simple ascites? Dx, source? Best treatment?
+CT: low-density peritoneal material scalloping the liver surface (arrows); lower slice: lobulated material pushing bowel, splenic surface implant (red)
 
 > [!success]- Answer
 > **Pseudomyxoma peritonei**
@@ -125,8 +125,6 @@ Liver surface (arrows)? Material vs simple ascites? Dx, source? Best treatment?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p297 d2.jpg\|240]] | **Omental infarct** | Large right oval stranded fat by ascending colon (arrow) |
-| — | **Epiploic appendagitis** | Small, rim, central dot, left |
-| — | **Omental cake** | Fat replaced by soft tissue |
 
 *CTC1 p297*
 
@@ -136,8 +134,6 @@ Liver surface (arrows)? Material vs simple ascites? Dx, source? Best treatment?
 | --- | --- | --- |
 | ![[CR p227 fig1.jpg\|240]] | **Carcinomatosis** | Nodular mesenteric stranding (yellow), omental cake (red) |
 | ![[CR p227 fig2.jpg\|240]] | **Pelvic carcinomatosis** | Nodular pelvic peritoneal thickening (blue) |
-| — | **Simple ascites** | Water, thin peritoneum, floating bowel |
-| — | **Pseudomyxoma** | Scalloped organs, 5–20 HU |
 
 *CR 2e p227*
 

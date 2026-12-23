@@ -27,14 +27,14 @@ Session 171 of 398 · Wed Aug 11, 2027 · ~10 min · Notes: [[Nucs - Parathyroid
 
 ![[CR p461 fig1.jpg|520]]
 
-Focus at arrow? Expected delayed image? Precise localization?
+Focal uptake at the R lower thyroid pole (arrow), above background thyroid
 
-> [!success]- Answer
+> [!success]- Focus at arrow? Expected delayed image? Precise localization?
 > **R inferior parathyroid adenoma** (surgically confirmed)
 > - Focal uptake, R lower thyroid pole (arrow), above background thyroid
-> - Delayed: thyroid partly washes out, focus **persists**:
->
 > ![[CR p461 fig2.jpg|420]]
+>
+> Delayed: thyroid partly washes out, focus **persists**
 >
 > - **SPECT/CT** → precise and ectopic localization → minimally invasive surgery
 >
@@ -117,8 +117,6 @@ Focus at arrow? Expected delayed image? Precise localization?
 | ![[CR p461 fig2.jpg\|240]] | **Parathyroid adenoma** | Persists on delayed image as thyroid fades |
 | — | **Thyroid adenoma** | Usually washes out; **takes up pertechnetate/I-123** |
 | ![[CTC1 p488 d1.jpg\|240]] | **Adenoma, 4D-CT** | Avid arterial enhancement, delayed washout |
-| — | **Adenoma, US** | Hypoechoic bean behind thyroid |
-
 *CR 2e p461 · CTC1 p488*
 
 ---

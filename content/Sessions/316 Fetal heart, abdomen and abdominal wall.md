@@ -27,9 +27,9 @@ Session 316 of 398 · Fri Mar 10, 2028 · ~11 min · Notes: [[OB - Second and th
 
 ![[CR p360 fig2.jpg|520]]
 
-Yellow arrows? Membrane? Cord position (red)? Dx; syndromic?
+Free-floating bowel loops outside the wall, no covering membrane; cord insertion beside it (red)
 
-> [!success]- Answer
+> [!success]- Yellow arrows? Membrane? Cord position (red)? Dx; syndromic?
 > **Gastroschisis**
 > - Free-floating bowel loops outside wall; lobulated (no membrane)
 > - Normal midline cord insertion; defect beside it (almost always right)

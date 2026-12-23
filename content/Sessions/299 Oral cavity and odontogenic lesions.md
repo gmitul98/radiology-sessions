@@ -27,7 +27,7 @@ Session 299 of 398 · Tue Feb 15, 2028 · ~10 min · Notes: [[Head & Neck - Muco
 
 ![[CR p837 fig1.jpg|520]]
 
-Midline or lateral? Relation to mylohyoid? Dx? When "plunging"?
+Cyst in the left sublingual space above the mylohyoid; check whether it passes below the mylohyoid
 
 > [!success]- Answer
 > **Ranula (simple)**
@@ -42,7 +42,7 @@ Midline or lateral? Relation to mylohyoid? Dx? When "plunging"?
 
 ![[CR p839 fig1.jpg|520]]
 
-Relation to tooth? Erupted? Locules? Dx?
+Well-defined unilocular lucency around the crown of an unerupted mandibular third molar
 
 > [!success]- Answer
 > **Dentigerous (follicular) cyst**
@@ -107,7 +107,7 @@ Relation to tooth? Erupted? Locules? Dx?
 | Clue | Displaces tooth | Caries | Multiple → **Gorlin** | **Root resorption** |
 
 - **Radicular** = most common odontogenic cyst; under 2 cm
-- Ameloblastoma ~40% unilocular → mimics keratocyst/dentigerous; ~5% from dentigerous cysts
+- Ameloblastoma ~40% unilocular → mimics keratocyst/dentigerous; ~5% (CTC) to ~20% (Core Review) from dentigerous cysts
 - **Odontoma**: most common odontogenic tumor; dense, lucent rim
 - **Mandibular osteosarcoma**: rare, less aggressive, 30s–40s
 

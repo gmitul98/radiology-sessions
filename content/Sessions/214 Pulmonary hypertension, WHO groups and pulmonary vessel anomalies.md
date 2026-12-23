@@ -27,7 +27,7 @@ Session 214 of 398 · Tue Oct 12, 2027 · ~13 min · Notes: [[Thoracic - Pulmona
 
 ![[CR p51 fig1.jpg|520]]
 
-Left mediastinal bulge? PA vs aorta? Bright focus in PA wall?
+*Look at: convex left mediastinal bulge on CXR (red); on CT compare PA vs aortic size and the bright focus in the PA wall (yellow).*
 
 > [!success]- Answer
 > **Pulmonary hypertension**
@@ -41,7 +41,7 @@ Left mediastinal bulge? PA vs aorta? Bright focus in PA wall?
 
 ![[CR p53 fig2.jpg|520]]
 
-Mediastinum? Perfusion? Dx and cause? WHO group?
+*Look at: infiltrative mediastinal soft tissue with calcified nodes (green); perfusion scan patchy, RUL nearly absent (white).*
 
 > [!success]- Answer
 > **Fibrosing mediastinitis**
@@ -56,7 +56,7 @@ Mediastinum? Perfusion? Dx and cause? WHO group?
 
 ![[CTC1 p105 d1.jpg|520]]
 
-Missing vessel (white arrow)? Supply (black arrows)? Dx; role of arch side?
+*Look at: only one main PA branch (white arrow at the missing side); small collateral vessels (black) supplying that lung.*
 
 > [!success]- Answer
 > **Proximal interruption of the pulmonary artery**
@@ -135,7 +135,6 @@ Missing vessel (white arrow)? Supply (black arrows)? Dx; role of arch side?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p51 fig2.jpg\|240]] | **Enlarged PA with plaque** | Gated CT: PA dwarfs aortic root; noncalcified plaque (arrow) |
-| — | **Big PA (hilum convergence)** | Hilar branches run into opacity |
 | — | **Mediastinal mass (hilum overlay)** | Hilar vessels seen through; anterior/posterior, not middle |
 | — | **Hilar mass vs dilated PA** | Big PA: vessels meet lateral edge, smooth; mass: converge below/medial, lumpy |
 
@@ -145,9 +144,6 @@ Missing vessel (white arrow)? Supply (black arrows)? Dx; role of arch side?
 | --- | --- | --- |
 | ![[CR p49 fig2.jpg\|240]] | **CTEPH (4)** | Calcified wall clot (blue), big trunk (red), mosaic (green) |
 | ![[CR p53 fig1.jpg\|240]] | **Fibrosing mediastinitis (5)** | Big PAs (yellow); soft tissue narrowing RUL artery (blue); stent (red) |
-| — | **Primary PAH (1)** | Rapid taper; young women |
-| — | **PVOD (1′)** | Edema + PH, normal LA |
-| — | **Left heart (2)** | Edema; high wedge; big LA |
 
 ## Lookalikes: abnormal pulmonary veins
 
@@ -156,7 +152,6 @@ Missing vessel (white arrow)? Supply (black arrows)? Dx; role of arch side?
 | ![[CTC1 p104 d1.jpg\|240]] | **Right PAPVR** | Right veins (stars) → SVC; sinus venosus ASD; RV larger than LV |
 | ![[CTC1 p104 d2.jpg\|240]] | **Left PAPVR** | Vessel lateral to arch mimics left SVC; vertical vein → brachiocephalic |
 | ![[CTC1 p104 d3.jpg\|240]] | **Scimitar** | Curved vein → IVC; small right lung |
-| — | **Meandering vein** | Ends in LA; no shunt |
 | — | **Pulmonary vein varix** | Dilated right inferior vein; MR |
 
 *CR 2e pp49–53; CTC1 p104*

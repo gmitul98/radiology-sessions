@@ -27,7 +27,7 @@ Session 68 of 398 · Tue Mar 16, 2027 · ~9 min · Notes: [[Peds - Pediatric che
 
 ![[CR p1099 fig2.jpg|520]]
 
-Right-sided abnormality and shift? Dx? Chest tube?
+CXR: lucent overexpanded right lung, few vessels, mediastinum shifted left; CT: huge RML crossing midline → not a pneumothorax, no chest tube
 
 > [!success]- Answer
 > **Congenital lobar hyperinflation (CLE)**

@@ -27,7 +27,7 @@ Session 298 of 398 · Mon Feb 14, 2028 · ~10 min · Notes: [[GI - Small bowel#4
 
 ![[CR p201 fig3.jpg|520]]
 
-Yellow arrow? Red arrow? Type? Why risky?
+Axial + coronal CT: short bowel loop in the right groin below the inguinal ligament (yellow) squeezing the femoral vein (red); dilated loops upstream
 
 > [!success]- Answer
 > **Femoral hernia with SBO**
@@ -42,7 +42,7 @@ Yellow arrow? Red arrow? Type? Why risky?
 
 ![[CR p203 fig1.jpg|520]]
 
-Structure at arrows and relation to stomach? Space? Dx? Vessels at neck?
+Axial + coronal T2: right colon (arrows) lying behind the stomach, which is pushed laterally; no bowel wall thickening
 
 > [!success]- Answer
 > **Foramen of Winslow hernia**
@@ -96,7 +96,7 @@ Structure at arrows and relation to stomach? Space? Dx? Vessels at neck?
 
 ## Internal hernias
 
-- Through peritoneal/mesenteric defect; uncommon SBO cause; **high volvulus rate** → whirl sign
+- Through peritoneal/mesenteric defect; uncommon SBO cause; **high volvulus rate** → whirl sign; usually closed loop ± strangulation
 - Sac-like cluster of dilated loops, crowded twisted vessels, abnormal location
 
 | | Left paraduodenal | Right paraduodenal | Foramen of Winslow | Transmesocolic |
@@ -124,15 +124,11 @@ Structure at arrows and relation to stomach? Space? Dx? Vessels at neck?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Indirect inguinal** | Lateral to epigastrics; into scrotum |
 | ![[CR p200 fig1.jpg\|240]] | **Direct inguinal** | Contains bladder (yellow); canal contents pushed lateral (red); femoral vessels normal (blue) |
-| — | **Femoral** | Below ligament; femoral vein compressed |
 | ![[CR p201 fig2.jpg\|240]] | **Obturator** | Bowel between obturator and pectineus (arrows) |
 | ![[CTC1 p291 d1 crop.jpg\|240]] | **Spigelian** | Through semilunar line near arcuate line |
 | ![[CTC1 p293 d1.jpg\|240]] | **Left paraduodenal** | LUQ sac between stomach and pancreas, behind IMV |
 | ![[CTC1 p293 d2.jpg\|240]] | **Right paraduodenal** | Right sac below duodenum (black), behind SMA pushed forward (white) |
-| — | **Transmesocolic** | Post-RYGB; middle colic landmark |
-| — | **Foramen of Winslow** | Lesser sac; between IVC and portal vein |
 
 *CR 2e pp200–201; CTC1 pp291, 293*
 

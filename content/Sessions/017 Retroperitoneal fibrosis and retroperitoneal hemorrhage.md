@@ -27,7 +27,7 @@ Session 17 of 398 · Wed Dec 30, 2026 · ~11 min · Notes: [[GU - Retroperitoneu
 
 ![[CR p231 fig3.jpg|520]]
 
-Tissue around iliacs (arrows)? Vessels narrowed or displaced? Dx; why stents?
+Soft-tissue rind around both common iliac arteries without narrowing or lifting them off the spine; encases ureters (stents)
 
 > [!success]- Answer
 > **Retroperitoneal fibrosis**
@@ -43,7 +43,7 @@ Tissue around iliacs (arrows)? Vessels narrowed or displaced? Dx; why stents?
 
 ![[CR p232 fig2.jpg|520]]
 
-Mass by left psoas? Bright dot (arrow)? Delayed-phase finding? Cause?
+Left paravertebral hematoma merging with psoas, with a dot of contrast; compare the dot on delayed images
 
 > [!success]- Answer
 > **Spontaneous RP hematoma, active bleeding**
@@ -79,6 +79,9 @@ Mass by left psoas? Bright dot (arrow)? Delayed-phase finding? Cause?
 *CTC1 p385*
 
 > [!tip] Crack the Core
+> Renal bleed/urine leak = **peri**renal; pancreatitis = anterior **para**renal
+
+> [!tip] Crack the Core
 > RPF gallium/FDG avid when inflammatory, cold when burned out; PET doesn't separate benign vs malignant
 
 ---
@@ -99,9 +102,6 @@ Mass by left psoas? Bright dot (arrow)? Delayed-phase finding? Cause?
 - Methemoglobin bright on T1 pre- and post-contrast
 - Post-contrast only → mimics enhancement/extravasation
 - Compare pre-contrast T1 or subtraction
-
-> [!tip] Crack the Core
-> Renal bleed/urine leak = **peri**renal; pancreatitis = anterior **para**renal
 
 ---
 

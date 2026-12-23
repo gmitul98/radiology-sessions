@@ -57,7 +57,6 @@ Session 353 of 398 · Tue May 2, 2028 · ~9 min · Notes: [[Head & Neck - Cervic
 ![[CTC2 p268 d1.jpg|520]]
 
 - Lateral map: I under jaw; II upper jugular; III, IV down SCM; V behind; VI anterior to airway; VII upper chest
-- Dashed lines: lower hyoid, lower cricoid
 
 *CTC2 p268*
 
@@ -93,14 +92,6 @@ Session 353 of 398 · Tue May 2, 2028 · ~9 min · Notes: [[Head & Neck - Cervic
 > Delphian (VI) node: anterior to larynx/thyroid; Hashimoto enlarges it; on exam → laryngeal cancer
 
 ---
-
-## Lookalikes: abnormal neck node
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **HPV oropharyngeal SCC** | Cystic level II node, young adult; tonsil/tongue base primary |
-| — | **Papillary thyroid cancer** | Microcalcifications; cystic, echogenic (US), hyperenhancing (CT), T1 bright |
-| — | **Nasopharyngeal carcinoma** | Lateral retropharyngeal (Rouvière) node first; outside I–VII |
 
 ## Lookalikes: neighboring levels
 

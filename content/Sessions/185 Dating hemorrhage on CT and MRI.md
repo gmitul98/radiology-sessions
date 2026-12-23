@@ -27,7 +27,7 @@ Session 185 of 398 · Tue Aug 31, 2027 · ~9 min · Notes: [[Neuro - Intraparenc
 
 ![[CR p693 fig1.jpg|520]]
 
-Finding, age by density? Worrying sign on CTA? What it predicts?
+NCCT: hyperdense left frontal hematoma; CTA: enhancing focus inside the clot (red arrow)
 
 > [!success]- Answer
 > **Acute left frontal IPH with CTA spot sign**
@@ -36,6 +36,8 @@ Finding, age by density? Worrying sign on CTA? What it predicts?
 > - = active bleeding → **expansion, poor outcome**
 >
 > ![[CR p693 fig2.jpg|420]]
+>
+> - NCCT hematoma; CTA focus not on NCCT and not touching vessels = spot sign (active bleed)
 >
 > *CR 2e p693* · [Radiopaedia](https://radiopaedia.org/cases/24481/discussion?lang=us)
 

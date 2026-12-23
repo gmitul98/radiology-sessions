@@ -27,7 +27,7 @@ Session 234 of 398 · Tue Nov 9, 2027 · ~10 min · Notes: [[GU - Scrotum and te
 
 ![[CR p289 fig2.jpg|520]]
 
-Mass (yellow)? Bright dots (red)? Dx? What else to image?
+Vascular hypoechoic intratesticular mass with tiny non-shadowing echogenic foci; intratesticular mass = presume malignant, image the RP nodes
 
 > [!success]- Answer
 > **Seminoma + microlithiasis**
@@ -94,7 +94,7 @@ Mass (yellow)? Bright dots (red)? Dx? What else to image?
 > [!tip] Crack the Core
 > Bilateral testicular + epididymal masses, lung disease, uveitis = sarcoid
 
-- CR also ties Sertoli to Klinefelter; standard teaching ties Klinefelter to Leydig lesions and GCT
+- CR also ties Sertoli to Klinefelter; CTC lists Klinefelter only as a GCT risk
 
 ---
 

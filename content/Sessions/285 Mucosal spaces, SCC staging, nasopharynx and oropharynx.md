@@ -27,7 +27,7 @@ Session 285 of 398 · Wed Jan 26, 2028 · ~9 min · Notes: [[Head & Neck - Mucos
 
 ![[CR p835 fig2.jpg|520]]
 
-Midline or lateral? Smooth or infiltrative? Dx? Worry if lateral?
+Smooth midline posterior nasopharyngeal cyst without deep invasion; midline vs lateral location decides
 
 > [!success]- Answer
 > **Thornwaldt cyst**
@@ -46,7 +46,6 @@ Midline or lateral? Smooth or infiltrative? Dx? Worry if lateral?
 - **Nasopharynx**: behind nasal cavity, skull base → soft palate
 - **Oropharynx**: palate → hyoid; tongue base (posterior 1/3)
 - **Hypopharynx**: hyoid → esophagus; piriform sinuses
-- **Larynx**
 - Mucosal SCC staged by **TNM**; T/N rules differ by site
 - H&N rule: tumors + nodes measured by **longest diameter** (not short axis)
 
@@ -118,8 +117,6 @@ Midline or lateral? Smooth or infiltrative? Dx? Worry if lateral?
 | ![[CR p835 fig1.jpg\|240]] | **Thornwaldt cyst, T2** | Midline dark lesion; proteinaceous |
 | ![[CTC2 p269 d1 crop2.jpg\|240]] | **Early NPC** | Effaced fat in fossa of Rosenmüller (arrow) |
 | ![[CTC2 p269 d1 crop3.jpg\|240]] | **Clival invasion** | Normal bright marrow (left) lost (right) |
-| — | **NP lymphoma** | Adenoid origin, NHL, younger |
-| — | **Branchial cleft cyst** | Wrong call for new cystic level II mass in adult |
 
 *CR 2e p835; CTC2 p269*
 

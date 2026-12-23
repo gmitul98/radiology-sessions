@@ -27,7 +27,7 @@ Session 69 of 398 · Wed Mar 17, 2027 · ~13 min · Notes: [[Cardiac - Nuclear c
 
 ![[CR p495 fig3.jpg|520]]
 
-Abnormal walls? Fixed or reversible? Territories? Why count territories?
+*Stress (top) vs rest SPECT: large anterior (yellow) and lateral (red) defect, partly filling in at rest*
 
 > [!success]- Answer
 > **Large reversible defect: LAD + LCx ischemia**
@@ -42,7 +42,7 @@ Abnormal walls? Fixed or reversible? Territories? Why count territories?
 
 ![[CR p499 fig1.jpg|520]]
 
-Grade vs ribs? Dx? What to exclude first?
+*Tc-99m PYP planar at 3 h: myocardial uptake more intense than the ribs*
 
 > [!success]- Answer
 > **ATTR cardiac amyloidosis**
@@ -130,7 +130,6 @@ Grade vs ribs? Dx? What to exclude first?
 | ![[CR p495 fig1.jpg\|240]] | **Normal** | Stress = rest; uniform |
 | ![[CR p495 fig2.jpg\|240]] | **Diaphragm attenuation** | Fixed mid/basal inferior; normal motion |
 | ![[CR p496 fig1.jpg\|240]] | **Breast attenuation** | Fixed anterior; normal motion |
-| — | **Hibernation** | Coronary-territory rest defect + FDG uptake after glucose load |
 | ![[CR p498 fig1.jpg\|240]] | **Cardiac + systemic sarcoid** | Hot LV + mediastinal/hilar nodes after fat prep |
 | ![[CR p498 fig2.jpg\|240]] | **Active cardiac sarcoid** | Inferior/basal septal perfusion defects with matching FDG; CAD excluded |
 | ![[CR p500 fig1.jpg\|240]] | **Prosthetic valve endocarditis** | Focal FDG at bioprosthetic aortic valve |
@@ -140,8 +139,6 @@ Grade vs ribs? Dx? What to exclude first?
 
 | Image | Method | Discriminator |
 | --- | --- | --- |
-| — | **Gated SPECT** | Perfusion agents during perfusion study |
-| — | **First-pass** | First transit; L→R shunts; RV EF |
 | ![[CR p497 fig3.jpg\|240]] | **MUGA** | Equilibrium blood pool; size, motion, EF; stroke volume image |
 
 *CR 2e pp495–500*

@@ -27,7 +27,7 @@ Session 362 of 398 · Mon May 15, 2028 · ~9 min · Notes: [[Neuro - Autoimmune 
 
 ![[CR p744 fig2.jpg|520]]
 
-Location? First worry, and what argues against it? Dx if negative? Next?
+Left mesial temporal FLAIR signal
 
 > [!success]- Answer
 > **Autoimmune (limbic) encephalitis, anti-GAD** (GAD-65 in serum, CSF)

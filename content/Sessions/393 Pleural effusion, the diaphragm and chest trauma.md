@@ -96,7 +96,7 @@ Session 393 of 398 · Thu Jun 29, 2028 · ~11 min · Notes: [[Thoracic - Pleura#
 
 ![[CTC1 p110 d1.jpg|520]]
 
-- Top: contusion (subpleural sparing); bottom: laceration (pneumatoceles, air–fluid levels)
+*Contusion (top) spares the subpleural lung; laceration (bottom) forms pneumatoceles with air–fluid levels.*
 
 *CTC1 p110*
 
@@ -120,22 +120,11 @@ Session 393 of 398 · Thu Jun 29, 2028 · ~11 min · Notes: [[Thoracic - Pleura#
 | --- | --- | --- |
 | ![[CTC1 p101 d1.jpg\|240]] | **Subpulmonic effusion** | Lateral peak (R); wide bubble–lung gap (L) |
 | ![[CTC1 p101 d1.jpg\|240]] | **Fissural effusion** | Far-right panel: oval pseudotumor |
-| — | **Chylothorax** | Milky; duct injury, LAM |
-| — | **Empyema** | Lentiform, split pleura |
 | ![[CTC1 p108 d1.jpg\|240]] | **Pneumomediastinum** | Air outlining mediastinum, heart |
 | ![[CTC1 p108 d2.jpg\|240]] | **PM vs pneumopericardium** | PM into neck; PP stops at reflection |
 | ![[CTC1 p109 d1.jpg\|240]] | **Extrapleural hematoma** | Fat pushed inward (arrows) |
 
 *CTC1 pp101, 108–109*
-
-## Lookalikes: diaphragm
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Bochdalek** | Posterior left; newborn |
-| — | **Morgagni** | Anterior right; adult incidental |
-| — | **Traumatic rupture** | Left; collar, dependent viscera |
-| — | **Paralysis** | Paradoxical sniff motion |
 
 ---
 

@@ -27,11 +27,13 @@ Session 350 of 398 · Thu Apr 27, 2028 · ~10 min · Notes: [[OB - Second and th
 
 ![[CR p362 fig2.jpg|520]]
 
+Coronal: bilateral hydronephrosis
+
 ![[CR p362 fig1.jpg|520]]
 
-Kidneys? Bladder and structure below? Dx? Main threat?
+Transverse pelvis: dilated bladder + dilated posterior urethra (keyhole shape)
 
-> [!success]- Answer
+> [!success]- Kidneys? Bladder and structure below? Dx? Main threat?
 > **Posterior urethral valves**
 > - Bilateral hydronephrosis
 > - Dilated bladder (BL) + dilated posterior urethra (PU) = **keyhole sign**

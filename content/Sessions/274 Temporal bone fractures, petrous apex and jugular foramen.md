@@ -27,7 +27,7 @@ Session 274 of 398 · Mon Jan 10, 2028 · ~13 min · Notes: [[Head & Neck - Temp
 
 ![[CR p829 fig1.jpg|520]]
 
-Fracture orientation? Otic capsule? Expected hearing loss?
+Fracture line along the long axis of the petrous bone sparing the otic capsule; conductive loss is typical
 
 > [!success]- Answer
 > **Otic capsule–sparing (longitudinal) temporal bone fracture**
@@ -41,9 +41,11 @@ Fracture orientation? Otic capsule? Expected hearing loss?
 
 ![[CR p818 fig1.jpg|520]]
 
+Axial T1: lobulated expansile left petrous apex lesion, bright on T1
+
 ![[CR p818 fig2.jpg|520]]
 
-Location and signal? Expected DWI and fat-sat? Dx?
+Axial T2: same lesion, heterogeneously bright; no restriction; note fat-sat behavior
 
 > [!success]- Answer
 > **Cholesterol granuloma, left petrous apex**
@@ -58,12 +60,12 @@ Location and signal? Expected DWI and fat-sat? Dx?
 
 ![[CR p833 fig1.jpg|520]]
 
-Location and bone pattern? Dx? MRI?
+Right jugular foramen mass with permeative moth-eaten bone destruction; salt-and-pepper and flow voids on MRI
 
 > [!success]- Answer
 > **Glomus jugulare (jugular paraganglioma)**
 > - Right jugular foramen; **permeative, moth-eaten** bone destruction (arrows)
-> - 80% of primary jugular foramen tumors; classic: woman, late middle age, **pulsatile tinnitus**, conductive loss; hoarseness (vagus)
+> - 80% of primary jugular foramen tumors; classic: woman, late middle age, **pulsatile tinnitus**, conductive loss; hoarseness (vagus; CTC: most common)
 > - MRI: **salt and pepper**, flow voids, avid enhancement; extends up into middle ear
 >
 > *CR 2e p833* · [Radiopaedia](https://radiopaedia.org/cases/jugular-paraganglioma-14)

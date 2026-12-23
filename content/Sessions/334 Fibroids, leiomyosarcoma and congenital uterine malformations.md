@@ -27,7 +27,7 @@ Session 334 of 398 · Wed Apr 5, 2028 · ~11 min · Notes: [[GU - Uterus#8. Fibr
 
 ![[CR p310 fig2.jpg|520]]
 
-Cavities? Cervices? Outer fundus? Anomaly and embryologic failure?
+Two cavities and two cervices with a concave external fundal cleft; the outer fundal contour separates it from septate
 
 > [!success]- Answer
 > **Bicornuate bicollis uterus**
@@ -73,13 +73,12 @@ Cavities? Cervices? Outer fundus? Anomaly and embryologic failure?
 
 **Leiomyosarcoma**
 - Very rare; de novo or from fibroid (~0.1%)
-- Odd-looking fibroid = far more likely degenerating fibroid
-- Rapid growth (esp. postmenopausal) → suspicious
+- **Rapid growth (esp. postmenopausal) → suspicious**; odd-looking fibroid is still more likely degenerating
 - Restricted diffusion, hemorrhage, necrosis, ill-defined margins described; imaging can't reliably separate unless invasion/mets
 - Tamoxifen ↑ risk
 
 > [!tip] Crack the Core
-> Leiomyosarcoma = giant fast-growing fibroid, often necrotic; the non-adenocarcinoma uterine cancer
+> Leiomyosarcoma = giant fast-growing fibroid, often necrotic; the non-adenocarcinoma corpus cancer
 
 ---
 
@@ -94,7 +93,7 @@ Cavities? Cervices? Outer fundus? Anomaly and embryologic failure?
 3. Failure to resorb: **septate**, **arcuate** (mild)
 
 - MRKH: Müllerian agenesis; vaginal atresia, absent/rudimentary uterus, normal ovaries, renal anomalies ~half
-- Bicornuate: concave outer cleft over 15 mm; metroplasty transabdominal
+- Bicornuate: concave outer cleft over 1–1.5 cm (CR 15 mm); metroplasty transabdominal
 - Septate: convex outer fundus; septum fibrous (hysteroscopic) or muscular (transabdominal); MRI distinguishes
 - Arcuate: cavity indentation under 10 mm, angle over 90°; normal variant
 - DES: small T-shaped cavity; vaginal clear cell carcinoma
@@ -123,10 +122,6 @@ Cavities? Cervices? Outer fundus? Anomaly and embryologic failure?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Hyaline** | T1/T2 dark, no enhancement; most common |
-| — | **Red** | T1-bright rim; pregnancy/OCP |
-| — | **Cystic** | T2 fluid; anechoic with through-transmission |
-| — | **Myxoid** | T2 bright, minimal enhancement |
 | — | **Cellular** | T2 bright, enhances; better UAE response |
 | — | **Lipoleiomyoma** | T1 bright, fat-sat drop; echogenic |
 | — | **Leiomyosarcoma** | Large, fast-growing, necrotic |

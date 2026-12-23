@@ -27,7 +27,7 @@ Session 213 of 398 · Mon Oct 11, 2027 · ~10 min · Notes: [[Neuro - Intraparen
 
 ![[CR p697 fig2.jpg|520]]
 
-Main finding? Arterial/hypertensive pattern? Where else to look? Confirming study?
+Acute hematoma, left parieto-occipital lobe, parasagittal
 
 > [!success]- Answer
 > **Hemorrhagic venous infarct, superior sagittal sinus thrombosis**
@@ -38,7 +38,11 @@ Main finding? Arterial/hypertensive pattern? Where else to look? Confirming stud
 >
 > ![[CR p697 fig1.jpg|420]]
 >
+> - Parieto-occipital IPH + dense expanded SSS on CT
+>
 > ![[CR p697 fig3.jpg|420]]
+>
+> - CTA: empty delta sign (SSS filling defect) → venous thrombosis
 >
 > *CR 2e p697* · [Radiopaedia](https://radiopaedia.org/cases/superior-sagittal-sinus-thrombosis-with-subarachnoid-and-intraparencyhmal-haemorrhage)
 
@@ -46,7 +50,7 @@ Main finding? Arterial/hypertensive pattern? Where else to look? Confirming stud
 
 ![[CR p699 fig1.jpg|520]]
 
-Right carotid terminus? Small vessel tangle? Dx and angio phrase? Why adults bleed?
+Right carotid terminus markedly narrowed; no flow right M1 (yellow)
 
 > [!success]- Answer
 > **Moyamoya**
@@ -93,7 +97,7 @@ Right carotid terminus? Small vessel tangle? Dx and angio phrase? Why adults ble
 - ↓ perfusion; watershed infarcts
 - Aneurysms, esp. **posterior circulation**
 - **Moyamoya syndrome:** known cause (sickle cell, NF1, radiation, Down)
-- Rx (severe): ECA–MCA bypass, usually STA; direct preferred if donor available
+- Rx (severe): direct or indirect ECA–MCA bypass, usually STA; direct preferred if donor available
 
 > [!tip] Crack the Core
 > Puff of smoke, watershed infarcts, bimodal age, **children stroke, adults bleed**; child → **sickle cell**

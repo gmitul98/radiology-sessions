@@ -27,7 +27,7 @@ Session 37 of 398 · Fri Jan 29, 2027 · ~8 min · Notes: [[Thoracic - Patterns 
 
 ![[CR p11 fig1.jpg|520]]
 
-GGO or consolidation? Distribution? Differential? Dx?
+*Look at: peripheral subpleural opacities; can you still see vessels through them?*
 
 > [!success]- Answer
 > **Organizing pneumonia**
@@ -50,7 +50,7 @@ GGO or consolidation? Distribution? Differential? Dx?
 
 ![[CTC1 p81 d1.jpg|520]]
 
-- Airway + artery central; veins + lymphatics peripheral, outlining septa
+*Secondary lobule: bronchiole + artery in the center; veins + lymphatics in the septa at the edge.*
 
 *CTC1 p81*
 
@@ -105,7 +105,6 @@ GGO or consolidation? Distribution? Differential? Dx?
 | ![[CR p9 fig1.jpg\|240]] | **Consolidation** | Bilateral, left worse, air bronchograms (multifocal adenocarcinoma) |
 | ![[CR p10 fig1.jpg\|240]] | **Diffuse GGO** | Vessels/bronchi visible (ARDS) |
 | ![[CR p11 fig2.jpg\|240]] | **Peripheral pattern** | Schematic: OP, CEP, infarct |
-| — | **AIDS perihilar GGO** | PCP |
 
 *CR 2e pp9–15*
 

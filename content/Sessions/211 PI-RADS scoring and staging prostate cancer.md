@@ -27,7 +27,7 @@ Session 211 of 398 · Thu Oct 7, 2027 · ~9 min · Notes: [[GU - MRI of the pros
 
 ![[CR p284 fig1.jpg|520]]
 
-Peripheral zone? Confined on right image? What to check next? Surgical?
+T2-dark tumor fills the PZ and exits the gland into the left seminal vesicle; extraprostatic spread = non-surgical
 
 > [!success]- Answer
 > **Locally advanced prostate cancer, T3b N1**
@@ -89,20 +89,6 @@ Peripheral zone? Confined on right image? What to check next? Surgical?
 - Nodes: CT or PET/CT more than MRI; high PSA → bone scan (blastic)
 
 ---
-
-## Lookalikes: PI-RADS score
-
-| Image | Finding | Score |
-| --- | --- | --- |
-| — | PZ linear/wedge ADC dark | 2 |
-| — | PZ focal mild–moderate, DCE − | 3 |
-| — | PZ focal mild–moderate, DCE + | 4 |
-| — | PZ focal marked, under 1.5 cm | 4 |
-| — | PZ/TZ as 4 but 1.5 cm or more, or EPE | 5 |
-| — | TZ fully encapsulated round nodule | 1 |
-| — | TZ mostly encapsulated/circumscribed | 2 |
-| — | TZ heterogeneous, blurred margins | 3 |
-| — | TZ erased charcoal/lenticular, under 1.5 cm | 4 |
 
 ## Lookalikes: confined or not
 

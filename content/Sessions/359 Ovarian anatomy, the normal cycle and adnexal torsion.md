@@ -27,7 +27,7 @@ Session 359 of 398 · Wed May 10, 2028 · ~10 min · Notes: [[GU - Ovaries and a
 
 ![[CR p315 fig1.jpg|520]]
 
-Right ovary? Dx? Significance of the intraovarian lesion? Would Doppler flow change it?
+Enlarged right ovary in the cul-de-sac with edematous central stroma and peripheral follicles; look for an intraovarian lead point; Doppler flow can be present
 
 > [!success]- Answer
 > **Right ovarian torsion**
@@ -86,7 +86,7 @@ Right ovary? Dx? Significance of the intraovarian lesion? Would Doppler flow cha
 
 ## Adnexal torsion
 
-- Twisted ovarian vascular pedicle; pain, may be episodic
+- **Big ovary + pain = torsion**; twisted pedicle; pain may be episodic
 - Reproductive age; common in pregnancy
 - **Right** more often (sigmoid restricts left); mimics appendicitis
 - Lead point: **dermoid** commonest
@@ -94,6 +94,17 @@ Right ovary? Dx? Significance of the intraovarian lesion? Would Doppler flow cha
 - Common, less specific: ovary **over 4 cm**, odd position (even contralateral), **peripheral follicles**, free fluid
 - Doppler variable: absent flow usually = infarction; flow may be normal, intermittent, or absent/reversed diastolic
 - CT/MRI: enlarged ovary commonest; twisted pedicle pathognomonic
+
+![[CTC1 p422 d1 crop.jpg|520]]
+
+- Hemorrhagic cyst (torsion mimic): lacy fishnet echoes, through-transmission
+
+*CTC1 p422*
+
+- Retracting clot: **concave**, no flow; solid nodule: **convex**, internal flow
+
+> [!tip] Crack the Core
+> CL vs ectopic: both ring of fire; CL in ovary, moves with it on probe push; tubal ectopic moves separately, ring usually brighter than ovary
 
 | | Ovarian torsion | Testicular torsion |
 | --- | --- | --- |
@@ -105,17 +116,6 @@ Right ovary? Dx? Significance of the intraovarian lesion? Would Doppler flow cha
 > [!tip] Crack the Core
 > Ovary is not a testicle: big ovary + pain = torsion until proven otherwise; flow does not exclude
 
-![[CTC1 p422 d1 crop.jpg|520]]
-
-- Hemorrhagic cyst: lacy fishnet echoes, through-transmission
-
-*CTC1 p422*
-
-- Retracting clot: **concave**, no flow; solid nodule: **convex**, internal flow
-
-> [!tip] Crack the Core
-> CL vs ectopic: both ring of fire; CL in ovary, moves with it on probe push; tubal ectopic moves separately, ring usually brighter than ovary
-
 ---
 
 ## Lookalikes: normal or not
@@ -123,10 +123,6 @@ Right ovary? Dx? Significance of the intraovarian lesion? Would Doppler flow cha
 | Image | Finding | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p418 d1.jpg\|240]] | **Cumulus oophorus** (normal) | Tiny echogenic bump (arrow) in mature follicle |
-| — | **Fertility-drug ovaries** (expected) | Many bilateral follicles, over 20 mm mid cycle |
-| — | **Hot ovary, age 30** | Can be normal (cycle) |
-| — | **Hot ovary, age 65** | Abnormal |
-| — | **Postmenopausal ovary 2× other** | Abnormal even without mass |
 
 ## Lookalikes: acute adnexal pain
 

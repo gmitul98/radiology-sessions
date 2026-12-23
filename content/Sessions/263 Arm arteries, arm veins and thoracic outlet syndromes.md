@@ -27,7 +27,7 @@ Session 263 of 398 · Wed Dec 22, 2027 · ~10 min · Notes: [[Vascular - Upper e
 
 ![[CR p577 fig1.jpg|520]]
 
-Arrow? Syndrome? Treatment sequence? Why check the other side?
+*Look at: filling defect in the right subclavian vein (arrow) with arms abducted.*
 
 > [!success]- Answer
 > **Paget-Schroetter syndrome (effort thrombosis, venous TOS)**
@@ -47,9 +47,7 @@ Arrow? Syndrome? Treatment sequence? Why check the other side?
 
 ![[CTC2 p308 d2.jpg|520]]
 
-- Name changes: 1st rib, teres major
-
-*CTC2 p308*
+*Arm artery name changes: subclavian → axillary at the 1st rib → brachial at teres major. CTC2 p308*
 
 > [!tip] Crack the Core
 > Axillary starts at **1st rib**; brachial at lower border of **teres MAJOR** (not minor)
@@ -105,9 +103,7 @@ Arrow? Syndrome? Treatment sequence? Why check the other side?
 
 ![[CTC2 p308 d1.jpg|520]]
 
-- Subclavian **vein anterior** to anterior scalene; **artery posterior** (in triangle with plexus)
-
-*CTC2 p308*
+*Interscalene triangle: subclavian **vein in front** of anterior scalene; **artery behind** it with the plexus. CTC2 p308*
 
 - Dynamic CTA/MRA/angiography: **arms up vs arms down**, arterial + venous phases
 - **Neurogenic (most common):** plexus; upper (C5–C6) shoulder, biceps; lower (C7 and below) forearm, hand; vessels normal
@@ -143,15 +139,6 @@ Arrow? Syndrome? Treatment sequence? Why check the other side?
 | ![[CTC2 p309 d1.jpg\|240]] | **High radial origin** | Radial off upper arm |
 
 *CR 2e pp574–575; CTC2 pp308–309*
-
-## Lookalikes: TOS types
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Neurogenic TOS** | Normal vessels |
-| — | **Arterial TOS** | Cervical rib, aneurysm, digital emboli |
-| — | **Paget-Schroetter** | Subclavian vein thrombus, effort |
-| — | **McCleery** | Vein compression, no clot |
 
 ---
 

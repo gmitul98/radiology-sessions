@@ -27,7 +27,7 @@ Session 314 of 398 · Wed Mar 8, 2028 · ~9 min · Notes: [[MSK - Shoulder#6. Bi
 
 ![[CR p1053 fig1.jpg|520]]
 
-Red arrow? Yellow arrow? Tendon at blue arrows and why? Dx?
+Red: **empty bicipital groove**; yellow: tendon lying medially; blue: subscapularis
 
 > [!success]- Answer
 > **Medial intra-articular dislocation of the long head of biceps**
@@ -57,9 +57,7 @@ Red arrow? Yellow arrow? Tendon at blue arrows and why? Dx?
 
 ## Instability
 
-- Abnormal head motion on glenoid: pain, clicking, looseness; dislocation, subluxation, microinstability
-- Dynamic stabilizers: cuff, biceps
-- Static: capsulo-labro-ligamentous complex (glenoid, labrum, CHL, 3 GH ligaments)
+- Stabilizers: **dynamic** (cuff, biceps); **static** (glenoid, labrum, CHL, 3 GH ligaments)
 - Report by direction; **anterior ~95%**
 
 | Pattern | Meaning | Who |
@@ -70,8 +68,7 @@ Red arrow? Yellow arrow? Tendon at blue arrows and why? Dx?
 
 ## Glenoid labrum
 
-- Fibrocartilage ring: deepens socket, increases contact, suction
-- GH ligaments, biceps, capsule attach
+- Fibrocartilage ring deepening socket; GH ligaments, biceps, capsule attach
 - Location: sextants or clock face (**12 = superior, 3 = anterior**)
 
 ![[CR p1055 fig1.jpg|520]]
@@ -85,7 +82,7 @@ Red arrow? Yellow arrow? Tendon at blue arrows and why? Dx?
 - **Sublabral recess:** incomplete attachment at 12 o'clock (biceps anchor); mimics SLAP
 - **Sublabral foramen** (~10%): labrum 1–3 o'clock present but unattached
 - **Buford complex** (up to 6.5% CR; ~1% CTC): absent anterosuperior labrum + thick cord-like MGHL
-- CR blends recess and foramen; standard teaching separates by location
+- CR blends recess and foramen; CTC separates them by location
 
 > [!tip] Crack the Core
 > Anterosuperior "tear" above 3 o'clock may be variant; below equator = real tear; 12 o'clock poorest blood supply → injuries and variants cluster
@@ -114,7 +111,6 @@ Red arrow? Yellow arrow? Tendon at blue arrows and why? Dx?
 | ![[CR p1053 fig2.jpg\|240]] | **Intra-articular medial dislocation** | Coronal: tendon medial inside joint |
 | ![[CR p1054 fig1.jpg\|240]] | **Dislocation into subscapularis** | Tendon (yellow) within interstitial subscapularis tear (blue) |
 | ![[CTC2 p40 d2 crop.jpg\|240]] | **Subluxation, subscapularis tear** | Subscapularis fibers = transverse ligament; tear → tendon slips medially |
-| — | **Complete tear** | Empty groove, no tendon nearby; distal retraction |
 
 *CR 2e pp1053–1055; CTC2 pp36–37, 40*
 

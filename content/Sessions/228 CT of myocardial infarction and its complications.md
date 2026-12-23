@@ -27,7 +27,7 @@ Session 228 of 398 · Mon Nov 1, 2027 · ~10 min · Notes: [[Cardiac - Ischemic 
 
 ![[CR p522 fig4.jpg|520]]
 
-Wall at arrows? Low-density line? Age?
+*Short-axis CTA: thin anterolateral LV wall with a curvilinear low-density inner layer (arrows)*
 
 > [!success]- Answer
 > **Old MI with fatty metaplasia**
@@ -42,7 +42,7 @@ Wall at arrows? Low-density line? Age?
 
 ![[CR p524 fig1.jpg|520]]
 
-Apex? Dx and artery? Neck? Complication to seek?
+*4-chamber bright-blood MRI: apex balloons out (arrows), anterior wall thin*
 
 > [!success]- Answer
 > **True LV aneurysm**
@@ -77,7 +77,7 @@ Apex? Dx and artery? Neck? Complication to seek?
 
 - Acute: cardiogenic shock, pulmonary edema, arrhythmia, mural thrombus, papillary muscle rupture, VSR, free-wall rupture, pericarditis
 - Chronic: HF, LV aneurysm/pseudoaneurysm, mural thrombus
-- **Papillary muscle rupture** → acute MR, edema; classic CXR = isolated **RUL edema** (jet toward right upper pulmonary vein), often normal heart size
+- **Papillary muscle rupture** → acute MR, RUL edema (jet toward right upper pulmonary vein), often normal heart size
 - **Dressler**: immune pericarditis, pericardial + pleural effusions; CR 2–6 wk, CTC 4–6 wk
 
 > [!tip] Crack the Core
@@ -115,7 +115,6 @@ Apex? Dx and artery? Neck? Complication to seek?
 | — | **Acute MI (CT)** | Hypodense subendocardial band, normal thickness, in a territory |
 | ![[CR p522 fig3.jpg\|240]] | **Acute MI (MRI)** | Subendocardial LGE with dark MVO core |
 | ![[CR p523 fig2.jpg\|240]] | **Calcified true aneurysm** | Bulging apex, curvilinear wall calcification (arrow), wide neck |
-| — | **Pseudoaneurysm** | Narrow neck, no myocardium, inferior/posterolateral → surgery |
 | — | **LV thrombus** | Slow flow in dyskinetic segment, classically in true aneurysm |
 | ![[CR p523 fig1.jpg\|240]] | **Papillary muscle rupture** | RUL-only edema (arrow) after MI |
 

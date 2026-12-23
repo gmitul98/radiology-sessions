@@ -27,7 +27,7 @@ Session 322 of 398 · Mon Mar 20, 2028 · ~11 min · Notes: [[Thoracic - Mediast
 
 ![[CR p80 fig1.jpg|520]]
 
-Radiograph finding? CT attenuation and neighbor? Dx and classic location?
+*Look at: subtle opacity over the right heart (arrows); CT fluid-density lesion beside the esophagus.*
 
 > [!success]- Answer
 > **Bronchogenic cyst (foregut duplication cyst)**
@@ -42,7 +42,7 @@ Radiograph finding? CT attenuation and neighbor? Dx and classic location?
 
 ![[CR p81 fig1.jpg|520]]
 
-Hilar on frontal? Lateral location? Commonest mass here in adults?
+*Look at: mass over the right hilum with hilar vessels visible through it; on lateral it projects over the spine.*
 
 > [!success]- Answer
 > **Schwannoma (paravertebral nerve sheath tumor)**
@@ -52,7 +52,7 @@ Hilar on frontal? Lateral location? Commonest mass here in adults?
 >
 > ![[CR p81 fig2.jpg|420]]
 >
-> - CT: low density, little enhancement; T2: heterogeneous bright
+> *CT: low density, little enhancement; T2: heterogeneous bright.*
 >
 > *CR 2e p81*
 
@@ -143,9 +143,6 @@ Hilar on frontal? Lateral location? Commonest mass here in adults?
 | --- | --- | --- |
 | ![[CR p82 fig1.jpg\|240]] | **Paraganglioma** | Hypervascular, patchy necrosis |
 | ![[CR p82 fig3.jpg\|240]] | **Paraspinal phlegmon** | Both paraspinal lines displaced |
-| — | **EMH** | Bilateral, lobulated, below T6 |
-| — | **Lateral meningocele** | CSF density, thecal sac continuity |
-| — | **Neuroblastoma** | Young child; calcified, invasive |
 
 *CR 2e pp77–82; CTC1 p103*
 

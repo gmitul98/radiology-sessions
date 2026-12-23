@@ -27,7 +27,7 @@ Session 232 of 398 · Fri Nov 5, 2027 · ~10 min · Notes: [[GI - Esophagus#7. M
 
 ![[CR p179 fig2.jpg|520]]
 
-Narrowing (yellow)? Tracks (red)? Dx? Cell type by imaging? CT staging question?
+Barium: irregular stricture with abrupt shouldered edges and proximal dilation (yellow), linear barium tracks into the wall (red); CT: irregular wall thickening
 
 > [!success]- Answer
 > **Esophageal carcinoma (advanced)**
@@ -43,7 +43,7 @@ Narrowing (yellow)? Tracks (red)? Dx? Cell type by imaging? CT staging question?
 
 ![[CR p180 fig3.jpg|520]]
 
-Esophagus and GEJ (yellow)? Dx and defect? Mimic? Complications?
+UGI + CT: massively dilated, debris-filled esophagus tapering smoothly to a point at the GEJ (yellow)
 
 > [!success]- Answer
 > **Achalasia**
@@ -82,7 +82,7 @@ Esophagus and GEJ (yellow)? Dx and defect? Mimic? Complications?
 
 - Primary wave = swallow-triggered; secondary = bolus-triggered; **tertiary** = non-propulsive, elderly
 - **Achalasia**: LES fails to relax, lost peristalsis; Auerbach plexus; dilated + bird's beak
-  - Vigorous achalasia = earlier, milder, repetitive non-propulsive contractions
+  - Vigorous achalasia = less severe form, repetitive non-propulsive contractions
   - Chagas (*T. cruzi*) = identical secondary form
   - Rx: pneumatic dilation, Heller myotomy, POEM, botulinum toxin
 - **Pseudoachalasia**: GEJ cancer; narrowing **never** opens (true achalasia opens briefly upright)
@@ -113,11 +113,7 @@ Esophagus and GEJ (yellow)? Dx and defect? Mimic? Complications?
 | --- | --- | --- |
 | ![[CR p176 fig2.jpg\|240]] | **Distal carcinoma** | Abrupt distal narrowing (arrows); CT mass |
 | ![[CTC1 p270 d1.jpg\|240]] | **Varices** | Serpentine defects, change with peristalsis |
-| — | **Metastasis** | Stomach/lung/breast direct spread; mid-esophagus, nodes |
-| — | **Lymphoma / malignant GIST** | Mimics primary; bulky irregular submucosal |
 | ![[CTC1 p269 d1 crop.jpg\|240]] | **Achalasia** | Dilated, retained food, smooth taper that eventually opens |
-| — | **Pseudoachalasia** | Never relaxes; mass |
-| — | **Scleroderma** | Patulous LES, free reflux |
 | ![[CR p181 fig1.jpg\|240]] | **DES** | Corkscrew tertiary contractions |
 | ![[CR p180 fig1.jpg\|240]] | **Tertiary contractions** | Non-propulsive, slow barium; elderly |
 

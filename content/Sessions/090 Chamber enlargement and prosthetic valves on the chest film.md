@@ -27,7 +27,7 @@ Session 90 of 398 · Thu Apr 15, 2027 · ~9 min · Notes: [[Cardiac - Plain film
 
 ![[CR p502 fig3.jpg|520]]
 
-Heart enlarged? Contour at arrow? Valve lesion? Commonest cause?
+*Frontal: double contour through the right heart (arrow); lateral: posterior bulge (arrow); heart size normal*
 
 > [!success]- Answer
 > **LA enlargement, normal heart size → mitral stenosis**
@@ -120,8 +120,6 @@ Heart enlarged? Contour at arrow? Valve lesion? Commonest cause?
 | --- | --- | --- |
 | ![[CR p502 fig3.jpg\|240]] | **LA enlargement, normal heart** | Double density; MS |
 | ![[CR p502 fig2.jpg\|240]] | **LA enlargement + cardiomegaly** | Massive heart, splayed carina, mitral prosthesis; MR |
-| — | **LV enlargement** | Apex down/out |
-| — | **RV enlargement** | Apex up/out; retrosternal space filled |
 | — | **Pericardial effusion** | Big silhouette (big-heart list) |
 
 ## Lookalikes: which valve

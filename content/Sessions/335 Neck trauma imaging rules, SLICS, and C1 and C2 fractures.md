@@ -27,7 +27,7 @@ Session 335 of 398 · Thu Apr 6, 2028 · ~9 min · Notes: [[Spine - Spine trauma
 
 ![[CR p900 fig3.jpg|520]]
 
-Fracture location? Type? Stability, treatment? Variant mimic?
+*Look at: lucent line across the base of the dens (arrow), mildly displaced and angulated; does it reach the C2 body?*
 
 > [!success]- Answer
 > **Type II odontoid fracture**
@@ -59,14 +59,14 @@ Fracture location? Type? Stability, treatment? Variant mimic?
 
 **SLICS** (subaxial)
 - Morphology + discoligamentous complex + neuro status
-- Over 4 → usually surgery; points not needed
+- Score **>4 → usually surgery**
 - TLICS = same 3 parts, thoracolumbar ([[Spine - Spine trauma#9. Thoracolumbar trauma|thoracolumbar trauma]])
 
 ---
 
 ## C1: Jefferson
 
-- Axial load to vertex (diving) → anterior + posterior C1 arch fx
+- **Axial load** to vertex (diving) → anterior + posterior C1 arch fx
 - Open-mouth: C1 lateral masses displaced lateral to C2
 - Best on axial CT
 
@@ -81,7 +81,7 @@ Fracture location? Type? Stability, treatment? Variant mimic?
 | --- | --- | --- | --- |
 | Site | Tip (alar avulsion) | Base of dens | Base into C2 body |
 | Frequency | Rare | Most common | — |
-| Stability | Stable | Unstable, nonunion | Variable, usually unstable |
+| Stability | Stable | Unstable, nonunion | Variable (CTC: unstable) |
 | Treatment | Conservative | Fusion | Varies; best healing |
 
 - Odontoid fx: usually flexion
@@ -94,7 +94,7 @@ Fracture location? Type? Stability, treatment? Variant mimic?
 **Hangman**
 - Bilateral C2 pars/pedicle fx; hyperextension + distraction
 - Broken **spinolaminar line**
-- C2-on-C3 over 3 mm → likely unstable
+- C2-on-C3 over 3 mm → likely unstable (CTC: >2 mm typical)
 
 > [!tip] Crack the Core
 > Hangman: chin on dashboard; canal widens (cord often spared); anteroinferior C2 corner avulsion; **no traction**

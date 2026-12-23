@@ -27,7 +27,7 @@ Session 387 of 398 · Wed Jun 21, 2028 · ~8 min · Notes: [[MSK - Musculoskelet
 
 ![[CR p1081 fig2.jpg|520]]
 
-Intra-articular? Extra-articular look? Approach, marker site? Sign of full-thickness cuff tear?
+Fluoro after test injection: contrast streams away from the needle tip along the joint
 
 > [!success]- Answer
 > **Correct intra-articular position**
@@ -102,15 +102,8 @@ Intra-articular? Extra-articular look? Approach, marker site? Sign of full-thick
 | ![[CR p1081 fig2.jpg\|240]] | **Intra-articular** | Contrast streams away |
 | — | **Not intra-articular** | Pools at tip |
 | ![[CR p1081 fig3.jpg\|240]] | **Normal filled joint** | Bursa empty |
-| — | **Full-thickness cuff tear** | Contrast in SASD bursa |
 
 *CR 2e p1081 · CTC2 p126*
-
-## Lookalikes: anesthetics
-
-| | Ropivacaine | Bupivacaine |
-| --- | --- | --- |
-| Chondrotoxicity | Least | Most |
 
 ---
 

@@ -27,14 +27,14 @@ Session 221 of 398 · Thu Oct 21, 2027 · ~9 min · Notes: [[Vascular - Mesenter
 
 ![[CTC2 p325 d1.jpg|520]]
 
-Vessel, shape? Dx? Breathing phase? Rx?
+*Look at: the celiac origin (arrow): pressed down into a hook, with dilation beyond it.*
 
 > [!success]- Answer
 > **Median arcuate ligament syndrome (Dunbar)**
 > - Celiac origin pressed down, **hooked** (arrow); post-stenotic dilation
 > - Ligament (part of crura) compresses celiac
 > - Worse on **expiration** → dynamic insp/exp CTA/MRA
-> - Rx: **surgical release**; PTA fails, stents crushed
+> - Rx: **surgical release**; PTA fails, stents controversial (crushed)
 >
 > *CTC2 p325* · [Radiopaedia](https://radiopaedia.org/cases/median-arcuate-ligament-syndrome-10)
 
@@ -42,7 +42,7 @@ Vessel, shape? Dx? Breathing phase? Rx?
 
 ![[CR p568 fig1.jpg|520]]
 
-Renal arteries? Segment involved/spared? Dx? Rx?
+*Look at: bilateral beaded renal arteries (arrows); note whether the ostia are involved.*
 
 > [!success]- Answer
 > **FMD, medial fibroplasia**
@@ -74,9 +74,7 @@ Renal arteries? Segment involved/spared? Dx? Rx?
 
 ![[CTC2 p328 d3 crop.jpg|520]]
 
-- LRV (upper circle) and duodenum (lower circle) share aortomesenteric space → nutcracker vs SMA syndrome
-
-*CTC2 p328*
+*LRV (upper circle) and D3 (lower circle) share the aortomesenteric space: squeezing one = nutcracker, the other = SMA syndrome. CTC2 p328*
 
 > [!tip] Crack the Core
 > SMA syndrome also needs **dilated stomach + D1–D2**; nutrition first, surgery if fails
@@ -99,9 +97,7 @@ Renal arteries? Segment involved/spared? Dx? Rx?
 
 ![[CTC2 p329 d1.jpg|520]]
 
-- NF1 → ostium; atherosclerosis → proximal; FMD → distal
-
-*CTC2 p329*
+*Renal artery stenosis by site: NF1 at ostium, atherosclerosis proximal, FMD mid–distal. CTC2 p329*
 
 > [!tip] Crack the Core
 > Renovascular HTN in young woman = **FMD**; then head-to-pelvis CTA for other FMD, aneurysms
@@ -115,8 +111,6 @@ Renal arteries? Segment involved/spared? Dx? Rx?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **MALS** | Hooked celiac, worse on expiration |
-| — | **SMA syndrome** | D3 trapped; angle under 22°, distance under 8 mm; dilated stomach/duodenum |
 | ![[CTC2 p328 d4 crop.jpg\|240]] | **Nutcracker** | LRV squeezed by SMA/aorta; collateral (arrow); flank pain, hematuria |
 | ![[CR p573 fig1.jpg\|240]] | **May-Thurner** | Right CIA (red) crossing iliac venous confluence (yellow) |
 
@@ -124,10 +118,6 @@ Renal arteries? Segment involved/spared? Dx? Rx?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Atherosclerotic RAS** | Ostial/proximal plaque; older |
-| — | **FMD, medial** | Mid–distal beads; ostium spared |
-| — | **FMD, intimal** | Child; smooth focal stenosis |
-| — | **NF1** | Child; smooth ostial narrowing |
 | — | **Renal AVF** | Big feeder, **early renal vein filling**; post-biopsy/trauma; most close spontaneously |
 
 *CTC2 p328; CR 2e p573*

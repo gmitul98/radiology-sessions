@@ -27,9 +27,9 @@ Session 83 of 398 · Tue Apr 6, 2027 · ~11 min · Notes: [[OB - First trimester
 
 ![[CR p335 fig2.jpg|520]]
 
-Membrane thick or thin (yellow)? Shape at placenta (red)? Placentation? Risks?
+Thin intertwin membrane (yellow); T-shaped junction at the placenta (red)
 
-> [!success]- Answer
+> [!success]- Membrane thick or thin (yellow)? Shape at placenta (red)? Placentation? Risks?
 > **Monochorionic diamniotic twins**
 > - Thin membrane (2 amnion layers)
 > - **T sign** at placental insertion, no tissue wedge

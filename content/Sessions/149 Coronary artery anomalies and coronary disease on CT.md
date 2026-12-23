@@ -27,7 +27,7 @@ Session 149 of 398 · Mon Jul 12, 2027 · ~11 min · Notes: [[Cardiac - Plain fi
 
 ![[CR p510 fig1.jpg|520]]
 
-Artery and origin? Course? Benign/malignant? Management?
+*Axial coronary CTA: RCA (arrow) arising from the left sinus, running between aorta and RVOT*
 
 > [!success]- Answer
 > **Anomalous RCA from left sinus, interarterial course**
@@ -42,7 +42,7 @@ Artery and origin? Course? Benign/malignant? Management?
 
 ![[CR p513 fig3.jpg|520]]
 
-Center of ring? Dx? Early or late? Grading?
+*Cross-section through a coronary stent: low-density material inside the lumen*
 
 > [!success]- Answer
 > **In-stent restenosis**
@@ -109,7 +109,6 @@ Center of ring? Dx? Early or late? Grading?
 | ![[CR p511 fig1.jpg\|240]] | **Myocardial bridging** | Proximal RCA within myocardium (arrows) |
 | ![[CR p511 fig2.jpg\|240]] | **Coronary-cameral fistula** | Huge tortuous LAD/diagonals → apical aneurysm → RV (arrow) |
 | ![[CTC1 p122 d3 crop.jpg\|240]] | **ALCAPA** | Left coronary from PA (arrow) |
-| — | **Coronary aneurysm** | >1.5× diameter; adult atherosclerosis, child Kawasaki |
 
 ## Lookalikes: plaque and grafts
 

@@ -27,7 +27,7 @@ Session 138 of 398 · Thu Jun 24, 2027 · ~9 min · Notes: [[GI - Pancreas#5. Ov
 
 ![[CR p155 fig1.jpg|520]]
 
-Dilated tubes? Red arrows? Dx and sign? Vessels deciding resectability?
+Coronal CT: markedly dilated CBD and dilated pancreatic duct; ill-defined hypoenhancing pancreatic head mass (red)
 
 > [!success]- Answer
 > **Pancreatic head adenocarcinoma, double duct sign**
@@ -100,7 +100,6 @@ Dilated tubes? Red arrows? Dx and sign? Vessels deciding resectability?
 | ![[CTC1 p344 d1.jpg\|240]] | **NET** | Brighter than gland, arterial phase (arrow) |
 | ![[CTC1 p343 d2.jpg\|240]] | **Periampullary tumor** | Within 2 cm of major papilla (arrow); MRCP best; better prognosis |
 | ![[CR p156 fig1.jpg\|240]] | **Acinar cell carcinoma** | Large mixed solid-cystic tail mass, elderly man; lipase → fat necrosis, bone infarcts, eosinophilia |
-| — | **Metastasis** | RCC (hypervascular), melanoma, thyroid |
 | — | **Mass, no duct dilation** | Autoimmune/groove pancreatitis, NET, lymphoma, met, duodenal GIST, node |
 
 *CTC1 pp343–344; CR 2e p156*

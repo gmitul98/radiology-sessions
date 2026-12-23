@@ -27,7 +27,7 @@ Session 302 of 398 · Fri Feb 18, 2028 · ~10 min · Notes: [[Breast - Normal va
 
 ![[CR p431 fig1.jpg|520]]
 
-Which views show it? MRI finding? Biopsy?
+*Left CC: far posterior medial density seen on CC only (arrow); axial MRI at right*
 
 > [!success]- Answer
 > **Sternalis muscle** (bilateral here)
@@ -41,7 +41,7 @@ Which views show it? MRI finding? Biopsy?
 
 ![[CR p431 fig2.jpg|520]]
 
-Tissue at arrows? Why this site? Can it get disease?
+*Bilateral MLO: fibroglandular-looking tissue in both axillae, separate from the main breast (arrows)*
 
 > [!success]- Answer
 > **Accessory (ectopic) breast tissue**, both axillae
@@ -126,10 +126,8 @@ Tissue at arrows? Why this site? Can it get disease?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p457 d1.jpg\|240]] | **Sternalis** | CC only, posteromedial; CT: muscle anterior to pectoralis |
-| — | **Medial breast mass** | CC + MLO; US correlate |
 | — | **Accessory breast tissue** | Bilateral, separate from breast; hormone responsive |
 | — | **Axillary tail of Spence** | Continuous with breast, no gap |
-| — | **Axillary node** | Reniform, fatty hilum |
 | — | **Accessory nipple** | Skin-level round "mass" on milk line; examine patient |
 
 *CTC2 p457; CR 2e p431*
@@ -138,10 +136,8 @@ Tissue at arrows? Why this site? Can it get disease?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Poland syndrome** | Hyperlucent hemithorax, no pectoralis major, syndactyly |
 | — | **Breast bud** | Subareolar disc around puberty; no biopsy |
 | — | **Lactating breast** | Dense on mammo, hypoechoic on US |
-| — | **Bilateral increased density** | HRT, prolactinoma, antipsychotics |
 | — | **Lactiferous sinus** | Dilated retroareolar duct; not a mass |
 
 ---

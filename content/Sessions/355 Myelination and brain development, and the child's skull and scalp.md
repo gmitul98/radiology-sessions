@@ -27,7 +27,7 @@ Session 355 of 398 · Thu May 4, 2028 · ~13 min · Notes: [[Peds - Pediatric ne
 
 ![[CTC1 p155 d1.jpg|520]]
 
-Lobes? Fused vs open sutures? Name? Associated dysplasia and syndromes?
+Diagram: trilobed skull from multisutural fusion (coronal + lambdoid), metopic and squamosal open; think thanatophoric dysplasia
 
 > [!success]- Answer
 > **Cloverleaf skull (Kleeblattschädel)**
@@ -153,7 +153,6 @@ Lobes? Fused vs open sutures? Name? Associated dysplasia and syndromes?
 | Crosses sutures | Yes | Yes | **No** |
 | Course | Days | **Life-threatening**; 12–72 h after delivery | Weeks; rim Ca; infection (E. coli) → osteomyelitis |
 | Cause | Prolonged labor | Vacuum | Instrument/vacuum |
-
 > [!tip] Crack the Core
 > Cephalohematoma stops at suture; subgaleal crosses and can cause shock
 

@@ -27,11 +27,10 @@ Session 58 of 398 · Tue Mar 2, 2027 · ~11 min · Notes: [[MSK - Bone lesions o
 
 ![[CR p945 fig1.jpg|520]]
 
-Matrix? Dx? Features favoring chondrosarcoma?
+Distal femur medulla: rings-and-arcs matrix; cortex intact, no periosteal reaction
 
 > [!success]- Answer
 > **Enchondroma, distal femur**
-> - **Rings and arcs** (chondroid) in medullary cavity; no periosteal reaction, cortex intact
 > - Worry: pain without fracture, **>4–5 cm**, endosteal scalloping **>2/3** cortex, cortical destruction/soft-tissue mass, **changing or disappearing** matrix
 > - Increasing matrix = maturation, not malignancy
 >
@@ -41,11 +40,10 @@ Matrix? Dx? Features favoring chondrosarcoma?
 
 ![[CR p951 fig2.jpg|520]]
 
-Lesions? Dx? Commonest complication? Syndrome with early puberty + café-au-lait?
+Proximal femur: multiple long central metadiaphyseal lucencies with ground-glass matrix, faint rims
 
 > [!success]- Answer
 > **Fibrous dysplasia, proximal femur**
-> - Multiple **central**, long lucent metadiaphyseal lesions; faint sclerotic rims; **ground-glass** matrix; no periosteal reaction
 > - Complication: **pathologic fracture** (femoral neck); varus **shepherd's crook**
 > - **McCune-Albright** (polyostotic FD, precocious puberty, café-au-lait)
 >
@@ -105,7 +103,7 @@ Lesions? Dx? Commonest complication? Syndrome with early puberty + café-au-lait
 
 | | McCune-Albright | Mazabraud |
 | --- | --- | --- |
-| Bone | Polyostotic FD | Polyostotic FD |
+| Bone | Polyostotic FD | FD (usually polyostotic) |
 | Extras | Café-au-lait, **precocious puberty** | **Intramuscular myxomas** |
 | Pt | Girl | Middle-aged woman |
 

@@ -25,10 +25,7 @@ Session 125 of 398 · Fri Jun 4, 2027 · ~8 min · Notes: [[Head & Neck - Face#1
 
 - Report **regional patterns**, not lists of bones
 - Surgeon cares about form (width, projection, height) + function (occlusion, eye position, sinus drainage, CSF containment)
-- Per pattern: displacement, comminution, bone loss, region-specific concern
-  - NOE → medial canthal tendon
-  - Frontal sinus → frontal recess
-  - Le Fort, mandible → occlusion
+- Per pattern: displacement, comminution, bone loss + its key structure (table)
 - **MPR + 3D volume rendering** = best for diagnosis and planning
 - **Panfacial** = all three thirds (frontal bone, midface, mandible)
 
@@ -90,14 +87,6 @@ Session 125 of 398 · Fri Jun 4, 2027 · ~8 min · Notes: [[Head & Neck - Face#1
 > Inferior rim + floor + plates → Le Fort II; bilateral lateral orbital wall + arch + plates → Le Fort III; unilateral detached zygoma → ZMC
 
 ---
-
-## Lookalikes: orbital floor
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Blowout** | Adult; fragment stays out; obvious defect |
-| — | **Trapdoor** | Child; snaps back; inferior rectus pinched |
-| — | **Large blowout** | > 2 cm² or > 1.5 mL herniated → enophthalmos |
 
 ## Lookalikes: ZMC vs Le Fort III
 

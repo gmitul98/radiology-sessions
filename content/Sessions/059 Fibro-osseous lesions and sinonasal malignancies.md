@@ -27,7 +27,7 @@ Session 59 of 398 · Wed Mar 3, 2027 · ~10 min · Notes: [[Head & Neck - Parana
 
 ![[CR p764 fig1.jpg|520]]
 
-Location and density? Dx? Best modality?
+Expanded right maxilla with ground-glass matrix and well-defined margins; CT is diagnostic, MRI can look alarming
 
 > [!success]- Answer
 > **Craniofacial fibrous dysplasia**
@@ -41,7 +41,7 @@ Location and density? Dx? Best modality?
 
 ![[CR p766 fig1.jpg|520]]
 
-Center and barrier crossed? Giveaway at upper edge? Dx?
+Lobulated avid mass from the upper nasal cavity through the cribriform plate, waisted at the skull base, with cysts at the brain margin
 
 > [!success]- Answer
 > **Olfactory neuroblastoma (esthesioneuroblastoma), intracranial extension**

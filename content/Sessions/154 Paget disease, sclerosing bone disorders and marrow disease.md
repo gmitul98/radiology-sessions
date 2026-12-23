@@ -27,7 +27,7 @@ Session 154 of 398 · Mon Jul 19, 2027 · ~12 min · Notes: [[MSK - Metabolic bo
 
 ![[CR p986 fig2.jpg|520]]
 
-Abnormal side? Labeled line? Dx? Rare late complication?
+L ischium enlarged, dense: thick cortex, **coarse trabeculae** (arrows); asymmetric
 
 > [!success]- Answer
 > **Paget disease, pelvis**
@@ -42,7 +42,7 @@ Abnormal side? Labeled line? Dx? Rare late complication?
 
 ![[CR p988 fig1.jpg|520]]
 
-Vertebral shape? Femoral heads? Unifying Dx? Spleen?
+**H-shaped (Lincoln log) vertebrae**: central endplate infarcts (arrows)
 
 > [!success]- Answer
 > **Sickle cell disease**
@@ -57,7 +57,7 @@ Vertebral shape? Femoral heads? Unifying Dx? Spleen?
 
 ## Paget disease
 
-- Osteoclast/osteoblast dysregulation; older adults; usually polyostotic, often asymptomatic
+- Osteoclast/osteoblast dysregulation; older adults; usually **polyostotic** (CTC 80–90%), often asymptomatic
 - Phases: lytic → mixed → sclerotic (overlap)
 - Chronic: **enlarged bone, thick cortex, coarse trabeculae**
 
@@ -85,14 +85,14 @@ Vertebral shape? Femoral heads? Unifying Dx? Spleen?
 ## Other sclerosing and marrow-packing diseases
 
 - **Juvenile Paget (hereditary hyperphosphatasia)**: infant/young child; **all bones**
-- **Osteopetrosis**: osteoclast carbonic anhydrase deficiency → diffuse sclerosis, **brittle**, **bone-in-bone**; vertebrae dark T1 + T2
+- **Osteopetrosis**: osteoclast dysfunction (one subtype: carbonic anhydrase II deficiency) → diffuse sclerosis, **brittle**, **bone-in-bone**; vertebrae dark T1 + T2
 - **Pyknodysostosis**: osteopetrosis + Wormian bones, acro-osteolysis, wide mandibular angle, short stature
 - **Gaucher**: Gaucher cells pack marrow → **Erlenmeyer flask**, H-shaped vertebrae, femoral head AVN, **splenomegaly**
 
 | Sign | Look | Cause |
 | --- | --- | --- |
 | **Rugger jersey** | Smudgy endplate bands | Renal osteodystrophy |
-| **Picture frame** | Thick rim, all 4 sides | **Paget** |
+| **Picture frame** | Thick rim, all 4 sides | **Paget** (CTC: also osteopetrosis) |
 | **Sandwich / bone-in-bone** | Sharp dense endplate bands | **Osteopetrosis** |
 | **Ivory** | Whole body dense | Paget (enlarged), blastic met, lymphoma |
 | **H-shaped** | Square central endplate dents | **Sickle cell**, then Gaucher |
@@ -154,7 +154,6 @@ Vertebral shape? Femoral heads? Unifying Dx? Spleen?
 | ![[CTC2 p123 d1.jpg\|240]] | **Marrow infiltration** | Sagittal T1: vertebrae darker than discs |
 | ![[CR p989 fig1.jpg\|240]] | **Myelofibrosis** | Diffusely dense bones; huge spleen on soft-tissue window |
 | ![[CR p989 fig3.jpg\|240]] | **Mastocytosis** | Sclerotic pelvis/femurs, diffuse or patchy |
-| — | **Thalassemia** | Hair-on-end, sinuses filled, Erlenmeyer flask |
 
 *CR 2e pp985–989 · CTC2 p123*
 

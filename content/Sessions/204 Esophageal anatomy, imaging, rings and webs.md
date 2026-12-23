@@ -27,7 +27,7 @@ Session 204 of 398 · Tue Sep 28, 2027 · ~9 min · Notes: [[GI - Esophagus#1. A
 
 ![[CR p174 fig1.jpg|520]]
 
-Narrowing? What lies below it? Dx? Size cutoff, how to test?
+*Double-contrast barium, dysphagia: thin circumferential narrowing at the GE junction (arrows) above a small hernia*
 
 > [!success]- Answer
 > **Schatzki ring**
@@ -98,8 +98,6 @@ Narrowing? What lies below it? Dx? Size cutoff, how to test?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p174 fig1.jpg\|240]] | **Schatzki (B) ring** | Thin, smooth, fixed; top of hernia |
-| — | **A ring** | Thicker; few cm above GEJ; changes with swallow |
-| — | **Web** | Thin shelf, cervical, usually anterior |
 | ![[CR p176 fig2.jpg\|240]] | **Malignant stricture** | Abrupt narrowing, subtle mucosal irregularity; CT mass |
 | ![[CR p184 fig1.jpg\|240]] | **Feline esophagus** | Multiple thin transient transverse folds |
 

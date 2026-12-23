@@ -27,7 +27,7 @@ Session 147 of 398 · Thu Jul 8, 2027 · ~7 min · Notes: [[Breast - Breast ultr
 
 ![[CR p398 fig1.jpg|520]]
 
-Layer? Sign at arrow? Dx? Core biopsy?
+*Axillary US: oval heterogeneous mass partly in the dermis, dermis wrapping its edge (arrow)*
 
 > [!success]- Answer
 > **Epidermal inclusion cyst**
@@ -80,16 +80,6 @@ Layer? Sign at arrow? Dx? Core biopsy?
 - EIC = most common epithelial cyst
 
 ---
-
-## Lookalikes: layers and brightness
-
-| Image | Structure | Discriminator |
-| --- | --- | --- |
-| — | **Premammary zone** | Skin, dermis, fat, few Cooper ligaments |
-| — | **Mammary zone** | Ducts, TDLUs; most disease |
-| — | **Retromammary zone** | Thin fat before pectoralis |
-| — | **Normal breast fat** | Hypoechoic |
-| — | **Bright fat** | Node hilum, lipoma, fat necrosis |
 
 ## Lookalikes: skin cysts and neighbors
 

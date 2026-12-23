@@ -27,7 +27,7 @@ Session 184 of 398 · Mon Aug 30, 2027 · ~10 min · Notes: [[GI - Spleen#6. Inf
 
 ![[CR p167 fig1.jpg|520]]
 
-Describe? Dx? Finding most specific for bacteria? Rx?
+Axial + coronal CT: heterogeneous fluid collection in the medial spleen with gas, irregular thick wall, perisplenic stranding (arrows)
 
 > [!success]- Answer
 > **Pyogenic splenic abscess** (*Staph. aureus*)
@@ -42,7 +42,7 @@ Describe? Dx? Finding most specific for bacteria? Rx?
 
 ![[CR p168 fig1.jpg|520]]
 
-Describe? Dx? Frequency, other findings? Cystic primaries?
+Contrast CT: irregular hypodense mass with wispy heterogeneous enhancement in the inferior anterior spleen (arrows)
 
 > [!success]- Answer
 > **Splenic metastasis**
@@ -59,7 +59,7 @@ Describe? Dx? Frequency, other findings? Cystic primaries?
 
 **Sarcoid**
 - Spleen involved 50–80%; usually **splenomegaly** (± hepatomegaly, nodes)
-- Less often many 1–3 cm hypoenhancing nodules; **dark on all MRI**, best T2 / early post-contrast
+- Less often many 1–3 cm (CTC 1–2 cm) hypoenhancing nodules; **dark on all MRI**, best T2 / early post-contrast
 - Can mimic lymphoma
 - GI trivia: gastric antrum most common GI site
 
@@ -108,7 +108,7 @@ Describe? Dx? Frequency, other findings? Cystic primaries?
 - Breast, lung, ovary, melanoma; ovary/melanoma cystic; calcs → mucinous
 
 > [!tip] Crack the Core
-> Melanoma = classic splenic met primary (CR: breast, lung, ovary, melanoma)
+> Melanoma = classic splenic met primary (CR: breast, lung, ovary, melanoma; Core Review: lung most common overall)
 
 **Angiosarcoma**
 - Rare, very aggressive; ~20% survival at 6 mo
@@ -130,14 +130,6 @@ Describe? Dx? Frequency, other findings? Cystic primaries?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Fungal** | Many tiny foci, immunocompromised |
-| — | **Sarcoid** | Splenomegaly; 1–3 cm nodules dark on all MRI |
-| — | **Histoplasmosis** | Many small calcs |
-| — | **Brucellosis** | Single ≥2 cm calcified, bull's-eye |
-| — | **Hydatid** | Daughter cysts, membrane |
-| — | **Lymphoma** | Splenomegaly/hypoenhancing nodules, nodes, PET hot |
-| — | **Angiosarcoma** | Large heterogeneous, rupture |
-| — | **Metastasis** | Known widespread cancer |
 | ![[CR p166 fig1.jpg\|240]] | **Hemangioma** | Small, T2 bright, enhancing |
 
 *CR 2e p166*

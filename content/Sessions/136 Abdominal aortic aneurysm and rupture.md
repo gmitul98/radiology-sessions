@@ -27,7 +27,7 @@ Session 136 of 398 · Tue Jun 22, 2027 · ~10 min · Notes: [[Vascular - Abdomin
 
 ![[CR p555 fig1.jpg|520]]
 
-Arrows and contents? Size threshold? How to measure? Repair size?
+*Look at: calcified outer wall (arrows), small central opacified channel, crescent of low-density material around it.*
 
 > [!success]- Answer
 > **Infrarenal AAA with extensive mural thrombus**
@@ -42,18 +42,18 @@ Arrows and contents? Size threshold? How to measure? Repair size?
 
 ![[CR p556 fig2.jpg|520]]
 
-Central structure? Arrow and density? Where did blood go? Dx?
+*Look at: large calcified-rim aorta and the high-density fluid to its left (arrow).*
 
 > [!success]- Answer
 > **Ruptured AAA**
 > - Large aneurysm, calcified rim
 > - Arrow: high-density fluid left of aneurysm = fresh blood
 > - **Retroperitoneum** (~80%); peritoneum most of rest; rarely IVC, bowel
-> - RP hematoma = most common sign of actual rupture; CTA: marked periaortic stranding:
+> - RP hematoma = most common sign of actual rupture
 >
 > ![[CR p556 fig1.jpg|520]]
 >
-> *CR 2e p556* · [Radiopaedia](https://radiopaedia.org/cases/31145)
+> *CTA: marked periaortic stranding = another rupture sign. CR 2e p556* · [Radiopaedia](https://radiopaedia.org/cases/31145)
 
 ---
 

@@ -27,7 +27,7 @@ Session 313 of 398 · Tue Mar 7, 2028 · ~12 min · Notes: [[Head & Neck - Mucos
 
 ![[CR p843 fig1.jpg|520]]
 
-Yellow arrow and level? Red arrow? Dx and key fat space?
+Nodular right false cord thickening effacing paraglottic fat plus a right level III node; paraglottic spread = at least T3
 
 > [!success]- Answer
 > **Supraglottic SCC**
@@ -57,11 +57,13 @@ Yellow arrow and level? Red arrow? Dx and key fat space?
 
 - Cartilages: epiglottis, thyroid, cricoid, arytenoids; **cricoid = only complete ring**
 - **Supraglottis:** epiglottis → ventricle (false cords, AE folds, epiglottis, arytenoids)
-- **Glottis:** true cords + anterior/posterior commissures, to 1 cm below
+- **Glottis:** true cords + anterior/posterior commissures, to ~1 cm below the ventricle
 - **Subglottis:** below that → first tracheal ring (cricoid)
 - Axial: fat lateral to airway = false cords; muscle = true cords
 
 ![[CR p842 fig1.jpg|520]]
+
+- Coronal larynx: false cords over paraglottic fat, ventricle between, true cords below; ventricle marks the supraglottic/glottic boundary
 
 *CR 2e p842*
 
@@ -107,7 +109,7 @@ Yellow arrow and level? Red arrow? Dx and key fat space?
 
 ## Laryngocele
 
-- Dilated saccule; high intralaryngeal pressure (trumpet, glassblowing, COPD); air or fluid
+- Dilated saccule, mainly from ball-valve obstruction at its neck (blower/COPD link inconsistent); air or fluid
 - Internal (inside thyrohyoid membrane) vs external (through it)
 
 > [!tip] Crack the Core
@@ -142,9 +144,6 @@ Yellow arrow and level? Red arrow? Dx and key fat space?
 | ![[CTC2 p271 d1 crop.jpg\|240]] | **Laryngocele** | Air sac off supraglottis; internal vs external |
 | ![[CTC1 p178 d1.jpg\|240]] | **Subglottic hemangioma (right)** | Unilateral subglottic narrowing; croup (left) symmetric |
 | ![[CR p844 fig1.jpg\|240]] | **Thyroid cartilage fracture** | Minimally displaced (arrow); hard to see if unossified |
-| — | **Laryngeal SCC** | Enhancing mucosal mass |
-| — | **Chondrosarcoma** | Expansile cricoid mass, popcorn calcification, normal mucosa |
-| — | **Nasopharyngeal lymphoma** | Adenoid mass, younger patient |
 
 *CTC2 pp270–272; CTC1 p178; CR 2e pp842–844*
 

@@ -27,11 +27,10 @@ Session 141 of 398 · Tue Jun 29, 2027 · ~11 min · Notes: [[IR - Arterial inte
 
 ![[CR p609 fig1.jpg|520]]
 
-Collection at arrows and parent artery? How found beforehand? Treatment of choice, last resort?
+Contrast pooling off a left internal iliac branch, early (A) and late (B); selective runs (C, D) show leak
 
 > [!success]- Answer
 > **Postpartum uterine artery pseudoaneurysm**
-> - Pooling on **left uterine artery**, early (A) and late (B); selective runs (C, D): extravasation
 > - Usually found on **US or CT**, weeks after delivery/cesarean/D&C
 > - **Transcatheter embolization** (coils here); ligation alternative; **hysterectomy last resort**
 >

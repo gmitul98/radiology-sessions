@@ -27,7 +27,7 @@ Session 14 of 398 · Thu Dec 24, 2026 · ~12 min · Notes: [[Spine - Intramedull
 
 ![[CR p862 fig1.jpg|520]]
 
-Compartment? Likely tumor at this age? Syndrome?
+Sagittal T2/T1+C: expansile enhancing intramedullary thoracic mass (yellow) with long cord signal change below
 
 > [!success]- Answer
 > **Intramedullary astrocytoma**
@@ -42,7 +42,7 @@ Compartment? Likely tumor at this age? Syndrome?
 
 ![[CR p864 fig2.jpg|520]]
 
-Location in cross-section? Extent, swelling? Dx? What else to check?
+STIR/axial T2: several short peripheral T2-bright cord lesions (arrows), each under half the cross-section
 
 > [!success]- Answer
 > **Multiple sclerosis**

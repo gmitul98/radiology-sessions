@@ -27,7 +27,7 @@ Session 194 of 398 · Tue Sep 14, 2027 · ~10 min · Notes: [[Peds - Pediatric g
 
 ![[CR p1124 fig2.jpg|520]]
 
-RLQ lucencies? Dx? Next findings to seek? Surgical trigger?
+Preemie radiograph: bubbly intramural lucencies in RLQ (pneumatosis); next look for portal venous gas and free air
 
 > [!success]- Answer
 > **NEC with pneumatosis**
@@ -42,7 +42,7 @@ RLQ lucencies? Dx? Next findings to seek? Surgical trigger?
 
 ![[CR p1128 fig2.jpg|520]]
 
-Arrows? Dx? Pressure limit, success? Contraindications?
+Air enema: RLQ soft-tissue mass outlined by air (arrows); reduction succeeds when air floods the small bowel
 
 > [!success]- Answer
 > **Intussusception, air enema reduction** (CR labels this case ileo-ileal)
@@ -53,7 +53,7 @@ Arrows? Dx? Pressure limit, success? Contraindications?
 >
 > ![[CR p1128 fig3.jpg|420]]
 >
-> *CR 2e p1128* · [Radiopaedia](https://radiopaedia.org/cases/ileocolic-intussusception-9)
+> Same mass gone after further air insufflation = reduced · *CR 2e p1128* · [Radiopaedia](https://radiopaedia.org/cases/ileocolic-intussusception-9)
 
 ---
 
@@ -110,7 +110,6 @@ Arrows? Dx? Pressure limit, success? Contraindications?
 
 > [!tip] Crack the Core
 > Air success 80–90% (lower with HSP); perforation ~0.5%; recurrence within 72 h; ≤120 mmHg; tension pneumoperitoneum → needle decompression; air less peritonitis than barium
-
 > [!tip] Crack the Core
 > Not every target is ileocolic: SB–SB <2 cm, self-reduces; ileocolic >2.5 cm
 

@@ -27,7 +27,7 @@ Session 243 of 398 · Mon Nov 22, 2027 · ~10 min · Notes: [[Peds - Pediatric g
 
 ![[CR p1146 fig2.jpg|520]]
 
-Right upper pole (red)? Two ureters (blue, green)? Dx and rule? What at the ureteral end?
+Pyelographic CT: severe hydro of right upper pole (red); its dilated ureter (blue) runs medial to the normal lower-pole ureter (green) → upper pole obstructs
 
 > [!success]- Answer
 > **Duplex right kidney, obstructed upper pole**
@@ -52,7 +52,6 @@ Right upper pole (red)? Two ureters (blue, green)? Dx and rule? What at the uret
 
 > [!tip] Crack the Core
 > Upper pole obstructs, lower refluxes; girl constantly wet with normal voiding → ectopic upper pole ureter below sphincter
-
 > [!tip] Crack the Core
 > Cobra head = contrast-filled ureterocele with thin lucent rim; duplex upper pole; show on early VCUG filling
 

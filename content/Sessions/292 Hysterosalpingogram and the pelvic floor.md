@@ -27,7 +27,7 @@ Session 292 of 398 · Fri Feb 4, 2028 · ~9 min · Notes: [[GU - Female pelvis#3
 
 ![[CTC1 p407 d1.jpg|520]]
 
-Where? Dx? Two associations?
+HSG: tiny nodular contrast outpouchings along the proximal parts of both tubes (arrows)
 
 > [!success]- Answer
 > **Salpingitis isthmica nodosa (SIN)**
@@ -79,7 +79,7 @@ Where? Dx? Two associations?
 - Weakness (age, childbirth) → **prolapse** + **relaxation** (incontinence)
 - Compartments: **anterior** (bladder, urethra); **middle** (vagina, cervix, uterus, adnexa); **posterior** (anus, rectum)
 - Supports: **endopelvic fascia** (anterior + middle), **levator ani** (puborectalis, pubococcygeus, iliococcygeus), **urogenital diaphragm** (lowest)
-- **Dynamic MRI**: sagittal rapid T2 during strain/defecation
+- **Dynamic MRI**: sagittal rapid T2 at rest, Kegel, Valsalva, defecation
 - **PCL**: inferior symphysis → 1st–2nd coccygeal joint
 - **H line** (hiatus): symphysis → back of puborectalis; normal **under 6 cm**
 - **M line** (descent): PCL → back of puborectalis; normal **under 2 cm**
@@ -108,10 +108,7 @@ Where? Dx? Two associations?
 | --- | --- | --- |
 | ![[CR p300 fig1.jpg\|240]] | **Normal** | Smooth triangular cavity, bilateral free spill (arrows) |
 | ![[CTC1 p407 d2 crop.jpg\|240]] | **Synechiae (Asherman)** | Irregular angular linear defects |
-| — | **Hydrosalpinx** | Dilated distal tube, no spill |
-| — | **Peritubal adhesions** | Loculated spill |
 | — | **Polyp/fibroid** | Smooth round fixed defect, early filling |
-| — | **Air bubble** | Round, moves |
 
 *CR 2e p300; CTC1 p407*
 

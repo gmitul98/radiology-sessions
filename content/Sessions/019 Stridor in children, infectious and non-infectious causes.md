@@ -27,9 +27,9 @@ Session 19 of 398 · Mon Jan 4, 2027 · ~11 min · Notes: [[Peds - Pediatric air
 
 ![[CR p1087 fig2.jpg|520]]
 
-Subglottic narrowing symmetric? Dx? Main mimic and discriminator? Syndrome?
+Asymmetric subglottic narrowing: one subglottic shoulder lost (arrow)
 
-> [!success]- Answer
+> [!success]- Subglottic narrowing symmetric? Dx? Main mimic and discriminator? Syndrome?
 > **Subglottic hemangioma**
 > - **Asymmetric**: one subglottic shoulder lost (arrow)
 > - Commonest pediatric subglottic soft-tissue mass; stridor in infancy; favors **left**

@@ -27,7 +27,7 @@ Session 137 of 398 · Wed Jun 23, 2027 · ~9 min · Notes: [[Spine - Extradural 
 
 ![[CR p880 fig1.jpg|520]]
 
-Compartment? Most likely Dx despite signal differing from disc? Sequence to settle it?
+Sagittal T2: extradural mass behind a mid-lumbar body (arrow); a free disc fragment can differ in signal from its parent disc
 
 > [!success]- Answer
 > **Sequestered disc fragment**

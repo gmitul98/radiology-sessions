@@ -27,9 +27,9 @@ Session 104 of 398 · Wed May 5, 2027 · ~11 min · Notes: [[Peds - Pediatric ca
 
 ![[CR p1112 fig1.jpg|520]]
 
-What's missing? Dx? Three components? Device closure?
+Absent atrial septum + large upper ventricular septal gap → open crux
 
-> [!success]- Answer
+> [!success]- What's missing? Dx? Three components? Device closure?
 > **AV septal defect (AV canal, endocardial cushion defect)**
 > - Atrial septum absent + large upper ventricular septal gap → open crux
 > - Most common heart defect in **Down syndrome**; best seen on four-chamber view

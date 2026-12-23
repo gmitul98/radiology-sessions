@@ -23,18 +23,16 @@ Session 309 of 398 · Wed Mar 1, 2028 · ~8 min · Notes: [[Nucs - Kidneys#1. Re
 
 ## Renal radiotracers
 
-- Kidney handling: ~80% tubular secretion, ~20% glomerular filtration
+- Kidney handling: ~80% tubular secretion, ~20% glomerular filtration → **GFR = DTPA; ERPF = MAG3**
 
 | Tracer | Handling | Measures | Best for | Critical organ |
 | --- | --- | --- | --- | --- |
 | **DTPA** | Filtration only; ~20% extraction (= inulin) | **GFR**, perfusion | Normal function | Bladder |
-| **MAG3** | Proximal tubular secretion; ~40–50% per pass | **ERPF** (not GFR) | **Poor function**, obstruction, transplant; commonest renogram agent | Bladder |
+| **MAG3** | Proximal tubular secretion; ~40–50% per pass (CR >50%) | **ERPF** (not GFR) | **Poor function**, obstruction, transplant; commonest renogram agent | Bladder |
 | **DMSA** | Cortical (tubular) binding for hours; no collecting system | Functioning cortex | Peds pyelonephritis, scars; only renal SPECT agent | **Kidney** |
 | Glucoheptonate | Cortical binding + filtration | Cortex + collecting system/bladder | Combined | Bladder |
 
-- GFR number → DTPA; failing/obstructed kidney → MAG3 (higher extraction, better images)
-- Note correction: CR implies MAG3 glomerular extraction; actually tubular secretion, ~40–50%/pass
-
+- Failing/obstructed kidney → **MAG3** (higher extraction, better images)
 > [!tip] Crack the Core
 > DMSA = only renal agent with kidney as critical organ (others bladder); preferred over GH in kids (lower gonadal dose)
 

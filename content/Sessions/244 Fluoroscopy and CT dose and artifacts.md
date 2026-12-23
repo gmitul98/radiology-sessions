@@ -24,7 +24,7 @@ Session 244 of 398 · Tue Nov 23, 2027 · ~9 min · Notes: [[Physics - Physics q
 ## Fluoroscopy
 
 - Continuous fluoro ~1–5 mA (typ. 3 mA); ~0.01 µGy/frame at detector (~500× fewer photons than CXR)
-- Entrance air kerma limit: **100 mGy/min**; high-level mode (audible/visual alarm) **200 mGy/min** (CR rounding; FDA exact 88 / 176)
+- Entrance air kerma limit: **100 mGy/min** (10 R/min); high-level mode (audible/visual alarm) **200 mGy/min**
 - Typical skin dose 10–30 mGy/min; at high-level max → **2 Gy erythema in ~10 min**; large patients highest risk
 - **Electronic magnification**: halve FOV → image 4× dimmer → AEC raises skin dose ~4×; 10 → 7 cm ≈ 2×
 
@@ -58,7 +58,6 @@ Session 244 of 398 · Tue Nov 23, 2027 · ~9 min · Notes: [[Physics - Physics q
 
 - Pitch under 1 → overlap, more dose; over 1 → gaps, less dose
 - k (CR): head 0.0023, neck 0.0054, chest 0.019, abdomen/pelvis 0.017, legs 0.0008
-- Other tables (AAPM 96): chest 0.014, abdomen/pelvis 0.015
 - Example: DLP 900 × 0.017 ≈ 15 mSv
 - ACR CTDIvol reference: adult head 75, adult abdomen 25, peds abdomen 20 mGy
 

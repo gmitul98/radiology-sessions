@@ -27,9 +27,9 @@ Session 131 of 398 · Mon Jun 14, 2027 · ~13 min · Notes: [[Neuro - Subarachno
 
 ![[CR p685 fig1.jpg|520]]
 
-Location? What and why? Vs berry aneurysm? Negative CTA/MRA enough?
+Small irregular outpouching on a distal branch in the left Sylvian fissure (arrows); peripheral, not circle of Willis
 
-> [!success]- Answer
+> [!success]- Location? What and why? Vs berry aneurysm? Negative CTA/MRA enough?
 > **Mycotic aneurysm, distal left MCA (M2) branch**
 > - Small irregular outpouching, left Sylvian fissure (arrows); peripheral, not circle of Willis
 > - Septic emboli (usually bacterial endocarditis); FLAIR: adjacent medial temporal edema → cerebritis
@@ -42,9 +42,9 @@ Location? What and why? Vs berry aneurysm? Negative CTA/MRA enough?
 
 ![[CR p683 fig1.jpg|520]]
 
-Yellow arrow? Red arrow vessel? Type and segment? Shape features for treatment? Size class of 2 cm?
+Yellow: round sac pointing up; red: ophthalmic artery arising just below it
 
-> [!success]- Answer
+> [!success]- Yellow arrow? Red arrow vessel? Type and segment? Shape features for treatment? Size class of 2 cm?
 > **Saccular aneurysm, ophthalmic artery origin (paraclinoid ICA)**
 > - Yellow: round sac pointing up; red: ophthalmic artery
 > - Paraclinoid = usually just past dural ring → intradural → can cause SAH
@@ -60,8 +60,7 @@ Yellow arrow? Red arrow vessel? Type and segment? Shape features for treatment? 
 **Perimesencephalic SAH**
 - Probably **venous**; thunderclap headache; excellent prognosis (some mild–moderate vasospasm)
 - Blood centered **in front of brainstem**: interpeduncular/prepontine cistern
-- May extend: suprasellar, crural, ambient, quadrigeminal cisterns, cisterna magna; little in medial Sylvian/anterior interhemispheric fissures, ventricles
-- Not filling lateral Sylvian or interhemispheric fissures
+- May extend to adjacent basal cisterns; **not** lateral Sylvian or whole anterior interhemispheric fissure
 - Workup: CTA alone or one catheter angiogram, no follow-up
 
 ![[CTC2 p224 d1.jpg|520]]
@@ -78,7 +77,7 @@ Yellow arrow? Red arrow vessel? Type and segment? Shape features for treatment? 
 | Outcome | High morbidity | Excellent |
 | Workup | Angiography, treat | One negative CTA/angiogram |
 
-**RCVS**: thunderclap headache, nonaneurysmal SAH + ischemia, prolonged but reversible arterial narrowing
+**RCVS**: thunderclap headache, small convexity SAH ± ischemia; multifocal narrowing reverses within ~3 mo (postpartum, vasoactive drugs)
 
 ---
 
@@ -152,18 +151,11 @@ Yellow arrow? Red arrow vessel? Type and segment? Shape features for treatment? 
 | ![[CR p683 fig2.jpg\|240]] | **Saccular** | Round sac + neck at branch point (3D, Case 2) |
 | ![[CTC2 p230 d1.jpg\|240]] | **Fusiform / dolichoectasia** | Spindle, no neck, vertebrobasilar |
 | ![[CR p685 fig1.jpg\|240]] | **Mycotic** | Distal MCA, irregular, endocarditis |
-| — | **Traumatic pseudoaneurysm** | Distal, near fracture/stab; proximal narrowing; hematoma |
-| — | **Blister** | Broad-based, non-branch, supraclinoid ICA |
-| — | **Pedicle** | AVM feeder |
-| — | **Infundibulum** | ≤3 mm funnel, P-comm from apex |
-
 ## Lookalikes: blood in front of brainstem
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| ![[CR p682 fig1.jpg\|240]] | **Perimesencephalic SAH** | Prepontine only (arrow); membrane of Liliequist blocks upward spread; 2 negative angiograms |
-| — | **Basilar tip aneurysm** | Interpeduncular → widespread |
-
+| ![[CR p682 fig1.jpg\|240]] | **Perimesencephalic SAH** | Prepontine only (arrow); membrane of Liliequist blocks upward spread; one negative CTA/angiogram suffices |
 *CR 2e pp682–685; CTC2 p230*
 
 ---

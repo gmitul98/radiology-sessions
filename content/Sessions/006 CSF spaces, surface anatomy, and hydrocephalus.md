@@ -53,6 +53,8 @@ Session 6 of 398 · Mon Dec 14, 2026 · ~11 min · Notes: [[Neuro - Neuroimaging
 
 ![[CTC2 p133 d1.jpg|520]]
 
+- CSF route: lateral ventricles → Monro → 3rd → aqueduct → 4th → Magendie/Luschka → cisterns → arachnoid granulations
+
 *CTC2 p133*
 
 > [!tip] Crack the Core

@@ -27,7 +27,7 @@ Session 261 of 398 · Mon Dec 20, 2027 · ~9 min · Notes: [[GI - Stomach#3. Gas
 
 ![[CR p187 fig1.jpg|520]]
 
-What is in the chest? GD junction vs GEJ level? Dx and type? Volvulus vs rotation?
+Axial + coronal CT: distal stomach in the chest (yellow); gastroduodenal junction (red) sits higher than the GE junction (blue)
 
 > [!success]- Answer
 > **Mesenteroaxial gastric volvulus**
@@ -42,7 +42,7 @@ What is in the chest? GD junction vs GEJ level? Dx and type? Volvulus vs rotatio
 
 ![[CR p187 fig2.jpg|520]]
 
-Fold abnormality? Smooth or nodular? Dx and common infectious cause?
+Double-contrast barium: thickened gastric folds (arrows); judge smooth vs nodular
 
 > [!success]- Answer
 > **Gastritis, thickened folds**
@@ -112,10 +112,7 @@ Fold abnormality? Smooth or nodular? Dx and common infectious cause?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Organoaxial volvulus** | Long-axis twist; antrum below GEJ |
-| — | **Mesenteroaxial volvulus** | Short-axis twist; antrum above GEJ |
 | ![[CTC1 p275 d3.jpg\|240]] | **Gastric diverticulum** | Posterior fundus pouch (arrow) at left adrenal site; gas/contrast |
-| — | **Left adrenal mass** | Separate normal adrenal not seen |
 
 *CTC1 p275*
 
@@ -123,11 +120,7 @@ Fold abnormality? Smooth or nodular? Dx and common infectious cause?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Ménétrier** | Proximal giant folds, antrum spared, low albumin |
-| — | **Zollinger-Ellison** | Post-bulbar/multiple ulcers; secretin ↑ gastrin |
-| — | **Eosinophilic gastritis** | Stomach + small bowel, atopy |
 | ![[CTC1 p275 d1.jpg\|240]] | **Ram's horn antrum** | Narrow conical antrum (right) vs normal (left) |
-| — | **Gastric varices** | Isolated → splenic vein thrombosis |
 
 *CTC1 p275*
 

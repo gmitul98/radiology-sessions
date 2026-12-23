@@ -27,9 +27,9 @@ Session 383 of 398 · Wed Jun 14, 2028 · ~9 min · Notes: [[OB - Second and thi
 
 ![[CR p365 fig1.jpg|520]]
 
-Hand? Trisomy? Other findings?
+Hand held clenched with overlapping fingers, never opens
 
-> [!success]- Answer
+> [!success]- Hand? Trisomy? Other findings?
 > **Trisomy 18 (Edwards)**
 > - Clenched fist, overlapping fingers, never opens
 > - IUGR + polyhydramnios
@@ -53,7 +53,7 @@ Hand? Trisomy? Other findings?
 | Limbs | Short femur/humerus, clinodactyly, sandal gap | Clenched hands, rocker-bottom feet | Polydactyly | — |
 | Growth | Usually normal | IUGR + polyhydramnios | IUGR | Hydrops |
 
-- **T21**: nuchal fold ≥6 mm (15–21 wk) = most sensitive and specific marker; NT (11–14 wk) less specific; hypoplastic 5th middle phalanx
+- **T21**: nuchal fold ≥6 mm (16–20 wk) = most sensitive and specific marker; NT (11–14 wk) less specific; hypoplastic 5th middle phalanx
 - **T18**: strawberry skull = frontal bones bowed in, point forward
 
 > [!tip] Crack the Core

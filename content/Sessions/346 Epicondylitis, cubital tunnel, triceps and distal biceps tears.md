@@ -27,11 +27,10 @@ Session 346 of 398 · Fri Apr 21, 2028 · ~8 min · Notes: [[MSK - Elbow and for
 
 ![[CR p1069 fig4.jpg|520]]
 
-Tendon, normal attachment? Partial or complete, retracted? Other torn structure? Nerve?
+Sagittal FS PD: distal biceps no longer reaches the radial tuberosity; stump retracted (arrows)
 
 > [!success]- Answer
 > **Complete distal biceps tear, retracted**
-> - Distal biceps torn from **radial tuberosity** (arrows)
 > - Full-thickness; retracted proximal to lacertus fibrosus
 > - Axial T2: retracted stump (arrows)
 >

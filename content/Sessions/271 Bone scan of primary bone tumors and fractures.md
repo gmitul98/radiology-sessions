@@ -27,9 +27,9 @@ Session 271 of 398 · Wed Jan 5, 2028 · ~8 min · Notes: [[Nucs - Musculoskelet
 
 ![[CR p473 fig1.jpg|520]]
 
-Uptake pattern? CT at yellow arrow? Sign, Dx, differential?
+Intense focus (yellow) at lateral femoral head/neck junction inside milder regional uptake (red)
 
-> [!success]- Answer
+> [!success]- Uptake pattern? CT at yellow arrow? Sign, Dx, differential?
 > **Osteoid osteoma**
 > - Intense focus (yellow) at lateral head/neck junction inside milder regional uptake (red)
 > - CT: lucent **nidus** with sclerotic rim
@@ -41,9 +41,9 @@ Uptake pattern? CT at yellow arrow? Sign, Dx, differential?
 
 ![[CR p474 fig2.jpg|520]]
 
-Shape of sacral uptake? Sign? Dx, fatigue or insufficiency?
+H-shaped (butterfly) sacral uptake
 
-> [!success]- Answer
+> [!success]- Shape of sacral uptake? Sign? Dx, fatigue or insufficiency?
 > **Sacral insufficiency fracture**
 > - **H-shaped (butterfly)** sacral uptake
 > - **Honda sign**
@@ -96,21 +96,12 @@ Shape of sacral uptake? Sign? Dx, fatigue or insufficiency?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p473 fig1.jpg\|240]] | **Osteoid osteoma** | Double density |
-| — | **Osteosarcoma** | Whole-limb hyperemia; hot lung mets |
-| — | **Ewing** | 3-phase hot |
-| — | **Donut lesions** | AVN, ABC, SBC, GCT, telangiectatic OS |
-| — | **Fibrous dysplasia** | Hot mandible, Paget-like leg |
-
 ## Lookalikes: linear and focal uptake
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p474 fig1.jpg\|240]] | **Shin splints** | Long linear anterior tibial cortex (arrow); flow/pool normal; knees degenerative |
-| — | **Tibial stress fracture** | Short fusiform; 3-phase hot |
 | ![[CR p474 fig2.jpg\|240]] | **Sacral insufficiency fracture** | Honda sign |
-| — | **Toddler's fracture** | New walker, normal films |
-| — | **"SONK"** | Medial femoral condyle, elderly |
-
 *CR 2e pp473–474*
 
 ---

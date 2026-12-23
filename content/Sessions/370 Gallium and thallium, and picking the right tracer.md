@@ -27,9 +27,9 @@ Session 370 of 398 · Thu May 25, 2028 · ~9 min · Notes: [[Nucs - Whole-body i
 
 ![[CR p484 fig1 crop.jpg|520]]
 
-CT finding (arrow)? Uptake? Dx; modern test?
+CT: mesenteric mass with coarse calcification (arrow)
 
-> [!success]- Answer
+> [!success]- CT finding (arrow)? Uptake? Dx; modern test?
 > **Metastatic carcinoid (NET), mesentery**
 > - Mesenteric mass with coarse calcification
 > - Uptake localizes to the mass; other foci = bowel
@@ -45,8 +45,7 @@ CT finding (arrow)? Uptake? Dx; modern test?
 - Cyclotron, electron capture, T½ **78 h**; gammas ~90, 190, 300, 390 keV
 - Iron analog → binds **transferrin** → infection, inflammation, tumor; nonspecific
 - Normal: nasopharynx, lacrimal, salivary, liver, colon, marrow (faint lungs early)
-- Bowel, liver activity limit abdomen
-- **Kidneys after 24 h = never normal** (renal disease, obstruction)
+- **Kidneys after 24 h = never normal** (renal disease, obstruction; CTC: may stay faint to 72 h)
 - **Diffuse lung uptake** abnormal: PCP, IPF, sarcoid, lymphangitic, miliary TB, fungal
 - Mostly replaced by FDG; still first line: **vertebral osteomyelitis/discitis**
 
@@ -123,11 +122,6 @@ CT finding (arrow)? Uptake? Dx; modern test?
 | Image | Finding | Discriminator |
 | --- | --- | --- |
 | ![[CR p482 fig1.jpg\|240]] | **Normal** | Colon, salivary bright; liver, marrow moderate |
-| — | **Kidneys after 24 h** | Abnormal |
-| — | **Diffuse lungs** | PCP, IPF, sarcoid, lymphangitic, miliary TB, fungal |
-| — | **Panda** | Sarcoid, Sjögren, irradiated lymphoma, AIDS |
-| — | **Lambda** | Bilateral hila + right paratracheal |
-
 ## Lookalikes: which test
 
 | Problem | Test |

@@ -27,7 +27,7 @@ Session 276 of 398 · Wed Jan 12, 2028 · ~11 min · Notes: [[MSK - Hip#6. Avasc
 
 ![[CR p1040 fig2.jpg|520]]
 
-Signal shape in each head? Dx? Left side difference? What to report?
+**Serpiginous** subchondral low-signal lines, both heads (yellow)
 
 > [!success]- Answer
 > **Bilateral femoral head AVN**
@@ -46,7 +46,7 @@ Signal shape in each head? Dx? Left side difference? What to report?
 
 ![[CR p1042 fig2.jpg|520]]
 
-Abnormal contour? Type? Measurement and threshold? What to look for next?
+Bony convexity at **head–neck junction** (arrow)
 
 > [!success]- Answer
 > **Cam-type FAI morphology**
@@ -64,7 +64,6 @@ Abnormal contour? Type? Measurement and threshold? What to look for next?
 
 ## Avascular necrosis
 
-- Focal ischemia of epiphysis/subchondral bone → collapse → secondary OA
 - Femoral head supply: **medial femoral circumflex** along neck → precarious
 - **Traumatic:** intracapsular femoral neck fracture; transient subluxation (athletes)
 - **Systemic (bilateral):** sickle cell, Gaucher, steroids, alcohol, transplant immunosuppression
@@ -85,7 +84,7 @@ Abnormal contour? Type? Measurement and threshold? What to look for next?
 ## Transient bone marrow edema
 
 - **Transient osteoporosis of the hip**; diagnosis of exclusion
-- Young–middle-aged; severe pain; self-limited (months); **men** more common; first described 3rd-trimester women
+- Young–middle-aged; severe pain; self-limited (months); **men** more common
 - Film: femoral head **osteopenia**, no arthritis
 - MRI: **diffuse whole-head edema**, no line
 - Exclude subchondral fracture line, small AVN focus
@@ -132,9 +131,6 @@ Abnormal contour? Type? Measurement and threshold? What to look for next?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p1040 fig1.jpg\|240]] | **Early AVN (film)** | Patchy sclerosis; left plate irregular |
-| — | **AVN (T2)** | Double line |
-| — | **TBME** | Lucent head; diffuse edema; no line |
-| — | **Subchondral insufficiency fracture** | Line parallel to plate |
 
 ## Lookalikes: FAI
 
@@ -143,8 +139,6 @@ Abnormal contour? Type? Measurement and threshold? What to look for next?
 | ![[CR p1042 fig1 crop.jpg\|240]] | **FAI types** | Normal; cam (yellow); pincer (purple); mixed |
 | ![[CR p1043 fig2.jpg\|240]] | **Pincer (crossover)** | Anterior rim crosses posterior rim (arrow) |
 | ![[CTC2 p46 d1 crop.jpg\|240]] | **Overcoverage signs** | Crossover; coxa profunda; protrusio; ischial spine |
-| — | **Synovial herniation pit** | Anterosuperior neck lucency |
-| — | **Os acetabuli** | Unfused rim ossicle |
 
 *CR 2e pp1040–1043; CTC2 p46*
 

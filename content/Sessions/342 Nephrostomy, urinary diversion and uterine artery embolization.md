@@ -27,11 +27,10 @@ Session 342 of 398 · Mon Apr 17, 2028 · ~10 min · Notes: [[IR - Genitourinary
 
 ![[CR p644 fig3.jpg|520]]
 
-Coiled vessels, origin? Indication, agent? One side or both? End point?
+Flush pelvic DSA: bilateral hypertrophied corkscrew arteries from the anterior internal iliac divisions, right > left
 
 > [!success]- Answer
 > **Fibroid uterus, pre-UAE**
-> - Bilateral hypertrophied corkscrew uterine arteries, right more than left (arrow); anterior division internal iliac
 > - Fibroids → **particles** (~500–900 µm; tris-acryl microspheres, PVA); not coils/glue
 > - Always **both** sides (else collateral recruitment)
 > - End point: **near-stasis**

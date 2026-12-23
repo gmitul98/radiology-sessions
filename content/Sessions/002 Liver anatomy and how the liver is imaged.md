@@ -93,7 +93,7 @@ Session 2 of 398 · Tue Dec 8, 2026 · ~10 min · Notes: [[GI - Liver#1. Liver a
 | Agent | Key points |
 | --- | --- |
 | **Gadobutrol (Gadavist), Gd-DTPA (Magnevist)** | Extracellular; like CT iodine; ~90% renal; routine multiphase |
-| **Gadoxetate (Eovist)** | Extracellular + hepatocyte; ~50% biliary/50% renal; HBP ~20 min |
+| **Gadoxetate (Eovist)** | Extracellular + hepatocyte; ~50% biliary (CTC ~55%)/rest renal; HBP ~20 min |
 | **Gadobenate (MultiHance)** | Mostly extracellular; ~5% biliary → biliary images need ≥1 h delay |
 | **Iron oxide** | Kupffer cell uptake → liver/spleen dark on T2; HCC adjunct |
 
@@ -109,9 +109,7 @@ Session 2 of 398 · Tue Dec 8, 2026 · ~10 min · Notes: [[GI - Liver#1. Liver a
 
 | Image | Landmark | Separates |
 | --- | --- | --- |
-| — | **RHV** | Right anterior (8/5) vs right posterior (7/6) |
 | ![[CTC1 p304 d2.jpg\|240]] | **MHV / Cantlie's line** | Functional right (5–8) vs left (2–4); IVC → mid GB fossa |
-| — | **LHV / falciform / lig. teres** | Seg 4 vs 2/3 |
 | ![[CR p96 fig1.jpg\|240]] | **Portal vein level** | Superior (4a, 2) vs inferior (4b, 3) |
 | — | **Caudate (1)** | Direct IVC drainage + bilateral portal supply → spared/enlarged in cirrhosis, Budd-Chiari |
 

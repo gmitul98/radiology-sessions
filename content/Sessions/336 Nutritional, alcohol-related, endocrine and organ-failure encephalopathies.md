@@ -27,9 +27,9 @@ Session 336 of 398 · Fri Apr 7, 2028 · ~11 min · Notes: [[Neuro - Toxic and m
 
 ![[CR p738 fig1.jpg|520]]
 
-Structures at arrows? Dx, deficiency? Other sites, contrast finding? Untreated outcome?
+Symmetric FLAIR signal in mammillary bodies and periaqueductal gray (arrows)
 
-> [!success]- Answer
+> [!success]- Structures at arrows? Dx, deficiency? Other sites, contrast finding? Untreated outcome?
 > **Wernicke encephalopathy**
 > - Mammillary bodies + periaqueductal gray, symmetric
 > - Thiamine (B1) deficiency; alcohol, bariatric surgery, hyperemesis, eating disorders
@@ -42,9 +42,9 @@ Structures at arrows? Dx, deficiency? Other sites, contrast finding? Untreated o
 
 ![[CR p741 fig3.jpg|520]]
 
-Signal location, spared part? Dx, cause? Other sites? Earliest sign?
+Central pons T2 bright; peripheral rim spared
 
-> [!success]- Answer
+> [!success]- Signal location, spared part? Dx, cause? Other sites? Earliest sign?
 > **Osmotic demyelination (CPM)**
 > - Central pons T2 bright; peripheral rim spared
 > - Too-fast hyponatremia correction
@@ -94,11 +94,9 @@ Signal location, spared part? Dx, cause? Other sites? Earliest sign?
 > Order: body → genu → splenium; sagittal **sandwich sign** (central fibers, dorsal/ventral layers spared); chronic = thin callosum, genu/splenium cysts
 
 **Other alcohol effects**
-- Atrophy, esp. cerebellar vermis
-- Methanol: see poisons
-
+- Atrophy, esp. **cerebellar vermis**
 > [!tip] Crack the Core
-> Callosal lesions: Marchiafava-Bignami, metronidazole/transient splenial lesions; non-toxic = tumefactive MS, lymphoma, GBM, PML, DAI
+> Callosal lesions: Marchiafava-Bignami, transient splenial lesions (drugs incl. metronidazole, seizure meds); non-toxic = tumefactive MS, lymphoma, GBM, PML, DAI
 
 ---
 
@@ -148,7 +146,6 @@ Signal location, spared part? Dx, cause? Other sites? Earliest sign?
 | ![[CR p739 fig1 crop.jpg\|240]] | **Chronic liver disease** | Bilateral T1-bright GP; normal CT; no blooming |
 | — | **Diabetic striatopathy** | Unilateral striatum, CT dense; hemichorea |
 | — | **Parathyroid / Fahr** | Coarse Ca incl. dentate; blooms |
-| — | **Hemorrhage** | Usually unilateral; dense, blooms |
 | — | **TPN / Wilson** | T1-bright GP; Mn / Cu |
 
 ## Lookalikes: alcohol and nutrition
@@ -158,8 +155,6 @@ Signal location, spared part? Dx, cause? Other sites? Earliest sign?
 | ![[CR p738 fig2.jpg\|240]] | **Wernicke** | Medial thalami, mammillary bodies, PAG |
 | ![[CR p741 fig3.jpg\|240]] | **Osmotic demyelination** | Central pons, rim spared |
 | ![[CR p742 fig1.jpg\|240]] | **Marchiafava-Bignami** | Corpus callosum |
-| — | **Chronic alcohol** | Vermian atrophy |
-
 *CR 2e pp738–742*
 
 ---

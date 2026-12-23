@@ -27,7 +27,7 @@ Session 378 of 398 · Wed Jun 7, 2028 · ~9 min · Notes: [[Thoracic - Pleura#1.
 
 ![[CR p93 fig1.jpg|520]]
 
-Left pleura? Malignant features? Dx, exposure? Best test for invasion?
+*Look at: nodular circumferential left pleural thickening incl. medial pleura (arrows); lower chest wall (right image).*
 
 > [!success]- Answer
 > **Malignant pleural mesothelioma**
@@ -42,7 +42,7 @@ Left pleura? Malignant features? Dx, exposure? Best test for invasion?
 
 ![[CR p94 fig2.jpg|520]]
 
-Origin? Benign tumor? Paraneoplastic associations? Sign of a stalk?
+*Look at: smooth pleural-based mass with broad pleural attachment (arrow).*
 
 > [!success]- Answer
 > **Solitary fibrous tumor of the pleura**
@@ -60,7 +60,6 @@ Origin? Benign tumor? Paraneoplastic associations? Sign of a stalk?
 
 - **Mets** = commonest pleural malignancy: lung, breast, GI/GU adenocarcinoma, invasive thymoma (drop mets)
 - Malignant effusion: nodular thickening; large/recurrent unexplained effusion; mediastinal pleural thickening
-- Recurrent unexplained effusion suspicious even without nodules
 - **Split pleura sign** = empyema (rarely complicates lung cancer)
 - **Myeloma/plasmacytoma**: rib/spine lesion with extrapleural mass → pleura
 
@@ -75,7 +74,7 @@ Origin? Benign tumor? Paraneoplastic associations? Sign of a stalk?
 
 ![[CR p93 fig2.jpg|520]]
 
-- MRI: circumferential nodular left pleural thickening (axial, coronal)
+*Mesothelioma on MRI: circumferential nodular left pleural thickening, best for chest wall/diaphragm invasion.*
 
 *CR 2e p93*
 
@@ -125,11 +124,6 @@ Origin? Benign tumor? Paraneoplastic associations? Sign of a stalk?
 | ![[CR p92 fig1.jpg\|240]] | **Chest wall/pleural met** | Heterogeneous mass invading left chest wall (breast primary) |
 | ![[CTC1 p100 d1.jpg\|240]] | **Mesothelioma rind** | Circumferential incl. medial (grey), fissure (white) |
 | ![[CR p94 fig1.jpg\|240]] | **SFT (topogram)** | Sharp medial, indistinct lateral edge |
-| — | **Myeloma/plasmacytoma** | Underlying rib/vertebral destruction |
-| — | **Invasive thymoma** | Pleural nodules + anterior mediastinal mass |
-| — | **Lipoma** | Pure fat, intact ribs |
-| — | **Extrapleural fat** | Symmetric |
-| — | **Plaques** | Thin, calcified, spare CP angles |
 
 *CR 2e pp92, 94 · CTC1 p100*
 

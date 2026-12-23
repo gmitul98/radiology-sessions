@@ -27,7 +27,7 @@ Session 201 of 398 · Thu Sep 23, 2027 · ~10 min · Notes: [[Thoracic - Pulmona
 
 ![[CR p49 fig2.jpg|520]]
 
-Clot position? Lung and main PA? Dx, WHO group? Other test, treatment?
+*Look at: eccentric calcified clot on the right PA wall (blue), enlarged trunk (red), patchy lung density (green).*
 
 > [!success]- Answer
 > **CTEPH**
@@ -50,9 +50,7 @@ Clot position? Lung and main PA? Dx, WHO group? Other test, treatment?
 
 ![[CR p46 fig1.jpg|520]]
 
-- Near-occlusive right main PA clot to bifurcation
-
-*CR 2e p46*
+*Acute PE: near-occlusive central filling defect in the right main PA. CR 2e p46*
 
 **Right heart strain** (predicts death)
 - **RV:LV ≥1** (best CT sign); septum bows left; IVC/hepatic reflux (least reliable)
@@ -104,9 +102,7 @@ Clot position? Lung and main PA? Dx, WHO group? Other test, treatment?
 
 ![[CR p50 fig1.jpg|520]]
 
-- Normal (left) vs PH (right): dilated central arteries with abrupt cutoff, irregular lumen, eccentric thrombus, webs, mosaic perfusion
-
-*CR 2e p50*
+*Normal (left) vs CTEPH (right): dilated central PAs, abrupt cutoffs, eccentric clot, webs, mosaic perfusion. CR 2e p50*
 
 ---
 
@@ -136,11 +132,6 @@ Clot position? Lung and main PA? Dx, WHO group? Other test, treatment?
 | --- | --- | --- |
 | ![[CR p46 fig1.jpg\|240]] | **Acute PE** | Central near-occlusive defect |
 | ![[CR p49 fig1.jpg\|240]] | **Chronic PE web** | Band across subsegmental branch |
-| — | **CTEPH** | Chronic clot + big PA + thick RV |
-| — | **Resolving acute PE** | Eccentric clot/web; compare priors |
-| — | **Transient interruption** | Dense SVC/aorta, dark PAs |
-| — | **Mucus bronchus / hilar node** | Beside artery, not in lumen |
-| — | **Unopacified vein** | Traces to LA |
 
 *CR 2e pp46, 49*
 

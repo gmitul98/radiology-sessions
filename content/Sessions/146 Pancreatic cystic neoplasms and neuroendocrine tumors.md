@@ -27,7 +27,7 @@ Session 146 of 398 · Wed Jul 7, 2027 · ~10 min · Notes: [[GI - Pancreas#7. Cy
 
 ![[CR p158 fig1.jpg|520]]
 
-Main duct? Which cystic tumor communicates with duct? Main vs branch, why? High-risk duct size?
+Axial + coronal T2: atrophic pancreas with a diffusely dilated main duct (arrows)
 
 > [!success]- Answer
 > **Main duct IPMN**
@@ -87,10 +87,11 @@ Main duct? Which cystic tumor communicates with duct? Main vs branch, why? High-
 
 ![[CR p160 fig1.jpg|520]]
 
+Triangle on CT: CBD–cystic duct junction, D2–D3 junction, pancreatic neck–body junction
+
 ![[CTC1 p344 d2.jpg|520]]
 
-- ~90% of gastrinomas inside (*CR 2e p160; CTC1 p344*)
-- Superior: cystic duct–CBD junction; inferior: D2–D3; medial: pancreatic neck/body
+- ~90% of gastrinomas inside (*CR 2e p160; CTC1 p344*). Superior: cystic duct–CBD junction; inferior: D2–D3 junction; medial: neck–body junction
 
 > [!tip] Crack the Core
 > Jejunal ulcer = Zollinger-Ellison. Gastrinoma = most common functioning tumor in MEN1 (multiple, duodenal)
@@ -106,7 +107,6 @@ Main duct? Which cystic tumor communicates with duct? Main vs branch, why? High-
 | ![[CTC1 p342 d2.jpg\|240]] | **IPMN** | Duct communication; main duct dilated vs side-branch cyst |
 | ![[CR p157 fig2.jpg\|240]] | **Serous cystadenoma** | Many tiny cysts, central stellate calc (yellow), thin septa on T2 (red); head; benign |
 | ![[CR p157 fig1.jpg\|240]] | **MCN** | Cystic tail mass, peripheral calc (arrow); middle-aged woman; resect |
-| — | **Pseudocyst** | Pancreatitis; fibrous wall, no epithelium; >4 wk; no necrosis |
 
 ## Lookalikes: functioning tumors
 

@@ -27,7 +27,7 @@ Session 20 of 398 · Tue Jan 5, 2027 · ~11 min · Notes: [[Head & Neck - Parana
 
 ![[CR p757 fig1.jpg|520]]
 
-Opacified sinuses? Yellow and red arrows? Source?
+Opacified maxillary sinuses with caries and a periapical lucency in an upper tooth; look at the teeth under the sinus
 
 > [!success]- Answer
 > **Odontogenic sinusitis**
@@ -41,7 +41,7 @@ Opacified sinuses? Yellow and red arrows? Source?
 
 ![[CR p758 fig2.jpg|520]]
 
-Extent? Content (arrows)? Dx; emergency?
+Pansinus opacification with curvilinear hyperdense contents and thinned ethmoid walls; dense on CT, dark on T2
 
 > [!success]- Answer
 > **Allergic fungal rhinosinusitis**
@@ -89,7 +89,7 @@ Extent? Content (arrows)? Dx; emergency?
 | | Allergic fungal | Fungus ball | Acute invasive |
 | --- | --- | --- | --- |
 | Patient | Atopic, asthma | Immunocompetent | Immunocompromised, diabetic |
-| Sinuses | Multiple, bilateral | One (maxillary) | Usually unilateral |
+| Sinuses | Multiple, bilateral | One (maxillary) | Usually unilateral (CTC: multiple) |
 | CT | Hyperdense | Hyperdense, calcified | Not hyperdense |
 | Bone | Expansion, pressure erosion | ± erosion | May be intact |
 | Urgency | Elective | Elective | Emergency |

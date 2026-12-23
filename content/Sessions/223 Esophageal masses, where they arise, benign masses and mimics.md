@@ -27,7 +27,7 @@ Session 223 of 398 · Mon Oct 25, 2027 · ~8 min · Notes: [[GI - Esophagus#5. M
 
 ![[CR p178 fig1.jpg|520]]
 
-Barium (red arrow)? CT? Dx, type? Fluoroscopic proof it's not tumor?
+Barium: smooth oblique impression on the distal esophagus (red); CT: tortuous enhancing paraesophageal vessels, nodular liver, ascites
 
 > [!success]- Answer
 > **Uphill esophageal varices (portal hypertension)**
@@ -56,7 +56,7 @@ Barium (red arrow)? CT? Dx, type? Fluoroscopic proof it's not tumor?
 ## Benign masses and mimics
 
 - **Leiomyoma:** most common submucosal tumor; smooth round defect
-- **GIST:** rare in esophagus (stomach: GIST more common than leiomyoma)
+- **GIST:** rare here; esophagus is the only GI site where leiomyoma > GIST
 - **Adenoma:** mucosal; malignant potential; Barrett's; usually under 1.5 cm
 - **Fibrovascular polyp:** pedunculated, fatty; cervical esophagus; regurgitated into mouth; **fat on CT** diagnostic; no malignant potential
 - **Inflammatory polyp:** enlarged gastric fold into distal esophagus; reflux; must connect to gastric fold
@@ -98,10 +98,6 @@ Barium (red arrow)? CT? Dx, type? Fluoroscopic proof it's not tumor?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p270 d1.jpg\|240]] | **Varices** | Serpentine filling defects; scalloped contour |
-| — | **Fibrovascular polyp** | Long pedunculated cervical mass; fat on CT |
-| — | **Inflammatory polyp** | Distal; continuous with gastric fold |
-| — | **Duplication cyst** | Water density, posterior mediastinum |
-| — | **Food/foreign body** | Bones cervical; meat GEJ |
 
 *CR 2e pp173–184; CTC1 p270*
 

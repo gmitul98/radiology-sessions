@@ -27,16 +27,15 @@ Session 217 of 398 · Fri Oct 15, 2027 · ~10 min · Notes: [[MSK - Foot and ank
 
 ![[CR p1003 fig1.jpg|520]]
 
-Continuous line? Dx and facet? Associated sign? Confirmation?
+Lateral ankle: continuous C-shaped line from talar dome to sustentaculum tali (arrows)
 
 > [!success]- Answer
 > **Talocalcaneal coalition**
-> - **C sign** (arrows): medial talus fused to sustentaculum tali
-> - Middle subtalar facet
-> - Also: **talar beak** (~25%)
-> - Confirm: **CT/MRI**; coronal CT: fibrous coalition, sclerosis, subchondral cysts at middle facet
+> - Also: **talar beak**
+> - Confirm: **CT/MRI**
 >
 > ![[CR p1003 fig2.jpg|420]]
+> - Coronal CT: fibrous middle-facet coalition with sclerosis, subchondral cysts (red)
 >
 > *CR 2e p1003* · [Radiopaedia](https://radiopaedia.org/cases/talocalcaneal-coalition-7)
 
@@ -116,7 +115,6 @@ Continuous line? Dx and facet? Associated sign? Confirmation?
 | ![[CR p1002 fig4.jpg\|240]] | **Talar OCL, radiograph** | Mortise: subtle lateral dome lucency (arrow) |
 | ![[CR p1002 fig3.jpg\|240]] | **Unstable OCL, MRI** | Fluid line under fragment (yellow); irregular plate (red) |
 | ![[CTC1 p249 d1 crop.jpg\|240]] | **Talocalcaneal coalition** | C sign (black) + talar beak (white) |
-| — | **Calcaneonavicular coalition** | Anteater sign; oblique best |
 | ![[CTC1 p248 d1.jpg\|240]] | **Hindfoot valgus** | Widened talocalcaneal angle both views |
 
 ## Lookalikes: name the level

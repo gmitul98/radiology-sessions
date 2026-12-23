@@ -27,16 +27,14 @@ Session 224 of 398 · Tue Oct 26, 2027 · ~13 min · Notes: [[MSK - Foot and ank
 
 ![[CR p1009 fig1.jpg|520]]
 
-What's broken? What's missing? Suspected injury? Next step?
+Frontal ankle: oblique medial malleolus fracture (arrow); distal fibula intact
 
 > [!success]- Answer
 > **Maisonneuve fracture**
-> - Oblique medial malleolus fracture (arrow)
-> - No distal fibular fracture → trap
-> - Force up through torn syndesmosis + interosseous membrane → proximal fibula; unstable
-> - Next: **radiograph whole fibula** → proximal fibular fracture
+> - Next: **radiograph whole fibula**
 >
 > ![[CR p1009 fig2.jpg|420]]
+> - Proximal fibula: oblique fracture (red) = Maisonneuve
 >
 > *CR 2e p1009* · [Radiopaedia](https://radiopaedia.org/cases/23312)
 
@@ -44,11 +42,10 @@ What's broken? What's missing? Suspected injury? Next step?
 
 ![[CR p1011 fig1.jpg|520]]
 
-Tendon? Tear type? Secondary sign? Clinical syndrome?
+Axial PD FS: posterior tibial tendon split longitudinally (yellow), sheath fluid (red), thin spring ligament (blue)
 
 > [!success]- Answer
 > **Posterior tibial tendon split tear**
-> - PTT: longitudinal split (yellow), tenosynovitis (red)
 > - Spring ligament irregular, thin (blue)
 > - PTT dysfunction = most common cause of **acquired adult flat foot**
 >
@@ -71,7 +68,7 @@ Tendon? Tear type? Secondary sign? Clinical syndrome?
 | B | At joint (most common) | Uncertain | Depends |
 | C | Above | Disrupted | Surgical |
 
-**SER (~90%)**
+**SER (most common; ~90%, CR Q: 40–70%)**
 1. Anterior tibiofibular tear
 2. Oblique fibular fracture (high posterior → low anterior; Weber B)
 3. Posterior tibiofibular tear or posterior malleolus fracture
@@ -121,8 +118,7 @@ Tendon? Tear type? Secondary sign? Clinical syndrome?
 
 ![[CR p1012 fig1.jpg|520]]
 
-- Deep deltoid avulsion: medial talar flake (mortise); MRI: deep deltoid attached to flake
-- Deep deltoid normally striated; films: widened medial clear space or medial talar avulsion
+- Deep deltoid avulsion: medial talar flake (mortise), deep deltoid attached on MRI; normal deep deltoid is striated
 
 *CR 2e p1012*
 
@@ -190,3 +186,6 @@ Tendon? Tear type? Secondary sign? Clinical syndrome?
 
 > [!question]- Posterior heel bump, fluid on both sides of Achilles, thick distal tendon?
 > Haglund syndrome
+
+> [!question]- PTT dysfunction causes what?
+> Acquired adult flat foot

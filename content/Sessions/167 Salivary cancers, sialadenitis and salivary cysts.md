@@ -27,7 +27,7 @@ Session 167 of 398 · Thu Aug 5, 2027 · ~13 min · Notes: [[Head & Neck - Saliv
 
 ![[CR p791 fig2.jpg|520]]
 
-Mass? Red arrow? Which tumor?
+Parotid mass with a thickened enhancing V3 and widened foramen ovale; follow nerves for perineural spread
 
 > [!success]- Answer
 > **Adenoid cystic carcinoma, R parotid, perineural spread along V3**
@@ -42,7 +42,7 @@ Mass? Red arrow? Which tumor?
 
 ![[CR p792 fig1.jpg|520]]
 
-Finding? Dx? Supporting neck finding?
+Multiple rim-enhancing cysts in both parotids, often with cervical nodes; look for neck nodes
 
 > [!success]- Answer
 > **HIV benign lymphoepithelial lesions**
@@ -57,7 +57,7 @@ Finding? Dx? Supporting neck finding?
 
 ![[CR p794 fig2.jpg|520]]
 
-Lesion and relation to parotid? Dx? Where is the commoner sibling?
+Very T2-bright cyst below the ear at the superficial parotid margin; note relation to the EAC
 
 > [!success]- Answer
 > **First branchial cleft cyst (probable)**
@@ -112,7 +112,7 @@ Lesion and relation to parotid? Dx? Where is the commoner sibling?
 
 | | HIV BLEL | Sjögren | Sarcoid | IgG4 |
 | --- | --- | --- | --- | --- |
-| Patient | HIV+ | Middle-aged woman; RA/SLE | Any adult | Older adult |
+| Patient | HIV+ | Woman (CTC 60s; Core Review 40s–50s); RA/SLE | Any adult | Older adult |
 | Glands | Bilateral parotid | Bilateral parotid ± lacrimal | Parotid + lacrimal | **Submandibular** > parotid |
 | Look | Larger mixed cystic/solid, big glands | Tiny foci, **honeycomb / salt-and-pepper** | Diffuse painless enlargement | Diffuse or focal firm |
 | Clue | Neck nodes | Dry eyes/mouth; lymphoma risk | **Heerfordt**, panda sign | **Mikulicz** (+ lacrimal), **Küttner** (focal submandibular, tumor mimic) |

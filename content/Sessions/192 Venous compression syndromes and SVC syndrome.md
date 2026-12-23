@@ -27,11 +27,10 @@ Session 192 of 398 · Fri Sep 10, 2027 · ~10 min · Notes: [[IR - Venous interv
 
 ![[CR p620 fig2.jpg|520]]
 
-Finding? Syndrome? Venogram technique? Treatment sequence?
+Right arm venogram: complete subclavian occlusion, SVC not opacified, many collaterals
 
 > [!success]- Answer
 > **Paget-Schroetter (effort thrombosis)**
-> - Complete right subclavian occlusion; SVC not opacified; many collaterals
 > - Repetitive thoracic outlet compression → intimal hyperplasia → thrombosis
 > - Venogram: arm **neutral + abducted, bilateral**
 > - **Lysis → surgical decompression** (first rib/muscle); avoid stents
@@ -43,15 +42,14 @@ Finding? Syndrome? Venogram technique? Treatment sequence?
 
 ![[CR p622 fig1.jpg|520]]
 
-Finding? Dx, urgency? Treatment?
+SVC venogram: SVC not opacified; right brachiocephalic vein tapers irregularly (arrow); no collaterals
 
 > [!success]- Answer
 > **Malignant SVC syndrome**
-> - SVC not opacified; right brachiocephalic tapers irregularly (arrow)
-> - Acute (no collaterals) = **vascular emergency**
-> - Lysis → angioplasty → **stent**; stent restored flow
+> - Lysis → angioplasty → **stent**
 >
 > ![[CR p622 fig2.jpg|420]]
+> - Stent across obstruction (arrows): normal SVC flow restored
 >
 > *CR 2e p622*
 
@@ -62,8 +60,7 @@ Finding? Dx, urgency? Treatment?
 - Chronic compression → scarring (webs, spurs, intimal hyperplasia) → thrombosis or venous HTN
 
 **Paget-Schroetter**
-- Subclavian at thoracic outlet; muscular young men, overhead activity
-- Effort-related arm swelling/pain
+- Subclavian at thoracic outlet; muscular young men, overhead activity → effort-related arm swelling
 - Stents avoided (crushed); stent only after surgery
 
 > [!tip] Crack the Core
@@ -112,7 +109,6 @@ Finding? Dx, urgency? Treatment?
 - Chronic: collaterals, may be silent; facial edema better standing
 - Causes: **thoracic malignancy**, **catheter thrombosis**, **post-histoplasmosis mediastinal fibrosis**
 - **Segment IVa hyperenhancement** via **vein of Sappey** (falciform → internal thoracic)
-- IJ + femoral access may be needed; stent often
 
 > [!tip] Crack the Core
 > Acute = no collaterals = emergency; chronic = collaterals; goal = in-line flow from ≥1 jugular through SVC; remove catheter
@@ -120,7 +116,7 @@ Finding? Dx, urgency? Treatment?
 > [!tip] Crack the Core
 > Malignant: lysis → angioplasty → stent. Benign: often angioplasty alone; stent if gradient/collaterals persist. Pericardium covers lower SVC → tear → tamponade
 
-- CTC: no self-expanding stents in SVC (migrate); practice uses both; CR example self-expanding
+- CTC: no self-expanding stents in SVC (migrate); CR example is self-expanding
 
 ---
 
@@ -133,8 +129,6 @@ Finding? Dx, urgency? Treatment?
 | ![[CR p621 fig1.jpg\|240]] | **May-Thurner** (IVUS) | Right CIA (green) compresses left CIV (orange) |
 | ![[CTC2 p332 d1 crop.jpg\|240]] | **May-Thurner** (CT) | Swollen left thigh |
 | ![[CR p622 fig1.jpg\|240]] | **Malignant SVC** | Lysis, angioplasty, stent |
-| — | **Catheter SVC clot** | Line in place; remove |
-| — | **Fibrosing mediastinitis** | Histo; angioplasty often alone |
 
 *CR 2e pp620–622; CTC2 pp328, 332*
 
@@ -159,3 +153,9 @@ Finding? Dx, urgency? Treatment?
 
 > [!question]- Three common SVC syndrome causes?
 > Thoracic cancer, catheter clot, post-histo fibrosing mediastinitis
+
+> [!question]- Paget-Schroetter venogram technique?
+> Bilateral, arms neutral + abducted
+
+> [!question]- Malignant SVC syndrome treatment sequence?
+> Lysis → angioplasty → stent

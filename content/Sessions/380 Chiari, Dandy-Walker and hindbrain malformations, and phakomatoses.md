@@ -27,7 +27,7 @@ Session 380 of 398 · Fri Jun 9, 2028 · ~13 min · Notes: [[Peds - Pediatric ne
 
 ![[CR p1194 fig2.jpg|520]]
 
-Midbrain shape (arrows)? Thick structures? Dx, missing part? Other organs?
+Axial T2: molar-tooth midbrain (arrows) from thick horizontal superior cerebellar peduncles and deep interpeduncular fossa; small cyst
 
 > [!success]- Answer
 > **Joubert syndrome**
@@ -42,7 +42,7 @@ Midbrain shape (arrows)? Thick structures? Dx, missing part? Other organs?
 
 ![[CR p1193 fig2.jpg|520]]
 
-Calcium pattern? Underlying brain? Dx? Post-contrast MRI?
+Noncontrast CT, 32-month-old: gyriform subcortical calcification with underlying atrophy → ischemia beneath pial angioma
 
 > [!success]- Answer
 > **Sturge-Weber syndrome**
@@ -130,7 +130,6 @@ Calcium pattern? Underlying brain? Dx? Post-contrast MRI?
 > "Tumors everywhere" = NF2; no neurofibromas
 
 **Sturge-Weber**: see Case 2; up to half normal IQ
-
 > [!tip] Crack the Core
 > Tram-track gyriform Ca from ischemia under pial angiomatosis
 
@@ -139,7 +138,6 @@ Calcium pattern? Underlying brain? Dx? Post-contrast MRI?
 - Cortical/subcortical tubers (T2 bright); subependymal nodules (caudothalamic groove, atrium; calcify)
 - **SEGA** ~15%: growing/enhancing nodule at foramen of Monro → hydrocephalus
 - Renal AMLs, cysts; cardiac rhabdomyoma; LAM
-
 > [!tip] Crack the Core
 > Calcified caudothalamic subependymal nodules = TS; growing Monro nodule = SEGA
 

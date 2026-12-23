@@ -27,7 +27,7 @@ Session 363 of 398 · Tue May 16, 2028 · ~8 min · Notes: [[Thoracic - Airways#
 
 ![[CR p91 fig1.jpg|520]]
 
-Distribution? Diaphragm? Emphysema type? Cause?
+*Look at: diffuse lucency worst in the lower lobes, and flat hemidiaphragms (arrows).*
 
 > [!success]- Answer
 > **Panacinar emphysema, alpha-1 antitrypsin deficiency**
@@ -52,11 +52,9 @@ Distribution? Diaphragm? Emphysema type? Cause?
 | **Paraseptal** | Usually with others; smoking | Subpleural, along septa | Pneumothorax |
 | **Panacinar** | Alpha-1 | Bases, diffuse | Whole acinus |
 
-- Smoking diseases (RB, RB-ILD, DIP, PLCH, emphysema) may be one macrophage spectrum
-
 ![[CR p90 fig1.jpg|520]]
 
-- Upper-lobe centrilobular (yellow); anteromedial subpleural paraseptal (blue)
+*Centrilobular (yellow, upper lobes) + paraseptal (blue, anteromedial subpleural) emphysema.*
 
 *CR 2e p90*
 
@@ -85,7 +83,7 @@ Distribution? Diaphragm? Emphysema type? Cause?
 | Setting | RA, Sjögren | Transplant, viral, drugs, inhalation, DIPNECH | Infection |
 | Finding | Centrilobular GGNs, mild bronchial dilation, lower lobes | Mosaic attenuation, air trapping | Tree-in-bud |
 
-- Constrictive bronchiolitis underlies **Swyer-James**
+- Constrictive bronchiolitis underlies **Swyer-James** (hyperlucent lung)
 
 > [!tip] Crack the Core
 > Aspiration: supine → posterior upper, superior lower segments; upright → basal lower lobes, right. Acid (Mendelson) mimics edema; water/neutralized clears in hours
@@ -103,15 +101,6 @@ Distribution? Diaphragm? Emphysema type? Cause?
 | ![[CTC1 p77 d1.jpg\|240]] | **Flat diaphragm** | Dome under 1.5 cm above CP–cardiophrenic line |
 
 *CR 2e pp90–91 · CTC1 p77*
-
-## Lookalikes: small airways
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Infectious bronchiolitis** | Tree-in-bud |
-| — | **Constrictive bronchiolitis** | Mosaic + expiratory air trapping |
-| — | **Follicular bronchiolitis** | Lower-lobe centrilobular GGNs; RA, Sjögren |
-| — | **Swyer-James** | Hyperlucent lung |
 
 ---
 

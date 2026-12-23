@@ -27,11 +27,10 @@ Session 174 of 398 · Mon Aug 16, 2027 · ~13 min · Notes: [[IR - Arterial inte
 
 ![[CR p617 fig2.jpg|520]]
 
-Which artery, where? Dx? Digital findings? Tx and why?
+Wrist DSA: segmental ulnar artery occlusion at the hook of hamate (between arrowheads); check digital arteries
 
 > [!success]- Answer
 > **Hypothenar hammer syndrome**
-> - Segmental **ulnar artery** occlusion (between arrowheads) at hook of hamate
 > - Repetitive blunt trauma → intimal injury → thrombosis, aneurysm, pseudoaneurysm
 > - Distal emboli to **4th–5th** (± 3rd) digital arteries; corkscrew superficial arch or ulnar pseudoaneurysm
 > - Classic hx: jackhammer/striking tool user
@@ -72,7 +71,7 @@ Which artery, where? Dx? Digital findings? Tx and why?
 6. TPT → **peroneal** (lateral) + **PTA** → **tarsal tunnel** → medial/lateral plantar
 
 > [!tip] Crack the Core
-> **Antegrade** = toward toes; **retrograde** = toward heart. SFA lesion → **ipsilateral CFA antegrade**; iliac/CFA lesion → **contralateral** up-and-over; obese pt → contralateral
+> **Antegrade** = toward toes; **retrograde** = toward heart. SFA lesion → **ipsilateral CFA antegrade**; CFA lesion → **contralateral** up-and-over; iliac → ipsilateral CFA (CTC); obese pt → contralateral
 
 ---
 
@@ -128,8 +127,6 @@ Which artery, where? Dx? Digital findings? Tx and why?
 | ![[CTC2 p334 d2 crop.jpg\|240]] | **Normal hand** | Ulnar → superficial arch; radial → deep arch |
 | ![[CTC2 p334 d3 crop.jpg\|240]] | **Hypothenar hammer, corkscrew** | Corkscrew ulnar artery over hamate |
 | ![[CTC2 p334 d4 crop.jpg\|240]] | **Hypothenar hammer, pseudoaneurysm** | Ulnar pseudoaneurysm at hypothenar eminence |
-| — | **Buerger** | Normal ulnar; corkscrew collaterals; young smoker |
-| — | **Raynaud** | Reverses with warming/vasodilator |
 
 *CTC2 p334*
 
@@ -174,3 +171,6 @@ Which artery, where? Dx? Digital findings? Tx and why?
 
 > [!question]- Diabetic, ABI 1.3, nonhealing toe ulcer. Better test?
 > Toe pressures / TBI
+
+> [!question]- Ulnar artery occluded at hamate, 4th–5th digit emboli, jackhammer user. Dx, Rx?
+> Hypothenar hammer; surgery

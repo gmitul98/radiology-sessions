@@ -27,7 +27,7 @@ Session 85 of 398 · Thu Apr 8, 2027 · ~10 min · Notes: [[MSK - Soft tissue tu
 
 ![[CR p964 fig1.jpg|520]]
 
-Finger finding? Nerve abnormality? Dx? Biopsy?
+XR: broad index phalanges, bony proliferation (yellow), soft-tissue overgrowth
 
 > [!success]- Answer
 > **Fibrolipomatous hamartoma of the median nerve + macrodystrophia lipomatosa**

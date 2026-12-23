@@ -63,15 +63,6 @@ Session 78 of 398 · Tue Mar 30, 2027 · ~8 min · Notes: [[Thoracic - Pulmonary
 | — | **Staph aureus** | Patchy bilateral bronchopneumonia, abscesses; septic emboli (endocarditis) |
 | — | **Actinomyces** | Peripheral lower lobe → chest wall/ribs; poor dentition |
 
-## Lookalikes: four patterns
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Lobar** | One lobe, air bronchograms |
-| — | **Bronchopneumonia** | Patchy peribronchial, several lobes |
-| — | **"Interstitial"** | Reticular on CXR → GGO on CT |
-| — | **Round** | Mass-like opacity, child, pneumococcus |
-
 ---
 
 ## Check yourself

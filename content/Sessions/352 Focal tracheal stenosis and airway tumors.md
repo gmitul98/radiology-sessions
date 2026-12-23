@@ -27,7 +27,7 @@ Session 352 of 398 · Mon May 1, 2028 · ~10 min · Notes: [[Thoracic - Airways#
 
 ![[CTC1 p96 d1.jpg|520]]
 
-Level and shape? Cause? If never intubated?
+*Look at: short, circumferential, hourglass narrowing just below the glottis (arrows).*
 
 > [!success]- Answer
 > **Post-intubation subglottic stenosis**
@@ -41,7 +41,7 @@ Level and shape? Cause? If never intubated?
 
 ![[CR p88 fig2.jpg|520]]
 
-CXR finding? CT finding and site? Tumor? PET pitfall?
+*Look at: RLL collapse on CXR (arrows); on CT a well-defined enhancing mass in the right mainstem just past the carina.*
 
 > [!success]- Answer
 > **Endobronchial carcinoid**
@@ -73,12 +73,12 @@ CXR finding? CT finding and site? Tumor? PET pitfall?
 
 | | SCC | Adenoid cystic | Carcinoid | Mucoepidermoid |
 | --- | --- | --- | --- | --- |
-| Age | Older (60s) | 40s | Young–middle | Youngest |
+| Age | Older (60s) | 40s | Middle (~50s) | Youngest |
 | Smoking | Yes | No | No | No |
 | Site | Lower trachea, proximal bronchi | Upper trachea, main bronchi | Beyond carina | Bronchi |
 | Look | Polypoid intraluminal; TE fistula risk | Submucosal, circumferential, long segment, perineural | Enhancing endobronchial ± Ca, iceberg | Round, = carcinoid |
 
-- CR: SCC most common primary; CTC: SCC and ACC both "most common" → learn features
+- **SCC** = most common primary (CTC: SCC ≈ ACC)
 - **Mets "BReTh Lung"**: breast, RCC, thyroid, lung (+ melanoma, sarcoma)
 - **Direct invasion** (larynx, thyroid, esophagus, lung) more common than true endobronchial met
 - **Papilloma** = commonest benign tracheal tumor; single → smoking; multiple → HPV
@@ -96,7 +96,6 @@ CXR finding? CT finding and site? Tumor? PET pitfall?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p96 d1.jpg\|240]] | **Post-intubation stenosis** | Focal subglottic hourglass; tube history |
-| — | **GPA** | Subglottic, circumferential; no tube; c-ANCA; no Ca |
 | ![[CR p84 fig1.jpg\|240]] | **TB** | Long (over 3 cm), smooth; distal trachea/main bronchi; multifocal |
 | — | **Adenoid cystic** | Submucosal, long segment, into mediastinal fat |
 
@@ -108,7 +107,6 @@ CXR finding? CT finding and site? Tumor? PET pitfall?
 | ![[CR p88 fig1.jpg\|240]] | **Adenoid cystic** | Irregular circumferential thickening (CT); nodular enhancing intraluminal mass (MRI) |
 | ![[CR p88 fig2.jpg\|240]] | **Carcinoid** | Smooth enhancing mass beyond carina; distal collapse |
 | ![[CR p89 fig1.jpg\|240]] | **Endobronchial met** | Nonspecific enhancing mass invading right main bronchus |
-| — | **Mucoepidermoid** | Round endobronchial mass, carcinoid-like; younger |
 
 *CTC1 p96 · CR 2e pp84, 87–89*
 

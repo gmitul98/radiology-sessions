@@ -27,7 +27,7 @@ Session 188 of 398 · Fri Sep 3, 2027 · ~8 min · Notes: [[GU - MRI of the pros
 
 ![[CR p280 fig2.jpg|520]]
 
-Location? Dx and origin? Cause of dribbling? Main alternative?
+Midline cyst within the prostate behind the urethra, T2 bright; urethral communication and patient age separate the two midline cysts
 
 > [!success]- Answer
 > **Prostatic utricle cyst**
@@ -60,7 +60,7 @@ Location? Dx and origin? Cause of dribbling? Main alternative?
 > [!tip] Crack the Core
 > Cancer origin: PZ ~70%, TZ ~20%, CZ ~10%. Don't confuse "zone" with "gland"
 
-- CR text: PZ 90%; CR diagram + CTC: 70% (standard)
+- PZ share: CR text 90%; CR diagram + CTC 70% (standard)
 
 ---
 
@@ -71,8 +71,7 @@ Location? Dx and origin? Cause of dribbling? Main alternative?
 - MRI: T2 bright, T1 dark, thin septa
 - **CF**: bilateral SV agenesis ~60–70%; kidneys normal
 - **SV cyst/hypoplasia**: other GU anomalies, esp. **ipsilateral renal agenesis**, ADPKD
-- **Utricle cyst**: midline, intraprostatic, behind urethra; communicates; hypospadias; 10–20 yr
-  - US: midline anechoic; MRI T2 bright (varies with hemorrhage/infection)
+- **Utricle cyst**: US anechoic; T2 bright (varies with blood/infection)
 
 > [!tip] Crack the Core
 > SV cyst → check ipsilateral kidney for agenesis
@@ -101,8 +100,6 @@ Location? Dx and origin? Cause of dribbling? Main alternative?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Utricle cyst** | Midline, communicates, teens, hypospadias |
-| — | **Müllerian duct cyst** | Midline, no communication, 30–40 |
 | — | **SV cyst** | Lateral; ipsilateral renal agenesis, ADPKD |
 | — | **Absent SVs** | CF, bilateral, normal kidneys |
 

@@ -27,11 +27,10 @@ Session 394 of 398 · Fri Jun 30, 2028 · ~9 min · Notes: [[Head & Neck - Thyro
 
 ![[CR p858 fig1.jpg|520]]
 
-Nodule, bright dots (arrows)? Cancer type? Spread, nodal appearance?
+Solid irregular hypoechoic nodule with punctate echogenic foci (arrows); note margins and calcification type
 
 > [!success]- Answer
 > **Papillary thyroid carcinoma**
-> - Solid, irregular nodule with punctate calcifications (microcalcifications)
 > - Commonest type, best prognosis
 > - Lymphatic spread; nodes cystic, calcified, hyperechoic (US), hyperenhancing (CT), T1 bright (MRI)
 >
@@ -41,11 +40,10 @@ Nodule, bright dots (arrows)? Cancer type? Spread, nodal appearance?
 
 ![[CR p859 fig1.jpg|520]]
 
-Location? Behavior vs thyroid? Dx?
+Nodule behind left thyroid lobe: darker than thyroid without contrast, brighter on arterial phase
 
 > [!success]- Answer
 > **Parathyroid adenoma, classic pattern**
-> - Behind left lobe, paraesophageal
 > - Darker than thyroid non-contrast; brighter arterial; washes out on delay
 > - Adenoma ~85–90% of primary HPT; US misses deep sites (paraesophageal, TE groove)
 >

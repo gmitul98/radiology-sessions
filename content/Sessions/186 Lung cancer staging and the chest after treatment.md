@@ -27,7 +27,7 @@ Session 186 of 398 · Wed Sep 1, 2027 · ~10 min · Notes: [[Thoracic - Lung can
 
 ![[CR p45 fig3.jpg|520]]
 
-Chest arrows? Coronal arrows? M category, stage?
+*Look at: LUL mass + ipsilateral hilar nodes (chest); bilateral adrenal masses (coronal).*
 
 > [!success]- Answer
 > **Stage IVB (M1c)**
@@ -55,9 +55,7 @@ Chest arrows? Coronal arrows? M category, stage?
 
 ![[CTC1 p69 d1.jpg|520]]
 
-- Line from pericardium across pulmonary vein; tumor in intrapericardial segment = **T4**
-
-*CTC1 p69*
+*Pericardial reflection line across the pulmonary vein: tumor in the intrapericardial segment = **T4**. CTC1 p69*
 
 > [!tip] Crack the Core
 > 2nd nodule: same lobe T3; other ipsilateral lobe T4; contralateral lung M1a. Synchronous primaries staged separately
@@ -85,7 +83,7 @@ Chest arrows? Coronal arrows? M category, stage?
 - IV: no surgery, except sometimes solitary adrenal/brain met
 
 > [!tip] Crack the Core
-> Unresectable: N3 (or bulky N2), malignant effusion, multilobar. Not lobectomy: crosses fissure, main bronchus/central vessels, upper + lower lobe bronchi
+> Unresectable: N3 (or N2 with tumor >5 cm), malignant effusion, multilobar. Not lobectomy: crosses fissure, main bronchus/central vessels, upper + lower lobe bronchi
 
 ---
 
@@ -118,9 +116,6 @@ Chest arrows? Coronal arrows? M category, stage?
 | --- | --- | --- |
 | ![[CR p45 fig1.jpg\|240]] | **IIIA (T2 N2)** | RUL mass >3 cm + ipsilateral paratracheal node; resectable |
 | ![[CR p45 fig2.jpg\|240]] | **IVA (M1a)** | RUL mass + malignant contralateral nodule |
-| — | **T3** | Nodule same lobe; chest wall/pericardium/phrenic |
-| — | **T4** | Nodule other ipsilateral lobe; mediastinum, carina, spine |
-| — | **N3 (IIIB)** | Contralateral or supraclavicular node |
 
 *CR 2e p45*
 
@@ -130,7 +125,6 @@ Chest arrows? Coronal arrows? M category, stage?
 | --- | --- | --- |
 | ![[CTC1 p71 d1.jpg\|240]] | **Normal** | Air pocket shrinks days 1–3 |
 | ![[CTC1 p71 d2.jpg\|240]] | **BPF** | Air grows, fluid level falls |
-| — | **Postpneumonectomy syndrome** | Remaining lung herniates; mediastinum swings |
 
 *CTC1 p71*
 

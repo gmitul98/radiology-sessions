@@ -27,9 +27,9 @@ Session 120 of 398 · Thu May 27, 2027 · ~11 min · Notes: [[Peds - Pediatric c
 
 ![[CR p1114 fig1.jpg|520]]
 
-Heart size? Apex? Dx and four parts? Main late complication?
+Normal-size heart with upturned apex
 
-> [!success]- Answer
+> [!success]- Heart size? Apex? Dx and four parts? Main late complication?
 > **Tetralogy of Fallot**
 > - Normal-size heart (argues against Ebstein)
 > - Upturned apex = **boot** (RVH); lungs hyperinflated, coarse
@@ -42,9 +42,9 @@ Heart size? Apex? Dx and four parts? Main late complication?
 
 ![[CR p1115 fig1.jpg|520]]
 
-Great artery relationship? Anterior vessel? Dx? Why normal four-chamber?
+Great arteries run parallel, not crossing
 
-> [!success]- Answer
+> [!success]- Great artery relationship? Anterior vessel? Dx? Why normal four-chamber?
 > **Transposition of the great arteries**
 > - Great arteries **parallel**, not crossing
 > - **Aorta anterior** (from RV, most anterior chamber)
@@ -104,7 +104,7 @@ Great artery relationship? Anterior vessel? Dx? Why normal four-chamber?
 | TAPVR | Share | Drains to |
 | --- | --- | --- |
 | Supracardiac (1) | ~40% | Vertical vein → left innominate → SVC (snowman) |
-| Cardiac (2) | ~20% | Coronary sinus / RA |
+| Cardiac (2) | ~20% (CTC: 2nd commonest) | Coronary sinus / RA |
 | Infracardiac (3) | ~35% | IVC, hepatic, portal; obstructed → newborn edema, normal heart |
 
 - Single ventricle: shared ventricle; DORV/DOLV variants; Fontan pathway

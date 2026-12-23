@@ -27,9 +27,9 @@ Session 229 of 398 · Tue Nov 2, 2027 · ~13 min · Notes: [[Nucs - Pulmonary#1.
 
 ![[CR p470 fig1.jpg|520]]
 
-Defects? Matched? PIOPED II category?
+2 large wedge-shaped segmental perfusion defects, RLL posterior basal + anterior basal; ventilation normal
 
-> [!success]- Answer
+> [!success]- Defects? Matched? PIOPED II category?
 > **High probability for PE**
 > - 2 large wedge-shaped segmental defects, RLL posterior basal + anterior basal
 > - Mismatched (normal ventilation)
@@ -37,15 +37,17 @@ Defects? Matched? PIOPED II category?
 >
 > ![[CR p470 fig2.jpg|420]]
 >
+> Annotated: RLL posterior basal (red) + anterior basal (brown) segmental defects
+>
 > *CR 2e p470*
 
 **Case 2.** Anterior Ga-67 image of the face.
 
 ![[CTC1 p512 d2 crop.jpg|520]]
 
-Structures? Sign? What confirms it; other causes?
+Symmetric lacrimal, nasopharyngeal, parotid gallium uptake
 
-> [!success]- Answer
+> [!success]- Structures? Sign? What confirms it; other causes?
 > **Panda sign → sarcoidosis**
 > - Symmetric lacrimal, nasopharyngeal, parotid uptake
 > - Panda + lambda = highly specific for sarcoid
@@ -139,9 +141,6 @@ Structures? Sign? What confirms it; other causes?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p470 fig2.jpg\|240]] | **Mismatched segmental** | Pleural-based wedges, normal ventilation; ≥2 large = high |
-| — | **Matched** | Ventilation also abnormal; single large/moderate = low |
-| — | **Stripe sign** | Perfused rim between defect and pleura → very low |
-| — | **Triple match** | + CXR opacity; lower = intermediate, mid/upper = very low |
 | ![[CTC1 p512 d1.jpg\|240]] | **Sarcoid, lambda** | R paratracheal + both hila; lung above soft tissue = active (~90% sens) |
 | — | **PCP** | Diffuse bilateral lung uptake, near-normal CXR |
 | — | **Bacterial pneumonia** | Intense lobar, no parotid/nodal |

@@ -80,8 +80,6 @@ Session 277 of 398 · Thu Jan 13, 2028 · ~8 min · Notes: [[GU - Female pelvis#
 | --- | --- | --- |
 | ![[CR p299 fig1.jpg\|240]] | **Transabdominal US** | Full bladder across top; uterus below; wide field |
 | ![[CR p299 fig2.jpg\|240]] | **Transvaginal US** | Probe footprint at top; finer detail; calipers on endometrial stripe |
-| — | **MRI** | Best detail; used after indeterminate US |
-| — | **CT** | Staging only |
 
 *CR 2e p299*
 

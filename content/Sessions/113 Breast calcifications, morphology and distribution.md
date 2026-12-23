@@ -27,7 +27,7 @@ Session 113 of 398 · Tue May 18, 2027 · ~10 min · Notes: [[Breast - Mammograp
 
 ![[CR p387 fig1.jpg|520]]
 
-Morphology? BI-RADS? Classic lesion? MRI adds?
+*CC mammogram: large group of small sharp calcifications varying in size and shape; MRI map below*
 
 > [!success]- Answer
 > **Fine pleomorphic calcifications, BI-RADS 5**
@@ -96,9 +96,7 @@ Morphology? BI-RADS? Classic lesion? MRI adds?
 
 ![[CR p389 fig5.jpg|520]]
 
-- Lexicon: grouped, segmental, linear, regional, diffuse
-
-*CR 2e p389*
+*Lexicon diagram of the 5 distributions: grouped, segmental, linear, regional, diffuse (CR 2e p389)*
 
 > [!tip] Crack the Core
 > Linear and segmental scariest (cancer starts in one duct); bilateral scattered most reassuring
@@ -117,13 +115,6 @@ Morphology? BI-RADS? Classic lesion? MRI adds?
 | — | **Fine linear branching** | Thin branching casts; DCIS |
 
 *CR 2e pp383–387*
-
-## Lookalikes: segmental vs regional
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Segmental** | Follows one duct system toward nipple; suspicious |
-| — | **Regional** | Large area, no ductal pattern; less worrying |
 
 ---
 

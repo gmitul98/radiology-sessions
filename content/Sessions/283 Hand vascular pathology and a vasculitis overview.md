@@ -27,7 +27,7 @@ Session 283 of 398 · Mon Jan 24, 2028 · ~9 min · Notes: [[Vascular - Upper ex
 
 ![[CR p578 fig1.jpg|520]]
 
-Yellow arrow? Red arrow? Dx? Treatment?
+*Look at: tortuous ulnar artery at the hook of hamate (yellow) and the abrupt digital artery cutoff (red).*
 
 > [!success]- Answer
 > **Hypothenar hammer syndrome**
@@ -85,9 +85,7 @@ Yellow arrow? Red arrow? Dx? Treatment?
 
 ![[CTC2 p336 d2.jpg|520]]
 
-- Central box (arch, great vessel origins) = Takayasu; mid-clavicle = TOS; armpit = GCA
-
-*CTC2 p336*
+*Location game: central box (arch, branch origins) = Takayasu; mid-clavicle = TOS; armpit = GCA. CTC2 p336*
 
 > [!tip] Crack the Core
 > Location game: **central = Takayasu, mid-clavicle = TOS, armpit = GCA** (where crutches press)
@@ -101,8 +99,6 @@ Yellow arrow? Red arrow? Dx? Treatment?
 | ![[CTC2 p334 d2.jpg\|240]] | **Normal** | Ulnar artery smooth into superficial palmar arch |
 | ![[CTC2 p334 d4.jpg\|240]] | **HHS pseudoaneurysm** | Fusiform ulnar bulge at hamate |
 | ![[CR p578 fig2.jpg\|240]] | **Digital emboli** | Multifocal digital cutoffs (arrows); arterial source upstream |
-| — | **Buerger** | Male smoker, normal ulnar, corkscrew collaterals, multiple limbs |
-| — | **Raynaud** | Cold spasm, reverses with warming/vasodilator |
 
 *CTC2 p334; CR 2e p578*
 

@@ -27,9 +27,9 @@ Session 118 of 398 · Tue May 25, 2027 · ~12 min · Notes: [[Neuro - Subarachno
 
 ![[CR p679 fig1.jpg|520]]
 
-Bright material? Cause (no trauma)? Aneurysm location? Next step?
+Dense blood in basal and suprasellar cisterns, anterior interhemispheric and Sylvian fissures (R > L)
 
-> [!success]- Answer
+> [!success]- Bright material? Cause (no trauma)? Aneurysm location? Next step?
 > **Diffuse aneurysmal SAH**
 > - Blood in basal, suprasellar cisterns, anterior interhemispheric, Sylvian fissures (R > L)
 > - Non-traumatic → ruptured aneurysm
@@ -42,9 +42,9 @@ Bright material? Cause (no trauma)? Aneurysm location? Next step?
 
 ![[CR p681 fig2.jpg|520]]
 
-Arrows? Dx and cause? Best sequence? What else to image?
+Thin dark rim coating the brain–cistern surface (arrows)
 
-> [!success]- Answer
+> [!success]- Arrows? Dx and cause? Best sequence? What else to image?
 > **Superficial siderosis**
 > - Thin dark pial rim at brain–cistern interface (arrows)
 > - Hemosiderin from chronic/repeated subarachnoid bleeding; SNHL + ataxia
@@ -57,8 +57,7 @@ Arrows? Dx and cause? Best sequence? What else to image?
 
 ## Subarachnoid hemorrhage
 
-- Trauma = most common cause overall; non-traumatic → aneurysm; up to 22% no source
-- Thunderclap headache, meningismus
+- **Trauma = most common cause overall**; non-traumatic → aneurysm; up to 22% no source
 - CT: **> 95%** in first 6 h → **~50%** by day 5
 - Negative CT + high suspicion → **LP for xanthochromia**
 - Find aneurysm: catheter angiography gold standard; CTA comparable
@@ -150,7 +149,6 @@ Arrows? Dx and cause? Best sequence? What else to image?
 
 > [!tip] Crack the Core
 > SNHL + ataxia + dark surface lines on GRE = superficial siderosis
-
 ---
 
 ## Lookalikes: subarachnoid density
@@ -159,7 +157,6 @@ Arrows? Dx and cause? Best sequence? What else to image?
 | --- | --- | --- |
 | — | **Aneurysmal SAH** | Basal cisterns + fissures; often IVH |
 | ![[CR p682 fig1.jpg\|240]] | **Perimesencephalic SAH** | Small, only anterior to brainstem; spares Sylvian/interhemispheric; venous, benign |
-| — | **Basilar tip aneurysm** | Starts interpeduncular, spreads widely + ventricles |
 | ![[CTC2 p225 d1.jpg\|240]] | **Pseudo-SAH** | Dark swollen brain; < 40 HU; no IVH |
 | — | **Meningitis/leptomeningeal tumor** | FLAIR bright + enhancement |
 | — | **O2/propofol** | FLAIR bright, no enhancement, CT negative |

@@ -27,7 +27,7 @@ Session 152 of 398 · Thu Jul 15, 2027 · ~10 min · Notes: [[Head & Neck - Sali
 
 ![[CR p790 fig1 crop.jpg|520]]
 
-Signal? Dx? Surgery and why?
+Well-circumscribed very T2-bright enhancing superficial parotid mass; note margin and T2 signal
 
 > [!success]- Answer
 > **Pleomorphic adenoma**, anterior superficial left parotid (arrows)

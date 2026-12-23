@@ -27,7 +27,7 @@ Session 382 of 398 · Tue Jun 13, 2028 · ~10 min · Notes: [[GU - Ovaries and a
 
 ![[CR p318 fig2.jpg|520]]
 
-Dependent signal (arrows)? Dx? Sequence excluding dermoid? Where else to look?
+Bilateral adnexal cysts with dependent T2 shading, T1 bright and staying bright on fat sat; fat sat separates blood from dermoid fat
 
 > [!success]- Answer
 > **Bilateral endometriomas**
@@ -46,7 +46,7 @@ Dependent signal (arrows)? Dx? Sequence excluding dermoid? Where else to look?
 
 ![[CR p320 fig1.jpg|520]]
 
-Tissues in mass (arrows)? Mass? Why is the right ovary on the left?
+Adnexal mass containing fat, soft tissue and calcium, with the right ovary swung into the left pelvis; note which ovary moved
 
 > [!success]- Answer
 > **Dermoid as torsion lead point**
@@ -100,7 +100,6 @@ Tissues in mass (arrows)? Mass? Why is the right ovary on the left?
 - **Germ cell**: dermoid, dysgerminoma, struma ovarii (thyroid teratoma)
 - **Sex cord-stromal**: fibroma, thecoma, fibrothecoma; thecal cells → estrogen → endometrial cancer
 - **Meigs**: fibroma + ascites + right pleural effusion
-- **O-RADS** 1 (normal) – 5 (high risk)
 
 **Dermoid**
 - Commonest ovarian neoplasm (CTC: under 20); 20s–30s

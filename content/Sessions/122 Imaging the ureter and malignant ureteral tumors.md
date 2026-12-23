@@ -27,7 +27,7 @@ Session 122 of 398 · Tue Jun 1, 2027 · ~8 min · Notes: [[GU - Ureter#1. Imagi
 
 ![[CR p269 fig2.jpg|520]]
 
-Proximal left ureter (yellow)? Left bladder wall (red)? Unifying dx? Two other defect causes?
+Excretory CTU: proximal left ureteral filling defect plus a sessile bladder wall mass; look at the whole urothelium
 
 > [!success]- Answer
 > **Multifocal urothelial (transitional cell) carcinoma**
@@ -60,18 +60,18 @@ Proximal left ureter (yellow)? Left bladder wall (red)? Unifying dx? Two other d
 
 ![[CTC1 p385 d1.jpg|520]]
 
-- Lateral vs medial ureteral deviation diagrams
+- Lateral vs medial ureteral deviation: pushers vs pullers
 
 *CTC1 p385*
+
+> [!tip] Crack the Core
+> Medial deviation = classic RP fibrosis; right ureter behind IVC = retrocaval ureter
 
 > [!tip] Crack the Core
 > Stones lodge at **UPJ**, **pelvic brim** (iliac crossing), **UVJ**
 
 > [!tip] Crack the Core
 > Ureteral **wall** calcification = TB or schistosomiasis
-
-> [!tip] Crack the Core
-> Medial deviation = classic RP fibrosis; right ureter behind IVC = retrocaval ureter
 
 ---
 

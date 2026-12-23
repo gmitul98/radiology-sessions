@@ -39,7 +39,6 @@ Session 47 of 398 · Fri Feb 12, 2027 · ~8 min · Notes: [[Neuro - Neurovascula
 | **Cavernous** | C4–C5 | **Meningohypophyseal** (pituitary), **inferolateral** (CN III–VI) | **CCF**; aneurysms contained; C5 aneurysm → optic nerve |
 | **Supraclinoid** | C6–C7 | Ophthalmic, superior hypophyseal, P-comm, **anterior choroidal** (last) | **Intradural**; C6 common aneurysm site; C7 aneurysm → **CN III** |
 
-- **Anterior choroidal**: hippocampal head, optic tract, lateral thalamus, posterior limb/retrolenticular IC
 - **Fetal PCA**: PCA fed entirely by ICA via large P-comm
 
 > [!tip] Crack the Core
@@ -99,7 +98,7 @@ Session 47 of 398 · Fri Feb 12, 2027 · ~8 min · Notes: [[Neuro - Neurovascula
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Heubner** | Isolated caudate head ± anterior limb IC |
+| — | **Heubner** | Isolated caudate head ± anterior limb IC (A-comm clipping) |
 | — | **Lateral lenticulostriates** | Lateral putamen, external capsule |
 | — | **Anterior choroidal** | Hippocampal head, optic tract, lateral thalamus, posterior limb |
 | — | **Percheron** | Both paramedian thalami ± midbrain "V" |

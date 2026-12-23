@@ -27,7 +27,7 @@ Session 345 of 398 · Thu Apr 20, 2028 · ~10 min · Notes: [[GI - Large bowel#3
 
 ![[CR p215 fig2.jpg|520]]
 
-Wall and mucosa? Sign? Dx? Complication?
+Axial + coronal CT: diffuse colonic wall edema with enhancing mucosa trapped between thick haustral folds, pericolonic stranding, engorged vessels
 
 > [!success]- Answer
 > **Pseudomembranous colitis (C. diff)**
@@ -42,7 +42,7 @@ Wall and mucosa? Sign? Dx? Complication?
 
 ![[CR p216 fig1.jpg|520]]
 
-Segment (yellow)? Low-density wall layer (red)? Dx? Liver association?
+Coronal + axial CT: continuous rectal wall thickening (yellow) with a low-density fat layer in the wall (red)
 
 > [!success]- Answer
 > **Chronic ulcerative colitis**
@@ -111,7 +111,7 @@ Segment (yellow)? Low-density wall layer (red)? Dx? Liver association?
 - No colonoscopy or barium enema (perforation)
 
 > [!tip] Crack the Core
-> Transverse colon on upright film; lost haustra + pseudopolyps; normal haustra argue against; peritonitis possible without perforation
+> Transverse colon on upright film (supine: right/left colon); lost haustra + pseudopolyps; normal haustra argue against; peritonitis possible without perforation
 
 - Behçet: Crohn mimic; oral/genital ulcers, ileocecal disease, PA aneurysms
 
@@ -123,8 +123,6 @@ Segment (yellow)? Low-density wall layer (red)? Dx? Liver association?
 | --- | --- | --- |
 | ![[CR p215 fig1.jpg\|240]] | **C. diff** | Pancolitis, accordion sign |
 | ![[CTC1 p299 d1 crop.jpg\|240]] | **Ileocecal TB** | Coned cecum, gaping valve, narrow TI |
-| — | **Amebiasis** | Coned cecum, TI spared |
-| — | **CMV** | Immunosuppressed; deep ulcers |
 | ![[CR p217 fig1.jpg\|240]] | **Typhlitis** | Cecal thickening, neutropenia |
 
 ## Lookalikes: UC and mimics
@@ -132,10 +130,6 @@ Segment (yellow)? Low-density wall layer (red)? Dx? Liver association?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p216 fig2.jpg\|240]] | **Chronic UC** | Continuous rectal thickening, wall fat |
-| — | **Crohn** | Skip lesions, TI, fistulas, nodes |
-| — | **Backwash ileitis** | Gaping valve vs Crohn narrow valve |
-| — | **Toxic megacolon** | Over 6 cm, no haustra |
-| — | **Behçet** | Oral/genital ulcers, PA aneurysms |
 
 *CR 2e pp215–217; CTC1 p299*
 

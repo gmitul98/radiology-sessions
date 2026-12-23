@@ -27,7 +27,7 @@ Session 84 of 398 · Wed Apr 7, 2027 · ~11 min · Notes: [[GU - Kidneys#5. Ston
 
 ![[CR p251 fig1.jpg|520]]
 
-Calcification at arrow? Ureter vs phlebolith? Expected finding above?
+Noncontrast pelvic CT: calcification along the expected course of the right ureter (arrow)
 
 > [!success]- Answer
 > **Obstructing distal R ureteral stone**
@@ -36,6 +36,7 @@ Calcification at arrow? Ureter vs phlebolith? Expected finding above?
 > - Secondary signs: R hydronephrosis (red arrow below), perinephric stranding
 >
 > ![[CR p251 fig2.jpg|420]]
+> Upper slice: right hydronephrosis (red) from the stone
 >
 > *CR 2e p251* · [Radiopaedia](https://radiopaedia.org/cases/obstructing-ureteric-stone?lang=us)
 
@@ -43,7 +44,7 @@ Calcification at arrow? Ureter vs phlebolith? Expected finding above?
 
 ![[CR p254 fig1.jpg|520]]
 
-What replaces the kidney? Dx? Urgency, Rx? Milder variant?
+Axial + coronal CT: gas replacing the upper/lateral left kidney (yellow), gas tracking down the ureter (red)
 
 > [!success]- Answer
 > **Emphysematous pyelonephritis**
@@ -85,7 +86,7 @@ What replaces the kidney? Dx? Urgency, Rx? Milder variant?
 - **Abscess**: thick wall; <3 cm antibiotics; larger → drain
 - **XGP**: obstructing staghorn (Proteus, *E. coli*); big nonfunctioning kidney; bear paw; nephrectomy
 - **Renal TB**: commonest extrapulmonary site; moth-eaten calyces (earliest) → papillary necrosis → phantom calyx, Kerr kink → **putty kidney**
-- **HIV nephropathy**: commonest cause of renal failure in AIDS; echogenic, classically big
+- **HIV nephropathy**: commonest cause of renal failure in AIDS; echogenic; enlarged only ~20%
 
 > [!tip] Crack the Core
 > Pyonephrosis = infected obstructed system → **percutaneous nephrostomy**
@@ -112,7 +113,6 @@ What replaces the kidney? Dx? Urgency, Rx? Milder variant?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p252 fig4.jpg\|240]] | **UVJ stone, US** | L UVJ through bladder; twinkling, shadowing |
-| — | **Phlebolith** | No soft-tissue rim |
 | ![[CR p252 fig2.jpg\|240]] | **Hydronephrosis** | Branching connecting spaces, dilated proximal ureter; fills on excretory |
 | — | **Parapelvic / peripelvic cysts** | Para = 1 cortical cyst into sinus; peri = many small; no excretory filling |
 
@@ -123,7 +123,6 @@ What replaces the kidney? Dx? Urgency, Rx? Milder variant?
 | ![[CR p253 fig1.jpg\|240]] | **Acute pyelonephritis** | Swollen L kidney, delayed striated nephrogram |
 | ![[CR p253 fig2.jpg\|240]] | **Pyonephrosis** | Dilated system, layering fluid-debris level, growing in hours |
 | ![[CR p255 fig1.jpg\|240]] | **XGP** | Huge poorly enhancing kidney, staghorns, debris-filled calyces; fascial thickening, nodes, ileus |
-| — | **Emphysematous pyelitis** | Gas in collecting system only |
 | — | **Renal TB** | Moth-eaten calyces → phantom calyx, Kerr kink → putty kidney |
 
 *CR 2e pp252–255*

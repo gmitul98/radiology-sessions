@@ -27,7 +27,7 @@ Session 379 of 398 · Thu Jun 8, 2028 · ~9 min · Notes: [[Head & Neck - Thyroi
 
 ![[CR p856 fig1.jpg|520]]
 
-Flow? Dx, sign name? Labs and uptake?
+Color Doppler: markedly increased flow filling the thyroid lobe; grayscale alone overlaps other thyroiditis, check labs
 
 > [!success]- Answer
 > **Graves disease**

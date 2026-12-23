@@ -27,11 +27,10 @@ Session 341 of 398 · Fri Apr 14, 2028 · ~9 min · Notes: [[MSK - Elbow and for
 
 ![[CR p1068 fig1.jpg|520]]
 
-Ligament? Abnormal contrast? Sign? Dx? Surgery?
+Coronal MR arthrogram: contrast tracks under the ligament along the medial ulna (yellow); humeral attachment intact (red)
 
 > [!success]- Answer
 > **Partial UCL (MCL) tear**
-> - Undersurface stripping at **sublime tubercle** (yellow); humeral origin intact (red)
 > - **T sign**: contrast tracks along medial ulna (sideways T)
 > - Chronic repetitive valgus stress, late cocking
 > - Fix: Tommy John (UCL reconstruction)

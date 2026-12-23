@@ -27,15 +27,15 @@ Session 303 of 398 · Tue Feb 22, 2028 · ~9 min · Notes: [[Vascular - Lower ex
 
 ![[CR p581 fig1.jpg|520]]
 
-Enlarged artery? Left femoral artery? Anomaly? Complication?
+*Look at: large left vessel running down the back of the thigh (yellow) vs the small left femoral artery (red).*
 
 > [!success]- Answer
 > **Persistent sciatic artery**
 > - Enlarged left internal iliac continues down posterior thigh (yellow arrows) → popliteal
 > - Left femoral present but small (red arrow)
-> - Axial: big vessel in buttock between ischial tuberosity and gluteus maximus (yellow); only small groin vessels (red)
->
 > ![[CR p581 fig2.jpg|520]]
+>
+> *Axial: big vessel in the buttock between ischial tuberosity and gluteus maximus (yellow); only small groin vessels (red).*
 >
 > - Fetal sciatic artery failed to regress; runs **posterior to femur**; very rare
 > - Complications: **aneurysm**, early atherosclerosis
@@ -59,9 +59,7 @@ Enlarged artery? Left femoral artery? Anomaly? Complication?
 
 ![[CR p579 fig1 crop.jpg|520]]
 
-- SFA → adductor hiatus → popliteal; AT first off, ends as dorsalis pedis; TP trunk → peroneal + PT
-
-*CR 2e p579*
+*Leg arteries: SFA → adductor hiatus → popliteal; AT first off (→ dorsalis pedis); TP trunk → peroneal + PT. CR 2e p579*
 
 > [!tip] Crack the Core
 > Most medial calf artery = posterior tibial; anterior tibial = first popliteal branch, crosses interosseous membrane
@@ -120,10 +118,6 @@ Enlarged artery? Left femoral artery? Anomaly? Complication?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p305 d1 crop.jpg\|240]] | **Persistent sciatic artery** | Large buttock artery behind hip, from internal iliac |
-| — | **Iliac aneurysm** | Common iliac over 2.5 cm; with AAA |
-| — | **GSV clot** | Superficial; treat if near SFJ |
-| — | **SSV clot** | Superficial → popliteal vein; usually not treated |
-| — | **Femoral vein clot** | Deep → DVT, treat |
 
 *CTC2 pp305, 310; CR 2e p579*
 

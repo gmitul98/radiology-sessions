@@ -27,7 +27,7 @@ Session 101 of 398 · Fri Apr 30, 2027 · ~11 min · Notes: [[MSK - Soft tissue 
 
 ![[CR p968 fig1.jpg|520]]
 
-Mass/signal? Red arrow structure, relation? Dx? Multiple lesions → syndrome?
+Round circumscribed popliteal mass (yellow), STIR bright; homogeneous enhancement
 
 > [!success]- Answer
 > **Schwannoma, tibial nerve**
@@ -42,7 +42,7 @@ Mass/signal? Red arrow structure, relation? Dx? Multiple lesions → syndrome?
 
 ![[CR p970 fig4.jpg|520]]
 
-Cyst? Internal line (red)? Dx? Next step?
+Near-fluid T2 mass between FCU and FDP (yellow); not simple
 
 > [!success]- Answer
 > **Synovial sarcoma**
@@ -71,7 +71,7 @@ Cyst? Internal line (red)? Dx? Next step?
 | Syndrome | Multiple = NF2 | NF1 (plexiform pathognomonic) |
 | Malignant change | Very rare | ~5–10% lifetime |
 
-- **MPNST**: ~50% NF1; same signs possible; favor: large, ill-defined, central necrosis, rapid growth; new/enlarging mass in NF1 → concern; **PET-CT** guides biopsy
+- **MPNST**: ~50% NF1; same signs possible; favor: large, ill-defined, central necrosis, rapid growth; new/enlarging mass in NF1 → concern; **PET-CT** guides biopsy (CR Q: PET not for biopsy planning)
 
 > [!tip] Crack the Core
 > Schwannoma: doesn't envelop nerve, cystic/hemorrhage, multiple = NF2; neurofibroma: envelops, target, NF1; rapid growth → malignant change

@@ -27,7 +27,7 @@ Session 134 of 398 · Thu Jun 17, 2027 · ~13 min · Notes: [[GU - Ureter#3. Ben
 
 ![[CR p270 fig2.jpg|520]]
 
-Finding? Dx? Same process in pelvis and bladder?
+IVP: many tiny smooth round filling defects along the ureter; sequel of chronic infection/inflammation
 
 > [!success]- Answer
 > **Ureteritis cystica** (pyeloureteritis cystica)
@@ -45,7 +45,7 @@ Finding? Dx? Same process in pelvis and bladder?
 
 ![[CR p272 fig1.jpg|520]]
 
-Which moiety dilated? Where does ureter end? Anomaly and rule? Which moiety refluxes?
+Duplex left kidney: dilated upper-pole moiety and ureter ending in a thin-walled bladder bulge; upper pole obstructs, lower pole refluxes
 
 > [!success]- Answer
 > **Duplicated left system, ectopic ureterocele**
@@ -129,10 +129,6 @@ Which moiety dilated? Where does ureter end? Anomaly and rule? Which moiety refl
 | — | **Sloughed papilla** | Papillary necrosis risk |
 | — | **Subepithelial hematoma** | Thick wall, dense pre-contrast, no enhancement; anticoagulation/hemophilia |
 | ![[CR p270 fig1.jpg\|240]] | **Pyeloureteritis cystica** | Tiny smooth round defects, pelvis + proximal ureter, unilateral; diabetic, UTIs |
-| — | **Pseudodiverticulosis** | Tiny outpouchings, bilateral 75%, upper/mid; cancer link |
-| — | **Malakoplakia** | Flat defects, distal ureter/bladder; middle-aged woman, E. coli; antibiotics |
-| — | **Leukoplakia** | Flat plaque, corduroy wall; white patch; bladder → SCC |
-| — | **Fibroepithelial polyp** | Long smooth mobile proximal defect, age 30–40 |
 
 ## Lookalikes: wrong shape
 
@@ -141,7 +137,6 @@ Which moiety dilated? Where does ureter end? Anomaly and rule? Which moiety refl
 | ![[CR p271 fig1.jpg\|240]] | **UPJ obstruction** | Left hydronephrosis, normal ureter |
 | ![[CTC1 p222 d1.jpg\|240]] | **Retrocaval ureter** | Medial reverse-J/fishhook, dilation above |
 | ![[CTC1 p222 d3.jpg\|240]] | **Ureterocele** | Thin-walled cobra head |
-| — | **Pseudoureterocele** | Thick/irregular rim |
 
 *CR 2e pp269–271; CTC1 p222*
 

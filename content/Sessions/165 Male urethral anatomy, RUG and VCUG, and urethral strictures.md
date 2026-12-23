@@ -85,15 +85,6 @@ Session 165 of 398 · Tue Aug 3, 2027 · ~8 min · Notes: [[GU - Male genitourin
 
 ---
 
-## Lookalikes: segments
-
-| Image | Segment | Discriminator |
-| --- | --- | --- |
-| — | **Prostatic** | Verumontanum, utricle; PUV, TURP |
-| — | **Membranous** | Shortest; urogenital diaphragm |
-| — | **Bulbous** | Cone; Cowper's ducts |
-| — | **Penile** | Longest; fossa navicularis |
-
 ## Lookalikes: strictures
 
 | Image | Cause | Discriminator |

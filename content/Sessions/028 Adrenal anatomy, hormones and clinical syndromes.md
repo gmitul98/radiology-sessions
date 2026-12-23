@@ -66,7 +66,7 @@ Session 28 of 398 · Fri Jan 15, 2027 · ~8 min · Notes: [[GU - Adrenal glands#
 > Cushing **disease** = pituitary ACTH adenoma; Cushing **syndrome** = cortisol excess, any cause. Cortisol-secreting adrenal adenoma → ACTH suppressed → **contralateral gland atrophic**
 
 > [!tip] Crack the Core
-> Conn = benign adenoma (~70%) on exams. Note: newer series find bilateral hyperplasia at least as often → **AVS before adrenalectomy**
+> Conn = small benign adenoma (~70%) on exams, often hard to see on CT → **AVS** shows the side
 
 **Insufficiency**
 
@@ -82,12 +82,8 @@ Session 28 of 398 · Fri Jan 15, 2027 · ~8 min · Notes: [[GU - Adrenal glands#
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | — | **Cushing disease** | Pituitary ACTH; most common endogenous cause (~75%); bilateral adrenal hyperplasia |
-| — | **Ectopic ACTH** | Classically **small cell lung cancer**; bilateral hyperplasia |
 | — | **Cortisol-secreting adenoma** | Unilateral nodule; contralateral gland small |
 | — | **Exogenous steroids** | Cushing syndrome, normal glands |
-| — | **Conn** | HTN + hypokalemia; small adenoma, can hide on CT |
-| — | **Pheochromocytoma** | Episodic headache, sweating, palpitations; refractory HTN |
-| — | **Waterhouse-Friderichsen** | Meningococcal sepsis; bilateral hemorrhage |
 
 ---
 

@@ -27,7 +27,7 @@ Session 55 of 398 · Thu Feb 25, 2027 · ~12 min · Notes: [[Vascular - Acute ao
 
 ![[CR p546 fig1.jpg|520]]
 
-Arrows? Feature vs ulcerated plaque? Dx? Management?
+*Look at: contrast-filled pouches along the posterolateral wall (arrows); do they project past the expected wall line?*
 
 > [!success]- Answer
 > **Multiple penetrating atherosclerotic ulcers (PAU)**
@@ -89,9 +89,7 @@ Arrows? Feature vs ulcerated plaque? Dx? Management?
 
 ![[CTC2 p317 d2 crop.jpg|520]]
 
-- L: hyperdense crescent, non-contrast CT
-- Middle: smooth crescent on contrast CT, plaque-like
-- R: T1-bright crescent on MRI
+*IMH three ways: hyperdense crescent on non-contrast CT (L), smooth plaque-like crescent with contrast (middle), T1-bright crescent on MRI (R).*
 
 *CTC2 p317*
 
@@ -126,7 +124,6 @@ Arrows? Feature vs ulcerated plaque? Dx? Management?
 | ![[CR p544 fig1 crop.jpg\|240]] | **Dissection, type A** | Ascending flap + hemopericardium (rupture) → surgery |
 | ![[CR p545 fig1.jpg\|240]] | **IMH** | Faint hyperdense wall crescent, non-contrast; no flap |
 | ![[CR p546 fig1.jpg\|240]] | **PAUs** | Pouches past wall line; atherosclerotic; multiple |
-| — | **Root motion artifact** | Non-gated pseudo-flap; gating removes |
 
 ## Lookalikes: contrast outside the lumen
 
@@ -135,8 +132,6 @@ Arrows? Feature vs ulcerated plaque? Dx? Management?
 | ![[CR p546 fig2.jpg\|240]] | **PAU, ascending** | Pouch past contour; rare at root (high flow) |
 | ![[CTC2 p314 d1.jpg\|240]] | **PAU, descending** | Classic site; rounded outpouching |
 | ![[CR p545 fig2.jpg\|240]] | **IMH** | Smooth wall crescent, no pouch, lumen intact |
-| — | **Ulcerated plaque** | Irregular but within wall line; chronic |
-| — | **Ulcer-like projection** | Into existing IMH via neck >3 mm; on follow-up; bad sign |
 
 *CR 2e pp544–546; CTC2 p314*
 

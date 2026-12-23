@@ -27,7 +27,7 @@ Session 126 of 398 · Mon Jun 7, 2027 · ~10 min · Notes: [[MSK - Musculoskelet
 
 ![[CR p977 fig1.jpg|520]]
 
-Lesion (yellow) and bone (red)? Location? Dx? Main mimics?
+Lytic cavity (yellow) + reactive sclerosis (red)
 
 > [!success]- Answer
 > **Brodie abscess (subacute osteomyelitis)**
@@ -44,7 +44,7 @@ Lesion (yellow) and bone (red)? Location? Dx? Main mimics?
 
 - **Subacute** → **Brodie abscess**: walled-off abscess, granulation tissue, sclerotic rim; metaphysis (tibia); ± tract to physis
 - **Chronic** (> 6 wk): sequestrum in granulation tissue + involucrum; mixed lytic/sclerotic, thick cortex
-- Active vs inactive hard; new periosteal reaction on serial films → active
+- **New periosteal reaction** on serial films → active
 - Draining sinus tract → **SCC** (Marjolin ulcer)
 - **Garré** (sclerosing): dense thick bone, little lysis; ddx lymphoma, sclerotic met, osteoid osteoma
 
@@ -59,10 +59,10 @@ Lesion (yellow) and bone (red)? Location? Dx? Main mimics?
 > Most specific sign of active chronic osteomyelitis = **sequestrum on CT**. MRI healing = return of fatty marrow.
 
 > [!tip] Crack the Core
-> **Eosinophilic granuloma** mimics Brodie abscess exactly (same pediatric age)
+> Draining sinus tract → SCC risk
 
 > [!tip] Crack the Core
-> Draining sinus tract → SCC risk
+> **Eosinophilic granuloma** mimics Brodie abscess exactly (same pediatric age)
 
 ---
 
@@ -112,23 +112,11 @@ Lesion (yellow) and bone (red)? Location? Dx? Main mimics?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p977 fig2.jpg\|240]] | **Brodie abscess (axial)** | Metaphyseal cavity (yellow); pretibial swelling (blue) |
-| — | **Osteoid osteoma** | Small nidus, dense sclerosis; night pain, NSAIDs |
 | — | **Eosinophilic granuloma** | Same age, same look |
-| — | **Garré** | Dense thick bone, little lysis |
 | ![[CTC2 p78 d1.jpg\|240]] | **TB dactylitis** | Ballooned phalanx (star), child |
 | — | **Bite-wound osteomyelitis** | Metacarpal/phalanx after bite |
 
 *CR 2e p977 · CTC2 p78*
-
-## Lookalikes: spine infection
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Pyogenic** | Disc early, one level |
-| — | **Pott** | Disc spared, multilevel, psoas abscess, gibbus |
-| — | **Brucellosis** | Disc spared; unpasteurized milk |
-| — | **Charcot spine** | Anterior + posterior column, dense bone |
-| — | **Lymphoma / mets** | Homogeneous enhancement / pedicles |
 
 ---
 

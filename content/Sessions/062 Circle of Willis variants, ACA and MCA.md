@@ -24,20 +24,19 @@ Session 62 of 398 · Mon Mar 8, 2027 · ~8 min · Notes: [[Neuro - Neurovascular
 ## Circle of Willis variants
 
 - Complete symmetric circle only **~25%**
-- Odd stroke pattern → which variant explains it?
 
 | Variant | Frequency | Significance |
 | --- | --- | --- |
 | Hypoplastic P-comm | ~1/3 (absent rare) | Less collateral flow |
 | **Fetal PCA** | ~20–30% | ICA disease → occipital infarct |
-| Hypoplastic / absent A-comm | ~10% / ~5% | Less cross-fill; may be duplicated/fenestrated |
+| Hypoplastic A1 / absent A-comm | ~10% / ~5% | Less cross-fill; A-comm may be duplicated/fenestrated |
 | ACA trifurcation | 2–13% | Three A2s |
 | Absent A1 | Rare | — |
 | **Azygos ACA** | ~3% | **Holoprosencephaly**, aneurysms; bilateral ACA infarcts |
 | **Bihemispheric ACA** | 2–7% | Dominant A2 feeds both sides |
 
 > [!tip] Crack the Core
-> **Fetal PCA** = probably commonest (≤~30%): ICA occlusion → ipsilateral **MCA + PCA** infarcts; P-comm **superolateral** to CN III (not superomedial)
+> **Fetal PCA** = probably commonest (≤~30%; CR ranks hypoplastic P-comm ~34% higher): ICA occlusion → ipsilateral **MCA + PCA** infarcts; P-comm **superolateral** to CN III (not superomedial)
 
 > [!tip] Crack the Core
 > Same-hemisphere anterior + posterior infarcts from one embolus → **fetal PCA** before two separate events
@@ -80,16 +79,12 @@ Session 62 of 398 · Mon Mar 8, 2027 · ~8 min · Notes: [[Neuro - Neurovascular
 | ![[CTC2 p227 d2.jpg\|240]] | **Fetal PCA stroke** | One carotid embolus → MCA + PCA, same side |
 | — | **Azygos ACA** | Single A2 for both hemispheres; holoprosencephaly; bilateral ACA infarcts |
 | — | **Bihemispheric ACA** | Dominant A2, other small; bilateral infarct risk |
-| — | **Fenestration** | Splits + rejoins; vertebrobasilar; aneurysms |
 
 ## Lookalikes: name the segment
 
 | Image | Segment | Discriminator |
 | --- | --- | --- |
-| — | **A1** | ICA terminus → A-comm; Heubner |
-| — | **A2** | A-comm → pericallosal origin; orbitofrontal, frontopolar |
 | ![[CTC2 p141 d2.jpg\|240]] | **Pericallosal vs callosomarginal** | Lateral view: pericallosal thicker, lower; callosomarginal above in cingulate sulcus |
-| — | **M1** | Horizontal; lateral lenticulostriates |
 | — | **M2 / M3 / M4** | Insula / operculum / cortex |
 
 *CTC2 pp141, 143, 227*

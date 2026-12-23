@@ -27,9 +27,9 @@ Session 310 of 398 · Thu Mar 2, 2028 · ~13 min · Notes: [[Neuro - White matte
 
 ![[CR p732 fig1.jpg|520]]
 
-Location and orientation? Sign and Dx? Dissemination in time on one scan?
+Ovoid FLAIR-bright lesions along the corpus callosum, perpendicular to the ventricle (arrows)
 
-> [!success]- Answer
+> [!success]- Location and orientation? Sign and Dx? Dissemination in time on one scan?
 > **Multiple sclerosis: Dawson fingers**
 > - Ovoid FLAIR-bright lesions along corpus callosum, **perpendicular to ventricle** (arrows)
 > - Follow medullary venules; callososeptal interface ~98% specific for MS
@@ -59,7 +59,7 @@ Location and orientation? Sign and Dx? Dissemination in time on one scan?
 
 ![[CTC2 p180 d1.jpg|520]]
 
-*CTC2 p180*
+*CTC2 p180*: U-fibers (arrows) hug the cortex between adjacent gyri
 
 ## Mimics
 
@@ -92,9 +92,8 @@ Location and orientation? Sign and Dx? Dissemination in time on one scan?
 
 ## Multiple sclerosis
 
-- Autoimmune; lymphocytes attack oligodendrocytes; commonest chronic demyelinating disease
-- With Graves, myasthenia gravis
-- Woman 20–40, Northern European, northern latitude
+- **Commonest chronic demyelinating disease**; autoimmune attack on oligodendrocytes
+- Woman 20–40, Northern European, northern latitude; assoc. Graves, myasthenia
 - Forms: relapsing-remitting (~85%); primary progressive; secondary progressive
 
 ### McDonald 2017
@@ -115,8 +114,6 @@ Location and orientation? Sign and Dx? Dissemination in time on one scan?
 - **Black holes:** T1 dark → axonal loss
 - Chronic: atrophy, thin corpus callosum
 - MRS active plaque: low NAA, high choline (mimics glioma)
-- Enhancement = active; none = chronic
-
 > [!tip] Crack the Core
 > Callososeptal interface ~98% specific (vs vascular, ADEM); check sagittal FLAIR
 
@@ -141,7 +138,7 @@ Location and orientation? Sign and Dx? Dissemination in time on one scan?
 ### Variants
 
 - **Baló:** concentric onion-skin rings; pathognomonic; younger
-- **Marburg:** fulminant, fatal within months (CTC: childhood; standard: young adults)
+- **Marburg:** fulminant acute MS, fatal within months (CTC calls it a childhood variant)
 
 > [!tip] Crack the Core
 > Marburg = death; febrile prodrome then rapidly fatal demyelination
@@ -159,7 +156,7 @@ Location and orientation? Sign and Dx? Dissemination in time on one scan?
 
 - Monophasic; children; after virus or vaccine; most recover
 - Can look identical to MS; some later relabeled MS
-- **Hurst** (acute hemorrhagic leukoencephalitis): fatal in days; WM hemorrhage → confluent hematomas (CTC: autopsy only; CR: visible on GRE/SWI → learn CR)
+- **Hurst** (acute hemorrhagic leukoencephalitis): fatal in days; WM hemorrhage → confluent hematomas (CTC: autopsy only; CR: visible on imaging → learn CR)
 
 > [!tip] Crack the Core
 > ADEM: child after virus/vaccine, large T2 lesions, nodular or open-ring enhancement, callososeptal spared
@@ -180,9 +177,6 @@ Location and orientation? Sign and Dx? Dissemination in time on one scan?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p733 fig1.jpg\|240]] | **Tumefactive MS** | Ring-enhancing right MCP lesion; normal 4th ventricle (no mass effect) |
-| — | **ADEM** | Post virus/vaccine; monophasic; same-age lesions; callososeptal spared |
-| — | **NMOSD** | Optic neuritis + myelitis; long central cord lesion |
-| — | **Small vessel ischemia** | Older; punctate deep, basal ganglia; callosum rare |
 | — | **Virchow-Robin spaces** | Suppress on FLAIR; no gliotic rim |
 | — | **Ependymitis granularis** | Frontal horn caps only |
 

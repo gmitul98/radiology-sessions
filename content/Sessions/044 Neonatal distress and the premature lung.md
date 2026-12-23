@@ -27,7 +27,7 @@ Session 44 of 398 · Tue Feb 9, 2027 · ~9 min · Notes: [[Peds - Pediatric ches
 
 ![[CR p1094 fig1.jpg|520]]
 
-Volumes? Pattern, effusions? Dx? Effect and risks of surfactant?
+Intubated preemie: low volumes, diffuse hazy granular lungs, no effusion; UVC/UAC, NG tube in place
 
 > [!success]- Answer
 > **Surfactant deficiency disease (RDS, HMD)**

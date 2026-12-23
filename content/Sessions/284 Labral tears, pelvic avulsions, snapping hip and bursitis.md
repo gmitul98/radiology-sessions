@@ -27,7 +27,7 @@ Session 284 of 398 · Tue Jan 25, 2028 · ~9 min · Notes: [[MSK - Hip#8. Acetab
 
 ![[CR p1044 fig4.jpg|520]]
 
-Where is the contrast? Dx and type? Location on rim? Main mimic?
+Contrast between labrum and acetabulum across **full width** of labral base (arrow)
 
 > [!success]- Answer
 > **Chondrolabral junction tear, anterosuperior labrum**
@@ -62,17 +62,16 @@ Where is the contrast? Dx and type? Location on rim? Main mimic?
 - Axial mimic: **iliopsoas tendon** just anterior to labrum
 
 > [!tip] Crack the Core
-> **Paralabral cyst** = hint of tear; intra-articular contrast ↑ sensitivity (like shoulder)
+> Axial pitfall: iliopsoas tendon anterior to labrum mimics a torn piece
 
 > [!tip] Crack the Core
-> Axial pitfall: iliopsoas tendon anterior to labrum mimics a torn piece
+> **Paralabral cyst** = hint of tear; intra-articular contrast ↑ sensitivity (like shoulder)
 
 ---
 
 ## Pelvic avulsions
 
-- Children/teens: apophysis weaker than tendon → bone pulls off
-- Question = "which muscle attaches there?"
+- **Children/teens**: apophysis weaker than tendon → bone pulls off; know the attaching muscle
 
 | Site | Muscle |
 | --- | --- |
@@ -130,9 +129,6 @@ Where is the contrast? Dx and type? Location on rim? Main mimic?
 | --- | --- | --- |
 | ![[CR p1044 fig1.jpg\|240]] | **Intrasubstance tear** | Tiny irregular anterosuperior labrum (arrow) |
 | ![[CTC2 p45 d2.jpg\|240]] | **Tear + paralabral cyst** | Anterosuperior cleft (white) + cyst (black) |
-| — | **Sublabral sulcus** | Partial contrast; no cyst, no chondral damage |
-| — | **Absent anteroinferior labrum** | Normal; transverse ligament |
-| — | **Iliopsoas tendon** | Just anterior to labrum on axials |
 
 *CR 2e p1044; CTC2 p45*
 

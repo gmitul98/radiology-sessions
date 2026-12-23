@@ -27,9 +27,9 @@ Session 250 of 398 · Fri Dec 3, 2027 · ~12 min · Notes: [[OB - Second and thi
 
 ![[CR p349 fig1.jpg|520]]
 
-Frontal bones (yellow)? Cerebellum (red)? Dx; right image? More reliable sign?
+Yellow: flattened frontal bones; red: cerebellum wrapped around the brainstem
 
-> [!success]- Answer
+> [!success]- Frontal bones (yellow)? Cerebellum (red)? Dx; right image? More reliable sign?
 > **Chiari II with lumbar open NTD**
 > - Flattened frontal bones = lemon sign
 > - Cerebellum wrapped around brainstem = banana sign
@@ -42,9 +42,9 @@ Frontal bones (yellow)? Cerebellum (red)? Dx; right image? More reliable sign?
 
 ![[CR p353 fig1.jpg|520]]
 
-Origin and content (arrows)? Spine/skin? Dx; cardiac risk?
+Large heterogeneous solid-cystic mass arising from sacrum/coccyx (arrows)
 
-> [!success]- Answer
+> [!success]- Origin and content (arrows)? Spine/skin? Dx; cardiac risk?
 > **Sacrococcygeal teratoma**
 > - Large heterogeneous solid-cystic mass from sacrum/coccyx
 > - Normal tapering, intact skin (vs myelomeningocele)
@@ -81,7 +81,7 @@ Origin and content (arrows)? Spine/skin? Dx; cardiac risk?
 > Ventriculomegaly: atrium over 10 mm or choroid gap over 3 mm
 
 > [!tip] Crack the Core
-> No vermian hypoplasia/DW call before ~18 wk; cystic rhombencephalon (6–8 wk) = distractor; cisterna magna over 10 mm too big, too small → Chiari II
+> No vermian hypoplasia/DW call before ~18 wk; cystic rhombencephalon (6–8 wk) = distractor; cisterna magna over 11 mm too big, too small → Chiari II
 
 > [!tip] Crack the Core
 > Lemon 2nd trimester only; banana persists, more sensitive/specific; folate

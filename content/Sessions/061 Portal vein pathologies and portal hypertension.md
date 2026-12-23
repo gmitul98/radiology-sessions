@@ -27,14 +27,14 @@ Session 61 of 398 · Fri Mar 5, 2027 · ~10 min · Notes: [[GI - Hepatic Doppler
 
 ![[CR p125 fig1.jpg|520]]
 
-Tubular spaces? Main portal vein? Dx? Acute or chronic?
+Porta hepatis US: many tubular channels with color flow (arrows); look for the main portal vein
 
 > [!success]- Answer
 > **Cavernous transformation of the portal vein**
 > - Tangle of small collaterals in porta hepatis, all with flow
 > - **No identifiable portal vein**; collaterals may refill R/L branches
 > - End result of PV thrombosis (pancreatitis → bland clot)
-> - **Chronic**: ~1 year to form
+> - **Chronic** (CTC ~12 mo; collaterals can form in weeks)
 >
 > *CR 2e p125* · [Radiopaedia](https://radiopaedia.org/cases/cavernous-transformation-of-the-portal-vein-15)
 
@@ -42,7 +42,7 @@ Tubular spaces? Main portal vein? Dx? Acute or chronic?
 
 ![[CR p126 fig1.jpg|520]]
 
-Splenic hilar structures? Left lobe vessel? Unifying Dx?
+Left: 15 cm spleen with tubular hilar vessels (arrows); right: color Doppler vessel running from the left portal vein toward the anterior wall
 
 > [!success]- Answer
 > **Portal hypertension**
@@ -113,7 +113,6 @@ Splenic hilar structures? Left lobe vessel? Unifying Dx?
 | --- | --- | --- |
 | ![[CR p124 fig1.jpg\|240]] | **PV thrombosis (partial)** | Echogenic material, no flow proximal PV |
 | ![[CR p125 fig1.jpg\|240]] | **Cavernous transformation** | Collaterals with flow, no PV; chronic |
-| — | **Tumor thrombus** | Expanded vein, **internal flow**; HCC |
 | ![[CR p125 fig2.jpg\|240]] | **Portal venous gas** | Branching bright foci to liver edge; Doppler spikes |
 | — | **Pulsatile PV** | Large swings → right heart (TR, failure) |
 
@@ -121,9 +120,7 @@ Splenic hilar structures? Left lobe vessel? Unifying Dx?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Pre-sinusoidal: PV thrombosis** | Clot / no flow in main PV |
 | ![[CR p126 fig1.jpg\|240]] | **Sinusoidal: cirrhosis** | Splenomegaly, varices, recanalized umbilical vein |
-| — | **Post-sinusoidal: Budd-Chiari** | No hepatic vein flow (or IVC clot) |
 | — | **Isolated splenic vein thrombosis** | Gastric varices/splenorenal shunt; normal PV flow, no paraumbilical vein |
 
 *CR 2e pp124–126*

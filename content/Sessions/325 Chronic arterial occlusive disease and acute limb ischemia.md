@@ -27,7 +27,7 @@ Session 325 of 398 · Thu Mar 23, 2028 · ~9 min · Notes: [[Vascular - Lower ex
 
 ![[CTC2 p334 d1 crop.jpg|520]]
 
-Tissue in stent? Dx? Time window? Why hard to treat?
+*Look at: low-density tissue lining the inside of the stent (arrow), narrowing the lumen.*
 
 > [!success]- Answer
 > **In-stent restenosis: intimal hyperplasia**
@@ -42,7 +42,7 @@ Tissue in stent? Dx? Time window? Why hard to treat?
 
 ![[CR p582 fig1 crop.jpg|520]]
 
-Non-filling vessels? Rest of tree? Dx and source? Treatment?
+*Look at: abrupt non-filling of the left common and external iliac arteries (arrows); little plaque, no collaterals.*
 
 > [!success]- Answer
 > **Acute limb ischemia (thromboembolism)**
@@ -88,9 +88,7 @@ Non-filling vessels? Rest of tree? Dx and source? Treatment?
 
 ![[CTC2 p378 d1.jpg|520]]
 
-- Triphasic (normal) → biphasic (moderate) → monophasic/flat (severe, occlusion); disease where waveform degrades
-
-*CTC2 p378*
+*Waveforms: triphasic (normal) → biphasic (moderate) → monophasic/flat (severe); disease lies where the waveform degrades. CTC2 p378*
 
 > [!tip] Crack the Core
 > Triphasic reversal = compliant artery (rebound off tibial bed); stiff arteries lose it; ulcers: medial ankle = venous, dorsum = ischemic/infected, sole = neurotrophic
@@ -130,10 +128,6 @@ Non-filling vessels? Rest of tree? Dx and source? Treatment?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Chronic PAD** | Diffuse plaque, long stenoses, collaterals |
-| — | **Acute embolus** | Abrupt cutoff at bifurcation, few collaterals |
-| — | **In-stent intimal hyperplasia** | Stent narrowing at 3–12 months |
-| — | **Calcified diabetic vessels** | False-high ABI; CTA blooming below knee |
 | ![[CR p583 fig2.jpg\|240]] | **Popliteal entrapment** | Popliteal cutoff (arrow) only during plantar flexion; normal at rest |
 
 *CR 2e p583*

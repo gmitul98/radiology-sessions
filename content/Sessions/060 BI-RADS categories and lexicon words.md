@@ -63,7 +63,7 @@ Session 60 of 398 · Thu Mar 4, 2027 · ~8 min · Notes: [[Breast - Introduction
 - **Not** BI-RADS terms (distractors): "lobulated" (shape), "smooth" (MRI margin), "enhancing internal septations," "central enhancement," "reticular," "dendritic"
 
 > [!tip] Crack the Core
-> Retired words = distractors; **clustered ring** NME → **DCIS or invasive cancer**
+> **Clustered ring** NME → **DCIS or invasive cancer**
 
 ---
 

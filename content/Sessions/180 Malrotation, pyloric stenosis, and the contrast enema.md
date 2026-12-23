@@ -27,7 +27,7 @@ Session 180 of 398 · Tue Aug 24, 2027 · ~12 min · Notes: [[Peds - Pediatric g
 
 ![[CR p1126 fig1.jpg|520]]
 
-DJJ position (yellow)? Duodenum beyond (red)? Dx? Next?
+UGI: DJJ right of midline (yellow), corkscrew duodenum/jejunum beyond (red) → surgical emergency
 
 > [!success]- Answer
 > **Malrotation with midgut volvulus**
@@ -42,7 +42,7 @@ DJJ position (yellow)? Duodenum beyond (red)? Dx? Next?
 
 ![[CR p1133 fig1.jpg|520]]
 
-Colon (red)? Ileal defects (yellow)? Dx and underlying disease? Role of enema?
+Contrast enema: tiny unused colon (red), round meconium filling defects in dilated distal ileum (yellow); contrast reaches them, unlike atresia
 
 > [!success]- Answer
 > **Meconium ileus**
@@ -68,10 +68,8 @@ Colon (red)? Ileal defects (yellow)? Dx and underlying disease? Role of enema?
 - **Ladd bands**: cecum to wall, kink duodenum
 - **Ladd procedure**: detorse, divide bands, widen mesentery, SB right / colon left, appendectomy
 - Post-Ladd volvulus rare (2–5%)
-- CR text: cecum "LLQ" = error; normal is RLQ
-
 > [!tip] Crack the Core
-> False-positive malrotation = distal obstruction displacing lax duodenum; DJJ mobile, shifts with compression
+> False-positive malrotation = distal obstruction displacing lax duodenum (CR adds: DJJ mobile, shifts with compression)
 
 ---
 
@@ -117,7 +115,6 @@ Colon (red)? Ileal defects (yellow)? Dx and underlying disease? Role of enema?
 - Enterocolitis up to 1/3; Down ~5% (CTC ~10%)
 - Enema (lateral best): gradual cone transition; **rectosigmoid ratio <1**; sawtooth
 - Dx: **suction rectal biopsy**; surgery
-
 > [!tip] Crack the Core
 > Small left colon: NOT CF; diabetic mother or magnesium for eclampsia
 

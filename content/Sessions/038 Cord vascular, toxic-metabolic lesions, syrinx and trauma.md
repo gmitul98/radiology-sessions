@@ -27,7 +27,7 @@ Session 38 of 398 · Mon Feb 1, 2027 · ~13 min · Notes: [[Spine - Intramedulla
 
 ![[CR p867 fig3.jpg|520]]
 
-Two bright spots? Dx? Confirming sequence? Artery lost?
+Axial T2: paired bright anterior horns (owl eyes); DWI bright → acute infarct after aortic surgery
 
 > [!success]- Answer
 > **Anterior spinal artery territory cord infarct**

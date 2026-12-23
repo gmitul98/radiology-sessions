@@ -27,7 +27,7 @@ Session 295 of 398 · Wed Feb 9, 2028 · ~10 min · Notes: [[Peds - Pediatric mu
 
 ![[CTC1 p240 d1.jpg|520]]
 
-Fragment location? Acute or chronic? Dx and why bigger than it looks? Nearby chronic entities?
+Lateral knee drawing: small bone fleck at inferior patellar pole (arrow) with swelling; the cartilage sleeve pulled off is far larger than it looks
 
 > [!success]- Answer
 > **Patellar sleeve avulsion**
@@ -72,7 +72,6 @@ Fragment location? Acute or chronic? Dx and why bigger than it looks? Nearby chr
 | Site | Inferior patella | Inferior patella | **Tibial tubercle** |
 | Who | ~13, boy | 10–14 active; cerebral palsy | Boys; bilateral 25% |
 | Look | Fleck + swelling | Fragmented tip | Fragmented tubercle + swelling |
-
 > [!tip] Crack the Core
 > Sleeve avulsion = acute; SLJ = chronic; same spot
 

@@ -27,7 +27,7 @@ Session 291 of 398 · Thu Feb 3, 2028 · ~9 min · Notes: [[GI - Small bowel#1. 
 
 ![[CR p199 fig3.jpg|520]]
 
-Main finding? Arrows? Cause? NG tube or surgery?
+Coronal + sagittal CT: many dilated fluid-filled small bowel loops with a caliber change in the midline pelvis (arrows); no mass or hernia there
 
 > [!success]- Answer
 > **Adhesive SBO**

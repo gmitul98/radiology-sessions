@@ -27,7 +27,7 @@ Session 305 of 398 · Thu Feb 24, 2028 · ~11 min · Notes: [[MSK - Shoulder#4. 
 
 ![[CR p1049 fig1.jpg|520]]
 
-Where is the contrast? Bursa filled? Tear name? Commonest partial tear type?
+Contrast fills undersurface defect at distal supraspinatus footprint (arrow)
 
 > [!success]- Answer
 > **Partial-thickness articular-surface supraspinatus tear (rim rent / PASTA)**
@@ -41,7 +41,7 @@ Where is the contrast? Bursa filled? Tear name? Commonest partial tear type?
 
 ![[CR p1052 fig1.jpg|520]]
 
-Abnormality at arrows? Sagittal T1 of rotator interval? Dx? Joint volume?
+IGHL/axillary pouch thick, edematous, enhancing (over 4 mm = abnormal)
 
 > [!success]- Answer
 > **Adhesive capsulitis (frozen shoulder)**
@@ -56,12 +56,11 @@ Abnormality at arrows? Sagittal T1 of rotator interval? Dx? Joint volume?
 
 ## Rotator cuff
 
-- Dynamic GH stabilizer
 - Supraspinatus, infraspinatus, teres minor (posterior) → greater tuberosity superior/middle/inferior facets
 - Subscapularis (anterior) → lesser tuberosity
 - Order front to back: S-I-T on greater, S alone on lesser (SITS)
 - **Tendinosis:** mucoid degeneration, no active inflammation; thick, intermediate signal, no fluid-bright gap
-- **Footprint** = insertion; **critical zone** = undervascularized distal supraspinatus ~1 cm proximal to footprint
+- **Footprint** = insertion; **critical zone** = undervascularized distal supraspinatus ~1 cm (CTC 1–2 cm) proximal to footprint
 - Tear frequency: supraspinatus > infraspinatus; teres minor least
 
 > [!tip] Crack the Core
@@ -139,7 +138,6 @@ Abnormality at arrows? Sagittal T1 of rotator interval? Dx? Joint volume?
 | ![[CR p1050 fig1.jpg\|240]] | **Full-thickness tear (PD)** | Supraspinatus off footprint, retracted; head artifact from old repair |
 | ![[CR p1050 fig2.jpg\|240]] | **Full-thickness tear (sagittal)** | Effusion fills SASD bursa |
 | ![[CTC2 p125 d3 crop.jpg\|240]] | **Calcific tendinitis (US)** | Shadowing echogenic focus, distal supraspinatus |
-| — | **Tendinosis** | Thick, intermediate signal, no gap |
 
 ## Lookalikes: tight vs loose shoulder
 

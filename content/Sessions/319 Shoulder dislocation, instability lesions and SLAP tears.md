@@ -27,7 +27,7 @@ Session 319 of 398 · Wed Mar 15, 2028 · ~13 min · Notes: [[MSK - Shoulder#8. 
 
 ![[CR p1056 fig1.jpg|520]]
 
-Direction? Bone crescent (arrow)? Matching head lesion? Why the glenoid fragment matters?
+Left: humeral head below the coracoid; right: crescentic fragment off the anteroinferior glenoid rim (arrows)
 
 > [!success]- Answer
 > **Anterior dislocation with bony Bankart**
@@ -42,7 +42,7 @@ Direction? Bone crescent (arrow)? Matching head lesion? Why the glenoid fragment
 
 ![[CR p1061 fig1.jpg|520]]
 
-Signal location? vs sublabral recess? Lesion and commonest type? Instability?
+High signal in superior labrum at biceps anchor, extending anterior → posterior
 
 > [!success]- Answer
 > **Type II SLAP tear**
@@ -57,14 +57,14 @@ Signal location? vs sublabral recess? Lesion and commonest type? Instability?
 
 ## Glenohumeral dislocation
 
-- **Anterior (~95%):** abduction + ER → anteroinferior (subcoracoid)
-  - **Hill-Sachs:** posterolateral head impaction; AP in IR; axial at/above coracoid (below = normal flat spot)
+- **Anterior (~95%; CTC ~90%):** abduction + ER → anteroinferior (subcoracoid)
+  - **Hill-Sachs:** posterolateral head impaction; AP in IR; axial above coracoid (CR) / at coracoid (CTC); below = normal flat spot
   - **Bankart:** anteroinferior glenoid; soft-tissue or bony
 - **Posterior (2–3%):** seizure, electrocution; AP can look normal
   - Grashey (40° oblique): head **overlaps** glenoid
   - **Lightbulb** (fixed IR), **trough** (anteromedial head, reverse Hill-Sachs)
   - Y or axillary view
-- **Inferior / luxatio erecta (~1%):** hyperabduction; shaft points up; cuff tear, GT fracture, axillary nerve/artery
+- **Inferior / luxatio erecta (~1%; CR ~0.5%):** hyperabduction; shaft points up; cuff tear, GT fracture, axillary nerve/artery
 
 > [!tip] Crack the Core
 > Hips dislocate posteriorly, shoulders anteriorly; over 40: GT avulsion in 10–15% of anterior dislocations; below coracoid = pseudo-Hill-Sachs
@@ -156,7 +156,8 @@ Signal location? vs sublabral recess? Lesion and commonest type? Instability?
 | --- | --- | --- |
 | ![[CTC2 p40 d1.jpg\|240]] | **HAGL** | J-shaped pouch |
 | ![[CR p1062 fig1.jpg\|240]] | **Paralabral cyst + tear** | Lobulated cyst medial to superior glenoid (yellow); globular labral signal (red) |
-| — | **GLAD / Perthes / ALPSA / Bankart** | See periosteum table |
+
+**Hill-Sachs vs pseudo-Hill-Sachs**
 
 ![[CTC2 p30 d1 crop.jpg|520]]
 

@@ -27,7 +27,7 @@ Session 179 of 398 · Mon Aug 23, 2027 · ~10 min · Notes: [[Head & Neck - Cent
 
 ![[CR p795 fig1.jpg|520]]
 
-Where is the bright nodule? Stalk? Dx and syndrome?
+Sagittal T1: bright nodule at the median eminence, no bright spot in the sella, thin stalk; linked to GH deficiency
 
 > [!success]- Answer
 > **Ectopic posterior pituitary**
@@ -121,8 +121,6 @@ Where is the bright nodule? Stalk? Dx and syndrome?
 | --- | --- | --- |
 | ![[CR p795 fig2.jpg\|240]] | **Normal bright spot** | Posterior sella, sagittal T1 |
 | ![[CR p795 fig1.jpg\|240]] | **Ectopic posterior pituitary** | High on stalk/median eminence; none in sella |
-| — | **Absent bright spot** | Central DI or normal variant |
-| — | **Neonatal pituitary** | Whole gland bright, convex, <2 mo |
 
 *CR 2e p795*
 
@@ -130,7 +128,6 @@ Where is the bright nodule? Stalk? Dx and syndrome?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Tolosa-Hunt** | Painful, multiple CN palsies, enhancing tissue, steroid response |
 | — | **Septic thrombosis** | Face "danger zone", sinus, dental, orbital source; most often infected dural sinus |
 | — | **Direct CCF** | Cavernous ICA rupture; chemosis, proptosis |
 | — | **Mass** | Bulging lateral wall |

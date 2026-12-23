@@ -27,7 +27,7 @@ Session 361 of 398 · Fri May 12, 2028 · ~13 min · Notes: [[Spine - Spine trau
 
 ![[CR p901 fig2.jpg|520]]
 
-Arrow? Rest of body? Injury, stability? Expected cord syndrome?
+*Look at: triangular fragment off the anteroinferior C5 corner (arrow) and the C5 body pushed back into the canal.*
 
 > [!success]- Answer
 > **Flexion teardrop fracture, C5**
@@ -43,7 +43,7 @@ Arrow? Rest of body? Injury, stability? Expected cord syndrome?
 
 ![[CR p904 fig2.jpg|520]]
 
-Fracture line? Dx, mechanism? Stable? What else to check?
+*Look at: horizontal fracture line through the L1 body and posterior elements (arrows), minimally displaced.*
 
 > [!success]- Answer
 > **Chance (seat belt) fracture, L1**
@@ -72,8 +72,7 @@ Fracture line? Dx, mechanism? Stable? What else to check?
 
 ![[CTC2 p287 d1 crop.jpg|520]]
 
-- Flexion: impaction, body pushed back ("ran into a wall")
-- Extension: ALL avulsion ("hit from behind")
+*Flexion teardrop = impaction, body pushed back ("ran into a wall"); extension = ALL avulsion ("hit from behind").*
 
 *CTC2 p287*
 
@@ -103,11 +102,11 @@ Fracture line? Dx, mechanism? Stable? What else to check?
 
 ## Spinal cord injury
 
-- Worst prognostic MRI sign: **cord hemorrhage**; edema length matters less
+- **Cord hemorrhage** = worst MRI prognostic sign (edema length also matters)
 
 ![[CTC2 p291 d1 crop.jpg|520]]
 
-*CTC2 p291*
+*Cord syndromes on cross-section: central (arms > legs), anterior (flexion, paralysis), Brown-Séquard (hemicord), posterior (dorsal columns). CTC2 p291*
 
 | Syndrome | Mechanism | Deficit |
 | --- | --- | --- |
@@ -170,8 +169,6 @@ Fracture line? Dx, mechanism? Stable? What else to check?
 | ![[CR p902 fig1.jpg\|240]] | **Extension teardrop** | C2 anteroinferior fragment, no retropulsion; stable |
 | ![[CTC2 p288 d1.jpg\|240]] | **Unilateral facet dislocation** | Flexion-rotation; one facet locked anterior; ~25% slip; stable |
 | — | **Bilateral facet dislocation** | Over 50% slip; naked facet; unstable |
-| — | **Compression** | Anterior wedge, posterior wall intact |
-| — | **Burst** | Posterior wall broken, retropulsion |
 | ![[CR p904 fig1.jpg\|240]] | **Chance (3D CT)** | Subtle anterior endplate deformity (yellow), splayed spinous processes (red) |
 | ![[CR p903 fig1.jpg\|240]] | **Rigid spine (DISH)** | Wide T12–L1 disc, STIR fluid (yellow), epidural hematoma (red), torn ALL (blue) |
 

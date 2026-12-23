@@ -27,7 +27,7 @@ Session 48 of 398 · Tue Feb 16, 2027 · ~10 min · Notes: [[Thoracic - Patterns
 
 ![[CR p12 fig2.jpg|520]]
 
-Two components? Pattern name? Exam Dx and treatment?
+*Look at: ground glass with smooth septal lines laid over it.*
 
 > [!success]- Answer
 > **Crazy paving → pulmonary alveolar proteinosis**
@@ -41,7 +41,7 @@ Two components? Pattern name? Exam Dx and treatment?
 
 ![[CR p16 fig2.jpg|520]]
 
-Touch pleura/fissures? Any pattern? Distribution and leading Dx?
+*Look at: innumerable tiny uniform nodules in both lungs; do they touch pleura and fissures?*
 
 > [!success]- Answer
 > **Miliary TB (random)**
@@ -67,12 +67,12 @@ Touch pleura/fissures? Any pattern? Distribution and leading Dx?
 
 ![[CTC1 p83 d1.jpg|520]]
 
-- Smooth symmetric (edema) vs nodular asymmetric (lymphangitic)
+*Septal thickening: smooth symmetric = edema; nodular asymmetric = lymphangitic tumor.*
 
 *CTC1 p83*
 
 > [!tip] Crack the Core
-> Lymphangitic carcinomatosis: most common = **lung cancer**; extrathoracic = **breast, stomach, pancreas, prostate**
+> Lymphangitic carcinomatosis: unilateral → **lung cancer** most common; extrathoracic = **breast, stomach, pancreas, prostate**
 
 **Crazy paving** = septal thickening **on** ground glass
 
@@ -106,7 +106,7 @@ Touch pleura/fissures? Any pattern? Distribution and leading Dx?
 
 ![[CTC1 p82 d1.jpg|520]]
 
-- L: random (to pleura); middle: perilymphatic (on fissure); R: centrilobular (spares pleura)
+*Nodule patterns: random (reaches pleura), perilymphatic (clumped on fissure), centrilobular (spares pleura).*
 
 *CTC1 p82*
 

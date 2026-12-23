@@ -35,11 +35,11 @@ Session 297 of 398 · Fri Feb 11, 2028 · ~9 min · Notes: [[Thoracic - Mediasti
 
 ![[CR p70 fig2.jpg|520]]
 
-- Sagittal: prevascular (blue), visceral (pink), paravertebral (orange)
+*ITMIG compartments, sagittal: prevascular (blue), visceral (pink), paravertebral (orange).*
 
 ![[CR p70 fig1.jpg|520]]
 
-- Axial, two levels, same colors
+*Same compartments on axial CT at two levels; paravertebral starts 1 cm behind the vertebral front edge.*
 
 *CR 2e p70*
 
@@ -56,7 +56,7 @@ Session 297 of 398 · Fri Feb 11, 2028 · ~9 min · Notes: [[Thoracic - Mediasti
 
 ![[CR p71 fig1.jpg|520]]
 
-- Posterior junction (dark blue), paratracheal stripes (green), anterior junction (red), AP window (star), azygoesophageal recess (light blue), paraspinal lines (orange)
+*Normal frontal landmarks: posterior junction (dark blue), paratracheal stripes (green), anterior junction (red), AP window (star), azygoesophageal recess (light blue), paraspinal lines (orange).*
 
 *CR 2e p71*
 

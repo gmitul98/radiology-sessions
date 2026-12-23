@@ -27,7 +27,7 @@ Session 42 of 398 · Fri Feb 5, 2027 · ~12 min · Notes: [[GI - Liver#9. Liver 
 
 ![[CR p120 fig1.jpg|520]]
 
-Crescent along right lobe (yellow, L)? Dark branching areas (yellow, R)? Red arrow? Active bleeding?
+Left CTA: crescentic collection along the right lobe (yellow); right PV phase: geographic/linear hypodense areas (yellow), chest wall collection (red); look for extravasation
 
 > [!success]- Answer
 > **Subcapsular hematoma + lacerations**
@@ -42,7 +42,7 @@ Crescent along right lobe (yellow, L)? Dark branching areas (yellow, R)? Red arr
 
 ![[CR p121 fig1.jpg|520]]
 
-Enlarged part (yellow)? Peripheral enhancement (red)? Dx? Why does that part survive?
+Contrast CT: massive caudate and right posterior segment (yellow), atrophic remainder, geographic peripheral enhancement (red)
 
 > [!success]- Answer
 > **Chronic Budd-Chiari** (congenital form)
@@ -126,11 +126,6 @@ Enlarged part (yellow)? Peripheral enhancement (red)? Dx? Why does that part sur
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p121 fig1.jpg\|240]] | **Budd-Chiari** | HV/IVC occluded; caudate spared, big |
-| — | **VOD** | Main HVs patent but narrow; caudate not spared; post-SCT |
-| — | **Passive congestion** | Dilated IVC/HVs; arterial-phase reflux from RA |
-| — | **Peliosis** | Central → outward enhancement (reverse of hemangioma); steroids, OCP, HIV, transplant, Bartonella |
-| — | **HA stenosis (transplant)** | Tardus-parvus |
-| — | **PTLD** | EBV lymphoma anywhere; ↓ immunosuppression |
 
 *CR 2e p121*
 

@@ -27,11 +27,10 @@ Session 72 of 398 · Mon Mar 22, 2027 · ~9 min · Notes: [[MSK - Bone lesions o
 
 ![[CR p957 fig2.jpg|520]]
 
-Signal, shape, site? Dx? Two other sites? Meaning of calcium?
+Sagittal FS T2: lobulated very T2-bright midline mass destroying lower sacrum and coccyx
 
 > [!success]- Answer
 > **Sacrococcygeal chordoma**
-> - Lobulated, **very T2 bright**, lower sacrum, coccyx destroyed, pararectal extension; **midline**
 > - Notochord remnant; patchy septal enhancement
 > - Other sites: **clivus**, **vertebral body (C2)**
 > - Calcium = **necrosis**, not bone formation
@@ -42,11 +41,10 @@ Signal, shape, site? Dx? Two other sites? Meaning of calcium?
 
 ![[CR p958 fig1.jpg|520]]
 
-Position and cortex? Dense sliver? Dx? Fluid levels change it?
+Proximal tibia: central metaphyseal lucency, thin cortex, fracture with a dependent bone sliver
 
 > [!success]- Answer
 > **Simple bone cyst, pathologic fracture**
-> - **Central** metaphyseal, mild expansion, thinned cortex; no periosteal reaction
 > - **Fallen fragment sign** (pathognomonic in this setting)
 > - Up to ~2/3 fracture
 > - Fluid levels nonspecific (SBC after fracture, ABC, GCT, telangiectatic OS)
@@ -119,7 +117,6 @@ Position and cortex? Dense sliver? Dx? Fluid levels change it?
 | — | **SBC** | Child; proximal humerus/femur; central; fallen fragment |
 | — | **ABC** | <30; balloon-like, ± eccentric; posterior elements; thin septa |
 | ![[CR p941 fig4.jpg\|240]] | **Telangiectatic OS** | Fluid level + enhancing solid nodules |
-| — | **Adamantinoma** | Malignant, soap-bubbly tibia; mimics FD |
 
 *CR 2e pp941, 957; CTC2 p92*
 
@@ -144,3 +141,6 @@ Position and cortex? Dense sliver? Dx? Fluid levels change it?
 
 > [!question]- Nonsurgical SBC treatment?
 > Intralesional methylprednisolone
+
+> [!question]- Chordoma: other two sites? Meaning of calcium?
+> Clivus, vertebral body (C2); necrosis

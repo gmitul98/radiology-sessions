@@ -27,11 +27,10 @@ Session 189 of 398 · Tue Sep 7, 2027 · ~11 min · Notes: [[MSK - Basics of MRI
 
 ![[CR p994 fig1.jpg|520]]
 
-Tendon? Surrounding signal? Dx?
+Axial FS T2: fluid completely surrounding the tendon behind the medial malleolus (arrows)
 
 > [!success]- Answer
 > **Posterior tibial tenosynovitis**
-> - Posterior tibial tendon, behind medial malleolus
 > - Large fluid collection **circumferentially** in sheath (arrows)
 > - Fluid fully surrounding tendon = MRI definition
 >

@@ -27,9 +27,9 @@ Session 102 of 398 · Mon May 3, 2027 · ~12 min · Notes: [[Neuro - Stroke#4. M
 
 ![[CR p676 fig1.jpg|520]]
 
-Territory? Which sequence shows more, and why? ADC? GRE/MRA findings?
+DWI bright in frontal/temporal opercula, insula, putamen, caudate; FLAIR change smaller
 
-> [!success]- Answer
+> [!success]- Territory? Which sequence shows more, and why? ADC? GRE/MRA findings?
 > **Acute right MCA infarct**
 > - DWI bright: frontal/temporal opercula, insula, putamen, caudate
 > - FLAIR change (arrows) smaller than DWI early; FLAIR lags
@@ -45,7 +45,7 @@ Territory? Which sequence shows more, and why? ADC? GRE/MRA findings?
 ## MRI of acute stroke
 
 - MRI answers: present? (DWI) → age? (DWI/ADC/FLAIR/mass effect/enhancement) → cause? (distribution)
-- DWI = most sensitive; positive within minutes
+- **DWI = most sensitive**; positive within minutes
 - FLAIR lags, looks smaller early
 - DWI+ / FLAIR− → likely < ~4.5 h → unknown-onset stroke may still get IV tPA
 - Bright DWI ≠ stroke → check ADC and pattern
@@ -69,9 +69,6 @@ Territory? Which sequence shows more, and why? ADC? GRE/MRA findings?
 | **Chronic** > ~2 wk | Normal / bright | Encephalomalacia, gliosis | Volume loss |
 
 - Mass effect peak 3–5 d; enhancement ~6 d–6 wk → don't coincide
-- Enhancement + real mass effect → not simple infarct → think tumor
-- ADC: dark → normal → bright over time; DWI may stay bright (shine-through)
-
 > [!tip] Crack the Core
 > Subacute infarct = enhances **without** mass effect. CTC rule of 3s (starts 3 d, peaks 3 wk, gone 3 mo); CR "2-2-2" rule. Think weeks.
 
@@ -94,8 +91,8 @@ Territory? Which sequence shows more, and why? ADC? GRE/MRA findings?
 
 ## Stroke patterns
 
-- Border zones → low flow (hypotension, tight carotid)
-- Multiple territories, bilateral → central embolic source (heart)
+- **Border zones** (ACA–MCA, MCA–PCA, deep WM chain) → low flow (hypotension, arrest, tight carotid)
+- **Multiple territories, bilateral** → central embolic source (AF, endocarditis)
 - Non-arterial, parasagittal, hemorrhagic → venous thrombosis
 - Single small deep lesion → lacunar (small vessel)
 
@@ -126,15 +123,6 @@ Territory? Which sequence shows more, and why? ADC? GRE/MRA findings?
 | — | **Other restrictors** (abscess, herpes, lymphoma, epidermoid, CJD) | Restrict but don't fit the clinical/territorial picture; CJD cortical |
 
 *CR 2e pp675–676*
-
-## Lookalikes: mechanism
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Watershed** | ACA–MCA / MCA–PCA borders or deep white matter chain; shock, arrest, carotid stenosis |
-| — | **Cardioembolic** | Many small foci, several territories, both sides; AF, endocarditis |
-| — | **Lacunar** | Single small deep infarct |
-| — | **Venous** | Ignores arterial borders; heterogeneous restriction; bleeds; dense sinus / empty delta |
 
 ---
 

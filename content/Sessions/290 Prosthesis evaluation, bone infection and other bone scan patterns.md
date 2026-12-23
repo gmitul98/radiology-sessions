@@ -27,9 +27,9 @@ Session 290 of 398 · Wed Feb 2, 2028 · ~10 min · Notes: [[Nucs - Musculoskele
 
 ![[CR p475 fig1.jpg|520]]
 
-Which phases abnormal? Cellulitis or osteomyelitis? When would you need another study?
+Focal uptake at the great toe (arrows) on all three phases
 
-> [!success]- Answer
+> [!success]- Which phases abnormal? Cellulitis or osteomyelitis? When would you need another study?
 > **Osteomyelitis, left great toe**
 > - Focal uptake (arrows) on **all three phases**
 > - Cellulitis: hot early, **bone normal on delays**
@@ -42,9 +42,9 @@ Which phases abnormal? Cellulitis or osteomyelitis? When would you need another 
 
 ![[CR p476 fig1 crop.jpg|520]]
 
-Which bones, how much? Radiograph/CT? Dx? Meaning of a new cold spot?
+Whole right humerus heterogeneously hot; left hemipelvis less so (posterior view)
 
-> [!success]- Answer
+> [!success]- Which bones, how much? Radiograph/CT? Dx? Meaning of a new cold spot?
 > **Paget disease (polyostotic)**
 > - Whole right humerus heterogeneously hot; left hemipelvis less so (posterior view)
 > - Humerus: cortical + trabecular thickening; left ilium: coarse asymmetric trabeculae
@@ -132,18 +132,9 @@ Which bones, how much? Radiograph/CT? Dx? Meaning of a new cold spot?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p475 fig1.jpg\|240]] | **Osteomyelitis** | Focal, hot on 3 phases |
-| — | **Cellulitis** | Hot flow/pool, normal delayed bone |
-| — | **Septic arthritis** | Both sides of joint |
-| — | **Discitis** | Two adjacent bodies |
 | ![[CTC1 p506 d2.jpg\|240]] | **Infected hip, WBC** | WBC hot at right proximal femur where colloid was cold |
 | ![[CR p476 fig1 crop.jpg\|240]] | **Paget** | Whole enlarged bone hot |
 | ![[CTC1 p499 d1 crop.jpg\|240]] | **HOA** | Tramlines along femur and tibia |
-| — | **AVN** | Cold early; donut later |
-| — | **CRPS** | Periarticular, many small joints |
-| — | **Loosening** | Focal stem tip + lesser trochanter |
-| — | **Prosthesis infection** | Diffuse |
-| — | **HO** | Mild greater trochanter |
-
 *CR 2e pp475–476; CTC1 pp499, 506*
 
 ---

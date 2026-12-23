@@ -27,7 +27,7 @@ Session 273 of 398 · Fri Jan 7, 2028 · ~11 min · Notes: [[MSK - Hip#3. Hip di
 
 ![[CR p1035 fig3.jpg|520]]
 
-Dark line? Intra- or extracapsular, and why it matters? Why MRI? Fixation if nondisplaced?
+Dark fracture line across neck (arrows)
 
 > [!success]- Answer
 > **Occult nondisplaced femoral neck fracture**
@@ -42,7 +42,7 @@ Dark line? Intra- or extracapsular, and why it matters? Why MRI? Fixation if non
 
 ![[CR p1039 fig2.jpg|520]]
 
-Subtle first finding? Dx? Fitting features of later fracture? Next imaging?
+Left: focal **lateral subtrochanteric cortical thickening** (yellow arrow)
 
 > [!success]- Answer
 > **Atypical femoral fracture**
@@ -60,7 +60,6 @@ Subtle first finding? Dx? Fitting features of later fracture? Next imaging?
 - **Posterior ~90%** (dashboard knee)
 - Head **superior** to acetabulum; femur **internally rotated**, flexed → **lesser trochanter hidden**; head may look smaller
 - Associated **posterior wall** and **femoral head** fractures (fovea)
-- CR text says "90% of hip fractures" → means dislocations
 - Head fractures: posterior dislocation, GSW; isolated uncommon
 
 > [!tip] Crack the Core
@@ -81,12 +80,12 @@ Subtle first finding? Dx? Fitting features of later fracture? Next imaging?
 | --- | --- | --- | --- |
 | **Femoral neck** | Intra | Valgus impacted (nondisplaced) | ORIF |
 | | | Varus (displaced) | Arthroplasty (active) / hemiarthroplasty (debilitated); ORIF if young |
-| **Basicervical** | Extra | Any | DHS |
+| **Basicervical** | Extra (CR: intra) | Any | DHS |
 | **Intertrochanteric** | Extra | Stable: single line, lateral cortex intact | DHS |
 | | | Unstable: comminuted or lateral cortex | IM nail |
 | **Subtrochanteric** | Extra | LT to 5 cm below | IM nail |
 
-- Garden/Pauwels skipped (poor interobserver agreement); subcapital vs transcervical irrelevant
+- Garden/Pauwels: poor interobserver agreement; what matters is displacement
 - Imaging: AP pelvis + **cross-table lateral**; **no frog-leg** in trauma (displaces)
 - Negative film, high suspicion → **MRI** (gold standard) or CT
 - **Greater trochanter "only"** → usually occult intertrochanteric → MRI for extent
@@ -129,7 +128,6 @@ Subtle first finding? Dx? Fitting features of later fracture? Next imaging?
 | --- | --- | --- |
 | ![[CR p1036 fig1.jpg\|240]] | **Femoral neck fracture** | Top valgus impacted (ORIF); bottom varus (arthroplasty) |
 | ![[CR p1038 fig2.jpg\|240]] | **Intertrochanteric, stable** | Single line; DHS |
-| — | **Subtrochanteric** | LT to 5 cm below; IM nail |
 | ![[CR p1034 fig2.jpg\|240]] | **Posterior hip dislocation** | Head superior; LT hidden (yellow); posterior wall fracture (red) |
 
 ## Lookalikes: side and patient
@@ -138,8 +136,6 @@ Subtle first finding? Dx? Fitting features of later fracture? Next imaging?
 | --- | --- | --- |
 | ![[CR p1039 fig1.jpg\|240]] | **Femoral neck stress fractures** | Left medial (compressive); right lateral (tensile) |
 | ![[CTC2 p42 d1.jpg\|240]] | **Atypical femoral fracture** | Lateral cortical beak; inset → transverse fracture |
-| — | **Classic shaft stress fracture** | Medial cortex |
-| — | **Adult lesser trochanter fracture** | Pathologic |
 
 *CR 2e pp1034–1039; CTC2 p42*
 

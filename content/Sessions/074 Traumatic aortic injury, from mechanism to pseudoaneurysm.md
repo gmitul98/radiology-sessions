@@ -27,7 +27,7 @@ Session 74 of 398 · Wed Mar 24, 2027 · ~11 min · Notes: [[Vascular - Traumati
 
 ![[CR p547 fig1.jpg|520]]
 
-Two CXR findings? Next step? CT arrow? Why here?
+*Look at: mediastinal width and contour on CXR, the ETT position; on CT, the tissue around the arch (arrow).*
 
 > [!success]- Answer
 > **Blunt traumatic aortic injury**
@@ -43,7 +43,7 @@ Two CXR findings? Next step? CT arrow? Why here?
 
 ![[CR p547 fig2.jpg|520]]
 
-Linear structure? Dx? Gold standard? Repair?
+*Look at: thin linear lucency inside the isthmus lumen and the blood hugging the aortic wall.*
 
 > [!success]- Answer
 > **Acute traumatic aortic injury, isthmus**
@@ -57,13 +57,13 @@ Linear structure? Dx? Gold standard? Repair?
 
 ![[CR p548 fig2.jpg|520]]
 
-Location and lining? What? How formed? Calcium effect?
+*Look at: outpouching off the isthmus underside and its thin rim.*
 
 > [!success]- Answer
 > **Chronic post-traumatic pseudoaneurysm, isthmus**
-> - Bulge off isthmus with thin **calcified rim**
->
 > ![[CR p548 fig3.jpg|420]]
+>
+> *Bulge off the isthmus with a thin **calcified rim**.*
 >
 > - **Contained rupture** (not all 3 layers); from **missed/untreated** injury; ± thrombus
 > - Rim calcification thought **protective** against rupture
@@ -130,19 +130,12 @@ Location and lining? What? How formed? Calcium effect?
 | --- | --- | --- |
 | ![[CTC2 p318 d1.jpg\|240]] | **Isthmus pseudoaneurysm** | Underside outpouching just beyond left subclavian origin |
 | ![[CR p548 fig1.jpg\|240]] | **Diaphragmatic hiatus** | Abrupt contour break at crus |
-| — | **Root/ascending** | Rarely seen; most die before arrival |
-| — | **Arch branch origins** | Flap/irregularity at branch origin |
 
 ## Lookalikes: injury or not, how deep?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p547 fig3.jpg\|240]] | **Aortic injury** | Isthmus break, flap, hematoma hugging wall |
-| — | **Venous hemorrhage** | Fat plane, smooth aorta |
-| — | **Ductus bump** | Smooth lesser-curve bulge; normal |
-| — | **Minimal aortic injury** | Flap <1 cm, intima only, normal contour |
-| — | **Chronic pseudoaneurysm** | Isthmus, rim-calcified, found years later |
-| — | **True aneurysm** | 3 layers, ≥1.5×, fusiform |
 
 *CTC2 p318; CR 2e pp547–548*
 

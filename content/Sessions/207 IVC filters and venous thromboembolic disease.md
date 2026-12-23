@@ -27,11 +27,10 @@ Session 207 of 398 · Fri Oct 1, 2027 · ~9 min · Notes: [[IR - Venous interven
 
 ![[CR p623 fig1.jpg|520]]
 
-Anomaly? Why it matters? Filter site? Cavogram clue without CT?
+CT (top): a vein on each side of the aorta (arrows); left cavogram (bottom): left renal vein drains into the left-sided vein
 
 > [!success]- Answer
 > **Duplicated IVC**
-> - CT: IVC on each side of aorta (arrows); left cavogram: left renal vein drains into left IVC
 > - Filter in one cava → other cava stays open route for clot
 > - Filter **above confluence** (suprarenal) or **one in each IVC**; this patient: single filter above confluence
 > - Clue: no inflow from contralateral iliac on one-sided injection
@@ -98,9 +97,6 @@ Anomaly? Why it matters? Filter site? Cavogram clue without CT?
 | --- | --- | --- |
 | ![[CR p624 fig2.jpg\|240]] | **Retroaortic LRV** | Left renal vein (yellow) enters well below right (red) → filter below it |
 | ![[CR p623 fig2.jpg\|240]] | **Duplicated IVC** | Filter tip above confluence (arrow) |
-| — | **Megacava** | Over 28–30 mm → Bird's Nest or bilateral iliac |
-| — | **Pregnancy** | Suprarenal |
-| — | **Renal/gonadal vein clot** | Suprarenal, above clot |
 
 *CR 2e pp623–624*
 
@@ -133,3 +129,6 @@ Anomaly? Why it matters? Filter site? Cavogram clue without CT?
 
 > [!question]- Alba vs cerulea dolens?
 > Collaterals open (alba) vs clotted with ischemia (cerulea)
+
+> [!question]- Duplicated IVC: filter options?
+> Above confluence, or one filter in each IVC

@@ -27,7 +27,7 @@ Session 260 of 398 · Fri Dec 17, 2027 · ~12 min · Notes: [[Head & Neck - Temp
 
 ![[CR p824 fig1.jpg|520]]
 
-Abnormality anterior to oval window? Dx and subtype? Where else to look?
+Lucent bone just anterior to the oval window (fissula ante fenestram); fixes the stapes footplate → conductive loss
 
 > [!success]- Answer
 > **Fenestral otospongiosis (otosclerosis)**
@@ -41,7 +41,7 @@ Abnormality anterior to oval window? Dx and subtype? Where else to look?
 
 ![[CR p828 fig1 crop.jpg|520]]
 
-T2 vs CSF? ADC/DWI? Dx and main mimic?
+Lobulated CSF-like CPA lesion insinuating around vessels and nerves, bright on DWI; DWI separates it from arachnoid cyst
 
 > [!success]- Answer
 > **Epidermoid cyst, left CPA**
@@ -100,7 +100,7 @@ T2 vs CSF? ADC/DWI? Dx and main mimic?
 ## CPA and IAC masses
 
 - CPA: pons, cerebellum, posterior petrous bone; CN V, VII, VIII, AICA
-- **Vestibular schwannoma (over 75%):** 5th–7th decade; NF2 → 2nd decade, bilateral; T2 bright; avid heterogeneous enhancement; cystic when large; **ice cream cone**; **widens porus**; calcs rare
+- **Vestibular schwannoma (~75%):** 5th–7th decade; NF2 → 2nd decade, bilateral; T2 bright; avid heterogeneous enhancement; cystic when large; **ice cream cone**; **widens porus**; calcs rare
 - **Meningioma (10–15%):** dural tail, hyperostosis, calcs ~20%, homogeneous; porus usually normal
 - **Epidermoid (~5%):** CSF-like CT/T1/T2; doesn't null FLAIR; **restricts**; rare T1-bright "white epidermoid"
 - **Arachnoid cyst:** CSF on all sequences

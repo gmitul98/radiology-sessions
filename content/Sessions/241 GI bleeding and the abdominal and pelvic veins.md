@@ -27,7 +27,7 @@ Session 241 of 398 · Thu Nov 18, 2027 · ~11 min · Notes: [[Vascular - Mesente
 
 ![[CR p570 fig4.jpg|520]]
 
-Bright focus? Delayed-phase confirmation? Source? If persistent?
+*Look at: dependent bright contrast focus in a right-colon diverticulum (red arrow) on arterial phase.*
 
 > [!success]- Answer
 > **Active diverticular bleed**
@@ -42,7 +42,7 @@ Bright focus? Delayed-phase confirmation? Source? If persistent?
 
 ![[CR p572 fig1.jpg|520]]
 
-Structures at arrows? Variant? Filter impact? Cavogram clue?
+*Look at: the two round venous structures (arrows), one on each side of the aorta.*
 
 > [!success]- Answer
 > **Duplicated IVC**

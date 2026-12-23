@@ -27,7 +27,7 @@ Session 86 of 398 · Fri Apr 9, 2027 · ~11 min · Notes: [[Head & Neck - Orbits
 
 ![[CR p773 fig1.jpg|520]]
 
-Muscles enlarged, sides? Fat? Dx, apex complication?
+Bilateral enlarged inferior and medial recti with spared tendons and more orbital fat; apical crowding threatens the optic nerve
 
 > [!success]- Answer
 > **Thyroid-associated orbitopathy (Graves)**
@@ -41,7 +41,7 @@ Muscles enlarged, sides? Fat? Dx, apex complication?
 
 ![[CR p775 fig1.jpg|520]]
 
-Location, what's inseparable? Indents or molds to globe? Dx, subtype?
+Slightly dense superolateral mass molding to the globe without deforming it; painless, older adult
 
 > [!success]- Answer
 > **Orbital lymphoma**
@@ -122,7 +122,6 @@ Location, what's inseparable? Indents or molds to globe? Dx, subtype?
 | ![[CTC2 p276 d1.jpg\|240]] | **Thyroid orbitopathy** | Fat belly, thin tendon at globe |
 | ![[CR p773 fig3.jpg\|240]] | **Thyroid orbitopathy, fatty** | Bilateral proptosis from fat; normal muscles |
 | ![[CR p774 fig2.jpg\|240]] | **Optic neuritis** | Unilateral T2-bright nerve blurring into CSF; MS plaques |
-| — | **Lymphoma** | Painless, lacrimal, not muscle-based, low ADC |
 
 ## Lookalikes: crossing spaces
 
@@ -130,8 +129,6 @@ Location, what's inseparable? Indents or molds to globe? Dx, subtype?
 | --- | --- | --- |
 | ![[CR p776 fig2.jpg\|240]] | **Scirrhous breast met** | Infiltrating L orbital tissue, no proptosis |
 | ![[CTC2 p275 d1.jpg\|240]] | **Metastatic neuroblastoma** | Bilateral enhancing tumor, greater sphenoid wings, child |
-| — | **Venolymphatic malformation** | Multilocular cysts, fluid levels, no Valsalva change |
-| — | **Plexiform NF** | Serpentine along CN V branches; sphenoid dysplasia, buphthalmos, glioma |
 
 *CR 2e pp773–776; CTC2 pp275–276*
 

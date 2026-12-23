@@ -27,7 +27,7 @@ Session 71 of 398 · Fri Mar 19, 2027 · ~9 min · Notes: [[GI - Hepatic Doppler
 
 ![[CR p128 fig1.jpg|520]]
 
-Parallel lines and contents? Dx? R/L portal vein direction? Next step?
+Color Doppler along the stent: parallel echogenic stent walls (arrows); note what fills (or doesn't fill) the lumen
 
 > [!success]- Answer
 > **TIPS occlusion**
@@ -41,7 +41,7 @@ Parallel lines and contents? Dx? R/L portal vein direction? Next step?
 
 ![[CR p129 fig1.jpg|520]]
 
-Waveform? More or less pulsatile? Three causes?
+Hepatic vein spectral Doppler: steady band below baseline with no A, S, V, D waves
 
 > [!success]- Answer
 > **Flattened (monophasic) hepatic vein waveform**
@@ -73,10 +73,9 @@ Waveform? More or less pulsatile? Three causes?
 | Stent velocity | 90–190 cm/s | **>190 or <90**, or Δ >50 | **No flow** |
 | Main PV | Hepatopetal | Hepatopetal, **<30 cm/s** | Hepatopetal |
 | R/L PV | **Hepatofugal** (into stent) | May convert | **Hepatopetal** |
-| Clinical | Ascites, varices improve | Ascites returns | Ascites, bleeding return |
+| Clinical | Ascites, varices improve | **Ascites returns** (indirect sign) | Ascites, bleeding return |
 
 - **Flow conversion** (R/L PV switches away from stent) = warning
-- New/increasing ascites = indirect sign
 - Surveillance: baseline → **1 mo** → **q3 mo × 1 y** → **q6–12 mo**
 - First ~2 weeks: **air in graft** mimics occlusion
 
@@ -123,11 +122,7 @@ Waveform? More or less pulsatile? Three causes?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **TR** | Tall A, V; S small/flipped; **D > S** |
-| — | **Right heart failure** | Tall A, V; S preserved; **S > D** |
 | ![[CR p129 fig1.jpg\|240]] | **Flattened** | No phasicity; stiff liver/narrowed outflow |
-| — | **Absent** | Budd-Chiari |
-| — | **VOD** | Hepatic veins patent; PV slow/reversed/to-and-fro |
 
 *CR 2e pp127–129*
 

@@ -27,11 +27,10 @@ Session 53 of 398 · Tue Feb 23, 2027 · ~11 min · Notes: [[MSK - Bone lesions 
 
 ![[CR p938 fig1.jpg|520]]
 
-Lesion and surroundings? Dx? Bone scan? Treatment?
+Sacral ala: small lucency with central calcification (yellow) and surrounding sclerosis (red)
 
 > [!success]- Answer
 > **Osteoid osteoma, sacral ala**
-> - Lucent **nidus** with central calcification (yellow), reactive sclerosis (red)
 > - Posterior-element location; CT = best test for nidus
 > - Bone scan: **double density sign** (hot nidus, fainter halo)
 >
@@ -46,11 +45,10 @@ Lesion and surroundings? Dx? Bone scan? Treatment?
 
 ![[CR p940 fig1.jpg|520]]
 
-Location and matrix? Periosteal reaction? Dx? Staging?
+Distal femoral metaphysis, open physis: cloud-like bone matrix with sunburst periosteal reaction (yellow)
 
 > [!success]- Answer
 > **Conventional osteosarcoma, distal femur**
-> - Metaphysis, open physis; **cloud-like osteoid** matrix
 > - **Sunburst** periosteal reaction (yellow); Codman triangle = other classic
 > - Staging: **MRI whole bone** (skip lesions ~5%), **chest CT**, bone scan
 >
@@ -121,7 +119,6 @@ Location and matrix? Periosteal reaction? Dx? Staging?
 | ![[CR p939 fig1.jpg\|240]] | **Osteoblastoma** | Expansile lytic lesion with mineral, C5 body → lateral mass/lamina; >2 cm |
 | — | **Bone island** | Small spiculated medullary focus; scan normal |
 | — | **Osteopoikilosis** | Many islands around joints; keloids |
-| — | **Osteopathia striata** | Vertical stripes, pelvic fan |
 
 ## Lookalikes: osteosarcoma subtypes
 
@@ -155,3 +152,6 @@ Location and matrix? Periosteal reaction? Dx? Staging?
 
 > [!question]- Teen treated for femoral bone tumor, sudden pneumothorax?
 > Osteosarcoma lung mets
+
+> [!question]- Osteosarcoma staging studies?
+> MRI whole bone (skip lesions), chest CT, bone scan

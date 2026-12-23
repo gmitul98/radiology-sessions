@@ -27,7 +27,7 @@ Session 343 of 398 · Tue Apr 18, 2028 · ~13 min · Notes: [[Peds - Pediatric m
 
 ![[CR p1180 fig1.jpg|520]]
 
-Where is the bend? Arrows? Dx and form? Vs physiologic?
+Both legs: medial proximal tibial metaphyses slope down (arrows), varus at the metaphysis not the joint; bilateral in a toddler
 
 > [!success]- Answer
 > **Infantile Blount disease (tibia vara)**
@@ -42,7 +42,7 @@ Where is the bend? Arrows? Dx and form? Vs physiologic?
 
 ![[CR p1181 fig1.jpg|520]]
 
-Arrows? Pattern? Cause? Why not physiologic?
+Femur: symmetric smooth periosteal new bone along the diaphysis (arrows) in a newborn with CHD on prostaglandins
 
 > [!success]- Answer
 > **Prostaglandin periosteal reaction**
@@ -57,7 +57,7 @@ Arrows? Pattern? Cause? Why not physiologic?
 
 ![[CR p1182 fig1.jpg|520]]
 
-Abnormal side, structure? Dx? Head tilt, chin? Treatment?
+Neck US: fusiform enlargement of left SCM (arrow), right normal; head tilts toward lesion, chin away
 
 > [!success]- Answer
 > **Fibromatosis colli (torticollis)**
@@ -111,7 +111,9 @@ Abnormal side, structure? Dx? Head tilt, chin? Treatment?
 
 ![[CTC1 p247 d1.jpg|520]]
 
-*CTC1 p247*: NF1 anterior tibial bowing, distal fibular pseudarthrosis
+- NF1: anterior tibial bowing with distal fibular pseudarthrosis
+
+*CTC1 p247*
 
 ---
 
@@ -125,7 +127,6 @@ Abnormal side, structure? Dx? Head tilt, chin? Treatment?
 
 > [!tip] Crack the Core
 > Not physiologic if before 1 mo, tibia before femur, or diaphysis spared
-
 > [!tip] Crack the Core
 > Sternotomy wires / CHD on chest film + arm periosteal reaction = prostaglandins
 
@@ -151,7 +152,6 @@ Abnormal side, structure? Dx? Head tilt, chin? Treatment?
 - **Radial dysplasia**: VACTERL, Holt-Oram, Fanconi, TAR
 - **Caudal regression**: maternal diabetes, VACTERL, Currarino triad
 - **Scoliosis**: usually idiopathic, adolescent girls; segmentation anomalies, NF1
-
 > [!tip] Crack the Core
 > Torticollis: head tilts toward lesion, chin away
 

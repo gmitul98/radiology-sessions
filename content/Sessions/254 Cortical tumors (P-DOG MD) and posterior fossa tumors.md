@@ -27,7 +27,7 @@ Session 254 of 398 · Thu Dec 9, 2027 · ~12 min · Notes: [[Neuro - Brain tumor
 
 ![[CR p713 fig1.jpg|520]]
 
-Describe? Dx? Cousin with a dural tail? What would CT add?
+Cystic right temporal mass, large solid nodule (arrows), mild edema, mild midline shift
 
 > [!success]- Answer
 > **Ganglioglioma**
@@ -42,7 +42,7 @@ Describe? Dx? Cousin with a dural tail? What would CT add?
 
 ![[CR p718 fig1.jpg|520]]
 
-Location, density? Dx? Confirming MRI finding? Preop imaging?
+**Midline** posterior fossa mass (arrows), **hyperdense**, nearly effacing 4th ventricle; hydrocephalus
 
 > [!success]- Answer
 > **Medulloblastoma**

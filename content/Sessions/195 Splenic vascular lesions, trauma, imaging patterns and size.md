@@ -27,7 +27,7 @@ Session 195 of 398 · Wed Sep 15, 2027 · ~12 min · Notes: [[GI - Spleen#8. Vas
 
 ![[CR p169 fig1.jpg|520]]
 
-Describe? Dx? Cause old vs young? Whole spleen non-enhancing?
+Contrast CT: posterior peripheral wedge-shaped area of non-enhancement (arrows)
 
 > [!success]- Answer
 > **Splenic infarct**
@@ -41,7 +41,7 @@ Describe? Dx? Cause old vs young? Whole spleen non-enhancing?
 
 ![[CR p171 fig1.jpg|520]]
 
-Injury and grade in each? Phase to read?
+Left: large crescentic collection compressing the spleen (arrows), no contrast blush; right: fragmented spleen with surrounding blood
 
 > [!success]- Answer
 > **Left: subcapsular hematoma, grade III. Right: shattered spleen, grade V**
@@ -99,7 +99,7 @@ Injury and grade in each? Phase to read?
 | --- | --- | --- | --- |
 | I | Subcapsular <10% | <1 cm | — |
 | II | Subcapsular 10–50%; intraparenchymal <5 cm | 1–3 cm | — |
-| III | >50%; ruptured | >3 cm | — |
+| III | >50%; ruptured; intraparenchymal ≥5 cm | >3 cm | — |
 | IV | — | Hilar, >25% devascularized | PSA, AVF, contained bleed |
 | V | — | Shattered | Bleeding into peritoneum |
 
@@ -122,7 +122,7 @@ Injury and grade in each? Phase to read?
 *CR 2e pp165–169*
 
 - Cystic splenic lesion → **color Doppler** first
-- Splenomegaly: **>14 cm sagittal**
+- Splenomegaly: **>14 cm sagittal** (Core Review ≥13 cm max)
   - Mild–moderate: portal HTN (most common), infection, AIDS
   - Moderate–marked: leukemia/lymphoma, mono
   - Massive: **myelofibrosis**
@@ -144,24 +144,8 @@ Injury and grade in each? Phase to read?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p170 fig1.jpg\|240]] | **Gamna-Gandy** | Bloom on in-phase; cirrhotic liver |
-| — | **Peliosis** | Blood-filled spaces + liver peliosis |
-| — | **SAA** | Saccular, mid–distal artery |
-| — | **Gaucher** | Splenomegaly, nodules, Erlenmeyer, H vertebrae |
-| — | **Splenic vein thrombosis** | Pancreatitis, isolated gastric varices |
 
 *CR 2e p170*
-
-## Lookalikes: injured spleen
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Hematoma** | Crescent flattening spleen |
-| — | **Laceration** | Linear/branching band |
-| — | **Extravasation** | Grows on delays |
-| — | **PSA/AVF** | Stable size, fades |
-| — | **Tiger stripe** | Arterial-phase heterogeneity |
-
----
 
 ## Check yourself
 

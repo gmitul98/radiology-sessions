@@ -27,9 +27,9 @@ Session 160 of 398 · Tue Jul 27, 2027 · ~9 min · Notes: [[Neuro - Vascular ma
 
 ![[CR p688 fig1.jpg|520]]
 
-Lesion at arrow; enhances? Best sequence? What lies next to it? What must surgery spare?
+Dark-rimmed lesion with brighter center, no enhancement (yellow arrow)
 
-> [!success]- Answer
+> [!success]- Lesion at arrow; enhances? Best sequence? What lies next to it? What must surgery spare?
 > **Cavernous malformation, L cerebellum, + adjacent DVA**
 > - Dark rim, brighter center, **no enhancement** (yellow arrow)
 > - **GRE/SWI**: hemosiderin rim blooms; T2 = popcorn with complete dark ring
@@ -45,9 +45,9 @@ Lesion at arrow; enhances? Best sequence? What lies next to it? What must surger
 
 ![[CR p690 fig2.jpg|520]]
 
-Finding? T2/FLAIR/SWI? Dx and recommendation?
+Faint focal enhancement in dorsal pons; no mass effect, no edema
 
-> [!success]- Answer
+> [!success]- Finding? T2/FLAIR/SWI? Dx and recommendation?
 > **Capillary telangiectasia, dorsal pons**
 > - Faint focal enhancement; no mass effect, no edema
 > - T2/FLAIR: invisible; SWI: dark (slow flow, deoxyHb):
@@ -69,7 +69,6 @@ Finding? T2/FLAIR/SWI? Dx and recommendation?
 - **Radiation**-induced
 - CT: round, **hyperdense** (microcalcification)
 - MRI: **popcorn** mixed T1/T2 + **complete hemosiderin rim**, blooms on GRE/SWI; usually no enhancement (± very delayed)
-- Size: single susceptibility dot → giant cystic mass
 - **Occult on CTA and catheter angiography**
 - Giant cavernoma vs hemorrhagic tumor: complete ring + no enhancement
 
@@ -139,8 +138,6 @@ Finding? T2/FLAIR/SWI? Dx and recommendation?
 | ![[CR p688 fig2.jpg\|240]] | **DVA** | Enhancing caput medusa → one collector |
 | ![[CR p689 fig2.jpg\|240]] | **Tiny cavernoma beside DVA** | Single black SWI dot next to vein |
 | ![[CR p690 fig2.jpg\|240]] | **Capillary telangiectasia** | Faint pontine enhancement; normal T2/FLAIR |
-| — | **Radiation-induced cavernomas** | Many blooming dots after childhood whole-brain RT |
-
 *CR 2e pp688–690*
 
 ---

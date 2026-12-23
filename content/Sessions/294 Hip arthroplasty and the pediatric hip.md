@@ -27,7 +27,7 @@ Session 294 of 398 · Tue Feb 8, 2028 · ~10 min · Notes: [[MSK - Hip#10. Hip a
 
 ![[CTC2 p47 d1 crop.jpg|520]]
 
-Proximal bone? Distal bone? Name and mechanism? Significance?
+Proximal: resorption of **greater trochanter + calcar** (upper arrows)
 
 > [!success]- Answer
 > **Stress shielding**
@@ -42,7 +42,7 @@ Proximal bone? Distal bone? Name and mechanism? Significance?
 
 ![[CTC1 p251 d1.jpg|520]]
 
-Right femur (arrow)? Dx? Mimic and discriminator?
+Short hypoplastic right proximal femur, varus
 
 > [!success]- Answer
 > **Proximal focal femoral deficiency (PFFD)**
@@ -88,7 +88,7 @@ Right femur (arrow)? Dx? Mimic and discriminator?
 | SCFE | 12–15, overweight | SH I slip; bilateral ~30% |
 
 **DDH**
-- Risks: **female, breech, oligohydramnios**; bilateral ~1/3
+- Risks: **female, breech, oligohydramnios**; bilateral ~1/3 (CR: 20%)
 - Clues: asymmetric folds, leg length difference, clunk
 - Don't over-read **first week** (maternal estrogen laxity)
 - US **alpha angle over 60°**; acetabular angle **under 30°** at birth (~22° by 1 yr)
@@ -122,14 +122,10 @@ Right femur (arrow)? Dx? Mimic and discriminator?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p47 d2 crop.jpg\|240]] | **Subsidence** | Trochanter-tip to stem-shoulder distance grows |
-| — | **Particle disease** | Smooth lysis, screw holes, normal markers |
-| — | **Infection** | Alternative; raised markers |
-| — | **Creep vs wear** | Even vs eccentric superolateral thinning |
 | ![[CTC1 p250 d1.jpg\|240]] | **DDH US** | Alpha angle (iliac line to bony roof) over 60° normal |
 | ![[CTC1 p250 d2.jpg\|240]] | **DDH radiograph** | H, P, S lines; acetabular angle |
 | ![[CTC1 p251 d2 crop.jpg\|240]] | **SCFE** | Klein's line misses epiphysis (right) |
 | ![[CTC1 p252 d1.jpg\|240]] | **Hip effusion** | Convex anterior capsule over neck (arrow) |
-| — | **Perthes** | Small dense epiphysis, crescent |
 
 *CTC1 pp250–252; CTC2 p47*
 

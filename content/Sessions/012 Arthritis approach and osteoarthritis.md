@@ -27,11 +27,10 @@ Session 12 of 398 · Tue Dec 22, 2026 · ~10 min · Notes: [[MSK - Arthritis#1. 
 
 ![[CR p911 fig1.jpg|520]]
 
-Joint and finding? Dx? Name of shape? Which arthritis spares this joint?
+DIP joints: central erosions with marginal osteophytes (arrows); note shape of the joint surface
 
 > [!success]- Answer
 > **Erosive osteoarthritis**
-> - DIP: **central erosion** + marginal osteophytes (arrows)
 > - Inflammatory OA variant; hands only; DIPs; erosions separate it from plain OA
 > - **Gull wing** sign
 > - RA spares DIPs

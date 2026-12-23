@@ -27,7 +27,7 @@ Session 233 of 398 · Mon Nov 8, 2027 · ~11 min · Notes: [[Head & Neck - Tempo
 
 ![[CR p816 fig2.jpg|520]]
 
-Middle ear content? Missing bone? Dx? Pre-op report items? Confirming MRI?
+Middle ear soft-tissue mass with scutum erosion and ossicles displaced; bone erosion is the key CT clue
 
 > [!success]- Answer
 > **Cholesteatoma (acquired, pars flaccida pattern)**
@@ -42,7 +42,7 @@ Middle ear content? Missing bone? Dx? Pre-op report items? Confirming MRI?
 
 ![[CR p814 fig1.jpg|520]]
 
-Structure and course? Dx? Advice to surgeon?
+Tubular vessel crossing the cochlear promontory through dehiscent bone; vascular retrotympanic mass, never biopsy
 
 > [!success]- Answer
 > **Aberrant ICA**

@@ -27,7 +27,7 @@ Session 219 of 398 · Tue Oct 19, 2027 · ~12 min · Notes: [[Peds - Pediatric g
 
 ![[CR p1143 fig2.jpg|520]]
 
-Mass? Dx? Vessels to check? Hormone effect?
+Contrast CT: heterogeneous necrotic mass replacing liver (top); tumor thrombus expanding IVC (bottom); toddler with very high AFP
 
 > [!success]- Answer
 > **Hepatoblastoma**
@@ -42,7 +42,7 @@ Mass? Dx? Vessels to check? Hormone effect?
 
 ![[CTC1 p212 d1.jpg|520]]
 
-Pancreas? Underlying disease? Name for enlarged fatty pancreas?
+CT: pancreas completely replaced by fat (arrow) → commonest adult CF pancreatic finding
 
 > [!success]- Answer
 > **Cystic fibrosis, complete pancreatic fatty replacement**
@@ -61,11 +61,11 @@ Pancreas? Underlying disease? Name for enlarged fatty pancreas?
 
 **Infantile hemangioma**
 - Under 1 y; most common vascular liver tumor of infancy
-- High-output CHF up to 25%; AFP normal, EGF high; ~half skin hemangiomas
+- High-output CHF up to 25% (Core Review 50–60%); AFP normal, EGF high; ~half skin hemangiomas
 - **Kasabach-Merritt:** vascular tumor + hemolytic anemia + consumptive coagulopathy
 - T2 bright; peripheral enhancement → fill-in
 - Angio: **big celiac, small aorta below celiac**
-- Involutes in 1st year, calcifies; **propranolol**
+- Involutes over months–years (CR: 1st year), calcifies; **propranolol**
 
 > [!tip] Crack the Core
 > Infant with big heart on CXR + liver mass = infantile hemangioma; aorta above celiac larger than below
@@ -124,7 +124,6 @@ Pancreas? Underlying disease? Name for enlarged fatty pancreas?
 - Left: aorta + IVC same side → asplenia; right: interrupted IVC → azygos → SVC → polysplenia
 
 *CTC1 p217*
-
 > [!tip] Crack the Core
 > IVC belongs on the right; bilateral left → no right IVC → azygos continuation (polysplenia); same-side aorta/IVC → asplenia
 

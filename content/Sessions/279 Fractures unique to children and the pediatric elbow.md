@@ -27,7 +27,7 @@ Session 279 of 398 · Tue Jan 18, 2028 · ~11 min · Notes: [[Peds - Pediatric m
 
 ![[CR p1160 fig3.jpg|520]]
 
-Which part is broken? SH type? Why this age? Difference from triplane?
+Ankle AP: vertical fracture through lateral distal tibial epiphysis (arrow) into joint, fragment shifted laterally (SH III); medial physis already fused
 
 > [!success]- Answer
 > **Juvenile Tillaux fracture**
@@ -42,7 +42,7 @@ Which part is broken? SH type? Why this age? Difference from triplane?
 
 ![[CR p1162 fig1.jpg|520]]
 
-Yellow arrow? Dx? Which line confirms?
+Lateral elbow: posterior fat pad (yellow) = effusion; posterior humeral step (red); anterior humeral line misses mid-capitellum
 
 > [!success]- Answer
 > **Supracondylar fracture**
@@ -58,7 +58,7 @@ Yellow arrow? Dx? Which line confirms?
 ## Fractures unique to children
 
 - Elastic bone → **buckle**, **greenstick**, **plastic bowing**; remodels completely
-- Periosteal reaction ~**7–10 d**; healed ~**12 wk**
+- Periosteal reaction by ~**7–10 d** (CR: <1 wk); healed ~**12 wk**
 - Often no periosteal reaction: **metaphyseal, skull, costochondral** fractures
 - Equivocal film → **repeat in 7–10 d**
 - Unfused **physis** = weakest link; adult sprain = child physeal fracture
@@ -98,7 +98,7 @@ Yellow arrow? Dx? Which line confirms?
 > Growth arrest tested by showing a **physeal bar** → old **SH V**
 
 **Buckle and toddler's**
-- **Buckle**: cortical kink without break; distal radius; any bump in a child's cortex = buckle
+- **Buckle**: cortical kink without break; distal radius; any bump in a child's cortex → suspect buckle
 - **Toddler's**: nondisplaced spiral/oblique distal tibial shaft, new walker (**9 mo–3 yr**); **oblique views** ↑ sensitivity
 - Variants: **cuboid, calcaneus** (faint sclerotic bands)
 

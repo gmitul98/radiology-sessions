@@ -50,7 +50,6 @@ Session 329 of 398 · Wed Mar 29, 2028 · ~10 min · Notes: [[Cardiac - Valvular
 **Pulmonary regurgitation**
 - Classic: repaired **TOF** (RVOT repair disrupts valve → fails later)
 - Cardiac MRI times valve replacement; operate before severe RV dilation (RVEDV ~150 mL/m²)
-- CTC gives 150 mL; usual threshold indexed to BSA
 
 **Ebstein**
 - Septal + posterior tricuspid leaflets displaced apically → atrialized RV, huge RA, TR
@@ -108,16 +107,6 @@ Session 329 of 398 · Wed Mar 29, 2028 · ~10 min · Notes: [[Cardiac - Valvular
 
 ---
 
-## Lookalikes: right-heart valve disease
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Carcinoid** | Tricuspid + pulmonic disease, liver mets |
-| — | **TR** | PAH, IVDU, carcinoid; dilated RV |
-| — | **Pulmonary regurgitation** | Repaired TOF |
-| — | **Ebstein** | Apical leaflets, atrialized RV, box heart, lithium |
-| — | **Tricuspid atresia** | Small RV, ASD/PFO, decreased lung flow |
-
 ## Lookalikes: name the operation
 
 | Image | Dx | Discriminator |
@@ -126,7 +115,6 @@ Session 329 of 398 · Wed Mar 29, 2028 · ~10 min · Notes: [[Cardiac - Valvular
 | ![[CTC1 p147 d1.jpg\|240]] | **BT shunt** | Subclavian → RPA graft |
 | ![[CTC1 p148 d1.jpg\|240]] | **Atrial switch** | Atrial baffle; RV systemic |
 | ![[CTC1 p148 d2.jpg\|240]] | **Rastelli** | Ventricular baffle VSD → aorta + RV-to-PA conduit |
-| — | **Fontan** | Passive systemic venous flow to PAs |
 
 *CTC1 pp146–148*
 

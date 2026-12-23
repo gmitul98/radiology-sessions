@@ -27,7 +27,7 @@ Session 119 of 398 · Wed May 26, 2027 · ~13 min · Notes: [[Thoracic - Pulmona
 
 ![[CR p27 fig2.jpg|520]]
 
-Opacities and distribution? What's missing? Virus?
+*Look at: bilateral peripheral ground glass + consolidation (arrow); note what is absent (effusion, nodules).*
 
 > [!success]- Answer
 > **COVID-19 pneumonia**
@@ -41,7 +41,7 @@ Opacities and distribution? What's missing? Virus?
 
 ![[CR p28 fig3.jpg|520]]
 
-Findings? Dx? Cyst complication? Would normal CT exclude?
+*Look at: diffuse ground glass (L > R) and thin-walled LUL cysts.*
 
 > [!success]- Answer
 > **Pneumocystis pneumonia**
@@ -56,7 +56,7 @@ Findings? Dx? Cyst complication? Would normal CT exclude?
 
 ![[CR p31 fig1.jpg|520]]
 
-Lesion and edge? Sign and rim? Dx? Recovery sign?
+*Look at: LUL mass with a ground-glass rim (arrow).*
 
 > [!success]- Answer
 > **Angioinvasive aspergillosis, halo sign**
@@ -147,9 +147,6 @@ Lesion and edge? Sign and rim? Dx? Recovery sign?
 | ![[CTC1 p92 d1.jpg\|240]] | **Reverse halo** | GGO center, consolidation ring |
 | ![[CR p28 fig1.jpg\|240]] | **PCP (XR)** | Bilateral upper/central airspace |
 | ![[CR p28 fig2.jpg\|240]] | **PCP (CT)** | Crazy paving, upper lobes |
-| — | **Kaposi** | Flame-shaped perihilar |
-| — | **Cryptococcus** | CD4 < 100; cavitary nodules; meningitis |
-| — | **Bacterial** | Single consolidation |
 
 *CR 2e pp27–28 · CTC1 p92*
 
@@ -160,8 +157,6 @@ Lesion and edge? Sign and rim? Dx? Recovery sign?
 | ![[CR p30 fig1.jpg\|240]] | **ABPA** | Upper-lobe central bronchiectasis, finger-in-glove |
 | ![[CR p30 fig2.jpg\|240]] | **Aspergilloma** | Ball in old TB cavity; Monod |
 | ![[CR p31 fig2.jpg\|240]] | **Angioinvasive, recovery** | Anterior air crescent (arrows) |
-| — | **Semi-invasive** | Months-long cavitation, pleural thickening |
-| — | **Airway-invasive** | Tree-in-bud, bronchopneumonia |
 
 *CR 2e pp30–31*
 

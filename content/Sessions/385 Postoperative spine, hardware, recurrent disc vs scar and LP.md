@@ -27,7 +27,7 @@ Session 385 of 398 · Fri Jun 16, 2028 · ~12 min · Notes: [[Spine - Postoperat
 
 ![[CR p906 fig1.jpg|520]]
 
-Around the S1 screws? Meaning? Mimic? Best modality?
+Coronal CT: lucent halo along both S1 screws (arrows) → loosening; CT is the best test
 
 > [!success]- Answer
 > **Bilateral S1 screw loosening**
@@ -42,7 +42,7 @@ Around the S1 screws? Meaning? Mimic? Best modality?
 
 ![[CR p907 fig1.jpg|520]]
 
-Enhancement? Disc or scar? Why contrast? Why it matters?
+Sagittal T2: T2-bright L5–S1 protrusion; axial T1+C: only rim enhancement → recurrent disc, not scar (scar enhances throughout)
 
 > [!success]- Answer
 > **Recurrent disc herniation**

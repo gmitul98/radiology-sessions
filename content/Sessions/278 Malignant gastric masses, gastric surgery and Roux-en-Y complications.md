@@ -27,7 +27,7 @@ Session 278 of 398 · Fri Jan 14, 2028 · ~14 min · Notes: [[GI - Stomach#8. Ma
 
 ![[CR p191 fig2.jpg|520]]
 
-Finding? Dx? Nodal spread routes? Krukenberg?
+CT: low-density mucosal mass along the greater curvature projecting into the lumen (yellow); later MRI: heterogeneous liver lesions
 
 > [!success]- Answer
 > **Gastric adenocarcinoma**
@@ -42,7 +42,7 @@ Finding? Dx? Nodal spread routes? Krukenberg?
 
 ![[CR p193 fig3.jpg|520]]
 
-Angle? Normal range? Dx? Most common band complication?
+Frontal radiographs: band angle vs spine axis is 54° (top) and 87°, nearly horizontal (bottom)
 
 > [!success]- Answer
 > **Slipped gastric band**
@@ -57,7 +57,7 @@ Angle? Normal range? Dx? Most common band complication?
 
 ![[CR p195 fig1.jpg|520]]
 
-What should not fill? Where is the communication? Dx? Clinical link?
+UGI after gastric bypass: contrast fills the bypassed stomach (yellow) from the top of the staple line (red)
 
 > [!success]- Answer
 > **Gastrogastric fistula**
@@ -83,7 +83,7 @@ What should not fill? Where is the communication? Dx? Clinical link?
 
 - Adenocarcinoma risks: pernicious anemia, prior subtotal gastrectomy, atrophic gastritis, nitrosamines
 - Adenocarcinoma nodes: lesser curvature → gastrohepatic ligament; greater curvature; **Krukenberg** = ovary
-- Malignant GIST: often over 10 cm, central necrosis
+- Malignant GIST: often over 10 cm (CTC >5 cm), central necrosis, ulceration
 - Mets: **melanoma** = most common, button-like submucosal nodules; **breast (lobular)/lung** = linitis plastica
 - **Linitis plastica**: scirrhous gastric cancer, breast or lung met, lymphoma
 
@@ -172,7 +172,6 @@ What should not fill? Where is the communication? Dx? Clinical link?
 | ![[CR p192 fig1.jpg\|240]] | **Lymphoma** | Huge lobulated necrotic mass from fundus (yellow), contrast in necrosis (red), invades spleen |
 | ![[CTC1 p273 d2.jpg\|240]] | **Lymphoma crossing pylorus** | Marked circumferential antral thickening, no obstruction |
 | ![[CTC1 p274 d1.jpg\|240]] | **Metastases** | Top: button nodules (melanoma); bottom: linitis plastica (breast) |
-| — | **Malignant GIST** | Over 10 cm, exophytic, necrosis, no nodes |
 | ![[CR p193 fig2.jpg\|240]] | **Normal band** | Acute phi angle (54°) |
 | ![[CTC1 p277 d2.jpg\|240]] | **Billroth II** | Remnant → jejunum; afferent + efferent limbs |
 | ![[CR p194 fig1.jpg\|240]] | **Roux-en-Y** | Pouch → Roux limb; excluded stomach → BP limb → J-J |

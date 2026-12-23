@@ -27,7 +27,7 @@ Session 368 of 398 · Tue May 23, 2028 · ~8 min · Notes: [[MSK - Wrist and han
 
 ![[CR p1075 fig2.jpg|520]]
 
-Abnormal signal (arrows)? Compartment, tendons? Dx? Proximal lookalike?
+Fluid/edema around first compartment at radial styloid
 
 > [!success]- Answer
 > **De Quervain tenosynovitis**
@@ -107,18 +107,13 @@ Abnormal signal (arrows)? Compartment, tendons? Dx? Proximal lookalike?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **De Quervain** | Compartment 1 at radial styloid |
-| — | **Intersection syndrome** | Compartment 2, few cm proximal; rower |
-| — | **EPL rupture** | Compartment 3; weeks–months after nondisplaced radius fracture |
 | ![[CTC2 p23 d2.jpg\|240]] | **ECU subluxation** | ECU out of ulnar groove medially (curved arrow) |
-| — | **Vaughan-Jackson** | RA DRUJ; 5 → 4 → 3 → 2 |
 
 ## Lookalikes: median or ulnar
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p23 d1 crop.jpg\|240]] | **Carpal tunnel syndrome** | Crowded tunnel, volar retinacular bowing (arrows), compressed nerve |
-| — | **Guyon canal syndrome** | Ulnar nerve, pisiform–hamate; cyclist |
 
 *CTC2 p23*
 

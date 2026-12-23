@@ -27,7 +27,7 @@ Session 177 of 398 · Thu Aug 19, 2027 · ~11 min · Notes: [[GU - Male genitour
 
 ![[CR p277 fig2.jpg|520]]
 
-Study? Site of tear (red) and leak (yellow)? Type? Bladder drainage?
+RUG after pelvic fractures: tear at bulbomembranous urethra with contrast in pelvis and perineum; UG diaphragm status sets the type
 
 > [!success]- Answer
 > **Type III urethral injury** (most common)
@@ -45,7 +45,7 @@ Study? Site of tear (red) and leak (yellow)? Type? Bladder drainage?
 
 ![[CR p279 fig1.jpg|520]]
 
-Abnormal layer? Dx? T1 signal of blood? Treatment?
+Focal gap in the dark tunica albuginea of a corpus cavernosum with surrounding hematoma; tunica tear = surgical emergency
 
 > [!success]- Answer
 > **Penile fracture**
@@ -96,7 +96,7 @@ Abnormal layer? Dx? T1 signal of blood? Treatment?
 
 ![[CTC1 p399 d2 crop.jpg|520]]
 
-- Diverticulum = adeno; prostatic = TCC; bulbar/penile = SCC
+- Histology by site: diverticulum = adeno; prostatic = TCC; bulbar/penile = SCC
 
 *CTC1 p399*
 
@@ -129,12 +129,7 @@ Abnormal layer? Dx? T1 signal of blood? Treatment?
 - Acute 12–18 mo (painful); chronic = fixed curve, **dorsal 77%**, lateral 20%, distal third
 - US: focal echogenic thickening, often **calcified**
 - MRI: T1/T2 dark; calcium poorly seen; surgical planning
-- CT: little role
 - Surgery deferred to chronic phase
-
-**Penile fracture**
-- Tunica discontinuity; MRI > for site/length; T1-bright blood
-- Surgical repair
 
 > [!tip] Crack the Core
 > Penile fracture = corpus cavernosum + tunica albuginea. MRI: gap in black line + T1-bright blood

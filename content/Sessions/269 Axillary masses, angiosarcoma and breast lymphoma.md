@@ -27,7 +27,7 @@ Session 269 of 398 · Mon Jan 3, 2028 · ~8 min · Notes: [[Breast - Breast mass
 
 ![[CR p426 fig1.jpg|520]]
 
-Findings? Unilateral vs bilateral significance? US features to look for?
+*MLO, axilla: several round high-density nodes, the uppermost with indistinct margins (arrows)*
 
 > [!success]- Answer
 > **Malignant axillary adenopathy**
@@ -42,7 +42,7 @@ Findings? Unilateral vs bilateral significance? US features to look for?
 
 ![[CR p427 fig1.jpg|520]]
 
-Sequences and arrows? Dx? Why often diagnosed late?
+*Treated breast cancer: T2-bright, enhancing nodular areas contiguous with the skin (arrows)*
 
 > [!success]- Answer
 > **Radiation-associated (secondary) angiosarcoma**
@@ -62,7 +62,7 @@ Sequences and arrows? Dx? Why often diagnosed late?
 - Suspicious US: focal cortical bulge; round; hilar indentation/obliteration; cortex **over 3 mm**; eccentric thickening
 - **Bilateral** → systemic: CVD, lymphoma, leukemia, non-breast mets, infection
 - **Gold:** dense specks, prior gold therapy (RA)
-- **Silicone:** echogenic **snowstorm** node, shadowing; ruptured/leaking implant
+- **Silicone:** echogenic **snowstorm** node (CTC: no shadowing); rupture, leak or gel bleed
 - **Tail of Spence / accessory breast tissue:** palpable; any breast disease can arise there
 - **Epidermal inclusion / sebaceous cysts:** axilla, inframammary fold
 
@@ -106,9 +106,6 @@ Sequences and arrows? Dx? Why often diagnosed late?
 | --- | --- | --- |
 | ![[CR p426 fig2.jpg\|240]] | **Metastatic node** | Asymmetric cortical thickening up to 1 cm |
 | ![[CTC2 p491 d1.jpg\|240]] | **Gold (left) / silicone (right) node** | Dense specks / snowstorm |
-| — | **Systemic adenopathy** | Bilateral |
-| — | **Axillary breast tissue** | Tail of Spence, accessory tissue |
-| — | **Epidermal inclusion / sebaceous cyst** | Skin-based |
 
 ## Lookalikes: rare malignancies
 
@@ -116,8 +113,6 @@ Sequences and arrows? Dx? Why often diagnosed late?
 | --- | --- | --- |
 | ![[CR p427 fig2.jpg\|240]] | **Secondary angiosarcoma (MIP)** | Prior XRT; skin + deep tissue enhancement |
 | — | **Primary angiosarcoma** | Young, no XRT |
-| — | **Primary lymphoma** | Indistinct mass, no calcs |
-| — | **Secondary lymphoma** | Multiple / inflammatory |
 | — | **BIA-ALCL** | Late peri-implant effusion, textured implant |
 
 *CR 2e pp426–427; CTC2 p491*

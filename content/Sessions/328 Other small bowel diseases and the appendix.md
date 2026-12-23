@@ -27,7 +27,7 @@ Session 328 of 398 · Tue Mar 28, 2028 · ~11 min · Notes: [[GI - Small bowel#1
 
 ![[CR p209 fig2.jpg|520]]
 
-Bowel finding? Dx? SBFT appearance? Other target organs?
+Axial + coronal CT: diffuse jejunal and ileal wall thickening with mucosal hyperenhancement, mesenteric stranding, small ascites
 
 > [!success]- Answer
 > **Small bowel GVHD**
@@ -42,7 +42,7 @@ Bowel finding? Dx? SBFT appearance? Other target organs?
 
 ![[CR p210 fig2.jpg|520]]
 
-Red arrows? Yellow arrow? Dx? First test in pregnancy?
+Coronal CT: two calcified foci in the RLQ tubular structure (red) with surrounding fat stranding (yellow)
 
 > [!success]- Answer
 > **Acute appendicitis with appendicoliths**
@@ -52,6 +52,7 @@ Red arrows? Yellow arrow? Dx? First test in pregnancy?
 > - Pregnancy: US or MRI; CTC → **noncontrast MRI**
 >
 > ![[CR p210 fig1.jpg|420]]
+> Axial: indistinct appendix, periappendiceal stranding, possible early collection
 >
 > *CR 2e p210* · [Radiopaedia](https://radiopaedia.org/cases/acute-appendicitis-with-appendicolith?lang=gb)
 
@@ -137,16 +138,12 @@ Red arrows? Yellow arrow? Dx? First test in pregnancy?
 | --- | --- | --- |
 | ![[CR p209 fig1.jpg\|240]] | **GVHD** | Long thick hyperenhancing runs after BMT; ribbon bowel |
 | ![[CTC1 p289 d1 crop.jpg\|240]] | **Shock bowel** | Diffuse intense mucosal enhancement; flat IVC (arrow) |
-| — | **Angioedema** | Submucosal + mesenteric edema, ascites; ACE inhibitor |
-| — | **Scleroderma** | Dilated, packed thin folds, antimesenteric sacculations |
 
 ## Lookalikes: RLQ
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Appendicitis** | Non-compressible tube over 6 mm, thick wall, stranding |
 | ![[CR p212 fig3.jpg\|240]] | **LAMN** | Well-circumscribed fluid-filled structure off cecal base; no solid part |
-| — | **Epiploic appendagitis** | Fat oval, central dot, thin rim; normal colon wall ([[GI - Large bowel#6. Diverticulitis and epiploic appendagitis]]) |
 | ![[CR p206 fig1.jpg\|240]] | **Crohn terminal ileitis** | SBFT: nodular thick folds, ulceration, TI separated from loops |
 
 *CR 2e pp206, 209, 212; CTC1 p289*

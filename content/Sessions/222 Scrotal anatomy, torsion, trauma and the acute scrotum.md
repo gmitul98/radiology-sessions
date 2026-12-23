@@ -27,7 +27,7 @@ Session 222 of 398 · Fri Oct 22, 2027 · ~10 min · Notes: [[GU - Scrotum and t
 
 ![[CR p286 fig2.jpg|520]]
 
-Difference? Dx? Predisposing variant? Next step, how fast?
+Color Doppler of both testes: flow on the right, none on the left; compare flow side to side
 
 > [!success]- Answer
 > **Left testicular torsion**
@@ -41,7 +41,7 @@ Difference? Dx? Predisposing variant? Next step, how fast?
 
 ![[CR p287 fig1.jpg|520]]
 
-Intra/extratesticular, flow? Dx? Next step?
+Post-trauma heterogeneous hypoechoic intratesticular lesion without internal flow; repeat US to confirm it shrinks
 
 > [!success]- Answer
 > **Intratesticular hematoma**
@@ -69,7 +69,7 @@ Intra/extratesticular, flow? Dx? Next step?
 
 ## Torsion and testicular flow
 
-- Torsion: testis twists on cord → surgical emergency
+- **Torsion = surgical emergency**; testis twists on cord
 - US by time: hyperacute **torsion knot** + no flow; acute → enlarged heterogeneous; missed (over 24 h) → mottled, scrotal wall hyperemia, shrinks later
 - Testis = low resistance; torsion = absent flow, **high resistance with lost/reversed diastole**, or **monophasic** waveform
 - **Increased flow:** epididymo-orchitis (painful) vs spontaneous detorsion (pain resolved)
@@ -130,8 +130,6 @@ Intra/extratesticular, flow? Dx? Next step?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p442 d1 crop.jpg\|240]] | **Testicular hematoma** | Hypoechoic avascular; shrinks on follow-up (right) |
-| — | **Fracture** | Linear band; capsule intact |
-| — | **Rupture** | Capsule broken; irregular contour |
 | — | **Scrotal hematoma** | Echogenic, avascular, outside testis |
 
 *CR 2e p287; CTC1 p442*

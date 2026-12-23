@@ -27,7 +27,7 @@ Session 13 of 398 · Wed Dec 23, 2026 · ~11 min · Notes: [[Vascular - Aortic a
 
 ![[CR p542 fig1.jpg|520]]
 
-Abnormal vessel and origin? Bulge at origin? Esophagram finding, symptom name? Why mention before thyroid surgery?
+*Look at: the last vessel off the arch, its path behind the esophagus, and the dilated origin (arrows).*
 
 > [!success]- Answer
 > **Left arch, aberrant right subclavian, diverticulum of Kommerell**
@@ -48,8 +48,7 @@ Abnormal vessel and origin? Bulge at origin? Esophagram finding, symptom name? W
 
 ![[CR p540 fig1.jpg|520]]
 
-- Top left (LVOT oblique): annulus, sinuses, ST junction
-- Right (candy cane): ascending, arch, isthmus, ductus bump (circle), descending, hiatus
+*Aortic landmarks: annulus, sinuses, ST junction (LVOT view); ascending, arch, isthmus, ductus bump (circle), descending, hiatus (candy cane).*
 
 *CR 2e p540*
 

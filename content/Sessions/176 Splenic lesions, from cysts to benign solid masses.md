@@ -27,7 +27,7 @@ Session 176 of 398 · Wed Aug 18, 2027 · ~9 min · Notes: [[GI - Spleen#3. Over
 
 ![[CR p165 fig1.jpg|520]]
 
-Signal/enhancement? Dx? Significance of raised tumor markers? Pseudocyst features?
+T2 fat-sat + post-contrast T1: large T2-bright, T1-dark, non-enhancing lesion replacing most of the spleen (arrows)
 
 > [!success]- Answer
 > **Congenital epithelial (true) cyst** (CTC: epidermoid)
@@ -42,7 +42,7 @@ Signal/enhancement? Dx? Significance of raised tumor markers? Pseudocyst feature
 
 ![[CR p166 fig1.jpg|520]]
 
-Signal? Dx? Liver-type enhancement expected? Associated syndromes?
+T2 + post-contrast T1: multiple T2-bright splenic lesions with subtle peripheral enhancement (arrows)
 
 > [!success]- Answer
 > **Multiple splenic hemangiomas**
@@ -111,23 +111,11 @@ Signal? Dx? Liver-type enhancement expected? Associated syndromes?
 
 ---
 
-## Lookalikes: cystic spleen
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Post-traumatic pseudocyst** | Fibrous wall, no enhancing rim, calcification likely |
-| — | **Epithelial cyst** | Septations possible, calcium uncommon, ↑markers (Case 1) |
-| — | **Intrasplenic pancreatic pseudocyst** | From pancreatic tail; rupture risk |
-| — | **Lymphangioma** | Child; multilocular, thin septa, subcapsular |
-| — | **Hydatid** | Daughter cysts, floating membrane |
-
 ## Lookalikes: solid splenic mass
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Hemangioma** | T2 bright, enhances; RBC scan + (Case 2) |
 | ![[CR p166 fig2.jpg\|240]] | **Hamartoma** | Arterial phase: heterogeneous enhancement; T2 near iso |
-| — | **Littoral cell angioma** | Innumerable small hemosiderin-dark foci + hypersplenism |
 | ![[CR p168 fig1.jpg\|240]] | **Metastasis** | Irregular low-density mass, wispy enhancement (lung primary) |
 
 *CR 2e pp166, 168*

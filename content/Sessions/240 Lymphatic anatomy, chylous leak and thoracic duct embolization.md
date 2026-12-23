@@ -27,11 +27,10 @@ Session 240 of 398 · Wed Nov 17, 2027 · ~9 min · Notes: [[IR - Lymphatic inte
 
 ![[CR p628 fig3.jpg|520]]
 
-Finding? Dx? Mechanism? Other consent risks?
+CTA after a lymphatic procedure: dense material in a RLL segmental pulmonary artery (red arrow)
 
 > [!success]- Answer
 > **Non-target glue embolization to pulmonary artery**
-> - Dense glue in RLL segmental PA (red arrow)
 > - n-BCA/lipiodol acting as PE; ± symptoms
 > - Needle likely traversed **IVC** en route to cisterna
 > - Other risks: pancreatitis, visceral puncture (peritonitis, bleeding); late leg edema, chronic diarrhea, ascites
@@ -67,7 +66,7 @@ Finding? Dx? Mechanism? Other consent risks?
 - Causes: surgical most common (esophagectomy, abdominal surgery); malignancy (lymphoma); idiopathic
 - First: **non-fat diet 2–3 d**
 - Consent: pancreatitis, non-target embolization (+ usual)
-- Lymphangiogram: ~5 mL lipiodol per leg + 20 mL saline; usually intranodal (inguinal, US-guided) → cisterna at L1–L3
+- Lymphangiogram: ~5 mL lipiodol per leg + 20 mL saline → cisterna at L1–L3
 - Transabdominal puncture of cisterna (long trocar/spinal needle) → wire up duct
 - **Coils** along duct = scaffold → **glue** (n-BCA:lipiodol 1:1); watch glue closely
 - Indication: persistent postoperative chylous effusion
@@ -93,9 +92,6 @@ Finding? Dx? Mechanism? Other consent risks?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Cisterna chyli** | Sac at L1–L3; needle target |
-| — | **Thoracic duct** | Posterior → superior mediastinum; left venous angle |
-| — | **Right lymphatic duct** | Right upper body only |
 | ![[CR p628 fig1.jpg\|240]] | **Lymphangiogram, puncture, leak** | Pelvic lymphatics; trocar needle (arrow); pooling at T8–9 = leak |
 | ![[CR p628 fig2.jpg\|240]] | **Glue embolization** | n-BCA/ethiodol 1:1 in duct |
 | ![[CTC1 p75 d1.jpg\|240]] | **LAM + chylothorax** | Diffuse thin-walled cysts; right basal fluid (arrow) |
@@ -123,3 +119,6 @@ Finding? Dx? Mechanism? Other consent risks?
 
 > [!question]- What holds glue in the duct during TDE?
 > Coils (scaffold)
+
+> [!question]- Glue in pulmonary artery after TDE: how did it get there?
+> Needle traversed IVC en route to cisterna

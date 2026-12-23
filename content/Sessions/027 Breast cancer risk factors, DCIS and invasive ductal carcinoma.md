@@ -27,7 +27,7 @@ Session 27 of 398 · Thu Jan 14, 2027 · ~10 min · Notes: [[Breast - Introducti
 
 ![[CR p371 fig1.jpg|520]]
 
-Left finding? Right finding (arrows)? Dx of each?
+*Magnified views, same breast: spiculated mass (left) and a separate group of calcifications (right, arrows)*
 
 > [!success]- Answer
 > **IDC (left) + separate focus of DCIS (right)**
@@ -57,11 +57,10 @@ Left finding? Right finding (arrows)? Dx of each?
 | **Claus, BOADICEA, BRCAPRO** | Family history/genes |
 | **Tyrer-Cuzick** | Most comprehensive |
 
-- All models **underestimate** lifetime risk
-- CTC: Tyrer-Cuzick excludes density; note: current version (IBIS v8) can include it
+- All models **underestimate** lifetime risk; Tyrer-Cuzick excludes density
 
 > [!tip] Crack the Core
-> Childhood chest radiation → annual screening **MRI from 25 or 8 y post-treatment, whichever later**; risk peaks ~15 y after. CTC: >20 Gy; ACR: ≥10 Gy before 30 = high risk
+> Childhood chest radiation → annual screening **MRI from 25 or 8 y post-treatment, whichever later**; risk peaks ~15 y after (>20 Gy)
 
 | Syndrome | Gene | Breast | Other |
 | --- | --- | --- | --- |

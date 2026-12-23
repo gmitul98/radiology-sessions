@@ -27,7 +27,7 @@ Session 199 of 398 · Tue Sep 21, 2027 · ~8 min · Notes: [[Neuro - Intraparenc
 
 ![[CR p696 fig1.jpg|520]]
 
-Black dots, where? Deep or peripheral? Dx? Expected bleed type?
+Multiple **microbleeds**, most in right parietal, temporal, occipital lobes
 
 > [!success]- Answer
 > **Cerebral amyloid angiopathy**

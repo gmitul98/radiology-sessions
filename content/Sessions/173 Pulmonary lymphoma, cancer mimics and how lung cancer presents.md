@@ -27,7 +27,7 @@ Session 173 of 398 · Fri Aug 13, 2027 · ~9 min · Notes: [[Thoracic - Lung can
 
 ![[CR p40 fig2.jpg|520]]
 
-Finding? Leading Dx? Linked virus?
+*Look at: new well-defined RLL nodule (arrow) 7 months after transplant.*
 
 > [!success]- Answer
 > **PTLD**
@@ -42,14 +42,14 @@ Finding? Leading Dx? Linked virus?
 
 ![[CR p42 fig2.jpg|520]]
 
-Where? Dx and associated syndrome? Best staging test?
+*Look at: barely visible right apical opacity (arrow); compare the two apices.*
 
 > [!success]- Answer
 > **Superior sulcus (Pancoast) tumor, R apex**
 > - Barely perceptible R apical opacity (arrow); ± asymmetric apical pleural thickening
-> - CT: apical mass encasing vessels, effacing superior mediastinal fat (arrows):
->
 > ![[CR p42 fig1.jpg|420]]
+>
+> *CT: apical mass encasing vessels, effacing superior mediastinal fat (arrows).*
 >
 > - Sympathetic chain → **Horner** (ptosis, miosis, anhidrosis); shoulder pain; C8–T2 radiculopathy
 > - Staging: **MRI** (brachial plexus)
@@ -110,8 +110,6 @@ Where? Dx and associated syndrome? Best staging test?
 | --- | --- | --- |
 | ![[CR p40 fig1.jpg\|240]] | **Primary MALT lymphoma** | Dense consolidation + air bronchograms (arrow); no mediastinal nodes |
 | ![[CR p37 fig2.jpg\|240]] | **Consolidative adenocarcinoma** | Nearly identical; persistent consolidation, air bronchograms |
-| — | **Kaposi (CD4 <200)** | Flame-shaped perihilar, bloody effusion |
-| — | **AIDS lymphoma (CD4 <100)** | Multiple peripheral nodules 1–5 cm |
 
 *CR 2e pp37, 40*
 
@@ -121,8 +119,6 @@ Where? Dx and associated syndrome? Best staging test?
 | --- | --- | --- |
 | ![[CR p41 fig1.jpg\|240]] | **Hilar mass** | R paramediastinal opacity, R heart border preserved; CT large R infrahilar mass |
 | ![[CR p42 fig3.jpg\|240]] | **Lymphangitic carcinomatosis** | Nodular asymmetric septal thickening, one lung; other clear |
-| — | **Lobar collapse** | Central obstruction ± obstructive pneumonia |
-| — | **Hematogenous mets** | Random, lower-lobe smooth nodules |
 
 *CR 2e pp41–42*
 

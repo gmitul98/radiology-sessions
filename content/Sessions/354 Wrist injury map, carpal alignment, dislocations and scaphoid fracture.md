@@ -27,7 +27,7 @@ Session 354 of 398 · Wed May 3, 2028 · ~13 min · Notes: [[MSK - Wrist and han
 
 ![[CR p1073 fig1.jpg|520]]
 
-Finding at arrow? Usual site? AVN-prone fragment? Normal film → next?
+Lucent line across the scaphoid waist (arrow), minimally displaced
 
 > [!success]- Answer
 > **Minimally displaced scaphoid fracture**
@@ -43,7 +43,7 @@ Finding at arrow? Usual site? AVN-prone fragment? Normal film → next?
 
 ![[CR p1073 fig3.jpg|520]]
 
-Scaphoid? Why is proximal pole (red arrow) dense? T1 MRI? Untreated outcome?
+Chronic fracture; cystic change distally (yellow arrow)
 
 > [!success]- Answer
 > **Chronic scaphoid fracture, proximal pole AVN**

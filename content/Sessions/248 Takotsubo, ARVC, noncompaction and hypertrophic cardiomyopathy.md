@@ -27,7 +27,7 @@ Session 248 of 398 · Wed Dec 1, 2027 · ~11 min · Notes: [[Cardiac - Non-ische
 
 ![[CR p525 fig1.jpg|520]]
 
-LV (arrows)? Coronaries? Dx? Delayed-enhancement MRI?
+*Volume-rendered CT, myocardium removed: ballooned LV apex (arrows); coronaries patent*
 
 > [!success]- Answer
 > **Takotsubo cardiomyopathy**
@@ -42,7 +42,7 @@ LV (arrows)? Coronaries? Dx? Delayed-enhancement MRI?
 
 ![[CR p526 fig3.jpg|520]]
 
-Abnormal wall? Dx? Thickness criteria; ICD trigger? Delayed images?
+*Short-axis and 3-chamber SSFP: thick LV wall (arrows), small cavity, septum thickest*
 
 > [!success]- Answer
 > **HCM, asymmetric septal hypertrophy**
@@ -73,8 +73,8 @@ Abnormal wall? Dx? Thickness criteria; ICD trigger? Delayed images?
 
 ## Noncompaction and HCM
 
-- **Noncompaction**: developmental; LV trabeculated like RV, deep recesses, thin compact wall; NC:C ≥2.3 end-diastole (sensitive, not specific); arrhythmia, thrombus, stroke, HF, young
-- **HCM**: autosomal dominant; most common cardiomyopathy; myofibril disarray; impaired diastolic filling
+- **Noncompaction**: developmental; LV trabeculated like RV, deep recesses, thin compact wall; NC:C >2.3 end-diastole (sensitive, not specific); arrhythmia, thrombus, stroke, HF, young
+- **HCM**: autosomal dominant; most common genetic cardiomyopathy; myofibril disarray; impaired diastolic filling
   - LGE: patchy midwall, hypertrophied segments, RV insertion points
   - ASH (IHSS) → LVOT obstruction; ≥15 mm, ratio ≥1.5; ≥30 mm → ICD
   - Apical HCM: Asian patients, spade-shaped LV
@@ -110,8 +110,6 @@ Abnormal wall? Dx? Thickness criteria; ICD trigger? Delayed images?
 | ![[CR p526 fig4.jpg\|240]] | **HCM (short axis)** | Concentric thick wall, small cavity, small effusion |
 | ![[CR p526 fig1.jpg\|240]] | **Noncompaction** | Trabeculated inner layer over thin compact wall |
 | ![[CTC1 p142 d2.jpg\|240]] | **Noncompaction (CTC)** | Spongy LV, no normal thickening |
-| — | **Apical HCM** | Spade-shaped LV |
-| — | **Cardiac sarcoid** | Septal thickening, patchy non-territorial LGE |
 
 *CR 2e pp525–528 · CTC1 p142*
 
@@ -132,7 +130,7 @@ Abnormal wall? Dx? Thickness criteria; ICD trigger? Delayed images?
 > Obstructive HCM with SAM
 
 > [!question]- Young adult, HF + stroke, LV trabeculated like RV?
-> Noncompaction; ratio ≥2.3 end-diastole
+> Noncompaction; ratio >2.3 end-diastole
 
 > [!question]- HCM thickness triggering ICD?
 > ≥30 mm

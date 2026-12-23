@@ -93,16 +93,6 @@ Air → tissue → whole-body risk; each step adds one correction.
 
 ---
 
-## Lookalikes: Gy vs Sv vs Ci
-
-| Image | Unit | Discriminator |
-| --- | --- | --- |
-| — | **Gy** | Energy/mass; air kerma, absorbed dose; old = rad (×100) |
-| — | **Sv** | Gy × WR (± WT); equivalent/effective; old = rem (×100) |
-| — | **C/kg** | Exposure, air ionization; old = R |
-| — | **Bq** | 1 decay/s |
-| — | **Ci** | Old activity unit, still in nucs; 1 mCi = 37 MBq |
-
 ## Lookalikes: photon interactions
 
 | Image | Interaction | Discriminator |

@@ -27,9 +27,9 @@ Session 70 of 398 · Thu Mar 18, 2027 · ~8 min · Notes: [[Nucs - Cerebrovascul
 
 ![[CR p453 fig1.jpg|520]]
 
-Intracranial tracer? Central face activity? Dx? Technical check?
+No tracer inside the skull; central face activity present
 
-> [!success]- Answer
+> [!success]- Intracranial tracer? Central face activity? Dx? Technical check?
 > **Brain death**
 > - **No intracranial activity**: **empty light bulb** sign (lateral same)
 > - **Hot nose sign**: ECA collateral flow to face/nose
@@ -71,8 +71,6 @@ Intracranial tracer? Central face activity? Dx? Technical check?
 
 - Agents: **HMPAO/ECD** (SPECT or planar) or DTPA flow
 - Diagnosis = **absent intracranial tracer**
-- Hot nose, scalp activity = supportive/confounding
-
 > [!tip] Crack the Core
 > **Hot nose = secondary sign**; never sufficient alone
 
@@ -85,11 +83,7 @@ Intracranial tracer? Central face activity? Dx? Technical check?
 
 | Image | Tracer | Discriminator |
 | --- | --- | --- |
-| — | **DTPA / pertechnetate** | No BBB crossing → no parenchyma; planar; DTPA repeatable |
-| — | **HMPAO** | Protonation trapping; subacute infarct warm (luxury perfusion) |
-| — | **ECD** | Enzyme trapping, living cells → true infarct core |
 | — | **I-123 ioflupane** | DaT; essential tremor normal vs parkinsonism abnormal |
-| — | **Tl-201** | K⁺ analog; viable tumor; 73 h |
 | — | **FDG, amyloid, tau PET** | FDG: dementia, interictal seizure, tumor; florbetapir/florbetaben/flutemetamol (amyloid); flortaucipir (tau) |
 
 ## Lookalikes: brain death study
@@ -97,7 +91,6 @@ Intracranial tracer? Central face activity? Dx? Technical check?
 | Image | Finding | Discriminator |
 | --- | --- | --- |
 | ![[CR p453 fig2.jpg\|240]] | **Brain death** | Lateral: empty dark skull; activity only in face, neck, scalp |
-| — | **Hot nose** | ↑ nasal/central face activity; supportive, not specific |
 | — | **Scalp activity** | Thin rim **outside** skull; tourniquet reduces |
 | ![[CTC1 p526 d1.jpg\|240]] | **Preserved flow** | Gray matter uptake (pre-Diamox SPECT, small defect) |
 

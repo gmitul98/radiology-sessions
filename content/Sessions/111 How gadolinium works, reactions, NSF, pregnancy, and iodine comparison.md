@@ -34,13 +34,12 @@ Session 111 of 398 · Fri May 14, 2027 · ~11 min · Notes: [[Physics - Gadolini
 | **Gd-EOB-DTPA (Eovist)** | Hepatocyte | + **20-min hepatobiliary** phase; ~**55%** biliary; FNH, bile leak, new mets |
 | **Gd-BOPTA (MultiHance)** | Mostly extracellular | ~**5%** biliary; bile leak possible at **45 min–3 h** |
 
-- Phases: late arterial 15–30 s; portal venous ~70 s; hepatobiliary 20 min (Eovist)
+- Phases: late arterial 15–30 s (CTC 25–30 s); portal venous ~70 s; hepatobiliary 20 min (Eovist)
 - Cardiac LGE: 1–3 min normal myocardium enhances; **5–20 min** retained in scar
 - Subendocardial in coronary territory = ischemic; other patterns = non-ischemic
 
 > [!tip] Crack the Core
 > Eovist not purely hepatocyte-specific: weaker extracellular early, then ~55% biliary → bright liver at 20 min; non-hepatocyte lesions = dark holes
-
 > [!tip] Crack the Core
 > MultiHance for bile leak: works, but image out to 45 min–3 h (~5% biliary)
 

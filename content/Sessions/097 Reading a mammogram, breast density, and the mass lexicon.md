@@ -27,7 +27,7 @@ Session 97 of 398 · Mon Apr 26, 2027 · ~9 min · Notes: [[Breast - Mammography
 
 ![[CR p381 fig1.jpg|520]]
 
-Margin term? Reassuring or worrying? Next step?
+*CC view: oval inner anterior mass with partly obscured margins; compare its edge on the spot view*
 
 > [!success]- Answer
 > **Microlobulated mass → biopsy**
@@ -38,7 +38,7 @@ Margin term? Reassuring or worrying? Next step?
 >
 > ![[CR p381 fig2.jpg|420]]
 >
-> *CR 2e p381 (spot above; original CC here)*
+> *Original CC: oval inner anterior mass, margins partly obscured (CR 2e p381)*
 
 ---
 

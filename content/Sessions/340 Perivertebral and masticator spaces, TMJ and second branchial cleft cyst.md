@@ -27,7 +27,7 @@ Session 340 of 398 · Thu Apr 13, 2028 · ~10 min · Notes: [[Head & Neck - Extr
 
 ![[CR p849 fig3.jpg|520]]
 
-Abnormality? Space? Source, where to look? Spread routes?
+Axial CT: rim-enhancing collection at the right mandibular angle with stranding; adult masticator mass → look for a dental source
 
 > [!success]- Answer
 > **Odontogenic masticator/submandibular abscess**
@@ -42,7 +42,7 @@ Abnormality? Space? Source, where to look? Spread routes?
 
 ![[CR p852 fig2.jpg|520]]
 
-Density, wall? Neighbors (red, blue, vessels)? Dx? Older adult?
+Axial CT: thin-walled water-density cyst behind the submandibular gland, in front of SCM, beside the carotid sheath; in older adults think cystic nodal met
 
 > [!success]- Answer
 > **Second branchial cleft cyst**
@@ -140,8 +140,6 @@ Density, wall? Neighbors (red, blue, vessels)? Dx? Older adult?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p849 fig2.jpg\|240]] | **Odontogenic abscess** | Rim-enhancing collection at jaw angle |
-| — | **V3 schwannoma** | Smoothly widened foramen ovale |
-| — | **Perineural spread** | Thick nerve, known primary, atrophy |
 | — | **Venous malformation** | Masseter, phleboliths |
 | — | **Rhabdomyosarcoma** | Aggressive, child |
 
@@ -150,7 +148,6 @@ Density, wall? Neighbors (red, blue, vessels)? Dx? Older adult?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p852 fig1.jpg\|240]] | **Branchial cyst** | Water density, thin wall |
-| — | **Cystic nodal met** | Adult, irregular wall/nodule |
 | ![[CR p849 fig3.jpg\|240]] | **Abscess** | Thick irregular rim on mandible |
 | — | **Infected branchial cyst** | Thick wall, branchial location |
 

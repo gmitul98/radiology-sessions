@@ -67,7 +67,7 @@ Session 320 of 398 · Thu Mar 16, 2028 · ~8 min · Notes: [[Breast - Postsurgic
 
 ![[CR p434 fig3.jpg|520]]
 
-- Snowstorm: echogenic shadowing silicone granuloma (calipers)
+- Snowstorm: echogenic silicone granuloma (calipers); CR shows shadowing, CTC none
 
 *CR 2e p434*
 
@@ -108,7 +108,6 @@ Session 320 of 398 · Thu Mar 16, 2028 · ~8 min · Notes: [[Breast - Postsurgic
 | — | **Keyhole sign** | Focal infolding with silicone on both sides → intracapsular rupture |
 | ![[CR p433 fig2.jpg\|240]] | **Linguine** | Wavy collapsed shell floating in silicone (arrow) |
 | ![[CR p434 fig1.jpg\|240]] | **Extracapsular silicone** | Dense silicone outside implant on mammo (arrows) |
-| — | **Contour bulge** | Herniation through capsule, intact shell |
 
 *CTC2 p496; CR 2e pp433–434*
 

@@ -27,7 +27,7 @@ Session 356 of 398 · Fri May 5, 2028 · ~11 min · Notes: [[Breast - Male breas
 
 ![[CR p436 fig2.jpg|520]]
 
-Position vs nipple? Shape? Dx, BI-RADS? Causes to ask about?
+*Male MLO: subareolar density centered behind the nipple, fanning back into fat (arrows)*
 
 > [!success]- Answer
 > **Gynecomastia, BI-RADS 2**
@@ -42,7 +42,7 @@ Position vs nipple? Shape? Dx, BI-RADS? Causes to ask about?
 
 ![[CR p437 fig2.jpg|520]]
 
-Position vs nipple? Density? Dx, histology? Gene?
+*Male MLO, marker on palpable lump: round dense mass off-center from the nipple (arrow)*
 
 > [!success]- Answer
 > **Male breast cancer (IDC)**
@@ -105,7 +105,7 @@ Position vs nipple? Density? Dx, histology? Gene?
 > Ca uncommon in men, but ~25% of male cancers have them (fewer, coarser, with mass) → Ca in a male lump favors cancer
 
 > [!tip] Crack the Core
-> Screening: only Klinefelter near screening-level risk; transgender women on estrogen not screened, but lump → diagnostic workup
+> Screening: only Klinefelter near screening-level risk; trans women: CTC conflicts (p493 no; ACR: annual if >50 with >5 y estrogen); lump → diagnostic workup
 
 ---
 
@@ -135,9 +135,6 @@ Position vs nipple? Density? Dx, histology? Gene?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p492 d1 crop.jpg\|240]] | **Nodular gynecomastia** | Flame-shaped, behind nipple, blends into fat |
-| — | **Dendritic gynecomastia** | Branching, fibrotic, painless |
-| — | **Diffuse glandular** | Female-breast look; estrogen |
-| — | **Pseudogynecomastia** | Fat only |
 | ![[CTC2 p493 d1 crop.jpg\|240]] | **Cancer (mammo)** | Dense mass beside nipple (arrow) |
 | ![[CR p437 fig3.jpg\|240]] | **Cancer (US)** | Round, heterogeneous, angular margin (red arrow) |
 | — | **Lipoma** | Fat density, encapsulated |

@@ -27,7 +27,7 @@ Session 242 of 398 · Fri Nov 19, 2027 · ~10 min · Notes: [[GI - Esophagus#9. 
 
 ![[CR p182 fig2.jpg|520]]
 
-Origin and direction (arrows)? Dx? Weak spot? Best view?
+Lateral + RAO esophagram: barium-filled blind pouch arising posteriorly at the pharyngoesophageal junction, C5 level (arrows)
 
 > [!success]- Answer
 > **Zenker diverticulum**
@@ -42,7 +42,7 @@ Origin and direction (arrows)? Dx? Weak spot? Best view?
 
 ![[CR p184 fig2.jpg|520]]
 
-Indentation? Anomaly? Swallowing symptom name? Frequency?
+Esophagram: smooth oblique posterior indentation of the proximal thoracic esophagus (arrow); aortogram: the vessel causing it crosses midline
 
 > [!success]- Answer
 > **Aberrant right subclavian artery**

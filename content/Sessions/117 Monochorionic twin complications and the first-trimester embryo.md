@@ -27,11 +27,13 @@ Session 117 of 398 · Mon May 24, 2027 · ~10 min · Notes: [[OB - First trimest
 
 ![[CR p336 fig1.jpg|520]]
 
+Twin 1: oligohydramnios, amnion stuck to body (arrow); no bladder; smaller twin
+
 ![[CR p336 fig2.jpg|520]]
 
-Twin 1 fluid and pelvis? Twin 2 arrow? Dx and donor? Treatment?
+Twin 2: large bladder (arrow), mild polyhydramnios
 
-> [!success]- Answer
+> [!success]- Twin 1 fluid and pelvis? Twin 2 arrow? Dx and donor? Treatment?
 > **TTTS, mono/di twins**
 > - Twin 1: oligohydramnios, amnion stuck to body (arrow); two umbilical arteries, **no bladder**; smaller = **donor**
 > - Twin 2: large bladder (arrow), mild polyhydramnios = **recipient**
@@ -43,9 +45,9 @@ Twin 1 fluid and pelvis? Twin 2 arrow? Dx and donor? Treatment?
 
 ![[CR p338 fig4.jpg|520]]
 
-What's measured? Cutoff? Risk? If karyotype normal?
+Wide dark band behind the neck (calipers), mid-sagittal at 12 wk
 
-> [!success]- Answer
+> [!success]- What's measured? Cutoff? Risk? If karyotype normal?
 > **Thickened nuchal translucency**
 > - Wide dark band behind neck (calipers)
 > - Abnormal **≥ 3 mm** (11–14 wk)
@@ -106,10 +108,10 @@ What's measured? Cutoff? Risk? If karyotype normal?
 - Absent → earliest sign of anencephaly
 
 > [!tip] Crack the Core
-> Normal distractors: cystic rhombencephalon (6–8 wk) ≠ Dandy-Walker; physiologic midgut herniation ≠ omphalocele (CTC 9–11 wk; standard: back by ~12 wk)
+> Normal distractors: cystic rhombencephalon (6–8 wk) ≠ Dandy-Walker; physiologic midgut herniation ≠ omphalocele (CTC 9–11 wk; back by 12–13 wk → no wall-defect call before 13 wk)
 
 > [!tip] Crack the Core
-> NT ≥ 3 mm → trisomy 21. Nuchal fold = second trimester, abnormal ≥ 6 mm. CTC NT window 9–12 wk; use CR 11–14 wk.
+> NT ≥ 3 mm → trisomy 21. Nuchal fold = second trimester, abnormal ≥ 6 mm. CTC NT window 9–12 wk; CR 11–14 wk.
 
 ---
 

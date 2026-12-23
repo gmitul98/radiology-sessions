@@ -27,7 +27,7 @@ Session 145 of 398 · Tue Jul 6, 2027 · ~9 min · Notes: [[Thoracic - Lung canc
 
 ![[CR p35 fig1.jpg|520]]
 
-Calcification? Dx? Clinching lung-window finding? Needs follow-up if PET-hot?
+*Look at: smooth LUL nodule with chunky "popcorn" calcification.*
 
 > [!success]- Answer
 > **Pulmonary hamartoma**
@@ -60,8 +60,8 @@ Calcification? Dx? Clinching lung-window finding? Needs follow-up if PET-hot?
 
 ## The solitary pulmonary nodule
 
-- Benign calcification: **diffuse, laminated, central, popcorn**
-- Fat → hamartoma
+- **Benign calcification**: diffuse, laminated, central, popcorn
+- **Fat** → hamartoma
 - Size = biggest risk factor; spiculation, air bronchograms, cavitation, subsolid → suspicious
 
 > [!tip] Crack the Core
@@ -69,7 +69,7 @@ Calcification? Dx? Clinching lung-window finding? Needs follow-up if PET-hot?
 
 ![[CTC1 p68 d1.jpg|520]]
 
-- Faint GGN (AAH) → denser, more solid next year (MIA): **GGN growing solid part = most suspicious change** (*CTC1 p68*)
+*Faint GGN (AAH) becomes denser and more solid a year later (MIA): **a GGN growing a solid part = most suspicious change**. CTC1 p68*
 
 > [!tip] Crack the Core
 > Solid: PET-hot = cancer. GGN: hot = infection, cold = cancer (AIS spectrum cold)
@@ -85,16 +85,6 @@ Calcification? Dx? Clinching lung-window finding? Needs follow-up if PET-hot?
 - Typical perifissural nodule → no Fleischner follow-up even >6 mm
 
 ---
-
-## Lookalikes: risk setting
-
-| Image | Setting | Discriminator |
-| --- | --- | --- |
-| — | **Lifelong nonsmoker** | Almost always adenocarcinoma |
-| — | **Heavy smoker, central** | Squamous, small cell |
-| — | **Asbestos + smoking** | Synergistic risk |
-| — | **Pulmonary fibrosis** | ~10×, peripheral basal |
-| — | **Under 30** | Rare unless AIDS |
 
 ## Lookalikes: four nodules
 

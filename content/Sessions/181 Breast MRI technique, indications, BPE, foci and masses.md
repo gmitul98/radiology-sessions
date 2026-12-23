@@ -27,7 +27,7 @@ Session 181 of 398 · Wed Aug 25, 2027 · ~11 min · Notes: [[Breast - Breast MR
 
 ![[CR p404 fig1.jpg|520]]
 
-Yellow arrows? Red arrows? Which two signs? Why MRI?
+*Axial fat-sat post-contrast MRI: ill-defined far posterior mass (yellow) and enhancement of the pectoralis (red)*
 
 > [!success]- Answer
 > **Pectoralis invasion by breast cancer**
@@ -70,7 +70,7 @@ Yellow arrows? Red arrows? Which two signs? Why MRI?
 > #1 indication = high-risk screening; also extent of new ca, unknown primary, dilemma, silicone rupture
 
 > [!tip] Crack the Core
-> Don't use **Gail** (ignores detailed family history); Tyrer-Cuzick best. CTC: ~20 Gy chest RT = high risk; ACR: ≥10 Gy before 30
+> Don't use **Gail** (ignores detailed family history); Tyrer-Cuzick best. >20 Gy childhood chest RT = high risk
 
 ---
 
@@ -102,8 +102,7 @@ Yellow arrows? Red arrows? Which two signs? Why MRI?
 
 *CR 2e p407*
 
-- **Margin = most predictive**: circumscribed (benign) vs irregular, spiculated
-- Spiculated → ca 84–91%
+- **Margin = most predictive**: circumscribed (benign) vs irregular, spiculated (ca 84–91%; CTC ~80%)
 - MRI "irregular" = shape **and** margin (mammo: shape only)
 - Judge on **early** post-contrast (later blurred)
 - **Internal**: homogeneous (either); heterogeneous (suspicious); **rim** (up to 84% malignant; 16% of cancers; pitfalls inflamed cyst, fat necrosis); **dark septations** (>95% PPV fibroadenoma)
@@ -132,16 +131,12 @@ Yellow arrows? Red arrows? Which two signs? Why MRI?
 | --- | --- | --- |
 | ![[CR p404 fig2.jpg\|240]] | **Chest wall invasion** | Sagittal; lost fat plane, enhancing pectoralis |
 | ![[CR p405 fig1.jpg\|240]] | **Contralateral second primary** | Post-mastectomy, new irregular enhancing mass |
-| — | **High-risk screen** | ≥20%, BRCA, young chest RT |
-| — | **Unknown primary** | Axillary met, negative mammo/US |
-| — | **Silicone implant** | No gad; rupture only |
 
 ## Lookalikes: benign vs biopsy
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | — | **BPE** | Symmetric, posterior/UOQ, luteal |
-| — | **Bilateral foci** | Scattered; benign |
 | ![[CTC2 p504 d1 crop.jpg\|240]] | **Fibroadenoma** (left) | Bright oval, dark septation |
 | ![[CR p407 fig2.jpg\|240]] | **Margins/internal patterns** | Spiculated, rim = suspicious; dark septations = FA |
 

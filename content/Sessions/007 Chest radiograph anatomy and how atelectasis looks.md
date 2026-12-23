@@ -46,7 +46,7 @@ Session 7 of 398 · Tue Dec 15, 2026 · ~11 min · Notes: [[Thoracic - Introduct
 
 ## Atelectasis: mechanisms and signs
 
-- Atelectasis = volume loss → landmarks pulled toward it
+- **Atelectasis = volume loss** → landmarks pulled toward it
 - **Direct**: displaced fissure (most reliable); crowded vessels/bronchi (early); plate/triangular opacity
 - **Indirect**: raised hemidiaphragm, hilar shift, mediastinal shift toward, rib crowding, compensatory overinflation
 
@@ -61,9 +61,7 @@ Session 7 of 398 · Tue Dec 15, 2026 · ~11 min · Notes: [[Thoracic - Introduct
 
 ![[CTC1 p52 d1.jpg|520]]
 
-- Left: collapsed lung = shadow; middle: pneumonia pushes; right: collapse pulls (hilum up, diaphragm tents)
-
-*CTC1 p52*
+*Collapsed lung = the shadow; pneumonia pushes, atelectasis pulls (hilum rises, diaphragm tents). CTC1 p52*
 
 | | Atelectasis | Pneumonia |
 | --- | --- | --- |

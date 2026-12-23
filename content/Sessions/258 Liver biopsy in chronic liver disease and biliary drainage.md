@@ -27,7 +27,7 @@ Session 258 of 398 · Wed Dec 15, 2027 · ~11 min · Notes: [[IR - Hepatobiliary
 
 ![[CR p630 fig1.jpg|520]]
 
-What filled? Procedure and needle? Duct vs vessel? Usual end point?
+Fluoro after right midaxillary needle access: contrast fills branching tubular structures flowing toward the hilum
 
 > [!success]- Answer
 > **PTC: dilated intrahepatic bile ducts**
@@ -112,7 +112,6 @@ What filled? Procedure and needle? Duct vs vessel? Usual end point?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p399 d1 crop.jpg\|240]] | **Targeted percutaneous** | Path through over 2 cm normal liver; direct subcapsular path bleeds |
-| — | **Random percutaneous** | Diffuse disease, normal coags; peripheral lobe |
 | ![[CTC2 p400 d1.jpg\|240]] | **Transjugular** | Right IJ → IVC → right hepatic vein; non-targeted |
 
 *CTC2 pp399–400*
@@ -122,8 +121,6 @@ What filled? Procedure and needle? Duct vs vessel? Usual end point?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC2 p395 d1 crop.jpg\|240]] | **Internal/external drain** | Crosses tumor into duodenum; side holes only inside liver |
-| — | **Metal stent** | Malignant, life expectancy under 6 mo; patency 6–8 mo |
-| — | **Plastic stent** | Endoscopic; exchanged; benign |
 | — | **External pigtail** | Couldn't cross; retry ~48 h |
 
 *CTC2 p395*
@@ -149,3 +146,6 @@ What filled? Procedure and needle? Duct vs vessel? Usual end point?
 
 > [!question]- Can't cross malignant stricture?
 > External drain; retry ~48 h
+
+> [!question]- Contrast flow direction: duct vs vein vs artery on PTC?
+> Duct → hilum; vein → heart; artery → periphery

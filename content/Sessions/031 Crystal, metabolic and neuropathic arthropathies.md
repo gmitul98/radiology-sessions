@@ -27,13 +27,11 @@ Session 31 of 398 · Thu Jan 21, 2027 · ~14 min · Notes: [[MSK - Arthritis#7. 
 
 ![[CR p925 fig1.jpg|520]]
 
-Erosion at arrow? Joint space/density? Dx? CT technique to prove crystal?
+Sharply marginated 2nd MT head erosion with overhanging edge (arrow); joint space and density preserved
 
 > [!success]- Answer
 > **Gout**
-> - Sharply marginated 2nd metatarsal head erosion, **overhanging edge**; soft-tissue swelling at 2nd MTP
 > - Joint space + mineralization **preserved until late** (unlike RA)
-> - 1st MTP classic, any joint possible
 > - **Dual-energy CT**: urate coded **green**
 >
 > *CR 2e p925* · [Radiopaedia](https://radiopaedia.org/cases/56521)
@@ -42,13 +40,11 @@ Erosion at arrow? Joint space/density? Dx? CT technique to prove crystal?
 
 ![[CR p929 fig1.jpg|520]]
 
-Joints/osteophyte shape? Dx? Crystal lookalike and discriminator?
+1st–3rd MCPs: cartilage loss with hook-like osteophytes; note which MCPs are involved
 
 > [!success]- Answer
 > **Hemochromatosis arthropathy**
-> - 1st–3rd MCPs: cartilage loss, **beak/hook osteophytes**
 > - Iron + CPP deposition; arthropathy in ~50%
-> - vs **CPPD**: CPPD = index/middle MCPs; hemochromatosis = **all** MCPs
 > - Treating iron overload does not help joints
 >
 > *CR 2e p929*
@@ -57,12 +53,10 @@ Joints/osteophyte shape? Dx? Crystal lookalike and discriminator?
 
 ![[CR p933 fig1.jpg|520]]
 
-Joint malaligned? Bone density? Dx? Feature favoring osteomyelitis?
+Painless diabetic midfoot: tarsometatarsal malalignment, metatarsals diverge laterally; dense bone, debris
 
 > [!success]- Answer
 > **Hypertrophic neuropathic (Charcot) midfoot**
-> - **Lisfranc** subluxation; metatarsals diverge laterally on AP
-> - **Dense** bone, hypertrophic degeneration; no demineralization
 > - Osteomyelitis clue: adjacent **ulcer/sinus tract**, pressure point
 >
 > *CR 2e p933 (part of caption beside AP view)* · [Radiopaedia](https://radiopaedia.org/cases/charcot-arthropathy-lisfranc-disruption-and-sewing-needle-foreign-body?lang=us)
@@ -155,8 +149,6 @@ Joint malaligned? Bone density? Dx? Feature favoring osteomyelitis?
 | ![[CR p931 fig1.jpg\|240]] | **Hemophilia** | Severe elbow narrowing; dense periarticular soft tissue (hemosiderin) |
 | ![[CR p932 fig1.jpg\|240]] | **JIA** | Short 5th metacarpal (early physeal fusion) |
 | — | **Amyloid** | Dialysis; shoulders, hips, carpals, knees; carpal tunnel; shoulder-pad sign |
-| — | **Atrophic Charcot shoulder** | Sharp cut-off humeral head → C-spine MRI |
-| — | **Milwaukee shoulder** | Elderly woman, prior trauma, cuff tear, bloody effusion → aspirate |
 
 *CR 2e pp915, 924–932*
 
@@ -176,9 +168,6 @@ Joint malaligned? Bone density? Dx? Feature favoring osteomyelitis?
 > [!question]- Bilateral ankle arthritis + erythema nodosum. Order?
 > CXR (sarcoid)
 
-> [!question]- Pseudotumor of hemophilia?
-> Repeated intraosseous/subperiosteal bleed → scalloping, pressure erosion ± mass
-
 > [!question]- Symmetric DIP erosions, sclerotic margins, normal density, skin nodules?
 > Multicentric reticulohistiocytosis
 
@@ -190,3 +179,12 @@ Joint malaligned? Bone density? Dx? Feature favoring osteomyelitis?
 
 > [!question]- Two other causes of Charcot joint?
 > Any 2: alcohol, amyloid, spinal tumor, syphilis, leprosy, syrinx
+
+> [!question]- CT technique to prove urate?
+> Dual-energy CT (urate coded green)
+
+> [!question]- Hook MCP osteophytes: CPPD vs hemochromatosis?
+> CPPD index/middle; hemochromatosis all MCPs
+
+> [!question]- Charcot vs osteomyelitis clue?
+> Osteomyelitis: adjacent ulcer/sinus at pressure point

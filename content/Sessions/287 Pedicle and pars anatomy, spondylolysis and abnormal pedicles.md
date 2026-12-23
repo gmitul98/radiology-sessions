@@ -27,7 +27,7 @@ Session 287 of 398 · Fri Jan 28, 2028 · ~10 min · Notes: [[Spine - Miscellane
 
 ![[CR p895 fig6.jpg|520]]
 
-Finding and Scotty dog part? Dx and usual level? Best test? Effect of slip on canal and foramina?
+Oblique lumbar film: lucent break across the Scotty dog's neck (pars) at L5 (arrow)
 
 > [!success]- Answer
 > **Spondylolysis (pars defect), L5**
@@ -42,7 +42,7 @@ Finding and Scotty dog part? Dx and usual level? Best test? Effect of slip on ca
 
 ![[CR p896 fig1.jpg|520]]
 
-Radiograph finding? How do you know? MRI? Dx?
+Frontal film: subtle sclerotic left pedicle (yellow) vs normal right (red); T1 MRI: marrow replaced through body and pedicle → tumor
 
 > [!success]- Answer
 > **Blastic metastasis: unilateral sclerotic pedicle**

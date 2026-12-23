@@ -27,9 +27,9 @@ Session 150 of 398 · Tue Jul 13, 2027 · ~13 min · Notes: [[Nucs - Thyroid#3. 
 
 ![[CR p458 fig1.jpg|520]]
 
-Uptake pattern? Arrow? Dx? Definitive Rx?
+Diffuse homogeneous uptake in an enlarged gland; high 24-h uptake
 
-> [!success]- Answer
+> [!success]- Uptake pattern? Arrow? Dx? Definitive Rx?
 > **Graves disease**
 > - Diffuse homogeneous uptake, enlarged gland, high 24-h uptake
 > - Arrow: faint **pyramidal lobe** (~10% normal, up to 45% Graves)
@@ -42,9 +42,9 @@ Uptake pattern? Arrow? Dx? Definitive Rx?
 
 ![[CR p460 fig1.jpg|520]]
 
-Focus at blue arrow? Scan type, normal activity? Follow-up?
+Blue arrow: focus in the thyroid bed above the sternal notch
 
-> [!success]- Answer
+> [!success]- Focus at blue arrow? Scan type, normal activity? Follow-up?
 > **Post-ablation I-131 scan, thyroid bed remnant**
 > - Blue: residual thyroid bed tissue above sternal notch
 > - Post-therapy scan: mild salivary, stomach, bowel, bladder normal; gray arrows = ear, notch, xiphoid markers
@@ -64,7 +64,7 @@ Focus at blue arrow? Scan type, normal activity? Follow-up?
 | Tc-99m | Hot | Cold | **Hot** |
 | I-123 | Hot | Cold | **Cold** |
 | Usual cause | Autonomous adenoma | Colloid/cyst (most) | Traps, can't organify |
-| Cancer | Very low | ~15–20% | Possible |
+| Cancer | Very low | ~15–20% (CTC solitary: up to 20–40%) | Possible |
 | Next | I-131 if toxic | US + FNA | **Biopsy** |
 
 - Warm nodule → usually cold nodule under normal tissue → oblique views → biopsy if unclear
@@ -78,8 +78,6 @@ Focus at blue arrow? Scan type, normal activity? Follow-up?
 - **Lingual thyroid** (~90% of ectopic); check for normal neck thyroid (may be only tissue)
 - **Struma ovarii**: thyroid in ovarian teratoma
 - Retrosternal → usually substernal goiter
-- I-123 or Tc-99m finds ectopic tissue
-
 ---
 
 ## Hyperthyroidism and thyroiditis
@@ -96,8 +94,6 @@ Focus at blue arrow? Scan type, normal activity? Follow-up?
 
 > [!tip] Crack the Core
 > Toxic MNG: hot nodules on suppressed background; non-toxic: on normal background
-
-- Low uptake also: IV contrast (wait ~1 month), amiodarone, hormone, antithyroid drugs, renal failure, iodine-rich diet
 
 ---
 
@@ -130,10 +126,6 @@ Focus at blue arrow? Scan type, normal activity? Follow-up?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Hot nodule** | Hot Tc + I-123; adenoma |
-| — | **Cold nodule** | Cold both; cancer ~15–20%; US + FNA |
-| — | **Warm nodule** | Cold nodule under normal tissue; obliques |
-| — | **Discordant** | Tc hot, I-123 cold → biopsy |
 | ![[CR p458 fig1.jpg\|240]] | **Graves** | Enlarged homogeneous, ± pyramidal lobe, >50%; salivary may vanish |
 | — | **Toxic MNG** | Several hot nodules, rest suppressed, ~40s |
 | — | **Toxic adenoma** | Single hot nodule, rest suppressed |
@@ -161,7 +153,7 @@ Focus at blue arrow? Scan type, normal activity? Follow-up?
 > Toxic MNG; 20–30 mCi, often repeated
 
 > [!question]- Contrast CT last week, thyroid scan today?
-> Ideally wait ~4–6 wk; iodine blunts both radioiodine and pertechnetate; else read low uptake cautiously
+> Use Tc-99m pertechnetate, or wait ~1 month for radioiodine (stable iodine blocks uptake)
 
 > [!question]- Post-treatment I-131 scan, diffuse liver activity. Mets?
 > No; expected

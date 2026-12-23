@@ -27,7 +27,7 @@ Session 161 of 398 · Wed Jul 28, 2027 · ~9 min · Notes: [[Thoracic - Lung can
 
 ![[CR p38 fig2.jpg|520]]
 
-Lung or mediastinum? Cell type? Associated paraneoplastic and vascular syndromes?
+*Look at: R paratracheal opacity on CXR = bulky mediastinal/hilar nodes on CT encasing bronchi and PA; no lung primary seen.*
 
 > [!success]- Answer
 > **Small cell carcinoma, bulky nodal disease**
@@ -42,7 +42,7 @@ Lung or mediastinum? Cell type? Associated paraneoplastic and vascular syndromes
 
 ![[CR p39 fig1.jpg|520]]
 
-Two findings? Unifying Dx? Small-airway process?
+*Look at: tiny nodules (yellow) and mosaic attenuation (red).*
 
 > [!success]- Answer
 > **DIPNECH**
@@ -80,9 +80,7 @@ Two findings? Unifying Dx? Small-airway process?
 
 ![[CTC1 p68 d1.jpg|520]]
 
-- Year 1 faint GGN (AAH) → year 2 denser (MIA); ↑density = ↑invasion
-
-*CTC1 p68*
+*Faint GGN (AAH) → denser a year later (MIA): rising density = rising invasion. CTC1 p68*
 
 | Lesion | Size | Look | Key |
 | --- | --- | --- | --- |
@@ -126,11 +124,6 @@ Two findings? Unifying Dx? Small-airway process?
 | ![[CR p37 fig1.jpg\|240]] | **Adenocarcinoma, nodular** | Solid nodule with air bronchograms (yellow) + separate GGN (red) |
 | ![[CR p37 fig2.jpg\|240]] | **Adenocarcinoma, consolidative** | RLL consolidation with air bronchograms (arrow), persists |
 | ![[CR p38 fig1.jpg\|240]] | **Squamous** | Spiculated cavitary lesion (arrow) |
-| — | **Small cell** | Bulky central nodes, primary hidden |
-| — | **Large cell** | >4 cm peripheral, necrosis |
-| — | **Typical carcinoid** | Central endobronchial, enhancing, <3 cm, calcified ~30% |
-| — | **Atypical carcinoid** | Peripheral, >3 cm |
-| — | **DIPNECH** | Middle-aged woman, tiny nodules + mosaic |
 
 *CR 2e pp37–38*
 

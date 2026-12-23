@@ -27,7 +27,6 @@ Session 9 of 398 · Thu Dec 17, 2026 · ~9 min · Notes: [[Breast - Introduction
 - **Mammography** = first line; sensitivity screening 68–90%, diagnostic ≤ 93%
 - **DBT** → fewer recalls, higher detection vs 2D; becoming standard
 - **US**: partner to diagnostic mammo; next step if symptomatic + negative mammo; first line < 30, pregnant, lactating; procedure guidance; implants
-- Supplemental screening US (dense breasts, high risk without MRI): +2–4 cancers/1,000, more biopsies → controversial
 - **MRI** = most sensitive; most definitive for implant integrity
 - MRI uses: high-risk screening (> 20%), extent of disease, neoadjuvant response, positive margins/recurrence after conservation, occult primary with axillary mets
 
@@ -49,8 +48,7 @@ Session 9 of 398 · Thu Dec 17, 2026 · ~9 min · Notes: [[Breast - Introduction
 
 - **Normal → FEA → ADH → DCIS → IDC**
 - FEA, ADH = **non-obligate precursors**
-- **Upgrade** = worse lesion (DCIS/invasive) at surgery than at core biopsy
-- Upgrade rate drives excision vs surveillance
+- **Upgrade** = worse lesion (DCIS/invasive) at surgery than at core; its rate decides excision vs surveillance
 - ADH upgrade ≤ ~20% (CR) → **excise**; others: data evolving, practice varies
 - ADH vs DCIS: both atypical intraductal cells, usually calcs; differ by **extent** (± architecture) → small core "ADH" may be DCIS
 

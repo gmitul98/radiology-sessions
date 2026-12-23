@@ -27,7 +27,7 @@ Session 99 of 398 · Wed Apr 28, 2027 · ~10 min · Notes: [[GI - Biliary imagin
 
 ![[CR p140 fig3.jpg|520]]
 
-Saccular structures (yellow)? Red arrow? Dx, Todani type? CT sign, other organ?
+*Axial + coronal T2: saccular dilated intrahepatic ducts (yellow); CBD normal caliber (red)*
 
 > [!success]- Answer
 > **Caroli disease, Todani V**
@@ -43,7 +43,7 @@ Saccular structures (yellow)? Red arrow? Dx, Todani type? CT sign, other organ?
 
 ![[CR p141 fig3.jpg|520]]
 
-Stone location? Adjacent duct? Dx? Why surgeon must know?
+*CT + MRCP: calcified stone at the gallbladder neck (yellow) narrowing the adjacent duct (red)*
 
 > [!success]- Answer
 > **Mirizzi syndrome**

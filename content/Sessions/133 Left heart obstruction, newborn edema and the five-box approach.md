@@ -27,7 +27,7 @@ Session 133 of 398 · Wed Jun 16, 2027 · ~10 min · Notes: [[Peds - Pediatric c
 
 ![[CTC1 p136 d1 crop.jpg|520]]
 
-1 = RA. Chambers 2 and 3? Arrow? Dx and behavior?
+Axial CT: RA (1) normal; left atrium split into two chambers (2, 3) by a thin membrane (arrow); veins drain to the upper chamber → acts like mitral stenosis
 
 > [!success]- Answer
 > **Cor triatriatum sinistrum**
@@ -92,7 +92,6 @@ Session 133 of 398 · Wed Jun 16, 2027 · ~10 min · Notes: [[Peds - Pediatric c
 - RV = most anterior chamber
 - Pulmonary valve anterior-left of aortic valve; great arteries **cross**
 - Parallel great arteries or anterior aorta → transposition
-
 > [!tip] Crack the Core
 > Right arch + mirror-image branching = CHD. TOF most common (~90%); truncus most closely associated
 

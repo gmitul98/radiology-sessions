@@ -27,7 +27,7 @@ Session 311 of 398 · Fri Mar 3, 2028 · ~11 min · Notes: [[Thoracic - Mediasti
 
 ![[CR p73 fig1.jpg|520]]
 
-Seen through the mass? Excludes what? Lateral compartment? Differential?
+*Look at: right PA still visible through the mass (arrows) on frontal; retrosternal space on lateral.*
 
 > [!success]- Answer
 > **Prevascular mediastinal mass (teratoma)**
@@ -42,7 +42,7 @@ Seen through the mass? Excludes what? Lateral compartment? Differential?
 
 ![[CR p74 fig1.jpg|520]]
 
-Compartment? Pleural nodules? Dx and association? Staging?
+*Look at: calcified mass in front of the aorta/SVC (yellow) and pleural nodules (red).*
 
 > [!success]- Answer
 > **Invasive thymoma with pleural drop metastases**
@@ -68,8 +68,7 @@ Compartment? Pleural nodules? Dx and association? Staging?
 
 ![[CTC1 p102 d1.jpg|520]]
 
-- Left: PA dilation → vessels converge on lateral hilar margin (it is the PA)
-- Right: hilar mass → vessels converge medially beneath the bulk
+*Big PA (left): vessels converge on the lateral hilar edge, so the bulge is the PA. Hilar mass (right): vessels converge medial to the bulk.*
 
 *CTC1 p102*
 
@@ -115,10 +114,7 @@ Compartment? Pleural nodules? Dx and association? Staging?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Thymoma** | Off-midline, 35–60, MG, drop mets |
-| — | **Lymphoma** | Internal mammary nodes; no calcium pre-treatment |
 | ![[CR p75 fig2.jpg\|240]] | **Teratoma** | Mass with large fat focus (arrow) |
-| — | **Thymic hyperplasia** | Diffuse, symmetric; post-stress |
 | ![[CR p78 fig1.jpg\|240]] | **Goiter** | Upper border obscured (cervicothoracic sign); calcified, continuous with thyroid |
 
 *CR 2e pp73, 75, 78, 81; CTC1 p102*

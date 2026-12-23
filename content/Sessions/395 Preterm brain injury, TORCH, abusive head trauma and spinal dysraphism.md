@@ -27,7 +27,7 @@ Session 395 of 398 · Mon Jul 3, 2028 · ~13 min · Notes: [[Peds - Pediatric ne
 
 ![[CR p1183 fig1.jpg|520]]
 
-Location (arrows)? Blood or choroid? Ventricles, grade? Possible at term?
+Head US: echogenic focus at left caudothalamic groove (arrows), normal ventricles; choroid never extends this far forward
 
 > [!success]- Answer
 > **Germinal matrix hemorrhage, grade I**
@@ -42,7 +42,7 @@ Location (arrows)? Blood or choroid? Ventricles, grade? Possible at term?
 
 ## Germinal matrix hemorrhage
 
-- Matrix regresses to caudothalamic groove; nearly gone by 32 wk; fragile vessels, no autoregulation
+- Matrix regresses to caudothalamic groove; nearly gone by 32 wk (CTC: ~36 wk); fragile vessels, no autoregulation
 - Premature only (mostly under 32 wk)
 
 | Grade (CR) | Blood |
@@ -54,7 +54,6 @@ Location (arrows)? Blood or choroid? Ventricles, grade? Possible at term?
 
 - Old grade IV = periventricular hemorrhagic venous infarction (medullary vein congestion); CTC keeps grades 1–4
 - Sequelae: grade 1 → subependymal cyst; 2–3 → hydrocephalus; parenchymal → porencephaly
-
 > [!tip] Crack the Core
 > No matrix after ~36 wk → term "GMH" = choroid plexus hemorrhage
 
@@ -97,7 +96,6 @@ Location (arrows)? Blood or choroid? Ventricles, grade? Possible at term?
 | Rubella | Rare | Fewer Ca; vasculopathy, T2-bright WM |
 | HSV | HSV-2 ~90%; endothelium | Hemorrhagic infarcts → encephalomalacia |
 | HIV | Pregnancy, delivery, breastfeeding | Frontal atrophy, BG Ca, fusiform aneurysms |
-
 > [!tip] Crack the Core
 > CMV = periventricular Ca (+ PMG); toxo = scattered/BG Ca + hydrocephalus
 

@@ -27,7 +27,7 @@ Session 357 of 398 · Mon May 8, 2028 · ~10 min · Notes: [[GI - Large bowel#5.
 
 ![[CR p217 fig1.jpg|520]]
 
-Segment? Dx? Sign of worsening? Procedures to avoid?
+Axial + coronal CT: circumferential thickening of the cecum and proximal ascending colon with pericolonic stranding
 
 > [!success]- Answer
 > **Typhlitis (neutropenic enterocolitis)**
@@ -42,7 +42,7 @@ Segment? Dx? Sign of worsening? Procedures to avoid?
 
 ![[CR p218 fig2.jpg|520]]
 
-Yellow arrow? Red arrow? Complicated? What to report?
+Axial CT: large contrast-filled sigmoid outpouching with mesenteric stranding (yellow); small gas locules outside the bowel (red)
 
 > [!success]- Answer
 > **Complicated sigmoid diverticulitis**
@@ -119,9 +119,6 @@ Yellow arrow? Red arrow? Complicated? What to report?
 | --- | --- | --- |
 | ![[CR p217 fig2.jpg\|240]] | **Typhlitis** | Thick cecum/ascending colon, neutropenic |
 | ![[CR p217 fig3.jpg\|240]] | **Stercoral colitis** | Stool-distended rectum, thick wall, mesorectal stranding |
-| — | **Immunotherapy colitis** | Mild diffuse thickening, engorged vasa recta |
-| — | **Colitis cystica** | Mucous gland cysts (superficial vs profunda) |
-| — | **Rectal cavernous hemangioma** | Pelvic phleboliths |
 
 ## Lookalikes: pericolonic stranding
 
@@ -130,7 +127,6 @@ Yellow arrow? Red arrow? Complicated? What to report?
 | ![[CR p218 fig1.jpg\|240]] | **Uncomplicated diverticulitis** | Stranding around one diverticulum (hepatic flexure); no gas/abscess |
 | ![[CR p220 fig1.jpg\|240]] | **Colon carcinoma** | Asymmetric mass-like cecal thickening, luminal narrowing |
 | ![[CR p219 fig3.jpg\|240]] | **Epiploic appendagitis** | Fat oval, rim, central dot; normal wall |
-| — | **Omental infarct** | Large (over 5 cm), right, medial to cecum/ascending colon |
 
 *CR 2e pp217–220*
 

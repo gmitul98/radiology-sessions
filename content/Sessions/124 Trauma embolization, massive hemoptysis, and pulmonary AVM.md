@@ -27,11 +27,10 @@ Session 124 of 398 · Thu Jun 3, 2027 · ~11 min · Notes: [[IR - Arterial inter
 
 ![[CR p606 fig1.jpg|520]]
 
-Red and yellow arrows? Angio or fixation first? Agent and selectivity? Variant to seek?
+Large right pelvic hematoma (red) with a focus of contrast blush (yellow); note symphysis diastasis
 
 > [!success]- Answer
 > **Pelvic fracture, active arterial bleeding**
-> - Red: large right pelvic hematoma; yellow: active extravasation
 > - **Angiography before orthopedic fixation** (pelvic arterial bleeding hard to control surgically)
 > - Unstable → **Gelfoam**, rapid non-selective whole anterior/posterior division (rich collaterals)
 > - Anterior ring fracture → **corona mortis**
@@ -42,11 +41,10 @@ Red and yellow arrows? Angio or fixation first? Agent and selectivity? Variant t
 
 ![[CR p607 fig3.jpg|520]]
 
-Artery and arrows? Agent and agent to avoid? Feared complication? Negative run in TB → next?
+Selective injection of a vessel off the descending aorta: multiple RUL contrast foci
 
 > [!success]- Answer
 > **Bronchial artery bleeding, thoracic tumor (thymoma)**
-> - Common bronchial trunk; multiple RUL extravasation foci (often only enlarged tortuous arteries)
 > - **Particles** (> 325–350 µm) to near-stasis; **no coils** (rebleeding, blocks re-access)
 > - **Spinal cord infarct** (anterior spinal supply) → document neuro exam first
 > - Negative bronchial run + TB → **pulmonary angiogram** for **Rasmussen aneurysm** → coils
@@ -68,8 +66,6 @@ Artery and arrows? Agent and agent to avoid? Feared complication? Negative run i
 - **Pelvis**: 3 cm diastasis doubles pelvic volume (~8 L); nonselective pelvic → selective internal iliacs
 - **Spleen**: end organ (no dual supply)
   - Laceration without extravasation → usually no angio
-  - Focal bleed → distal selective
-  - Multiple/diffuse → proximal plug/coils before short gastrics
 
 > [!tip] Crack the Core
 > Generic trauma = **Gelfoam** (quick, temporary). Anterior pelvic ring fracture → look for corona mortis.
@@ -98,15 +94,14 @@ Artery and arrows? Agent and agent to avoid? Feared complication? Negative run i
 > [!tip] Crack the Core
 > **Rasmussen aneurysm** = PA pseudoaneurysm in TB cavity; bronchial run negative; the one hemoptysis case for coils
 
-- Pulmonary angiogram prep: **LBBB → temporary pacer** (catheter RBBB + LBBB = complete block)
 - Severe PH (RVSP > 70 or RVEDP > 20) relative contraindication
 
 > [!tip] Crack the Core
-> LBBB + pulmonary angiogram → prophylactic pacing; ventricular arrhythmia → reposition catheter
+> Pulmonary angiogram + **LBBB → prophylactic pacer** (catheter RBBB + LBBB = complete block); ventricular arrhythmia → reposition catheter
 
 **Pulmonary AVM**
 - PA → PV; right-to-left shunt → stroke, brain abscess; lower lobes
-- HHT in 30–50%; epistaxis
+- Most pulmonary AVM patients have HHT; epistaxis
 - Treat: feeder **> 3 mm** or symptomatic
 - **Coils only** (particles cross to brain); coil single feeder close to sac
 - Limb AVM: many feeders → destroy nidus
@@ -165,3 +160,6 @@ Artery and arrows? Agent and agent to avoid? Feared complication? Negative run i
 
 > [!question]- Bleeding after negative bronchial + pulmonary runs?
 > Subclavian, internal mammary, inferior phrenic, celiac branches
+
+> [!question]- Pelvic fracture with active arterial extravasation: angio or fixation first? Agent if unstable?
+> Angiography first; Gelfoam, nonselective anterior/posterior division

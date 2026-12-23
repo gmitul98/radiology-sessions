@@ -27,7 +27,7 @@ Session 164 of 398 · Mon Aug 2, 2027 · ~9 min · Notes: [[Breast - Breast ultr
 
 ![[CR p402 fig1.jpg|520]]
 
-Which could be probable fibroadenoma, which gets biopsy? What else is needed for BI-RADS 3? Follow-up?
+*Two solid masses on US: oval circumscribed (left) vs irregular (right)*
 
 > [!success]- Answer
 > **L: oval, circumscribed (probable fibroadenoma look); R: irregular (suspicious)**
@@ -85,7 +85,7 @@ Which could be probable fibroadenoma, which gets biopsy? What else is needed for
   - **Clustered microcysts**
   - **Probable fibroadenoma** (oval, hypoechoic, circumscribed, parallel)
   - **Probable fat necrosis** (hyperechoic mass, hypoechoic center; oil cyst on mammo → benign)
-- Weakly supported: isolated shadowing without mass; distortion attributed to surgical scar
+- Weakly supported: isolated shadowing without mass; scar distortion (CTC: distortion never BR-3; shadowing = ILC → biopsy)
 
 **Complicated cyst vs solid → aspirate**
 - Non-bloody + resolves → discard fluid

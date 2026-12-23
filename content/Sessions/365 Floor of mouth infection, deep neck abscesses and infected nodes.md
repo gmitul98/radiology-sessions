@@ -27,7 +27,7 @@ Session 365 of 398 · Thu May 18, 2028 · ~10 min · Notes: [[Head & Neck - Neck
 
 ![[CTC2 p257 d3 crop.jpg|520]]
 
-Dark material at arrow? Spaces? Dx and priority?
+Gas in a swollen floor of mouth spanning spaces above and below mylohyoid; secure the airway first
 
 > [!success]- Answer
 > **Ludwig angina**
@@ -42,7 +42,7 @@ Dark material at arrow? Spaces? Dx and priority?
 
 ![[CR p855 fig1.jpg|520]]
 
-Abnormality (arrows)? Thresholds? Dx, source? Next step?
+Lateral neck film: marked prevertebral soft-tissue thickening; next step contrast CT and check the mediastinum
 
 > [!success]- Answer
 > **Retropharyngeal abscess**
@@ -86,7 +86,7 @@ Abnormality (arrows)? Thresholds? Dx, source? Next step?
 | Wall | Rim-enhancing, irregular | Round rim-enhancing node | No enhancing wall |
 | Meaning | Drain; check mediastinum | Antibiotics; may rupture | Reactive (longus colli tendinitis, IJ thrombosis) |
 
-- **Peritonsillar abscess**: pus between tonsil and capsule; "hot potato" voice; → parapharyngeal, Lemierre
+- **Peritonsillar abscess**: pus between tonsillar capsule and constrictor muscle; "hot potato" voice; → parapharyngeal, Lemierre
 
 | | Peritonsillar | Retropharyngeal | Ludwig |
 | --- | --- | --- | --- |
@@ -129,22 +129,10 @@ Abnormality (arrows)? Thresholds? Dx, source? Next step?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Peritonsillar abscess** | Tonsil–capsule pus; hot potato voice |
 | ![[CR p855 fig2.jpg\|240]] | **RP abscess** | Rim-enhancing midline collection (arrows), effaces oropharynx |
-| — | **RP edema** | Smooth, no enhancing wall |
-| — | **Suppurative RP node** | Lateral, round, rim-enhancing |
 | — | **Lemierre** | Thrombosed tonsillar veins/IJ + septic emboli |
 
 *CR 2e p855*
-
-## Lookalikes: necrotic nodes
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **TB** | Painless, bilateral, level V; calcify after Rx |
-| — | **Metastatic SCC** | Ipsilateral II–IV; grows |
-| — | **Cat scratch** | Tender, regional to scratch |
-| — | **Reactive** | Tender, drains infection, resolves |
 
 ---
 

@@ -27,7 +27,7 @@ Session 398 of 398 · Fri Jul 7, 2028 · ~11 min · Notes: [[MSK - Musculoskelet
 
 ![[CR p1083 fig1 crop.jpg|520]]
 
-Lesion? Guidance and why? Operator position? Result "benign, nondiagnostic": next?
+Prone CT with skin grid: mixed lytic-sclerotic left iliac lesion (arrows); plan the needle path
 
 > [!success]- Answer
 > **CT-guided iliac biopsy, mixed lytic-sclerotic lesion** (metastatic breast cancer)
@@ -42,7 +42,7 @@ Lesion? Guidance and why? Operator position? Result "benign, nondiagnostic": nex
 
 ![[CR p1082 fig2.jpg|520]]
 
-Compartment, target? Guidance, needle? Who agrees on route? Muscle to avoid?
+Post-contrast MRI: enhancing mass in the medial (adductor) thigh compartment; pick target and route
 
 > [!success]- Answer
 > **Adductor compartment mass** (cellular myxoma)
@@ -142,16 +142,6 @@ Compartment, target? Guidance, needle? Who agrees on route? Muscle to avoid?
 *CR 2e p1082*
 
 ---
-
-## Lookalikes: which space filled
-
-| Image | Finding | Discriminator |
-| --- | --- | --- |
-| — | **TFC tear** | Radiocarpal → DRUJ |
-| — | **SL/LT tear** | Radiocarpal → midcarpal |
-| — | **Normal wrist** | Pisiform recess only |
-| — | **Full-thickness cuff tear** | GH → SASD bursa |
-| — | **CFL tear** | Ankle → peroneal sheath |
 
 ## Lookalikes: needle position
 

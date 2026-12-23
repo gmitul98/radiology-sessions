@@ -27,7 +27,7 @@ Session 251 of 398 · Mon Dec 6, 2027 · ~11 min · Notes: [[MSK - Knee#7. Exten
 
 ![[CR p1026 fig1.jpg|520]]
 
-Two edema sites? Mechanism? Soft tissue to check? Risk factor?
+Lateral femoral condyle (yellow) + medial patellar facet (red); patella relocated
 
 > [!success]- Answer
 > **Transient lateral patellar dislocation**
@@ -42,7 +42,7 @@ Two edema sites? Mechanism? Soft tissue to check? Risk factor?
 
 ![[CR p1027 fig1.jpg|520]]
 
-Grade trochlear lesions (yellow, red)? Patellar lesion? Additional finding? Report elements?
+Axial: trochlear cartilage fissures of different depth (yellow, red) and a medial patellar facet defect; grade each
 
 > [!success]- Answer
 > **Patellofemoral cartilage defects, grades 2–4**
@@ -70,10 +70,10 @@ Grade trochlear lesions (yellow, red)? Patellar lesion? Additional finding? Repo
 > Quad tear = baja; patellar tendon tear = alta; patellar tendon rupture → SLE (RA, renal failure); bilateral → chronic steroids
 
 > [!tip] Crack the Core
-> Patellar dislocation: lateral, MPFL tear, trochlear dysplasia; vs ACL contusions (LFC + posterolateral tibia)
+> Osgood-Schlatter needs fragmentation + soft-tissue swelling (fragmentation alone may be normal)
 
 > [!tip] Crack the Core
-> Osgood-Schlatter needs fragmentation + soft-tissue swelling (fragmentation alone may be normal)
+> Patellar dislocation: lateral, MPFL tear, trochlear dysplasia; vs ACL contusions (LFC + posterolateral tibia)
 
 ![[CTC2 p56 d3 crop.jpg|520]]
 
@@ -122,10 +122,8 @@ Grade trochlear lesions (yellow, red)? Patellar lesion? Additional finding? Repo
 | ![[CR p1026 fig2.jpg\|240]] | **Patellar dislocation, MPFL tear** | Persistent lateral subluxation; torn medial retinaculum (arrow) |
 | ![[CR p1026 fig3.jpg\|240]] | **Osgood-Schlatter** | Enlarged fragmented tubercle |
 | ![[CTC2 p56 d4.jpg\|240]] | **Jumper's knee** | Thick bright proximal patellar tendon (arrow) |
-| — | **SLJ** | Inferior patellar pole |
 | ![[CR p1028 fig1.jpg\|240]] | **Osteochondral fx; SIF** | Displaced lateral trochlear fragment; thick irregular plate + edema |
 | ![[CR p1028 fig2.jpg\|240]] | **AVN + unstable lesion** | Fluid undercutting LFC plate (yellow); serpiginous MFC edema (red) |
-| — | **OCD** | Teen, lateral MFC fragment |
 
 *CR 2e pp1025–1028 · CTC2 p56*
 

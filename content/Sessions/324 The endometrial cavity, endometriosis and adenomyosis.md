@@ -27,7 +27,7 @@ Session 324 of 398 · Wed Mar 22, 2028 · ~9 min · Notes: [[GU - Uterus#5. Othe
 
 ![[CR p306 fig1.jpg|520]]
 
-Location? Dx? Other sites, by frequency?
+Enhancing nodule in the anterior abdominal wall/rectus at a C-section scar; note the prior surgical incision
 
 > [!success]- Answer
 > **Caesarean scar endometriosis**
@@ -41,7 +41,7 @@ Location? Dx? Other sites, by frequency?
 
 ![[CR p307 fig1.jpg|520]]
 
-Abnormal layer? Bright dots? Dx and threshold?
+Axial T2: markedly thick dark junctional zone with bright foci; measure the junctional zone
 
 > [!success]- Answer
 > **Adenomyosis**
@@ -94,7 +94,7 @@ Abnormal layer? Bright dots? Dx and threshold?
 - Often asymptomatic; dysmenorrhea, menorrhagia, dyspareunia, infertility, pelvic pain
 - **US:** bulky, heterogeneous myometrium, no focal mass; subendometrial cysts/echogenic foci; blurred endo–myometrial border; thick posterior wall
 - **MRI T2 (best):** JZ over 12 mm ± bright foci; 8–12 mm borderline
-- JZ norms: CTC under 5 mm; CR 12 mm upper limit, 8–12 borderline
+- JZ normal: CR ≤8 mm; CTC under 5 mm
 
 > [!tip] Crack the Core
 > JZ over 12 mm on T2 = adenomyosis (esp. bright foci); enlarged but **smooth** contour (fibroid lumpy); cervix spared

@@ -27,7 +27,7 @@ Session 36 of 398 · Thu Jan 28, 2027 · ~14 min · Notes: [[Neuro - Neuroimagin
 
 ![[CR p660 fig1.jpg|520]]
 
-Slope of line across main peaks? Which peak high, which low? Meaning?
+Hunter's angle (yellow) points **down** (normal: rises left → right)
 
 > [!success]- Answer
 > **Glioma spectrum** (oligoastrocytoma)
@@ -38,13 +38,15 @@ Slope of line across main peaks? Which peak high, which low? Meaning?
 >
 > ![[CR p660 fig2.jpg|420]]
 >
+> - Top normal (Hunter angle up: Cho < Cr < NAA); bottom glioma (Cho up, NAA down, angle down)
+>
 > *CR 2e p660*
 
 **Case 2.** Headache, better lying flat; axial post-contrast T1.
 
 ![[CR p664 fig1.jpg|520]]
 
-Layer enhancing, into sulci? Dx? Three other findings?
+Smooth linear **dural** enhancement along inner table + falx; **spares sulci**
 
 > [!success]- Answer
 > **Intracranial hypotension**

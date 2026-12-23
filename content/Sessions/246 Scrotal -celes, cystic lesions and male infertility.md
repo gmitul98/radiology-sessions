@@ -27,7 +27,7 @@ Session 246 of 398 · Mon Nov 29, 2027 · ~9 min · Notes: [[GU - Scrotum and te
 
 ![[CR p292 fig1.jpg|520]]
 
-Location (arrows)? Flow? Dx? Follow-up?
+Avascular tubular cysts along the mediastinum testis, elongated on sagittal; benign, no follow-up
 
 > [!success]- Answer
 > **Tubular ectasia of the rete testis**
@@ -98,11 +98,7 @@ Location (arrows)? Flow? Dx? Follow-up?
 | ![[CTC1 p442 d4 crop.jpg\|240]] | **Tubular ectasia** | Small cysts at mediastinum (arrow) |
 | ![[CR p291 fig2.jpg\|240]] | **Varicocele** | Serpiginous veins, flow ↑ with Valsalva |
 | ![[CR p287 fig2.jpg\|240]] | **Epididymal cyst** | Incidental cyst (arrow) beside enlarged epididymis |
-| — | **Tunical cyst** | Surface simple cyst, BB |
-| — | **Hematocele/pyocele** | Septated hydrocele |
 | — | **Cryptorchidism** | Testis in inguinal canal |
-| — | **Zinner** | SV cyst + ipsilateral renal agenesis |
-| — | **Absent vas** | Bilateral, CF |
 
 *CTC1 p442 · CR 2e pp287, 291*
 

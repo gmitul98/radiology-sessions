@@ -27,7 +27,7 @@ Session 296 of 398 · Thu Feb 10, 2028 · ~12 min · Notes: [[Neuro - Brain tumo
 
 ![[CR p728 fig3.jpg|520]]
 
-Density of mass (arrow)? Why big ventricles? Dx? Gaze finding?
+**Fat density** (also bright on T1)
 
 > [!success]- Answer
 > **Pineal region teratoma**
@@ -114,7 +114,7 @@ Density of mass (arrow)? Why big ventricles? Dx? Gaze finding?
 | **Rhabdoid predisposition** | AT/RT | Renal rhabdoid |
 | **Retinoblastoma** | **Pineoblastoma** | Bilateral RB |
 
-- Adult hemangioblastoma → ~25% VHL; think VHL esp. if multiple
+- Adult hemangioblastoma → ~25% VHL (CR Q: ~1/3); multiple → VHL
 - Gorlin: BCCs after radiation
 - Optic pathway/hypothalamic pilocytic: NF1 in 1/3; posterior fossa JPA not NF1
 

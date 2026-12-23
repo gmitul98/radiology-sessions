@@ -27,7 +27,7 @@ Session 172 of 398 · Thu Aug 12, 2027 · ~9 min · Notes: [[Neuro - Cerebral ve
 
 ![[CR p692 fig1.jpg|520]]
 
-CT abnormality? Bright T1 signal? Dx and confirmation?
+CT: dense vein of Galen (**cord sign**, yellow arrow); dense SSS near torcular (red arrow)
 
 > [!success]- Answer
 > **Cerebral venous thrombosis: vein of Galen + superior sagittal sinus**
@@ -57,7 +57,7 @@ CT abnormality? Bright T1 signal? Dx and confirmation?
 **Superficial veins**
 - **Trolard = Top** → SSS
 - **Labbé = Lower**: temporal convexity → transverse/sigmoid; retraction injury → venous infarct, **aphasia**
-- Inverse size relationship; Labbé usually larger
+- Inverse size relationship (one large → other small)
 - **Superficial middle cerebral vein**: Sylvian fissure → cavernous sinus
 
 > [!tip] Crack the Core

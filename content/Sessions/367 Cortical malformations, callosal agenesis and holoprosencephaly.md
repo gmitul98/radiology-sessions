@@ -27,7 +27,7 @@ Session 367 of 398 · Mon May 22, 2028 · ~13 min · Notes: [[Peds - Pediatric n
 
 ![[CR p1185 fig1.jpg|520]]
 
-Gyri? Hemisphere shape? Dx, failed step? Layers?
+T1/T2: smooth thick cortex, shallow vertical sylvian fissures, figure-of-8 hemispheres → arrested migration
 
 > [!success]- Answer
 > **Classic (type I) lissencephaly**
@@ -42,7 +42,7 @@ Gyri? Hemisphere shape? Dx, failed step? Layers?
 
 ![[CR p1188 fig2.jpg|520]]
 
-Falx/fissure anteriorly? Posterior fluid space? Dx, severity? Face clues?
+Sagittal T1/axial T2: frontal cortex continuous across midline, no falx; monoventricle opens into dorsal cyst → most severe form
 
 > [!success]- Answer
 > **Alobar holoprosencephaly**
@@ -63,7 +63,6 @@ Falx/fissure anteriorly? Posterior fluid space? Dx, severity? Face clues?
 - Delay, focal deficits, quadriparesis, epilepsy
 - Bumpy cortex; thin/bumpy unmyelinated, thicker/smoother myelinated
 - **Bilateral perisylvian** commonest
-
 > [!tip] Crack the Core
 > TORCH: CMV most linked to polymicrogyria; bilateral perisylvian
 
@@ -83,7 +82,6 @@ Falx/fissure anteriorly? Posterior fluid space? Dx, severity? Face clues?
 - Classic lissencephaly, double cortex (under); cobblestone (over); nodular heterotopia (failed)
 
 *CTC2 p161*
-
 > [!tip] Crack the Core
 > Heterotopia = gray on every sequence, no enhancement; TS nodule = T2 brighter than gray, may calcify, enhance
 

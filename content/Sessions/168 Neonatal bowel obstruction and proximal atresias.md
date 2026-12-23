@@ -27,7 +27,7 @@ Session 168 of 398 · Fri Aug 6, 2027 · ~10 min · Notes: [[Peds - Pediatric ga
 
 ![[CR p1130 fig1 crop.jpg|520]]
 
-High or low? Small bowel vs colon? Next test?
+Neonate: many dilated loops throughout abdomen, NG tube in stomach → low obstruction; small bowel and colon look alike at this age
 
 > [!success]- Answer
 > **Low (distal) neonatal bowel obstruction**
@@ -42,7 +42,7 @@ High or low? Small bowel vs colon? Next test?
 
 ![[CR p1129 fig1.jpg|520]]
 
-Tube tip? Bowel gas meaning? Dx/type? Other clues?
+Babygram: esophageal tube stops high (arrow), yet bowel gas present → distal fistula; vertebral anomalies and dextrocardia point to VACTERL
 
 > [!success]- Answer
 > **EA with distal TEF (type 1/C), VACTERL**

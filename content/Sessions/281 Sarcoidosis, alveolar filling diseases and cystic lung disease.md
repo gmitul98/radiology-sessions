@@ -27,7 +27,7 @@ Session 281 of 398 · Thu Jan 20, 2028 · ~13 min · Notes: [[Thoracic - Diffuse
 
 ![[CR p65 fig2.jpg|520]]
 
-Zone? LUL lesion? Sign? Dx?
+*Look at: bilateral upper-lobe fibrosis; LUL mass ringed by tiny satellite nodules.*
 
 > [!success]- Answer
 > **Fibrotic sarcoidosis, galaxy sign**
@@ -41,7 +41,7 @@ Zone? LUL lesion? Sign? Dx?
 
 ![[CR p66 fig1.jpg|520]]
 
-Pattern? Components? Exam answer? Treatment?
+*Look at: smooth septal lines over ground glass, sharply bordered from normal lobules.*
 
 > [!success]- Answer
 > **Pulmonary alveolar proteinosis**
@@ -56,7 +56,7 @@ Pattern? Components? Exam answer? Treatment?
 
 ![[CR p67 fig2.jpg|520]]
 
-Acute finding? Upper lungs? CT? Dx and key treatment?
+*Look at: left pneumothorax (yellow) and upper-lobe cysts + nodules on CT (red).*
 
 > [!success]- Answer
 > **Pulmonary Langerhans cell histiocytosis**

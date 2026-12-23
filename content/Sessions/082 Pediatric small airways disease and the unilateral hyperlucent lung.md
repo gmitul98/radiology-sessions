@@ -27,7 +27,7 @@ Session 82 of 398 · Mon Apr 5, 2027 · ~10 min · Notes: [[Peds - Pediatric che
 
 ![[CR p1102 fig1.jpg|520]]
 
-Lung volume? Hila? Dx, usual virus? Alternative to exclude?
+Infant CXR: hyperexpanded lungs, perihilar markings and peribronchial cuffing, no focal consolidation → viral small-airways pattern
 
 > [!success]- Answer
 > **Viral bronchiolitis**
@@ -64,7 +64,6 @@ Lung volume? Hila? Dx, usual virus? Alternative to exclude?
 | Bronchiectasis | **Upper lobes** | **Lower lobes** |
 | Male infertility | Absent vas | Immotile sperm |
 | Extra | Fatty pancreas, meconium ileus/DIOS | Situs inversus (Kartagener) ~50% |
-
 > [!tip] Crack the Core
 > Upper-lobe bronchiectasis = CF; lower-lobe + situs inversus = PCD
 
@@ -82,7 +81,6 @@ Lung volume? Hila? Dx, usual virus? Alternative to exclude?
 
 > [!tip] Crack the Core
 > Swyer-James lung is **small**; big lucent lung → FB or CLH
-
 > [!tip] Crack the Core
 > Swyer-James follows adenovirus/*Mycoplasma*, not routine RSV
 

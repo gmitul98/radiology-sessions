@@ -27,11 +27,10 @@ Session 159 of 398 · Mon Jul 26, 2027 · ~9 min · Notes: [[IR - Arterial inter
 
 ![[CR p615 fig2.jpg|520]]
 
-Vessel and arrow? Indications to treat? Technique?
+Selective splenic DSA: saccular outpouching of the proximal splenic artery (arrow)
 
 > [!success]- Answer
 > **Splenic artery aneurysm** (most common visceral aneurysm)
-> - Selective splenic DSA; outpouching in proximal splenic artery (arrow)
 > - Treat: **symptomatic**, **>2.5 cm** (CTC >2 cm), **planned pregnancy** (↑rupture), any **pseudoaneurysm**
 > - **Coil embolization**: **distal to neck first, then proximal** (blocks collateral back-fill)
 > - Post-coiling: no filling
@@ -108,13 +107,6 @@ Vessel and arrow? Indications to treat? Technique?
 
 *CTC2 pp325, 410*
 
-## Lookalikes: narrowed renal artery
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Atherosclerotic RAS** | Older; ostial, proximal ⅓; medical first |
-| — | **FMD** | Young woman; beaded mid–distal; balloon only |
-
 ---
 
 ## Check yourself
@@ -136,3 +128,6 @@ Vessel and arrow? Indications to treat? Technique?
 
 > [!question]- Bilateral ostial RAS, three episodes of flash pulmonary edema. Intervene?
 > Yes; angioplasty + stent
+
+> [!question]- Splenic artery aneurysm coiling order?
+> Distal to neck first, then proximal (prevents back-fill)

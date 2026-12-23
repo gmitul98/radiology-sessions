@@ -27,7 +27,7 @@ Session 22 of 398 · Thu Jan 7, 2027 · ~12 min · Notes: [[Thoracic - Introduct
 
 ![[CR p5 fig1.jpg|520]]
 
-Lobe? Sign at yellow arrow? Next step?
+*Look at: veil-like haze over the left upper/mid lung, lost left heart border, air crescent beside the arch (yellow); lateral fissure (red).*
 
 > [!success]- Answer
 > **LUL collapse**
@@ -43,7 +43,7 @@ Lobe? Sign at yellow arrow? Next step?
 
 ![[CR p7 fig3.jpg|520]]
 
-Diagnosis? Lines at yellow arrows? What would change management?
+*Look at: rounded pleural-based RLL opacity (red) beside an effusion, with vessels curving into it (yellow).*
 
 > [!success]- Answer
 > **Round atelectasis**, posteromedial RLL (red arrows)
@@ -77,8 +77,7 @@ Diagnosis? Lines at yellow arrows? What would change management?
 
 ![[CTC1 p53 d1.jpg|520]]
 
-- RML: against heart → **heart border lost**; lateral wedge **anterior**
-- RLL: against diaphragm → **heart border spared**; lateral triangle **posterior**
+*RML collapse hugs the heart (**border lost**, anterior wedge on lateral); RLL hugs the diaphragm (**border spared**, posterior triangle).*
 
 *CTC1 p53*
 
@@ -127,9 +126,7 @@ Frontal film edges to check: right heart border, left heart border, aortic knob,
 
 ![[CTC1 p55 d2.jpg|520]]
 
-- Top: hilum overlay (vessels seen through vs obscured)
-- Middle: cervicothoracic; posterior junction line extends above clavicles, anterior does not
-- Bottom: incomplete border (pleural/extrapleural)
+*Localizing signs: hilum overlay (top), cervicothoracic (middle: only posterior structures rise above the clavicles), incomplete border = pleural/extrapleural (bottom).*
 
 *CTC1 p55*
 
@@ -144,8 +141,6 @@ Frontal film edges to check: right heart border, left heart border, aortic knob,
 | --- | --- | --- |
 | ![[CR p7 fig3.jpg\|240]] | **Round atelectasis (CT)** | Adjacent effusion, comet tail, volume loss |
 | ![[CTC1 p79 d2.jpg\|240]] | **Round atelectasis (diagram)** | Thick pleura, vessels swirling in |
-| — | **Lung cancer** | Pleura can be normal; no swirl; no volume loss |
-| — | **Pleural/chest wall lesion** | Incomplete border |
 
 ---
 

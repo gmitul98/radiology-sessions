@@ -105,8 +105,6 @@ Session 93 of 398 · Tue Apr 20, 2027 · ~9 min · Notes: [[IR - General conside
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p596 fig1 crop.jpg\|240]] | **Femoral** | 45° over femoral head; cranial retrograde, caudal antegrade |
-| — | **Radial** | Spasm cocktail; occlusion 2–10%; collateral test first |
-| — | **Brachial** | L down, R up; hematoma → compartment syndrome |
 | ![[CTC2 p361 d1.jpg\|240]] | **Translumbar** | Prone, left, through psoas; type II endoleak |
 
 ## Lookalikes: after a groin stick

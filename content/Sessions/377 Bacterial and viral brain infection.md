@@ -27,7 +27,7 @@ Session 377 of 398 · Tue Jun 6, 2028 · ~11 min · Notes: [[Neuro - Brain infec
 
 ![[CR p745 fig1.jpg|520]]
 
-Rim? Confirming sequence? Weak side of rim, and why it matters?
+Thin smooth ring (arrow), T2-dark rim, vasogenic edema
 
 > [!success]- Answer
 > **Pyogenic abscess, right anterior temporal lobe**
@@ -37,13 +37,15 @@ Rim? Confirming sequence? Weak side of rim, and why it matters?
 >
 > ![[CR p745 fig2.jpg|420]]
 >
+> - Thin smooth T2-dark rim; DWI bright / ADC dark center = restricted diffusion → abscess
+>
 > *CR 2e p745* · [Radiopaedia](https://radiopaedia.org/cases/cerebral-abscess-23)
 
 **Case 2.** Axial FLAIR.
 
 ![[CR p746 fig3.jpg|520]]
 
-Location? Dx? Earliest sequence; later SWI finding? First action?
+Right anterior/medial temporal swelling, mass effect
 
 > [!success]- Answer
 > **HSV encephalitis**
@@ -53,6 +55,8 @@ Location? Dx? Earliest sequence; later SWI finding? First action?
 > - **Acyclovir now**; never wait for MRI; CSF PCR not 100% sensitive
 >
 > ![[CR p746 fig2.jpg|420]]
+>
+> - FLAIR + DWI bright anterior right temporal lobe; SWI dots = petechial hemorrhage
 >
 > *CR 2e p746* · [Radiopaedia](https://radiopaedia.org/cases/hsv-encephalitis-9)
 
@@ -153,11 +157,8 @@ Location? Dx? Earliest sequence; later SWI finding? First action?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p746 fig1.jpg\|240]] | **HSV** | DWI restriction right anterior temporal |
-| — | **HHV-6** | Immunocompromised; may not enhance/restrict |
-| — | **West Nile** | Basal ganglia, thalami |
 | — | **HIV** | Symmetric WM, U-fibers spared |
 | — | **PML** | Asymmetric, U-fibers involved |
-| — | **CMV ventriculitis** | Thin subependymal enhancement |
 
 *CR 2e p746*
 

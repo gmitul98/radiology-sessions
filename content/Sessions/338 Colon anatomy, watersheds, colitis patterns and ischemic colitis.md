@@ -27,7 +27,7 @@ Session 338 of 398 · Tue Apr 11, 2028 · ~9 min · Notes: [[GI - Large bowel#1.
 
 ![[CR p214 fig1.jpg|520]]
 
-Finding? Extent? Cause in this case? Ischemic?
+Contrast CT: severe circumferential wall thickening with mucosal hyperenhancement along the entire visible colon (arrows)
 
 > [!success]- Answer
 > **Pancolitis: pseudomembranous (C. diff) colitis**
@@ -59,10 +59,10 @@ Finding? Extent? Cause in this case? Ischemic?
 - Ascending, descending: secondarily retroperitoneal
 - Transverse, sigmoid: intraperitoneal, on mesenteries
 - Upper/middle rectum partly peritonealized; lower third extraperitoneal, in mesorectal fascia
-- CTC simplification: proximal third retroperitoneal, distal third extraperitoneal; CR version = standard
+- CTC simplification: proximal third retroperitoneal, distal third extraperitoneal
 
 > [!tip] Crack the Core
-> Sigmoid → rectum at **S3**; rectum ~15 cm. Retroperitoneal: D2–D3, pancreas except tail, ascending/descending colon, rectum
+> Sigmoid → rectum at **S3**; rectum ~15 cm. Retroperitoneal: D2–D3, pancreas except tail, ascending/descending colon, proximal third of rectum
 
 ![[CTC1 p301 d2 crop.jpg|520]]
 
@@ -76,7 +76,7 @@ Finding? Extent? Cause in this case? Ischemic?
 
 **Ischemic colitis**
 - Causes: thrombus/embolus, chronic stenosis, low flow (CHF, shock), venous thrombosis
-- Low flow → splenic flexure
+- Low flow → watersheds (splenic flexure, rectosigmoid)
 - CT: segmental thickening in vascular territory, **rectum spared**
 - Source: aortic atherosclerosis, LA thrombus + AF, mesenteric atherosclerosis
 
@@ -98,8 +98,6 @@ Finding? Extent? Cause in this case? Ischemic?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Ischemic** | Segmental, splenic flexure, rectum spared |
-| — | **Infectious** | Stranding + ascites |
 | ![[CR p216 fig2.jpg\|240]] | **UC** | Rectum up, continuous; chronic wall fat |
 | ![[CR p215 fig2.jpg\|240]] | **C. diff** | Pancolitis, accordion sign |
 

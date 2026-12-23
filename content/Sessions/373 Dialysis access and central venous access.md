@@ -122,15 +122,6 @@ Session 373 of 398 · Wed May 31, 2028 · ~10 min · Notes: [[IR - Lines, tubes 
 
 *CTC2 p384*
 
-## Lookalikes: which line
-
-| Image | Line | Discriminator |
-| --- | --- | --- |
-| — | **Nontunneled** | ICU bedside, days, up to 5 lumens |
-| — | **Tunneled** | Weeks–years; cuff |
-| — | **Port** | Subcutaneous; Huber needle |
-| — | **PICC** | Arm; not in CKD |
-
 ---
 
 ## Check yourself

@@ -27,7 +27,7 @@ Session 193 of 398 · Mon Sep 13, 2027 · ~11 min · Notes: [[Head & Neck - Cent
 
 ![[CR p798 fig1.jpg|520]]
 
-Center? Normal gland? Structure elevated (red)? Dx, visual deficit?
+Sagittal T1+C: enhancing mass filling an enlarged sella and lifting the optic chiasm; chiasm compression → bitemporal loss
 
 > [!success]- Answer
 > **Pituitary macroadenoma**
@@ -42,7 +42,7 @@ Center? Normal gland? Structure elevated (red)? Dx, visual deficit?
 
 ![[CR p799 fig2.jpg|520]]
 
-Enhances? Normal gland? Calcium? Dx?
+Coronal T1+C: non-enhancing sellar/suprasellar cyst with displaced gland rim, no calcium; lifts chiasm
 
 > [!success]- Answer
 > **Rathke cleft cyst**
@@ -132,12 +132,8 @@ Enhances? Normal gland? Calcium? Dx?
 | --- | --- | --- |
 | ![[CR p797 fig2.jpg\|240]] | **Microadenoma** | Hypoenhancing focus; T2 bright |
 | ![[CR p798 fig2.jpg\|240]] | **Macroadenoma** (FLAIR) | Mass fills sella, no separate gland |
-| — | **Apoplexy** | Sudden; T1-bright enlarged gland |
-| — | **Sheehan** | Postpartum; later empty sella |
 | ![[CR p799 fig1.jpg\|240]] | **RCC** (FLAIR) | FLAIR bright, no enhancement/calcium |
 | ![[CR p801 fig1.jpg\|240]] | **Craniopharyngioma** | Calcified, enhancing solid/cystic; suprasellar |
-| — | **Hyperplasia** | Smooth convex; pregnancy, hypothyroid |
-| — | **Hypophysitis** | Gland + thick stalk; peripartum |
 | — | **Empty sella** | Infundibulum sign |
 
 *CR 2e pp797–799, 801*

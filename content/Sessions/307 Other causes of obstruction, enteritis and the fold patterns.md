@@ -27,7 +27,7 @@ Session 307 of 398 · Mon Feb 28, 2028 · ~10 min · Notes: [[GI - Small bowel#6
 
 ![[CR p204 fig4.jpg|520]]
 
-Bowel pattern? Yellow arrow? Red arrow? Dx and triad?
+Coronal CT: dilated fluid-filled small bowel; tract between gallbladder and duodenum (yellow); faint rounded density at the transition (red)
 
 > [!success]- Answer
 > **Gallstone ileus**

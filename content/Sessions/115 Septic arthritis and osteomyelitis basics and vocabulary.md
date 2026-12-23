@@ -28,8 +28,7 @@ Session 115 of 398 · Thu May 20, 2027 · ~8 min · Notes: [[MSK - Musculoskelet
 - Large joints with rich metaphyseal supply: shoulder, hip, knee
 - IVDU → **SI**, **sternoclavicular**
 - Other risks: elderly, AIDS, RA, prosthesis
-- Not an imaging diagnosis; XR often normal
-- XR purpose: advanced infection (effusion, swelling, erosions) or alternative cause (fracture, calcific tendinitis, severe OA)
+- **XR often normal**; role: show advanced infection (effusion, swelling, erosions) or alternative cause (fracture, calcific tendinitis, severe OA)
 - MRI: effusion + synovial enhancement
 - **Aspiration** = diagnosis
 
@@ -55,7 +54,6 @@ Session 115 of 398 · Thu May 20, 2027 · ~8 min · Notes: [[MSK - Musculoskelet
 
 - Route: **hematogenous**, **contiguous**, **direct inoculation** (surgery, open fracture, puncture)
 - Time: acute < ~2 wk; subacute ≤ ~3 mo, no acute symptoms; chronic > **6 wk** clinically, hallmark **bone necrosis**
-- Any route → acute or chronic; untreated → progressive destruction
 
 | | Children | Adults |
 | --- | --- | --- |
@@ -80,16 +78,7 @@ Session 115 of 398 · Thu May 20, 2027 · ~8 min · Notes: [[MSK - Musculoskelet
 
 ---
 
-## Lookalikes: hot swollen joint
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Septic arthritis** | Monoarticular, effusion, film may be normal → aspirate |
-| — | **Crystal arthropathy** | Very high WBC; crystals |
-| — | **Fracture / calcific tendinitis** | Visible on XR |
-| — | **Air in joint** | No effusion → infection unlikely |
-
-## Lookalikes: vocabulary
+## Vocabulary
 
 | Image | Term | Meaning |
 | --- | --- | --- |

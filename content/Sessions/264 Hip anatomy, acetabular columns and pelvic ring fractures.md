@@ -27,7 +27,7 @@ Session 264 of 398 · Thu Dec 23, 2027 · ~9 min · Notes: [[MSK - Hip#1. Hip an
 
 ![[CTC2 p44 d1 crop.jpg|520]]
 
-Direction of hemipelvis shift? Pattern? Stable? Hypotension + growing hematoma → next step?
+Hemipelvis pushed **upward** (arrows)
 
 > [!success]- Answer
 > **Vertical shear**
@@ -83,7 +83,7 @@ Direction of hemipelvis shift? Pattern? Stable? Hypotension + growing hematoma �
 **Acetabular**
 - Iliopectineal break → anterior column; ilioischial break → posterior column
 - **Judet-Letournel:** 10 types = 5 elementary (posterior wall, posterior column, anterior wall, anterior column, transverse) + 5 combinations; number ≠ severity
-- **Posterior wall** most commonly fractured
+- **Posterior wall** most commonly fractured; only **both-column** reaches the iliac wing (CR)
 
 > [!tip] Crack the Core
 > Both-column: ilium separated above hip → **no articular surface attached to axial skeleton**
@@ -98,27 +98,15 @@ Direction of hemipelvis shift? Pattern? Stable? Hypotension + growing hematoma �
 
 ---
 
-## Lookalikes: pelvic patterns
+## Lookalikes
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **APC (open book)** | Symphyseal diastasis |
 | ![[CTC2 p44 d2.jpg\|240]] | **Lateral compression** | Hemipelvis inward; ramus fractures; sacral compression |
-| — | **Vertical shear** | Hemipelvis upward |
-| — | **Acetabular fracture** | Iliopectineal (anterior) or ilioischial (posterior) line break |
-
-*CTC2 p44*
-
-## Lookalikes: structures
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
 | ![[CR p1031 fig1.jpg\|240]] | **Greater vs lesser trochanter** | Glutei medius/minimus vs iliopsoas |
-| — | **Labrum vs transverse ligament** | Anteroinferior gap = transverse ligament |
 | — | **Pulvinar vs fovea** | Central acetabular fat vs head insertion of ligamentum teres |
-| — | **Ilium/pubis/ischium** | Superior/anterior/posterior; triradiate cartilage |
 
-*CR 2e p1031*
+*CTC2 p44 · CR 2e p1031*
 
 ---
 

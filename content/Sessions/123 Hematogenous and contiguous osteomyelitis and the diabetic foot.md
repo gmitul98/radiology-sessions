@@ -27,7 +27,7 @@ Session 123 of 398 · Wed Jun 2, 2027 · ~9 min · Notes: [[MSK - Musculoskeleta
 
 ![[CR p976 fig5.jpg|520]]
 
-Edema location? What's missing for infection? Dx? T1 sign of superimposed infection?
+Diffuse midfoot edema (arrows), joint-centered, multiple bones
 
 > [!success]- Answer
 > **Charcot (neuropathic) arthropathy**
@@ -41,7 +41,7 @@ Edema location? What's missing for infection? Dx? T1 sign of superimposed infect
 
 ## Hematogenous osteomyelitis
 
-- Infants/children; **metaphysis** (vascular, sluggish venules)
+- **Children → metaphysis** (sluggish venous loops)
 - Inside → out: medulla → Haversian/Volkmann canals → periosteum → soft tissue
 
 ![[CR p975 fig1.jpg|520]]
@@ -62,7 +62,7 @@ Edema location? What's missing for infection? Dx? T1 sign of superimposed infect
 
 - Child periosteum loose → exuberant periosteal reaction; adult tight → less
 - XR: soft-tissue swelling, osteopenia, lost fat planes → ill-defined metaphyseal lucency → aggressive lamellated periostitis (Ewing mimic)
-- Single organism → positive blood cultures → biopsy usually unnecessary
+- Single organism (**S. aureus**) → blood cultures positive → biopsy usually unnecessary
 
 > [!tip] Crack the Core
 > Osteomyelitis more common in kids, septic joints in adults. Child → hematogenous, Staph aureus.
@@ -95,7 +95,7 @@ Edema location? What's missing for infection? Dx? T1 sign of superimposed infect
 | Late | Destruction under ulcer | **Rocker-bottom**, debris, dislocation, dense bone |
 
 - T2/STIR bright alone not enough; T1 decides
-- Confluent geographic low T1 next to ulcer = osteomyelitis; hazy reticular/subcortical = not
+- **Confluent geographic low T1** next to ulcer = osteomyelitis; hazy reticular/subcortical = not diagnostic
 
 > [!tip] Crack the Core
 > Charcot vs infection: ulcer/sinus tract = infection; location (Charcot midfoot; osteo metatarsal heads, IP joints, posterior plantar calcaneus)
@@ -118,7 +118,6 @@ Edema location? What's missing for infection? Dx? T1 sign of superimposed infect
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p979 fig3.jpg\|240]] | **Osteomyelitis** | Confluent geographic dark T1 marrow (arrows) |
-| — | **Charcot** | Midfoot, multijoint edema, intact skin |
 | ![[CTC2 p76 d1.jpg\|240]] | **Osteomyelitis at ulcer** | STIR bright (sensitive) + T1 dark (specific) |
 | — | **Reactive edema** | STIR bright, T1 fatty/hazy |
 

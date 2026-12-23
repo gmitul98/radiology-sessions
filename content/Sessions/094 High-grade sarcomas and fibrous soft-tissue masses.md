@@ -27,7 +27,7 @@ Session 94 of 398 · Wed Apr 21, 2027 · ~9 min · Notes: [[MSK - Soft tissue tu
 
 ![[CR p967 fig2.jpg|520]]
 
-Location? Composition? Dx? Next step?
+Deep to latissimus dorsi (LD), at inferior scapular tip (arrows); coronal: R side, L normal
 
 > [!success]- Answer
 > **Elastofibroma dorsi**

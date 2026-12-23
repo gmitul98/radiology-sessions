@@ -27,7 +27,7 @@ Session 170 of 398 · Tue Aug 10, 2027 · ~10 min · Notes: [[Cardiac - Cardiac 
 
 ![[CR p514 fig2.jpg|520]]
 
-Finding and site? Size threshold? Causes in child vs US adult?
+*3D and axial CT: focal outpouching (arrows) at the LAD–first diagonal bifurcation*
 
 > [!success]- Answer
 > **Coronary artery aneurysm** (this pt: Kawasaki history)
@@ -41,7 +41,7 @@ Finding and site? Size threshold? Causes in child vs US adult?
 
 ![[CR p516 fig2.jpg|520]]
 
-Sequence? Problem at arrow? Cause? Fix?
+*Phase-contrast flow image: black pixels inside the bright pulmonary artery jet (arrow)*
 
 > [!success]- Answer
 > **Aliasing on VENC**
@@ -123,8 +123,6 @@ Sequence? Problem at arrow? Cause? Fix?
 | ![[CR p514 fig3.jpg\|240]] | **SSFP cine** | 4-chamber; bright blood, dark gray muscle |
 | ![[CR p515 fig1.jpg\|240]] | **Double IR T1/T2, triple IR T2** | Dark blood; septal (yellow) + chest wall (red) fat suppressed only on triple IR |
 | ![[CR p515 fig3.jpg\|240]] | **Magnitude IR vs PSIR** | PSIR (R) more uniform myocardial nulling |
-| — | **Spin echo** | Slow, little metal artifact |
-| — | **Spoiled GRE** | Fast, more metal artifact |
 
 *CR 2e pp514–515*
 

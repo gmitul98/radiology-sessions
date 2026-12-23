@@ -27,7 +27,7 @@ Session 130 of 398 · Fri Jun 11, 2027 · ~14 min · Notes: [[Breast - Mammograp
 
 ![[CR p393 fig1.jpg|520]]
 
-Finding in circle? Differential? US and MRI negative: next?
+*Tomosynthesis slice, no prior surgery: lines converging on a point, no central mass (circle)*
 
 > [!success]- Answer
 > **Architectural distortion → IDC at biopsy**

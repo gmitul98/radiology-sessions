@@ -27,7 +27,7 @@ Session 371 of 398 · Fri May 26, 2028 · ~9 min · Notes: [[GU - Ovaries and ad
 
 ![[CR p316 fig3.jpg|520]]
 
-Contents? Internal flow? Dx? Next?
+Ovarian cyst with lacy web-like echoes and no internal flow; note clot margin shape
 
 > [!success]- Answer
 > **Hemorrhagic ovarian cyst**
@@ -42,7 +42,6 @@ Contents? Internal flow? Dx? Next?
 
 ## Functional ovarian cysts
 
-- CR groups: functional cysts; endometrioma; neoplasms (germ cell, sex cord-stromal, epithelial, mets)
 - Most ovarian masses benign (follicles, CL, hemorrhagic cysts, endometriomas, dermoids, PCO)
 - Functional cysts vary with cycle; gone ~6 wk; persistent/growing ≠ functional
 
@@ -133,15 +132,6 @@ Contents? Internal flow? Dx? Next?
 | ![[CTC1 p422 d1 crop.jpg\|240]] | **Hemorrhagic cyst** | Fishnet echoes, through-transmission |
 
 *CTC1 pp418, 422*
-
-## Lookalikes: which plan
-
-| Cyst | Plan |
-| --- | --- |
-| Hemorrhagic over 5 cm | US 6–12 wk |
-| Indeterminate, premenopausal | 6–12 wk → follow → surgery if unresolved |
-| Indeterminate, postmenopausal | Consider surgery |
-| Septations, projections, solid | GYN consult |
 
 ---
 

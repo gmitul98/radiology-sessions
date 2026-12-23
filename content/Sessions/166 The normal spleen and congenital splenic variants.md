@@ -27,7 +27,7 @@ Session 166 of 398 · Wed Aug 4, 2027 · ~8 min · Notes: [[GI - Spleen#1. Norma
 
 ![[CR p163 fig1.jpg|520]]
 
-What and where? Dx? Complication? Its CT sign?
+Axial + coronal CT: normal-sized, normally enhancing spleen in the left pelvis (arrows); empty LUQ
 
 > [!success]- Answer
 > **Wandering spleen**
@@ -99,9 +99,6 @@ What and where? Dx? Complication? Its CT sign?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Splenule** | Round spleen-matching nodule, hilum |
-| — | **Splenosis** | Many peritoneal/pleural nodules, post-trauma, spleen absent/small |
-| — | **Wandering spleen** | Whole spleen in pelvis/lower abdomen |
 | ![[CTC1 p218 d3.jpg\|240]] | **Polysplenia** | Small spleens by stomach, midline liver, azygos beside aorta |
 | ![[CTC1 p218 d4.jpg\|240]] | **Asplenia** | No spleen, bilateral minor fissures, aorta + IVC same side |
 

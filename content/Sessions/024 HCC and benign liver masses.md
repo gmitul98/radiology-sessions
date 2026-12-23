@@ -27,7 +27,7 @@ Session 24 of 398 · Mon Jan 11, 2027 · ~12 min · Notes: [[GI - Liver#5. Malig
 
 ![[CR p106 fig1.jpg|520]]
 
-Contour? Mass on T2 and arterial phase? Dx? Two things still to check?
+Nodular liver; segment 2 mass (arrows) mildly T2 bright, enhancing on late arterial phase, nearly invisible on noncontrast CT
 
 > [!success]- Answer
 > **HCC in cirrhotic liver**
@@ -111,7 +111,6 @@ Contour? Mass on T2 and arterial phase? Dx? Two things still to check?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p106 fig1.jpg\|240]] | **HCC** | APHE, washout, capsule; T2 bright; vein invasion; AFP ↑ ~75% |
-| — | **Dysplastic nodule** | Mostly portal → usually no APHE; T2 iso/dark; high-grade mimics early HCC |
 | — | **Mass-forming cholangiocarcinoma** | Delayed progressive enhancement, peripheral duct dilation, capsular retraction, no capsule; encases PV |
 | — | **Hypervascular metastasis** | Known primary; MRCT (melanoma, RCC, carcinoid/choriocarcinoma, thyroid) + islet cell; continuous rim |
 

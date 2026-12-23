@@ -27,7 +27,7 @@ Session 109 of 398 · Wed May 12, 2027 · ~9 min · Notes: [[Cardiac - Plain fil
 
 ![[CR p504 fig1.jpg|520]]
 
-Number of leads and tips? Thick lead? Lead outside a chamber? Device?
+*Frontal CXR: three leads (red, yellow, blue), one with a thick coil*
 
 > [!success]- Answer
 > **ICD–biventricular pacemaker (3 leads)**
@@ -102,15 +102,6 @@ Number of leads and tips? Thick lead? Lead outside a chamber? Device?
 
 > [!tip] Crack the Core
 > Box heart + cyanotic → **Ebstein** (or PA without VSD). Huge heart + acyanotic → extracardiac high output: **hepatic hemangioendothelioma**, **vein of Galen malformation**.
-
----
-
-## Lookalikes: right arch
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Right arch, mirror-image** | Left subclavian from front; CHD (TOF, truncus) |
-| — | **Right arch, aberrant left subclavian** | From back; vascular ring; usually no CHD |
 
 ---
 

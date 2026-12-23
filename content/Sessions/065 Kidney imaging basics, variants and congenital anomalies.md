@@ -27,7 +27,7 @@ Session 65 of 398 · Thu Mar 11, 2027 · ~10 min · Notes: [[GU - Kidneys#1. How
 
 ![[CR p244 fig1.jpg|520]]
 
-Enhancement? Pattern name? Cause here? Two other causes?
+Contrast CT: alternating bright and dark radial stripes through both kidneys
 
 > [!success]- Answer
 > **Bilateral striated nephrogram, acute pyelonephritis**
@@ -41,7 +41,7 @@ Enhancement? Pattern name? Cause here? Two other causes?
 
 ![[CR p246 fig1.jpg|520]]
 
-Bulge at arrow? Why here? Feature that makes it normal?
+Coronal CT: bulge of the lateral left kidney below the spleen (arrow), enhancing exactly like cortex
 
 > [!success]- Answer
 > **Dromedary hump, left kidney**
@@ -74,7 +74,7 @@ Bulge at arrow? Why here? Feature that makes it normal?
 | Persistent | — | Hypotension, ATN, contrast nephropathy, urate, myeloma, bilateral obstruction |
 
 **Short lists**
-- Both echogenic: medical renal disease (DM, glomerulosclerosis, ATN); echogenic + **big → HIV nephropathy**
+- Both echogenic: medical renal disease (DM, glomerulosclerosis, ATN); echogenic ± big (only ~20%) → **HIV nephropathy**
 - Focal echogenic: AML (~1/3 shadow), stone, milk of calcium, sloughed papilla, gas, rarely atypical RCC
 - Contrast outside calyces: papillary necrosis, MSK (**paintbrush**), calyceal diverticulum
 - One big kidney: pyelonephritis, acute obstruction, RVT, compensatory hypertrophy
@@ -122,10 +122,7 @@ Bulge at arrow? Why here? Feature that makes it normal?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Dromedary hump** | Lateral left bulge under spleen; cortex-like |
 | — | **Column of Bertin** | Cortex between pyramids, middle third; splays sinus fat |
-| — | **Fetal lobulation** | Notches between calyces; normal calyces |
-| — | **Reflux scar** | Scar over clubbed calyx |
 | ![[CR p245 fig1.jpg\|240]] | **Fusion/number anomalies** | Horseshoe (TL); agenesis (BL); supernumerary, 3 kidneys (R) |
 
 *CR 2e pp241–245*

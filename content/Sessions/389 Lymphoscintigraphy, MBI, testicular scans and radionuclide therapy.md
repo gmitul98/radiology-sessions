@@ -124,19 +124,6 @@ Session 389 of 398 · Fri Jun 23, 2028 · ~11 min · Notes: [[Nucs - Other non-P
 
 ---
 
-## Lookalikes: hot and cold
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Normal scrotum** | Faint symmetric |
-| — | **Acute torsion** | No flow ± nubbin |
-| — | **Missed torsion / abscess** | Hot rim, cold center |
-| — | **Epididymitis** | ↑ flow, blood pool |
-| — | **Breast cancer (MBI)** | Focal uptake ± axillary node |
-| — | **Lymphedema** | Delayed transit, dermal backflow |
-
----
-
 ## Check yourself
 
 > [!question]- Breast sentinel mapping: which node to mark?

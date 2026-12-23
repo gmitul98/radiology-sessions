@@ -27,9 +27,9 @@ Session 209 of 398 · Tue Oct 5, 2027 · ~13 min · Notes: [[Nucs - Gastrointest
 
 ![[CTC1 p533 d1.jpg|520]]
 
-Two bright normal structures? Spot at arrow? Premedications?
+Stomach and bladder normal; focal RLQ spot (arrow) that appears and brightens with the stomach
 
-> [!success]- Answer
+> [!success]- Two bright normal structures? Spot at arrow? Premedications?
 > **Meckel diverticulum with ectopic gastric mucosa**
 > - Normal: stomach (top), bladder (bottom)
 > - Arrow: focal RLQ uptake appearing with stomach, increasing with it
@@ -42,16 +42,16 @@ Two bright normal structures? Spot at arrow? Premedications?
 
 ![[CR p465 fig1.jpg|520]]
 
-Blood pool or not? Behavior over time? Territory, next step?
+Focus outside the normal blood pool that changes shape and position frame to frame
 
-> [!success]- Answer
+> [!success]- Blood pool or not? Behavior over time? Territory, next step?
 > **Active lower GI bleed, RLQ**
 > - Outside normal vessels, liver, spleen
 > - Changes shape and position frame to frame
 > - RLQ → **SMA**; next: **catheter angiography**
-> - SMA run within the hour: extravasation from distal ileocolic branch → coiled
->
 > ![[CR p465 fig2.jpg|420]]
+>
+> SMA angiogram within the hour: distal ileocolic extravasation → coiled
 >
 > *CR 2e p465*
 
@@ -59,9 +59,9 @@ Blood pool or not? Behavior over time? Territory, next step?
 
 ![[CR p466 fig2 crop.jpg|520]]
 
-What's seen, what's missing? Dx? Usual step at 1 h? Instead, given allergy?
+Prompt liver uptake; small bowel by 25 min; gallbladder never fills
 
-> [!success]- Answer
+> [!success]- What's seen, what's missing? Dx? Usual step at 1 h? Instead, given allergy?
 > **Acute cholecystitis**
 > - Prompt liver uptake; small bowel by 25 min; **GB never fills**
 > - Bowel activity → CBD patent
@@ -76,7 +76,7 @@ What's seen, what's missing? Dx? Usual step at 1 h? Instead, given allergy?
 
 - Pertechnetate: taken up and secreted by gastric mucosa
 - Meckel: vitelline duct remnant, distal ileum; ectopic gastric mucosa (CR 10–60%; CTC 10–30%, the ones that bleed)
-- Positive: focal RLQ spot, appears and grows with stomach; lateral → anterior
+- Positive: focal RLQ spot, appears and grows with stomach; **anterior** on lateral (ureter/bladder posterior)
 - Appendicitis, intussusception → broader regional hyperemic uptake
 
 | Drug | Effect |
@@ -107,7 +107,7 @@ What's seen, what's missing? Dx? Usual step at 1 h? Instead, given allergy?
 | In vivo | 60–80%; free pertechnetate |
 
 > [!tip] Crack the Core
-> Labeling failure: drugs (**heparin**), recent IV contrast. Sulfur colloid bleed scan: within ~30 min; blind at liver, spleen, hepatic and splenic flexures
+> Labeling failure: drugs (**heparin**), recent IV contrast. Sulfur colloid bleed scan: within ~30 min; blind where colloid collects (CTC: stomach, hepatic/splenic flexures over liver/spleen)
 
 - Territories: **celiac** = distal esophagus, stomach, D1; **SMA** = D2 → ~splenic flexure; **IMA** = splenic flexure → proximal rectum
 
@@ -133,31 +133,17 @@ What's seen, what's missing? Dx? Usual step at 1 h? Instead, given allergy?
 
 ---
 
-## Lookalikes: RLQ spot on Meckel scan
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **Meckel** | Focal; timed with stomach |
-| — | **Appendicitis/intussusception** | Broad regional hyperemia |
-| — | **Ureter/bladder** | Posterior on lateral; changes with voiding |
-| — | **Bowel irritation** | Recent scope/laxatives |
-| — | **False negative** | Recent in vivo RBC labeling; recent barium |
-
 ## Lookalikes: RBC scan
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p532 d2.jpg\|240]] | **Normal** | Blood pool, liver, spleen, vessels only at 5/30/45 min |
 | ![[CTC1 p532 d1.jpg\|240]] | **Hepatic flexure bleed** | New focus grows and moves → SMA |
-| — | **RLQ ileocolic bleed** | Reshapes and shifts (Case 2) |
-| — | **Free pertechnetate** | Stomach + thyroid + salivary |
-
 ## Lookalikes: HIDA patterns
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p466 fig1.jpg\|240]] | **Normal** | Liver, GB (arrow), bowel at 15 min |
-| — | **Acute cholecystitis** | Liver + bowel, no GB at 1 h + morphine or 4 h |
 | — | **Chronic cholecystitis** | Often normal; delayed fill 1–4 h; GBEF under 35% (CTC under 30%) |
 | ![[CTC1 p534 d1.jpg\|240]] | **Rim sign** | Hot hepatic band at GB fossa → sicker, possibly gangrenous |
 | ![[CR p468 fig1.jpg\|240]] | **Bile leak** | Post-cholecystectomy; fossa (yellow) + right paracolic gutter (blue) |

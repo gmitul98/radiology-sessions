@@ -27,7 +27,7 @@ Session 331 of 398 · Fri Mar 31, 2028 · ~11 min · Notes: [[Peds - Pediatric m
 
 ![[CR p1176 fig2.jpg|520]]
 
-Metaphyses (arrows)? Failing zone? Dx? Newborn lookalike?
+Wrist: frayed, cupped distal radial/ulnar metaphyses with wide physes (arrows) → unmineralized zone of provisional calcification
 
 > [!success]- Answer
 > **Rickets**
@@ -42,7 +42,7 @@ Metaphyses (arrows)? Failing zone? Dx? Newborn lookalike?
 
 ![[CR p1179 fig1.jpg|520]]
 
-Arrows? First Dx to exclude? DDx? Marrow MRI?
+Child's knee: lucent bands under the physes of distal femur and proximal tibia (arrows) → think leukemia first (LINE)
 
 > [!success]- Answer
 > **Leukemia: lucent metaphyseal bands**
@@ -69,7 +69,9 @@ Arrows? First Dx to exclude? DDx? Marrow MRI?
 
 ![[CR p1176 fig1.jpg|520]]
 
-*CR 2e p1176*: rachitic rosary (arrows)
+- CXR: widened anterior rib ends = rachitic rosary (arrows)
+
+*CR 2e p1176*
 
 > [!tip] Crack the Core
 > Buzzwords: fraying, cupping, irregular physeal margin; newborn rickets-lookalike = hypophosphatasia
@@ -85,7 +87,6 @@ Arrows? First Dx to exclude? DDx? Marrow MRI?
 **Lead**
 - Commonest pediatric heavy metal poisoning; paint chips, under ~2
 - Wide dense metaphyseal bands (knees); **proximal fibula involved**
-
 > [!tip] Crack the Core
 > Lead vs normal dense metaphysis → check fibula; lead involves it
 
@@ -135,7 +136,6 @@ Arrows? First Dx to exclude? DDx? Marrow MRI?
 - Leukemia: classic cause of limp with near-normal films (marrow replaced first)
 - Lucent metaphyseal bands (most distinctive), osteopenia, permeative lysis, periosteal reaction, vertebral compression fx
 - Neuroblastoma mets: only childhood malignancy in bone in **newborns** (skull, orbits, metaphyses)
-
 > [!tip] Crack the Core
 > Lucent metaphyseal bands = LINE
 

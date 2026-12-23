@@ -27,7 +27,7 @@ Session 103 of 398 · Tue May 4, 2027 · ~8 min · Notes: [[Thoracic - Pulmonary
 
 ![[CR p26 fig1.jpg|520]]
 
-Two airway findings? Classic lobes? Organism and eponym?
+*Look at: bronchiectasis + tree-in-bud with lingular consolidation (arrow); which lobes?*
 
 > [!success]- Answer
 > **MAC, bronchiectatic (non-classic) form**
@@ -81,13 +81,6 @@ Two airway findings? Classic lobes? Organism and eponym?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CTC1 p59 d1.jpg\|240]] | **Bronchiectatic MAC** | RML + lingula bronchiectasis, tree-in-bud, elderly woman |
-| — | **Cavitary MAC** | Upper lobe cavity, older male COPD; = reactivation TB |
-| — | **Disseminated MAC** | AIDS, CD4 < 100, nodes |
-| — | **Hot-tub lung** | Healthy, centrilobular GGO nodules |
-| — | **Histoplasma** | River valleys; calcified granulomas |
-| — | **Coccidioides** | Southwest; variable |
-| — | **Blastomyces** | Central/southeast; flu-like → ARDS/miliary |
-| — | **Mucormycosis** | Diabetic/immunosuppressed; invades across planes |
 
 *CTC1 p59*
 

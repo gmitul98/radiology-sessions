@@ -80,7 +80,7 @@ Session 67 of 398 · Mon Mar 15, 2027 · ~10 min · Notes: [[Physics - Iodinated
 | Metformin pt | Action |
 | --- | --- |
 | Normal renal function | **Continue** |
-| Comorbidities (ACR: AKI or eGFR <30) | **Stop at contrast, hold 48 h** |
+| Multiple comorbidities or AKI | **Stop at contrast, hold 48 h** |
 | Gadolinium | No need to stop |
 
 ---
@@ -107,13 +107,9 @@ Session 67 of 398 · Mon Mar 15, 2027 · ~10 min · Notes: [[Physics - Iodinated
 
 | Image | Situation | Discriminator |
 | --- | --- | --- |
-| — | **eGFR ≥45** | Just give contrast |
-| — | **eGFR 30–44** | Give; hydration optional |
-| — | **eGFR <30 / AKI** | Case by case, min dose, IV hydration |
-| — | **Chronic dialysis** | Standard dose; volume status |
 | — | **Pheo** | Nonionic safe; no alpha-blockade |
 | — | **Metformin, normal kidneys** | Continue |
-| — | **Metformin + AKI/eGFR <30** | Hold 48 h |
+| — | **Metformin + comorbidities/AKI** | Hold 48 h |
 | — | **Pregnancy** | OK if needed |
 | — | **Breastfeeding** | Continue |
 

@@ -27,7 +27,7 @@ Session 272 of 398 · Thu Jan 6, 2028 · ~9 min · Notes: [[GI - Stomach#5. Gast
 
 ![[CR p189 fig1.jpg|520]]
 
-Barium shape? Sign? Benign or malignant? Next step?
+Double-contrast barium: lens-shaped barium collection whose convex side faces the lumen (arrows)
 
 > [!success]- Answer
 > **Malignant gastric ulcer (carcinoma)**
@@ -41,7 +41,7 @@ Barium shape? Sign? Benign or malignant? Next step?
 
 ![[CR p190 fig1.jpg|520]]
 
-Location and layer? Dx? Notable absence? Cell of origin?
+Axial + coronal CT: well-circumscribed homogeneous mass in the posterior antral wall with a small central low-density focus (arrows); no nodes
 
 > [!success]- Answer
 > **Submucosal gastric GIST**
@@ -121,23 +121,8 @@ Location and layer? Dx? Notable absence? Cell of origin?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p188 fig1.jpg\|240]] | **Gastric polyps (barium)** | Round filling defects, greater curvature (arrows) |
-| — | **Hyperplastic** | Small, multiple, H. pylori |
-| — | **Fundic gland** | Fundus; PPIs, FAP |
-| — | **Adenomatous** | Solitary; atrophic gastritis; remove |
-| — | **Hamartomatous** | Polyposis syndromes |
 
 *CR 2e p188*
-
-## Lookalikes: submucosal mass
-
-| Image | Dx | Discriminator |
-| --- | --- | --- |
-| — | **GIST** | Exophytic, necrosis, no nodes |
-| — | **Lipoma** | Fat density |
-| — | **Ectopic pancreatic rest** | Central umbilication |
-| — | **Carcinoid** | Enhancing nodule |
-
----
 
 ## Check yourself
 

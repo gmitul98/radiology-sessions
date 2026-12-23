@@ -27,7 +27,7 @@ Session 52 of 398 · Mon Feb 22, 2027 · ~13 min · Notes: [[GU - Adrenal glands
 
 ![[CR p239 fig1.jpg|520]]
 
-Location? Enhancement? T2 look? Test before biopsy?
+Coronal CT: avidly enhancing left adrenal mass (arrows); coronal T2: markedly, heterogeneously bright
 
 > [!success]- Answer
 > **Left adrenal pheochromocytoma**
@@ -45,7 +45,7 @@ Location? Enhancement? T2 look? Test before biopsy?
 
 ![[CR p240 fig1.jpg|520]]
 
-Enhances? Dx? Confirmation?
+Adrenal-protocol CT: heterogeneous right adrenal mass measuring 46 HU on every phase (arrows); new since 2 weeks ago
 
 > [!success]- Answer
 > **Right adrenal hemorrhage**
@@ -59,7 +59,7 @@ Enhances? Dx? Confirmation?
 
 ![[CTC1 p474 d1.jpg|520]]
 
-Contents? Dx? Main alternative and next step?
+Neonatal US: enlarged adrenal with a central anechoic component
 
 > [!success]- Answer
 > **Neonatal adrenal hemorrhage**
@@ -91,7 +91,7 @@ Contents? Dx? Main alternative and next step?
 - MIBG > octreotide (octreotide uptake in adjacent kidneys)
 
 > [!tip] Crack the Core
-> **Rule of 10s** (extra-adrenal, bilateral, pediatric, hereditary, silent) still tested; note: hereditary now ~**1/3** on genetic testing → 10% outdated
+> **Rule of 10s**: 10% extra-adrenal, bilateral, pediatric, hereditary, silent
 
 ---
 
@@ -147,7 +147,6 @@ Contents? Dx? Main alternative and next step?
 | ![[CR p238 fig1.jpg\|240]] | **Pheo, large** | Heterogeneous left suprarenal mass, necrotic center; coronal: separate from kidney |
 | ![[CTC1 p479 d1.jpg\|240]] | **Paraganglioma, organ of Zuckerkandl** | Very T2 bright, para-aortic; IMA → bifurcation; commonest extra-adrenal site |
 | ![[CR p239 fig3.jpg\|240]] | **Cortical carcinoma** | Large complex mass replacing left adrenal; dense streak (mineral/blood); usually >5 cm, functional, invades, nodes |
-| — | **Metastasis** | No signature; lung, melanoma; washout CT, chemical shift MRI, PET, biopsy |
 | — | **Lymphoma** | Primary rare; splenomegaly/adenopathy elsewhere |
 
 ## Lookalikes: diffuse or neonatal gland
@@ -159,7 +158,6 @@ Contents? Dx? Main alternative and next step?
 | ![[CTC1 p473 d1.jpg\|240]] | **Neuroblastoma** | Mixed echogenic + cystic; flow; no shrinkage |
 | ![[CR p240 fig2.jpg\|240]] | **Hemorrhage** | Case 2 delayed: same density as unenhanced |
 | ![[CR p240 fig3.jpg\|240]] | **Calcification** | Coarse fleck; old blood, TB, histo |
-| — | **Wolman** | Infant, both adrenals big + calcified |
 | ![[CTC1 p475 d1.jpg\|240]] | **Infradiaphragmatic extralobar sequestration** | Left suprarenal "mass" with aortic feeder; newborn boy, respiratory distress |
 
 *CR 2e pp238–240; CTC1 pp472–475, 479*

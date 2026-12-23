@@ -27,7 +27,7 @@ Session 231 of 398 · Thu Nov 4, 2027 · ~10 min · Notes: [[Peds - Pediatric ge
 
 ![[CR p1145 fig1.jpg|520]]
 
-Where did contrast go? Calyces, ureters? Grade? Management?
+VCUG: contrast refluxes up both ureters; blunted calyces, moderate dilation, little tortuosity → grade IV
 
 > [!success]- Answer
 > **Bilateral grade IV VUR**

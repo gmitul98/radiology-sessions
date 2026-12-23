@@ -40,7 +40,6 @@ Session 54 of 398 · Wed Feb 24, 2027 · ~9 min · Notes: [[GI - Hepatic Doppler
 *CTC1 p334*
 
 **Arterial stenosis**
-- Upstream = before narrowing; downstream = after
 - **At stenosis**: ↑ PSV, spectral broadening
 - **Downstream**: **tardus parvus**, AT >70 ms, **RI <0.5** (starved bed maximally dilated)
 - **Upstream**: **RI >0.7**
@@ -86,7 +85,6 @@ Session 54 of 398 · Wed Feb 24, 2027 · ~9 min · Notes: [[GI - Hepatic Doppler
 | ![[CTC1 p331 d1.jpg\|240]] | **RI measurement** | V1 = systolic peak, V2 = end diastole; RI = (V1 − V2)/V1 |
 | ![[CR p123 fig1.jpg\|240]] | **Normal hepatic artery** | Sharp peaks above baseline, continuous diastolic flow |
 | ![[CR p123 fig2.jpg\|240]] | **Normal portal vein (L), hepatic vein (R)** | PV: low wavy band, never below line; HV: large swings mostly below, brief spikes above |
-| — | **Normal transplant HA** | Fast upstroke (<80 ms), RI 0.5–0.7, PSV <200 cm/s |
 | ![[CTC1 p331 d2.jpg\|240]] | **Tardus parvus vs normal** | Top: slow, rounded, low peaks; bottom: crisp upstrokes |
 | ![[CTC1 p332 d2.jpg\|240]] | **Around a stenosis** | High RI before → fast jet at → damped low RI after |
 

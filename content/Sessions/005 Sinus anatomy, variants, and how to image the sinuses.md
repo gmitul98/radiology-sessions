@@ -27,7 +27,7 @@ Session 5 of 398 · Fri Dec 11, 2026 · ~11 min · Notes: [[Head & Neck - Parana
 
 ![[CR p756 fig1.jpg|520]]
 
-Cell at arrow? Adjacent structure? Why report it?
+Posterior ethmoid cell extending above and lateral to the sphenoid sinus next to the optic nerve; report it, optic nerve at surgical risk
 
 > [!success]- Answer
 > **Onodi (sphenoethmoidal) cell**

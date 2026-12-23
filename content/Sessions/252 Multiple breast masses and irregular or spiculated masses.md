@@ -27,7 +27,7 @@ Session 252 of 398 · Tue Dec 7, 2027 · ~11 min · Notes: [[Breast - Breast mas
 
 ![[CR p423 fig1.jpg|520]]
 
-In the breast or on it? Dx? Workup?
+*Mammogram: many small round masses with very crisp, air-outlined margins*
 
 > [!success]- Answer
 > **NF1, cutaneous neurofibromas**
@@ -119,8 +119,6 @@ In the breast or on it? Dx? Workup?
 | --- | --- | --- |
 | ![[CR p424 fig1.jpg\|240]] | **IDC** | Dense irregular spiculated mass (circle) |
 | ![[CR p425 fig2.jpg\|240]] | **Radial scar** | Distortion, long spicules, no surgery → biopsy, excise |
-| — | **ILC** | One-view distortion, no calcs |
-| — | **Post-surgical scar** | At incision, volume loss, fades |
 | ![[CR p412 fig3.jpg\|240]] | **Fat necrosis (oil cyst)** | Lucent, eggshell rim calcs; benign; MRI rim enhancement can mimic cancer |
 
 *CR 2e pp412, 424–425*

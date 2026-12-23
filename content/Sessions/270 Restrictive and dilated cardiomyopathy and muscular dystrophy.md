@@ -27,7 +27,7 @@ Session 270 of 398 · Tue Jan 4, 2028 · ~10 min · Notes: [[Cardiac - Non-ische
 
 ![[CR p527 fig1.jpg|520]]
 
-Contrast at arrow? Meaning for right heart? Disease group and commonest cause? Key alternative?
+*Contrast CT: contrast refluxing into a dilated IVC and hepatic veins (arrow)*
 
 > [!success]- Answer
 > **Impaired RV diastolic filling**
@@ -42,7 +42,7 @@ Contrast at arrow? Meaning for right heart? Disease group and commonest cause? K
 
 ![[CR p528 fig1.jpg|520]]
 
-Chambers? LGE? Dx? Which LGE pattern would mean ischemia?
+*Delayed-enhancement short axis + axial: both ventricles dilated; no abnormal enhancement*
 
 > [!success]- Answer
 > **Non-ischemic dilated cardiomyopathy**
@@ -59,7 +59,7 @@ Chambers? LGE? Dx? Which LGE pattern would mean ischemia?
 
 - Small, stiff, thick ventricles → poor diastolic filling → **big atria** → dilated IVC, hepatic veins
 - Causes: idiopathic, **amyloid**, sarcoid, hemochromatosis, hypereosinophilic (**Loeffler**)
-- Imaging job: **exclude constriction** (pericardiectomy cures it; restrictive has no effective Rx, poor prognosis)
+- Imaging job: **exclude constriction** (pericardiectomy cures it; restrictive = treat the cause, poor prognosis)
 
 | | Restrictive | Constrictive |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ Chambers? LGE? Dx? Which LGE pattern would mean ischemia?
 | Septum (cine) | Normal | **Diastolic bounce**, worse on inspiration |
 | Myocardial LGE | Often (amyloid, sarcoid) | **None** |
 | Causes | Amyloid, sarcoid, hemochromatosis, Loeffler | Post-surgery, viral, TB, radiation |
-| Rx | None effective | **Pericardial stripping** |
+| Rx | Treat the cause | **Pericardial stripping** |
 
 > [!tip] Crack the Core
 > **Amyloid** = most common restrictive cause: biatrial enlargement, concentric LV thickening, ↓ biventricular function; clues: myeloma, RA, Crohn, "abnormal urinary light chains," **"difficult to suppress myocardium"** (nulls with/before blood pool)
@@ -83,7 +83,7 @@ Chambers? LGE? Dx? Which LGE pattern would mean ischemia?
 - Diffuse chamber enlargement, ↓ systolic function, usually biventricular
 - Most common non-ischemic cardiomyopathy; often idiopathic; alcohol, myocarditis, drugs (CTC: doxorubicin, cyclosporine, Chagas); muscular dystrophy
 - **Ischemic:** LGE in vascular territory or CAD on CCTA
-- **Idiopathic:** no LGE or **midwall LGE** (up to 41%; uncertain significance)
+- **Idiopathic:** no LGE or **midwall LGE** (up to 41%; CR Q: ~30%, sudden-death marker)
 - New DCM → **catheter angiography** to exclude CAD
 
 > [!tip] Crack the Core
@@ -107,12 +107,9 @@ Chambers? LGE? Dx? Which LGE pattern would mean ischemia?
 | Image | Dx | Discriminator |
 | --- | --- | --- |
 | ![[CR p528 fig2.jpg\|240]] | **Dilated CM** | Big LV and RV, thin walls; no LGE or midwall |
-| — | **Ischemic DCM** | Territorial subendocardial/transmural LGE |
-| — | **Muscular dystrophy** | Boy; biventricular dilation; midwall LGE |
 | ![[CR p526 fig4.jpg\|240]] | **HCM** | Thick wall (septum ≥15 mm); RV insertion point LGE |
 | ![[CR p526 fig1.jpg\|240]] | **Noncompaction** | Spongy layer, ratio over 2.3 |
 | ![[CR p525 fig2.jpg\|240]] | **ARVC** | Big RV, fibrofatty wall |
-| — | **Restrictive (amyloid)** | Small ventricles, big atria, diffuse subendocardial LGE |
 
 *CR 2e pp525–526, 528*
 

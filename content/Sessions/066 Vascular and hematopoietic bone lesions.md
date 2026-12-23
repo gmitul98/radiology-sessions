@@ -27,11 +27,10 @@ Session 66 of 398 · Fri Mar 12, 2027 · ~9 min · Notes: [[MSK - Bone lesions o
 
 ![[CR p953 fig1.jpg|520]]
 
-Trabeculae? Dx? Axial CT? MRI signal?
+L5: coarse vertical trabeculae, subtle on film (left), obvious on sagittal CT (right)
 
 > [!success]- Answer
 > **Vertebral hemangioma, L5**
-> - Coarse **vertical** trabeculae = **corduroy**; mild height loss; subtle on film, obvious on CT
 > - Channels resorb bone; residual trabeculae thicken
 > - Axial: **polka-dot sign**
 >
@@ -46,11 +45,10 @@ Trabeculae? Dx? Axial CT? MRI signal?
 
 ![[CR p955 fig1.jpg|520]]
 
-Lesion and location? MRI adds? Leading Dx and infectious mimic? Other DDx?
+Distal fibular diaphysis: permeative lysis with periosteal new bone (left); MRI: large enhancing soft-tissue mass (right)
 
 > [!success]- Answer
 > **Ewing sarcoma, fibula**
-> - **Permeative** lysis, distal fibular **diaphysis**, periosteal new bone
 > - MRI: **large soft-tissue mass** around fibula + marrow enhancement
 > - Fever/systemic symptoms → mimics **osteomyelitis**
 > - Aggressive lytic lesion in child: Ewing, osteomyelitis, **EG**, **metastatic neuroblastoma**
@@ -104,7 +102,6 @@ Lesion and location? MRI adds? Leading Dx and infectious mimic? Other DDx?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Typical hemangioma** | Vertical striations, polka dots, T1/T2 bright |
 | — | **Aggressive hemangioma** | Same + extraosseous T1-isointense part, ± neural compression |
 | — | **Plasmacytoma** | Lytic with thick cortical struts = **mini brain**; often → myeloma |
 | — | **Angiosarcoma** | Aggressive; lung mets |
@@ -136,3 +133,6 @@ Lesion and location? MRI adds? Leading Dx and infectious mimic? Other DDx?
 
 > [!question]- 25 y, eccentric proximal tibial lucency to joint, no sclerotic rim, closed physes?
 > Giant cell tumor (± secondary ABC; rare lung mets)
+
+> [!question]- Aggressive lytic lesion in a child: DDx?
+> Ewing, osteomyelitis, EG, metastatic neuroblastoma

@@ -27,7 +27,7 @@ Session 206 of 398 · Thu Sep 30, 2027 · ~13 min · Notes: [[Head & Neck - Cent
 
 ![[CR p801 fig1.jpg|520]]
 
-CT contents? Enhancement? Dx and calcified subtype?
+CT, FLAIR, T1+C: suprasellar mass with coarse calcification, solid and cystic parts; note calcium on CT
 
 > [!success]- Answer
 > **Craniopharyngioma**
@@ -43,7 +43,7 @@ CT contents? Enhancement? Dx and calcified subtype?
 
 ![[CR p806 fig1 crop.jpg|520]]
 
-Clival marrow? T2 signal, midline? Dx and sagittal sign?
+Sagittal T1/T1+C, axial T2: midline clival mass replacing fatty marrow, very T2 bright, indenting the pons (thumb sign)
 
 > [!success]- Answer
 > **Clival chordoma**
@@ -97,7 +97,7 @@ Clival marrow? T2 signal, midline? Dx and sagittal sign?
 > [!tip] Crack the Core
 > Chordoma always midline: sacrum #1, clivus #2; spine favors **C2**, may cross disc. Chondrosarcoma nearly always lateral, arcs-and-rings matrix
 
-- Marrow: child red (T1 dark), adult fatty (T1 bright) → **dark adult clivus on T1 = abnormal**
+- Marrow: child red (T1 dark), adult fatty (T1 bright) → **dark clivus on T1 in an older adult = abnormal**
 
 **Normal variants**
 - **Spheno-occipital synchondrosis:** fuses in adolescence; not a fracture in a child
@@ -153,8 +153,6 @@ Clival marrow? T2 signal, midline? Dx and sagittal sign?
 
 | Image | Dx | Discriminator |
 | --- | --- | --- |
-| — | **Chordoma** | Midline, destructive, enhancing; thumb sign |
-| — | **Chondrosarcoma** | Off midline; rings and arcs |
 | ![[CR p805 fig1.jpg\|240]] | **Ecchordosis physaliphora** | Small dorsal-clivus nodule into prepontine cistern; no enhancement; stalk; stable |
 | — | **Benign notochordal cell tumor** | Intraosseous; mild sclerosis; little/no enhancement; stable |
 | — | **Mets, myeloma, lymphoma, NPC invasion** | Marrow replacement; find primary or nasopharyngeal mass |

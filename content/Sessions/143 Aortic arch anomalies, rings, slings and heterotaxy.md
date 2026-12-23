@@ -27,7 +27,7 @@ Session 143 of 398 · Thu Jul 1, 2027 · ~11 min · Notes: [[Peds - Pediatric ca
 
 ![[CR p1121 fig2.jpg|520]]
 
-Liver/stomach side? Red arrows? Blue arrow and IVC? Syndrome, heart severity?
+Axial/coronal CT: liver mostly left, stomach right (yellow), clustered splenules (red), azygos continuation of an interrupted IVC (blue) → bilateral left-sidedness
 
 > [!success]- Answer
 > **Left isomerism (polysplenia)**

@@ -27,7 +27,7 @@ Session 107 of 398 · Mon May 10, 2027 · ~11 min · Notes: [[GU - Kidneys#10. S
 
 ![[CR p264 fig1.jpg|520]]
 
-Content? Dx? Finding that would change it? Size threshold?
+Noncontrast CT: exophytic right renal mass with fat density and soft-tissue strands (arrow); T1: same signal as abdominal fat
 
 > [!success]- Answer
 > **Angiomyolipoma**
@@ -42,7 +42,7 @@ Content? Dx? Finding that would change it? Size threshold?
 
 ![[CR p266 fig1.jpg|520]]
 
-Benign content? Lesions? Syndrome? Bleeding size?
+Contrast CT: multiple bilateral renal masses containing fat
 
 > [!success]- Answer
 > **Multiple bilateral AMLs, tuberous sclerosis**
@@ -87,7 +87,7 @@ Benign content? Lesions? Syndrome? Bleeding size?
 | **Tuberous sclerosis** | Multiple bilateral **AMLs** (~50%), cysts, slight ↑ RCC | Cardiac rhabdomyoma, LAM cysts, seizures |
 | **Birt-Hogg-Dubé** (chr 17) | **Chromophobe RCC + oncocytoma** | Lung cysts, skin lesions |
 | **Hereditary papillary RCC** (MET) | Multiple bilateral **papillary RCC** | — |
-| **HLRCC** | Aggressive papillary-type RCC | Uterine/skin leiomyomas |
+| **HLRCC** | Aggressive type II papillary RCC | Uterine/skin leiomyomas |
 | **Sickle cell trait** | **Medullary carcinoma** | Sickle cell *disease* → papillary necrosis |
 
 > [!tip] Crack the Core
@@ -127,10 +127,7 @@ Benign content? Lesions? Syndrome? Bleeding size?
 | --- | --- | --- |
 | ![[CR p264 fig1.jpg\|240]] | **AML** | Macroscopic fat, rarely calcium; US shadowing |
 | ![[CR p262 fig1.jpg\|240]] | **RCC with vein invasion** | Heterogeneous mass (yellow); renal vein tumor thrombus (red) |
-| — | **Papillary RCC** | T2 dark, weak, homogeneous |
 | ![[CR p265 fig3.jpg\|240]] | **Oncocytoma** | Faint central non-enhancing scar (red arrow); spoke-wheel |
-| — | **Fat-poor AML** | Dense on NECT, T2 dark → biopsy |
-| — | **Lymphoma** | Multiple, bilateral, weak, nodes; reniform |
 
 *CR 2e pp262–265*
 
